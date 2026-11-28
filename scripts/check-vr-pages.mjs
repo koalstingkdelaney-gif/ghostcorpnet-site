@@ -127,7 +127,7 @@ try {
     for (const token of ["/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
       if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
     }
-    if (/localStorage\\.(?:setItem|getItem)\\(/.test(bridge)) fail("Quest bridge must not persist private agent snapshots in browser storage");
+    if (/localStorage\.(?:setItem|getItem)\(/.test(bridge)) fail("Quest bridge must not persist private agent snapshots in browser storage");
     if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
   }
 
