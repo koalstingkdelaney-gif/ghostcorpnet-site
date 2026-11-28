@@ -124,7 +124,7 @@ try {
     const bridgeCheck = spawnSync(process.execPath, ["--check", bridgeFile], { encoding: "utf8" });
     if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
     else console.log("PASS: vr/world-connection.js");
-    for (const token of ["/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
+    for (const token of ["/auth/status", "/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER SIGN-IN NOT CONFIGURED", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
       if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
     }
     if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist private agent snapshots in browser storage");
