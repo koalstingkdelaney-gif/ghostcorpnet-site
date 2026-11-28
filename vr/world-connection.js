@@ -29,6 +29,15 @@ async function getJson(path) {
   return response.json();
 }
 async function syncOnce() {
+  const config = await getJson("/auth/status");
+  if (!config || config.configured !== true) {
+    showSignIn(false);
+    label("BACKEND ROUTE FOUND · OWNER SIGN-IN NOT CONFIGURED");
+    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
+      detail: { authenticated: false, agents: [], counts: { total: 0, live: 0, simulated: 0 } }
+    }));
+    return;
+  }
   const auth = await getJson("/auth/me");
   if (!auth || auth.authenticated !== true) {
     showSignIn(true);
