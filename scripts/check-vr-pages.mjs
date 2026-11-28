@@ -124,9 +124,11 @@ try {
     const bridgeCheck = spawnSync(process.execPath, ["--check", bridgeFile], { encoding: "utf8" });
     if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
     else console.log("PASS: vr/world-connection.js");
-    for (const token of ["/api/vr/session", "/api/vr/world/snapshot", "ghostcorp:world-snapshot", "OWNER_SESSION_REQUIRED"]) {
-      if (!bridge.includes(token)) fail("Quest bridge missing safety/sync marker: " + token);
+    for (const token of ["/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
+      if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
     }
+    if (/localStorage\\.(?:setItem|getItem)\\(/.test(bridge)) fail("Quest bridge must not persist private agent snapshots in browser storage");
+    if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
   }
 
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");
