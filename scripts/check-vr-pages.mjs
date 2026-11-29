@@ -119,8 +119,12 @@ try {
           if (!asset.id || !asset.source?.startsWith("https://") || !allowedLicenses.has(asset.license)) {
             fail("Atrium asset candidate is missing a secure source or approved license: " + (asset.id || "unknown"));
           }
-          if (asset.status?.includes("imported") && asset.status !== "imported-verified") {
+          const allowedStatuses = new Set(["approved-candidate-not-imported", "reference-only-not-imported", "imported-verified"]);
+          if (!allowedStatuses.has(asset.status)) {
             fail("Atrium asset status must distinguish candidates from verified imports: " + asset.id);
+          }
+          if (asset.status === "imported-verified" && (!asset.local_path || !asset.sha256)) {
+            fail("Verified atrium imports require a local path and SHA-256: " + asset.id);
           }
         }
       }
