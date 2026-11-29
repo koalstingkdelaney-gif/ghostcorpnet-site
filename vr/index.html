@@ -43,7 +43,7 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
 <div id="hud">
  <div class="topbar">
   <div class="brand"><strong>GHOSTCORP <span style="display:inline;color:#fff">/</span> IMMERSIVE SYSTEMS</strong><span>PRIVATE HQ CONCEPT · QUEST 3 OPTIMIZED</span></div>
-  <div class="status" id="status">WORLD INITIALIZING</div><div class="status" id="agentStatus">PRIVATE AGENT DATA LOCKED</div>
+  <div class="status" id="status">WORLD INITIALIZING</div><div class="status" id="agentStatus">PRIVATE AGENT DATA LOCKED</div><div class="status" id="liveBadge" style="color:#ffb020">○ STANDBY — FEED OFFLINE</div>
  </div>
  <div class="bottom">
   <section class="glass welcome"><div class="eyebrow" id="eyebrow">WELCOME · OWNER EXPERIENCE</div><h1 id="heading">A business world beyond the screen.</h1><p id="copy">This is the GhostCorp business world — walk the Brand District, meet the fleet on the Fleet Deck, and open the store, services, and articles. Every part of the business is reachable from inside here. Live agent data stays locked until the private backend is deployed; the roster you see is the real crew, shown on standby.</p></section>
@@ -516,6 +516,8 @@ neuralCore.add(neuralParticles);
 const coreTitle=mesh(new THREE.PlaneGeometry(4.2,.72),makeLabel('GHOSTCORP INTELLIGENCE','LIVING NEURAL NETWORK · VISUAL SIMULATION'),neuralCore,[0,12.1,0]);coreTitle.lookAt(0,12.1,12);
 const coreHalo=mesh(new THREE.TorusGeometry(3.35,.018,8,120),M.light,neuralCore,[0,6.4,0]);coreHalo.rotation.x=Math.PI/2;
 // Motion is ambient visualization; connect authenticated telemetry before showing live agent activity.
+// V6: portal glass + beam materials, collected for the idle pulse.
+const gcPortalMats=[],gcPortalBeams=[];
 function portal(key,title,sub,x,z,desc){const group=new THREE.Group();group.position.set(x,0,z);world.add(group);
  const platform=mesh(new THREE.CylinderGeometry(2.15,2.45,.28,64),new THREE.MeshPhysicalMaterial({color:0x12283a,metalness:.72,roughness:.2,clearcoat:1}),group,[0,.14,0]);
  platform.castShadow=true;platform.receiveShadow=true;
@@ -524,8 +526,10 @@ function portal(key,title,sub,x,z,desc){const group=new THREE.Group();group.posi
  const arch=mesh(new THREE.TorusGeometry(1.58,.09,16,96),M.light,group,[0,2.15,0]);arch.scale.set(1,1.32,1);arch.rotation.x=Math.PI/2;arch.castShadow=true;
  const inner=mesh(new THREE.TorusGeometry(1.39,.018,8,96),M.gold,group,[0,2.15,-.04]);inner.scale.set(1,1.32,1);inner.rotation.x=Math.PI/2;
  const membrane=mesh(new THREE.CircleGeometry(1.34,64),new THREE.MeshPhysicalMaterial({color:0x1b9dbb,emissive:0x07536d,emissiveIntensity:.7,transparent:true,opacity:.13,side:THREE.DoubleSide,metalness:.4,roughness:.12,envMapIntensity:1.5}),group,[0,2.15,-.09]);
+ gcPortalMats.push(membrane.material);
  // Portal light shaft: a soft beam rising from the platform through the arch.
  const portalBeam=new THREE.Mesh(new THREE.ConeGeometry(1.5,4.4,32,1,true),new THREE.MeshBasicMaterial({color:0x54dcff,transparent:true,opacity:.03,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false}));portalBeam.position.set(0,2.5,0);group.add(portalBeam);
+ gcPortalBeams.push(portalBeam.material);
  const foot=mesh(new THREE.SphereGeometry(.18,20,16),M.light,group,[0,.48,0]);foot.scale.set(1,1.8,1);
  const board=mesh(new THREE.PlaneGeometry(3.4,1.05),makeLabel(title,sub),group,[0,4.65,-.1]);board.lookAt(0,4.65,8);
  const halo=mesh(new THREE.TorusGeometry(1.9,.018,6,96),M.gold,group,[0,4.5,0]);halo.rotation.x=Math.PI/2;
@@ -607,7 +611,7 @@ BOTS.forEach((b,i)=>{
  const podBase=mesh(new THREE.CylinderGeometry(.66,.78,.18,24),M.cyan,g,[0,.09,0]);
  podBase.castShadow=true;
  b.orbMat=new THREE.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.9});mesh(new THREE.SphereGeometry(.22,18,14),b.orbMat,g,[0,1.15,0]);
- const board=mesh(new THREE.PlaneGeometry(1.9,.72),makeLabel(b.name,b.role,'GHOSTCORP  /  FLEET'),g,[0,2.05,0]);
+ const board=mesh(new THREE.PlaneGeometry(1.9,.72),makeBotBoard(b),g,[0,2.05,0]);
  board.lookAt(24,2.05,-13);
  const hit=mesh(new THREE.CylinderGeometry(1.05,1.05,2.8,12),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),g,[0,1.4,0]);
  hit.userData={type:'bot',name:b.name,role:b.role,assignment:b.assignment};
@@ -618,19 +622,19 @@ BOTS.forEach((b,i)=>{
 let rosterCanvas,rosterCtx,rosterTex;
 function drawRoster(header,sub){
  const g=rosterCtx;
- g.fillStyle='#061322';g.fillRect(0,0,1024,512);
- g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(10,10,1004,492);
- g.fillStyle='#65eaff';g.font='700 44px system-ui';g.fillText(header,48,72);
- g.fillStyle='#ffbd79';g.font='700 25px system-ui';g.fillText(sub,48,112);
- g.fillStyle='#eaf5ff';g.font='700 25px system-ui';
+ g.fillStyle='#061322';g.fillRect(0,0,1536,768);
+ g.strokeStyle='#58e5ff';g.lineWidth=6;g.strokeRect(15,15,1506,738);
+ g.fillStyle='#65eaff';g.font='700 60px system-ui';g.fillText(header,48,108);
+ g.fillStyle='#ffbd79';g.font='700 32px system-ui';g.fillText(sub,48,168);
+ g.fillStyle='#eaf5ff';g.font='700 38px system-ui';
  BOTS.forEach((b,i)=>{
-  const col=i<8?48:540,row=i%8;
-  g.fillText((b.name+' — '+b.role).toUpperCase(),col,162+row*40);
+  const col=i<8?48:810,row=i%8;
+  g.fillText((b.name+' — '+b.role).toUpperCase(),col,243+row*60);
  });
  if(rosterTex)rosterTex.needsUpdate=true;
 }
 function makeRosterTexture(){
- rosterCanvas=document.createElement('canvas');rosterCanvas.width=1024;rosterCanvas.height=512;rosterCtx=rosterCanvas.getContext('2d');
+ rosterCanvas=document.createElement('canvas');rosterCanvas.width=1536;rosterCanvas.height=768;rosterCtx=rosterCanvas.getContext('2d');
  drawRoster('FLEET ROSTER — STANDBY','LIVE FEED OFFLINE — ROSTER SHOWN · NO ACTIVITY FAKED');
  rosterTex=new THREE.CanvasTexture(rosterCanvas);rosterTex.colorSpace=THREE.SRGBColorSpace;return rosterTex;
 }
@@ -641,7 +645,7 @@ rosterWall.lookAt(24,2.7,-13);
 // tier 5 (static /vr/live-data.json). Real counts only, with an "as of"
 // stamp. Any failure, or a snapshot older than 30 minutes, leaves the
 // honest STANDBY display untouched — no activity is ever faked.
-let gcLive=null;
+let gcLive=null;const gcBotEvents={};
 function gcAsOf(iso){const d=new Date(iso);return d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'})+' UTC';}
 function gcApplyLive(snap){
  if(!snap||snap.ok!==true||!snap.generated_at||!snap.metrics)return false;
@@ -653,7 +657,40 @@ function gcApplyLive(snap){
  drawRoster('FLEET ROSTER — LIVE · AS OF '+gcAsOf(snap.generated_at),'LIVE BUSINESS DATA — '+counts);
  const rev=snap.revenue?(' Revenue $'+(snap.revenue.gross_usd||0)+' to date, '+snap.revenue.orders_total+' free orders.'):'';
  rooms.fleet.copy='The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is ON — as of '+gcAsOf(snap.generated_at)+' UTC: '+counts.toLowerCase()+'.'+rev;
+ // V6 visible live state: beacon, pod orbs + boards, console board, HUD badge.
+ const recent=Array.isArray(snap.recent)?snap.recent:[];
+ const byBot={};for(const ev of recent)if(ev&&ev.bot&&ev.at)byBot[ev.bot]=ev;
+ for(const k of Object.keys(gcBotEvents))delete gcBotEvents[k];
+ for(const ev of recent)gcBotEvents[ev.bot]=ev;
+ drawBeacon(true,gcAsOf(snap.generated_at));
+ beaconRing.material.color.set(0x39ff88);
+ document.getElementById('liveBadge').textContent='● LIVE · AS OF '+gcAsOf(snap.generated_at)+' UTC';
+ document.getElementById('liveBadge').style.color='#39ff88';
+ drawConsoleBoard(true,counts,gcAsOf(snap.generated_at));
+ gcLiveOrbs.length=0;
+ BOTS.forEach(b=>{
+  const ev=byBot[b.name];
+  if(ev){b.orbMat.color.set(0x39ff88);gcLiveOrbs.push(b.orbMat);
+   drawBotBoard(b,'● LIVE — '+((ev.label||ev.text||'').slice(0,34))+' · '+gcAsOf(ev.at),'#39ff88');}
+  else{b.orbMat.color.set(0xffb020);drawBotBoard(b,'● STANDBY — NO RECENT ACTIVITY','#ffb020');}
+ });
+ const newest=recent[0];
+ if(newest)rooms.fleet.copy+=' Last activity: '+((newest.label||newest.text||'')+' · '+gcAsOf(newest.at)+' UTC.');
  return true;
+}
+// Honest STANDBY: when no endpoint answers fresh, reset every live display.
+function gcApplyStandby(){
+ if(!gcLive)return;
+ gcLive=null;
+ for(const k of Object.keys(gcBotEvents))delete gcBotEvents[k];
+ drawRoster('FLEET ROSTER — STANDBY','LIVE FEED OFFLINE — ROSTER SHOWN · NO ACTIVITY FAKED');
+ drawBeacon(false,'');beaconRing.material.color.set(0xffb020);
+ document.getElementById('liveBadge').textContent='○ STANDBY — FEED OFFLINE';
+ document.getElementById('liveBadge').style.color='#ffb020';
+ drawConsoleBoard(false,'','');
+ gcLiveOrbs.length=0;
+ BOTS.forEach(b=>{b.orbMat.color.set(0xffb020);drawBotBoard(b,'● STANDBY — NO RECENT ACTIVITY','#ffb020');});
+ rooms.fleet.copy='The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is OFF — the roster above is the last known crew, no activity faked.';
 }
 async function gcFetchLive(){
  const urls=['https://kestrelattice-approvals.ghostcorpnet.workers.dev/live-data','/vr/live-data.json'];
@@ -664,8 +701,31 @@ async function gcFetchLive(){
    if(await gcApplyLive(await r.json()))return;
   }catch(e){/* next endpoint; STANDBY stays */}
  }
+ gcApplyStandby();
 }
 gcFetchLive();setInterval(gcFetchLive,5*60*1000);
+
+// V6 LIVE BEACON — a floating LIVE/STANDBY sign above the reactor, visible
+// from the atrium, the brand district and the workspace. Redrawn by gcApplyLive.
+let beaconCanvas,beaconCtx,beaconTex;const gcLiveOrbs=[];
+function drawBeacon(live,stamp){
+ const g=beaconCtx;if(!g)return;
+ g.fillStyle='rgba(4,12,22,.88)';g.fillRect(0,0,1024,256);
+ g.strokeStyle=live?'#39ff88':'#ffb020';g.lineWidth=6;g.strokeRect(10,10,1004,236);
+ g.fillStyle=live?'#39ff88':'#ffb020';g.font='700 96px system-ui';
+ g.fillText(live?'● LIVE':'○ STANDBY',48,128);
+ g.fillStyle='#eaf5ff';g.font='700 40px system-ui';
+ g.fillText(live?('BUSINESS RUNNING · AS OF '+stamp):'FEED OFFLINE — NO ACTIVITY FAKED',48,200);
+ beaconTex.needsUpdate=true;
+}
+beaconCanvas=document.createElement('canvas');beaconCanvas.width=1024;beaconCanvas.height=256;beaconCtx=beaconCanvas.getContext('2d');
+beaconTex=new THREE.CanvasTexture(beaconCanvas);beaconTex.colorSpace=THREE.SRGBColorSpace;
+drawBeacon(false,'');
+const beaconA=mesh(new THREE.PlaneGeometry(2.8,.7),new THREE.MeshBasicMaterial({map:beaconTex,transparent:true}),world,[0,7.6,-2]);
+const beaconB=mesh(new THREE.PlaneGeometry(2.8,.7),new THREE.MeshBasicMaterial({map:beaconTex,transparent:true}),world,[0,7.6,-2.04]);
+beaconB.rotation.y=Math.PI;
+const beaconRing=mesh(new THREE.TorusGeometry(1.05,.035,8,64),new THREE.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.85}),world,[0,7,-2]);
+beaconRing.rotation.x=Math.PI/2;
 
 /* Owner's in-world operations console: these controls remain inside the headset view. */
 const workspaceTargets=[];
@@ -701,6 +761,24 @@ addToolCard(2.27,2.15,'LIVE WEBSITE','PUBLIC GHOSTCORP','#ffbd79','website');
 addToolCard(-2.27,1.15,'RESEARCH LIBRARY','ARTICLES + GUIDES','#8c9bff','research');
 addToolCard(0,1.15,'SYSTEM STATUS','API + AGENTS','#ffbd79','status');
 addToolCard(2.27,1.15,'GITHUB ISSUES','TRACK FIXES','#7ee0b0','issues');
+// V6 LIVE CONSOLE BOARD — live counts above the tool grid, redrawn by gcApplyLive.
+let consoleCanvas,consoleCtx,consoleTex;
+function drawConsoleBoard(live,counts,stamp){
+ const g=consoleCtx;if(!g)return;
+ g.fillStyle='#061322';g.fillRect(0,0,1024,256);
+ g.strokeStyle=live?'#39ff88':'#ffb020';g.lineWidth=5;g.strokeRect(10,10,1004,236);
+ g.fillStyle=live?'#39ff88':'#ffb020';g.font='700 40px system-ui';
+ g.fillText(live?'● LIVE BUSINESS DATA':'○ STANDBY — LAST SNAPSHOT',48,74);
+ g.fillStyle='#eaf5ff';g.font='700 30px system-ui';
+ g.fillText(live?counts:'AWAITING LIVE FEED — COUNTS SHOWN ONLY WHEN FRESH',48,140);
+ g.fillStyle='#9fc4d8';g.font='32px system-ui';
+ g.fillText(live?('AS OF '+stamp+' UTC'):'NO ACTIVITY FAKED',48,200);
+ consoleTex.needsUpdate=true;
+}
+consoleCanvas=document.createElement('canvas');consoleCanvas.width=1024;consoleCanvas.height=256;consoleCtx=consoleCanvas.getContext('2d');
+consoleTex=new THREE.CanvasTexture(consoleCanvas);consoleTex.colorSpace=THREE.SRGBColorSpace;
+drawConsoleBoard(false,'','');
+const consoleBoard=mesh(new THREE.PlaneGeometry(4.8,1.2),new THREE.MeshBasicMaterial({map:consoleTex,transparent:true}),workspaceConsole,[0,6.15,.1]);
 const consoleGlow=new THREE.PointLight(0x1cbfe8,8,9,2);consoleGlow.position.set(0,3.2,8.5);scene.add(consoleGlow);
 function navigateFromWorld(url){
  const session=renderer.xr.getSession();
@@ -811,7 +889,7 @@ function openDetail(data){
   detail.classList.add('open');nav.classList.remove('open');return;
  }
  if(data.type==='bot'){
-  $('#detailTitle').textContent=data.name;$('#detailCopy').textContent=data.role+' — '+data.assignment+(gcLive?' Status: LIVE · as of '+gcAsOf(gcLive.at)+' UTC — '+gcLive.counts+'.':' Status: STANDBY. Live feed offline — roster shown, no activity faked.');$('#eyebrow').textContent=gcLive?'FLEET ROSTER · LIVE':'FLEET ROSTER · STANDBY';$('#heading').textContent=data.name;$('#copy').textContent=data.role+' — '+data.assignment;
+  $('#detailTitle').textContent=data.name;$('#detailCopy').textContent=data.role+' — '+data.assignment+(gcLive?' Status: LIVE · as of '+gcAsOf(gcLive.at)+' UTC — '+gcLive.counts+'.'+(gcBotEvents[data.name]?' Last: '+(gcBotEvents[data.name].label||gcBotEvents[data.name].text)+' · '+gcAsOf(gcBotEvents[data.name].at)+' UTC.':' No recent activity in the last 12 hours.'):' Status: STANDBY. Live feed offline — roster shown, no activity faked.');$('#eyebrow').textContent=gcLive?'FLEET ROSTER · LIVE':'FLEET ROSTER · STANDBY';$('#heading').textContent=data.name;$('#copy').textContent=data.role+' — '+data.assignment;
   visitBtn.style.display='none';delete visitBtn.dataset.url;delete visitBtn.dataset.room;
   detail.classList.add('open');nav.classList.remove('open');return;
  }
