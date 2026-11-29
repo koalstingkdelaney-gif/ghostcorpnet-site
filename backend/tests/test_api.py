@@ -148,6 +148,8 @@ def test_corporate_numerology_profile_and_guidance_are_advisory(monkeypatch, tmp
     guidance = client.get("/api/v1/numerology/guidance?date=2027-01-14", headers=headers())
     assert guidance.status_code == 200
     assert guidance.json()["daily_number"] == 8
+    master_day = client.get("/api/v1/numerology/guidance?date=2026-10-29", headers=headers())
+    assert master_day.json()["daily_number"] == 4
     assert guidance.json()["is_advisory_only"] is True
     assert len(guidance.json()["decision_priority"]) == 4
 
