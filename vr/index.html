@@ -1080,31 +1080,6 @@ addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updat
 status.textContent='3D WORLD READY · WEBXR CHECKING';
 if(navigator.xr)navigator.xr.isSessionSupported('immersive-vr').then(ok=>status.textContent=ok?'QUEST WEBXR READY':'3D READY · OPEN ON QUEST 3').catch(()=>status.textContent='3D WORLD READY');else status.textContent='3D WORLD READY · OPEN ON QUEST 3';
 
-async function connectPrivateAgentPresence(){
- const statusEl=document.getElementById("agentStatus");
- const signIn=document.getElementById("ownerSignIn");
- signIn.hidden=true;
- try{
-  const response=await fetch("/auth/status",{credentials:"same-origin",cache:"no-store"});
-  const type=response.headers.get("content-type")||"";
-  if(!response.ok||!type.includes("application/json"))throw new Error("No same-origin API route");
-  const config=await response.json();
-  if(!config.configured){statusEl.textContent="BACKEND ROUTE FOUND · OWNER SIGN-IN NOT CONFIGURED";return;}
-  const authResponse=await fetch("/auth/me",{credentials:"same-origin",cache:"no-store"});
-  if(!authResponse.ok)throw new Error("Owner session endpoint unavailable");
-  const auth=await authResponse.json();
-  if(!auth.authenticated){statusEl.textContent="PRIVATE AGENT DATA LOCKED";signIn.hidden=false;return;}
-  const snapshotResponse=await fetch("/api/world/snapshot",{credentials:"same-origin",cache:"no-store"});
-  if(!snapshotResponse.ok)throw new Error("Private world API is unavailable");
-  const data=await snapshotResponse.json();
-  const counts=data.counts||{total:0,live:0,simulated:0};
-  statusEl.textContent="AGENTS "+counts.total+" · LIVE "+counts.live+" · SIMULATED "+counts.simulated;
- }catch(error){
-  statusEl.textContent="BACKEND NOT DEPLOYED · PRIVATE DATA UNAVAILABLE";
-  signIn.hidden=true;
- }
-}
-connectPrivateAgentPresence();
 </script>
 <script src="./world-connection.js" defer></script>
 </body>
