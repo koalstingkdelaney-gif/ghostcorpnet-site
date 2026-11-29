@@ -8,6 +8,7 @@ let stopped = false;
 let timer = null;
 let inFlight = false;
 let eventCursor = null;
+let dailyGuidance = null;
 
 function label(value) {
   if (statusNode) statusNode.textContent = value;
@@ -86,6 +87,7 @@ async function syncOnce() {
 
   try {
     const guidance = await getJson("/api/vr/numerology/guidance");
+    dailyGuidance = guidance;
     window.dispatchEvent(new CustomEvent("ghostcorp:numerology-guidance", { detail: guidance }));
   } catch (error) {
     // Numerology is optional and must never prevent the core world from loading.
@@ -93,7 +95,7 @@ async function syncOnce() {
 
   const scenes = snapshot.entities.filter(entity => entity?.entity_type === "scene").length;
   const objects = countSceneObjects(snapshot.entities);
-  label("OWNER VERIFIED · SCENES " + scenes + " · WORLD OBJECTS " + objects);
+  label("OWNER VERIFIED · SCENES " + scenes + " · WORLD OBJECTS " + objects + (dailyGuidance ? " · DAY " + dailyGuidance.daily_number + " · " + dailyGuidance.theme : ""));
 }
 async function tick() {
   if (stopped || inFlight) return;
