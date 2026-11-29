@@ -65,7 +65,7 @@ try {
     }
     const links = [...html.matchAll(/(?:href|src)=["']([^"'#]+)["']/gi)]
       .map(match => match[1])
-      .filter(link => link.startsWith("./") && !/^\.\//.test(link.slice(0, 2)) === false);
+      .filter(link => link.startsWith("./"));
     for (const link of links) {
       const target = path.resolve(path.dirname(file), link.split(/[?#]/)[0]);
       if (link.endsWith(".html") && !fs.existsSync(target)) {
@@ -89,7 +89,6 @@ try {
     console.log("PASS:", page, "parsed", scripts.length, "script block(s)");
   }
 
-
   const manifestPath = path.join(root, "vr/manifest.webmanifest");
   const iconPath = path.join(root, "vr/icon.svg");
   const serviceWorkerPath = path.join(root, "vr/sw.js");
@@ -108,7 +107,7 @@ try {
     const serviceWorkerFile = path.join(temp, "sw.js");
     fs.writeFileSync(serviceWorkerFile, serviceWorker);
     const swCheck = spawnSync(process.execPath, ["--check", serviceWorkerFile], { encoding: "utf8" });
-    if (swCheck.status !== 0) fail("vr/sw.js syntax error:\\n" + (swCheck.stderr || swCheck.stdout));
+    if (swCheck.status !== 0) fail("vr/sw.js syntax error:\n" + (swCheck.stderr || swCheck.stdout));
     else console.log("PASS: vr/sw.js");
     for (const token of ['"/api/"', '"/auth/"', "skipWaiting", "clients.claim"]) {
       if (!serviceWorker.includes(token)) fail("vr/sw.js missing safety/update marker: " + token);
@@ -122,13 +121,19 @@ try {
     const bridgeFile = path.join(temp, "world-connection.mjs");
     fs.writeFileSync(bridgeFile, bridge);
     const bridgeCheck = spawnSync(process.execPath, ["--check", bridgeFile], { encoding: "utf8" });
-    if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
+    if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
     else console.log("PASS: vr/world-connection.js");
-    for (const token of ["/auth/status", "/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER SIGN-IN NOT CONFIGURED", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
-      if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
+    for (const token of [
+      "/auth/status", "/auth/me", "/api/vr/world/snapshot", "/api/vr/events",
+      "ghostcorp:world-snapshot", "OWNER SIGN-IN NOT CONFIGURED",
+      "OWNER_SESSION_REQUIRED", "PRIVATE WORLD NOT CACHED", "event_cursor"
+    ]) {
+      if (!bridge.includes(token)) fail("Quest bridge missing owner-session/world-sync marker: " + token);
     }
-    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist private agent snapshots in browser storage");
-    if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
+    if (bridge.includes('"/api/world/snapshot"')) fail("Quest bridge calls the obsolete world snapshot route");
+    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist private world snapshots in browser storage");
+    if (!bridge.includes("Array.isArray(snapshot.entities)")) fail("Quest bridge must validate the backend world snapshot schema");
+    if (!bridge.includes('new CustomEvent("ghostcorp:world-snapshot"')) fail("Quest bridge must publish snapshots to the VR renderer");
   }
 
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");
