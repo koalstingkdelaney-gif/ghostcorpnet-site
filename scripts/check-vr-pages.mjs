@@ -58,6 +58,9 @@ try {
       continue;
     }
     const html = fs.readFileSync(file, "utf8");
+    if (page === "vr/index.html" && (html.includes("connectPrivateAgentPresence") || html.includes("/api/world/snapshot"))) {
+      fail("vr/index.html must use the single owner-only vr/world-connection.js bridge, not the obsolete duplicate snapshot poller");
+    }
     for (const token of expected[page] || []) {
       if (!html.toLowerCase().includes(token.toLowerCase())) {
         fail(page + " is missing expected feature marker: " + token);
