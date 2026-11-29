@@ -18,10 +18,14 @@ where authorized. This file is the resume point. No secrets live here.
   execution-risk check during inspection. Do NOT run, test, or merge the
   branch until the owner says go ahead in plain words. This hold is
   safety, not a code verdict.
-- VR business world build RUNNING (subagent, started 2026-11-29 ~16:27 EST):
-  tying all 11 brands, store, services, affiliates, articles into
-  ghostcorpnet.com/vr/, with honest bot quarters/roster. No fabricated
-  live data. Live verification + marker check still owed on completion.
+- VR business world DONE + live-verified 2026-11-29 ~16:44 EST (commit
+  `944d62b7`, 3 files +133/−7): Brand District (13 kiosks: all 11 brands,
+  Store, Agency Services), Fleet Deck (16 bot pods + roster wall, all
+  STANDBY, no activity faked), console STORE/SERVICES/AFFILIATES cards.
+  Live check by Jarvis: https://ghostcorpnet.com/vr/ 200, 73,034B,
+  markers present (GhostCorp business world, FLEET ROSTER, FrontierLattice,
+  Dork Scouts); sw.js `ghostcorp-vr-v2`; homepage 200, 65,718B.
+  Headset/3D placement NOT validated — needs a Quest pass by the owner.
 - Site main is at sync commit `b51f193a` (site-sync from kestrelattice).
   `~/workspace/ghostcorpnet` is NOT a git clone of the Ghostcorp backend
   repo — the backend repo has no local clone here yet. Do not assume one.
@@ -57,15 +61,16 @@ where authorized. This file is the resume point. No secrets live here.
 
 ## Next (in order)
 
-1. VR business world lands + live-verified (running now).
-2. Graphics upgrade (HQ / spaceship / city) — only AFTER the business
-   world lands, to avoid two agents editing vr/index.html at once.
-3. PR #1 test + merge — only after the owner clears the safety hold.
+1. Graphics upgrade (HQ / spaceship / city) — now unblocked, VR business
+   world has landed. Owner to say go, or it starts on his next word.
+2. PR #1 test + merge — only after the owner clears the safety hold.
 4. Sign-in repair — after the Cloudflare tap.
 5. Cloud backend / Action Center / persistent runtime — after 1–4,
    free-tier only, no new infrastructure without his say-so.
 
 ## Log
 
+- 2026-11-29 ~16:44 EST: VR business world DONE + live-verified by Jarvis
+  (commit 944d62b7). DEV_STATUS.md updated + pushed.
 - 2026-11-29 ~16:35 EST: master handoff received; Phase 1 inspection
   started. PR #1 verified OPEN (see above). DEV_STATUS.md created.
