@@ -31,7 +31,7 @@ async function fetchLive() {
       const r = await fetch(u, { cache: "no-store", headers: { Accept: "application/json" }, signal: AbortSignal.timeout(6000) });
       if (!r.ok) continue;
       const snap = await r.json();
-      if (!snap || snap.ok !== true || !snap.generated_at || !snap.metrics) continue;
+      if (!snap || typeof snap.generated_at !== "string" || !snap.metrics || typeof snap.metrics !== "object") continue;
       const ageMin = (Date.now() - Date.parse(snap.generated_at)) / 60000;
       if (!isFinite(ageMin) || ageMin < 0 || ageMin > 30) continue;
       return snap;

@@ -680,7 +680,10 @@ rosterWall.lookAt(24,2.7,-13);
 let gcLive=null;const gcBotEvents={};let gcBrainActivity=0;let gcSnapOutputs={},gcSnapTotals={};
 function gcAsOf(iso){const d=new Date(iso);return d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'})+' UTC';}
 function gcApplyLive(snap){
- if(!snap||snap.ok!==true||!snap.generated_at||!snap.metrics)return false;
+ // Shape contract = the worker POST validation: generated_at + metrics.
+ // The static snapshot carries no ok envelope; the worker adds ok:true on
+ // store. Either tier is accepted — freshness + metrics are the real guard.
+ if(!snap||typeof snap.generated_at!=='string'||!snap.metrics||typeof snap.metrics!=='object')return false;
  const ageMin=(Date.now()-Date.parse(snap.generated_at))/60000;
  if(!isFinite(ageMin)||ageMin<0||ageMin>30)return false;
  const m=snap.metrics,fmt=n=>Number(n||0).toLocaleString('en-US');
