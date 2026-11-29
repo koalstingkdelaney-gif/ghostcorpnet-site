@@ -100,6 +100,34 @@ try {
     console.log("PASS:", page, "parsed", scripts.length, "script block(s)");
   }
 
+  const assetManifestPath = path.join(root, "vr/assets/atrium/asset-manifest.json");
+  if (!fs.existsSync(assetManifestPath)) fail("Missing atrium asset manifest: vr/assets/atrium/asset-manifest.json");
+  else {
+    try {
+      const assetManifest = JSON.parse(fs.readFileSync(assetManifestPath, "utf8"));
+      const allowedLicenses = new Set(assetManifest.policy?.license_allowlist || []);
+      if (assetManifest.schema_version !== 1 || assetManifest.scene !== "headquarters-atrium") {
+        fail("Atrium asset manifest schema or scene identifier is invalid");
+      }
+      if (assetManifest.policy?.runtime_downloads !== false) {
+        fail("Atrium production assets must be stored and reviewed locally, not hotlinked at runtime");
+      }
+      if (!Array.isArray(assetManifest.assets) || assetManifest.assets.length < 1) {
+        fail("Atrium asset manifest must list at least one reviewed candidate");
+      } else {
+        for (const asset of assetManifest.assets) {
+          if (!asset.id || !asset.source?.startsWith("https://") || !allowedLicenses.has(asset.license)) {
+            fail("Atrium asset candidate is missing a secure source or approved license: " + (asset.id || "unknown"));
+          }
+          if (asset.status?.includes("imported") && asset.status !== "imported-verified") {
+            fail("Atrium asset status must distinguish candidates from verified imports: " + asset.id);
+          }
+        }
+      }
+      console.log("PASS: vr/assets/atrium/asset-manifest.json");
+    } catch (error) { fail("Invalid atrium asset manifest JSON: " + error.message); }
+  }
+
   const manifestPath = path.join(root, "vr/manifest.webmanifest");
   const iconPath = path.join(root, "vr/icon.svg");
   const serviceWorkerPath = path.join(root, "vr/sw.js");
