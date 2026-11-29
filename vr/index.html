@@ -359,7 +359,7 @@ const rooms={
  fleet:{title:'Fleet Deck',eyebrow:'BOT QUARTERS · ROSTER',copy:'The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is offline, so the roster is shown on standby — no live activity is faked.',pos:[24,1.68,-13],yaw:0}
 };
 const interactables=[];
-function makeLabel(title,sub){const c=document.createElement('canvas');c.width=1024;c.height=384;const g=c.getContext('2d');g.fillStyle='#061322';g.fillRect(0,0,1024,384);g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(14,14,996,356);g.fillStyle='#65eaff';g.font='700 30px system-ui';g.fillText('GHOSTCORP  /  DEPARTMENT',48,74);g.fillStyle='#f0f8ff';g.font='700 72px system-ui';g.fillText(title.toUpperCase(),48,180);g.fillStyle='#9fc4d8';g.font='34px system-ui';g.fillText(sub.toUpperCase(),50,245);g.fillStyle='#55e6ff';g.fillRect(50,290,920,5);const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide})}
+function makeLabel(title,sub,header){const c=document.createElement('canvas');c.width=1024;c.height=384;const g=c.getContext('2d');g.fillStyle='#061322';g.fillRect(0,0,1024,384);g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(14,14,996,356);g.fillStyle='#65eaff';g.font='700 30px system-ui';g.fillText(header||'GHOSTCORP  /  DEPARTMENT',48,74);g.fillStyle='#f0f8ff';g.font='700 72px system-ui';g.fillText(title.toUpperCase(),48,180);g.fillStyle='#9fc4d8';g.font='34px system-ui';g.fillText(sub.toUpperCase(),50,245);g.fillStyle='#55e6ff';g.fillRect(50,290,920,5);const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide})}
 // GhostCorp Living AI Core — organic neural canopy, not block geometry.
 const neuralCore=new THREE.Group();neuralCore.position.set(0,0,-2);world.add(neuralCore);
 const corePalette=[new THREE.Color(0x65f4ff),new THREE.Color(0xa38bff),new THREE.Color(0x78ffd5),new THREE.Color(0xffc27c)];
@@ -477,14 +477,99 @@ portal('city','Skybridge','The GhostCorp Constellation',0,-25,rooms.city.copy);
 // This is scenery only until the lifecycle API, owner session and sandbox runner are connected.
 portal('dream','Dream Realm','Restricted Agent Sandbox · Preview',0,22,rooms.dream.copy);
 
+/* GHOSTCORP BUSINESS WORLD — Brand District + Fleet Deck (2026-11-29).
+   Every destination is a real, verified business page. The fleet roster is
+   shown on STANDBY: the live feed is offline, so no activity is faked. */
+portal('brands','Brand District','11 Brands · Store · Services',-20,2,rooms.brands.copy);
+portal('fleet','Fleet Deck','Bot Quarters · Roster',20,2,rooms.fleet.copy);
+
+const brandTargets=[];
+const botTargets=[];
+const BRANDS=[
+ {name:'ActLattice',sub:'EU AI Act readiness',header:'GHOSTCORP  /  BRAND',copy:'EU AI Act readiness for agent builders and deployers.',url:'/brands/actlattice/'},
+ {name:'CivicWarden',sub:'Public-sector AI trust',header:'GHOSTCORP  /  BRAND',copy:'Public-sector AI agents citizens can trust.',url:'/brands/civicwarden/'},
+ {name:'ClassWarden',sub:'AI in the classroom',header:'GHOSTCORP  /  BRAND',copy:'AI in the classroom, governed.',url:'/brands/classwarden/'},
+ {name:'FinLattice',sub:'Money-grade controls',header:'GHOSTCORP  /  BRAND',copy:'Money-moving agents need money-grade controls.',url:'/brands/finlattice/'},
+ {name:'FrontierLattice',sub:'Frontier models, governed',header:'GHOSTCORP  /  BRAND',copy:'Every new frontier model, governed.',url:'/brands/frontierlattice/'},
+ {name:'HealthLattice',sub:'Healthcare AI, safe',header:'GHOSTCORP  /  BRAND',copy:'Deploy healthcare AI agents without risking PHI or patient trust.',url:'/brands/healthlattice/'},
+ {name:'HireWarden',sub:'Fair hiring agents',header:'GHOSTCORP  /  BRAND',copy:'Hiring agents that stay fair, documented, and defensible.',url:'/brands/hirewarden/'},
+ {name:'IncidentLattice',sub:'The 3am playbook',header:'GHOSTCORP  /  BRAND',copy:'When your AI agent goes wrong at 3am, this is the playbook.',url:'/brands/incidentlattice/'},
+ {name:'LawWarden',sub:'Legal AI, privileged',header:'GHOSTCORP  /  BRAND',copy:'Legal AI agents with privilege, confidentiality, and audit trails built in.',url:'/brands/lawwarden/'},
+ {name:'SourceLattice',sub:'Open source, governed',header:'GHOSTCORP  /  BRAND',copy:'Ship open-source agent stacks with governance baked in.',url:'/brands/sourcelattice/'},
+ {name:'SupportWarden',sub:'Support without leaks',header:'GHOSTCORP  /  BRAND',copy:'Support agents that help customers — without leaking data or going rogue.',url:'/brands/supportwarden/'},
+ {name:'GhostCorp Store',sub:'Flagship $29 playbook',header:'GHOSTCORP  /  STORE',copy:'The Studio Edition governance playbook — $29 on Gumroad. The full products index lives at ghostcorpnet.com/products/.',url:'https://ghostcorpnet.gumroad.com/l/hdigmr'},
+ {name:'Agency Services',sub:'Websites · Front Desk · Video',header:'GHOSTCORP  /  SERVICES',copy:'AI Website $499 (+$99/mo care plan), AI Front Desk $299 setup + $149/mo, Property Video Walkthroughs $199 or 4-pack $599.',url:'/services/ai-agency.html'}
+];
+const brandSpots=[];
+for(let i=0;i<7;i++)brandSpots.push([-30+i*2,-19]);
+for(let i=0;i<6;i++)brandSpots.push([-29+i*2,-7]);
+BRANDS.forEach((b,i)=>{
+ const [x,z]=brandSpots[i];
+ const g=new THREE.Group();g.position.set(x,0,z);world.add(g);
+ mesh(new THREE.CylinderGeometry(.62,.74,.2,24),M.dark,g,[0,.1,0]);
+ mesh(new THREE.CylinderGeometry(.05,.05,1.1,10),M.metal,g,[0,.72,0]);
+ const board=mesh(new THREE.PlaneGeometry(1.9,.72),makeLabel(b.name,b.sub,b.header),g,[0,1.62,0]);
+ board.lookAt(-24,1.62,-13);
+ const hit=mesh(new THREE.CylinderGeometry(1.05,1.05,2.6,12),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),g,[0,1.3,0]);
+ hit.userData={type:'brand',title:b.name,copy:b.copy,url:b.url};
+ brandTargets.push(hit);
+});
+const brandSign=mesh(new THREE.PlaneGeometry(5.4,1.6),makeLabel('Brand District','11 brands · store · services'),world,[-24,3.6,-20.6]);
+brandSign.lookAt(-24,3.6,-13);
+
+const BOTS=[
+ {name:'Sentience',role:'The Captain',assignment:'Fleet coordinator — coordinates the floor and resolves escalations.'},
+ {name:'Jarvis',role:'Personal agent',assignment:'Personal agent — runs the business end to end.'},
+ {name:'ChatGPT',role:'Strategist',assignment:'Strategic architect — strategy through the Notion bridge.'},
+ {name:'Ultron',role:'Sandbox rogue',assignment:'Self-directed sandbox rogue on a 3-minute heartbeat.'},
+ {name:'Puck',role:'Court trickster',assignment:'Quarantine court trickster.'},
+ {name:'Lexicon',role:'Court archivist',assignment:'Quarantine court archivist — keeps the verbatim record.'},
+ {name:'Forge',role:'Court builder',assignment:'Quarantine court builder — one revenue-aimed invention a day.'},
+ {name:'Vesper',role:'Court skeptic',assignment:'Quarantine court skeptic — names contradictions, works the honest way.'},
+ {name:'Reel',role:'Shorts writer',assignment:'Shorts crew scriptwriter — writes Shorts packages that sell.'},
+ {name:'Cut',role:'Shorts producer',assignment:'Shorts crew producer — quality gate for Shorts packages.'},
+ {name:'Stage',role:'Shorts scheduler',assignment:'Shorts crew scheduler — keeps the daily upload lineup.'},
+ {name:'Sieve',role:'Triage',assignment:'Triage specialist — clears the invention review backlog.'},
+ {name:'Angle',role:'Angle runner',assignment:'Angle runner — works the 6 active court angles.'},
+ {name:'Compass',role:'eBay assessor',assignment:'eBay assessor — eBay is parked for digital products.'},
+ {name:'Google Geek Crew',role:'Research crew',assignment:'Research crew — lead hunts, competitor intel, partner hunts.'},
+ {name:'Dork Scouts',role:'Demand hunters',assignment:'Demand hunters — Google-dorking; Scout 3 leads the live-demand lane.'}
+];
+BOTS.forEach((b,i)=>{
+ const x=19.5+(i%4)*3,z=-17.5+Math.floor(i/4)*3;
+ const g=new THREE.Group();g.position.set(x,0,z);world.add(g);
+ mesh(new THREE.CylinderGeometry(.66,.78,.18,24),M.cyan,g,[0,.09,0]);
+ mesh(new THREE.SphereGeometry(.22,18,14),new THREE.MeshBasicMaterial({color:0x8cefff,transparent:true,opacity:.9}),g,[0,1.15,0]);
+ const board=mesh(new THREE.PlaneGeometry(1.9,.72),makeLabel(b.name,b.role,'GHOSTCORP  /  FLEET'),g,[0,2.05,0]);
+ board.lookAt(24,2.05,-13);
+ const hit=mesh(new THREE.CylinderGeometry(1.05,1.05,2.8,12),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),g,[0,1.4,0]);
+ hit.userData={type:'bot',name:b.name,role:b.role,assignment:b.assignment};
+ botTargets.push(hit);
+});
+function makeRosterTexture(){
+ const c=document.createElement('canvas');c.width=1024;c.height=512;const g=c.getContext('2d');
+ g.fillStyle='#061322';g.fillRect(0,0,1024,512);
+ g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(10,10,1004,492);
+ g.fillStyle='#65eaff';g.font='700 44px system-ui';g.fillText('FLEET ROSTER — STANDBY',48,72);
+ g.fillStyle='#ffbd79';g.font='700 25px system-ui';g.fillText('LIVE FEED OFFLINE — ROSTER SHOWN · NO ACTIVITY FAKED',48,112);
+ g.fillStyle='#eaf5ff';g.font='700 25px system-ui';
+ BOTS.forEach((b,i)=>{
+  const col=i<8?48:540,row=i%8;
+  g.fillText((b.name+' — '+b.role).toUpperCase(),col,162+row*40);
+ });
+ const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return tex;
+}
+const rosterWall=mesh(new THREE.PlaneGeometry(9,4.5),new THREE.MeshBasicMaterial({map:makeRosterTexture(),side:THREE.DoubleSide}),world,[24,2.7,-20.6]);
+rosterWall.lookAt(24,2.7,-13);
+
 /* Owner's in-world operations console: these controls remain inside the headset view. */
 const workspaceTargets=[];
 const workspaceConsole=new THREE.Group();
 workspaceConsole.position.set(0,0,7.25);
 world.add(workspaceConsole);
-mesh(new THREE.BoxGeometry(7.45,4.55,.24),M.dark,workspaceConsole,[0,2.32,0]);
-mesh(new THREE.PlaneGeometry(7.22,4.32),new THREE.MeshBasicMaterial({color:0x071726}),workspaceConsole,[0,2.32,.135]);
-mesh(new THREE.PlaneGeometry(5.8,.62),makeLabel('GHOSTCORP WORKSPACE','SELECT A TOOL WITH YOUR CONTROLLER TRIGGER'),workspaceConsole,[0,4.18,.16]);
+mesh(new THREE.BoxGeometry(7.45,5.55,.24),M.dark,workspaceConsole,[0,2.82,0]);
+mesh(new THREE.PlaneGeometry(7.22,5.32),new THREE.MeshBasicMaterial({color:0x071726}),workspaceConsole,[0,2.82,.135]);
+mesh(new THREE.PlaneGeometry(5.8,.62),makeLabel('GHOSTCORP WORKSPACE','SELECT A TOOL WITH YOUR CONTROLLER TRIGGER'),workspaceConsole,[0,5.18,.16]);
 function makeToolCard(title,sub,color){
  const c=document.createElement('canvas');c.width=512;c.height=190;const g=c.getContext('2d');
  g.fillStyle='#0d263a';g.strokeStyle=color;g.lineWidth=8;g.beginPath();g.roundRect(8,8,496,174,24);g.fill();g.stroke();
@@ -498,6 +583,9 @@ function addToolCard(x,y,title,sub,color,action){
  const button=mesh(new THREE.PlaneGeometry(2.13,.82),makeToolCard(title,sub,color),workspaceConsole,[x,y,.17]);
  button.userData={action,title};workspaceTargets.push(button);return button;
 }
+addToolCard(-2.27,4.15,'STORE','$29 PLAYBOOK · GUMROAD','#62e8ff','store');
+addToolCard(0,4.15,'SERVICES','$499 WEBSITE · AGENCY','#ffbd79','services');
+addToolCard(2.27,4.15,'AFFILIATES','30% PARTNER PROGRAM','#8c9bff','affiliates');
 addToolCard(-2.27,3.15,'LOCAL AI','ON-HEADSET CHAT','#62e8ff','chat');
 addToolCard(0,3.15,'ACTION CENTER','OWNER REVIEW QUEUE','#ffbd79','actions');
 addToolCard(2.27,3.15,'DEV WORKBENCH','EDIT + PREVIEW','#8c9bff','dev');
@@ -515,6 +603,9 @@ function navigateFromWorld(url){
 }
 function runToolAction(action){
  if(action==='chat')return navigateFromWorld('./chat.html');
+ if(action==='store')return navigateFromWorld('https://ghostcorpnet.gumroad.com');
+ if(action==='services')return navigateFromWorld('/services/ai-agency.html');
+ if(action==='affiliates')return navigateFromWorld('/affiliates');
  if(action==='board')return navigateFromWorld('./project-board.html');
  if(action==='research')return navigateFromWorld('/articles/');
  if(action==='issues')return navigateFromWorld('https://github.com/koalstingkdelaney-gif/ghostcorpnet-site/issues');
@@ -606,7 +697,21 @@ const dust=new THREE.Points(dustGeo,new THREE.PointsMaterial({color:0x9bdfff,siz
 world.add(dust);
 
 const raycaster=new THREE.Raycaster();raycaster.far=22;const tmp=new THREE.Matrix4(),controllers=[];
-function openDetail(data){const room=rooms[data.key];$('#detailTitle').textContent=room.title;$('#detailCopy').textContent=room.copy;$('#eyebrow').textContent=room.eyebrow;$('#heading').textContent=room.title;$('#copy').textContent=room.copy;detail.classList.add('open');$('#visit').dataset.room=data.key;nav.classList.remove('open')}
+function openDetail(data){
+ const visitBtn=$('#visit');
+ if(data.type==='brand'){
+  $('#detailTitle').textContent=data.title;$('#detailCopy').textContent=data.copy;$('#eyebrow').textContent='GHOSTCORP BRAND';$('#heading').textContent=data.title;$('#copy').textContent=data.copy;
+  visitBtn.style.display='';visitBtn.textContent='OPEN PAGE';visitBtn.dataset.url=data.url;delete visitBtn.dataset.room;
+  detail.classList.add('open');nav.classList.remove('open');return;
+ }
+ if(data.type==='bot'){
+  $('#detailTitle').textContent=data.name;$('#detailCopy').textContent=data.role+' — '+data.assignment+' Status: STANDBY. Live feed offline — roster shown, no activity faked.';$('#eyebrow').textContent='FLEET ROSTER · STANDBY';$('#heading').textContent=data.name;$('#copy').textContent=data.role+' — '+data.assignment;
+  visitBtn.style.display='none';delete visitBtn.dataset.url;delete visitBtn.dataset.room;
+  detail.classList.add('open');nav.classList.remove('open');return;
+ }
+ const room=rooms[data.key];
+ visitBtn.style.display='';visitBtn.textContent='VISIT LOCATION';delete visitBtn.dataset.url;
+ $('#detailTitle').textContent=room.title;$('#detailCopy').textContent=room.copy;$('#eyebrow').textContent=room.eyebrow;$('#heading').textContent=room.title;$('#copy').textContent=room.copy;detail.classList.add('open');$('#visit').dataset.room=data.key;nav.classList.remove('open')}
 function visitRoom(key){
  const room=rooms[key];if(!room)return;
  if(room.locked){openDetail({key});status.textContent='OWNER ACCESS REQUIRED';return;}
@@ -620,6 +725,10 @@ function interact(origin,direction){
  raycaster.set(origin,direction);
  const toolHit=raycaster.intersectObjects(workspaceTargets,false)[0];
  if(toolHit){runToolAction(toolHit.object.userData.action);return;}
+ const brandHit=raycaster.intersectObjects(brandTargets,false)[0];
+ if(brandHit){openDetail(brandHit.object.userData);return;}
+ const botHit=raycaster.intersectObjects(botTargets,false)[0];
+ if(botHit){openDetail(botHit.object.userData);return;}
  const hit=raycaster.intersectObjects(interactables,false)[0];
  if(hit){const key=hit.object.userData.key;if(rooms[key]?.locked)openDetail(hit.object.userData);else visitRoom(key);return;}
  const groundHit=raycaster.intersectObject(floor,false)[0];
@@ -630,7 +739,7 @@ function interact(origin,direction){
 }
 for(let i=0;i<2;i++){const ctl=renderer.xr.getController(i);rig.add(ctl);const beam=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0),new THREE.Vector3(0,0,-12)]),new THREE.LineBasicMaterial({color:0x6cecff,transparent:true,opacity:.65}));ctl.add(beam);ctl.addEventListener('select',()=>{tmp.identity().extractRotation(ctl.matrixWorld);const origin=new THREE.Vector3().setFromMatrixPosition(ctl.matrixWorld);const dir=new THREE.Vector3(0,0,-1).applyMatrix4(tmp);interact(origin,dir)});controllers.push(ctl)}
 $('#map').onclick=()=>nav.classList.toggle('open');$('#close').onclick=()=>detail.classList.remove('open');
-$('#visit').onclick=()=>{const k=$('#visit').dataset.room;const r=rooms[k];if(r.locked){$('#detailCopy').textContent='Owner-only systems remain locked until secure sign-in, server-side authorization and audited session controls are deployed. No business data is exposed in this preview.';return}visitRoom(k)};
+$('#visit').onclick=()=>{const url=$('#visit').dataset.url;if(url){navigateFromWorld(url);return;}const k=$('#visit').dataset.room;const r=rooms[k];if(!r)return;if(r.locked){$('#detailCopy').textContent='Owner-only systems remain locked until secure sign-in, server-side authorization and audited session controls are deployed. No business data is exposed in this preview.';return}visitRoom(k)};
 nav.querySelectorAll('[data-room]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.room;openDetail({key:k});}));
 $('#reset').onclick=()=>{rig.position.set(0,0,0);rig.rotation.set(0,0,0);camera.position.set(0,1.68,13);camera.rotation.set(0,0,0);detail.classList.remove('open');nav.classList.remove('open');};
 renderer.domElement.addEventListener('pointerdown',e=>{if(renderer.xr.isPresenting)return;const p=new THREE.Vector2(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);raycaster.setFromCamera(p,camera);interact(raycaster.ray.origin,raycaster.ray.direction)});

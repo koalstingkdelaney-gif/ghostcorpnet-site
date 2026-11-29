@@ -8,8 +8,25 @@ The existing website's immersive experience lives at /vr/ and is designed for th
 - Immersive WebXR entry with controller rays, smooth left-stick movement, right-stick snap turns and desktop fallback.
 - Direct controller-trigger navigation: point at a department portal and press Trigger; point at the floor and press Trigger to teleport.
 - An in-world operations console with launchers for local AI chat, the owner Action Center, developer workbench, local project board, GitHub and the public website.
+- A Brand District with a kiosk for each of the 11 GhostCorp brands plus the Gumroad store and agency services — every kiosk opens its real, verified page.
+- A Fleet Deck with quarters and a roster wall for all 16 fleet bots, shown honestly on standby while the live feed is offline.
+- An operations console with STORE, SERVICES and AFFILIATES launchers alongside the existing tools.
 - A local-first project board for tasks, status, priority, and export/import backup.
 - A separate WebGPU local chat page using a small quantized model, loaded only after the owner presses Initialize.
+
+## Business world (2026-11-29)
+
+The headquarters is now a business world: every part of the business is reachable from inside VR.
+
+- **Brand District** (west wing): one kiosk per brand — ActLattice, CivicWarden, ClassWarden, FinLattice, FrontierLattice, HealthLattice, HireWarden, IncidentLattice, LawWarden, SourceLattice, SupportWarden — each opening its real page under `https://ghostcorpnet.com/brands/<name>/`, plus a store kiosk (flagship $29 Studio Edition playbook at `https://ghostcorpnet.gumroad.com/l/hdigmr`) and a services kiosk (`/services/ai-agency.html`: AI Website $499 + $99/mo, AI Front Desk $299 + $149/mo, Property Video Walkthroughs $199 or 4-pack $599). All linked URLs were verified HTTP 200 before wiring.
+- **Fleet Deck** (east wing): quarters for all 16 fleet bots — Sentience, Jarvis, ChatGPT, Ultron, Puck, Lexicon, Forge, Vesper, Reel, Cut, Stage, Sieve, Angle, Compass, the Google Geek crew, the Dork Scouts — with a roster wall naming each bot's true role and assignment.
+- **Operations console**: new top row of STORE (Gumroad store), SERVICES (agency page) and AFFILIATES (`/affiliates`, 30% partner program) launchers. The existing RESEARCH card already opens `/articles/`.
+
+## Honestly still offline
+
+- The live agent feed is offline: every bot is labelled STANDBY on the roster wall and in its dialog, with "live feed offline — roster shown, no activity faked". No live status, activity, sales, or revenue figures are shown anywhere in-world; verified lifetime business revenue is $0, so no number is displayed rather than a fake one.
+- Payhip is deliberately NOT linked: both Payhip stores return 403 (trial wall).
+- No private data exists in-world: no admin panel, no keys, no inbox, no internal ledgers, no personal information. The Command Center stays locked until the private backend and owner sign-in are deployed.
 
 ## Use on Quest 3
 
