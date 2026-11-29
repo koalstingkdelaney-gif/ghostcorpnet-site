@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T22:46:22.960577Z",
+ "generated_at": "2026-11-29T22:46:58.008426Z",
  "metrics": {
-  "leads_total": 24579,
-  "leads_today": 136,
+  "leads_total": 24582,
+  "leads_today": 139,
   "ideas_built": 167,
   "ideas_total": 253,
   "outreach_sent_total": 1186,
@@ -45,6 +45,48 @@
    "label": "Filed: EU AI Act Agent Compliance Playb\u2026",
    "text": "Filed invention: EU AI Act Agent Compliance Playbook Kit",
    "at": "2026-11-29T21:28:24Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Permission & Spend Gove\u2026",
+   "text": "Filed invention: AI Agent Permission & Spend Governance Kit",
+   "at": "2026-11-29T21:27:54Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261129-025",
+   "text": "Filed lead brief LD-20261129-025",
+   "at": "2026-11-29T20:42:19.804692Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Permission Guardrail Kit",
+   "at": "2026-11-29T19:52:43Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 14 Emergency R\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Emergency Rollback Playbook ($99)",
+   "at": "2026-11-29T19:18:22Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Evidence Kit",
+   "at": "2026-11-29T19:17:47Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Circuit-Breaker Kit",
+   "at": "2026-11-29T17:17:56Z"
+  },
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to promenaut.ai",
+   "text": "Sent pitch to promenaut.ai",
+   "at": "2026-11-29T16:35:23.019393Z"
   }
  ],
  "last_activity": "2026-11-29T22:46:23Z",
