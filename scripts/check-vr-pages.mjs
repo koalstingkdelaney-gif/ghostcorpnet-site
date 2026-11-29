@@ -126,6 +126,17 @@ try {
           if (asset.status === "imported-verified" && (!asset.local_path || !asset.sha256)) {
             fail("Verified atrium imports require a local path and SHA-256: " + asset.id);
           }
+          if (asset.download_metadata) {
+            const model = asset.download_metadata.model;
+            if (!model?.url?.startsWith("https://") || !/^[a-f0-9]{32}$/i.test(model.md5 || "")) {
+              fail("Atrium download metadata must include a secure model URL and MD5 checksum: " + asset.id);
+            }
+            for (const [filePath, file] of Object.entries(asset.download_metadata.includes || {})) {
+              if (!filePath || !file?.url?.startsWith("https://") || !/^[a-f0-9]{32}$/i.test(file.md5 || "")) {
+                fail("Atrium texture/buffer metadata is missing a secure URL or MD5 checksum: " + asset.id);
+              }
+            }
+          }
         }
       }
       console.log("PASS: vr/assets/atrium/asset-manifest.json");
