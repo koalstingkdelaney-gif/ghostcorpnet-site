@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "world": "GhostCorp",
+  "scene": "headquarters-atrium",
+  "status": "asset-selection-in-progress",
+  "policy": {
+    "license_allowlist": ["CC0-1.0", "CC-BY-4.0"],
+    "commercial_use_required": true,
+    "redistribution_required": true,
+    "runtime_downloads": false,
+    "target_texture_resolution": "1k",
+    "maximum_texture_resolution": "2k",
+    "quest_triangle_budget_per_hero_prop": 20000
+  },
+  "assets": [
+    {
+      "id": "modern_arm_chair_01",
+      "name": "Modern Arm Chair 01",
+      "source": "https://polyhaven.com/a/modern_arm_chair_01",
+      "creator": "Vibrant Nordic",
+      "license": "CC0-1.0",
+      "format": "glTF",
+      "triangles": 9000,
+      "approx_height_m": 1,
+      "role": "atrium-lounge-seating",
+      "target_resolution": "1k",
+      "status": "approved-candidate-not-imported"
+    },
+    {
+      "id": "metal_office_desk",
+      "name": "Metal Office Desk",
+      "source": "https://polyhaven.com/a/metal_office_desk",
+      "creator": "Ulan Cabanilla",
+      "license": "CC0-1.0",
+      "format": "glTF",
+      "triangles": 7000,
+      "approx_width_m": 2,
+      "role": "operations-workstation-prop",
+      "target_resolution": "1k",
+      "status": "approved-candidate-not-imported",
+      "visual_note": "Worn industrial finish; recolor/material tuning required before placement."
+    },
+    {
+      "id": "classic_laptop",
+      "name": "Classic Laptop",
+      "source": "https://polyhaven.com/a/classic_laptop",
+      "creator": "Arrangemonk",
+      "license": "CC0-1.0",
+      "format": "glTF",
+      "triangles": 14000,
+      "approx_width_m": 0.7,
+      "role": "workstation-detail-prop",
+      "target_resolution": "1k",
+      "status": "approved-candidate-not-imported",
+      "visual_note": "Retro design; use only if a modernized material pass makes it fit."
+    },
+    {
+      "id": "poly_haven_studio",
+      "name": "Poly Haven Studio",
+      "source": "https://polyhaven.com/a/poly_haven_studio",
+      "creator": "Greg Zaal",
+      "license": "CC0-1.0",
+      "format": "HDRI",
+      "role": "reference-for-interior-lighting-and-reflections",
+      "target_resolution": "1k",
+      "status": "reference-only-not-imported",
+      "visual_note": "Bright office HDRI; compare against a purpose-built GhostCorp studio HDRI before production use."
+    }
+  ],
+  "import_requirements": [
+    "Download source files into the repository; do not hotlink models or textures at runtime.",
+    "Keep a source URL, creator, license, original resolution, optimized resolution, and modification note for every imported asset.",
+    "Use glTF/GLB with optimized textures and mesh compression where supported by the Quest browser.",
+    "Inspect every model in an offline viewer before adding it to the live atrium.",
+    "Use LODs and texture budgets; test sustained performance on physical Quest 3.",
+    "Never treat an approved candidate as an imported or deployed asset."
+  ]
+}
