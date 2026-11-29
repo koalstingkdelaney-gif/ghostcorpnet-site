@@ -11,6 +11,7 @@ from typing import Any
 from fastapi import Depends, FastAPI, Header, HTTPException
 from pydantic import BaseModel, Field
 from .vr_auth import router as vr_auth_router
+from .numerology import corporate_profile, daily_guidance
 
 DB_PATH = Path(os.getenv("GHOSTCORP_DB_PATH", "data/ghostcorp.db"))
 API_TOKEN = os.getenv("GHOSTCORP_API_TOKEN", "")
@@ -354,3 +355,20 @@ def delete_scene_object(scene_id: str, object_id: str, expected_revision: int):
         emit(conn, "WorldObjectChanged", {"scene_id": scene_id, "object_id": object_id,
                                           "operation": "deleted", "revision": revision})
     return {"scene_id": scene_id, "deleted_object_id": object_id, "revision": revision, "updated_at": now}
+
+
+@app.get("/api/v1/numerology/profile", dependencies=[Depends(require_token)])
+def numerology_profile():
+    """Return GhostCorp's planned corporate numerology profile for Jarvis/UI clients."""
+    return corporate_profile()
+
+
+@app.get("/api/v1/numerology/guidance", dependencies=[Depends(require_token)])
+def numerology_guidance(date: str | None = None):
+    """Return optional symbolic daily guidance; it never changes operating state."""
+    from datetime import date as Date
+    try:
+        requested = Date.fromisoformat(date) if date else Date.today()
+    except ValueError:
+        raise HTTPException(status_code=422, detail="date must use YYYY-MM-DD")
+    return daily_guidance(requested)
