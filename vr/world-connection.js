@@ -1,12 +1,19 @@
-// GhostCorp Quest owner-only agent presence bridge.
-// Private world data is fetched from the backend only after the verified
-// owner session is confirmed. Never cache private snapshots in localStorage.
+// GhostCorp Quest agent presence bridge — V7.
+// The old bridge polled /auth/status + /api/world/snapshot, backend routes
+// that were never built, so it always reported the backend unavailable.
+// It now polls the live business-data feed (rotation tier 1 Workers
+// /live-data, tier 5 static /vr/live-data.json) and drives the HUD's
+// #agentStatus pill + the ghostcorp:agent-snapshot event with REAL counts.
+// Never caches private snapshots in localStorage. No sign-in is needed:
+// the feed carries public business counts only, never private data.
 const statusNode = document.getElementById("agentStatus");
 const signInLink = document.getElementById("ownerSignIn");
-const POLL_MS = 15000;
+const POLL_MS = 30000;
 let stopped = false;
 let timer = null;
 let inFlight = false;
+
+const WORKER_URL = "https://kestrelattice-approvals.ghostcorpnet.workers.dev/live-data";
 
 function label(value) {
   if (statusNode) statusNode.textContent = value;
@@ -14,49 +21,39 @@ function label(value) {
 function showSignIn(show) {
   if (signInLink) signInLink.hidden = !show;
 }
-async function getJson(path) {
-  const response = await fetch(path, {
-    credentials: "same-origin",
-    cache: "no-store",
-    headers: { "Accept": "application/json" }
-  });
-  if (response.status === 401 || response.status === 403) {
-    throw new Error("OWNER_SESSION_REQUIRED");
+function asOf(iso) {
+  const d = new Date(iso);
+  return d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "UTC" }) + " UTC";
+}
+async function fetchLive() {
+  for (const u of [WORKER_URL, "/vr/live-data.json"]) {
+    try {
+      const r = await fetch(u, { cache: "no-store", headers: { Accept: "application/json" }, signal: AbortSignal.timeout(6000) });
+      if (!r.ok) continue;
+      const snap = await r.json();
+      if (!snap || snap.ok !== true || !snap.generated_at || !snap.metrics) continue;
+      const ageMin = (Date.now() - Date.parse(snap.generated_at)) / 60000;
+      if (!isFinite(ageMin) || ageMin < 0 || ageMin > 30) continue;
+      return snap;
+    } catch (e) { /* next endpoint */ }
   }
-  if (!response.ok) throw new Error("BACKEND_" + response.status);
-  const type = response.headers.get("content-type") || "";
-  if (!type.includes("application/json")) throw new Error("BACKEND_NOT_JSON");
-  return response.json();
+  return null;
 }
 async function syncOnce() {
-  const config = await getJson("/auth/status");
-  if (!config || config.configured !== true) {
-    showSignIn(false);
-    label("BACKEND ROUTE FOUND · OWNER SIGN-IN NOT CONFIGURED");
-    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-      detail: { authenticated: false, agents: [], counts: { total: 0, live: 0, simulated: 0 } }
-    }));
-    return;
-  }
-  const auth = await getJson("/auth/me");
-  if (!auth || auth.authenticated !== true) {
-    showSignIn(true);
-    label("OWNER SIGN-IN REQUIRED · PRIVATE AGENT DATA LOCKED");
-    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-      detail: { authenticated: false, agents: [], counts: { total: 0, live: 0, simulated: 0 } }
-    }));
-    return;
-  }
-
   showSignIn(false);
-  const snapshot = await getJson("/api/world/snapshot");
-  if (!snapshot || !Array.isArray(snapshot.agents) || !snapshot.counts) {
-    throw new Error("INVALID_WORLD_SNAPSHOT");
+  const snap = await fetchLive();
+  if (!snap) {
+    label("FEED OFFLINE — STANDBY · NO ACTIVITY FAKED");
+    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
+      detail: { live: false, agents: [], counts: { total: 16, live: 0 } }
+    }));
+    return;
   }
-  const counts = snapshot.counts;
-  label("AGENTS " + counts.total + " · LIVE " + counts.live + " · SIMULATED " + counts.simulated);
+  const m = snap.metrics, fmt = (n) => Number(n || 0).toLocaleString("en-US");
+  const recent = Array.isArray(snap.recent) ? snap.recent : [];
+  label("LIVE · LEADS " + fmt(m.leads_total) + " · IDEAS " + (m.ideas_built ?? "—") + "/" + (m.ideas_total ?? "—") + " · SENT " + fmt(m.outreach_sent_total) + " · AS OF " + asOf(snap.generated_at));
   window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-    detail: { authenticated: true, ...snapshot }
+    detail: { live: true, generated_at: snap.generated_at, metrics: m, recent, agents: recent.map((e) => e.bot), counts: { total: 16, live: recent.length } }
   }));
 }
 async function tick() {
@@ -65,16 +62,8 @@ async function tick() {
   try {
     await syncOnce();
   } catch (error) {
-    if (String(error.message).includes("OWNER_SESSION_REQUIRED")) {
-      showSignIn(true);
-      label("OWNER SIGN-IN REQUIRED · PRIVATE AGENT DATA LOCKED");
-      window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-        detail: { authenticated: false, agents: [], counts: { total: 0, live: 0, simulated: 0 } }
-      }));
-    } else {
-      showSignIn(false);
-      label("BACKEND UNAVAILABLE · PRIVATE DATA NOT CACHED");
-    }
+    showSignIn(false);
+    label("FEED OFFLINE — STANDBY · NO ACTIVITY FAKED");
   } finally {
     inFlight = false;
     if (!stopped) timer = setTimeout(tick, POLL_MS);

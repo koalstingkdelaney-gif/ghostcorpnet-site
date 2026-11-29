@@ -24,6 +24,10 @@
 button,a.btn{font:700 11px/1 system-ui;text-decoration:none;color:var(--ink);background:rgba(13,30,49,.9);border:1px solid rgba(117,195,226,.4);border-radius:11px;padding:13px 15px;min-height:42px;cursor:pointer;transition:transform .18s,border-color .18s,background .18s;box-shadow:0 8px 24px #0005}
 button:hover,a.btn:hover{transform:translateY(-2px);border-color:var(--cyan);background:#15334b}button.primary{background:linear-gradient(135deg,#087f9b,#145b82);border-color:#6cecff;color:white}button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 #nav{position:fixed;z-index:4;right:16px;top:82px;width:min(290px,calc(100vw - 32px));padding:14px;display:none;pointer-events:auto}#nav.open{display:block}#nav h2{margin:2px 4px 10px;font-size:12px;letter-spacing:.15em;color:var(--cyan)}.navgrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.navgrid button{min-height:54px;text-align:left;line-height:1.35}.navgrid small{display:block;color:var(--muted);font-weight:500;font-size:9px}
+#taskBox{margin-top:12px;border-top:1px solid #24445a;padding-top:12px}
+#taskBox label{display:block;font-size:.78rem;letter-spacing:.14em;color:#65eaff;margin-bottom:6px}
+#taskText{width:100%;min-height:64px;resize:vertical;background:#0a1724;color:#edf8ff;border:1px solid #24445a;border-radius:10px;padding:10px;font:15px/1.45 system-ui}
+#taskStatus{font-size:.85rem;color:#9ab2c5;margin:8px 0 0}
 #detail{position:fixed;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);width:min(420px,calc(100vw - 32px));padding:20px;display:none;pointer-events:auto}#detail.open{display:block}#detail h2{font-size:20px;margin:5px 0 8px}#detail p{color:var(--muted);font-size:13px;margin:0 0 14px}#detail .row{display:flex;gap:8px;flex-wrap:wrap}
 #hint{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-size:10px;color:#9bb8cb;text-align:center;white-space:nowrap}
 @media(max-width:680px){.bottom{align-items:stretch;flex-direction:column}.welcome{max-width:100%}.controls{justify-content:flex-start}.status{max-width:44vw;font-size:9px}.brand strong{font-size:10px}}
@@ -48,7 +52,7 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
  <div class="bottom">
   <section class="glass welcome"><div class="eyebrow" id="eyebrow">WELCOME · OWNER EXPERIENCE</div><h1 id="heading">A business world beyond the screen.</h1><p id="copy">This is the GhostCorp business world — walk the Brand District, meet the fleet on the Fleet Deck, and open the store, services, and articles. Every part of the business is reachable from inside here. Live agent data stays locked until the private backend is deployed; the roster you see is the real crew, shown on standby.</p></section>
   <div class="controls">
-   <a class="btn" id="ownerSignIn" href="/auth/github/start" hidden>OWNER SIGN-IN</a><button id="installApp">INSTALL / UPDATE</button><button id="map">DEPARTMENTS</button><button id="devOpen">DEV WORKBENCH</button><a class="btn" href="./chat.html">GHOSTCORP AI CHAT</a><a class="btn" href="./action-center.html">ACTION CENTER</a><button id="reset">RECENTER</button><button id="enter" class="primary">ENTER QUEST VR</button><a class="btn" href="/">WEBSITE</a>
+   <button id="installApp">INSTALL / UPDATE</button><button id="map">DEPARTMENTS</button><button id="devOpen">DEV WORKBENCH</button><a class="btn" href="./chat.html">GHOSTCORP AI CHAT</a><a class="btn" href="./action-center.html">ACTION CENTER</a><button id="reset">RECENTER</button><button id="enter" class="primary">ENTER QUEST VR</button><a class="btn" href="/">WEBSITE</a>
   </div>
  </div>
  <div id="hint">QUEST 3 · Point + Trigger: tools/portals · Trigger at floor: teleport · Left stick: move · Right stick: snap turn</div>
@@ -61,10 +65,10 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
  <button data-room="hangar">Flight Hangar<small>Fleet & simulation</small></button>
  <button data-room="city">Skybridge<small>City panorama</small></button>
  <button data-room="dream">Dream Realm<small>Agent sleep & sandbox · preview</small></button>
- <button data-room="brands">Brand District<small>11 brands · store · services</small></button>
+ <button data-room="brands">Brand District<small>13 brands · store · services</small></button>
  <button data-room="fleet">Fleet Deck<small>Bot quarters · roster</small></button>
  </div></section>
-<section id="detail" class="glass" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="eyebrow">GHOSTCORP DIRECTORY</div><h2 id="detailTitle"></h2><p id="detailCopy"></p><div class="row"><button id="visit" class="primary">VISIT LOCATION</button><button id="close">CLOSE</button></div></section>
+<section id="detail" class="glass" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="eyebrow">GHOSTCORP DIRECTORY</div><h2 id="detailTitle"></h2><p id="detailCopy"></p><div id="taskBox" hidden><label id="taskLabel" for="taskText">SEND A TASK</label><textarea id="taskText" rows="3" maxlength="500" placeholder="Tell Jarvis or this agent what to do…"></textarea><div class="row"><button id="taskSend" class="primary">SEND TASK</button></div><p id="taskStatus"></p></div><div class="row"><button id="visit" class="primary">VISIT LOCATION</button><button id="close">CLOSE</button></div></section>
 <section id="devPanel" aria-label="GhostCorp VR developer workbench"><header><h2>GHOSTCORP / VR DEVELOPER WORKBENCH</h2><div class="devActions"><button id="devSave">SAVE DRAFT</button><button id="devDownload">DOWNLOAD FILE</button><button id="devPreview">PREVIEW</button><a href="https://github.dev/koalstingkdelaney-gif/ghostcorpnet-site/blob/main/vr/index.html" target="_blank" rel="noopener">OPEN GITHUB EDITOR</a><button id="devClose">CLOSE</button></div></header><div class="devActions"><label class="devNote" for="devFilename">File</label><input id="devFilename" value="index.html" maxlength="80"><span id="devState" class="devNote">Local draft · not published</span></div><textarea id="devCode" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor"></textarea><div class="devNote">Edit and preview local drafts here. To publish a website update, open the exact VR source in GitHub Editor, sign in, commit your change, and let the existing Pages workflow deploy it. Never paste access tokens into this editor. Local drafts do not change the live site.</div><iframe id="devPreviewFrame" title="Sandboxed project preview" sandbox="allow-scripts"></iframe></section><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from 'three';
@@ -307,6 +311,12 @@ function updateGhostcorpVisuals(dt,now){
   for(const b of gcPortalBeams)b.opacity=.028+Math.sin(now*.0014+1)*.01;
   for(const m of gcLiveOrbs)m.opacity=.65+Math.sin(now*.004)*.3;
   if(beaconRing)beaconRing.scale.setScalar(1+Math.sin(now*.002)*.07);
+  // V7 hive-mind pulse: fiber pathways shimmer; speed + brightness follow
+  // the real live-event count (gcBrainActivity), slow and dim on standby.
+  const brainRate=gcLive?(.0016+gcBrainActivity*.00035):.0006;
+  for(const f of brainFibers)f.mat.opacity=f.base*(gcLive?.55+.45*Math.sin(now*brainRate+f.phase):.35+.15*Math.sin(now*brainRate+f.phase));
+  if(brainCore)brainCore.material.opacity=.7+.25*Math.sin(now*.002+gcBrainActivity);
+  if(brainHeart)brainHeart.scale.setScalar(1+Math.sin(now*.0022)*.08);
 }
 // Conservative DPR guard: don't raise resolution above the existing Quest-friendly cap.
 let gcFrameWindow=0,gcFrameTotal=0,gcCurrentDpr=Math.min(devicePixelRatio,1.4);
@@ -395,7 +405,7 @@ const rooms={
  hangar:{title:'Flight Hangar',eyebrow:'FLEET & SIMULATION',copy:'A high-bay spacecraft hangar concept for fleet coordination, logistics simulations, vehicle design and mission planning.',pos:[12,1.68,4],yaw:Math.PI},
  city:{title:'Skybridge',eyebrow:'THE GHOSTCORP CONSTELLATION',copy:'A panoramic observation deck overlooking the future GhostCorp city. Each tower represents a business line connected to the wider company ecosystem.',pos:[0,1.68,-18],yaw:0},
  dream:{title:'Dream Realm',eyebrow:'AGENT SLEEP · RESEARCH · INVENTION',copy:'A separate sandbox-world concept for sleeping agents to research customer needs, test business ideas, improve their workflows and design products. This is a visual preview only: no live agents, customer data, model execution or dream artifacts are connected yet.',pos:[0,1.68,41],yaw:0},
- brands:{title:'Brand District',eyebrow:'THE BUSINESS · 11 BRANDS',copy:'Every GhostCorp brand lives here as its own place. Point at a kiosk and press Trigger to open that brand on ghostcorpnet.com — plus the store and the agency services.',pos:[-24,1.68,-13],yaw:0},
+ brands:{title:'Brand District',eyebrow:'THE BUSINESS · 13 BRANDS',copy:'Every GhostCorp brand lives here as its own place. Point at a kiosk and press Trigger to open that brand on ghostcorpnet.com — plus the store and the agency services.',pos:[-24,1.68,-13],yaw:0},
  fleet:{title:'Fleet Deck',eyebrow:'BOT QUARTERS · ROSTER',copy:'The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is offline, so the roster is shown on standby — no live activity is faked.',pos:[24,1.68,-13],yaw:0}
 };
 const interactables=[];
@@ -422,6 +432,7 @@ function makeBotBoard(b){
  return new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide});
 }
 // GhostCorp Living AI Core — organic neural canopy, not block geometry.
+const brainTargets=[];
 const neuralCore=new THREE.Group();neuralCore.position.set(0,0,-2);world.add(neuralCore);
 const corePalette=[new THREE.Color(0x65f4ff),new THREE.Color(0xa38bff),new THREE.Color(0x78ffd5),new THREE.Color(0xffc27c)];
 
@@ -431,39 +442,44 @@ function addNeuralPoint(p,color,size=.045){neuralPositions.push(p.x,p.y,p.z);con
 // Brain-like neural anatomy: two hemispheres, a horizontal bridge, and cross-linked clusters.
 // No central trunk or upward-growing branch silhouette: the network is a connected volume.
 const rootNodes=[];
+// V7 real hive mind: each cluster is a REAL lane of the business, bound to
+// the roster bots (or a live metric) that work it. No show-design labels —
+// the node + halo show that lane's live state from the snapshot.
 const clusterDefs=[
- {name:'AGENT WORKFORCE',x:-4.15,y:8.45,z:-1.45,c:0},
- {name:'RESEARCH & MEMORY',x:-3.15,y:9.8,z:-2.45,c:1},
- {name:'SOFTWARE FACTORY',x:-1.8,y:10.65,z:-1.8,c:0},
- {name:'MODEL OPERATIONS',x:-.85,y:9.65,z:-2.8,c:2},
- {name:'SECURITY & TRUST',x:1.05,y:10.5,z:-2.25,c:1},
- {name:'FINANCE CONTROLS',x:2.95,y:9.65,z:-2.1,c:3},
- {name:'COMMERCE & SALES',x:4.1,y:8.55,z:-.8,c:2},
- {name:'DISTRIBUTED COMPUTE',x:3.85,y:8.1,z:1.7,c:0},
- {name:'MESH NETWORK',x:2.55,y:9.35,z:2.55,c:1},
- {name:'VR WORLD',x:.8,y:10.15,z:2.65,c:2},
- {name:'PARTNERSHIPS',x:-1.15,y:9.35,z:2.7,c:3},
- {name:'RECOVERY SYSTEMS',x:-3.05,y:8.45,z:2.05,c:0}
+ {name:'JARVIS CONTROL',sub:'JARVIS · ONE AI',bots:['Jarvis'],x:-4.15,y:8.45,z:-1.45,c:0},
+ {name:'DEMAND HUNTING',sub:'DORK SCOUTS · LIVE LEADS',bots:['Dork Scouts'],x:-3.15,y:9.8,z:-2.45,c:1},
+ {name:'RESEARCH & LEADS',sub:'GOOGLE GEEK CREW · BRIEFS',bots:['Google Geek Crew'],x:-1.8,y:10.65,z:-1.8,c:0},
+ {name:'INVENTION FORGE',sub:'FORGE · BUILDS',bots:['Forge'],x:-.85,y:9.65,z:-2.8,c:2},
+ {name:'AUDIT & EVIDENCE',sub:'ULTRON · AUDITS',bots:['Ultron'],x:1.05,y:10.5,z:-2.25,c:1},
+ {name:'COURT',sub:'PUCK · VESPER · LEXICON · SIEVE · ANGLE',bots:['Puck','Vesper','Lexicon','Sieve','Angle'],x:2.95,y:9.65,z:-2.1,c:3},
+ {name:'MEDIA STUDIO',sub:'REEL · CUT · STAGE · SHORTS',bots:['Reel','Cut','Stage'],x:4.1,y:8.55,z:-.8,c:2},
+ {name:'STRATEGY & MEMORY',sub:'CHATGPT · NOTION BRIDGE',bots:['ChatGPT'],x:3.85,y:8.1,z:1.7,c:0},
+ {name:'FLEET COMMAND',sub:'SENTIENCE · CAPTAIN',bots:['Sentience'],x:2.55,y:9.35,z:2.55,c:1},
+ {name:'MARKETPLACE OPS',sub:'COMPASS · EBAY PARKED',bots:['Compass'],x:.8,y:10.15,z:2.65,c:2},
+ {name:'IDEAS PIPELINE',sub:'BUILT · LIVE COUNT',bots:[],metric:'ideas',x:-1.15,y:9.35,z:2.7,c:3},
+ {name:'LIVE FEED',sub:'SNAPSHOT · FRESHNESS',bots:[],metric:'feed',x:-3.05,y:8.45,z:2.05,c:0}
 ];
 
+const brainFibers=[];
 function addFiber(points,color,radius=.009,opacity=.34){
  const curve=new THREE.CatmullRomCurve3(points);
  const material=new THREE.MeshBasicMaterial({color,transparent:true,opacity,blending:THREE.AdditiveBlending,depthWrite:false});
+ brainFibers.push({mat:material,base:opacity,phase:Math.random()*Math.PI*2});
  return mesh(new THREE.TubeGeometry(curve,Math.max(18,points.length*5),radius,5,false),material,neuralCore);
 }
 const clusterObjects=[];
 for(let i=0;i<clusterDefs.length;i++){
  const d=clusterDefs[i],color=corePalette[d.c],center=new THREE.Vector3(d.x,d.y,d.z);
  // Each knowledge domain is a dense local cluster, not a branch.
- for(let j=0;j<150;j++){
+ for(let j=0;j<200;j++){
   const p=center.clone().add(new THREE.Vector3((Math.random()-.5)*1.25,(Math.random()-.5)*.9,(Math.random()-.5)*1.35));
   addNeuralPoint(p,color,.018+Math.random()*.03);
  }
  const node=mesh(new THREE.SphereGeometry(.115,18,14),new THREE.MeshBasicMaterial({color,transparent:true,opacity:.96}),neuralCore,center.toArray());
  const halo=mesh(new THREE.TorusGeometry(.23,.008,6,40),new THREE.MeshBasicMaterial({color,transparent:true,opacity:.62}),neuralCore,center.toArray());halo.rotation.x=Math.PI/2;
- const board=mesh(new THREE.PlaneGeometry(2.15,.38),makeLabel(d.name,'CONNECTED KNOWLEDGE CLUSTER'),neuralCore,[d.x,d.y+.58,d.z]);
+ const board=mesh(new THREE.PlaneGeometry(2.15,.38),makeLabel(d.name,d.sub),neuralCore,[d.x,d.y+.58,d.z]);
  board.lookAt(0,d.y+.58,0);
- rootNodes.push({node,halo,color});
+ rootNodes.push({node,halo,color,bots:d.bots||[],metric:d.metric||null});
  clusterObjects.push(center);
 }
 // Dense short-range synapses form a continuous network within each hemisphere.
@@ -490,7 +506,7 @@ for(let i=0;i<64;i++){
  addFiber([p1,mid,p2],i%6===0?0xffc27c:0x73eaff,.005,.2);
 }
 // Large airy neural canopy: two asymmetric lobes of fine points, with open space between them.
-for(let i=0;i<9000;i++){
+for(let i=0;i<14000;i++){
  const side=Math.random()<.5?-1:1;
  const u=Math.random()*Math.PI*2,v=Math.acos(2*Math.random()-1);
  const lobeX=side*2.65,lobeY=9.2,lobeZ=0;
@@ -513,9 +529,20 @@ neuralGeo.setAttribute('position',new THREE.Float32BufferAttribute(neuralPositio
 neuralGeo.setAttribute('color',new THREE.Float32BufferAttribute(neuralColors,3));
 const neuralParticles=new THREE.Points(neuralGeo,new THREE.PointsMaterial({size:.038,vertexColors:true,transparent:true,opacity:.88,depthWrite:false,blending:THREE.AdditiveBlending,sizeAttenuation:true}));
 neuralCore.add(neuralParticles);
-const coreTitle=mesh(new THREE.PlaneGeometry(4.2,.72),makeLabel('GHOSTCORP INTELLIGENCE','LIVING NEURAL NETWORK · VISUAL SIMULATION'),neuralCore,[0,12.1,0]);coreTitle.lookAt(0,12.1,12);
+// V7 hive-mind heart: an outer glow shell and a bright inner core make the
+// brain read as one mind from across the world. The core pulses with the
+// real fleet activity (gcBrainActivity = recent live events, 0 = standby).
+const brainShell=mesh(new THREE.SphereGeometry(5.6,32,24),new THREE.MeshBasicMaterial({color:0x2b7ea6,transparent:true,opacity:.05,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}),neuralCore,[0,9.2,0]);
+const brainCore=mesh(new THREE.SphereGeometry(1.15,32,24),new THREE.MeshBasicMaterial({color:0x8af7ff,transparent:true,opacity:.85}),neuralCore,[0,9.2,0]);
+const brainHeart=mesh(new THREE.SphereGeometry(.5,24,18),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.95}),neuralCore,[0,9.2,0]);
+const brainHit=mesh(new THREE.SphereGeometry(5,16,12),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),neuralCore,[0,9.2,0]);
+brainHit.userData={type:'hivemind'};
+brainTargets.push(brainHit);
+const coreTitle=mesh(new THREE.PlaneGeometry(4.2,.72),makeLabel('GHOSTCORP INTELLIGENCE','JARVIS HIVE MIND · LIVE FLEET DATA'),neuralCore,[0,12.1,0]);coreTitle.lookAt(0,12.1,12);
 const coreHalo=mesh(new THREE.TorusGeometry(3.35,.018,8,120),M.light,neuralCore,[0,6.4,0]);coreHalo.rotation.x=Math.PI/2;
-// Motion is ambient visualization; connect authenticated telemetry before showing live agent activity.
+// V7: the brain's pulse is driven by the live feed — gcBrainActivity is the
+// count of recent real fleet events (0 when the feed is offline). The
+// cluster nodes above show each lane's live state from the same snapshot.
 // V6: portal glass + beam materials, collected for the idle pulse.
 const gcPortalMats=[],gcPortalBeams=[];
 function portal(key,title,sub,x,z,desc){const group=new THREE.Group();group.position.set(x,0,z);world.add(group);
@@ -584,7 +611,7 @@ BRANDS.forEach((b,i)=>{
  hit.userData={type:'brand',title:b.name,copy:b.copy,url:b.url};
  brandTargets.push(hit);
 });
-const brandSign=mesh(new THREE.PlaneGeometry(5.4,1.6),makeLabel('Brand District','11 brands · store · services'),world,[-24,3.6,-20.6]);
+const brandSign=mesh(new THREE.PlaneGeometry(5.4,1.6),makeLabel('Brand District','13 brands · store · services'),world,[-24,3.6,-20.6]);
 brandSign.lookAt(-24,3.6,-13);
 
 const BOTS=[
@@ -605,10 +632,15 @@ const BOTS=[
  {name:'Google Geek Crew',role:'Research crew',assignment:'Research crew — lead hunts, competitor intel, partner hunts.'},
  {name:'Dork Scouts',role:'Demand hunters',assignment:'Demand hunters — Google-dorking; Scout 3 leads the live-demand lane.'}
 ];
+// V7 agent areas by function: each pod's base is colored by what its lane
+// does — gold for Jarvis (world control), cyan for lead hunters, violet
+// for the court builders, magenta for the media crew, green for ops.
+const botLanes={Jarvis:'gold',Sentience:'green',ChatGPT:'green',Ultron:'violet',Puck:'violet',Lexicon:'violet',Forge:'violet',Vesper:'violet',Sieve:'violet',Angle:'violet',Reel:'magenta',Cut:'magenta',Stage:'magenta',Compass:'cyan','Google Geek Crew':'cyan','Dork Scouts':'cyan'};
+const laneMats={gold:M.gold,cyan:M.cyan,green:new THREE.MeshStandardMaterial({color:0x2f9e6e,metalness:.6,roughness:.3,emissive:0x0b3d27,emissiveIntensity:.7}),violet:new THREE.MeshStandardMaterial({color:0x6a5cff,metalness:.6,roughness:.3,emissive:0x1d1466,emissiveIntensity:.7}),magenta:new THREE.MeshStandardMaterial({color:0xc44dff,metalness:.6,roughness:.3,emissive:0x3d0a5c,emissiveIntensity:.7})};
 BOTS.forEach((b,i)=>{
  const x=19.5+(i%4)*3,z=-17.5+Math.floor(i/4)*3;
  const g=new THREE.Group();g.position.set(x,0,z);world.add(g);
- const podBase=mesh(new THREE.CylinderGeometry(.66,.78,.18,24),M.cyan,g,[0,.09,0]);
+ const podBase=mesh(new THREE.CylinderGeometry(.66,.78,.18,24),laneMats[botLanes[b.name]]||M.cyan,g,[0,.09,0]);
  podBase.castShadow=true;
  b.orbMat=new THREE.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.9});mesh(new THREE.SphereGeometry(.22,18,14),b.orbMat,g,[0,1.15,0]);
  const board=mesh(new THREE.PlaneGeometry(1.9,.72),makeBotBoard(b),g,[0,2.05,0]);
@@ -645,7 +677,7 @@ rosterWall.lookAt(24,2.7,-13);
 // tier 5 (static /vr/live-data.json). Real counts only, with an "as of"
 // stamp. Any failure, or a snapshot older than 30 minutes, leaves the
 // honest STANDBY display untouched — no activity is ever faked.
-let gcLive=null;const gcBotEvents={};
+let gcLive=null;const gcBotEvents={};let gcBrainActivity=0;let gcSnapOutputs={},gcSnapTotals={};
 function gcAsOf(iso){const d=new Date(iso);return d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'})+' UTC';}
 function gcApplyLive(snap){
  if(!snap||snap.ok!==true||!snap.generated_at||!snap.metrics)return false;
@@ -662,6 +694,15 @@ function gcApplyLive(snap){
  const byBot={};for(const ev of recent)if(ev&&ev.bot&&ev.at)byBot[ev.bot]=ev;
  for(const k of Object.keys(gcBotEvents))delete gcBotEvents[k];
  for(const ev of recent)gcBotEvents[ev.bot]=ev;
+ gcBrainActivity=recent.length;
+ gcSnapOutputs=snap.outputs||{};gcSnapTotals=snap.totals||{};
+ // V7: each brain cluster shows its lane's real live state.
+ for(const c of rootNodes){
+  const liveLane=c.metric?true:(c.bots||[]).some(b=>byBot[b]);
+  c.node.material.color.set(liveLane?0x39ff88:0xffb020);
+  c.halo.material.opacity=liveLane?.9:.3;
+ }
+ gcFlushOutbox();
  drawBeacon(true,gcAsOf(snap.generated_at));
  beaconRing.material.color.set(0x39ff88);
  document.getElementById('liveBadge').textContent='● LIVE · AS OF '+gcAsOf(snap.generated_at)+' UTC';
@@ -682,6 +723,8 @@ function gcApplyLive(snap){
 function gcApplyStandby(){
  if(!gcLive)return;
  gcLive=null;
+ gcBrainActivity=0;gcSnapOutputs={};gcSnapTotals={};
+ for(const c of rootNodes){c.node.material.color.copy(c.color);c.halo.material.opacity=.62;}
  for(const k of Object.keys(gcBotEvents))delete gcBotEvents[k];
  drawRoster('FLEET ROSTER — STANDBY','LIVE FEED OFFLINE — ROSTER SHOWN · NO ACTIVITY FAKED');
  drawBeacon(false,'');beaconRing.material.color.set(0xffb020);
@@ -704,6 +747,49 @@ async function gcFetchLive(){
  gcApplyStandby();
 }
 gcFetchLive();setInterval(gcFetchLive,5*60*1000);
+
+// V7 task composer: send a task to one bot (or to Jarvis, the one AI) from
+// inside the world. POSTs to the worker /vr-task inbox; when the live link
+// is not up yet the message queues on this device and sends automatically
+// when the link returns. The status never claims a reply — only delivery.
+const GC_WORKER='https://kestrelattice-approvals.ghostcorpnet.workers.dev';
+let gcTaskTarget='Jarvis';
+function gcHiveMindCopy(){
+ if(!gcLive)return 'The hive mind is offline — the live feed is not answering. The brain above shows its standby pulse. No activity is faked.';
+ const live=BOTS.filter(b=>gcBotEvents[b.name]).map(b=>b.name);
+ const idle=BOTS.filter(b=>!gcBotEvents[b.name]).map(b=>b.name);
+ return 'One mind, '+BOTS.length+' agents. Live feed on as of '+gcAsOf(gcLive.at)+' UTC — '+gcLive.counts+'. Working right now ('+live.length+'): '+(live.join(', ')||'none')+'. Quiet in the last 12 hours ('+idle.length+'): '+(idle.join(', ')||'none')+'. Talk to Jarvis below — one AI, one console, and the message reaches the fleet queue.';
+}
+function showTaskBox(show,label){
+ const box=document.getElementById('taskBox');if(!box)return;
+ box.hidden=!show;
+ if(show){const l=document.getElementById('taskLabel');if(l&&label)l.textContent=label;const st=document.getElementById('taskStatus');if(st&&!st.textContent)st.textContent='Messages go to the fleet queue. The bot answers by doing the work — no reply is faked.';}
+}
+function gcOutbox(){try{return JSON.parse(localStorage.getItem('gc-vr-outbox')||'[]')}catch(e){return[]}}
+function gcSaveOutbox(list){try{localStorage.setItem('gc-vr-outbox',JSON.stringify(list))}catch(e){}}
+async function gcPostTask(bot,text){
+ try{
+  const r=await fetch(GC_WORKER+'/vr-task',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({bot,text}),signal:AbortSignal.timeout(6000)});
+  if(!r.ok)return null;
+  const j=await r.json();return j.ok?j.id:null;
+ }catch(e){return null;}
+}
+async function gcSendTask(){
+ const ta=document.getElementById('taskText');const st=document.getElementById('taskStatus');
+ const text=(ta.value||'').trim();if(!text){st.textContent='Type a task or message first.';return;}
+ st.textContent='SENDING TO '+gcTaskTarget.toUpperCase()+'…';
+ const id=await gcPostTask(gcTaskTarget,text);
+ if(id){ta.value='';st.textContent='DELIVERED TO '+gcTaskTarget.toUpperCase()+'’S QUEUE · '+id+' · The fleet picks it up within 15 minutes. No reply is faked — the bot answers by doing the work.';gcFlushOutbox();}
+ else{const box=gcOutbox();box.push({bot:gcTaskTarget,text,at:new Date().toISOString()});gcSaveOutbox(box);ta.value='';st.textContent='QUEUED ON THIS DEVICE — the live link is not up yet. It has NOT reached '+gcTaskTarget.toUpperCase()+' yet. It will send automatically when the link returns.';}
+}
+async function gcFlushOutbox(){
+ const box=gcOutbox();if(!box.length)return;
+ const rest=[];
+ for(const item of box){const id=await gcPostTask(item.bot,item.text);if(!id)rest.push(item);}
+ gcSaveOutbox(rest);
+ if(rest.length<box.length){const st=document.getElementById('taskStatus');if(st)st.textContent='QUEUED MESSAGES SENT · '+(box.length-rest.length)+' delivered, '+rest.length+' still queued.';}
+}
+document.getElementById('taskSend').onclick=gcSendTask;
 
 // V6 LIVE BEACON — a floating LIVE/STANDBY sign above the reactor, visible
 // from the atrium, the brand district and the workspace. Redrawn by gcApplyLive.
@@ -759,7 +845,7 @@ addToolCard(-2.27,2.15,'PROJECT BOARD','LOCAL TASK TRACKER','#7ee0b0','board');
 addToolCard(0,2.15,'PROJECT REPO','GITHUB SOURCE','#62e8ff','github');
 addToolCard(2.27,2.15,'LIVE WEBSITE','PUBLIC GHOSTCORP','#ffbd79','website');
 addToolCard(-2.27,1.15,'RESEARCH LIBRARY','ARTICLES + GUIDES','#8c9bff','research');
-addToolCard(0,1.15,'SYSTEM STATUS','API + AGENTS','#ffbd79','status');
+addToolCard(0,1.15,'JARVIS CONTROL','TALK TO JARVIS · ONE AI','#ffbd79','jarvis');
 addToolCard(2.27,1.15,'GITHUB ISSUES','TRACK FIXES','#7ee0b0','issues');
 // V6 LIVE CONSOLE BOARD — live counts above the tool grid, redrawn by gcApplyLive.
 let consoleCanvas,consoleCtx,consoleTex;
@@ -798,10 +884,11 @@ function runToolAction(action){
  if(action==='github')return navigateFromWorld('https://github.dev/koalstingkdelaney-gif/ghostcorpnet-site');
  if(action==='website')return navigateFromWorld('/');
  if(action==='status'){
-  status.textContent='STATIC WORLD ACTIVE · PRIVATE BACKEND NOT DEPLOYED';
-  $('#agentStatus').textContent='NO LIVE AGENT CONNECTION · backend routing and owner session are not configured';
+  status.textContent=gcLive?('LIVE FEED ON · AS OF '+gcAsOf(gcLive.at)+' UTC — '+gcLive.counts):'LIVE FEED OFFLINE — SNAPSHOT STALE OR UNREACHABLE · NO ACTIVITY FAKED';
+  $('#agentStatus').textContent=gcLive?('LIVE · '+gcLive.counts+' · AS OF '+gcAsOf(gcLive.at)+' UTC'):'FEED OFFLINE — STANDBY';
   return;
  }
+ if(action==='jarvis'){openDetail({type:'bot',name:'Jarvis',role:'Main agent · world control',assignment:'Jarvis runs the business from inside this world — one AI, one console. Talk to Jarvis here; the message goes to the fleet queue.'});return;}
 }
 
 const dreamRealm=new THREE.Group();dreamRealm.position.set(0,0,42);world.add(dreamRealm);
@@ -883,13 +970,20 @@ world.add(dust);
 const raycaster=new THREE.Raycaster();raycaster.far=22;const tmp=new THREE.Matrix4(),controllers=[];
 function openDetail(data){
  const visitBtn=$('#visit');
+ showTaskBox(false);
+ if(data.type==='hivemind'){
+  $('#detailTitle').textContent='JARVIS HIVE MIND';$('#detailCopy').textContent=gcHiveMindCopy();$('#eyebrow').textContent=gcLive?'HIVE MIND · LIVE':'HIVE MIND · STANDBY';$('#heading').textContent='Jarvis Hive Mind';$('#copy').textContent=gcHiveMindCopy();
+  visitBtn.style.display='none';delete visitBtn.dataset.url;delete visitBtn.dataset.room;
+  gcTaskTarget='Jarvis';showTaskBox(true,'Talk to Jarvis — one AI, one console.');
+  detail.classList.add('open');nav.classList.remove('open');return;
+ }
  if(data.type==='brand'){
   $('#detailTitle').textContent=data.title;$('#detailCopy').textContent=data.copy;$('#eyebrow').textContent='GHOSTCORP BRAND';$('#heading').textContent=data.title;$('#copy').textContent=data.copy;
   visitBtn.style.display='';visitBtn.textContent='OPEN PAGE';visitBtn.dataset.url=data.url;delete visitBtn.dataset.room;
   detail.classList.add('open');nav.classList.remove('open');return;
  }
  if(data.type==='bot'){
-  $('#detailTitle').textContent=data.name;$('#detailCopy').textContent=data.role+' — '+data.assignment+(gcLive?' Status: LIVE · as of '+gcAsOf(gcLive.at)+' UTC — '+gcLive.counts+'.'+(gcBotEvents[data.name]?' Last: '+(gcBotEvents[data.name].label||gcBotEvents[data.name].text)+' · '+gcAsOf(gcBotEvents[data.name].at)+' UTC.':' No recent activity in the last 12 hours.'):' Status: STANDBY. Live feed offline — roster shown, no activity faked.');$('#eyebrow').textContent=gcLive?'FLEET ROSTER · LIVE':'FLEET ROSTER · STANDBY';$('#heading').textContent=data.name;$('#copy').textContent=data.role+' — '+data.assignment;
+  $('#detailTitle').textContent=data.name;$('#detailCopy').textContent=data.role+' — '+data.assignment+(gcLive?' Status: LIVE · as of '+gcAsOf(gcLive.at)+' UTC — '+gcLive.counts+'.'+(gcBotEvents[data.name]?' Last: '+(gcBotEvents[data.name].label||gcBotEvents[data.name].text)+' · '+gcAsOf(gcBotEvents[data.name].at)+' UTC.':' No recent activity in the last 12 hours.')+(gcSnapOutputs[data.name]?(' Recent output: '+gcSnapOutputs[data.name].map(o=>o.title+' ('+gcAsOf(o.at)+')').join(' · ')+'.'):'')+(gcSnapTotals[data.name]!=null?(' Total output to date: '+Number(gcSnapTotals[data.name]).toLocaleString('en-US')+'.'):''):' Status: STANDBY. Live feed offline — roster shown, no activity faked.');$('#eyebrow').textContent=gcLive?'FLEET ROSTER · LIVE':'FLEET ROSTER · STANDBY';$('#heading').textContent=data.name;$('#copy').textContent=data.role+' — '+data.assignment;gcTaskTarget=data.name;showTaskBox(true,'Send a task to '+data.name+'.');
   visitBtn.style.display='none';delete visitBtn.dataset.url;delete visitBtn.dataset.room;
   detail.classList.add('open');nav.classList.remove('open');return;
  }
@@ -913,6 +1007,8 @@ function interact(origin,direction){
  if(brandHit){openDetail(brandHit.object.userData);return;}
  const botHit=raycaster.intersectObjects(botTargets,false)[0];
  if(botHit){openDetail(botHit.object.userData);return;}
+ const brainHit=raycaster.intersectObjects(brainTargets,false)[0];
+ if(brainHit){openDetail({type:'hivemind'});return;}
  const hit=raycaster.intersectObjects(interactables,false)[0];
  if(hit){const key=hit.object.userData.key;if(rooms[key]?.locked)openDetail(hit.object.userData);else visitRoom(key);return;}
  const groundHit=raycaster.intersectObject(floor,false)[0];
