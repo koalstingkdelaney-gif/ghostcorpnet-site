@@ -18,6 +18,8 @@ from urllib.parse import urlencode
 import httpx
 from fastapi import APIRouter, HTTPException, Request, Response
 from fastapi.responses import RedirectResponse
+from datetime import date as Date
+from .numerology import corporate_profile, daily_guidance
 
 router = APIRouter()
 DB_PATH = Path(os.getenv("GHOSTCORP_DB_PATH", "data/ghostcorp.db"))
@@ -185,3 +187,23 @@ def vr_events(request: Request, after: int = 0, limit: int = 100):
         **{k: row[k] for k in ("seq", "event_id", "event_type", "actor", "correlation_id", "schema_version", "created_at")},
         "payload": json.loads(row["payload"])
     } for row in rows]}
+
+
+@router.get("/api/vr/numerology/profile")
+def vr_numerology_profile(request: Request):
+    """Expose the public corporate profile only to the authenticated owner session."""
+    if not session_login(request):
+        raise HTTPException(status_code=401, detail="Owner sign-in required")
+    return corporate_profile()
+
+
+@router.get("/api/vr/numerology/guidance")
+def vr_numerology_guidance(request: Request, date: str | None = None):
+    """Expose symbolic daily guidance to the owner; it cannot trigger operations."""
+    if not session_login(request):
+        raise HTTPException(status_code=401, detail="Owner sign-in required")
+    try:
+        requested = Date.fromisoformat(date) if date else Date.today()
+    except ValueError:
+        raise HTTPException(status_code=422, detail="date must use YYYY-MM-DD")
+    return daily_guidance(requested)

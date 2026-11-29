@@ -58,6 +58,9 @@ try {
       continue;
     }
     const html = fs.readFileSync(file, "utf8");
+    if (page === "vr/index.html" && (html.includes("connectPrivateAgentPresence") || html.includes("/api/world/snapshot"))) {
+      fail("vr/index.html must use the single owner-only vr/world-connection.js bridge, not the obsolete duplicate snapshot poller");
+    }
     for (const token of expected[page] || []) {
       if (!html.toLowerCase().includes(token.toLowerCase())) {
         fail(page + " is missing expected feature marker: " + token);
@@ -126,7 +129,8 @@ try {
     for (const token of [
       "/auth/status", "/auth/me", "/api/vr/world/snapshot", "/api/vr/events",
       "ghostcorp:world-snapshot", "OWNER SIGN-IN NOT CONFIGURED",
-      "OWNER_SESSION_REQUIRED", "PRIVATE WORLD NOT CACHED", "event_cursor"
+      "OWNER_SESSION_REQUIRED", "PRIVATE WORLD NOT CACHED", "event_cursor",
+      "/api/vr/numerology/guidance", "ghostcorp:numerology-guidance"
     ]) {
       if (!bridge.includes(token)) fail("Quest bridge missing owner-session/world-sync marker: " + token);
     }

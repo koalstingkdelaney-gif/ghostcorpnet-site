@@ -93,6 +93,8 @@ def test_quest_gateway_is_private_by_default(monkeypatch, tmp_path):
     assert client.get("/api/vr/session").status_code == 401
     assert client.get("/api/vr/world/snapshot").status_code == 401
     assert client.get("/api/vr/events").status_code == 401
+    assert client.get("/api/vr/numerology/profile").status_code == 401
+    assert client.get("/api/vr/numerology/guidance").status_code == 401
 
 
 def test_quest_gateway_does_not_claim_oauth_is_configured_without_secrets(monkeypatch, tmp_path):
@@ -122,9 +124,43 @@ def test_owner_vr_snapshot_excludes_non_world_records(monkeypatch, tmp_path):
     import app.vr_auth as vr_auth
     signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
     cookie = {"__Host-ghostcorp_owner": signed}
+    profile = client.get("/api/vr/numerology/profile", cookies=cookie)
+    assert profile.status_code == 200
+    assert profile.json()["name_number"] == 4
+    guidance = client.get("/api/vr/numerology/guidance?date=2027-01-14", cookies=cookie)
+    assert guidance.status_code == 200
+    assert guidance.json()["daily_number"] == 8
+
     snapshot = client.get("/api/vr/world/snapshot", cookies=cookie)
     assert snapshot.status_code == 200
     entities = snapshot.json()["entities"]
     assert any(item["entity_id"] == "scene:" + scene["scene_id"] for item in entities)
     assert all(item["entity_type"] in ("world", "scene") for item in entities)
     assert all("customer" not in item["entity_id"] for item in entities)
+
+
+def test_corporate_numerology_profile_and_guidance_are_advisory(monkeypatch, tmp_path):
+    client, _ = load_app(monkeypatch, tmp_path)
+    denied = client.get("/api/v1/numerology/profile")
+    assert denied.status_code == 401
+
+    profile = client.get("/api/v1/numerology/profile", headers=headers())
+    assert profile.status_code == 200
+    data = profile.json()
+    assert data["name"] == "GhostCorp"
+    assert data["name_number"] == 4
+    assert data["founding_date_number"] == 8
+    assert data["founding_day_number"] == 5
+    assert data["founding_year_number"] == 11
+    assert data["status"] == "planned"
+
+    guidance = client.get("/api/v1/numerology/guidance?date=2027-01-14", headers=headers())
+    assert guidance.status_code == 200
+    assert guidance.json()["daily_number"] == 8
+    master_day = client.get("/api/v1/numerology/guidance?date=2026-10-29", headers=headers())
+    assert master_day.json()["daily_number"] == 4
+    assert guidance.json()["is_advisory_only"] is True
+    assert len(guidance.json()["decision_priority"]) == 4
+
+    invalid = client.get("/api/v1/numerology/guidance?date=not-a-date", headers=headers())
+    assert invalid.status_code == 422

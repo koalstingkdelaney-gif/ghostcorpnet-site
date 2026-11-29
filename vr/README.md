@@ -38,9 +38,9 @@ The existing website's immersive experience lives at /vr/ and is designed for th
 ## Important limits
 
 - The VR page is a browser-based WebXR workspace, not a native Quest APK.
-- The frontend has no live private backend connection until the FastAPI service is deployed with durable storage and the domain routes /auth/* and /api/* to it.
+- The Quest bridge and scene hydration are implemented in code, but live private synchronization still requires the FastAPI service to be deployed with durable storage and the domain to route /auth/* and /api/* to it.
 - Agent presence and private business data are never fabricated. The page reports backend unavailability rather than claiming simulated agents are live.
-- The Action Center will remain unavailable for private operations until that server-side deployment and owner OAuth configuration are complete.
+- The Action Center will remain unavailable for private operations until that server-side deployment and owner OAuth configuration are complete.\n- Owner-only corporate numerology profile and daily guidance APIs are implemented; the VR bridge emits optional guidance events. This is symbolic scheduling advice, not a prediction or an operating control.
 - The local Project Board stores data in this browser's local storage only. Export a backup to move it to another device.
 - Local AI chat uses the device's WebGPU runtime. Actual model compatibility, memory and thermal performance must still be verified on the headset.
 - The developer workbench saves a local draft; publishing production code still requires authenticated GitHub access.
