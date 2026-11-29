@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-11-29T23:09:34.479143Z",
+ "generated_at": "2026-11-29T23:19:59.312482Z",
  "metrics": {
-  "leads_total": 24582,
-  "leads_today": 139,
+  "leads_total": 24594,
+  "leads_today": 151,
   "ideas_built": 168,
   "ideas_total": 255,
   "outreach_sent_total": 1186,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Justin Braun - 85W Real Est\u2026",
+   "text": "Filed lead: Justin Braun - 85W Real Estate",
+   "at": "2026-11-29T23:18:48Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Observability & Audit T\u2026",
    "text": "Filed invention: AI Agent Observability & Audit Trail Engine",
    "at": "2026-11-29T22:59:42Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Herba Kare",
-   "text": "Filed lead: Herba Kare",
-   "at": "2026-11-29T22:46:23Z"
   },
   {
    "bot": "Reel",
@@ -239,16 +239,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Mosaic Coffee Roasters",
-    "at": "2026-11-29T22:46:23Z"
+    "title": "Lead: Christina Gangwer - Sell With Jones",
+    "at": "2026-11-29T23:18:48Z"
    },
    {
-    "title": "Lead: PeekRoot Wellness",
-    "at": "2026-11-29T22:46:23Z"
+    "title": "Lead: Elle Winslow - The Stewart Home Group",
+    "at": "2026-11-29T23:18:48Z"
    },
    {
-    "title": "Lead: Herba Kare",
-    "at": "2026-11-29T22:46:23Z"
+    "title": "Lead: Gl\u014d Medical Aesthetics",
+    "at": "2026-11-29T23:18:48Z"
    }
   ],
   "Jarvis": [
@@ -291,11 +291,11 @@
   "Stage": 1521,
   "Sieve": 1658,
   "Angle": 1131,
-  "Dork Scouts": 22749,
+  "Dork Scouts": 22761,
   "Jarvis": 1186,
   "Google Geek Crew": 1331
  },
- "last_activity": "2026-11-29T23:07:09Z",
+ "last_activity": "2026-11-29T23:18:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
