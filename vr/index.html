@@ -514,7 +514,8 @@ portal('dream','Dream Realm','Restricted Agent Sandbox · Preview',0,22,rooms.dr
 
 /* GHOSTCORP BUSINESS WORLD — Brand District + Fleet Deck (2026-11-29).
    Every destination is a real, verified business page. The fleet roster is
-   shown on STANDBY: the live feed is offline, so no activity is faked. */
+   shown on STANDBY until the live feed answers; when it does, real counts
+   replace the standby line. No activity is ever faked. */
 portal('brands','Brand District','11 Brands · Store · Services',-20,2,rooms.brands.copy);
 portal('fleet','Fleet Deck','Bot Quarters · Roster',20,2,rooms.fleet.copy);
 
@@ -583,21 +584,59 @@ BOTS.forEach((b,i)=>{
  hit.userData={type:'bot',name:b.name,role:b.role,assignment:b.assignment};
  botTargets.push(hit);
 });
-function makeRosterTexture(){
- const c=document.createElement('canvas');c.width=1024;c.height=512;const g=c.getContext('2d');
+// Fleet roster wall: drawn once as STANDBY, redrawn LIVE when the business
+// feed answers with a fresh snapshot. Never shows numbers that are not real.
+let rosterCanvas,rosterCtx,rosterTex;
+function drawRoster(header,sub){
+ const g=rosterCtx;
  g.fillStyle='#061322';g.fillRect(0,0,1024,512);
  g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(10,10,1004,492);
- g.fillStyle='#65eaff';g.font='700 44px system-ui';g.fillText('FLEET ROSTER — STANDBY',48,72);
- g.fillStyle='#ffbd79';g.font='700 25px system-ui';g.fillText('LIVE FEED OFFLINE — ROSTER SHOWN · NO ACTIVITY FAKED',48,112);
+ g.fillStyle='#65eaff';g.font='700 44px system-ui';g.fillText(header,48,72);
+ g.fillStyle='#ffbd79';g.font='700 25px system-ui';g.fillText(sub,48,112);
  g.fillStyle='#eaf5ff';g.font='700 25px system-ui';
  BOTS.forEach((b,i)=>{
   const col=i<8?48:540,row=i%8;
   g.fillText((b.name+' — '+b.role).toUpperCase(),col,162+row*40);
  });
- const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return tex;
+ if(rosterTex)rosterTex.needsUpdate=true;
+}
+function makeRosterTexture(){
+ rosterCanvas=document.createElement('canvas');rosterCanvas.width=1024;rosterCanvas.height=512;rosterCtx=rosterCanvas.getContext('2d');
+ drawRoster('FLEET ROSTER — STANDBY','LIVE FEED OFFLINE — ROSTER SHOWN · NO ACTIVITY FAKED');
+ rosterTex=new THREE.CanvasTexture(rosterCanvas);rosterTex.colorSpace=THREE.SRGBColorSpace;return rosterTex;
 }
 const rosterWall=mesh(new THREE.PlaneGeometry(9,4.5),new THREE.MeshBasicMaterial({map:makeRosterTexture(),side:THREE.DoubleSide}),world,[24,2.7,-20.6]);
 rosterWall.lookAt(24,2.7,-13);
+
+// GHOSTCORP LIVE BUSINESS FEED — rotation tier 1 (Workers /live-data) then
+// tier 5 (static /vr/live-data.json). Real counts only, with an "as of"
+// stamp. Any failure, or a snapshot older than 30 minutes, leaves the
+// honest STANDBY display untouched — no activity is ever faked.
+let gcLive=null;
+function gcAsOf(iso){const d=new Date(iso);return d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'UTC'})+' UTC';}
+function gcApplyLive(snap){
+ if(!snap||snap.ok!==true||!snap.generated_at||!snap.metrics)return false;
+ const ageMin=(Date.now()-Date.parse(snap.generated_at))/60000;
+ if(!isFinite(ageMin)||ageMin<0||ageMin>30)return false;
+ const m=snap.metrics,fmt=n=>Number(n||0).toLocaleString('en-US');
+ const counts='LEADS '+fmt(m.leads_total)+' · IDEAS '+(m.ideas_built!=null?m.ideas_built:'—')+'/'+(m.ideas_total!=null?m.ideas_total:'—')+' · SENT '+fmt(m.outreach_sent_total)+' · QUEUE '+(m.approvals_queue_size!=null?fmt(m.approvals_queue_size):'—');
+ gcLive={at:snap.generated_at,counts};
+ drawRoster('FLEET ROSTER — LIVE · AS OF '+gcAsOf(snap.generated_at),'LIVE BUSINESS DATA — '+counts);
+ const rev=snap.revenue?(' Revenue $'+(snap.revenue.gross_usd||0)+' to date, '+snap.revenue.orders_total+' free orders.'):'';
+ rooms.fleet.copy='The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is ON — as of '+gcAsOf(snap.generated_at)+' UTC: '+counts.toLowerCase()+'.'+rev;
+ return true;
+}
+async function gcFetchLive(){
+ const urls=['https://kestrelattice-approvals.ghostcorpnet.workers.dev/live-data','/vr/live-data.json'];
+ for(const u of urls){
+  try{
+   const r=await fetch(u,{signal:AbortSignal.timeout(6000)});
+   if(!r.ok)continue;
+   if(await gcApplyLive(await r.json()))return;
+  }catch(e){/* next endpoint; STANDBY stays */}
+ }
+}
+gcFetchLive();setInterval(gcFetchLive,5*60*1000);
 
 /* Owner's in-world operations console: these controls remain inside the headset view. */
 const workspaceTargets=[];
@@ -743,7 +782,7 @@ function openDetail(data){
   detail.classList.add('open');nav.classList.remove('open');return;
  }
  if(data.type==='bot'){
-  $('#detailTitle').textContent=data.name;$('#detailCopy').textContent=data.role+' — '+data.assignment+' Status: STANDBY. Live feed offline — roster shown, no activity faked.';$('#eyebrow').textContent='FLEET ROSTER · STANDBY';$('#heading').textContent=data.name;$('#copy').textContent=data.role+' — '+data.assignment;
+  $('#detailTitle').textContent=data.name;$('#detailCopy').textContent=data.role+' — '+data.assignment+(gcLive?' Status: LIVE · as of '+gcAsOf(gcLive.at)+' UTC — '+gcLive.counts+'.':' Status: STANDBY. Live feed offline — roster shown, no activity faked.');$('#eyebrow').textContent=gcLive?'FLEET ROSTER · LIVE':'FLEET ROSTER · STANDBY';$('#heading').textContent=data.name;$('#copy').textContent=data.role+' — '+data.assignment;
   visitBtn.style.display='none';delete visitBtn.dataset.url;delete visitBtn.dataset.room;
   detail.classList.add('open');nav.classList.remove('open');return;
  }
