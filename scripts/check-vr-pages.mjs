@@ -26,7 +26,10 @@ const expected = {
     "world-connection.js",
     "ghostcorp:world-snapshot",
     "renderRemoteWorld",
-    "moveVelocity"
+    "moveVelocity",
+    "ghostcorpAtriumEnvironment",
+    "scene.environment=ghostcorpAtriumEnvironmentMap",
+    "scene.environmentIntensity=.78"
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
@@ -58,6 +61,14 @@ try {
       continue;
     }
     const html = fs.readFileSync(file, "utf8");
+    if (page === "vr/index.html") {
+      if (/connectPrivateAgentPresence|\/api\/world\/snapshot/.test(html)) {
+        fail("vr/index.html must not contain the obsolete duplicate private presence poller");
+      }
+      if (!html.includes("ghostcorpAtriumEnvironmentMap")) {
+        fail("vr/index.html must provide the Quest-safe atrium reflection environment");
+      }
+    }
     for (const token of expected[page] || []) {
       if (!html.toLowerCase().includes(token.toLowerCase())) {
         fail(page + " is missing expected feature marker: " + token);
