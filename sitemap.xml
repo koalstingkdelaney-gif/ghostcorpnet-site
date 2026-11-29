@@ -6502,19 +6502,28 @@
   <url><loc>https://ghostcorpnet.com/tools/freelance-rate-calculator/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ghostcorpnet.com/brands/actlattice/articles/post-market-monitoring-plans-high-risk-ai-agents.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://ghostcorpnet.com/brands/actlattice/articles/gpai-model-provider-duties-documentation.html</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/actlattice/articles/eu-ai-act-conformity-assessment-deployer-preparation.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/civicwarden/articles/ai-chatbot-escalation-human-staff-city-services.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/classwarden/articles/vetting-classroom-ai-vendors-schools-checklist.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://ghostcorpnet.com/brands/classwarden/articles/ai-detection-false-positives-student-appeals.html</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/classwarden/articles/ai-generated-feedback-teacher-review-workflow.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/finlattice/articles/transaction-monitoring-alerts-money-moving-agents.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/frontierlattice/articles/staged-rollout-cohorts-frontier-models.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://ghostcorpnet.com/brands/frontierlattice/articles/refreshing-capability-benchmarks-frontier-model-releases.html</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/frontierlattice/articles/frontier-model-deprecation-retiring-models-safely.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/healthlattice/articles/reviewing-ai-clinical-documentation-before-record.html</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://ghostcorpnet.com/brands/healthlattice/articles/ai-scribes-ambient-documentation-consent-review.html</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/healthlattice/articles/ai-triage-agents-waiting-room-safety-escalation.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/hirewarden/articles/hiring-manager-accountability-ai-recommendations.html</loc><lastmod>2026-11-11</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/hirewarden/articles/ai-hiring-across-state-lines-notice-audit-rules.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/incidentlattice/articles/incident-owners-decision-rights-ai-agent-response.html</loc><lastmod>2026-11-11</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/incidentlattice/articles/ai-agent-incident-tabletop-exercises-find-gaps.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/lawwarden/articles/retention-schedules-ai-assisted-legal-work-product.html</loc><lastmod>2026-11-11</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/lawwarden/articles/client-file-hygiene-legal-ai-shared-workspaces.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/sourcelattice/articles/maintainer-risk-review-agent-dependencies.html</loc><lastmod>2026-11-11</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/sourcelattice/articles/dependency-pinning-ai-agent-stacks-security-patches.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/supportwarden/articles/scoping-support-agent-access-customer-accounts.html</loc><lastmod>2026-11-11</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/supportwarden/articles/support-agent-tone-brand-voice-without-scripts.html</loc><lastmod>2026-11-29</lastmod></url>
   <url>
     <loc>https://ghostcorpnet.com/ai-player/</loc><lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -6539,8 +6548,10 @@
   </url>
   <url><loc>https://ghostcorpnet.com/brands/civicwarden/articles/city-ai-service-outages-resident-notices-fallback.html</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://ghostcorpnet.com/brands/civicwarden/articles/ai-vendor-procurement-scoring-rubric-city-contracts.html</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/civicwarden/articles/ai-benefits-eligibility-decisions-resident-safeguards.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/finlattice/articles/agent-payments-supplier-spoofing-fraud-controls.html</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://ghostcorpnet.com/brands/finlattice/articles/invoice-change-scams-agent-run-accounts-payable.html</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://ghostcorpnet.com/brands/finlattice/articles/month-end-close-money-moving-agents-audit-controls.html</loc><lastmod>2026-11-29</lastmod></url>
   <url>
     <loc>https://ghostcorpnet.com/articles/multi-tenant-ai-agent-governance-checklist.html</loc><lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -6725,6 +6736,16 @@
   </url>
   <url>
     <loc>https://ghostcorpnet.com/articles/ai-agent-governance-for-small-teams.html</loc><lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+<url>
+    <loc>https://ghostcorpnet.com/articles/ai-agent-secrets-management.html</loc><lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+<url>
+    <loc>https://ghostcorpnet.com/articles/ai-agent-vendor-onboarding-checklist.html</loc><lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
