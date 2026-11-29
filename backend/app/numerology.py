@@ -48,7 +48,7 @@ def name_number(name: str) -> int:
 
 def date_number(value: str | Date) -> int:
     parsed = Date.fromisoformat(value) if isinstance(value, str) else value
-    return reduce_number(sum(int(digit) for digit in parsed.strftime("%Y%m%d")))
+    return reduce_number(sum(int(digit) for digit in parsed.strftime("%Y%m%d")), preserve_master=False)
 
 
 def corporate_profile() -> dict:
