@@ -144,6 +144,58 @@ const fill=new THREE.PointLight(0x13cfff,42,44,2);fill.position.set(0,5,-3);scen
 const warm=new THREE.PointLight(0xff9f5e,20,30,2);warm.position.set(8,4,1);scene.add(warm);
 const mat=(color,metalness=.35,roughness=.45,emissive=0,ei=0)=>new THREE.MeshStandardMaterial({color,metalness,roughness,emissive,emissiveIntensity:ei});
 const M={floor:mat(0x111d2b,.78,.19),wall:mat(0x101b2a,.72,.3),dark:mat(0x080f1b,.5,.38),metal:mat(0x526b7e,.86,.2),cyan:mat(0x1c6178,.65,.22,0x073e55,.85),light:mat(0x51e8ff,.25,.18,0x12bfe9,2.8),gold:mat(0xffb36c,.55,.2,0x87400e,1.6),glass:new THREE.MeshPhysicalMaterial({color:0x163a50,metalness:.52,roughness:.08,transparent:true,opacity:.32,transmission:.2,thickness:.35,clearcoat:1}),white:mat(0xb8d9e8,.25,.32,0x18364a,.35)};
+
+/* GHOSTCORP ATRIUM REFLECTION ENVIRONMENT
+   A single precomputed studio-style environment gives metal, glass and polished stone
+   coherent reflections without adding real-time point lights or per-frame GPU work. */
+function ghostcorpAtriumEnvironment(){
+ const canvas=document.createElement('canvas');canvas.width=1024;canvas.height=512;
+ const ctx=canvas.getContext('2d');
+ const sky=ctx.createLinearGradient(0,0,0,512);
+ sky.addColorStop(0,'#07111f');sky.addColorStop(.34,'#18384e');sky.addColorStop(.52,'#31576a');sky.addColorStop(.7,'#10283b');sky.addColorStop(1,'#040b15');
+ ctx.fillStyle=sky;ctx.fillRect(0,0,1024,512);
+ // Ceiling coffers and broad softbox reflections.
+ for(let i=0;i<8;i++){
+  const x=36+i*128;
+  const glow=ctx.createLinearGradient(x,35,x+74,170);
+  glow.addColorStop(0,'rgba(198,239,255,.04)');glow.addColorStop(.5,'rgba(210,245,255,.72)');glow.addColorStop(1,'rgba(92,185,220,.06)');
+  ctx.fillStyle=glow;ctx.fillRect(x,34,74,138);
+  ctx.fillStyle='rgba(224,248,255,.48)';ctx.fillRect(x+8,50,58,4);
+ }
+ // Distant glass wall with a cool horizon and warm architectural accents.
+ const horizon=ctx.createLinearGradient(0,238,0,365);
+ horizon.addColorStop(0,'rgba(75,174,211,.03)');horizon.addColorStop(.48,'rgba(106,194,222,.36)');horizon.addColorStop(1,'rgba(4,16,29,.05)');
+ ctx.fillStyle=horizon;ctx.fillRect(0,238,1024,127);
+ for(let i=0;i<13;i++){
+  const x=18+i*82;
+  ctx.fillStyle='rgba(145,210,232,.22)';ctx.fillRect(x,205,3,168);
+  ctx.fillStyle='rgba(255,185,122,.32)';ctx.fillRect(x+5,286,2,48);
+ }
+ const warm=ctx.createRadialGradient(790,255,8,790,255,190);
+ warm.addColorStop(0,'rgba(255,178,111,.48)');warm.addColorStop(1,'rgba(255,178,111,0)');
+ ctx.fillStyle=warm;ctx.fillRect(590,70,400,360);
+ // Low-level floor bounce creates a readable reflection gradient.
+ const floor=ctx.createLinearGradient(0,370,0,512);
+ floor.addColorStop(0,'rgba(91,181,210,.08)');floor.addColorStop(.5,'rgba(55,112,139,.2)');floor.addColorStop(1,'rgba(2,9,17,.1)');
+ ctx.fillStyle=floor;ctx.fillRect(0,370,1024,142);
+ const texture=new THREE.CanvasTexture(canvas);
+ texture.mapping=THREE.EquirectangularReflectionMapping;
+ texture.colorSpace=THREE.SRGBColorSpace;
+ texture.generateMipmaps=true;
+ texture.minFilter=THREE.LinearMipmapLinearFilter;
+ texture.magFilter=THREE.LinearFilter;
+ texture.needsUpdate=true;
+ return texture;
+}
+const ghostcorpAtriumEnvironmentMap=ghostcorpAtriumEnvironment();
+scene.environment=ghostcorpAtriumEnvironmentMap;
+scene.environmentIntensity=.78;
+M.metal.envMapIntensity=1.05;
+M.floor.envMapIntensity=.9;
+M.wall.envMapIntensity=.62;
+M.glass.envMapIntensity=1.15;
+M.white.envMapIntensity=.8;
+
 const remoteWorldRoot=new THREE.Group();let remoteWorldRevisionKey='';
 const remotePalette=[0x51e8ff,0xffb36c,0x8c9bff,0x7ee0b0,0xb8d9e8];
 function boundedVector(value,fallback,min=-100,max=100){if(!Array.isArray(value)||value.length!==3)return fallback;return value.map((v,i)=>Number.isFinite(Number(v))?THREE.MathUtils.clamp(Number(v),min,max):fallback[i]);}
@@ -682,31 +734,6 @@ addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updat
 status.textContent='3D WORLD READY · WEBXR CHECKING';
 if(navigator.xr)navigator.xr.isSessionSupported('immersive-vr').then(ok=>status.textContent=ok?'QUEST WEBXR READY':'3D READY · OPEN ON QUEST 3').catch(()=>status.textContent='3D WORLD READY');else status.textContent='3D WORLD READY · OPEN ON QUEST 3';
 
-async function connectPrivateAgentPresence(){
- const statusEl=document.getElementById("agentStatus");
- const signIn=document.getElementById("ownerSignIn");
- signIn.hidden=true;
- try{
-  const response=await fetch("/auth/status",{credentials:"same-origin",cache:"no-store"});
-  const type=response.headers.get("content-type")||"";
-  if(!response.ok||!type.includes("application/json"))throw new Error("No same-origin API route");
-  const config=await response.json();
-  if(!config.configured){statusEl.textContent="BACKEND ROUTE FOUND · OWNER SIGN-IN NOT CONFIGURED";return;}
-  const authResponse=await fetch("/auth/me",{credentials:"same-origin",cache:"no-store"});
-  if(!authResponse.ok)throw new Error("Owner session endpoint unavailable");
-  const auth=await authResponse.json();
-  if(!auth.authenticated){statusEl.textContent="PRIVATE AGENT DATA LOCKED";signIn.hidden=false;return;}
-  const snapshotResponse=await fetch("/api/world/snapshot",{credentials:"same-origin",cache:"no-store"});
-  if(!snapshotResponse.ok)throw new Error("Private world API is unavailable");
-  const data=await snapshotResponse.json();
-  const counts=data.counts||{total:0,live:0,simulated:0};
-  statusEl.textContent="AGENTS "+counts.total+" · LIVE "+counts.live+" · SIMULATED "+counts.simulated;
- }catch(error){
-  statusEl.textContent="BACKEND NOT DEPLOYED · PRIVATE DATA UNAVAILABLE";
-  signIn.hidden=true;
- }
-}
-connectPrivateAgentPresence();
 </script>
 <script src="./world-connection.js" defer></script>
 </body>
