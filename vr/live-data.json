@@ -1,14 +1,53 @@
 {
- "generated_at": "2026-11-29T22:35:43.052503Z",
+ "generated_at": "2026-11-29T22:46:22.960577Z",
  "metrics": {
   "leads_total": 24579,
   "leads_today": 136,
   "ideas_built": 167,
-  "ideas_total": 252,
+  "ideas_total": 253,
   "outreach_sent_total": 1186,
   "outreach_sent_today": 5,
   "micro_drafts_total": 1374
  },
+ "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Herba Kare",
+   "text": "Filed lead: Herba Kare",
+   "at": "2026-11-29T22:46:23Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act High-Risk Agent Dossie\u2026",
+   "text": "Filed invention: EU AI Act High-Risk Agent Dossier Builder",
+   "at": "2026-11-29T22:33:15Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Sidecar \u2014 Runtime\u2026",
+   "text": "Filed invention: AI Agent Audit Sidecar \u2014 Runtime Evidence Collector",
+   "at": "2026-11-29T22:15:42Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Classification &\u2026",
+   "text": "Filed invention: EU AI Act Agent Classification & Conformity Kit",
+   "at": "2026-11-29T22:01:06Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Evidence Pack Generator",
+   "text": "Filed invention: AI Agent Evidence Pack Generator",
+   "at": "2026-11-29T21:58:51Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent Compliance Playb\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Playbook Kit",
+   "at": "2026-11-29T21:28:24Z"
+  }
+ ],
+ "last_activity": "2026-11-29T22:46:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
