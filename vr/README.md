@@ -35,6 +35,10 @@ The existing website's immersive experience lives at /vr/ and is designed for th
 - Meta's official distribution options are hosted WebXR and a separately packaged Quest PWA. A signed Quest package requires Meta developer setup, signing, and testing; a website cannot silently install an APK onto the headset.
 - See [INSTALL_AND_UPDATE.md](INSTALL_AND_UPDATE.md) for the exact update flow and remaining packaging gates.
 
+## Visual quality and Meta Quest release target
+
+See [QUALITY_AND_META_RELEASE_PLAN.md](QUALITY_AND_META_RELEASE_PLAN.md) for the premium 3D art direction, Quest performance standards, first atrium vertical slice, native-app path, and Meta review gates. The first rendering pass now adds a precomputed studio reflection environment for atrium materials. The curated [atrium asset manifest](assets/atrium/asset-manifest.json) records CC0 model/HDRI candidates; those candidates are not yet imported into the running scene. The current site remains a WebXR browser experience; it is not represented as a Meta Horizon Store-approved app.
+
 ## Important limits
 
 - The VR page is a browser-based WebXR workspace, not a native Quest APK.
