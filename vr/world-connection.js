@@ -1,18 +1,24 @@
-// GhostCorp Quest owner-only agent presence bridge.
-// Private world data is fetched from the backend only after the verified
-// owner session is confirmed. Never cache private snapshots in localStorage.
+// GhostCorp Quest owner-only world bridge.
+// Private world data is fetched only after the server confirms the owner session.
+// Never expose the backend bearer token or persist private snapshots in browser storage.
 const statusNode = document.getElementById("agentStatus");
 const signInLink = document.getElementById("ownerSignIn");
 const POLL_MS = 15000;
 let stopped = false;
 let timer = null;
 let inFlight = false;
+let eventCursor = null;
 
 function label(value) {
   if (statusNode) statusNode.textContent = value;
 }
 function showSignIn(show) {
   if (signInLink) signInLink.hidden = !show;
+}
+function publishEmptyWorld() {
+  window.dispatchEvent(new CustomEvent("ghostcorp:world-snapshot", {
+    detail: { schema_version: 1, entities: [], count: 0, event_cursor: 0 }
+  }));
 }
 async function getJson(path) {
   const response = await fetch(path, {
@@ -28,36 +34,59 @@ async function getJson(path) {
   if (!type.includes("application/json")) throw new Error("BACKEND_NOT_JSON");
   return response.json();
 }
+function countSceneObjects(entities) {
+  return entities.reduce((total, entity) => {
+    if (entity?.entity_type !== "scene" || !entity.data || typeof entity.data !== "object") return total;
+    return total + (Array.isArray(entity.data.objects) ? entity.data.objects.length : 0);
+  }, 0);
+}
 async function syncOnce() {
   const config = await getJson("/auth/status");
   if (!config || config.configured !== true) {
+    eventCursor = null;
     showSignIn(false);
     label("BACKEND ROUTE FOUND · OWNER SIGN-IN NOT CONFIGURED");
-    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-      detail: { authenticated: false, agents: [], counts: { total: 0, live: 0, simulated: 0 } }
-    }));
+    publishEmptyWorld();
     return;
   }
+
   const auth = await getJson("/auth/me");
   if (!auth || auth.authenticated !== true) {
+    eventCursor = null;
     showSignIn(true);
-    label("OWNER SIGN-IN REQUIRED · PRIVATE AGENT DATA LOCKED");
-    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-      detail: { authenticated: false, agents: [], counts: { total: 0, live: 0, simulated: 0 } }
-    }));
+    label("OWNER SIGN-IN REQUIRED · PRIVATE WORLD LOCKED");
+    publishEmptyWorld();
     return;
   }
 
   showSignIn(false);
-  const snapshot = await getJson("/api/world/snapshot");
-  if (!snapshot || !Array.isArray(snapshot.agents) || !snapshot.counts) {
+
+  // Fetch incremental events before the snapshot. The snapshot remains the
+  // authoritative render state; events are notifications for other UI modules.
+  if (eventCursor !== null) {
+    try {
+      const eventBatch = await getJson("/api/vr/events?after=" + encodeURIComponent(String(eventCursor)));
+      if (eventBatch && Array.isArray(eventBatch.items)) {
+        for (const item of eventBatch.items) {
+          window.dispatchEvent(new CustomEvent("ghostcorp:world-event", { detail: item }));
+          if (Number.isSafeInteger(item.seq)) eventCursor = Math.max(eventCursor, item.seq);
+        }
+      }
+    } catch (error) {
+      // Snapshot synchronization can still succeed if the event feed is temporarily unavailable.
+    }
+  }
+
+  const snapshot = await getJson("/api/vr/world/snapshot");
+  if (!snapshot || !Array.isArray(snapshot.entities) || !Number.isSafeInteger(snapshot.event_cursor)) {
     throw new Error("INVALID_WORLD_SNAPSHOT");
   }
-  const counts = snapshot.counts;
-  label("AGENTS " + counts.total + " · LIVE " + counts.live + " · SIMULATED " + counts.simulated);
-  window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-    detail: { authenticated: true, ...snapshot }
-  }));
+  window.dispatchEvent(new CustomEvent("ghostcorp:world-snapshot", { detail: snapshot }));
+  eventCursor = Math.max(eventCursor ?? 0, snapshot.event_cursor);
+
+  const scenes = snapshot.entities.filter(entity => entity?.entity_type === "scene").length;
+  const objects = countSceneObjects(snapshot.entities);
+  label("OWNER VERIFIED · SCENES " + scenes + " · WORLD OBJECTS " + objects);
 }
 async function tick() {
   if (stopped || inFlight) return;
@@ -66,14 +95,13 @@ async function tick() {
     await syncOnce();
   } catch (error) {
     if (String(error.message).includes("OWNER_SESSION_REQUIRED")) {
+      eventCursor = null;
       showSignIn(true);
-      label("OWNER SIGN-IN REQUIRED · PRIVATE AGENT DATA LOCKED");
-      window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-        detail: { authenticated: false, agents: [], counts: { total: 0, live: 0, simulated: 0 } }
-      }));
+      label("OWNER SIGN-IN REQUIRED · PRIVATE WORLD LOCKED");
+      publishEmptyWorld();
     } else {
       showSignIn(false);
-      label("BACKEND UNAVAILABLE · PRIVATE DATA NOT CACHED");
+      label("BACKEND UNAVAILABLE · PRIVATE WORLD NOT CACHED");
     }
   } finally {
     inFlight = false;
