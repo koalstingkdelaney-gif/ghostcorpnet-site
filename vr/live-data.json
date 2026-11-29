@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-29T22:46:58.008426Z",
+ "generated_at": "2026-11-29T22:58:48.031588Z",
  "metrics": {
   "leads_total": 24582,
   "leads_today": 139,
   "ideas_built": 167,
-  "ideas_total": 253,
+  "ideas_total": 254,
   "outreach_sent_total": 1186,
   "outreach_sent_today": 5,
   "micro_drafts_total": 1374
@@ -83,12 +83,217 @@
    "at": "2026-11-29T17:17:56Z"
   },
   {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-11-29T16:40:43.633Z"
+  },
+  {
    "bot": "Jarvis",
    "label": "Sent pitch to promenaut.ai",
    "text": "Sent pitch to promenaut.ai",
    "at": "2026-11-29T16:35:23.019393Z"
   }
  ],
+ "outputs": {
+  "Puck": [
+   {
+    "title": "AI Agent Evidence Pack Generator",
+    "at": "2026-11-29T21:58:51Z"
+   },
+   {
+    "title": "EU AI Act Article 14 Automated Evidence Logger",
+    "at": "2026-11-29T18:43:53Z"
+   },
+   {
+    "title": "Autonomous AI Agent Hallucination Insurance & Rollback Engi\u2026",
+    "at": "2026-11-29T15:44:01Z"
+   }
+  ],
+  "Forge": [
+   {
+    "title": "Autonomous AI Agent Failover & Circuit-Breaker Kit",
+    "at": "2026-11-29T17:17:56Z"
+   },
+   {
+    "title": "Autonomous AI Agent Failover & Circuit Breaker Toolkit",
+    "at": "2026-11-29T15:13:07Z"
+   },
+   {
+    "title": "Autonomous AI Agent Circuit Breaker & Fallback Engine",
+    "at": "2026-11-29T12:19:57Z"
+   }
+  ],
+  "Vesper": [
+   {
+    "title": "EU AI Act Article 14 Emergency Rollback Playbook ($99)",
+    "at": "2026-11-29T19:18:22Z"
+   },
+   {
+    "title": "Autonomous AI Agent Failover & Circuit-Breaker Kit",
+    "at": "2026-11-29T17:18:12Z"
+   },
+   {
+    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
+    "at": "2026-11-29T15:13:13Z"
+   }
+  ],
+  "Lexicon": [
+   {
+    "title": "EU AI Act Article 14 Human Oversight Evidence Kit",
+    "at": "2026-11-29T19:17:47Z"
+   },
+   {
+    "title": "EU AI Act Article 14 Human-Oversight Evidence Pack",
+    "at": "2026-11-29T18:31:50Z"
+   },
+   {
+    "title": "Autonomous AI Agent Data Privacy & PII Redaction Middleware",
+    "at": "2026-11-29T14:09:59Z"
+   }
+  ],
+  "Ultron": [
+   {
+    "title": "AI Agent Audit Sidecar \u2014 Runtime Evidence Collector",
+    "at": "2026-11-29T22:15:42Z"
+   },
+   {
+    "title": "AI Agent Audit Evidence Engine",
+    "at": "2026-11-29T21:37:55Z"
+   },
+   {
+    "title": "Neural Compliance Risk Detector",
+    "at": "2026-11-29T20:45:48Z"
+   }
+  ],
+  "Reel": [
+   {
+    "title": "EU AI Act High-Risk Agent Dossier Builder",
+    "at": "2026-11-29T22:33:15Z"
+   },
+   {
+    "title": "Autonomous AI Agent Incident-Response Runbook Kit",
+    "at": "2026-11-29T20:26:03Z"
+   },
+   {
+    "title": "Ghostcorpnet Product Link Harvester",
+    "at": "2026-11-29T19:19:17Z"
+   }
+  ],
+  "Cut": [
+   {
+    "title": "Autonomous AI Agent Spend & Permission Guardrail Kit",
+    "at": "2026-11-29T19:52:43Z"
+   },
+   {
+    "title": "EU AI Act Article 14 Oversight Kit",
+    "at": "2026-11-29T18:45:18Z"
+   },
+   {
+    "title": "Autonomous AI Agent Secret & Credential Leakage Scanner",
+    "at": "2026-11-29T15:44:23Z"
+   }
+  ],
+  "Stage": [
+   {
+    "title": "AI Agent Permission & Spend Governance Kit",
+    "at": "2026-11-29T21:27:54Z"
+   },
+   {
+    "title": "EU AI Act Article 14 Compliance Evidence Generator",
+    "at": "2026-11-29T19:19:46Z"
+   },
+   {
+    "title": "Autonomous AI Agent Secret-Leak & Credential Vault Protector",
+    "at": "2026-11-29T17:18:37Z"
+   }
+  ],
+  "Sieve": [
+   {
+    "title": "EU AI Act Agent Classification & Conformity Kit",
+    "at": "2026-11-29T22:01:06Z"
+   },
+   {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-11-29T18:46:17Z"
+   },
+   {
+    "title": "Autonomous AI Agent Spend & Rate-Limit Governance Kit",
+    "at": "2026-11-29T16:46:12Z"
+   }
+  ],
+  "Angle": [
+   {
+    "title": "EU AI Act Agent Compliance Playbook Kit",
+    "at": "2026-11-29T21:28:24Z"
+   },
+   {
+    "title": "Enterprise AI Agent API Cost & Rate-Limit Governor",
+    "at": "2026-11-29T17:18:55Z"
+   },
+   {
+    "title": "Autonomous AI Agent Immutable Audit Log Suite",
+    "at": "2026-11-29T16:15:37Z"
+   }
+  ],
+  "Dork Scouts": [
+   {
+    "title": "Lead: Mosaic Coffee Roasters",
+    "at": "2026-11-29T22:46:23Z"
+   },
+   {
+    "title": "Lead: PeekRoot Wellness",
+    "at": "2026-11-29T22:46:23Z"
+   },
+   {
+    "title": "Lead: Herba Kare",
+    "at": "2026-11-29T22:46:23Z"
+   }
+  ],
+  "Jarvis": [
+   {
+    "title": "Pitch to promenaut.ai",
+    "at": "2026-11-29T16:35:23.019393Z"
+   },
+   {
+    "title": "Pitch to lorikeetsecurity.com",
+    "at": "2026-11-29T16:35:17.482340Z"
+   },
+   {
+    "title": "Pitch to santehq.com",
+    "at": "2026-11-29T16:35:09.909835Z"
+   }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261129-025",
+    "at": "2026-11-29T20:42:19.804692Z"
+   },
+   {
+    "title": "Brief LD-20261129-024",
+    "at": "2026-11-29T20:42:19.804692Z"
+   },
+   {
+    "title": "Brief LD-20261129-024",
+    "at": "2026-11-29T20:42:19.804692Z"
+   }
+  ]
+ },
+ "totals": {
+  "Puck": 1594,
+  "Forge": 1866,
+  "Vesper": 1585,
+  "Lexicon": 1548,
+  "Ultron": 1211,
+  "Reel": 1661,
+  "Cut": 1508,
+  "Stage": 1521,
+  "Sieve": 1657,
+  "Angle": 1131,
+  "Dork Scouts": 22749,
+  "Jarvis": 1186,
+  "Google Geek Crew": 1331
+ },
  "last_activity": "2026-11-29T22:46:23Z",
  "revenue": {
   "orders_total": 2,
