@@ -1,4 +1,4 @@
-const VERSION="ghostcorp-vr-v2";
+const VERSION="ghostcorp-vr-v3";
 const PRECACHE=[
  "./",
  "./index.html",
