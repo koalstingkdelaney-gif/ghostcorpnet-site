@@ -2,6 +2,15 @@
 
 Status: requirements and delivery plan. This document does not claim the current WebXR build is photorealistic, native, store-approved, or certified.
 
+## Current implementation checkpoint — 2026-11-29
+
+- Implemented: a single precomputed studio-style reflection environment is now assigned to the existing Three.js scene. It improves the material response of metal, glass, and polished surfaces without adding per-frame lighting work.
+- Implemented: removed the duplicate legacy private-presence poller from the Quest scene; the owner-authenticated world bridge remains the single synchronization path.
+- Implemented: added a provenance-first atrium asset manifest with CC0 model/HDRI candidates and a smoke-test policy that rejects runtime hotlinking and unverified imports.
+- Automated verification: the VR smoke workflow passed on commit `96c56310bcfcf9a72043c5c41b99dff88053be76`. The asset-manifest additions are newer and their workflow result must be checked separately.
+- Not yet implemented: imported authored GLB hero assets, final HDRI, baked lighting, physical Quest visual/performance capture, and the completed atrium vertical slice.
+
+
 ## Product target
 
 GhostCorp is a persistent, navigable business virtual world, not a static 3D landing page and not a conventional game. The visual target is a premium cinematic science-fiction environment: believable scale, authored architecture, coherent material response, intentional composition, atmospheric depth, natural motion, and readable spatial interfaces.
