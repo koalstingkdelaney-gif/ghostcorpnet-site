@@ -1,15 +1,28 @@
 {
- "generated_at": "2026-11-29T23:04:52.745420Z",
+ "ok": true,
+ "generated_at": "2026-11-29T23:09:34.479143Z",
  "metrics": {
   "leads_total": 24582,
   "leads_today": 139,
-  "ideas_built": 167,
-  "ideas_total": 254,
+  "ideas_built": 168,
+  "ideas_total": 255,
   "outreach_sent_total": 1186,
   "outreach_sent_today": 5,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Incident Response Runbook",
+   "at": "2026-11-29T23:07:09Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act High-Risk Agent Incide\u2026",
+   "text": "Filed invention: EU AI Act High-Risk Agent Incident Response Kit",
+   "at": "2026-11-29T23:06:39Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Observability & Audit T\u2026",
@@ -27,12 +40,6 @@
    "label": "Filed: EU AI Act High-Risk Agent Dossie\u2026",
    "text": "Filed invention: EU AI Act High-Risk Agent Dossier Builder",
    "at": "2026-11-29T22:33:15Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent Classification &\u2026",
-   "text": "Filed invention: EU AI Act Agent Classification & Conformity Kit",
-   "at": "2026-11-29T22:01:06Z"
   },
   {
    "bot": "Puck",
@@ -57,12 +64,6 @@
    "label": "Filed brief LD-20261129-025",
    "text": "Filed lead brief LD-20261129-025",
    "at": "2026-11-29T20:42:19.804692Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Permission Guardrail Kit",
-   "at": "2026-11-29T19:52:43Z"
   },
   {
    "bot": "Vesper",
@@ -182,16 +183,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act High-Risk Agent Incident Response Kit",
+    "at": "2026-11-29T23:06:39Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Permission Guardrail Kit",
     "at": "2026-11-29T19:52:43Z"
    },
    {
     "title": "EU AI Act Article 14 Oversight Kit",
     "at": "2026-11-29T18:45:18Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret & Credential Leakage Scanner",
-    "at": "2026-11-29T15:44:23Z"
    }
   ],
   "Stage": [
@@ -210,16 +211,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9 Incident Response Runbook",
+    "at": "2026-11-29T23:07:09Z"
+   },
+   {
     "title": "EU AI Act Agent Classification & Conformity Kit",
     "at": "2026-11-29T22:01:06Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-11-29T18:46:17Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Rate-Limit Governance Kit",
-    "at": "2026-11-29T16:46:12Z"
    }
   ],
   "Angle": [
@@ -286,15 +287,15 @@
   "Lexicon": 1548,
   "Ultron": 1212,
   "Reel": 1661,
-  "Cut": 1508,
+  "Cut": 1509,
   "Stage": 1521,
-  "Sieve": 1657,
+  "Sieve": 1658,
   "Angle": 1131,
   "Dork Scouts": 22749,
   "Jarvis": 1186,
   "Google Geek Crew": 1331
  },
- "last_activity": "2026-11-29T22:59:42Z",
+ "last_activity": "2026-11-29T23:07:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
