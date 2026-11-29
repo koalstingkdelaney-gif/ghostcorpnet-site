@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-11-29T23:35:07.012113Z",
+ "generated_at": "2026-11-29T23:50:16.020529Z",
  "metrics": {
-  "leads_total": 24594,
-  "leads_today": 151,
-  "ideas_built": 168,
-  "ideas_total": 256,
+  "leads_total": 24600,
+  "leads_today": 157,
+  "ideas_built": 169,
+  "ideas_total": 257,
   "outreach_sent_total": 1186,
   "outreach_sent_today": 5,
   "micro_drafts_total": 1374
@@ -13,9 +13,39 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Justin Braun - 85W Real Est\u2026",
-   "text": "Filed lead: Justin Braun - 85W Real Estate",
-   "at": "2026-11-29T23:18:48Z"
+   "label": "Filed lead: Signora Jewels",
+   "text": "Filed lead: Signora Jewels",
+   "at": "2026-11-29T23:45:28Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook Kit",
+   "at": "2026-11-29T23:41:11Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Evidence Pack Gene\u2026",
+   "text": "Filed invention: AI Compliance Evidence Pack Generator",
+   "at": "2026-11-29T23:40:39Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Gumroad Link Verifier",
+   "text": "Filed invention: Gumroad Link Verifier",
+   "at": "2026-11-29T23:40:00Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
+   "at": "2026-11-29T23:39:00Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Incident Response Runbook",
+   "at": "2026-11-29T23:38:16Z"
   },
   {
    "bot": "Sieve",
@@ -30,28 +60,10 @@
    "at": "2026-11-29T23:06:39Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Observability & Audit T\u2026",
-   "text": "Filed invention: AI Agent Observability & Audit Trail Engine",
-   "at": "2026-11-29T22:59:42Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act High-Risk Agent Dossie\u2026",
-   "text": "Filed invention: EU AI Act High-Risk Agent Dossier Builder",
-   "at": "2026-11-29T22:33:15Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Evidence Pack Generator",
    "text": "Filed invention: AI Agent Evidence Pack Generator",
    "at": "2026-11-29T21:58:51Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Compliance Playb\u2026",
-   "text": "Filed invention: EU AI Act Agent Compliance Playbook Kit",
-   "at": "2026-11-29T21:28:24Z"
   },
   {
    "bot": "Stage",
@@ -70,18 +82,6 @@
    "label": "Filed: EU AI Act Article 14 Emergency R\u2026",
    "text": "Filed invention: EU AI Act Article 14 Emergency Rollback Playbook ($99)",
    "at": "2026-11-29T19:18:22Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Evidence Kit",
-   "at": "2026-11-29T19:17:47Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Circuit-Breaker Kit",
-   "at": "2026-11-29T17:17:56Z"
   },
   {
    "bot": "ChatGPT",
@@ -113,16 +113,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Spend & Permission Dashboard",
+    "at": "2026-11-29T23:39:00Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Circuit-Breaker Kit",
     "at": "2026-11-29T17:17:56Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Circuit Breaker Toolkit",
     "at": "2026-11-29T15:13:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Fallback Engine",
-    "at": "2026-11-29T12:19:57Z"
    }
   ],
   "Vesper": [
@@ -141,19 +141,23 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 9 Incident Response Runbook",
+    "at": "2026-11-29T23:38:16Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Evidence Kit",
     "at": "2026-11-29T19:17:47Z"
    },
    {
     "title": "EU AI Act Article 14 Human-Oversight Evidence Pack",
     "at": "2026-11-29T18:31:50Z"
-   },
-   {
-    "title": "Autonomous AI Agent Data Privacy & PII Redaction Middleware",
-    "at": "2026-11-29T14:09:59Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "AI Compliance Evidence Pack Generator",
+    "at": "2026-11-29T23:40:39Z"
+   },
    {
     "title": "AI Agent Observability & Audit Trail Engine",
     "at": "2026-11-29T22:59:42Z"
@@ -161,13 +165,13 @@
    {
     "title": "AI Agent Audit Sidecar \u2014 Runtime Evidence Collector",
     "at": "2026-11-29T22:15:42Z"
-   },
-   {
-    "title": "AI Agent Audit Evidence Engine",
-    "at": "2026-11-29T21:37:55Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Gumroad Link Verifier",
+    "at": "2026-11-29T23:40:00Z"
+   },
    {
     "title": "EU AI Act High-Risk Agent Dossier Builder",
     "at": "2026-11-29T22:33:15Z"
@@ -175,10 +179,6 @@
    {
     "title": "Autonomous AI Agent Incident-Response Runbook Kit",
     "at": "2026-11-29T20:26:03Z"
-   },
-   {
-    "title": "Ghostcorpnet Product Link Harvester",
-    "at": "2026-11-29T19:19:17Z"
    }
   ],
   "Cut": [
@@ -225,30 +225,30 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Incident Response Playbook Kit",
+    "at": "2026-11-29T23:41:11Z"
+   },
+   {
     "title": "EU AI Act Agent Compliance Playbook Kit",
     "at": "2026-11-29T21:28:24Z"
    },
    {
     "title": "Enterprise AI Agent API Cost & Rate-Limit Governor",
     "at": "2026-11-29T17:18:55Z"
-   },
-   {
-    "title": "Autonomous AI Agent Immutable Audit Log Suite",
-    "at": "2026-11-29T16:15:37Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Christina Gangwer - Sell With Jones",
-    "at": "2026-11-29T23:18:48Z"
+    "title": "Lead: Korean Skincare Pakistan",
+    "at": "2026-11-29T23:45:28Z"
    },
    {
-    "title": "Lead: Elle Winslow - The Stewart Home Group",
-    "at": "2026-11-29T23:18:48Z"
+    "title": "Lead: Favorite Goods",
+    "at": "2026-11-29T23:45:28Z"
    },
    {
-    "title": "Lead: Gl\u014d Medical Aesthetics",
-    "at": "2026-11-29T23:18:48Z"
+    "title": "Lead: The Dog Hub Co",
+    "at": "2026-11-29T23:45:28Z"
    }
   ],
   "Jarvis": [
@@ -282,20 +282,20 @@
  },
  "totals": {
   "Puck": 1594,
-  "Forge": 1866,
+  "Forge": 1867,
   "Vesper": 1585,
-  "Lexicon": 1548,
-  "Ultron": 1212,
-  "Reel": 1661,
+  "Lexicon": 1549,
+  "Ultron": 1213,
+  "Reel": 1662,
   "Cut": 1509,
   "Stage": 1521,
   "Sieve": 1658,
-  "Angle": 1131,
-  "Dork Scouts": 22761,
+  "Angle": 1132,
+  "Dork Scouts": 22767,
   "Jarvis": 1186,
   "Google Geek Crew": 1331
  },
- "last_activity": "2026-11-29T23:18:48Z",
+ "last_activity": "2026-11-29T23:45:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
