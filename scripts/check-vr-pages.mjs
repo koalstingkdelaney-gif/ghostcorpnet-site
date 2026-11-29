@@ -126,7 +126,7 @@ try {
     for (const token of [
       "/auth/status", "/auth/me", "/api/vr/world/snapshot", "/api/vr/events",
       "ghostcorp:world-snapshot", "OWNER SIGN-IN NOT CONFIGURED",
-      "OWNER_SESSION_REQUIRED", "PRIVATE WORLD NOT CACHED", "event_cursor"
+      "OWNER_SESSION_REQUIRED", "PRIVATE WORLD NOT CACHED", "event_cursor",\n      "/api/vr/numerology/guidance", "ghostcorp:numerology-guidance"
     ]) {
       if (!bridge.includes(token)) fail("Quest bridge missing owner-session/world-sync marker: " + token);
     }
