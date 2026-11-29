@@ -27,6 +27,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://ghostcorpnet.com/changelog.html</loc><lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://ghostcorpnet.com/services/ai-break-test.html</loc><lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -51,23 +56,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url>
-    <loc>https://ghostcorpnet.com/playbook.md</loc><lastmod>2026-10-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ghostcorpnet.com/evidence/buyer-demand-ledger.md</loc><lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ghostcorpnet.com/evidence/pricing-and-economics.md</loc><lastmod>2026-09-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  
+
   <url>
     <loc>https://ghostcorpnet.com/articles/tag-synthetic-rows-20261010.html</loc><lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -380,7 +369,6 @@
   <url><loc>https://ghostcorpnet.com/glossary/finlattice/ledger.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://ghostcorpnet.com/glossary/finlattice/velocity-check.html</loc><lastmod>2026-11-20</lastmod></url>
 
-  
   <url><loc>https://ghostcorpnet.com/products/incident-runbook-automator-cli-python/</loc><lastmod>2026-11-06</lastmod><changefreq>monthly</changefreq><image:image><image:loc>https://ghostcorpnet.com/assets/covers/incident-runbook-automator-cli.png</image:loc></image:image></url>
   <url><loc>https://ghostcorpnet.com/products/status-page-starter-kit-html-js/</loc><lastmod>2026-11-06</lastmod><changefreq>monthly</changefreq><image:image><image:loc>https://ghostcorpnet.com/assets/covers/status-page-starter-kit.png</image:loc></image:image></url>
   <url><loc>https://ghostcorpnet.com/products/foia-request-letter-generator-python/</loc><lastmod>2026-11-06</lastmod><changefreq>monthly</changefreq><image:image><image:loc>https://ghostcorpnet.com/assets/covers/foia-request-letter-generator.png</image:loc></image:image></url>
@@ -5658,11 +5646,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://ghostcorpnet.com/sitemap.html</loc><lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+  
   <url>
     <loc>https://ghostcorpnet.com/tools/ai-agent-token-cost-overrun-calculator/</loc><lastmod>2026-11-03</lastmod>
   </url>
@@ -6564,146 +6548,7 @@
     <loc>https://ghostcorpnet.com/articles/ai-agent-governance-committee.html</loc><lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
   </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/edgelattice/stores/robotics-integration/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/manulattice/stores/agvs-amrs/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/manulattice/stores/cobot-deployment/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/agricultural-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/cleaning-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/companion-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/construction-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/end-effectors/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/enterprise-robotics/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/food-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/humanoid-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/inspection-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/logistics-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/mobile-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/retail-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/robot-maintenance/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/robot-programming/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/robot-vision/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/robotics-basics/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/robotics-in-education/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/robotics-regulation/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/security-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/service-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/simulation/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/space-robotics/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/surgical-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/underwater-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ghostcorpnet.com/ecosystems/robotwarden/stores/warehouse-robots/</loc><lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+
 <url>
     <loc>https://ghostcorpnet.com/game/crossfire-city/</loc><lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
