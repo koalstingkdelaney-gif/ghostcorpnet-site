@@ -23,7 +23,7 @@ All /api/v1 routes require Authorization: Bearer <GHOSTCORP_API_TOKEN>. The toke
 
 ## API v1
 
-- GET /api/v1/status — task counts, agent count, world revision and last event.
+- GET /api/v1/status — task counts, agent count, world revision and last event.\n- GET /api/v1/numerology/profile — planned GhostCorp corporate numerology profile.\n- GET /api/v1/numerology/guidance?date=YYYY-MM-DD — optional symbolic daily work theme for Jarvis and VR clients.
 - POST /api/v1/tasks — create a durable queued task.
 - GET /api/v1/tasks — list tasks; optional status and limit.
 - PUT /api/v1/tasks/{id}/checkpoint — persist checkpoint and task status.
@@ -82,3 +82,8 @@ Browser/Quest routes:
 The VR snapshot intentionally returns only world and scene entities; it does not expose task payloads, agent metadata, finance records, or customer records. Never enable permissive CORS or put the bearer token in the Quest bundle.
 
 **Deployment prerequisite:** The static website must route these same-origin paths to the FastAPI backend (or an equivalent trusted gateway) over HTTPS. The OAuth secrets and persistent database volume must be configured in the hosting provider. The repository changes alone do not create that routing, configure OAuth credentials, provision persistent storage, or deploy the backend.
+
+
+## Corporate numerology guidance
+
+The API exposes GhostCorp's planned founding profile and an optional daily theme for Jarvis/VR clients. It uses Pythagorean name/date calculations and labels the planned 2027-01-14 founding date as planned, not legally established. Guidance is symbolic and advisory only. It must never pause essential operations, override safety/security/legal/customer duties, delay verified opportunities, or make financial decisions. No personal birth date is stored in this public repository. All endpoints require the backend bearer token and are not directly callable from browser JavaScript without an owner-authenticated server gateway.
