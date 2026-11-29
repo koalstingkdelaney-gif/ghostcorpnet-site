@@ -92,7 +92,7 @@ def test_quest_gateway_is_private_by_default(monkeypatch, tmp_path):
     assert client.get("/auth/me").json()["authenticated"] is False
     assert client.get("/api/vr/session").status_code == 401
     assert client.get("/api/vr/world/snapshot").status_code == 401
-    assert client.get("/api/vr/events").status_code == 401
+    assert client.get("/api/vr/events").status_code == 401\n    assert client.get("/api/vr/numerology/profile").status_code == 401\n    assert client.get("/api/vr/numerology/guidance").status_code == 401
 
 
 def test_quest_gateway_does_not_claim_oauth_is_configured_without_secrets(monkeypatch, tmp_path):
@@ -122,7 +122,7 @@ def test_owner_vr_snapshot_excludes_non_world_records(monkeypatch, tmp_path):
     import app.vr_auth as vr_auth
     signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
     cookie = {"__Host-ghostcorp_owner": signed}
-    snapshot = client.get("/api/vr/world/snapshot", cookies=cookie)
+    profile = client.get("/api/vr/numerology/profile", cookies=cookie)\n    assert profile.status_code == 200\n    assert profile.json()["name_number"] == 4\n    guidance = client.get("/api/vr/numerology/guidance?date=2027-01-14", cookies=cookie)\n    assert guidance.status_code == 200\n    assert guidance.json()["daily_number"] == 8\n\n    snapshot = client.get("/api/vr/world/snapshot", cookies=cookie)
     assert snapshot.status_code == 200
     entities = snapshot.json()["entities"]
     assert any(item["entity_id"] == "scene:" + scene["scene_id"] for item in entities)
