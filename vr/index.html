@@ -137,12 +137,12 @@ $('#devDownload').onclick=()=>{const n=devFilename.value.trim();if(!/^[a-zA-Z0-9
 $('#devPreview').onclick=()=>{$('#devPreviewFrame').srcdoc=devCode.value;devState.textContent='Preview running in sandboxed frame'};
 devFilename.addEventListener('change',()=>{const v=localStorage.getItem(draftKey());if(v!==null)devCode.value=v});
 
-const scene=new THREE.Scene();scene.background=new THREE.Color(0x070c18);scene.fog=new THREE.FogExp2(0x070c18,.009);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x070c18);scene.fog=new THREE.FogExp2(0x070c18,.0105);
 const camera=new THREE.PerspectiveCamera(72,innerWidth/innerHeight,.08,420);camera.position.set(0,1.68,13);
 const rig=new THREE.Group();rig.add(camera);scene.add(rig);
 const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.4));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;renderer.xr.enabled=true;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.xr.setReferenceSpaceType('local-floor');renderer.domElement.tabIndex=0;stage.appendChild(renderer.domElement);
 scene.add(new THREE.HemisphereLight(0x9edbff,0x101321,1.65));
-const key=new THREE.DirectionalLight(0xc4e8ff,2.1);key.position.set(-8,14,7);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.bias=-0.0004;key.shadow.normalBias=.03;key.shadow.camera.near=1;key.shadow.camera.far=70;key.shadow.camera.left=-34;key.shadow.camera.right=34;key.shadow.camera.top=28;key.shadow.camera.bottom=-28;scene.add(key);
+const key=new THREE.DirectionalLight(0xc4e8ff,2.1);key.position.set(-8,14,7);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.bias=-0.0004;key.shadow.normalBias=.03;key.shadow.camera.near=1;key.shadow.camera.far=70;key.shadow.camera.left=-34;key.shadow.camera.right=34;key.shadow.camera.top=28;key.shadow.camera.bottom=-28;scene.add(key);const rim=new THREE.DirectionalLight(0x7fd4ff,.55);rim.position.set(10,8,-18);scene.add(rim);
 const fill=new THREE.PointLight(0x13cfff,42,44,2);fill.position.set(0,5,-3);scene.add(fill);
 const warm=new THREE.PointLight(0xff9f5e,20,30,2);warm.position.set(8,4,1);scene.add(warm);
 // GHOSTCORP VISUAL SYSTEM V4 — image-based lighting: a generated room
@@ -155,7 +155,7 @@ gcPmrem.dispose();
 function makeSkyTexture(){
  const c=document.createElement('canvas');c.width=4;c.height=512;
  const g=c.getContext('2d');const grad=g.createLinearGradient(0,0,0,512);
- grad.addColorStop(0,'#01030a');grad.addColorStop(.42,'#06182e');grad.addColorStop(.52,'#0d4a66');grad.addColorStop(.58,'#0a2c44');grad.addColorStop(1,'#020409');
+ grad.addColorStop(0,'#01030a');grad.addColorStop(.42,'#06182e');grad.addColorStop(.52,'#0f5f83');grad.addColorStop(.58,'#0a2c44');grad.addColorStop(1,'#020409');
  g.fillStyle=grad;g.fillRect(0,0,4,512);
  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;
 }
@@ -299,6 +299,14 @@ function updateGhostcorpVisuals(dt,now){
   ionGeometry.attributes.position.needsUpdate=true;
   skyway.material.emissiveIntensity=1.1+Math.sin(now*.0012)*.35;
   crownMaterial.emissiveIntensity=1.35+Math.sin(now*.0018)*.3;
+  // V6 motion: reactor rings precess, beams breathe, portal glass pulses,
+  // live pod orbs and the LIVE beacon ring pulse when the feed is fresh.
+  reactor.rotation.y+=dt*.06;
+  beamMat.opacity=.045+Math.sin(now*.0011)*.012;beamWideMat.opacity=.022+Math.sin(now*.0011+1.3)*.008;
+  for(const m of gcPortalMats)m.emissiveIntensity=.7+Math.sin(now*.0014)*.25;
+  for(const b of gcPortalBeams)b.opacity=.028+Math.sin(now*.0014+1)*.01;
+  for(const m of gcLiveOrbs)m.opacity=.65+Math.sin(now*.004)*.3;
+  if(beaconRing)beaconRing.scale.setScalar(1+Math.sin(now*.002)*.07);
 }
 // Conservative DPR guard: don't raise resolution above the existing Quest-friendly cap.
 let gcFrameWindow=0,gcFrameTotal=0,gcCurrentDpr=Math.min(devicePixelRatio,1.4);
@@ -318,7 +326,7 @@ function tube(points,material,r=.025,parent=world){const curve=new THREE.Catmull
 function glowStrip(w,h,d,pos){cube(w,h,d,M.light,pos)}
 // Cinematic organic headquarters: sculpted surfaces, curved ribs and glass.
 const floor=mesh(new THREE.CylinderGeometry(38,39,.7,128,1),M.floor,world,[0,-.38,0]);
-floor.material=new THREE.MeshStandardMaterial({color:0x101e2b,metalness:.62,roughness:.22});
+floor.material=new THREE.MeshStandardMaterial({color:0x101e2b,metalness:.72,roughness:.18});
 floor.material.map=ghostcorpSurfaceMaps.floor;floor.material.map.needsUpdate=true;
 floor.receiveShadow=true;
 for(let r=5;r<=34;r+=3.5){const ring=mesh(new THREE.TorusGeometry(r,.018,8,180),r%7===0?M.cyan:M.metal,world,[0,-.015,0]);ring.rotation.x=Math.PI/2}
@@ -346,7 +354,7 @@ for(let i=0;i<5;i++){
 const ceilingGlow=mesh(new THREE.SphereGeometry(18,48,32,0,Math.PI*2,0,Math.PI*.48),new THREE.MeshBasicMaterial({color:0x123b54,transparent:true,opacity:.12,side:THREE.BackSide}),world,[0,5,-2]);
 // Central reactor with layered translucent glass shells and orbiting energy rings.
 const reactor=new THREE.Group();reactor.position.set(0,3.1,-2);world.add(reactor);
-const reactorGlass=new THREE.MeshPhysicalMaterial({color:0x39dfff,emissive:0x087caa,emissiveIntensity:1.2,metalness:.18,roughness:.08,transmission:.55,transparent:true,opacity:.5,thickness:.8,clearcoat:1});
+const reactorGlass=new THREE.MeshPhysicalMaterial({color:0x39dfff,emissive:0x087caa,emissiveIntensity:1.2,metalness:.18,roughness:.08,transmission:.55,transparent:true,opacity:.5,thickness:.8,clearcoat:1,envMapIntensity:1.5});
 mesh(new THREE.SphereGeometry(1.25,48,36),reactorGlass,reactor);
 mesh(new THREE.SphereGeometry(.62,36,28),new THREE.MeshBasicMaterial({color:0x8af7ff,transparent:true,opacity:.72}),reactor);
 for(let i=0;i<7;i++){const ring=mesh(new THREE.TorusGeometry(1.65+i*.24,.012,6,160),i===3?M.gold:M.light,reactor);ring.rotation.set(.45+i*.24,.3+i*.47,.2+i*.3)}
@@ -355,7 +363,7 @@ for(let i=0;i<36;i++){const a=i*Math.PI*2/36;mesh(new THREE.SphereGeometry(.035,
 // with a glow pool where it lands.
 const beamMat=new THREE.MeshBasicMaterial({color:0x54dcff,transparent:true,opacity:.05,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false});
 const beam=new THREE.Mesh(new THREE.ConeGeometry(2.4,3.1,48,1,true),beamMat);beam.position.set(0,1.55,-2);world.add(beam);
-const beamWide=new THREE.Mesh(new THREE.ConeGeometry(3.6,3.1,48,1,true),new THREE.MeshBasicMaterial({color:0x54dcff,transparent:true,opacity:.025,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false}));beamWide.position.set(0,1.55,-2);world.add(beamWide);
+const beamWideMat=new THREE.MeshBasicMaterial({color:0x54dcff,transparent:true,opacity:.025,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false});const beamWide=new THREE.Mesh(new THREE.ConeGeometry(3.6,3.1,48,1,true),beamWideMat);beamWide.position.set(0,1.55,-2);world.add(beamWide);
 function makeGlowTexture(){
  const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');
  const grad=g.createRadialGradient(128,128,0,128,128,128);
@@ -391,7 +399,28 @@ const rooms={
  fleet:{title:'Fleet Deck',eyebrow:'BOT QUARTERS · ROSTER',copy:'The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is offline, so the roster is shown on standby — no live activity is faked.',pos:[24,1.68,-13],yaw:0}
 };
 const interactables=[];
-function makeLabel(title,sub,header){const c=document.createElement('canvas');c.width=1024;c.height=384;const g=c.getContext('2d');g.fillStyle='#061322';g.fillRect(0,0,1024,384);g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(14,14,996,356);g.fillStyle='#65eaff';g.font='700 30px system-ui';g.fillText(header||'GHOSTCORP  /  DEPARTMENT',48,74);g.fillStyle='#f0f8ff';g.font='700 72px system-ui';g.fillText(title.toUpperCase(),48,180);g.fillStyle='#9fc4d8';g.font='34px system-ui';g.fillText(sub.toUpperCase(),50,245);g.fillStyle='#55e6ff';g.fillRect(50,290,920,5);const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide})}
+function makeLabel(title,sub,header){const c=document.createElement('canvas');c.width=1024;c.height=384;const g=c.getContext('2d');g.fillStyle='#061322';g.fillRect(0,0,1024,384);g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(14,14,996,356);g.fillStyle='#65eaff';g.font='700 32px system-ui';g.fillText(header||'GHOSTCORP  /  DEPARTMENT',48,74);g.fillStyle='#f0f8ff';g.font='700 78px system-ui';g.fillText(title.toUpperCase(),48,180);g.fillStyle='#9fc4d8';g.font='36px system-ui';g.fillText(sub.toUpperCase(),50,245);g.fillStyle='#55e6ff';g.fillRect(50,290,920,5);const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide})}
+// V6 bot boards: same layout as makeLabel plus a live status line, redrawn
+// by gcApplyLive from the snapshot's real per-bot events. Canvas retained.
+const botBoards={};
+function drawBotBoard(b,statusText,statusColor){
+ const rec=botBoards[b.name];if(!rec)return;const g=rec.ctx;
+ g.fillStyle='#061322';g.fillRect(0,0,1024,384);
+ g.strokeStyle='#58e5ff';g.lineWidth=5;g.strokeRect(14,14,996,356);
+ g.fillStyle='#65eaff';g.font='700 32px system-ui';g.fillText('GHOSTCORP  /  FLEET',48,74);
+ g.fillStyle='#f0f8ff';g.font='700 78px system-ui';g.fillText(b.name.toUpperCase(),48,180);
+ g.fillStyle='#9fc4d8';g.font='36px system-ui';g.fillText(b.role.toUpperCase(),50,245);
+ g.fillStyle='#55e6ff';g.fillRect(50,290,920,5);
+ g.fillStyle=statusColor;g.font='700 28px system-ui';g.fillText(statusText.toUpperCase(),50,342);
+ rec.tex.needsUpdate=true;
+}
+function makeBotBoard(b){
+ const c=document.createElement('canvas');c.width=1024;c.height=384;
+ const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
+ botBoards[b.name]={ctx:c.getContext('2d'),tex};
+ drawBotBoard(b,'● STANDBY — NO RECENT ACTIVITY','#ffb020');
+ return new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide});
+}
 // GhostCorp Living AI Core — organic neural canopy, not block geometry.
 const neuralCore=new THREE.Group();neuralCore.position.set(0,0,-2);world.add(neuralCore);
 const corePalette=[new THREE.Color(0x65f4ff),new THREE.Color(0xa38bff),new THREE.Color(0x78ffd5),new THREE.Color(0xffc27c)];
@@ -494,7 +523,7 @@ function portal(key,title,sub,x,z,desc){const group=new THREE.Group();group.posi
  // Elliptical portal arch with layered glass and a luminous inner membrane.
  const arch=mesh(new THREE.TorusGeometry(1.58,.09,16,96),M.light,group,[0,2.15,0]);arch.scale.set(1,1.32,1);arch.rotation.x=Math.PI/2;arch.castShadow=true;
  const inner=mesh(new THREE.TorusGeometry(1.39,.018,8,96),M.gold,group,[0,2.15,-.04]);inner.scale.set(1,1.32,1);inner.rotation.x=Math.PI/2;
- const membrane=mesh(new THREE.CircleGeometry(1.34,64),new THREE.MeshPhysicalMaterial({color:0x1b9dbb,emissive:0x07536d,emissiveIntensity:.7,transparent:true,opacity:.13,side:THREE.DoubleSide,metalness:.4,roughness:.12}),group,[0,2.15,-.09]);
+ const membrane=mesh(new THREE.CircleGeometry(1.34,64),new THREE.MeshPhysicalMaterial({color:0x1b9dbb,emissive:0x07536d,emissiveIntensity:.7,transparent:true,opacity:.13,side:THREE.DoubleSide,metalness:.4,roughness:.12,envMapIntensity:1.5}),group,[0,2.15,-.09]);
  // Portal light shaft: a soft beam rising from the platform through the arch.
  const portalBeam=new THREE.Mesh(new THREE.ConeGeometry(1.5,4.4,32,1,true),new THREE.MeshBasicMaterial({color:0x54dcff,transparent:true,opacity:.03,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false}));portalBeam.position.set(0,2.5,0);group.add(portalBeam);
  const foot=mesh(new THREE.SphereGeometry(.18,20,16),M.light,group,[0,.48,0]);foot.scale.set(1,1.8,1);
@@ -577,7 +606,7 @@ BOTS.forEach((b,i)=>{
  const g=new THREE.Group();g.position.set(x,0,z);world.add(g);
  const podBase=mesh(new THREE.CylinderGeometry(.66,.78,.18,24),M.cyan,g,[0,.09,0]);
  podBase.castShadow=true;
- mesh(new THREE.SphereGeometry(.22,18,14),new THREE.MeshBasicMaterial({color:0x8cefff,transparent:true,opacity:.9}),g,[0,1.15,0]);
+ b.orbMat=new THREE.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.9});mesh(new THREE.SphereGeometry(.22,18,14),b.orbMat,g,[0,1.15,0]);
  const board=mesh(new THREE.PlaneGeometry(1.9,.72),makeLabel(b.name,b.role,'GHOSTCORP  /  FLEET'),g,[0,2.05,0]);
  board.lookAt(24,2.05,-13);
  const hit=mesh(new THREE.CylinderGeometry(1.05,1.05,2.8,12),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),g,[0,1.4,0]);
