@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T21:16:08.321734Z",
+ "generated_at": "2026-11-30T21:30:15.293495Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Compliance Sidecar (ACS) \u2014\u2026",
+   "text": "Filed invention: Agent Compliance Sidecar (ACS) \u2014 Runtime Audit Stream for AI Agents",
+   "at": "2026-11-30T21:16:45Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Compliance Sidecar (ACS) \u2014\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 9 Incident-Res\u2026",
    "text": "Filed invention: EU AI Act Article 9 Incident-Response Runbook",
    "at": "2026-11-30T19:33:39Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Mesh Article 9 Log-Aggrega\u2026",
-   "text": "Filed invention: Agent-Mesh Article 9 Log-Aggregator CLI",
-   "at": "2026-11-30T18:59:11Z"
   },
   {
    "bot": "Cut",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Compliance Sidecar (ACS) \u2014 Runtime Audit Stream for A\u2026",
+    "at": "2026-11-30T21:16:45Z"
+   },
+   {
     "title": "Agent-Mesh Article 9 Log-Aggregator CLI",
     "at": "2026-11-30T18:59:11Z"
    },
    {
     "title": "AI Agent Log Integrity Verifier CLI",
     "at": "2026-11-30T17:53:07Z"
-   },
-   {
-    "title": "EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
-    "at": "2026-11-30T16:57:23Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1680,
   "Cut": 1527,
   "Stage": 1539,
-  "Sieve": 1676,
+  "Sieve": 1677,
   "Angle": 1150,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T21:15:44Z",
+ "last_activity": "2026-11-30T21:16:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
