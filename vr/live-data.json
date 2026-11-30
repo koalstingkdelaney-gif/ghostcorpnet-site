@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T01:25:25.289208Z",
+ "generated_at": "2026-11-30T01:40:36.583016Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 174,
-  "ideas_total": 264,
+  "ideas_built": 175,
+  "ideas_total": 265,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 9 Automated Au\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Automated Audit Log-Exporter",
+   "at": "2026-11-30T01:28:09Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 9 Evidence-Cap\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Evidence-Capture Middleware",
+   "at": "2026-11-30T01:27:56Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-to-Audit Incident Response\u2026",
+   "text": "Filed invention: Agent-to-Audit Incident Response Kit",
+   "at": "2026-11-30T01:27:47Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Incident Response: Aut\u2026",
+   "text": "Filed invention: EU AI Act Incident Response: Automated Evidence Capture Kit",
+   "at": "2026-11-30T01:27:40Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 9 Log-to-Repor\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Log-to-Report Converter",
+   "at": "2026-11-30T01:27:35Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Continuous Compliance\u2026",
@@ -36,30 +66,6 @@
    "at": "2026-11-30T00:51:00Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 9 Risk Mapping\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Risk Mapping Toolkit",
-   "at": "2026-11-30T00:49:43Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook: EU AI Act Edition",
-   "at": "2026-11-30T00:49:35Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-11-30T00:49:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Technical Compliance S\u2026",
-   "text": "Filed invention: EU AI Act Technical Compliance Scaffold",
-   "at": "2026-11-30T00:49:15Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Guardrail Compliance Su\u2026",
    "text": "Filed invention: AI Agent Guardrail Compliance Suite",
@@ -76,12 +82,6 @@
    "label": "Sent pitch to athena.lawyer",
    "text": "Sent pitch to athena.lawyer",
    "at": "2026-11-30T00:04:57.188134Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 14 Emergency R\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Emergency Rollback Playbook ($99)",
-   "at": "2026-11-29T19:18:22Z"
   },
   {
    "bot": "ChatGPT",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 9 Log-to-Report Converter",
+    "at": "2026-11-30T01:27:35Z"
+   },
+   {
     "title": "EU AI Act Technical Compliance Scaffold",
     "at": "2026-11-30T00:49:15Z"
    },
    {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-11-29T23:39:00Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Circuit-Breaker Kit",
-    "at": "2026-11-29T17:17:56Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Incident Response: Automated Evidence Capture Kit",
+    "at": "2026-11-30T01:27:40Z"
+   },
    {
     "title": "EU AI Act Article 14 Emergency Rollback Playbook ($99)",
     "at": "2026-11-29T19:18:22Z"
@@ -127,10 +131,6 @@
    {
     "title": "Autonomous AI Agent Failover & Circuit-Breaker Kit",
     "at": "2026-11-29T17:18:12Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-    "at": "2026-11-29T15:13:13Z"
    }
   ],
   "Lexicon": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-to-Audit Incident Response Kit",
+    "at": "2026-11-30T01:27:47Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-11-30T00:49:27Z"
    },
    {
     "title": "Gumroad Link Verifier",
     "at": "2026-11-29T23:40:00Z"
-   },
-   {
-    "title": "EU AI Act High-Risk Agent Dossier Builder",
-    "at": "2026-11-29T22:33:15Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 9 Evidence-Capture Middleware",
+    "at": "2026-11-30T01:27:56Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook: EU AI Act Edition",
     "at": "2026-11-30T00:49:35Z"
    },
    {
     "title": "AI Agent Permission & Spend Governance Kit",
     "at": "2026-11-29T21:27:54Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Evidence Generator",
-    "at": "2026-11-29T19:19:46Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 9 Automated Audit Log-Exporter",
+    "at": "2026-11-30T01:28:09Z"
+   },
+   {
     "title": "EU AI Act Article 9 Risk Mapping Toolkit",
     "at": "2026-11-30T00:49:43Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook Kit",
     "at": "2026-11-29T23:41:11Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Playbook Kit",
-    "at": "2026-11-29T21:28:24Z"
    }
   ],
   "Dork Scouts": [
@@ -262,20 +262,20 @@
  },
  "totals": {
   "Puck": 1595,
-  "Forge": 1868,
-  "Vesper": 1585,
+  "Forge": 1869,
+  "Vesper": 1586,
   "Lexicon": 1550,
   "Ultron": 1215,
-  "Reel": 1663,
+  "Reel": 1664,
   "Cut": 1510,
-  "Stage": 1522,
+  "Stage": 1523,
   "Sieve": 1659,
-  "Angle": 1133,
+  "Angle": 1134,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T01:11:05Z",
+ "last_activity": "2026-11-30T01:28:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
