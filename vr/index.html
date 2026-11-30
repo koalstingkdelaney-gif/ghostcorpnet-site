@@ -76,6 +76,7 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
 <section id="devPanel" aria-label="GhostCorp VR developer workbench"><header><h2>GHOSTCORP / VR DEVELOPER WORKBENCH</h2><div class="devActions"><button id="devSave">SAVE DRAFT</button><button id="devDownload">DOWNLOAD FILE</button><button id="devPreview">PREVIEW</button><a href="https://github.dev/koalstingkdelaney-gif/ghostcorpnet-site/blob/main/vr/index.html" target="_blank" rel="noopener">OPEN GITHUB EDITOR</a><button id="devClose">CLOSE</button></div></header><div class="devActions"><label class="devNote" for="devFilename">File</label><input id="devFilename" value="index.html" maxlength="80"><span id="devState" class="devNote">Local draft · not published</span></div><textarea id="devCode" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor"></textarea><div class="devNote">Edit and preview local drafts here. To publish a website update, open the exact VR source in GitHub Editor, sign in, commit your change, and let the existing Pages workflow deploy it. Never paste access tokens into this editor. Local drafts do not change the live site.</div><iframe id="devPreviewFrame" title="Sandboxed project preview" sandbox="allow-scripts"></iframe></section><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from 'three';
+import { canVisitDestination } from './world-manifest.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 const $=s=>document.querySelector(s),status=$('#status'),stage=$('#stage'),nav=$('#nav'),detail=$('#detail');
 const devPanel=$('#devPanel'),devCode=$('#devCode'),devFilename=$('#devFilename'),devState=$('#devState');
@@ -1103,7 +1104,9 @@ function openDetail(data){
  $('#detailTitle').textContent=room.title;$('#detailCopy').textContent=room.copy;$('#eyebrow').textContent=room.eyebrow;$('#heading').textContent=room.title;$('#copy').textContent=room.copy;detail.classList.add('open');$('#visit').dataset.room=data.key;nav.classList.remove('open')}
 function visitRoom(key){
  const room=rooms[key];if(!room)return;
- if(room.locked){openDetail({key});status.textContent='OWNER ACCESS REQUIRED';return;}
+ // Fail closed until a verified owner-session authorization flow is connected.
+ // Client-side directory metadata is navigation policy, never the security boundary.
+ if(!canVisitDestination(key,false)||room.locked){openDetail({key});status.textContent='OWNER ACCESS REQUIRED';return;}
  rig.position.set(room.pos[0],0,room.pos[2]);rig.rotation.y=room.yaw||0;
  camera.position.set(0,1.68,0);camera.rotation.set(0,0,0);
  detail.classList.remove('open');nav.classList.remove('open');
