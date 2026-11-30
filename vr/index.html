@@ -67,6 +67,10 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
  <button data-room="dream">Dream Realm<small>Agent sleep & sandbox · preview</small></button>
  <button data-room="brands">Brand District<small>13 brands · store · services</small></button>
  <button data-room="fleet">Fleet Deck<small>Bot quarters · roster</small></button>
+ <button data-room="genesis">City — Genesis<small>Connected universe arrival</small></button>
+ <button data-room="grid">The Grid<small>Digital infrastructure</small></button>
+ <button data-room="marketplace">Marketplace<small>Products · creators · services</small></button>
+ <button data-room="frontier">The Frontier<small>Exploration worlds</small></button>
  </div></section>
 <section id="detail" class="glass" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="eyebrow">GHOSTCORP DIRECTORY</div><h2 id="detailTitle"></h2><p id="detailCopy"></p><div id="taskBox" hidden><label id="taskLabel" for="taskText">SEND A TASK</label><textarea id="taskText" rows="3" maxlength="500" placeholder="Tell Jarvis or this agent what to do…"></textarea><div class="row"><button id="taskSend" class="primary">SEND TASK</button></div><p id="taskStatus"></p></div><div class="row"><button id="visit" class="primary">VISIT LOCATION</button><button id="close">CLOSE</button></div></section>
 <section id="devPanel" aria-label="GhostCorp VR developer workbench"><header><h2>GHOSTCORP / VR DEVELOPER WORKBENCH</h2><div class="devActions"><button id="devSave">SAVE DRAFT</button><button id="devDownload">DOWNLOAD FILE</button><button id="devPreview">PREVIEW</button><a href="https://github.dev/koalstingkdelaney-gif/ghostcorpnet-site/blob/main/vr/index.html" target="_blank" rel="noopener">OPEN GITHUB EDITOR</a><button id="devClose">CLOSE</button></div></header><div class="devActions"><label class="devNote" for="devFilename">File</label><input id="devFilename" value="index.html" maxlength="80"><span id="devState" class="devNote">Local draft · not published</span></div><textarea id="devCode" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor"></textarea><div class="devNote">Edit and preview local drafts here. To publish a website update, open the exact VR source in GitHub Editor, sign in, commit your change, and let the existing Pages workflow deploy it. Never paste access tokens into this editor. Local drafts do not change the live site.</div><iframe id="devPreviewFrame" title="Sandboxed project preview" sandbox="allow-scripts"></iframe></section><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
@@ -406,7 +410,11 @@ const rooms={
  city:{title:'Skybridge',eyebrow:'THE GHOSTCORP CONSTELLATION',copy:'A panoramic observation deck overlooking the future GhostCorp city. Each tower represents a business line connected to the wider company ecosystem.',pos:[0,1.68,-18],yaw:0},
  dream:{title:'Dream Realm',eyebrow:'AGENT SLEEP · RESEARCH · INVENTION',copy:'A separate sandbox-world concept for sleeping agents to research customer needs, test business ideas, improve their workflows and design products. This is a visual preview only: no live agents, customer data, model execution or dream artifacts are connected yet.',pos:[0,1.68,41],yaw:0},
  brands:{title:'Brand District',eyebrow:'THE BUSINESS · 13 BRANDS',copy:'Every GhostCorp brand lives here as its own place. Point at a kiosk and press Trigger to open that brand on ghostcorpnet.com — plus the store and the agency services.',pos:[-24,1.68,-13],yaw:0},
- fleet:{title:'Fleet Deck',eyebrow:'BOT QUARTERS · ROSTER',copy:'The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is offline, so the roster is shown on standby — no live activity is faked.',pos:[24,1.68,-13],yaw:0}
+ fleet:{title:'Fleet Deck',eyebrow:'BOT QUARTERS · ROSTER',copy:'The fleet lives here. Each bot has its own quarters and a real role and assignment. Live feed is offline, so the roster is shown on standby — no live activity is faked.',pos:[24,1.68,-13],yaw:0},
+ genesis:{title:'GhostCorp City — Genesis',eyebrow:'CONNECTED UNIVERSE · CITY ARRIVAL',copy:'The first public district of the connected GhostCorp universe. Explore the central arrival plaza and enter the Grid, Arcade, Marketplace, Frontier and Dream Realm. Private HQ access remains owner-only.',pos:[0,1.68,-53],yaw:0},
+ grid:{title:'The Grid',eyebrow:'DIGITAL INFRASTRUCTURE · AI NETWORKS',copy:'A public-facing directory of GhostCorp digital infrastructure and approved AI services. Private agent controls and operational data remain behind owner authorization.',pos:[-15,1.68,-63],yaw:0},
+ marketplace:{title:'Marketplace',eyebrow:'CREATORS · PRODUCTS · SERVICES',copy:'The connected marketplace for GhostCorp products, creator storefronts and services. Purchases use verified provider checkout; no payment is simulated here.',pos:[15,1.68,-63],yaw:0},
+ frontier:{title:'The Frontier',eyebrow:'EXPLORATION · WORLDS · SPACE',copy:'A gateway to exploration environments and future planetary districts. This first gateway is a navigable world destination, not a claim that a full universe is already hosted.',pos:[0,1.68,-70],yaw:0}
 };
 const interactables=[];
 function makeLabel(title,sub,header){const c=document.createElement('canvas');c.width=1280;c.height=480;const g=c.getContext('2d');g.fillStyle='#061322';g.fillRect(0,0,1280,480);g.strokeStyle='#58e5ff';g.lineWidth=6;g.strokeRect(18,18,1244,444);g.fillStyle='#65eaff';g.font='700 40px system-ui';g.fillText(header||'GHOSTCORP  /  DEPARTMENT',60,92);g.fillStyle='#f0f8ff';g.font='700 98px system-ui';g.fillText(title.toUpperCase(),60,225);g.fillStyle='#9fc4d8';g.font='45px system-ui';g.fillText(sub.toUpperCase(),62,306);g.fillStyle='#55e6ff';g.fillRect(62,362,1150,6);const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;return new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide})}
@@ -602,6 +610,35 @@ portal('research','Innovation Lab','Research · Build · Invent',12,-8,rooms.res
 portal('games','Game District','Play · Create · Explore',-12,10,rooms.games.copy);
 portal('hangar','Flight Hangar','Fleet · Simulation · Design',12,10,rooms.hangar.copy);
 portal('city','Skybridge','The GhostCorp Constellation',0,-25,rooms.city.copy);
+
+// GHOSTCORPNET — GENESIS ARRIVAL DISTRICT.
+// This is an additive first public-city district in the existing Three.js world.
+// The private command portal remains locked by the existing room authorization gate.
+const genesisDistrict=new THREE.Group();genesisDistrict.position.set(0,0,-53);world.add(genesisDistrict);
+const genesisFloor=mesh(new THREE.CylinderGeometry(20,21,.42,96),new THREE.MeshPhysicalMaterial({color:0x10283a,metalness:.68,roughness:.24,clearcoat:1}),genesisDistrict,[0,-.24,0]);
+genesisFloor.receiveShadow=true;
+for(let i=0;i<3;i++){const ring=mesh(new THREE.TorusGeometry(7.2+i*4.3,.045,8,128),i===1?M.gold:M.light,genesisDistrict,[0,.02+i*.012,0]);ring.rotation.x=Math.PI/2;}
+const genesisCore=mesh(new THREE.OctahedronGeometry(1.65,2),new THREE.MeshPhysicalMaterial({color:0x49dff5,emissive:0x07536d,emissiveIntensity:1.15,metalness:.42,roughness:.16,transmission:.18,transparent:true,opacity:.92}),genesisDistrict,[0,4.2,0]);
+const genesisHalo=mesh(new THREE.TorusGeometry(2.5,.045,10,96),M.gold,genesisDistrict,[0,4.2,0]);genesisHalo.rotation.set(.7,.2,.1);
+const genesisLight=new THREE.PointLight(0x20c9ef,20,24,2);genesisLight.position.set(0,5,0);genesisDistrict.add(genesisLight);
+function genesisTower(x,z,height,width,color){
+ const g=new THREE.Group();g.position.set(x,0,z);genesisDistrict.add(g);
+ const body=mesh(new THREE.BoxGeometry(width,height,width*.82),new THREE.MeshPhysicalMaterial({color,metalness:.62,roughness:.22,clearcoat:1}),g,[0,height/2,0]);body.castShadow=true;body.receiveShadow=true;
+ const crown=mesh(new THREE.BoxGeometry(width*1.12,.22,width*.94),M.light,g,[0,height+.11,0]);
+ const spine=mesh(new THREE.BoxGeometry(.075,height*.82,.04),M.gold,g,[0,height*.52,width*.42]);
+ for(let level=1;level<Math.floor(height/1.7);level++){
+  const band=mesh(new THREE.BoxGeometry(width*.82,.045,.025),M.cyan,g,[0,level*1.7,width*.414]);
+ }
+ return g;
+}
+genesisTower(-10,-8,12,3.3,0x173c55);genesisTower(10,-8,16,3.8,0x17344d);
+genesisTower(-10,8,9,3,0x1b455b);genesisTower(10,8,11,3.2,0x243b5a);
+for(let i=0;i<16;i++){const a=i*Math.PI/8,r=17;const x=Math.cos(a)*r,z=Math.sin(a)*r;const lamp=mesh(new THREE.CylinderGeometry(.055,.11,2.6,10),M.metal,genesisDistrict,[x,1.3,z]);mesh(new THREE.SphereGeometry(.14,12,10),M.light,genesisDistrict,[x,2.68,z]);}
+const arrivalSign=mesh(new THREE.PlaneGeometry(8.4,1.65),makeLabel('GHOSTCORP CITY','GENESIS · ARRIVAL PLAZA','CONNECTED UNIVERSE'),genesisDistrict,[0,6.6,-10]);arrivalSign.lookAt(0,6.6,0);
+portal('genesis','City — Genesis','Connected Universe Arrival',0,-35,rooms.genesis.copy);
+portal('grid','The Grid','AI · Networks · Infrastructure',-15,-63,rooms.grid.copy);
+portal('marketplace','Marketplace','Creators · Products · Services',15,-63,rooms.marketplace.copy);
+portal('frontier','The Frontier','Explore · Discover · Build',0,-73,rooms.frontier.copy);
 
 // Dream Realm preview: a distinct, visually separated sandbox district.
 // This is scenery only until the lifecycle API, owner session and sandbox runner are connected.
@@ -1136,10 +1173,10 @@ function locomotion(dt){
  moveVelocity.y-=14.5*dt;
  rig.position.x+=moveVelocity.x*dt;rig.position.z+=moveVelocity.z*dt;rig.position.y+=moveVelocity.y*dt;
  if(rig.position.y<0){rig.position.y=0;moveVelocity.y=0;}
- rig.position.x=THREE.MathUtils.clamp(rig.position.x,-32,32);
- rig.position.z=THREE.MathUtils.clamp(rig.position.z,-34,48);
+ rig.position.x=THREE.MathUtils.clamp(rig.position.x,-42,42);
+ rig.position.z=THREE.MathUtils.clamp(rig.position.z,-82,48);
 }
-function animate(){const now=performance.now(),dt=Math.min((now-last)/1000,.04);last=now;locomotion(dt);updateGhostcorpVisuals(dt,now);updateGhostcorpRenderBudget(dt);reactor.rotation.y+=dt*.16;reactor.rotation.x=Math.sin(now*.00025)*.08;reactorCore.scale.setScalar(1+Math.sin(now*.0016)*.07);neuralCore.rotation.y=Math.sin(now*.00012)*.025;neuralParticles.material.opacity=.78+Math.sin(now*.0014)*.12;neuralParticles.rotation.y+=dt*.02;coreHalo.rotation.z+=dt*.035;dreamCore.rotation.y+=dt*.12;dreamCore.rotation.x+=dt*.07;dreamHalo.rotation.z+=dt*.1;dreamDust.rotation.y+=dt*.025;for(const n of rootNodes){const pulse=.8+Math.sin(now*.0018+n.node.position.x)*.2;n.node.scale.setScalar((n.baseScale||1)*pulse);n.halo.rotation.z+=dt*.12;}ceilingGlow.rotation.y+=dt*.012;fill.intensity=38+Math.sin(now*.001)*4;const dp=dustGeo.attributes.position;for(let i=0;i<dustCount;i++){const k=i*3;dustPositions[k+1]+=(dustDrift[i]-.2)*dt;if(dustPositions[k+1]>16)dustPositions[k+1]=.3;if(dustPositions[k+1]<.3)dustPositions[k+1]=15.8;}dp.needsUpdate=true;renderer.render(scene,camera)}
+function animate(){const now=performance.now(),dt=Math.min((now-last)/1000,.04);last=now;locomotion(dt);updateGhostcorpVisuals(dt,now);updateGhostcorpRenderBudget(dt);reactor.rotation.y+=dt*.16;reactor.rotation.x=Math.sin(now*.00025)*.08;reactorCore.scale.setScalar(1+Math.sin(now*.0016)*.07);neuralCore.rotation.y=Math.sin(now*.00012)*.025;neuralParticles.material.opacity=.78+Math.sin(now*.0014)*.12;neuralParticles.rotation.y+=dt*.02;coreHalo.rotation.z+=dt*.035;dreamCore.rotation.y+=dt*.12;dreamCore.rotation.x+=dt*.07;dreamHalo.rotation.z+=dt*.1;dreamDust.rotation.y+=dt*.025;genesisCore.rotation.y+=dt*.22;genesisCore.rotation.x+=dt*.13;genesisHalo.rotation.z+=dt*.16;for(const n of rootNodes){const pulse=.8+Math.sin(now*.0018+n.node.position.x)*.2;n.node.scale.setScalar((n.baseScale||1)*pulse);n.halo.rotation.z+=dt*.12;}ceilingGlow.rotation.y+=dt*.012;fill.intensity=38+Math.sin(now*.001)*4;const dp=dustGeo.attributes.position;for(let i=0;i<dustCount;i++){const k=i*3;dustPositions[k+1]+=(dustDrift[i]-.2)*dt;if(dustPositions[k+1]>16)dustPositions[k+1]=.3;if(dustPositions[k+1]<.3)dustPositions[k+1]=15.8;}dp.needsUpdate=true;renderer.render(scene,camera)}
 renderer.setAnimationLoop(animate);
 // Desktop mouse-look is enabled only after an explicit click; Quest uses controller sticks.
 renderer.domElement.addEventListener('click',()=>{if(!renderer.xr.isPresenting&&document.pointerLockElement!==renderer.domElement)renderer.domElement.requestPointerLock?.()});
