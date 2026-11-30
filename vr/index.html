@@ -52,10 +52,10 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
  <div class="bottom">
   <section class="glass welcome"><div class="eyebrow" id="eyebrow">WELCOME · OWNER EXPERIENCE</div><h1 id="heading">A business world beyond the screen.</h1><p id="copy">This is the GhostCorp business world — walk the Brand District, meet the fleet on the Fleet Deck, and open the store, services, and articles. Every part of the business is reachable from inside here. Live agent data stays locked until the private backend is deployed; the roster you see is the real crew, shown on standby.</p></section>
   <div class="controls">
-   <button id="installApp">INSTALL / UPDATE</button><button id="map">DEPARTMENTS</button><button id="devOpen">DEV WORKBENCH</button><a class="btn" href="./chat.html">GHOSTCORP AI CHAT</a><a class="btn" href="./action-center.html">ACTION CENTER</a><button id="reset">RECENTER</button><button id="enter" class="primary">ENTER QUEST VR</button><a class="btn" href="/">WEBSITE</a>
+   <button id="installApp">INSTALL / UPDATE</button><button id="map">DEPARTMENTS</button><button id="devOpen">DEV WORKBENCH</button><a class="btn" href="./chat.html">GHOSTCORP AI CHAT</a><a class="btn" href="./action-center.html">ACTION CENTER</a><button id="flightMode" aria-pressed="false">FLIGHT: OFF</button><button id="reset">RECENTER</button><button id="enter" class="primary">ENTER QUEST VR</button><a class="btn" href="/">WEBSITE</a>
   </div>
  </div>
- <div id="hint">QUEST 3 · Point + Trigger: tools/portals · Trigger at floor: teleport · Left stick: move · Right stick: snap turn</div>
+ <div id="hint">QUEST 3 · Point + Trigger: interact · Left stick: move · Right stick: turn / climb in flight · Flight toggle: FLIGHT button or F</div>
 </div>
 <section id="nav" class="glass" aria-label="Department navigation"><h2>EXPLORE THE CAMPUS</h2><div class="navgrid">
  <button data-room="atrium">Central Atrium<small>Headquarters core</small></button>
@@ -1097,13 +1097,14 @@ $('#visit').onclick=()=>{const url=$('#visit').dataset.url;if(url){navigateFromW
 nav.querySelectorAll('[data-room]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.room;openDetail({key:k});}));
 $('#reset').onclick=()=>{rig.position.set(0,0,0);rig.rotation.set(0,0,0);camera.position.set(0,1.68,13);camera.rotation.set(0,0,0);detail.classList.remove('open');nav.classList.remove('open');};
 renderer.domElement.addEventListener('pointerdown',e=>{if(renderer.xr.isPresenting)return;const p=new THREE.Vector2(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);raycaster.setFromCamera(p,camera);interact(raycaster.ray.origin,raycaster.ray.direction)});
-const keys={};addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key==='Escape'){detail.classList.remove('open');nav.classList.remove('open')}});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
+let flightMode=false;const flightButton=$('#flightMode');function setFlightMode(enabled){flightMode=!!enabled;flightButton.textContent='FLIGHT: '+(flightMode?'ON':'OFF');flightButton.setAttribute('aria-pressed',String(flightMode));status.textContent=flightMode?'FLIGHT MODE · ASCEND / DESCEND ENABLED':'WALK MODE · GROUNDED';if(!flightMode&&rig.position.y<0.02)rig.position.y=0;}flightButton.addEventListener('click',()=>setFlightMode(!flightMode));const keys={};addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key.toLowerCase()==='f')setFlightMode(!flightMode);if(e.key==='Escape'){detail.classList.remove('open');nav.classList.remove('open')}});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
 let last=performance.now(),turnCooldown=0;
 let moveVelocity=new THREE.Vector3(),jumpWasDown=false;
 function locomotion(dt){
  let forward=(keys.w||keys.arrowup?1:0)-(keys.s||keys.arrowdown?1:0);
  let strafe=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0);
  let turn=(keys.q?1:0)-(keys.e?1:0),sprint=!!keys.shift,jump=!!keys[' '];
+ let vertical=flightMode?((keys[' ']?1:0)-(keys.control?1:0)):0;
  if(renderer.xr.isPresenting){
   for(const source of renderer.xr.getSession()?.inputSources||[]){
    const gp=source.gamepad;if(!gp)continue;const axes=gp.axes,buttons=gp.buttons||[];
@@ -1115,8 +1116,10 @@ function locomotion(dt){
     jump=jump||!!buttons[4]?.pressed;
    }else if(source.handedness==='right'){
     const t=axes[2]||axes[0]||0;
+    const liftY=Math.abs(axes[3]||0)>.12?axes[3]:(axes[1]||0);
     if(Math.abs(t)>.72&&turnCooldown<=0){rig.rotation.y-=Math.sign(t)*Math.PI/6;turnCooldown=.28;}
-    jump=jump||!!buttons[4]?.pressed;
+    if(flightMode&&Math.abs(liftY)>.12)vertical-=liftY;
+    jump=jump||(!flightMode&&!!buttons[4]?.pressed);
    }
   }
  }
@@ -1131,11 +1134,18 @@ function locomotion(dt){
  const blend=1-Math.exp(-accel*dt);
  moveVelocity.x=THREE.MathUtils.lerp(moveVelocity.x,desiredX,blend);
  moveVelocity.z=THREE.MathUtils.lerp(moveVelocity.z,desiredZ,blend);
- if(jump&&!jumpWasDown&&rig.position.y<=.001)moveVelocity.y=5.4;
- jumpWasDown=jump;
- moveVelocity.y-=14.5*dt;
+ if(flightMode){
+  jumpWasDown=jump;
+  const liftSpeed=sprint?9:5;
+  moveVelocity.y=THREE.MathUtils.lerp(moveVelocity.y,THREE.MathUtils.clamp(vertical,-1,1)*liftSpeed,1-Math.exp(-10*dt));
+ }else{
+  if(jump&&!jumpWasDown&&rig.position.y<=.001)moveVelocity.y=5.4;
+  jumpWasDown=jump;
+  moveVelocity.y-=14.5*dt;
+ }
  rig.position.x+=moveVelocity.x*dt;rig.position.z+=moveVelocity.z*dt;rig.position.y+=moveVelocity.y*dt;
  if(rig.position.y<0){rig.position.y=0;moveVelocity.y=0;}
+ if(flightMode)rig.position.y=THREE.MathUtils.clamp(rig.position.y,0,60);
  rig.position.x=THREE.MathUtils.clamp(rig.position.x,-32,32);
  rig.position.z=THREE.MathUtils.clamp(rig.position.z,-34,48);
 }
