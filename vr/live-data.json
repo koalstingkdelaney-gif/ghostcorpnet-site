@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T20:30:41.486118Z",
+ "generated_at": "2026-11-30T20:45:50.480022Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 209,
-  "ideas_total": 303,
+  "ideas_built": 210,
+  "ideas_total": 304,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 9 Incident\u2011Res\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Incident\u2011Response Automation Kit",
+   "at": "2026-11-30T20:41:33Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 9 Incident-Res\u2026",
@@ -48,12 +54,6 @@
    "at": "2026-11-30T18:25:41Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Agent-Mesh Cost-Control Sentinel",
-   "text": "Filed invention: Agent-Mesh Cost-Control Sentinel",
-   "at": "2026-11-30T18:25:21Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent-Mesh Rate-Limit & Budget G\u2026",
    "text": "Filed invention: Agent-Mesh Rate-Limit & Budget Guardrails Kit",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 9 Incident\u2011Response Automation Kit",
+    "at": "2026-11-30T20:41:33Z"
+   },
+   {
     "title": "Agent-Mesh Cost-Control Sentinel",
     "at": "2026-11-30T18:25:21Z"
    },
    {
     "title": "EU AI Act Article 9: Verifiable Audit-Trail Implementation\u2026",
     "at": "2026-11-30T17:17:38Z"
-   },
-   {
-    "title": "EU AI Act: Agent Governance & Remediation Shield",
-    "at": "2026-11-30T15:20:26Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1606,
-  "Forge": 1884,
+  "Forge": 1885,
   "Vesper": 1599,
   "Lexicon": 1567,
   "Ultron": 1233,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T19:33:39Z",
+ "last_activity": "2026-11-30T20:41:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
