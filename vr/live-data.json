@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T15:48:37.154173Z",
+ "generated_at": "2026-11-30T16:03:52.174945Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
   "ideas_built": 201,
-  "ideas_total": 294,
+  "ideas_total": 295,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Incident Response & Audit Trail Kit",
+   "at": "2026-11-30T15:53:17Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response & Fo\u2026",
+   "text": "Filed invention: EU AI Act Incident Response & Forensics Kit",
+   "at": "2026-11-30T15:52:30Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent \"Kill-Switch\" Policy & Doc\u2026",
+   "text": "Filed invention: Agent \"Kill-Switch\" Policy & Documentation Pack",
+   "at": "2026-11-30T15:51:17Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act: Continuous Compliance\u2026",
@@ -52,28 +70,14 @@
    "label": "Filed: EU AI Act: Automated Agent Risk\u2026",
    "text": "Filed invention: EU AI Act: Automated Agent Risk & Remediation Shield",
    "at": "2026-11-30T15:20:01Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9: Agent Risk\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Agent Risk Management & Incident Log Kit",
-   "at": "2026-11-30T14:54:05Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act: Agent Permission & Sp\u2026",
-   "text": "Filed invention: EU AI Act: Agent Permission & Spend Audit Toolkit",
-   "at": "2026-11-30T14:53:55Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act: Agent Permission Anom\u2026",
-   "text": "Filed invention: EU AI Act: Agent Permission Anomaly Auditor",
-   "at": "2026-11-30T13:47:23Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent \"Kill-Switch\" Policy & Documentation Pack",
+    "at": "2026-11-30T15:51:17Z"
+   },
    {
     "title": "EU AI Act: Agent Permission Anomaly Auditor",
     "at": "2026-11-30T13:47:23Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act Article 9: Agentic Blast Radius Simulator",
     "at": "2026-11-30T11:58:23Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Compliance Kill\u2011Switch & Incident Journ\u2026",
-    "at": "2026-11-30T09:56:29Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response & Forensics Kit",
+    "at": "2026-11-30T15:52:30Z"
+   },
+   {
     "title": "EU AI Act: Agent Permission & Spend Audit Toolkit",
     "at": "2026-11-30T14:53:55Z"
    },
    {
     "title": "EU AI Act: High-Risk Agent Audit-Trail Ledger",
     "at": "2026-11-30T13:01:34Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Automated Incident-Report Generator",
-    "at": "2026-11-30T11:58:44Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9 Incident Response & Audit Trail Kit",
+    "at": "2026-11-30T15:53:17Z"
+   },
+   {
     "title": "EU AI Act Article 9: Agent Risk Management & Incident Log K\u2026",
     "at": "2026-11-30T14:54:05Z"
    },
    {
     "title": "EU AI Act: Pre-Deployment Risk Assessment & Remediation Kit",
     "at": "2026-11-30T13:48:47Z"
-   },
-   {
-    "title": "EU AI Act: Automated Technical Dossier Generator",
-    "at": "2026-11-30T13:01:41Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1603,
+  "Puck": 1604,
   "Forge": 1882,
   "Vesper": 1597,
   "Lexicon": 1564,
   "Ultron": 1228,
   "Reel": 1677,
-  "Cut": 1523,
+  "Cut": 1524,
   "Stage": 1536,
-  "Sieve": 1672,
+  "Sieve": 1673,
   "Angle": 1148,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T15:28:51Z",
+ "last_activity": "2026-11-30T15:53:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
