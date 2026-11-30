@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T08:56:40.781673Z",
+ "generated_at": "2026-11-30T09:11:50.955720Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 187,
-  "ideas_total": 280,
+  "ideas_built": 188,
+  "ideas_total": 281,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 9: Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Automated Log-Integrity & Recovery Audit Kit",
+   "at": "2026-11-30T08:59:45Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9: Agent Gover\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Incident Response Autom\u2026",
    "text": "Filed invention: AI Agent Incident Response Automation Kit",
    "at": "2026-11-30T07:57:09Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 9: Shadow AI D\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Shadow AI Discovery & Governance Kit",
-   "at": "2026-11-30T07:57:01Z"
   },
   {
    "bot": "Puck",
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 9: Automated Log-Integrity & Recovery Aud\u2026",
+    "at": "2026-11-30T08:59:45Z"
+   },
+   {
     "title": "EU AI Act Article 9: Shadow AI Discovery & Governance Kit",
     "at": "2026-11-30T07:57:01Z"
    },
    {
     "title": "EU AI Act Article 9: Automated Incident-Response Logic Gate",
     "at": "2026-11-30T06:51:16Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Automated Incident-Response & Fail-Saf\u2026",
-    "at": "2026-11-30T05:49:11Z"
    }
   ],
   "Stage": [
@@ -261,7 +261,7 @@
   "Lexicon": 1557,
   "Ultron": 1220,
   "Reel": 1670,
-  "Cut": 1517,
+  "Cut": 1518,
   "Stage": 1529,
   "Sieve": 1666,
   "Angle": 1141,
@@ -269,7 +269,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T08:28:51Z",
+ "last_activity": "2026-11-30T08:59:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
