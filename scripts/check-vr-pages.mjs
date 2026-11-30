@@ -15,10 +15,12 @@ const expected = {
     "navigator.xr.requestSession('immersive-vr'",
     "workspaceTargets",
     "function visitRoom(",
+    "canVisitDestination(key,false)",
+    "./world-manifest.js",
     "function interact(",
     "intersectObject(floor",
     "./project-board.html",
-    "BACKEND NOT DEPLOYED",
+    "OWNER ACCESS REQUIRED",
     "manifest.webmanifest",
     "serviceWorker.register",
     "OPEN GITHUB EDITOR",
@@ -26,7 +28,12 @@ const expected = {
     "world-connection.js",
     "ghostcorp:world-snapshot",
     "renderRemoteWorld",
-    "moveVelocity"
+    "moveVelocity",
+    "GhostCorp City — Genesis",
+    "CONNECTED UNIVERSE",
+    "function genesisTower(",
+    "data-room=\"genesis\"",
+    "rig.position.z,-82,48"
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
@@ -124,11 +131,38 @@ try {
     const bridgeCheck = spawnSync(process.execPath, ["--check", bridgeFile], { encoding: "utf8" });
     if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
     else console.log("PASS: vr/world-connection.js");
-    for (const token of ["/auth/status", "/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER SIGN-IN NOT CONFIGURED", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
-      if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
+    for (const token of ["https://kestrelattice-approvals.ghostcorpnet.workers.dev/live-data", "/vr/live-data.json", "ghostcorp:agent-snapshot", "generated_at", "metrics", "NO ACTIVITY FAKED"]) {
+      if (!bridge.includes(token)) fail("Quest bridge missing public live-feed marker: " + token);
     }
-    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist private agent snapshots in browser storage");
-    if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
+    if (!bridge.includes("ageMin > 30")) fail("Quest bridge must reject stale public feed snapshots");
+    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist live feed snapshots in browser storage");
+  }
+
+  const worldManifestPath = path.join(root, "vr/world-manifest.js");
+  if (!fs.existsSync(worldManifestPath)) fail("Missing world directory contract: vr/world-manifest.js");
+  else {
+    const manifestSource = fs.readFileSync(worldManifestPath, "utf8");
+    const manifestFile = path.join(temp, "world-manifest.mjs");
+    fs.writeFileSync(manifestFile, manifestSource);
+    const manifestCheck = spawnSync(process.execPath, ["--check", manifestFile], { encoding: "utf8" });
+    if (manifestCheck.status !== 0) fail("vr/world-manifest.js syntax error:\\n" + (manifestCheck.stderr || manifestCheck.stdout));
+    else console.log("PASS: vr/world-manifest.js syntax");
+
+    const policyTest = path.join(temp, "world-manifest-policy-test.mjs");
+    fs.writeFileSync(policyTest, `
+      import { WORLD_MANIFEST, canVisitDestination } from "./world-manifest.mjs";
+      const keys = Object.keys(WORLD_MANIFEST.destinations);
+      if (WORLD_MANIFEST.schemaVersion !== 1) throw new Error("Unsupported manifest schema");
+      if (!keys.includes("genesis") || !keys.includes("grid") || !keys.includes("marketplace") || !keys.includes("frontier")) throw new Error("Genesis destinations missing");
+      if (canVisitDestination("command", false)) throw new Error("Private Command Center must fail closed");
+      if (canVisitDestination("unknown", false)) throw new Error("Unknown destinations must fail closed");
+      if (!canVisitDestination("genesis", false)) throw new Error("Public Genesis destination should be visitable");
+      if (!canVisitDestination("dream", false)) throw new Error("Public preview destination should remain explorable");
+      console.log("PASS: world directory access policy");
+    `);
+    const policyCheck = spawnSync(process.execPath, [policyTest], { cwd: temp, encoding: "utf8" });
+    if (policyCheck.status !== 0) fail("World directory policy test failed:\\n" + (policyCheck.stderr || policyCheck.stdout));
+    else console.log("PASS: world directory access policy");
   }
 
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");
