@@ -113,34 +113,36 @@ The public world should be welcoming at $0. Purchases are optional extras, not a
 
 This economy is a product specification, not a claim that products, credit balances, checkout, or payouts are live.
 
-## Owner Headquarters World Monitor (2026-11-30)
+## Owner Headquarters World Monitor: continuous live feeds (2026-11-30)
 
-The monitoring room belongs **inside the owner's private GhostCorp VR headquarters**, not in the public visitor world. It is an owner-only control-room feature.
+The owner's private VR headquarters contains a **World Monitor wall** with one dedicated tile for every registered account. This is a continuously updating live dashboard, not a click-to-load gallery.
 
-### Room layout
+### Continuous viewing behavior
 
-- Add a dedicated **World Monitor** room off the private HQ operations floor.
-- Display one individual tile/screen per registered visitor account. Each tile identifies that account's own world and shows only its approved status: online/offline, world name, active public event, and last activity time where available.
-- Selecting a tile opens that account's world in a read-only spectator view, if that user has enabled owner viewing or explicitly started a share session.
-- When a user shares their screen, show the shared screen in that user's dedicated tile. The owner can switch between tiles, enlarge a screen, or return to the grid.
-- Keep account/world status separate from screen contents. A user can appear online without sharing their screen.
-- The public world must not contain the World Monitor, owner controls, private account directory, or links to the private HQ.
+- Each account gets its own persistent tile showing that account's world feed whenever the account is online and its owner-view sharing setting is enabled.
+- Tiles connect automatically when the visitor enters their world and reconnect safely after brief network interruptions. The owner does not need to click a tile to start or refresh viewing.
+- All permitted feeds are visible simultaneously in the wall. The owner can optionally enlarge a tile, but enlargement is not required to see the live feed.
+- Offline accounts show a clear offline/last-seen state rather than a frozen frame presented as live.
+- Show connection health and last-frame time so stale streams are never mistaken for current activity.
+- Visitors can pause or disable owner viewing at any time. The sharing indicator remains visible to them while their world is being streamed. The setting and audience are clearly explained during account setup and available in account privacy controls.
+- Use adaptive stream quality, frame-rate limits, and bandwidth-aware layouts so a large number of feeds does not overwhelm the headset, visitor devices, or hosting budget. Prioritize visible tiles and degrade resolution/frame rate gracefully; do not silently drop consent or privacy controls.
 
 ### Permission and trust boundary
 
-- Only the verified GhostCorp owner session can enter the private HQ and World Monitor. Enforce this on the server for every page, stream, API, and world snapshot.
-- Each visitor controls whether their world is eligible for owner viewing and whether their screen is being shared. Explain the audience before sharing; show a persistent indicator and a one-click stop control.
-- No covert screen capture, hidden recording, keystroke collection, camera/microphone capture, or silent access to private messages. Screen sharing uses explicit browser/device permission and is immediately revocable.
-- The owner dashboard may always show limited operational metadata needed to run the service, but private world contents and screen pixels require the user's enabled owner-view setting or active share permission.
-- Use short-lived signed stream grants, account-scoped authorization, revocation, rate limits, and audit logs. Never rely on a hidden button or client-side route guard.
-- Users can block/report abuse and disable owner viewing. Apply age-appropriate defaults and additional safeguards for minors.
+- The World Monitor and all its feeds are visible only to the verified GhostCorp owner session inside the private HQ. Enforce authorization server-side for every feed and metadata request.
+- Continuous viewing is enabled only for accounts that explicitly opt in to continuous owner-view sharing. Do not silently activate screen capture or bypass device/browser permission prompts.
+- The feed is limited to the visitor's GhostCorp world view. It does not capture their desktop, other applications, keystrokes, private messages, camera, or microphone.
+- No covert recording. Live feeds are transient by default; recording requires a separate explicit consent flow, visible indicators, retention limits, and deletion controls.
+- Use short-lived signed stream grants, account-scoped authorization, immediate revocation, rate limits, and audit logs. A visitor can pause sharing or revoke the owner-view grant, and the feed must stop promptly.
+- The owner may see limited operational metadata for all accounts (such as online/offline and world status), but private world imagery is shown only while the account's continuous owner-view permission is active.
+- Ordinary visitors cannot access the monitor, other accounts' feeds, private HQ routes, or owner APIs.
 
 ### Build order and acceptance tests
 
-1. Add the World Monitor room and private-HQ navigation entry.
-2. Build the per-account tile grid using privacy-safe presence metadata only.
-3. Add account-scoped, read-only world preview after the visitor's owner-view permission is enabled.
-4. Add explicit screen sharing with persistent indicator, browser permission prompt, and immediate stop/revocation.
-5. Test that ordinary visitors cannot load the monitor or its APIs; account A cannot inspect account B's data; unshared screens never appear; revoked shares stop immediately; and the monitor cannot mutate visitor worlds.
+1. Build the private HQ World Monitor wall with one tile per account.
+2. Implement automatic feed connection and reconnection for opted-in accounts, with explicit offline and stale-feed states.
+3. Add adaptive quality, per-feed health indicators, and resource caps.
+4. Add visitor-facing opt-in, persistent sharing indicator, pause/disable control, and immediate revocation.
+5. Test that feeds appear without owner clicks only after valid opt-in; revoked feeds stop; offline feeds are never shown as live; visitors cannot inspect other accounts; and unauthorized users cannot access the wall or streams.
 
-Status: planned architecture. The owner-only World Monitor, account directory, live world previews, and screen streams are not yet implemented or deployed.
+Status: specified, not implemented or deployed. The 24/7 requirement means continuously available while an opted-in account is online and its device/world session is running; it does not mean streaming from a powered-off or disconnected device.
