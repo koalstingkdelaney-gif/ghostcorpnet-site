@@ -136,6 +136,33 @@ try {
     if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist live feed snapshots in browser storage");
   }
 
+  const manifestPath = path.join(root, "vr/world-manifest.js");
+  if (!fs.existsSync(manifestPath)) fail("Missing world directory contract: vr/world-manifest.js");
+  else {
+    const manifestSource = fs.readFileSync(manifestPath, "utf8");
+    const manifestFile = path.join(temp, "world-manifest.mjs");
+    fs.writeFileSync(manifestFile, manifestSource);
+    const manifestCheck = spawnSync(process.execPath, ["--check", manifestFile], { encoding: "utf8" });
+    if (manifestCheck.status !== 0) fail("vr/world-manifest.js syntax error:\\n" + (manifestCheck.stderr || manifestCheck.stdout));
+    else console.log("PASS: vr/world-manifest.js syntax");
+
+    const policyTest = path.join(temp, "world-manifest-policy-test.mjs");
+    fs.writeFileSync(policyTest, `
+      import { WORLD_MANIFEST, canVisitDestination } from "./world-manifest.mjs";
+      const keys = Object.keys(WORLD_MANIFEST.destinations);
+      if (WORLD_MANIFEST.schemaVersion !== 1) throw new Error("Unsupported manifest schema");
+      if (!keys.includes("genesis") || !keys.includes("grid") || !keys.includes("marketplace") || !keys.includes("frontier")) throw new Error("Genesis destinations missing");
+      if (canVisitDestination("command", false)) throw new Error("Private Command Center must fail closed");
+      if (canVisitDestination("unknown", false)) throw new Error("Unknown destinations must fail closed");
+      if (!canVisitDestination("genesis", false)) throw new Error("Public Genesis destination should be visitable");
+      if (!canVisitDestination("dream", false)) throw new Error("Public preview destination should remain explorable");
+      console.log("PASS: world directory access policy");
+    `);
+    const policyCheck = spawnSync(process.execPath, [policyTest], { cwd: temp, encoding: "utf8" });
+    if (policyCheck.status !== 0) fail("World directory policy test failed:\\n" + (policyCheck.stderr || policyCheck.stdout));
+    else console.log("PASS: world directory access policy");
+  }
+
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");
   const workerFile = path.join(temp, "worker.mjs");
   fs.writeFileSync(workerFile, worker);
