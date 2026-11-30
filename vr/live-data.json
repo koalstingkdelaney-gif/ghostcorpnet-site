@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T16:19:01.972439Z",
+ "generated_at": "2026-11-30T16:34:11.531126Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 201,
-  "ideas_total": 295,
+  "ideas_built": 202,
+  "ideas_total": 296,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act: Automated Incident Re\u2026",
+   "text": "Filed invention: EU AI Act: Automated Incident Response & Forensics Schema",
+   "at": "2026-11-30T16:25:25Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act: Article 9 Technical A\u2026",
+   "text": "Filed invention: EU AI Act: Article 9 Technical Audit Log Generator",
+   "at": "2026-11-30T16:25:14Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 9 Evidence & A\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Evidence & Audit Pack",
+   "at": "2026-11-30T16:24:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Incident Response & Audit Trail Kit",
+   "at": "2026-11-30T16:24:06Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act: CI/CD Compliance Gate",
@@ -36,24 +60,6 @@
    "at": "2026-11-30T15:51:17Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act: Agent Audit Trail & I\u2026",
-   "text": "Filed invention: EU AI Act: Agent Audit Trail & Incident Response Kit",
-   "at": "2026-11-30T15:21:05Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act: Agent \"Compliance-by-\u2026",
-   "text": "Filed invention: EU AI Act: Agent \"Compliance-by-Design\" Architecture Blueprint",
-   "at": "2026-11-30T15:20:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act: Agent Governance & Re\u2026",
-   "text": "Filed invention: EU AI Act: Agent Governance & Remediation Shield",
-   "at": "2026-11-30T15:20:41Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 9 Gap Analysis\u2026",
    "text": "Filed invention: EU AI Act Article 9 Gap Analysis Tool",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act: Agent Governance & Re\u2026",
    "text": "Filed invention: EU AI Act: Agent Governance & Remediation Shield",
    "at": "2026-11-30T15:20:26Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act: Automated Agent Risk\u2026",
-   "text": "Filed invention: EU AI Act: Automated Agent Risk & Remediation Shield",
-   "at": "2026-11-30T15:20:01Z"
   }
  ],
  "outputs": {
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 9 Incident Response & Audit Trail Kit",
+    "at": "2026-11-30T16:24:06Z"
+   },
+   {
     "title": "EU AI Act: Automated Agent Risk & Remediation Shield",
     "at": "2026-11-30T15:20:01Z"
    },
    {
     "title": "EU AI Act: Automated Governance & Audit Readiness Bundle",
     "at": "2026-11-30T14:20:23Z"
-   },
-   {
-    "title": "EU AI Act: Automated Article 9-15 Compliance Audit Engine",
-    "at": "2026-11-30T13:15:18Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 9 Evidence & Audit Pack",
+    "at": "2026-11-30T16:24:59Z"
+   },
+   {
     "title": "EU AI Act: Agent Governance & Remediation Shield",
     "at": "2026-11-30T15:20:41Z"
    },
    {
     "title": "EU AI Act: Agent Incident Log Template Kit",
     "at": "2026-11-30T14:22:02Z"
-   },
-   {
-    "title": "EU AI Act: Automated Article 9-15 Compliance Audit Engine",
-    "at": "2026-11-30T13:16:12Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act: Article 9 Technical Audit Log Generator",
+    "at": "2026-11-30T16:25:14Z"
+   },
+   {
     "title": "EU AI Act: Agent \"Compliance-by-Design\" Architecture Bluepr\u2026",
     "at": "2026-11-30T15:20:52Z"
    },
    {
     "title": "EU AI Act: Agent Permission & Spend Audit Toolkit",
     "at": "2026-11-30T14:23:13Z"
-   },
-   {
-    "title": "EU AI Act: Incident Response & Remediation Playbook",
-    "at": "2026-11-30T13:16:22Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act: Automated Incident Response & Forensics Schema",
+    "at": "2026-11-30T16:25:25Z"
+   },
+   {
     "title": "EU AI Act: Agent Audit Trail & Incident Response Kit",
     "at": "2026-11-30T15:21:05Z"
    },
    {
     "title": "EU AI Act: Agent Spend & Permission Audit Toolkit",
     "at": "2026-11-30T14:23:18Z"
-   },
-   {
-    "title": "EU AI Act: Automated Risk-Classification Matrix for AI Agen\u2026",
-    "at": "2026-11-30T13:16:31Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1604,
   "Forge": 1882,
   "Vesper": 1597,
-  "Lexicon": 1564,
+  "Lexicon": 1565,
   "Ultron": 1229,
-  "Reel": 1677,
+  "Reel": 1678,
   "Cut": 1524,
-  "Stage": 1536,
+  "Stage": 1537,
   "Sieve": 1673,
-  "Angle": 1148,
+  "Angle": 1149,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T16:12:54Z",
+ "last_activity": "2026-11-30T16:25:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
