@@ -22,11 +22,15 @@ The headquarters is now a business world: every part of the business is reachabl
 - **Fleet Deck** (east wing): quarters for all 16 fleet bots — Sentience, Jarvis, ChatGPT, Ultron, Puck, Lexicon, Forge, Vesper, Reel, Cut, Stage, Sieve, Angle, Compass, the Google Geek crew, the Dork Scouts — with a roster wall naming each bot's true role and assignment.
 - **Operations console**: new top row of STORE (Gumroad store), SERVICES (agency page) and AFFILIATES (`/affiliates`, 30% partner program) launchers. The existing RESEARCH card already opens `/articles/`.
 
-## Honestly still offline
+## Live-data and private-operation boundaries (2026-11-30)
 
-- The live agent feed is offline: every bot is labelled STANDBY on the roster wall and in its dialog, with "live feed offline — roster shown, no activity faked". No live status, activity, sales, or revenue figures are shown anywhere in-world; verified lifetime business revenue is $0, so no number is displayed rather than a fake one.
-- Payhip is deliberately NOT linked: both Payhip stores return 403 (trial wall).
-- No private data exists in-world: no admin panel, no keys, no inbox, no internal ledgers, no personal information. The Command Center stays locked until the private backend and owner sign-in are deployed.
+- The VR page polls the Worker `/live-data` endpoint first, then falls back to `/vr/live-data.json`. The checked-in fallback snapshot currently reports 24,629 leads, 203 of 298 ideas built, and 1,190 sent outreach events, generated at 2026-11-30 17:46 UTC. These are publisher-supplied operational counters, not independently reconciled financial results.
+- The snapshot reports gross verified revenue of $0 across two orders, verified on 2026-11-29. No revenue claim or owner payout is inferred from that field.
+- Fleet activity shown in the world is derived from the snapshot's recent events and totals. It is not proof that 16 autonomous agents are continuously executing tasks; heartbeat-backed runtime presence remains a separate requirement.
+- The public `POST /vr-task` endpoint records bounded task submissions in the Worker KV inbox. It does not itself execute the task or guarantee a bot response; the private fleet bridge must drain and process it.
+- The private Command Center remains locked until the private backend, owner sign-in, and authorized session bridge are deployed and verified. No secrets, internal ledgers, or customer records are exposed in the public VR page.
+- Payhip is deliberately not linked because the previous repository check recorded provider trial-wall responses; recheck before enabling it.
+- The VR page is a WebXR/PWA experience, not a signed native Quest APK. Actual Quest 3 controller, thermal, frame-rate, and long-session testing still needs a physical headset session.
 
 ## Use on Quest 3
 
