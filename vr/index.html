@@ -1124,7 +1124,7 @@ function interact(origin,direction){
  if(hit){const key=hit.object.userData.key;if(rooms[key]?.locked)openDetail(hit.object.userData);else visitRoom(key);return;}
  const groundHit=raycaster.intersectObject(floor,false)[0];
  if(groundHit){
-  rig.position.set(THREE.MathUtils.clamp(groundHit.point.x,-32,32),0,THREE.MathUtils.clamp(groundHit.point.z,-34,48));
+  rig.position.set(THREE.MathUtils.clamp(groundHit.point.x,-42,42),0,THREE.MathUtils.clamp(groundHit.point.z,-82,48));
   status.textContent='TELEPORTED · '+Math.round(groundHit.point.x)+', '+Math.round(groundHit.point.z);
  }
 }
