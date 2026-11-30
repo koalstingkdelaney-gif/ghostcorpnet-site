@@ -19,7 +19,7 @@ const expected = {
     "intersectObject(floor",
     "./project-board.html",
     "OWNER ACCESS REQUIRED",
-    "private backend and owner sign-in are deployed",
+    "Owner-only systems remain locked until secure sign-in",
     "manifest.webmanifest",
     "serviceWorker.register",
     "OPEN GITHUB EDITOR",
