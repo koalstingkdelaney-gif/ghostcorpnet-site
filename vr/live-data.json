@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T16:03:52.174945Z",
+ "generated_at": "2026-11-30T16:19:01.972439Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act: CI/CD Compliance Gate",
+   "text": "Filed invention: EU AI Act: CI/CD Compliance Gate",
+   "at": "2026-11-30T16:12:54Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent \"Kill-Switch\" Policy & Doc\u2026",
    "text": "Filed invention: Agent \"Kill-Switch\" Policy & Documentation Pack",
    "at": "2026-11-30T15:51:17Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act: Continuous Compliance\u2026",
-   "text": "Filed invention: EU AI Act: Continuous Compliance Evidence Engine",
-   "at": "2026-11-30T15:28:51Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act: CI/CD Compliance Gate",
+    "at": "2026-11-30T16:12:54Z"
+   },
+   {
     "title": "EU AI Act: Continuous Compliance Evidence Engine",
     "at": "2026-11-30T15:28:51Z"
    },
    {
     "title": "EU AI Act: Continuous Compliance Sidecar",
     "at": "2026-11-30T14:44:13Z"
-   },
-   {
-    "title": "EU AI Act: Continuous Compliance Evidence Compiler",
-    "at": "2026-11-30T13:19:24Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1882,
   "Vesper": 1597,
   "Lexicon": 1564,
-  "Ultron": 1228,
+  "Ultron": 1229,
   "Reel": 1677,
   "Cut": 1524,
   "Stage": 1536,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T15:53:17Z",
+ "last_activity": "2026-11-30T16:12:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
