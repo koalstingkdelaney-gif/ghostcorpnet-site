@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T07:25:13.276099Z",
+ "generated_at": "2026-11-30T07:40:29.834865Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 184,
-  "ideas_total": 277,
+  "ideas_built": 185,
+  "ideas_total": 278,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 9: Continuous\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Continuous Risk Evidence Engine",
+   "at": "2026-11-30T07:35:38Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9: Automated I\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Article 9: Incident-Re\u2026",
    "text": "Filed invention: EU AI Act Article 9: Incident-Response & Fail-Safe Code Kit",
    "at": "2026-11-30T06:50:43Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Risk Score API",
-   "text": "Filed invention: AI Compliance Risk Score API",
-   "at": "2026-11-30T06:49:44Z"
   },
   {
    "bot": "Dork Scouts",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 9: Continuous Risk Evidence Engine",
+    "at": "2026-11-30T07:35:38Z"
+   },
+   {
     "title": "AI Compliance Risk Score API",
     "at": "2026-11-30T06:49:44Z"
    },
    {
     "title": "EU AI Act Article 9: Compliance Bond Protocol \u2014 Cryptograph\u2026",
     "at": "2026-11-30T06:07:47Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Compliance Runtime \u2014 Kernel-Enforced G\u2026",
-    "at": "2026-11-30T05:26:23Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 1875,
   "Vesper": 1591,
   "Lexicon": 1556,
-  "Ultron": 1219,
+  "Ultron": 1220,
   "Reel": 1670,
   "Cut": 1516,
   "Stage": 1528,
@@ -269,7 +269,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T07:23:13Z",
+ "last_activity": "2026-11-30T07:35:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
