@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T21:00:59.744251Z",
+ "generated_at": "2026-11-30T21:16:08.321734Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 210,
-  "ideas_total": 304,
+  "ideas_built": 211,
+  "ideas_total": 305,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Compliance Sidecar (ACS) \u2014\u2026",
+   "text": "Filed invention: Agent Compliance Sidecar (ACS) \u2014 Runtime Audit Stream for AI Agents",
+   "at": "2026-11-30T21:15:44Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: EU AI Act Article 9 Incident\u2011Res\u2026",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Article 9 Incident-Res\u2026",
    "text": "Filed invention: EU AI Act Article 9 Incident-Response Runbook",
    "at": "2026-11-30T19:33:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Mesh Compliance Runtime (A\u2026",
-   "text": "Filed invention: Agent-Mesh Compliance Runtime (AMCR)",
-   "at": "2026-11-30T19:07:29Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Compliance Sidecar (ACS) \u2014 Runtime Audit Stream for A\u2026",
+    "at": "2026-11-30T21:15:44Z"
+   },
+   {
     "title": "Agent-Mesh Compliance Runtime (AMCR)",
     "at": "2026-11-30T19:07:29Z"
    },
    {
     "title": "AI Agent Runtime Governance SDK (`agent-guard`)",
     "at": "2026-11-30T18:25:01Z"
-   },
-   {
-    "title": "AI Inference Compliance Sidecar: `audit9-sidecar`",
-    "at": "2026-11-30T17:42:21Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1885,
   "Vesper": 1599,
   "Lexicon": 1567,
-  "Ultron": 1233,
+  "Ultron": 1234,
   "Reel": 1680,
   "Cut": 1527,
   "Stage": 1539,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T20:41:33Z",
+ "last_activity": "2026-11-30T21:15:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
