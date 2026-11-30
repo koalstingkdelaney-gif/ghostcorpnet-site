@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T18:46:50.154589Z",
+ "generated_at": "2026-11-30T19:02:02.960621Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 205,
-  "ideas_total": 299,
+  "ideas_built": 206,
+  "ideas_total": 300,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Mesh Article 9 Log-Aggrega\u2026",
+   "text": "Filed invention: Agent-Mesh Article 9 Log-Aggregator CLI",
+   "at": "2026-11-30T18:59:11Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Mesh Runtime Kill-Switch S\u2026",
+   "text": "Filed invention: Agent-Mesh Runtime Kill-Switch Suite",
+   "at": "2026-11-30T18:59:02Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent-Mesh Article 9 Audit-Packer",
@@ -46,18 +58,6 @@
    "label": "Filed: Agent-Mesh Rate-Limit & Budget G\u2026",
    "text": "Filed invention: Agent-Mesh Rate-Limit & Budget Guardrails Kit",
    "at": "2026-11-30T18:24:46Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Log Integrity Verifier\u2026",
-   "text": "Filed invention: AI Agent Log Integrity Verifier CLI",
-   "at": "2026-11-30T17:53:07Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Audit-Trail Maturity Sc\u2026",
-   "text": "Filed invention: AI Agent Audit-Trail Maturity Scorer",
-   "at": "2026-11-30T17:52:03Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Mesh Runtime Kill-Switch Suite",
+    "at": "2026-11-30T18:59:02Z"
+   },
+   {
     "title": "AI Agent Audit-Trail Maturity Scorer",
     "at": "2026-11-30T17:52:03Z"
    },
    {
     "title": "EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
     "at": "2026-11-30T16:56:44Z"
-   },
-   {
-    "title": "EU AI Act Incident Response & Forensics Kit",
-    "at": "2026-11-30T15:52:30Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Mesh Article 9 Log-Aggregator CLI",
+    "at": "2026-11-30T18:59:11Z"
+   },
+   {
     "title": "AI Agent Log Integrity Verifier CLI",
     "at": "2026-11-30T17:53:07Z"
    },
    {
     "title": "EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
     "at": "2026-11-30T16:57:23Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Incident Response & Audit Trail Kit",
-    "at": "2026-11-30T15:53:17Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1567,
   "Ultron": 1232,
   "Reel": 1679,
-  "Cut": 1526,
+  "Cut": 1527,
   "Stage": 1539,
-  "Sieve": 1675,
+  "Sieve": 1676,
   "Angle": 1150,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T18:26:14Z",
+ "last_activity": "2026-11-30T18:59:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
