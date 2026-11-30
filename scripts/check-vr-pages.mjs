@@ -138,10 +138,10 @@ try {
     if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist live feed snapshots in browser storage");
   }
 
-  const manifestPath = path.join(root, "vr/world-manifest.js");
-  if (!fs.existsSync(manifestPath)) fail("Missing world directory contract: vr/world-manifest.js");
+  const worldManifestPath = path.join(root, "vr/world-manifest.js");
+  if (!fs.existsSync(worldManifestPath)) fail("Missing world directory contract: vr/world-manifest.js");
   else {
-    const manifestSource = fs.readFileSync(manifestPath, "utf8");
+    const manifestSource = fs.readFileSync(worldManifestPath, "utf8");
     const manifestFile = path.join(temp, "world-manifest.mjs");
     fs.writeFileSync(manifestFile, manifestSource);
     const manifestCheck = spawnSync(process.execPath, ["--check", manifestFile], { encoding: "utf8" });
