@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T10:24:49.340197Z",
+ "generated_at": "2026-11-30T10:39:57.393952Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 190,
-  "ideas_total": 283,
+  "ideas_built": 191,
+  "ideas_total": 284,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 9: Automated I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Automated Incident Response & Audit Ledger",
+   "at": "2026-11-30T10:28:45Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 9: Automated I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Automated Incident Response & Audit Ledger",
+   "at": "2026-11-30T10:28:36Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 9: Forensic Ki\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Forensic Kill-Switch Suite",
+   "at": "2026-11-30T10:28:21Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 9: Forensic Ki\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Forensic Kill-Switch Suite",
+   "at": "2026-11-30T10:28:06Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9: Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Incident Response Readiness Grader",
+   "at": "2026-11-30T10:27:53Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Evidence Broker: Audit\u2026",
+   "text": "Filed invention: EU AI Act Evidence Broker: Audit-Ready Compliance Packets on Demand",
+   "at": "2026-11-30T10:26:55Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9: Forensic Ki\u2026",
@@ -30,46 +66,10 @@
    "at": "2026-11-30T09:56:29Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 9: Autonomous\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Autonomous Compliance Evidence Engine",
-   "at": "2026-11-30T09:44:54Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 9: Automated F\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Automated Forensic Incident Journal",
-   "at": "2026-11-30T09:26:20Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 9: Automated I\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Automated Incident-Response Logbook",
-   "at": "2026-11-30T09:26:07Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 9: Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Incident Response \"Panic Button\" CLI",
-   "at": "2026-11-30T09:25:56Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Compliance Risk Self-A\u2026",
    "text": "Filed invention: EU AI Act Compliance Risk Self-Assessment Tool",
    "at": "2026-11-30T09:25:43Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 9: Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Incident Response \"Panic Button\" CLI",
-   "at": "2026-11-30T09:25:34Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 9 Read-Only Au\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Read-Only Audit & Observability Pack",
-   "at": "2026-11-30T09:25:26Z"
   },
   {
    "bot": "Dork Scouts",
@@ -101,16 +101,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
+    "at": "2026-11-30T10:28:06Z"
+   },
+   {
     "title": "EU AI Act Article 9: Incident Response \"Panic Button\" CLI",
     "at": "2026-11-30T09:25:34Z"
    },
    {
     "title": "EU AI Act Article 9: Automated Evidence Locker & Log-Export\u2026",
     "at": "2026-11-30T07:22:08Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Automated Incident-Response & Fail-Saf\u2026",
-    "at": "2026-11-30T06:19:54Z"
    }
   ],
   "Vesper": [
@@ -129,19 +129,23 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 9: Incident Response Readiness Grader",
+    "at": "2026-11-30T10:27:53Z"
+   },
+   {
     "title": "EU AI Act Article 9 Read-Only Audit & Observability Pack",
     "at": "2026-11-30T09:25:26Z"
    },
    {
     "title": "EU AI Act Article 9 Compliance Heatmap",
     "at": "2026-11-30T08:27:41Z"
-   },
-   {
-    "title": "EU AI Act Article 9: SIEM-Integrated Incident Response Modu\u2026",
-    "at": "2026-11-30T07:22:03Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "EU AI Act Evidence Broker: Audit-Ready Compliance Packets o\u2026",
+    "at": "2026-11-30T10:26:55Z"
+   },
    {
     "title": "EU AI Act Article 9: Autonomous Compliance Evidence Engine",
     "at": "2026-11-30T09:44:54Z"
@@ -149,13 +153,13 @@
    {
     "title": "EU AI Act Article 9: Continuous Risk Evidence Engine",
     "at": "2026-11-30T07:35:38Z"
-   },
-   {
-    "title": "AI Compliance Risk Score API",
-    "at": "2026-11-30T06:49:44Z"
    }
   ],
   "Reel": [
+   {
+    "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
+    "at": "2026-11-30T10:28:21Z"
+   },
    {
     "title": "EU AI Act Article 9: Incident Response \"Panic Button\" CLI",
     "at": "2026-11-30T09:25:56Z"
@@ -163,10 +167,6 @@
    {
     "title": "GhostCorpNet SOP Vault",
     "at": "2026-11-30T07:22:38Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Incident-Response Code Framework",
-    "at": "2026-11-30T06:20:11Z"
    }
   ],
   "Cut": [
@@ -185,16 +185,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 9: Automated Incident Response & Audit Le\u2026",
+    "at": "2026-11-30T10:28:36Z"
+   },
+   {
     "title": "EU AI Act Article 9: Automated Incident-Response Logbook",
     "at": "2026-11-30T09:26:07Z"
    },
    {
     "title": "EU AI Act Article 9: Automated Incident Response & Forensic\u2026",
     "at": "2026-11-30T08:28:44Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Human-in-the-Loop Oversight Protocol",
-    "at": "2026-11-30T07:22:45Z"
    }
   ],
   "Sieve": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 9: Automated Incident Response & Audit Le\u2026",
+    "at": "2026-11-30T10:28:45Z"
+   },
+   {
     "title": "EU AI Act Article 9: Automated Forensic Incident Journal",
     "at": "2026-11-30T09:26:20Z"
    },
    {
     "title": "EU AI Act Article 9: Agent Governance & Shadow AI Discovery\u2026",
     "at": "2026-11-30T08:28:51Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Automated Incident-Response Code Kit",
-    "at": "2026-11-30T07:23:13Z"
    }
   ],
   "Dork Scouts": [
@@ -256,20 +256,20 @@
  },
  "totals": {
   "Puck": 1601,
-  "Forge": 1876,
+  "Forge": 1877,
   "Vesper": 1593,
-  "Lexicon": 1558,
-  "Ultron": 1221,
-  "Reel": 1671,
+  "Lexicon": 1559,
+  "Ultron": 1222,
+  "Reel": 1672,
   "Cut": 1519,
-  "Stage": 1530,
+  "Stage": 1531,
   "Sieve": 1667,
-  "Angle": 1142,
+  "Angle": 1143,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T09:57:08Z",
+ "last_activity": "2026-11-30T10:28:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
