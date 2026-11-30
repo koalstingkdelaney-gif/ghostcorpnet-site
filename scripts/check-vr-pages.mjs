@@ -31,6 +31,9 @@ const expected = {
     "flightMode",
     "FLIGHT: OFF",
     "setFlightMode",
+    "liftY",
+    "vertical-=liftY",
+    "keys.control",
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
