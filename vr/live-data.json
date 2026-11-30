@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T03:11:28.034449Z",
+ "generated_at": "2026-11-30T03:29:15.686882Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 177,
-  "ideas_total": 268,
+  "ideas_built": 178,
+  "ideas_total": 269,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 9: Agent-Audit\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent-Audit \"Zero-Trust\" Interceptor Kit",
+   "at": "2026-11-30T03:16:22Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Audit \"Zero-Trust\" Interce\u2026",
+   "text": "Filed invention: Agent-Audit \"Zero-Trust\" Interceptor",
+   "at": "2026-11-30T03:16:12Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 9: Governance\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Governance Gatekeeper for Enterprise Agents",
+   "at": "2026-11-30T03:16:02Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Audit \"Cold-Storage\" Offlo\u2026",
+   "text": "Filed invention: Agent-Audit \"Cold-Storage\" Offloader",
+   "at": "2026-11-30T03:15:46Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Audit \"Fail-Safe\" Sidecar:\u2026",
+   "text": "Filed invention: Agent-Audit \"Fail-Safe\" Sidecar: EU AI Act Article 9 Compliance",
+   "at": "2026-11-30T03:15:40Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9: Governance\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Governance Gatekeeper for Enterprise Agents",
+   "at": "2026-11-30T03:15:26Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9: Ephemeral L\u2026",
@@ -24,46 +60,10 @@
    "at": "2026-11-30T03:00:05Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Audit Article 9: Automated\u2026",
-   "text": "Filed invention: Agent-Audit Article 9: Automated Compliance Mapping Engine",
-   "at": "2026-11-30T02:29:28Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 9: Agent-Audit\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Bundle",
-   "at": "2026-11-30T02:29:19Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Audit Article 9 Compliance\u2026",
-   "text": "Filed invention: Agent-Audit Article 9 Compliance Playbook: Technical Implementation Kit",
-   "at": "2026-11-30T02:29:15Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 9 Compliance P\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Compliance Playbook & Audit-Ready Middleware",
-   "at": "2026-11-30T02:29:10Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Audit Article 9 Risk-Asses\u2026",
-   "text": "Filed invention: Agent-Audit Article 9 Risk-Assessment Engine",
-   "at": "2026-11-30T02:28:53Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent-to-Audit Hash-Chain Verifi\u2026",
    "text": "Filed invention: Agent-to-Audit Hash-Chain Verifier",
    "at": "2026-11-30T01:58:15Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 9 Evidence-Cap\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Evidence-Capture Middleware",
-   "at": "2026-11-30T01:27:56Z"
   },
   {
    "bot": "Ultron",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-Audit \"Fail-Safe\" Sidecar: EU AI Act Article 9 Compli\u2026",
+    "at": "2026-11-30T03:15:40Z"
+   },
+   {
     "title": "EU AI Act Article 9 Compliance Playbook & Audit-Ready Middl\u2026",
     "at": "2026-11-30T02:29:10Z"
    },
    {
     "title": "EU AI Act Article 9 Log-to-Report Converter",
     "at": "2026-11-30T01:27:35Z"
-   },
-   {
-    "title": "EU AI Act Technical Compliance Scaffold",
-    "at": "2026-11-30T00:49:15Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-Audit \"Cold-Storage\" Offloader",
+    "at": "2026-11-30T03:15:46Z"
+   },
    {
     "title": "Agent-Audit Article 9 Compliance Playbook: Technical Implem\u2026",
     "at": "2026-11-30T02:29:15Z"
@@ -127,13 +131,13 @@
    {
     "title": "EU AI Act Incident Response: Automated Evidence Capture Kit",
     "at": "2026-11-30T01:27:40Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Emergency Rollback Playbook ($99)",
-    "at": "2026-11-29T19:18:22Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 9: Governance Gatekeeper for Enterprise A\u2026",
+    "at": "2026-11-30T03:15:26Z"
+   },
    {
     "title": "Agent-Audit Article 9 Risk-Assessment Engine",
     "at": "2026-11-30T02:28:53Z"
@@ -141,10 +145,6 @@
    {
     "title": "AI Agent Guardrail Compliance Suite",
     "at": "2026-11-30T00:49:03Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Incident Response Runbook",
-    "at": "2026-11-29T23:38:16Z"
    }
   ],
   "Ultron": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 9: Governance Gatekeeper for Enterprise A\u2026",
+    "at": "2026-11-30T03:16:02Z"
+   },
+   {
     "title": "EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Bundle",
     "at": "2026-11-30T02:29:19Z"
    },
    {
     "title": "Agent-to-Audit Incident Response Kit",
     "at": "2026-11-30T01:27:47Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-11-30T00:49:27Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Audit \"Zero-Trust\" Interceptor",
+    "at": "2026-11-30T03:16:12Z"
+   },
+   {
     "title": "EU AI Act Article 9 Evidence-Capture Middleware",
     "at": "2026-11-30T01:27:56Z"
    },
    {
     "title": "AI Agent Incident Response Playbook: EU AI Act Edition",
     "at": "2026-11-30T00:49:35Z"
-   },
-   {
-    "title": "AI Agent Permission & Spend Governance Kit",
-    "at": "2026-11-29T21:27:54Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 9: Agent-Audit \"Zero-Trust\" Interceptor K\u2026",
+    "at": "2026-11-30T03:16:22Z"
+   },
+   {
     "title": "Agent-Audit Article 9: Automated Compliance Mapping Engine",
     "at": "2026-11-30T02:29:28Z"
    },
    {
     "title": "EU AI Act Article 9 Automated Audit Log-Exporter",
     "at": "2026-11-30T01:28:09Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Risk Mapping Toolkit",
-    "at": "2026-11-30T00:49:43Z"
    }
   ],
   "Dork Scouts": [
@@ -262,20 +262,20 @@
  },
  "totals": {
   "Puck": 1596,
-  "Forge": 1870,
-  "Vesper": 1587,
-  "Lexicon": 1551,
+  "Forge": 1871,
+  "Vesper": 1588,
+  "Lexicon": 1552,
   "Ultron": 1215,
-  "Reel": 1665,
+  "Reel": 1666,
   "Cut": 1512,
-  "Stage": 1523,
+  "Stage": 1524,
   "Sieve": 1661,
-  "Angle": 1135,
+  "Angle": 1136,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T03:00:13Z",
+ "last_activity": "2026-11-30T03:16:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
