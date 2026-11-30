@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T04:14:41.752936Z",
+ "generated_at": "2026-11-30T04:29:49.709522Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 179,
-  "ideas_total": 270,
+  "ideas_built": 180,
+  "ideas_total": 271,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 9: Agent-Log I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence Toolkit",
+   "at": "2026-11-30T04:18:08Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 9: Automated I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Automated Incident Response & Recovery Playbook",
+   "at": "2026-11-30T04:18:02Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 9: Agent \"Kill\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent \"Kill-Switch\" Policy Playbook",
+   "at": "2026-11-30T04:17:47Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 9: Agent-Log I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence Toolkit",
+   "at": "2026-11-30T04:17:21Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9: Agent-Log I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence Toolkit",
+   "at": "2026-11-30T04:17:12Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9: Risk Manage\u2026",
@@ -30,40 +60,10 @@
    "at": "2026-11-30T03:46:31Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 9: Agent-Audit\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Agent-Audit \"Zero-Trust\" Interceptor Kit",
-   "at": "2026-11-30T03:16:22Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Audit \"Zero-Trust\" Interce\u2026",
-   "text": "Filed invention: Agent-Audit \"Zero-Trust\" Interceptor",
-   "at": "2026-11-30T03:16:12Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 9: Governance\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Governance Gatekeeper for Enterprise Agents",
-   "at": "2026-11-30T03:16:02Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Audit \"Cold-Storage\" Offlo\u2026",
    "text": "Filed invention: Agent-Audit \"Cold-Storage\" Offloader",
    "at": "2026-11-30T03:15:46Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Audit \"Fail-Safe\" Sidecar:\u2026",
-   "text": "Filed invention: Agent-Audit \"Fail-Safe\" Sidecar: EU AI Act Article 9 Compliance",
-   "at": "2026-11-30T03:15:40Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 9: Governance\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Governance Gatekeeper for Enterprise Agents",
-   "at": "2026-11-30T03:15:26Z"
   },
   {
    "bot": "Ultron",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence\u2026",
+    "at": "2026-11-30T04:17:21Z"
+   },
+   {
     "title": "Agent-Audit \"Fail-Safe\" Sidecar: EU AI Act Article 9 Compli\u2026",
     "at": "2026-11-30T03:15:40Z"
    },
    {
     "title": "EU AI Act Article 9 Compliance Playbook & Audit-Ready Middl\u2026",
     "at": "2026-11-30T02:29:10Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Log-to-Report Converter",
-    "at": "2026-11-30T01:27:35Z"
    }
   ],
   "Vesper": [
@@ -135,16 +135,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence\u2026",
+    "at": "2026-11-30T04:17:12Z"
+   },
+   {
     "title": "EU AI Act Article 9: Governance Gatekeeper for Enterprise A\u2026",
     "at": "2026-11-30T03:15:26Z"
    },
    {
     "title": "Agent-Audit Article 9 Risk-Assessment Engine",
     "at": "2026-11-30T02:28:53Z"
-   },
-   {
-    "title": "AI Agent Guardrail Compliance Suite",
-    "at": "2026-11-30T00:49:03Z"
    }
   ],
   "Ultron": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 9: Agent \"Kill-Switch\" Policy Playbook",
+    "at": "2026-11-30T04:17:47Z"
+   },
+   {
     "title": "EU AI Act Article 9: Governance Gatekeeper for Enterprise A\u2026",
     "at": "2026-11-30T03:16:02Z"
    },
    {
     "title": "EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Bundle",
     "at": "2026-11-30T02:29:19Z"
-   },
-   {
-    "title": "Agent-to-Audit Incident Response Kit",
-    "at": "2026-11-30T01:27:47Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 9: Automated Incident Response & Recovery\u2026",
+    "at": "2026-11-30T04:18:02Z"
+   },
+   {
     "title": "Agent-Audit \"Zero-Trust\" Interceptor",
     "at": "2026-11-30T03:16:12Z"
    },
    {
     "title": "EU AI Act Article 9 Evidence-Capture Middleware",
     "at": "2026-11-30T01:27:56Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook: EU AI Act Edition",
-    "at": "2026-11-30T00:49:35Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence\u2026",
+    "at": "2026-11-30T04:18:08Z"
+   },
+   {
     "title": "EU AI Act Article 9: Agent-Audit \"Zero-Trust\" Interceptor K\u2026",
     "at": "2026-11-30T03:16:22Z"
    },
    {
     "title": "Agent-Audit Article 9: Automated Compliance Mapping Engine",
     "at": "2026-11-30T02:29:28Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Automated Audit Log-Exporter",
-    "at": "2026-11-30T01:28:09Z"
    }
   ],
   "Dork Scouts": [
@@ -262,20 +262,20 @@
  },
  "totals": {
   "Puck": 1597,
-  "Forge": 1871,
+  "Forge": 1872,
   "Vesper": 1588,
-  "Lexicon": 1552,
+  "Lexicon": 1553,
   "Ultron": 1215,
-  "Reel": 1666,
+  "Reel": 1667,
   "Cut": 1513,
-  "Stage": 1524,
+  "Stage": 1525,
   "Sieve": 1662,
-  "Angle": 1136,
+  "Angle": 1137,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T03:46:58Z",
+ "last_activity": "2026-11-30T04:18:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
