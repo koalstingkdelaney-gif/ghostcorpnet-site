@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T17:46:10.693310Z",
+ "generated_at": "2026-11-30T18:01:19.096165Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 203,
+  "ideas_built": 204,
   "ideas_total": 298,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Log Integrity Verifier\u2026",
+   "text": "Filed invention: AI Agent Log Integrity Verifier CLI",
+   "at": "2026-11-30T17:53:07Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Audit-Trail Maturity Sc\u2026",
+   "text": "Filed invention: AI Agent Audit-Trail Maturity Scorer",
+   "at": "2026-11-30T17:52:03Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Agent \"Kill-Switch\" Protocol\u2026",
+   "text": "Filed invention: LLM Agent \"Kill-Switch\" Protocol & Playbook",
+   "at": "2026-11-30T17:51:15Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Inference Compliance Sidecar:\u2026",
@@ -48,24 +66,6 @@
    "at": "2026-11-30T17:17:15Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act: Article 9 Audit-Ready\u2026",
-   "text": "Filed invention: EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
-   "at": "2026-11-30T16:57:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act: Article 9 Audit-Ready\u2026",
-   "text": "Filed invention: EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
-   "at": "2026-11-30T16:56:44Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 9 Automated Ev\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f9 Automated Evidence Generator",
-   "at": "2026-11-30T16:55:37Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 9 Evidence & A\u2026",
    "text": "Filed invention: EU AI Act Article 9 Evidence & Audit Pack",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Agent \"Kill-Switch\" Protocol & Playbook",
+    "at": "2026-11-30T17:51:15Z"
+   },
+   {
     "title": "EU AI Act Article 9 Automated Evidence Generator",
     "at": "2026-11-30T16:55:37Z"
    },
    {
     "title": "Agent \"Kill-Switch\" Policy & Documentation Pack",
     "at": "2026-11-30T15:51:17Z"
-   },
-   {
-    "title": "EU AI Act: Agent Permission Anomaly Auditor",
-    "at": "2026-11-30T13:47:23Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Audit-Trail Maturity Scorer",
+    "at": "2026-11-30T17:52:03Z"
+   },
+   {
     "title": "EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
     "at": "2026-11-30T16:56:44Z"
    },
    {
     "title": "EU AI Act Incident Response & Forensics Kit",
     "at": "2026-11-30T15:52:30Z"
-   },
-   {
-    "title": "EU AI Act: Agent Permission & Spend Audit Toolkit",
-    "at": "2026-11-30T14:53:55Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Log Integrity Verifier CLI",
+    "at": "2026-11-30T17:53:07Z"
+   },
+   {
     "title": "EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
     "at": "2026-11-30T16:57:23Z"
    },
    {
     "title": "EU AI Act Article 9 Incident Response & Audit Trail Kit",
     "at": "2026-11-30T15:53:17Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Agent Risk Management & Incident Log K\u2026",
-    "at": "2026-11-30T14:54:05Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1605,
+  "Puck": 1606,
   "Forge": 1883,
   "Vesper": 1598,
   "Lexicon": 1566,
   "Ultron": 1231,
   "Reel": 1678,
-  "Cut": 1525,
+  "Cut": 1526,
   "Stage": 1538,
-  "Sieve": 1674,
+  "Sieve": 1675,
   "Angle": 1150,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T17:42:21Z",
+ "last_activity": "2026-11-30T17:53:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
