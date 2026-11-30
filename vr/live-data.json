@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T17:15:51.234780Z",
+ "generated_at": "2026-11-30T17:31:03.358750Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
   "ideas_built": 203,
-  "ideas_total": 297,
+  "ideas_total": 298,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 9 Audit\u2011Ready\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Audit\u2011Ready Logging Toolkit",
+   "at": "2026-11-30T17:20:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Permissions Gov\u2026",
+   "text": "Filed invention: AI Agent Spend & Permissions Governance Kit",
+   "at": "2026-11-30T17:19:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 9: Audit Evide\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Audit Evidence Verifier CLI",
+   "at": "2026-11-30T17:18:23Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 9: Verifiable\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Verifiable Audit-Trail Implementation Kit",
+   "at": "2026-11-30T17:17:38Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9 Maturity Gap\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Maturity Gap Assessment Tool",
+   "at": "2026-11-30T17:17:15Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act: Article 9 Audit-Ready\u2026",
@@ -24,52 +54,22 @@
    "at": "2026-11-30T16:56:44Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act: Runtime Compliance Si\u2026",
-   "text": "Filed invention: EU AI Act: Runtime Compliance Sidecar",
-   "at": "2026-11-30T16:55:37Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 9 Automated Ev\u2026",
    "text": "Filed invention: EU AI Act Article\u202f9 Automated Evidence Generator",
    "at": "2026-11-30T16:55:37Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act: Automated Incident Re\u2026",
-   "text": "Filed invention: EU AI Act: Automated Incident Response & Forensics Schema",
-   "at": "2026-11-30T16:25:25Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act: Article 9 Technical A\u2026",
-   "text": "Filed invention: EU AI Act: Article 9 Technical Audit Log Generator",
-   "at": "2026-11-30T16:25:14Z"
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act: Runtime Compliance Si\u2026",
+   "text": "Filed invention: EU AI Act: Runtime Compliance Sidecar",
+   "at": "2026-11-30T16:55:37Z"
   },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 9 Evidence & A\u2026",
    "text": "Filed invention: EU AI Act Article 9 Evidence & Audit Pack",
    "at": "2026-11-30T16:24:59Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f9 Incident Response & Audit Trail Kit",
-   "at": "2026-11-30T16:24:06Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 9 Gap Analysis\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Gap Analysis Tool",
-   "at": "2026-11-30T15:20:32Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act: Agent Governance & Re\u2026",
-   "text": "Filed invention: EU AI Act: Agent Governance & Remediation Shield",
-   "at": "2026-11-30T15:20:26Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 9: Verifiable Audit-Trail Implementation\u2026",
+    "at": "2026-11-30T17:17:38Z"
+   },
+   {
     "title": "EU AI Act: Agent Governance & Remediation Shield",
     "at": "2026-11-30T15:20:26Z"
    },
    {
     "title": "EU AI Act: Agent Permission & Spend Audit Toolkit",
     "at": "2026-11-30T14:21:22Z"
-   },
-   {
-    "title": "EU AI Act: Article 12 Log Compliance Linter",
-    "at": "2026-11-30T13:15:47Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 9: Audit Evidence Verifier CLI",
+    "at": "2026-11-30T17:18:23Z"
+   },
    {
     "title": "EU AI Act Article 9 Gap Analysis Tool",
     "at": "2026-11-30T15:20:32Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act: Incident Response Runbook for Agent Deployments",
     "at": "2026-11-30T14:21:45Z"
-   },
-   {
-    "title": "EU AI Act: Human-in-the-Loop Override Verifier",
-    "at": "2026-11-30T13:16:01Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 9 Maturity Gap Assessment Tool",
+    "at": "2026-11-30T17:17:15Z"
+   },
    {
     "title": "EU AI Act Article 9 Incident Response & Audit Trail Kit",
     "at": "2026-11-30T16:24:06Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act: Automated Agent Risk & Remediation Shield",
     "at": "2026-11-30T15:20:01Z"
-   },
-   {
-    "title": "EU AI Act: Automated Governance & Audit Readiness Bundle",
-    "at": "2026-11-30T14:20:23Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Permissions Governance Kit",
+    "at": "2026-11-30T17:19:31Z"
+   },
+   {
     "title": "EU AI Act: Article 9 Technical Audit Log Generator",
     "at": "2026-11-30T16:25:14Z"
    },
    {
     "title": "EU AI Act: Agent \"Compliance-by-Design\" Architecture Bluepr\u2026",
     "at": "2026-11-30T15:20:52Z"
-   },
-   {
-    "title": "EU AI Act: Agent Permission & Spend Audit Toolkit",
-    "at": "2026-11-30T14:23:13Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 9 Audit\u2011Ready Logging Toolkit",
+    "at": "2026-11-30T17:20:51Z"
+   },
+   {
     "title": "EU AI Act: Automated Incident Response & Forensics Schema",
     "at": "2026-11-30T16:25:25Z"
    },
    {
     "title": "EU AI Act: Agent Audit Trail & Incident Response Kit",
     "at": "2026-11-30T15:21:05Z"
-   },
-   {
-    "title": "EU AI Act: Agent Spend & Permission Audit Toolkit",
-    "at": "2026-11-30T14:23:18Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1605,
-  "Forge": 1882,
-  "Vesper": 1597,
-  "Lexicon": 1565,
+  "Forge": 1883,
+  "Vesper": 1598,
+  "Lexicon": 1566,
   "Ultron": 1230,
   "Reel": 1678,
   "Cut": 1525,
-  "Stage": 1537,
+  "Stage": 1538,
   "Sieve": 1674,
-  "Angle": 1149,
+  "Angle": 1150,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T16:57:23Z",
+ "last_activity": "2026-11-30T17:20:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
