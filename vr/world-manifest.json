@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "world_id": "ghostcorpnet-universe",
+  "release": "genesis",
+  "title": "GhostCorpNet",
+  "visual_direction": {
+    "profile": "hybrid",
+    "principles": [
+      "cinematic futuristic architecture",
+      "grounded industrial and corporate materials",
+      "neon accents used for navigation and state",
+      "readable high-contrast interfaces",
+      "animated ambient life without expensive always-on simulation"
+    ],
+    "performance": {
+      "target_headset": "Meta Quest 3",
+      "rendering_strategy": "stream-by-zone",
+      "use_lod": true,
+      "prefer_baked_lighting": true,
+      "quality_profiles": ["quest_balanced", "desktop_high", "mobile_lite"],
+      "never_load_all_worlds_at_once": true
+    }
+  },
+  "worlds": [
+    {
+      "id": "city",
+      "name": "GhostCorp City",
+      "role": "public_hub",
+      "status": "foundation",
+      "entry": true,
+      "zones": ["arrival-plaza", "financial-district", "technology-district", "entertainment-district", "residential-district", "shopping-district", "transport-hub", "industrial-district", "education-district", "innovation-district", "spaceport"]
+    },
+    {
+      "id": "hq",
+      "name": "GhostCorp HQ",
+      "role": "private_corporate",
+      "status": "planned",
+      "entry": false,
+      "access_policy": "owner_session_required",
+      "zones": ["executive-chamber", "jarvis-core", "server-operations", "engineering-labs", "treasury", "security-operations", "research-labs", "business-operations", "world-control"]
+    },
+    {
+      "id": "frontier",
+      "name": "The Frontier",
+      "role": "exploration",
+      "status": "planned",
+      "entry": false,
+      "zones": ["planetary-outposts", "space-stations", "expedition-sites"]
+    },
+    {
+      "id": "grid",
+      "name": "The Grid",
+      "role": "digital_infrastructure",
+      "status": "planned",
+      "entry": false,
+      "zones": ["network-observatory", "model-lab", "data-vault", "developer-fabric"]
+    },
+    {
+      "id": "arcade",
+      "name": "The Arcade",
+      "role": "public_entertainment",
+      "status": "planned",
+      "entry": false,
+      "zones": ["game-portals", "tournaments", "social-arenas"]
+    },
+    {
+      "id": "marketplace",
+      "name": "The Marketplace",
+      "role": "commerce",
+      "status": "planned",
+      "entry": false,
+      "zones": ["creator-stores", "services-exchange", "virtual-property", "events"]
+    },
+    {
+      "id": "dream-realm",
+      "name": "The Dream Realm",
+      "role": "isolated_simulation",
+      "status": "planned",
+      "entry": false,
+      "zones": ["agent-sandbox", "prototype-lab", "simulation-theatre"]
+    }
+  ],
+  "genesis_route": [
+    "arrival-plaza",
+    "ghostcorp-tower",
+    "world-map",
+    "transport-station",
+    "technology-building",
+    "entertainment-building",
+    "shopping-center",
+    "arcade-portal",
+    "frontier-portal"
+  ],
+  "security": {
+    "public_worlds_must_not_enumerate_private_assets": true,
+    "private_business_data_requires_server_authorization": true,
+    "vr_client_is_not_an_authority_for_permissions": true,
+    "simulation_side_effects": "disabled",
+    "payments_and_payouts": "provider_confirmed_and_approval_gated"
+  },
+  "integration_contract": {
+    "scene_state": "existing_ghostcorp_backend_world_scene_api",
+    "agent_state": "existing_governed_agent_runtime",
+    "vr_client": "existing_vr_application",
+    "manifest_is_descriptive_not_authoritative": true
+  }
+}
