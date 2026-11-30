@@ -260,3 +260,37 @@ Status: visibility requirement documented; enforcement remains pending implement
 6. Run Quest 3 profiling and multiplayer, privacy, moderation, economy-integrity, and abuse tests before calling the experience production-ready.
 
 Status: requirements documented; these features are not yet implemented or deployed. The next implementation pass must inspect the existing game code and payment integration before choosing the smallest safe code change.
+## Survival-world AI crews, visible collection, recruitment, and progression
+
+### Visible AI collection crews
+- The survival world includes autonomous in-game AI worker crews that visibly patrol, track, capture/contain infected NPCs, transport captures to outposts, and return with verified rewards. The owner can observe these activities in the game world and in a dedicated, truthful activity feed.
+- Each crew member has a visible identity, role, current objective, location/zone, health or condition, inventory capacity, and task state. Show actual simulated/game events; never display fabricated collection totals or claim a worker is active when its simulation is paused.
+- Players can assign safe in-game tasks, accompany crews, rescue them, or inspect completed runs. Public players cannot use these game workers to access private GhostCorp business systems.
+- AI workers are game entities operating only inside the survival simulation. Any separate business-infrastructure agents remain in the governed backend with independent identities, permissions, audit logs, and owner-only controls.
+
+### Recruiting teammates and crew management
+- Players can discover and recruit eligible AI companions through missions, rescue events, outposts, reputation, or earned in-game currency.
+- Build a squad system with configurable roles such as scout, tracker, medic, defender, engineer, and capture specialist. Each role has distinct useful abilities and limitations.
+- Support squad size limits, companion commands, follow/hold/guard/assist behaviors, equipment slots, team synergy, morale/trust, injuries or cooldowns, and safe return/recovery loops.
+- Allow multiplayer players to form teams and invite other players. Clearly distinguish human teammates from AI companions.
+- Recruitment and team changes are server-validated, saved to player progression, and protected from duplicate rewards and inventory exploits.
+
+### Leveling and progression
+- AI companions and player characters earn experience from completed missions, captures, rescues, exploration, crafting, and team support. Award XP only from validated events.
+- Use level unlocks, skill trees, role specializations, equipment tiers, cosmetic customization, and meaningful trade-offs. Keep progression understandable and avoid endless stat inflation.
+- Companions can learn approved tactics from gameplay outcomes within bounded behavior profiles; they do not self-modify production code, permissions, or business infrastructure.
+- Persist player, squad, companion, inventory, mission, and progression state in the backend so progress survives headset/browser shutdown and device changes.
+
+### Thousands of game AI entities without thousands of heavy models on the headset
+- Ship a curated, versioned library of original infected archetypes, companion profiles, animation sets, navigation behaviors, and encounter templates as game content.
+- Support large populations through shared lightweight behavior models, deterministic state machines/utility AI, pooled entities, spawn/despawn streaming, and server-side simulation for distant/off-screen populations.
+- Use heavier AI inference selectively for nearby or story-critical characters, with strict compute budgets and fallback behaviors. Do not attempt to load thousands of full language models into Quest 3 memory.
+- Keep the world populated through scalable simulation and persistent population state. A displayed count must distinguish installed archetypes, simulated population, currently active entities, and currently rendered entities.
+
+### Quality bar and acceptance tests
+- Target a polished commercial survival-horror experience: large connected regions, strong environmental storytelling, responsive third-person controls, believable enemy navigation, high-quality animation/audio, readable combat feedback, accessible settings, and reliable multiplayer.
+- Use original art/audio and properly licensed assets. Benchmark against genre expectations without copying another game's protected characters, maps, story, UI, or assets.
+- Profile Quest 3 frame time, memory, thermal behavior, draw calls, network traffic, and battery use. Use level-of-detail, occlusion culling, baked lighting, animation LOD, pooled effects, and scalable crowd density.
+- Acceptance tests: AI crews complete a capture run visibly; capture totals reconcile with outpost inventory; recruited companions persist across sessions; XP and levels cannot be duplicated; squad commands work in solo and multiplayer; offline/stale worker states are explicit; public game AI cannot call private business tools; performance remains within agreed Quest 3 budgets.
+
+Status: requirements documented; AI crew simulation, recruitment, leveling, population streaming, and commercial-quality game implementation remain unbuilt/unverified.
