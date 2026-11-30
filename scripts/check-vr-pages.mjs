@@ -18,7 +18,8 @@ const expected = {
     "function interact(",
     "intersectObject(floor",
     "./project-board.html",
-    "BACKEND NOT DEPLOYED",
+    "OWNER ACCESS REQUIRED",
+    "Owner-only systems remain locked until secure sign-in",
     "manifest.webmanifest",
     "serviceWorker.register",
     "OPEN GITHUB EDITOR",
@@ -26,7 +27,10 @@ const expected = {
     "world-connection.js",
     "ghostcorp:world-snapshot",
     "renderRemoteWorld",
-    "moveVelocity"
+    "moveVelocity",
+    "flightMode",
+    "FLIGHT: OFF",
+    "setFlightMode",
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
@@ -124,11 +128,12 @@ try {
     const bridgeCheck = spawnSync(process.execPath, ["--check", bridgeFile], { encoding: "utf8" });
     if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
     else console.log("PASS: vr/world-connection.js");
-    for (const token of ["/auth/status", "/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER SIGN-IN NOT CONFIGURED", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
-      if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
+    for (const token of ["WORKER_URL", "/live-data", "generated_at", "snap.metrics", "ghostcorp:agent-snapshot", "NO ACTIVITY FAKED"]) {
+      if (!bridge.includes(token)) fail("Quest bridge missing public-feed contract marker: " + token);
     }
-    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist private agent snapshots in browser storage");
-    if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
+    if (!bridge.includes("ageMin > 30")) fail("Quest bridge must reject stale public-feed snapshots");
+    if (!bridge.includes("AbortSignal.timeout(6000)")) fail("Quest bridge must bound each public-feed request");
+    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist agent snapshots in browser storage");
   }
 
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");
