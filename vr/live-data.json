@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T14:29:47.110860Z",
+ "generated_at": "2026-11-30T14:44:58.620399Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act: Continuous Compliance\u2026",
+   "text": "Filed invention: EU AI Act: Continuous Compliance Sidecar",
+   "at": "2026-11-30T14:44:13Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act: Agent Spend & Permiss\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act: Agent Permission Anom\u2026",
    "text": "Filed invention: EU AI Act: Agent Permission Anomaly Auditor",
    "at": "2026-11-30T13:47:23Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act: Continuous Compliance\u2026",
-   "text": "Filed invention: EU AI Act: Continuous Compliance Evidence Compiler",
-   "at": "2026-11-30T13:19:24Z"
   },
   {
    "bot": "Cut",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act: Continuous Compliance Sidecar",
+    "at": "2026-11-30T14:44:13Z"
+   },
+   {
     "title": "EU AI Act: Continuous Compliance Evidence Compiler",
     "at": "2026-11-30T13:19:24Z"
    },
    {
     "title": "EU AI Act: CI/CD Compliance Gatekeeper",
     "at": "2026-11-30T12:34:30Z"
-   },
-   {
-    "title": "EU AI Act Article 14: Human-Oversight Interlock Runtime",
-    "at": "2026-11-30T11:52:18Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1881,
   "Vesper": 1596,
   "Lexicon": 1563,
-  "Ultron": 1226,
+  "Ultron": 1227,
   "Reel": 1676,
   "Cut": 1522,
   "Stage": 1535,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T14:23:18Z",
+ "last_activity": "2026-11-30T14:44:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
