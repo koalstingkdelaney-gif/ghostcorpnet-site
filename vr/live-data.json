@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T12:57:07.608322Z",
+ "generated_at": "2026-11-30T13:12:15.721672Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 195,
-  "ideas_total": 288,
+  "ideas_built": 196,
+  "ideas_total": 289,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act: Automated Technical D\u2026",
+   "text": "Filed invention: EU AI Act: Automated Technical Dossier Generator",
+   "at": "2026-11-30T13:01:41Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act: High-Risk Agent Audit\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Audit-Trail Ledger",
+   "at": "2026-11-30T13:01:34Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act: CI/CD Compliance Gate\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: EU AI Act: Automated Conformity\u2026",
    "text": "Filed invention: EU AI Act: Automated Conformity Assessment Playbook",
    "at": "2026-11-30T12:29:14Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act: Agentic Risk-Classifi\u2026",
-   "text": "Filed invention: EU AI Act: Agentic Risk-Classification Matrix Generator",
-   "at": "2026-11-30T11:58:52Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 9: Automated I\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Automated Incident-Report Generator",
-   "at": "2026-11-30T11:58:44Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act: High-Risk Agent Audit-Trail Ledger",
+    "at": "2026-11-30T13:01:34Z"
+   },
+   {
     "title": "EU AI Act Article 9: Automated Incident-Report Generator",
     "at": "2026-11-30T11:58:44Z"
    },
    {
     "title": "EU AI Act Article 9: Automated Compliance Audit Ledger",
     "at": "2026-11-30T10:59:24Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
-    "at": "2026-11-30T09:56:55Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act: Automated Technical Dossier Generator",
+    "at": "2026-11-30T13:01:41Z"
+   },
+   {
     "title": "EU AI Act: Agentic Risk-Classification Matrix Generator",
     "at": "2026-11-30T11:58:52Z"
    },
    {
     "title": "EU AI Act Article 9: Automated Compliance Audit Ledger",
     "at": "2026-11-30T10:59:33Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
-    "at": "2026-11-30T09:57:08Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1561,
   "Ultron": 1225,
   "Reel": 1674,
-  "Cut": 1521,
+  "Cut": 1522,
   "Stage": 1533,
-  "Sieve": 1669,
+  "Sieve": 1670,
   "Angle": 1145,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T12:34:30Z",
+ "last_activity": "2026-11-30T13:01:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
