@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T01:55:47.659161Z",
+ "generated_at": "2026-11-30T02:10:54.620983Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 175,
-  "ideas_total": 265,
+  "ideas_built": 176,
+  "ideas_total": 266,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Audit Article 9 Proof-of-E\u2026",
+   "text": "Filed invention: Agent-Audit Article 9 Proof-of-Execution Bundle",
+   "at": "2026-11-30T01:58:35Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Audit Article 9 Bridge: Th\u2026",
+   "text": "Filed invention: Agent-Audit Article 9 Bridge: The \"Proof-of-Execution\" Bundle",
+   "at": "2026-11-30T01:58:31Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Audit Hash-Chain Verifi\u2026",
+   "text": "Filed invention: Agent-to-Audit Hash-Chain Verifier",
+   "at": "2026-11-30T01:58:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9 Automated Au\u2026",
@@ -48,18 +66,6 @@
    "at": "2026-11-30T01:11:05Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9 Automated In\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Automated Incident Response & Audit Suite",
-   "at": "2026-11-30T00:57:04Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 9 Automated Au\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Automated Audit-Logger",
-   "at": "2026-11-30T00:56:54Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Rico Sabatini",
    "text": "Filed lead: Rico Sabatini",
@@ -70,12 +76,6 @@
    "label": "Filed: AI Agent Guardrail Compliance Su\u2026",
    "text": "Filed invention: AI Agent Guardrail Compliance Suite",
    "at": "2026-11-30T00:49:03Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Evidence Colle\u2026",
-   "text": "Filed invention: AI Agent Incident Evidence Collector",
-   "at": "2026-11-30T00:13:45Z"
   },
   {
    "bot": "Jarvis",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-to-Audit Hash-Chain Verifier",
+    "at": "2026-11-30T01:58:15Z"
+   },
+   {
     "title": "AI Agent Incident Evidence Collector",
     "at": "2026-11-30T00:13:45Z"
    },
    {
     "title": "AI Agent Evidence Pack Generator",
     "at": "2026-11-29T21:58:51Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Automated Evidence Logger",
-    "at": "2026-11-29T18:43:53Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Audit Article 9 Bridge: The \"Proof-of-Execution\" Bund\u2026",
+    "at": "2026-11-30T01:58:31Z"
+   },
+   {
     "title": "EU AI Act Article 9 Automated Audit-Logger",
     "at": "2026-11-30T00:56:54Z"
    },
    {
     "title": "EU AI Act High-Risk Agent Incident Response Kit",
     "at": "2026-11-29T23:06:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Permission Guardrail Kit",
-    "at": "2026-11-29T19:52:43Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Audit Article 9 Proof-of-Execution Bundle",
+    "at": "2026-11-30T01:58:35Z"
+   },
+   {
     "title": "EU AI Act Article 9 Automated Incident Response & Audit Sui\u2026",
     "at": "2026-11-30T00:57:04Z"
    },
    {
     "title": "EU AI Act Article 9 Incident Response Runbook",
     "at": "2026-11-29T23:07:09Z"
-   },
-   {
-    "title": "EU AI Act Agent Classification & Conformity Kit",
-    "at": "2026-11-29T22:01:06Z"
    }
   ],
   "Angle": [
@@ -261,21 +261,21 @@
   ]
  },
  "totals": {
-  "Puck": 1595,
+  "Puck": 1596,
   "Forge": 1869,
   "Vesper": 1586,
   "Lexicon": 1550,
   "Ultron": 1215,
   "Reel": 1664,
-  "Cut": 1510,
+  "Cut": 1511,
   "Stage": 1523,
-  "Sieve": 1659,
+  "Sieve": 1660,
   "Angle": 1134,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T01:28:09Z",
+ "last_activity": "2026-11-30T01:58:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
