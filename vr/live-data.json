@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T03:44:25.264616Z",
+ "generated_at": "2026-11-30T03:59:34.387387Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 178,
-  "ideas_total": 269,
+  "ideas_built": 179,
+  "ideas_total": 270,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9: Risk Manage\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Risk Management & Incident Log Template Kit",
+   "at": "2026-11-30T03:46:58Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 9: Agent \"Kill\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent \"Kill-Switch\" Policy Playbook",
+   "at": "2026-11-30T03:46:52Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Audit \"Black-Box\" Flight R\u2026",
+   "text": "Filed invention: Agent-Audit \"Black-Box\" Flight Recorder",
+   "at": "2026-11-30T03:46:31Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9: Agent-Audit\u2026",
@@ -48,24 +66,6 @@
    "at": "2026-11-30T03:15:26Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9: Ephemeral L\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Ephemeral Log Persistence Layer",
-   "at": "2026-11-30T03:00:13Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 9: Agent-Audit\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Middleware",
-   "at": "2026-11-30T03:00:05Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Audit Hash-Chain Verifi\u2026",
-   "text": "Filed invention: Agent-to-Audit Hash-Chain Verifier",
-   "at": "2026-11-30T01:58:15Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Continuous Compliance\u2026",
    "text": "Filed invention: EU AI Act Continuous Compliance Evidence Pipeline",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Audit \"Black-Box\" Flight Recorder",
+    "at": "2026-11-30T03:46:31Z"
+   },
+   {
     "title": "Agent-to-Audit Hash-Chain Verifier",
     "at": "2026-11-30T01:58:15Z"
    },
    {
     "title": "AI Agent Incident Evidence Collector",
     "at": "2026-11-30T00:13:45Z"
-   },
-   {
-    "title": "AI Agent Evidence Pack Generator",
-    "at": "2026-11-29T21:58:51Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 9: Agent \"Kill-Switch\" Policy Playbook",
+    "at": "2026-11-30T03:46:52Z"
+   },
+   {
     "title": "EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Middl\u2026",
     "at": "2026-11-30T03:00:05Z"
    },
    {
     "title": "Agent-Audit Article 9 Bridge: The \"Proof-of-Execution\" Bund\u2026",
     "at": "2026-11-30T01:58:31Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Automated Audit-Logger",
-    "at": "2026-11-30T00:56:54Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9: Risk Management & Incident Log Templat\u2026",
+    "at": "2026-11-30T03:46:58Z"
+   },
+   {
     "title": "EU AI Act Article 9: Ephemeral Log Persistence Layer",
     "at": "2026-11-30T03:00:13Z"
    },
    {
     "title": "Agent-Audit Article 9 Proof-of-Execution Bundle",
     "at": "2026-11-30T01:58:35Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Automated Incident Response & Audit Sui\u2026",
-    "at": "2026-11-30T00:57:04Z"
    }
   ],
   "Angle": [
@@ -261,21 +261,21 @@
   ]
  },
  "totals": {
-  "Puck": 1596,
+  "Puck": 1597,
   "Forge": 1871,
   "Vesper": 1588,
   "Lexicon": 1552,
   "Ultron": 1215,
   "Reel": 1666,
-  "Cut": 1512,
+  "Cut": 1513,
   "Stage": 1524,
-  "Sieve": 1661,
+  "Sieve": 1662,
   "Angle": 1136,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T03:16:22Z",
+ "last_activity": "2026-11-30T03:46:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
