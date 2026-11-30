@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T09:54:33.571441Z",
+ "generated_at": "2026-11-30T10:09:41.376377Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 189,
-  "ideas_total": 282,
+  "ideas_built": 190,
+  "ideas_total": 283,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9: Forensic Ki\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Forensic Kill-Switch Suite",
+   "at": "2026-11-30T09:57:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 9: Forensic Ki\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Forensic Kill-Switch Suite",
+   "at": "2026-11-30T09:56:55Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 9 Compliance K\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Compliance Kill\u2011Switch & Incident Journal",
+   "at": "2026-11-30T09:56:29Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 9: Autonomous\u2026",
@@ -54,24 +72,6 @@
    "at": "2026-11-30T09:25:26Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 9: Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Automated Log-Integrity & Recovery Audit Kit",
-   "at": "2026-11-30T08:59:45Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Incident Response Autom\u2026",
-   "text": "Filed invention: AI Agent Incident Response Automation Kit",
-   "at": "2026-11-30T07:57:09Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 9: Forensic Lo\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Forensic Log-Integrity Suite",
-   "at": "2026-11-30T07:56:41Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Rico Sabatini",
    "text": "Filed lead: Rico Sabatini",
@@ -87,16 +87,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 9 Compliance Kill\u2011Switch & Incident Journ\u2026",
+    "at": "2026-11-30T09:56:29Z"
+   },
+   {
     "title": "EU AI Act Article 9: Forensic Log-Integrity Suite",
     "at": "2026-11-30T07:56:41Z"
    },
    {
     "title": "EU AI Act Article 9: Incident-Response & Fail-Safe Code Kit",
     "at": "2026-11-30T06:50:43Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Pre-Deployment Risk Assessment & Gap A\u2026",
-    "at": "2026-11-30T05:48:28Z"
    }
   ],
   "Forge": [
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
+    "at": "2026-11-30T09:56:55Z"
+   },
+   {
     "title": "EU AI Act Article 9: Automated Log-Integrity & Recovery Aud\u2026",
     "at": "2026-11-30T08:59:45Z"
    },
    {
     "title": "EU AI Act Article 9: Shadow AI Discovery & Governance Kit",
     "at": "2026-11-30T07:57:01Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Automated Incident-Response Logic Gate",
-    "at": "2026-11-30T06:51:16Z"
    }
   ],
   "Stage": [
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
+    "at": "2026-11-30T09:57:08Z"
+   },
+   {
     "title": "AI Agent Incident Response Automation Kit",
     "at": "2026-11-30T07:57:09Z"
    },
    {
     "title": "EU AI Act Article 9: Automated Incident-Response Code Kit",
     "at": "2026-11-30T06:51:23Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Risk Mitigation Gap-Analysis Tool",
-    "at": "2026-11-30T05:49:16Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1600,
+  "Puck": 1601,
   "Forge": 1876,
   "Vesper": 1593,
   "Lexicon": 1558,
   "Ultron": 1221,
   "Reel": 1671,
-  "Cut": 1518,
+  "Cut": 1519,
   "Stage": 1530,
-  "Sieve": 1666,
+  "Sieve": 1667,
   "Angle": 1142,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T09:44:54Z",
+ "last_activity": "2026-11-30T09:57:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
