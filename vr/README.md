@@ -207,3 +207,16 @@ For every consent item, record the policy version, account, exact scope, timesta
 - The participant can review and revoke each optional permission from account settings. Revocation blocks future use and stops active streams/workloads promptly; data already lawfully processed is handled under the published retention and deletion policy.
 
 Status: product and consent requirements documented; consent UI, node installer/runtime, rewards engine, and enforcement are not yet implemented or deployed.
+
+
+## World Monitor visibility rule: owner-only screens
+
+The World Monitor is a private owner tool. **Only the verified GhostCorp owner can see the visitor screen tiles and live world feeds.** Visitors must never see the monitor wall, its tiles, another participant's feed, or a list of who is being watched. One participant must not be able to view another participant's screen through public-world UI, profiles, social features, creator tools, APIs, or network endpoints.
+
+- The monitor wall exists only inside the owner's private VR headquarters and is not rendered, linked, or discoverable in public worlds.
+- Each visitor sees only their own sharing controls and a clear indicator when their world feed is being shared with the owner.
+- Owner-only visibility does not remove the visitor's right to control sharing: continuous owner-view remains a separately explained opt-in, with pause and revoke controls.
+- Enforce this boundary on the server and stream authorization layer, not merely by hiding interface elements. Test cross-account access attempts, guessed stream IDs, replayed grants, and public API access.
+- Other visitors may see public content intentionally published by a creator, but that is distinct from private screen feeds and private world sessions.
+
+Status: visibility requirement documented; enforcement remains pending implementation and security testing.
