@@ -146,3 +146,64 @@ The owner's private VR headquarters contains a **World Monitor wall** with one d
 5. Test that feeds appear without owner clicks only after valid opt-in; revoked feeds stop; offline feeds are never shown as live; visitors cannot inspect other accounts; and unauthorized users cannot access the wall or streams.
 
 Status: specified, not implemented or deployed. The 24/7 requirement means continuously available while an opted-in account is online and its device/world session is running; it does not mean streaming from a powered-off or disconnected device.
+
+
+## Community participation, business-use consent, and access tiers
+
+GhostCorpNet uses a clear participation agreement and a granular consent center. **Entering or playing in the public VR world is not consent to use someone's device, data, creations, activity, or computing resources for GhostCorp business operations.** Public play grants only the permissions required to deliver the public experience.
+
+### Participation tiers
+
+- **Visitor (default):** access to designated public worlds, social areas, and free starter activities. No node workload, business-data use, private-device access, or owner screen feed.
+- **Member:** registered account, saved avatar/progress, personal world, and eligible community features. Registration does not grant business-use or compute permissions.
+- **Business Participant (optional agreement):** may opt into specifically listed, bounded business participation such as approved creator marketplace listings, voluntary testing, or explicitly described contribution programs. Each activity states what is collected or used, purpose, duration, audience, rewards, and withdrawal method.
+- **Node Operator (separate opt-in):** installs and runs a signed GhostCorp node on a PC or supported standalone VR device. The installer explains resource use, network traffic, data processed, workload types, operating schedule, safety limits, update/uninstall behavior, and compensation or benefits before activation. No node code runs merely because someone visits or plays.
+- **Trusted Creator / Partner (additional review):** receives only the specific publishing, collaboration, or business permissions granted to that account. It does not imply access to private HQ systems or other users' private data.
+
+### Consent center: separate choices, not one blanket checkbox
+
+Present a readable checklist with each item off by default and independently selectable. Explain that declining optional items does not block ordinary public play.
+
+1. Account and essential service data needed to sign in and save progress.
+2. Basic gameplay telemetry for reliability and abuse prevention, with retention disclosed.
+3. Optional product analytics and feature-improvement research.
+4. Use of submitted feedback for product improvement.
+5. Voluntary participation in named business testing or research programs.
+6. Permission to display a creator's submitted public content in the marketplace.
+7. Permission to use a submitted creation in specifically named promotions or marketing.
+8. Optional owner viewing of the participant's GhostCorp world, with continuous-feed indicator and immediate pause/revoke control.
+9. Optional sharing of screen pixels from the GhostCorp world only; never desktop, other apps, camera, microphone, keystrokes, or private messages.
+10. Optional node installation and compute contribution on a PC or supported VR device, with separate workload and resource-limit settings.
+11. Optional use of contributed compute for named, approved business workloads, described before each program begins.
+12. Optional participation in surveys, events, or reward programs.
+13. Optional personalized offers and marketing messages.
+14. Optional public profile visibility and discoverability.
+15. Optional creator marketplace participation and the relevant seller terms.
+
+For every consent item, record the policy version, account, exact scope, timestamp, and withdrawal state. Keep an audit trail without collecting unnecessary personal information. Do not bundle unrelated purposes, preselect optional choices, disguise opt-outs, or make withdrawal harder than enrollment. Ask again when a material purpose or scope changes.
+
+### Exchange: meaningful benefits for voluntary participation
+
+- Offer clearly stated benefits such as expanded world-building tools, additional public-world areas, creator tools, member events, marketplace fee discounts, and lower prices on eligible cosmetics or upgrades.
+- Tie each benefit to the exact optional program that funds or justifies it. Do not require node installation or business-data sharing for ordinary membership.
+- Publish the discount amount, eligible items, duration, limits, and expiry before enrollment. No vague promise of “cheaper prices.”
+- Node operators may receive additional credits, discounts, or other disclosed rewards based on verified contribution, subject to abuse controls and program terms. Do not promise cash or guaranteed earnings unless a funded, legally reviewed payout program exists.
+- Benefits already earned should not be arbitrarily confiscated when a participant withdraws; explain which future program benefits stop and when.
+- No pay-to-win advantage, forced subscription, hidden auto-renewal, or requirement to buy credits to use earned rewards.
+
+### Node safety and isolation
+
+- Nodes run only after an explicit install and activation flow, with a visible running indicator, pause/stop control, resource caps, signed updates, and a clean uninstall path.
+- The operator chooses allowed workload categories and limits for CPU, GPU, memory, bandwidth, storage, and active hours. Default to conservative limits and idle-only operation where supported.
+- Never use a participant's machine as an undisclosed proxy, exit node, traffic relay, cryptocurrency miner, credential store, or access path into their local network.
+- Isolate workloads; prohibit access to personal files, browser sessions, credentials, cameras, microphones, and unrelated device data.
+- Provide a public workload registry describing what node tasks do. Use opt-in per workload category; stop workloads immediately when permission is withdrawn.
+- The VR client itself must not silently install or run a node. On Quest, support only capabilities allowed by the platform and device APIs; do not promise PC-style background compute where the headset cannot provide it.
+
+### Access boundaries
+
+- Expanded membership benefits apply to public-world features only. No tier grants access to private owner HQ, financial ledgers, customer/prospect records, admin controls, private agents, secrets, or other participants' private worlds.
+- Owner World Monitor tiles and live feeds are available only under the separate, explicit owner-view consent above. Playing, account registration, business participation, or node operation does not imply screen-view consent.
+- The participant can review and revoke each optional permission from account settings. Revocation blocks future use and stops active streams/workloads promptly; data already lawfully processed is handled under the published retention and deletion policy.
+
+Status: product and consent requirements documented; consent UI, node installer/runtime, rewards engine, and enforcement are not yet implemented or deployed.
