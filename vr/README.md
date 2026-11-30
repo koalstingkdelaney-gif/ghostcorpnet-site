@@ -66,3 +66,33 @@ The headquarters is now a business world: every part of the business is reachabl
 - Local AI chat uses the device's WebGPU runtime. Actual model compatibility, memory and thermal performance must still be verified on the headset.
 - The developer workbench saves a local draft; publishing production code still requires authenticated GitHub access.
 - No paid services, paid API fallback, or automatic billing are enabled by this frontend.
+
+## Public metaverse accounts and in-world internet (2026-11-30)
+
+This is the next product architecture, not a claim that these capabilities are already deployed.
+
+### Accounts and world routing
+
+- Every visitor can create their own account with a unique identity, profile, avatar, and personal-world record. A visitor's world and business data are scoped to that account or tenant; one visitor must never be able to read or change another visitor's records by changing an ID in a request.
+- Visitors can enter a limited public/guest session before registering. Guest worlds are temporary; saving a world, publishing a business, or syncing progress across devices requires an account.
+- After sign-in, the public hub routes each visitor to their own personal space and lets them enter shared public districts, games, events, and creator spaces.
+- The GhostCorp owner world is a separate protected destination. Only a verified owner session can enter it, and every private API must independently enforce owner authorization. Hiding a portal in JavaScript is not access control.
+- Public account registration never grants owner privileges or access to GhostCorp's private agents, business records, treasury, customer data, secrets, or administration.
+- Account creation must include secure password hashing or a trusted identity provider, email verification and recovery, session revocation, rate limits, abuse controls, and audit events. Never store plaintext passwords or ship secrets in browser code.
+
+### Internet access from inside VR
+
+- Add an in-world browser room/panel with an address bar, search, back/forward, tabs, bookmarks, and a readable 2D browsing surface that can be used in desktop mode and in the Quest browser-based world.
+- Users can browse public websites from inside the world. Websites that allow embedding may appear inside an in-world panel; sites that block framing, require stronger authentication, or need unsupported browser features must open in a separate browser tab/window instead.
+- The in-world browser is a user-facing browsing surface, not a server-side proxy that fetches arbitrary URLs. Do not expose backend network access, filesystem access, internal service addresses, cloud metadata endpoints, or private GhostCorp APIs to visitor-controlled URLs.
+- External sites keep their own login, payment, privacy, and terms flows. GhostCorp does not collect or relay external passwords or payment details.
+- Add safe-link handling, HTTPS preference, phishing warnings where available, popup/download restrictions, and per-account usage limits. Never execute arbitrary visitor-supplied scripts in the GhostCorp application origin.
+
+### Delivery status and gates
+
+- Existing: a WebXR/PWA world at /vr/ and links that can open the public website.
+- Partial: owner authentication routes and private API gates exist in the backend code, but production OAuth, secrets, routing, and session bridge are not configured and verified.
+- Planned: public registration, account recovery, per-user persistent worlds, tenant isolation, shared multiplayer spaces, creator/business templates, and the in-world browser interface.
+- Not verified: production account creation, multiplayer presence, persistent cross-device worlds, embedded browsing across third-party sites, and physical Quest 3 testing.
+- Acceptance tests must prove that anonymous visitors cannot reach owner APIs; two ordinary accounts cannot read or mutate each other's worlds; public accounts cannot access owner data; revoked sessions stop working; and unsafe URLs cannot reach internal services.
+
