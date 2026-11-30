@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T17:31:03.358750Z",
+ "generated_at": "2026-11-30T17:46:10.693310Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Inference Compliance Sidecar:\u2026",
+   "text": "Filed invention: AI Inference Compliance Sidecar: `audit9-sidecar`",
+   "at": "2026-11-30T17:42:21Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9 Audit\u2011Ready\u2026",
@@ -57,12 +63,6 @@
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 9 Automated Ev\u2026",
    "text": "Filed invention: EU AI Act Article\u202f9 Automated Evidence Generator",
-   "at": "2026-11-30T16:55:37Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act: Runtime Compliance Si\u2026",
-   "text": "Filed invention: EU AI Act: Runtime Compliance Sidecar",
    "at": "2026-11-30T16:55:37Z"
   },
   {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Inference Compliance Sidecar: `audit9-sidecar`",
+    "at": "2026-11-30T17:42:21Z"
+   },
+   {
     "title": "EU AI Act: Runtime Compliance Sidecar",
     "at": "2026-11-30T16:55:37Z"
    },
    {
     "title": "EU AI Act: CI/CD Compliance Gate",
     "at": "2026-11-30T16:12:54Z"
-   },
-   {
-    "title": "EU AI Act: Continuous Compliance Evidence Engine",
-    "at": "2026-11-30T15:28:51Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1883,
   "Vesper": 1598,
   "Lexicon": 1566,
-  "Ultron": 1230,
+  "Ultron": 1231,
   "Reel": 1678,
   "Cut": 1525,
   "Stage": 1538,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T17:20:51Z",
+ "last_activity": "2026-11-30T17:42:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
