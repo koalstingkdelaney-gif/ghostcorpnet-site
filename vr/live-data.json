@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T18:01:19.096165Z",
+ "generated_at": "2026-11-30T18:31:41.817379Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 204,
-  "ideas_total": 298,
+  "ideas_built": 205,
+  "ideas_total": 299,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Mesh Article 9 Audit-Packer",
+   "text": "Filed invention: Agent-Mesh Article 9 Audit-Packer",
+   "at": "2026-11-30T18:26:14Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent \"Kill-Switch\" Protocol\u2026",
+   "text": "Filed invention: LLM Agent \"Kill-Switch\" Protocol & Playbook",
+   "at": "2026-11-30T18:25:48Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 9 Evidence-Pac\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Evidence-Packer CLI",
+   "at": "2026-11-30T18:25:41Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Mesh Cost-Control Sentinel",
+   "text": "Filed invention: Agent-Mesh Cost-Control Sentinel",
+   "at": "2026-11-30T18:25:21Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Runtime Governance SDK\u2026",
+   "text": "Filed invention: AI Agent Runtime Governance SDK (`agent-guard`)",
+   "at": "2026-11-30T18:25:01Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Mesh Rate-Limit & Budget G\u2026",
+   "text": "Filed invention: Agent-Mesh Rate-Limit & Budget Guardrails Kit",
+   "at": "2026-11-30T18:24:46Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Log Integrity Verifier\u2026",
@@ -30,46 +66,10 @@
    "at": "2026-11-30T17:51:15Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: AI Inference Compliance Sidecar:\u2026",
-   "text": "Filed invention: AI Inference Compliance Sidecar: `audit9-sidecar`",
-   "at": "2026-11-30T17:42:21Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9 Audit\u2011Ready\u2026",
    "text": "Filed invention: EU AI Act Article\u202f9 Audit\u2011Ready Logging Toolkit",
    "at": "2026-11-30T17:20:51Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend & Permissions Gov\u2026",
-   "text": "Filed invention: AI Agent Spend & Permissions Governance Kit",
-   "at": "2026-11-30T17:19:31Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 9: Audit Evide\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Audit Evidence Verifier CLI",
-   "at": "2026-11-30T17:18:23Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 9: Verifiable\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Verifiable Audit-Trail Implementation Kit",
-   "at": "2026-11-30T17:17:38Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 9 Maturity Gap\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f9 Maturity Gap Assessment Tool",
-   "at": "2026-11-30T17:17:15Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 9 Evidence & A\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Evidence & Audit Pack",
-   "at": "2026-11-30T16:24:59Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-Mesh Cost-Control Sentinel",
+    "at": "2026-11-30T18:25:21Z"
+   },
+   {
     "title": "EU AI Act Article 9: Verifiable Audit-Trail Implementation\u2026",
     "at": "2026-11-30T17:17:38Z"
    },
    {
     "title": "EU AI Act: Agent Governance & Remediation Shield",
     "at": "2026-11-30T15:20:26Z"
-   },
-   {
-    "title": "EU AI Act: Agent Permission & Spend Audit Toolkit",
-    "at": "2026-11-30T14:21:22Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 9 Evidence-Packer CLI",
+    "at": "2026-11-30T18:25:41Z"
+   },
    {
     "title": "EU AI Act Article 9: Audit Evidence Verifier CLI",
     "at": "2026-11-30T17:18:23Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Article 9 Gap Analysis Tool",
     "at": "2026-11-30T15:20:32Z"
-   },
-   {
-    "title": "EU AI Act: Incident Response Runbook for Agent Deployments",
-    "at": "2026-11-30T14:21:45Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-Mesh Rate-Limit & Budget Guardrails Kit",
+    "at": "2026-11-30T18:24:46Z"
+   },
    {
     "title": "EU AI Act Article 9 Maturity Gap Assessment Tool",
     "at": "2026-11-30T17:17:15Z"
@@ -123,13 +127,13 @@
    {
     "title": "EU AI Act Article 9 Incident Response & Audit Trail Kit",
     "at": "2026-11-30T16:24:06Z"
-   },
-   {
-    "title": "EU AI Act: Automated Agent Risk & Remediation Shield",
-    "at": "2026-11-30T15:20:01Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "AI Agent Runtime Governance SDK (`agent-guard`)",
+    "at": "2026-11-30T18:25:01Z"
+   },
    {
     "title": "AI Inference Compliance Sidecar: `audit9-sidecar`",
     "at": "2026-11-30T17:42:21Z"
@@ -137,13 +141,13 @@
    {
     "title": "EU AI Act: Runtime Compliance Sidecar",
     "at": "2026-11-30T16:55:37Z"
-   },
-   {
-    "title": "EU AI Act: CI/CD Compliance Gate",
-    "at": "2026-11-30T16:12:54Z"
    }
   ],
   "Reel": [
+   {
+    "title": "LLM Agent \"Kill-Switch\" Protocol & Playbook",
+    "at": "2026-11-30T18:25:48Z"
+   },
    {
     "title": "EU AI Act Article 9 Evidence & Audit Pack",
     "at": "2026-11-30T16:24:59Z"
@@ -151,10 +155,6 @@
    {
     "title": "EU AI Act: Agent Governance & Remediation Shield",
     "at": "2026-11-30T15:20:41Z"
-   },
-   {
-    "title": "EU AI Act: Agent Incident Log Template Kit",
-    "at": "2026-11-30T14:22:02Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Mesh Article 9 Audit-Packer",
+    "at": "2026-11-30T18:26:14Z"
+   },
+   {
     "title": "AI Agent Spend & Permissions Governance Kit",
     "at": "2026-11-30T17:19:31Z"
    },
    {
     "title": "EU AI Act: Article 9 Technical Audit Log Generator",
     "at": "2026-11-30T16:25:14Z"
-   },
-   {
-    "title": "EU AI Act: Agent \"Compliance-by-Design\" Architecture Bluepr\u2026",
-    "at": "2026-11-30T15:20:52Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1606,
-  "Forge": 1883,
-  "Vesper": 1598,
-  "Lexicon": 1566,
-  "Ultron": 1231,
-  "Reel": 1678,
+  "Forge": 1884,
+  "Vesper": 1599,
+  "Lexicon": 1567,
+  "Ultron": 1232,
+  "Reel": 1679,
   "Cut": 1526,
-  "Stage": 1538,
+  "Stage": 1539,
   "Sieve": 1675,
   "Angle": 1150,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T17:53:07Z",
+ "last_activity": "2026-11-30T18:26:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
