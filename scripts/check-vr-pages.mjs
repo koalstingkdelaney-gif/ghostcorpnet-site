@@ -15,6 +15,8 @@ const expected = {
     "navigator.xr.requestSession('immersive-vr'",
     "workspaceTargets",
     "function visitRoom(",
+    "canVisitDestination(key,false)",
+    "./world-manifest.js",
     "function interact(",
     "intersectObject(floor",
     "./project-board.html",
