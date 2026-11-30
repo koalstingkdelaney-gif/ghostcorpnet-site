@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T23:18:54.256063Z",
+ "generated_at": "2026-11-30T23:34:11.063592Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 215,
-  "ideas_total": 309,
+  "ideas_built": 216,
+  "ideas_total": 310,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Kit",
+   "text": "Filed invention: AI Agent Incident Response Kit",
+   "at": "2026-11-30T23:21:29Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
+   "at": "2026-11-30T23:20:29Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Compliance Audit Pack",
+   "text": "Filed invention: AI Agent Compliance Audit Pack",
+   "at": "2026-11-30T23:20:22Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Gateway \u2014 Reverse Proxy\u2026",
@@ -22,18 +40,6 @@
    "label": "Filed: Agent Compliance Sidecar (ACS) \u2014\u2026",
    "text": "Filed invention: Agent Compliance Sidecar (ACS) \u2014 Runtime Audit Stream for AI Agents",
    "at": "2026-11-30T21:16:45Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 9 Incident\u2011Res\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f9 Incident\u2011Response Automation Kit",
-   "at": "2026-11-30T20:41:33Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 9 Incident-Res\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Incident-Response Runbook",
-   "at": "2026-11-30T19:33:39Z"
   },
   {
    "bot": "Cut",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Article 9 Evidence-Pac\u2026",
    "text": "Filed invention: EU AI Act Article 9 Evidence-Packer CLI",
    "at": "2026-11-30T18:25:41Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Mesh Rate-Limit & Budget G\u2026",
-   "text": "Filed invention: Agent-Mesh Rate-Limit & Budget Guardrails Kit",
-   "at": "2026-11-30T18:24:46Z"
   },
   {
    "bot": "Puck",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Playbook Bundle",
+    "at": "2026-11-30T23:20:29Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident\u2011Response Automation Kit",
     "at": "2026-11-30T20:41:33Z"
    },
    {
     "title": "Agent-Mesh Cost-Control Sentinel",
     "at": "2026-11-30T18:25:21Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Verifiable Audit-Trail Implementation\u2026",
-    "at": "2026-11-30T17:17:38Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Compliance Audit Pack",
+    "at": "2026-11-30T23:20:22Z"
+   },
+   {
     "title": "Agent-Mesh Rate-Limit & Budget Guardrails Kit",
     "at": "2026-11-30T18:24:46Z"
    },
    {
     "title": "EU AI Act Article 9 Maturity Gap Assessment Tool",
     "at": "2026-11-30T17:17:15Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Incident Response & Audit Trail Kit",
-    "at": "2026-11-30T16:24:06Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Kit",
+    "at": "2026-11-30T23:21:29Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident-Response Runbook",
     "at": "2026-11-30T19:33:39Z"
    },
    {
     "title": "LLM Agent \"Kill-Switch\" Protocol & Playbook",
     "at": "2026-11-30T18:25:48Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Evidence & Audit Pack",
-    "at": "2026-11-30T16:24:59Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1606,
-  "Forge": 1885,
+  "Forge": 1886,
   "Vesper": 1599,
-  "Lexicon": 1567,
+  "Lexicon": 1568,
   "Ultron": 1235,
-  "Reel": 1680,
+  "Reel": 1681,
   "Cut": 1527,
   "Stage": 1539,
   "Sieve": 1677,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T22:06:25Z",
+ "last_activity": "2026-11-30T23:21:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
