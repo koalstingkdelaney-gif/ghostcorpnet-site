@@ -96,3 +96,20 @@ This is the next product architecture, not a claim that these capabilities are a
 - Not verified: production account creation, multiplayer presence, persistent cross-device worlds, embedded browsing across third-party sites, and physical Quest 3 testing.
 - Acceptance tests must prove that anonymous visitors cannot reach owner APIs; two ordinary accounts cannot read or mutate each other's worlds; public accounts cannot access owner data; revoked sessions stop working; and unsafe URLs cannot reach internal services.
 
+## Affordable public-world economy (2026-11-30)
+
+The public world should be welcoming at $0. Purchases are optional extras, not a toll booth.
+
+- **Free core:** browsing public worlds, basic avatar, starter personal space, social areas, and core gameplay remain free. Give every new account a useful starter pack of non-transferable world credits.
+- **Earnable credits:** let players earn credits through quests, creator challenges, community events, approved marketplace sales, and gameplay milestones. Publish reward rules and daily/weekly limits; do not promise earnings or let bots fabricate rewards.
+- **Optional purchases:** sell cosmetic clothing, accessories, emotes, decorations, avatar effects, private-world themes, convenience items, and clearly labeled game expansions. Keep competitive gameplay fair: no pay-to-win stats, paid random loot, or purchases required to progress.
+- **Illustrative low-cost price bands (validate with customers before launch):** small cosmetics about $0.49–$2.99; themed bundles about $2.99–$6.99; larger optional world/creator packs about $4.99–$9.99. Offer free alternatives and show the exact total before checkout. These are proposed test prices, not live listings.
+- **Credits:** offer small, clearly priced credit packs only after the payment provider and refund flow are verified. Show the USD equivalent, balance, and item cost before purchase. No hidden fees, forced subscriptions, surprise auto-renewal, or expiring purchased credits. Keep purchased credits distinct from promotional credits if their terms differ.
+- **Creator marketplace:** let users publish eligible original items and worlds, set transparent prices, and earn a disclosed share after refunds, fraud checks, and provider fees. Use moderation, IP reporting, age-appropriate controls, and clear seller terms.
+- **Checkout:** reuse the website's existing payment provider integration only after confirming the actual provider, merchant account, supported checkout/session API, webhook signature verification, refund handling, and fulfillment events. VR-only products must be stored in the VR catalog and must not be added to public website product listings. The VR client never receives payment secrets and never grants an item merely because the browser says payment succeeded.
+- **Entitlements:** the server verifies the signed provider webhook, records an idempotent order, credits the wallet or grants the exact item, and writes an audit event. Users can restore purchases across devices. Add rate limits, fraud controls, parental/age safeguards where required, and a support/refund path.
+- **Cost discipline:** no paid AI calls are needed to browse the catalog, equip items, or spend credits. Keep the economy independent of AI/API usage. Avoid charging users for routine account storage or basic world access.
+- **Launch gate:** first ship a small VR-only catalog with cosmetic test items and a sandbox checkout. Do not accept live money until the existing provider integration is confirmed and end-to-end test purchases, duplicate webhooks, refunds, and entitlement restoration pass.
+
+This economy is a product specification, not a claim that products, credit balances, checkout, or payouts are live.
+
