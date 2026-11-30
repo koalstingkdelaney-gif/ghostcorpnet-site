@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T01:10:14.491798Z",
+ "generated_at": "2026-11-30T01:25:25.289208Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Continuous Compliance\u2026",
+   "text": "Filed invention: EU AI Act Continuous Compliance Evidence Pipeline",
+   "at": "2026-11-30T01:11:05Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9 Automated In\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Guardrail Compliance Su\u2026",
    "text": "Filed invention: AI Agent Guardrail Compliance Suite",
    "at": "2026-11-30T00:49:03Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Revenue Attribution Eng\u2026",
-   "text": "Filed invention: AI Agent Revenue Attribution Engine",
-   "at": "2026-11-30T00:28:39Z"
   },
   {
    "bot": "Puck",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Continuous Compliance Evidence Pipeline",
+    "at": "2026-11-30T01:11:05Z"
+   },
+   {
     "title": "AI Agent Revenue Attribution Engine",
     "at": "2026-11-30T00:28:39Z"
    },
    {
     "title": "AI Compliance Evidence Pack Generator",
     "at": "2026-11-29T23:40:39Z"
-   },
-   {
-    "title": "AI Agent Observability & Audit Trail Engine",
-    "at": "2026-11-29T22:59:42Z"
    }
   ],
   "Reel": [
@@ -265,7 +265,7 @@
   "Forge": 1868,
   "Vesper": 1585,
   "Lexicon": 1550,
-  "Ultron": 1214,
+  "Ultron": 1215,
   "Reel": 1663,
   "Cut": 1510,
   "Stage": 1522,
@@ -275,7 +275,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T00:57:04Z",
+ "last_activity": "2026-11-30T01:11:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
