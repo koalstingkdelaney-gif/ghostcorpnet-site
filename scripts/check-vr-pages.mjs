@@ -103,6 +103,26 @@ try {
       if (!Array.isArray(manifest.icons) || !manifest.icons.some(icon => icon.src === "./icon.svg")) fail("PWA manifest icon is missing");
     } catch (error) { fail("Invalid PWA manifest JSON: " + error.message); }
   }
+  const worldManifestPath = path.join(root, "vr/world-manifest.json");
+  if (!fs.existsSync(worldManifestPath)) fail("Missing universe manifest: vr/world-manifest.json");
+  else {
+    try {
+      const worldManifest = JSON.parse(fs.readFileSync(worldManifestPath, "utf8"));
+      const worlds = worldManifest.worlds;
+      const ids = Array.isArray(worlds) ? worlds.map(world => world.id) : [];
+      const requiredWorlds = ["city", "hq", "frontier", "grid", "arcade", "marketplace", "dream-realm"];
+      if (worldManifest.schema_version !== 1) fail("Universe manifest schema_version must be 1");
+      if (worldManifest.visual_direction?.profile !== "hybrid") fail("Universe visual direction must be hybrid");
+      if (requiredWorlds.some(id => !ids.includes(id))) fail("Universe manifest is missing one or more required world systems");
+      if (new Set(ids).size !== ids.length) fail("Universe world IDs must be unique");
+      if (!Array.isArray(worldManifest.genesis_route) || worldManifest.genesis_route.length < 5) fail("Genesis route must define at least five ordered destinations");
+      if (worldManifest.security?.public_worlds_must_not_enumerate_private_assets !== true) fail("Universe manifest must preserve public/private asset isolation");
+      if (worldManifest.security?.private_business_data_requires_server_authorization !== true) fail("Private business data must require server authorization");
+      if (worldManifest.integration_contract?.manifest_is_descriptive_not_authoritative !== true) fail("Universe manifest must not be treated as an authorization source");
+      console.log("PASS: vr/world-manifest.json");
+    } catch (error) { fail("Invalid universe manifest: " + error.message); }
+  }
+
   if (fs.existsSync(serviceWorkerPath)) {
     const serviceWorker = fs.readFileSync(serviceWorkerPath, "utf8");
     const serviceWorkerFile = path.join(temp, "sw.js");
