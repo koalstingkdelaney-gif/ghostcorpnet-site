@@ -34,6 +34,14 @@ The existing WebXR scene now includes an additive Genesis arrival district beyon
 
 This is a first navigable district inside the existing Three.js world, not a complete persistent multiplayer metaverse. The new district is local scene geometry; live world persistence, multiplayer, vehicle simulation, and backend-backed commerce remain separate work.
 
+## World directory and access contract
+
+- `world-manifest.js` defines the versioned destination directory and its public, preview, and owner-only access classifications.
+- VR navigation consults the manifest and fails closed for unknown destinations and owner-only destinations until a verified owner session is available.
+- The Command Center remains locked; a public portal or client-side manifest entry never grants access to private systems.
+- This is a frontend navigation guard only. Production authorization must be enforced by the backend on every private API and data request; do not treat client JavaScript as a security boundary.
+- The VR smoke check exercises public, preview, unknown, and private destination policy cases.
+
 ## Honestly still offline
 
 - The live agent feed is offline: every bot is labelled STANDBY on the roster wall and in its dialog, with "live feed offline — roster shown, no activity faked". No live status, activity, sales, or revenue figures are shown anywhere in-world; verified lifetime business revenue is $0, so no number is displayed rather than a fake one.
