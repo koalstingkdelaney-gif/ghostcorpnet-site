@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T04:29:49.709522Z",
+ "generated_at": "2026-11-30T04:44:57.271948Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 9: Runtime Enf\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Runtime Enforcement Sidecar (RES)",
+   "at": "2026-11-30T04:44:21Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9: Agent-Log I\u2026",
@@ -66,12 +72,6 @@
    "at": "2026-11-30T03:15:46Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Continuous Compliance\u2026",
-   "text": "Filed invention: EU AI Act Continuous Compliance Evidence Pipeline",
-   "at": "2026-11-30T01:11:05Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Rico Sabatini",
    "text": "Filed lead: Rico Sabatini",
@@ -82,12 +82,6 @@
    "label": "Sent pitch to athena.lawyer",
    "text": "Sent pitch to athena.lawyer",
    "at": "2026-11-30T00:04:57.188134Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-11-29T16:40:43.633Z"
   }
  ],
  "outputs": {
@@ -149,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 9: Runtime Enforcement Sidecar (RES)",
+    "at": "2026-11-30T04:44:21Z"
+   },
+   {
     "title": "EU AI Act Continuous Compliance Evidence Pipeline",
     "at": "2026-11-30T01:11:05Z"
    },
    {
     "title": "AI Agent Revenue Attribution Engine",
     "at": "2026-11-30T00:28:39Z"
-   },
-   {
-    "title": "AI Compliance Evidence Pack Generator",
-    "at": "2026-11-29T23:40:39Z"
    }
   ],
   "Reel": [
@@ -265,7 +259,7 @@
   "Forge": 1872,
   "Vesper": 1588,
   "Lexicon": 1553,
-  "Ultron": 1215,
+  "Ultron": 1216,
   "Reel": 1667,
   "Cut": 1513,
   "Stage": 1525,
@@ -275,7 +269,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T04:18:08Z",
+ "last_activity": "2026-11-30T04:44:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
