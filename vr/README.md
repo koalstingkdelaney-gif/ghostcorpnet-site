@@ -22,6 +22,18 @@ The headquarters is now a business world: every part of the business is reachabl
 - **Fleet Deck** (east wing): quarters for all 16 fleet bots — Sentience, Jarvis, ChatGPT, Ultron, Puck, Lexicon, Forge, Vesper, Reel, Cut, Stage, Sieve, Angle, Compass, the Google Geek crew, the Dork Scouts — with a roster wall naming each bot's true role and assignment.
 - **Operations console**: new top row of STORE (Gumroad store), SERVICES (agency page) and AFFILIATES (`/affiliates`, 30% partner program) launchers. The existing RESEARCH card already opens `/articles/`.
 
+## GhostCorp City — Genesis (first connected-universe district)
+
+The existing WebXR scene now includes an additive Genesis arrival district beyond the original headquarters campus.
+
+- A circular arrival plaza with layered illuminated rings, a central animated core, four landmark towers, and perimeter lighting.
+- Controller-trigger and desktop-click portals to Genesis, The Grid, Marketplace, and The Frontier.
+- The existing Game District, Dream Realm, Brand District, Fleet Deck, Innovation Lab, and private Command Center remain part of the same world directory.
+- Walking bounds extend to include the new district; the existing snap-turn, teleport, and Quest controller interaction model is retained.
+- The Command Center remains owner-locked. Public city portals do not grant private HQ access.
+
+This is a first navigable district inside the existing Three.js world, not a complete persistent multiplayer metaverse. The new district is local scene geometry; live world persistence, multiplayer, vehicle simulation, and backend-backed commerce remain separate work.
+
 ## Honestly still offline
 
 - The live agent feed is offline: every bot is labelled STANDBY on the roster wall and in its dialog, with "live feed offline — roster shown, no activity faked". No live status, activity, sales, or revenue figures are shown anywhere in-world; verified lifetime business revenue is $0, so no number is displayed rather than a fake one.
