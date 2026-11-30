@@ -220,3 +220,43 @@ The World Monitor is a private owner tool. **Only the verified GhostCorp owner c
 - Other visitors may see public content intentionally published by a creator, but that is distinct from private screen feeds and private world sessions.
 
 Status: visibility requirement documented; enforcement remains pending implementation and security testing.
+
+## Public AI-agent showcase and zombie survival world (2026-11-30)
+
+### Public AI-agent showcase
+- Add a public-facing observation area where visitors can watch approved GhostCorp AI agents perform visible work: building, crafting, testing, trading simulations, maintaining public-world services, and completing public quests.
+- Show each agent's role, current approved task, status, and recent public activity. Label simulated demonstrations as simulations; never fake real business execution or claim an agent is working when it is not.
+- Keep private business operations, owner controls, customer/prospect records, financial data, credentials, internal prompts, private messages, and restricted agent memory out of public view. Publish only deliberately approved activity summaries and sanitized demonstrations.
+- Visitors may interact with designated demo agents through a permission-limited interface. They cannot issue commands to production agents, change business settings, access private tools, or spend company funds.
+
+### Original zombie-apocalypse free-roam zone
+- Build a separate, large explorable survival-horror map with an original setting, factions, infected enemy designs, story, sound, environments, and characters. Use broad genre inspiration only; do not copy The Last of Us characters, names, likenesses, maps, dialogue, music, or protected assets.
+- Support solo and multiplayer free roam, exploration, scavenging, crafting, safe zones, missions, dynamic encounters, extraction/return points, and cooperative play. Keep this zone separate from the private business headquarters.
+- Use detailed 3D characters with full-body rigs, facial animation, locomotion, combat animation, clothing layers, equipment attachment points, and readable silhouettes. Design a third-person camera and controls as a first-class mode, with optional first-person/VR presentation where comfortable and supported.
+- Interpret the requested '4D characters' as characters with additional immersive behavior: reactive animation, contextual voice/dialogue where enabled, persistent state, environmental reactions, and spatial audio/haptics where the device supports them. Do not claim literal fourth-dimensional graphics or hardware effects.
+- Build for Quest 3 performance with level-of-detail meshes, occlusion culling, baked lighting where appropriate, scalable effects, pooled enemies, bounded AI simulation, and quality presets. Desktop/mobile browsers may use a reduced presentation; do not assume every platform can run the same fidelity.
+
+### Capture, turn-in, and in-game economy
+- Players can capture or contain original infected NPCs through skill-based gameplay, using clearly signposted tools and risk. Captures are game events, not real-world actions.
+- A player may turn in a valid capture at designated in-world outposts for earned game tokens/coins. Cooperative players may assist with capture; rewards and attribution must be clear, server-validated, and protected against duplicate claims, bots, and exploits.
+- Earned tokens and purchased currency must be distinct ledger entries. Show balances, transaction history, exact prices, and whether currency is earned or purchased. Never award paid currency based only on client-side claims.
+- Let players use tokens/coins for game-only character unlocks, buffs, outfits/clothing, cosmetic skins, weapons, weapon modifications, healing items, crafting materials, and other clearly described upgrades.
+- Keep a viable free progression path. Avoid pay-to-win dominance, paid random loot, misleading scarcity, hidden fees, and forced purchases. Clearly disclose item effects, duration, limits, and whether items are cosmetic or gameplay-affecting.
+- If real-money purchases are enabled, use the existing verified server-side checkout and webhook flow only after confirming the actual provider integration. No payment provider, live checkout, or sale is considered active until end-to-end tests cover signature verification, duplicate webhooks, refunds, entitlement restoration, and charge failures.
+- Items, buffs, weapons, health, and modifications exist only inside the game. They do not affect real-world devices, accounts, or systems.
+
+### Safety, privacy, and separation
+- Public visitors can see only the approved public AI-agent showcase. They cannot see the private owner World Monitor, visitor screen tiles, private agent workspaces, or business control room.
+- Zombie-world player interactions, voice, profiles, and user-generated content require moderation, reporting, blocking, age-appropriate defaults, and abuse controls.
+- No visitor device becomes a compute node just by playing the game. Node participation remains a separate installation and consent flow.
+- Keep game economy services separate from business treasury and customer payment ledgers. Never let game tokens become withdrawable cash or transferable cryptocurrency unless a separately reviewed legal, fraud, tax, and payment design explicitly authorizes that feature.
+
+### Delivery sequence and acceptance checks
+1. Ship the public agent showcase with sanitized, truthful status data and permission-limited demo interactions.
+2. Prototype one small survival map, one original infected type, one capture loop, one turn-in outpost, and one earnable token.
+3. Add third-person character controller, animation rig, multiplayer synchronization, and anti-duplication server validation.
+4. Expand map regions, enemy behaviors, crafting, equipment, clothing, buffs, weapons, modifications, and health systems.
+5. Add optional purchases only after the existing payment integration is identified and fully tested; retain free progression.
+6. Run Quest 3 profiling and multiplayer, privacy, moderation, economy-integrity, and abuse tests before calling the experience production-ready.
+
+Status: requirements documented; these features are not yet implemented or deployed. The next implementation pass must inspect the existing game code and payment integration before choosing the smallest safe code change.
