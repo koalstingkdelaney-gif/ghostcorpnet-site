@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T11:56:31.231204Z",
+ "generated_at": "2026-11-30T12:11:40.619907Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 193,
-  "ideas_total": 286,
+  "ideas_built": 194,
+  "ideas_total": 287,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act: Agentic Risk-Classifi\u2026",
+   "text": "Filed invention: EU AI Act: Agentic Risk-Classification Matrix Generator",
+   "at": "2026-11-30T11:58:52Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 9: Automated I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Automated Incident-Report Generator",
+   "at": "2026-11-30T11:58:44Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 9: Agentic Bla\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agentic Blast Radius Simulator",
+   "at": "2026-11-30T11:58:23Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 14: Human-Over\u2026",
@@ -54,38 +72,18 @@
    "at": "2026-11-30T11:27:09Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9: Automated C\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Automated Compliance Audit Ledger",
-   "at": "2026-11-30T10:59:33Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 9: Automated C\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Automated Compliance Audit Ledger",
-   "at": "2026-11-30T10:59:24Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 9 Compliance K\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f9 Compliance Kill\u2011Switch & Incident Journal",
-   "at": "2026-11-30T09:56:29Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Rico Sabatini",
    "text": "Filed lead: Rico Sabatini",
    "at": "2026-11-30T00:51:00Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to athena.lawyer",
-   "text": "Sent pitch to athena.lawyer",
-   "at": "2026-11-30T00:04:57.188134Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act Article 9: Agentic Blast Radius Simulator",
+    "at": "2026-11-30T11:58:23Z"
+   },
    {
     "title": "EU AI Act Article 9 Compliance Kill\u2011Switch & Incident Journ\u2026",
     "at": "2026-11-30T09:56:29Z"
@@ -93,10 +91,6 @@
    {
     "title": "EU AI Act Article 9: Forensic Log-Integrity Suite",
     "at": "2026-11-30T07:56:41Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Incident-Response & Fail-Safe Code Kit",
-    "at": "2026-11-30T06:50:43Z"
    }
   ],
   "Forge": [
@@ -171,16 +165,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 9: Automated Incident-Report Generator",
+    "at": "2026-11-30T11:58:44Z"
+   },
+   {
     "title": "EU AI Act Article 9: Automated Compliance Audit Ledger",
     "at": "2026-11-30T10:59:24Z"
    },
    {
     "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
     "at": "2026-11-30T09:56:55Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Automated Log-Integrity & Recovery Aud\u2026",
-    "at": "2026-11-30T08:59:45Z"
    }
   ],
   "Stage": [
@@ -199,16 +193,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act: Agentic Risk-Classification Matrix Generator",
+    "at": "2026-11-30T11:58:52Z"
+   },
+   {
     "title": "EU AI Act Article 9: Automated Compliance Audit Ledger",
     "at": "2026-11-30T10:59:33Z"
    },
    {
     "title": "EU AI Act Article 9: Forensic Kill-Switch Suite",
     "at": "2026-11-30T09:57:08Z"
-   },
-   {
-    "title": "AI Agent Incident Response Automation Kit",
-    "at": "2026-11-30T07:57:09Z"
    }
   ],
   "Angle": [
@@ -255,21 +249,21 @@
   ]
  },
  "totals": {
-  "Puck": 1601,
+  "Puck": 1602,
   "Forge": 1878,
   "Vesper": 1594,
   "Lexicon": 1560,
   "Ultron": 1224,
   "Reel": 1673,
-  "Cut": 1520,
+  "Cut": 1521,
   "Stage": 1532,
-  "Sieve": 1668,
+  "Sieve": 1669,
   "Angle": 1144,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T11:52:18Z",
+ "last_activity": "2026-11-30T11:58:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
