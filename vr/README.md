@@ -113,36 +113,34 @@ The public world should be welcoming at $0. Purchases are optional extras, not a
 
 This economy is a product specification, not a claim that products, credit balances, checkout, or payouts are live.
 
-## World Observatory and consent-based live viewing (2026-11-30)
+## Owner Headquarters World Monitor (2026-11-30)
 
-Add a dedicated **World Observatory**: a social viewing district where people can discover public worlds, watch live public activity, and—when the owner allows it—view a creator's shared screen or a guided tour. This is a first-class world, not an admin backdoor.
+The monitoring room belongs **inside the owner's private GhostCorp VR headquarters**, not in the public visitor world. It is an owner-only control-room feature.
 
-### What the Observatory can show
+### Room layout
 
-- **Public directory:** discoverable worlds, creator profiles, visitor counts, public events, and presence indicators for users who choose to appear online.
-- **Live world viewing:** watch a public world as a spectator, with the host's configured audience limit and moderation controls. Spectators cannot move, build, purchase, or control anything in the host's world.
-- **World tours:** a host can invite specific people or open a time-limited public tour. The host can pause, end, mute, block, or remove spectators at any time.
-- **Screen sharing:** a user explicitly starts sharing a selected application/window or browser tab using the browser's native screen-capture permission prompt. Show a persistent sharing indicator and a one-click Stop Sharing control. Never capture the full desktop, microphone, camera, or another tab without separate explicit permission.
-- **Private worlds:** remain private by default. The owner may grant a named guest or group a revocable, time-limited view-only invitation. No visitor, creator, or GhostCorp staff account gets silent access.
-- **GhostCorp owner observability:** the owner gets an operations dashboard for service health, aggregate world counts, queue status, moderation alerts, and audit events. Access to an individual's private world or screen still requires that person's explicit share/invitation, except narrowly defined safety/legal response handled through documented policy and audit.
+- Add a dedicated **World Monitor** room off the private HQ operations floor.
+- Display one individual tile/screen per registered visitor account. Each tile identifies that account's own world and shows only its approved status: online/offline, world name, active public event, and last activity time where available.
+- Selecting a tile opens that account's world in a read-only spectator view, if that user has enabled owner viewing or explicitly started a share session.
+- When a user shares their screen, show the shared screen in that user's dedicated tile. The owner can switch between tiles, enlarge a screen, or return to the grid.
+- Keep account/world status separate from screen contents. A user can appear online without sharing their screen.
+- The public world must not contain the World Monitor, owner controls, private account directory, or links to the private HQ.
 
-### Privacy and safety rules
+### Permission and trust boundary
 
-- Do not expose a global feed of every person's private screen, messages, keystrokes, camera, microphone, or private-world contents.
-- Make presence and world visibility opt-in and explain exactly what is public before publishing.
-- Provide audience controls (private, invited, friends, public), block/report tools, moderator roles, and clear host controls.
-- Enforce access on the server for every world, stream, and invitation. Use short-lived signed viewing grants, revocation, rate limits, and audit logs; never rely on hidden UI controls.
-- Screen-share streams are transient by default and are not recorded. Recording requires a separate explicit opt-in from the host and any other required participants, visible recording indicators, retention limits, and deletion controls.
-- Protect minors with age-appropriate defaults and applicable parental/safety controls. Do not make private messaging or screen sharing open to strangers by default.
+- Only the verified GhostCorp owner session can enter the private HQ and World Monitor. Enforce this on the server for every page, stream, API, and world snapshot.
+- Each visitor controls whether their world is eligible for owner viewing and whether their screen is being shared. Explain the audience before sharing; show a persistent indicator and a one-click stop control.
+- No covert screen capture, hidden recording, keystroke collection, camera/microphone capture, or silent access to private messages. Screen sharing uses explicit browser/device permission and is immediately revocable.
+- The owner dashboard may always show limited operational metadata needed to run the service, but private world contents and screen pixels require the user's enabled owner-view setting or active share permission.
+- Use short-lived signed stream grants, account-scoped authorization, revocation, rate limits, and audit logs. Never rely on a hidden button or client-side route guard.
+- Users can block/report abuse and disable owner viewing. Apply age-appropriate defaults and additional safeguards for minors.
 
-### Delivery sequence and acceptance tests
+### Build order and acceptance tests
 
-1. Build the public world directory with opt-in presence and privacy settings.
-2. Add read-only spectator mode for explicitly public worlds.
-3. Add invite-only, expiring world tours with host removal controls.
-4. Add browser-native screen sharing with persistent indicators and immediate revocation.
-5. Add owner operations observability for aggregate health and audited moderation events, without universal access to user screens.
-6. Test that a blocked user cannot rejoin; revoked invitations stop streaming immediately; private worlds are not enumerable; public viewers cannot send world mutations; and no screen capture begins before the browser permission prompt and user action.
+1. Add the World Monitor room and private-HQ navigation entry.
+2. Build the per-account tile grid using privacy-safe presence metadata only.
+3. Add account-scoped, read-only world preview after the visitor's owner-view permission is enabled.
+4. Add explicit screen sharing with persistent indicator, browser permission prompt, and immediate stop/revocation.
+5. Test that ordinary visitors cannot load the monitor or its APIs; account A cannot inspect account B's data; unshared screens never appear; revoked shares stop immediately; and the monitor cannot mutate visitor worlds.
 
-Status: planned architecture. The Observatory, streaming, and screen-sharing features are not yet implemented or deployed.
-
+Status: planned architecture. The owner-only World Monitor, account directory, live world previews, and screen streams are not yet implemented or deployed.
