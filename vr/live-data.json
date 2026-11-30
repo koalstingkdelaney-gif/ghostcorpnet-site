@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T02:56:21.340424Z",
+ "generated_at": "2026-11-30T03:11:28.034449Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
   "ideas_built": 177,
-  "ideas_total": 267,
+  "ideas_total": 268,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9: Ephemeral L\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Ephemeral Log Persistence Layer",
+   "at": "2026-11-30T03:00:13Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 9: Agent-Audit\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Middleware",
+   "at": "2026-11-30T03:00:05Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Audit Article 9: Automated\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: Agent-Audit Article 9 Risk-Asses\u2026",
    "text": "Filed invention: Agent-Audit Article 9 Risk-Assessment Engine",
    "at": "2026-11-30T02:28:53Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Audit Article 9 Proof-of-E\u2026",
-   "text": "Filed invention: Agent-Audit Article 9 Proof-of-Execution Bundle",
-   "at": "2026-11-30T01:58:35Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Audit Article 9 Bridge: Th\u2026",
-   "text": "Filed invention: Agent-Audit Article 9 Bridge: The \"Proof-of-Execution\" Bundle",
-   "at": "2026-11-30T01:58:31Z"
   },
   {
    "bot": "Puck",
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Middl\u2026",
+    "at": "2026-11-30T03:00:05Z"
+   },
+   {
     "title": "Agent-Audit Article 9 Bridge: The \"Proof-of-Execution\" Bund\u2026",
     "at": "2026-11-30T01:58:31Z"
    },
    {
     "title": "EU AI Act Article 9 Automated Audit-Logger",
     "at": "2026-11-30T00:56:54Z"
-   },
-   {
-    "title": "EU AI Act High-Risk Agent Incident Response Kit",
-    "at": "2026-11-29T23:06:39Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9: Ephemeral Log Persistence Layer",
+    "at": "2026-11-30T03:00:13Z"
+   },
+   {
     "title": "Agent-Audit Article 9 Proof-of-Execution Bundle",
     "at": "2026-11-30T01:58:35Z"
    },
    {
     "title": "EU AI Act Article 9 Automated Incident Response & Audit Sui\u2026",
     "at": "2026-11-30T00:57:04Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Incident Response Runbook",
-    "at": "2026-11-29T23:07:09Z"
    }
   ],
   "Angle": [
@@ -267,15 +267,15 @@
   "Lexicon": 1551,
   "Ultron": 1215,
   "Reel": 1665,
-  "Cut": 1511,
+  "Cut": 1512,
   "Stage": 1523,
-  "Sieve": 1660,
+  "Sieve": 1661,
   "Angle": 1135,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T02:29:28Z",
+ "last_activity": "2026-11-30T03:00:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
