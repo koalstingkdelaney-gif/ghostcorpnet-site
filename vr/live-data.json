@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T00:13:22.125166Z",
+ "generated_at": "2026-11-30T00:28:47.365316Z",
  "metrics": {
-  "leads_total": 24606,
-  "leads_today": 0,
-  "ideas_built": 170,
-  "ideas_total": 259,
+  "leads_total": 24617,
+  "leads_today": 11,
+  "ideas_built": 171,
+  "ideas_total": 260,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Revenue Attribution Eng\u2026",
+   "text": "Filed invention: AI Agent Revenue Attribution Engine",
+   "at": "2026-11-30T00:28:39Z"
+  },
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Fresh Cuts Lawn Care and La\u2026",
+   "text": "Filed lead: Fresh Cuts Lawn Care and Landscaping",
+   "at": "2026-11-30T00:28:29Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Evidence Colle\u2026",
+   "text": "Filed invention: AI Agent Incident Evidence Collector",
+   "at": "2026-11-30T00:13:45Z"
+  },
   {
    "bot": "Jarvis",
    "label": "Sent pitch to athena.lawyer",
@@ -18,22 +36,10 @@
    "at": "2026-11-30T00:04:57.188134Z"
   },
   {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Especially Pets",
-   "text": "Filed lead: Especially Pets",
-   "at": "2026-11-29T23:55:00Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook Kit",
    "at": "2026-11-29T23:41:11Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Evidence Pack Gene\u2026",
-   "text": "Filed invention: AI Compliance Evidence Pack Generator",
-   "at": "2026-11-29T23:40:39Z"
   },
   {
    "bot": "Reel",
@@ -66,12 +72,6 @@
    "at": "2026-11-29T23:06:39Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Evidence Pack Generator",
-   "text": "Filed invention: AI Agent Evidence Pack Generator",
-   "at": "2026-11-29T21:58:51Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Permission & Spend Gove\u2026",
    "text": "Filed invention: AI Agent Permission & Spend Governance Kit",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Evidence Collector",
+    "at": "2026-11-30T00:13:45Z"
+   },
+   {
     "title": "AI Agent Evidence Pack Generator",
     "at": "2026-11-29T21:58:51Z"
    },
    {
     "title": "EU AI Act Article 14 Automated Evidence Logger",
     "at": "2026-11-29T18:43:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent Hallucination Insurance & Rollback Engi\u2026",
-    "at": "2026-11-29T15:44:01Z"
    }
   ],
   "Forge": [
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Revenue Attribution Engine",
+    "at": "2026-11-30T00:28:39Z"
+   },
+   {
     "title": "AI Compliance Evidence Pack Generator",
     "at": "2026-11-29T23:40:39Z"
    },
    {
     "title": "AI Agent Observability & Audit Trail Engine",
     "at": "2026-11-29T22:59:42Z"
-   },
-   {
-    "title": "AI Agent Audit Sidecar \u2014 Runtime Evidence Collector",
-    "at": "2026-11-29T22:15:42Z"
    }
   ],
   "Reel": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: THERMAN Heating & Cooling",
-    "at": "2026-11-29T23:55:00Z"
+    "title": "Lead: Caleb Stagner",
+    "at": "2026-11-30T00:28:29Z"
    },
    {
-    "title": "Lead: Bedford Auto Clinic",
-    "at": "2026-11-29T23:55:00Z"
+    "title": "Lead: Evergreen Lawn Care & Landscape",
+    "at": "2026-11-30T00:28:29Z"
    },
    {
-    "title": "Lead: Hemrick Real Estate",
-    "at": "2026-11-29T23:55:00Z"
+    "title": "Lead: Cincy Climate Control",
+    "at": "2026-11-30T00:28:29Z"
    }
   ],
   "Jarvis": [
@@ -261,21 +261,21 @@
   ]
  },
  "totals": {
-  "Puck": 1594,
+  "Puck": 1595,
   "Forge": 1867,
   "Vesper": 1585,
   "Lexicon": 1549,
-  "Ultron": 1213,
+  "Ultron": 1214,
   "Reel": 1662,
   "Cut": 1509,
   "Stage": 1521,
   "Sieve": 1658,
   "Angle": 1132,
-  "Dork Scouts": 22773,
+  "Dork Scouts": 22784,
   "Jarvis": 1190,
   "Google Geek Crew": 1331
  },
- "last_activity": "2026-11-30T00:04:57.188134Z",
+ "last_activity": "2026-11-30T00:28:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
