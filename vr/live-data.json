@@ -1,21 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-11-29T23:50:16.020529Z",
+ "generated_at": "2026-11-30T00:05:22.766098Z",
  "metrics": {
-  "leads_total": 24600,
-  "leads_today": 157,
+  "leads_total": 24606,
+  "leads_today": 0,
   "ideas_built": 169,
-  "ideas_total": 257,
-  "outreach_sent_total": 1186,
-  "outreach_sent_today": 5,
+  "ideas_total": 258,
+  "outreach_sent_total": 1190,
+  "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Jarvis",
+   "label": "Sent pitch to athena.lawyer",
+   "text": "Sent pitch to athena.lawyer",
+   "at": "2026-11-30T00:04:57.188134Z"
+  },
+  {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Signora Jewels",
-   "text": "Filed lead: Signora Jewels",
-   "at": "2026-11-29T23:45:28Z"
+   "label": "Filed lead: Especially Pets",
+   "text": "Filed lead: Especially Pets",
+   "at": "2026-11-29T23:55:00Z"
   },
   {
    "bot": "Angle",
@@ -72,12 +78,6 @@
    "at": "2026-11-29T21:27:54Z"
   },
   {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261129-025",
-   "text": "Filed lead brief LD-20261129-025",
-   "at": "2026-11-29T20:42:19.804692Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 14 Emergency R\u2026",
    "text": "Filed invention: EU AI Act Article 14 Emergency Rollback Playbook ($99)",
@@ -88,12 +88,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-11-29T16:40:43.633Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to promenaut.ai",
-   "text": "Sent pitch to promenaut.ai",
-   "at": "2026-11-29T16:35:23.019393Z"
   }
  ],
  "outputs": {
@@ -239,44 +233,30 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Korean Skincare Pakistan",
-    "at": "2026-11-29T23:45:28Z"
+    "title": "Lead: THERMAN Heating & Cooling",
+    "at": "2026-11-29T23:55:00Z"
    },
    {
-    "title": "Lead: Favorite Goods",
-    "at": "2026-11-29T23:45:28Z"
+    "title": "Lead: Bedford Auto Clinic",
+    "at": "2026-11-29T23:55:00Z"
    },
    {
-    "title": "Lead: The Dog Hub Co",
-    "at": "2026-11-29T23:45:28Z"
+    "title": "Lead: Hemrick Real Estate",
+    "at": "2026-11-29T23:55:00Z"
    }
   ],
   "Jarvis": [
    {
-    "title": "Pitch to promenaut.ai",
-    "at": "2026-11-29T16:35:23.019393Z"
+    "title": "Pitch to athena.lawyer",
+    "at": "2026-11-30T00:04:57.188134Z"
    },
    {
-    "title": "Pitch to lorikeetsecurity.com",
-    "at": "2026-11-29T16:35:17.482340Z"
+    "title": "Pitch to onerehab.com",
+    "at": "2026-11-30T00:04:51.103560Z"
    },
    {
-    "title": "Pitch to santehq.com",
-    "at": "2026-11-29T16:35:09.909835Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261129-025",
-    "at": "2026-11-29T20:42:19.804692Z"
-   },
-   {
-    "title": "Brief LD-20261129-024",
-    "at": "2026-11-29T20:42:19.804692Z"
-   },
-   {
-    "title": "Brief LD-20261129-024",
-    "at": "2026-11-29T20:42:19.804692Z"
+    "title": "Pitch to hackernewsletter.com",
+    "at": "2026-11-30T00:04:44.554088Z"
    }
   ]
  },
@@ -291,11 +271,11 @@
   "Stage": 1521,
   "Sieve": 1658,
   "Angle": 1132,
-  "Dork Scouts": 22767,
-  "Jarvis": 1186,
+  "Dork Scouts": 22773,
+  "Jarvis": 1190,
   "Google Geek Crew": 1331
  },
- "last_activity": "2026-11-29T23:45:28Z",
+ "last_activity": "2026-11-30T00:04:57.188134Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
