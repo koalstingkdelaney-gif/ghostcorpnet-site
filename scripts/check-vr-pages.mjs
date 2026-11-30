@@ -18,7 +18,7 @@ const expected = {
     "function interact(",
     "intersectObject(floor",
     "./project-board.html",
-    "BACKEND NOT DEPLOYED",
+    "OWNER ACCESS REQUIRED",
     "manifest.webmanifest",
     "serviceWorker.register",
     "OPEN GITHUB EDITOR",
