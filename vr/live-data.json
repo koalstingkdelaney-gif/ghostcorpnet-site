@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T05:46:08.787641Z",
+ "generated_at": "2026-11-30T06:01:16.463664Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
   "ideas_built": 181,
-  "ideas_total": 273,
+  "ideas_total": 274,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9: Risk Mitiga\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Risk Mitigation Gap-Analysis Tool",
+   "at": "2026-11-30T05:49:16Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 9: Automated I\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Automated Incident-Response & Fail-Safe Architecture",
+   "at": "2026-11-30T05:49:11Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 9: Pre-Deploym\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Pre-Deployment Risk Assessment & Gap Analysis Kit",
+   "at": "2026-11-30T05:48:28Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 9: Compliance\u2026",
@@ -54,24 +72,6 @@
    "at": "2026-11-30T05:17:36Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9: Automated G\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Automated Guardrail & Audit-Log Suite",
-   "at": "2026-11-30T04:48:59Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 9: Agent-Log I\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence Toolkit",
-   "at": "2026-11-30T04:48:48Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Audit \"Black-Box\" Flight R\u2026",
-   "text": "Filed invention: Agent-Audit \"Black-Box\" Flight Recorder",
-   "at": "2026-11-30T03:46:31Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Rico Sabatini",
    "text": "Filed lead: Rico Sabatini",
@@ -87,16 +87,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 9: Pre-Deployment Risk Assessment & Gap A\u2026",
+    "at": "2026-11-30T05:48:28Z"
+   },
+   {
     "title": "Agent-Audit \"Black-Box\" Flight Recorder",
     "at": "2026-11-30T03:46:31Z"
    },
    {
     "title": "Agent-to-Audit Hash-Chain Verifier",
     "at": "2026-11-30T01:58:15Z"
-   },
-   {
-    "title": "AI Agent Incident Evidence Collector",
-    "at": "2026-11-30T00:13:45Z"
    }
   ],
   "Forge": [
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 9: Automated Incident-Response & Fail-Saf\u2026",
+    "at": "2026-11-30T05:49:11Z"
+   },
+   {
     "title": "EU AI Act Article 9: Agent-Log Integrity & Tamper-Evidence\u2026",
     "at": "2026-11-30T04:48:48Z"
    },
    {
     "title": "EU AI Act Article 9: Agent \"Kill-Switch\" Policy Playbook",
     "at": "2026-11-30T03:46:52Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Agent-Audit \"Proof-of-Execution\" Middl\u2026",
-    "at": "2026-11-30T03:00:05Z"
    }
   ],
   "Stage": [
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9: Risk Mitigation Gap-Analysis Tool",
+    "at": "2026-11-30T05:49:16Z"
+   },
+   {
     "title": "EU AI Act Article 9: Automated Guardrail & Audit-Log Suite",
     "at": "2026-11-30T04:48:59Z"
    },
    {
     "title": "EU AI Act Article 9: Risk Management & Incident Log Templat\u2026",
     "at": "2026-11-30T03:46:58Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Ephemeral Log Persistence Layer",
-    "at": "2026-11-30T03:00:13Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1597,
+  "Puck": 1598,
   "Forge": 1873,
   "Vesper": 1589,
   "Lexicon": 1554,
   "Ultron": 1217,
   "Reel": 1668,
-  "Cut": 1514,
+  "Cut": 1515,
   "Stage": 1526,
-  "Sieve": 1663,
+  "Sieve": 1664,
   "Angle": 1138,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T05:26:23Z",
+ "last_activity": "2026-11-30T05:49:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
