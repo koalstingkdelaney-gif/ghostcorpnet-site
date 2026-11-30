@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T14:44:58.620399Z",
+ "generated_at": "2026-11-30T15:00:06.436568Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 23,
-  "ideas_built": 199,
-  "ideas_total": 292,
+  "ideas_built": 200,
+  "ideas_total": 293,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 4,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9: Agent Risk\u2026",
+   "text": "Filed invention: EU AI Act Article 9: Agent Risk Management & Incident Log Kit",
+   "at": "2026-11-30T14:54:05Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act: Agent Permission & Sp\u2026",
+   "text": "Filed invention: EU AI Act: Agent Permission & Spend Audit Toolkit",
+   "at": "2026-11-30T14:53:55Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act: Continuous Compliance\u2026",
@@ -54,22 +66,10 @@
    "at": "2026-11-30T14:20:23Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act: Pre-Deployment Risk A\u2026",
-   "text": "Filed invention: EU AI Act: Pre-Deployment Risk Assessment & Remediation Kit",
-   "at": "2026-11-30T13:48:47Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act: Agent Permission Anom\u2026",
    "text": "Filed invention: EU AI Act: Agent Permission Anomaly Auditor",
    "at": "2026-11-30T13:47:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act: High-Risk Agent Audit\u2026",
-   "text": "Filed invention: EU AI Act: High-Risk Agent Audit-Trail Ledger",
-   "at": "2026-11-30T13:01:34Z"
   }
  ],
  "outputs": {
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act: Agent Permission & Spend Audit Toolkit",
+    "at": "2026-11-30T14:53:55Z"
+   },
+   {
     "title": "EU AI Act: High-Risk Agent Audit-Trail Ledger",
     "at": "2026-11-30T13:01:34Z"
    },
    {
     "title": "EU AI Act Article 9: Automated Incident-Report Generator",
     "at": "2026-11-30T11:58:44Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Automated Compliance Audit Ledger",
-    "at": "2026-11-30T10:59:24Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9: Agent Risk Management & Incident Log K\u2026",
+    "at": "2026-11-30T14:54:05Z"
+   },
+   {
     "title": "EU AI Act: Pre-Deployment Risk Assessment & Remediation Kit",
     "at": "2026-11-30T13:48:47Z"
    },
    {
     "title": "EU AI Act: Automated Technical Dossier Generator",
     "at": "2026-11-30T13:01:41Z"
-   },
-   {
-    "title": "EU AI Act: Agentic Risk-Classification Matrix Generator",
-    "at": "2026-11-30T11:58:52Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1563,
   "Ultron": 1227,
   "Reel": 1676,
-  "Cut": 1522,
+  "Cut": 1523,
   "Stage": 1535,
-  "Sieve": 1671,
+  "Sieve": 1672,
   "Angle": 1147,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T14:44:13Z",
+ "last_activity": "2026-11-30T14:54:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
