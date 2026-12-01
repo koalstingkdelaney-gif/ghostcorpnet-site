@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T11:24:22.822571Z",
+ "generated_at": "2026-12-01T11:36:40.949262Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Forensic Audit-\u2026",
+   "text": "Filed invention: Autonomous Agent Forensic Audit-Trail Validator",
+   "at": "2026-12-01T11:30:27Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: The GhostCorp Content Sprint Kit",
+   "text": "Filed invention: The GhostCorp Content Sprint Kit",
+   "at": "2026-12-01T11:30:21Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Race-Condition\u2026",
+   "text": "Filed invention: Autonomous Agent Race-Condition Integrity Suite",
+   "at": "2026-12-01T11:30:00Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent State-Recovery\u2026",
+   "text": "Filed invention: Autonomous Agent State-Recovery & Transaction Replay Engine",
+   "at": "2026-12-01T11:29:56Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Incident Response & Au\u2026",
+   "text": "Filed invention: EU AI Act Incident Response & Audit Resilience Playbook",
+   "at": "2026-12-01T11:29:42Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Audit-Trail Mid\u2026",
@@ -36,40 +66,10 @@
    "at": "2026-12-01T10:28:01Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Template Pack",
-   "at": "2026-12-01T10:27:46Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Forensic Audit & Complianc\u2026",
-   "text": "Filed invention: Agent Forensic Audit & Compliance Schema Pack",
-   "at": "2026-12-01T10:27:39Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Compliance Docum\u2026",
-   "text": "Filed invention: EU AI Act Agent Compliance Documentation Generator",
-   "at": "2026-12-01T10:27:20Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent Sidecar: Zero-Code Observa\u2026",
    "text": "Filed invention: Agent Sidecar: Zero-Code Observability & Enforcement Proxy",
    "at": "2026-12-01T10:16:15Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent Audit Trail Gap\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit Trail Gap Analysis Checklist",
-   "at": "2026-12-01T09:25:38Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LangChain/AutoGen Forensic Audit\u2026",
-   "text": "Filed invention: LangChain/AutoGen Forensic Audit Schema & Middleware Kit",
-   "at": "2026-12-01T09:24:24Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous Agent State-Recovery & Transaction Replay Engine",
+    "at": "2026-12-01T11:29:56Z"
+   },
+   {
     "title": "LangChain/AutoGen Forensic Audit Schema & Middleware Kit",
     "at": "2026-12-01T09:24:24Z"
    },
    {
     "title": "EU AI Act Compliance Gap Analysis & Remediation Toolkit",
     "at": "2026-12-01T08:33:31Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Dashboard Kit",
-    "at": "2026-12-01T01:33:04Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Race-Condition Integrity Suite",
+    "at": "2026-12-01T11:30:00Z"
+   },
    {
     "title": "Agent Forensic Audit & Compliance Schema Pack",
     "at": "2026-12-01T10:27:39Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Audit-Log Readiness Scorer",
     "at": "2026-12-01T09:24:30Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Trail Kit",
-    "at": "2026-12-01T08:33:38Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Incident Response & Audit Resilience Playbook",
+    "at": "2026-12-01T11:29:42Z"
+   },
    {
     "title": "EU AI Act Agent Compliance Documentation Generator",
     "at": "2026-12-01T10:27:20Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Incident Response & Forensic Log Kit",
     "at": "2026-12-01T09:24:14Z"
-   },
-   {
-    "title": "AI Agent Permissions Governance Kit",
-    "at": "2026-12-01T07:26:48Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "The GhostCorp Content Sprint Kit",
+    "at": "2026-12-01T11:30:21Z"
+   },
+   {
     "title": "Autonomous Agent Incident Response Playbook & Template Pack",
     "at": "2026-12-01T10:27:46Z"
    },
    {
     "title": "LangChain/AutoGen Forensic Audit Schema & Middleware Kit",
     "at": "2026-12-01T09:24:49Z"
-   },
-   {
-    "title": "AI Agent Audit-Ready Log Template Pack",
-    "at": "2026-12-01T08:33:43Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Forensic Audit-Trail Validator",
+    "at": "2026-12-01T11:30:27Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Trail Gap Analysis Checklist",
     "at": "2026-12-01T09:25:38Z"
    },
    {
     "title": "EU AI Act Transparency Record Generator",
     "at": "2026-12-01T08:33:56Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Risk Assessment Workbook",
-    "at": "2026-12-01T06:46:27Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1617,
-  "Forge": 1889,
-  "Vesper": 1603,
-  "Lexicon": 1572,
+  "Forge": 1890,
+  "Vesper": 1604,
+  "Lexicon": 1573,
   "Ultron": 1244,
-  "Reel": 1686,
+  "Reel": 1687,
   "Cut": 1533,
-  "Stage": 1543,
+  "Stage": 1544,
   "Sieve": 1681,
   "Angle": 1153,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T10:59:20Z",
+ "last_activity": "2026-12-01T11:30:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
