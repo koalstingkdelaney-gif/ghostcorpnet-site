@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T14:40:07.421765Z",
+ "generated_at": "2026-12-01T14:55:14.956158Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 237,
-  "ideas_total": 338,
+  "ideas_built": 238,
+  "ideas_total": 339,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Evidence Kit",
+   "at": "2026-12-01T14:46:38Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Runtime Guardra\u2026",
+   "text": "Filed invention: Autonomous Agent Runtime Guardrail Engine",
+   "at": "2026-12-01T14:46:13Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Governance & Cost-Control\u2026",
+   "text": "Filed invention: Agent Governance & Cost-Control Policy Template Suite",
+   "at": "2026-12-01T14:45:21Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent Governance & Cost-Control\u2026",
@@ -42,24 +60,6 @@
    "at": "2026-12-01T13:50:34Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent \"Regulatory Rea\u2026",
-   "text": "Filed invention: Autonomous Agent \"Regulatory Readiness\" Gap Analyzer",
-   "at": "2026-12-01T13:41:34Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent Spend & Permissions Dashbo\u2026",
-   "text": "Filed invention: Agent Spend & Permissions Dashboard",
-   "at": "2026-12-01T13:41:27Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Guardrails & Cost An\u2026",
-   "text": "Filed invention: Agent Spend Guardrails & Cost Anomaly Detector",
-   "at": "2026-12-01T13:40:24Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent \"Kill Switch\" P\u2026",
    "text": "Filed invention: Autonomous Agent \"Kill Switch\" Policy Framework",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Governance & Cost-Control Policy Template Suite",
+    "at": "2026-12-01T14:45:21Z"
+   },
+   {
     "title": "Agent Spend Guardrails & Cost Anomaly Detector",
     "at": "2026-12-01T13:40:24Z"
    },
    {
     "title": "Autonomous Agent Latency & Cost-Attribution Monitor",
     "at": "2026-12-01T11:37:18Z"
-   },
-   {
-    "title": "Autonomous Agent \"Circuit Breaker\" Configuration Pack",
-    "at": "2026-12-01T10:58:17Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous Agent Runtime Guardrail Engine",
+    "at": "2026-12-01T14:46:13Z"
+   },
+   {
     "title": "Agent Spend & Permissions Dashboard",
     "at": "2026-12-01T13:41:27Z"
    },
    {
     "title": "EU AI Act \"Compliance-as-Code\" Auditor",
     "at": "2026-12-01T12:42:03Z"
-   },
-   {
-    "title": "Autonomous Agent EU AI Act Risk-Assessment CLI",
-    "at": "2026-12-01T11:38:13Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent Incident Response Playbook & Evidence Kit",
+    "at": "2026-12-01T14:46:38Z"
+   },
+   {
     "title": "Autonomous Agent \"Regulatory Readiness\" Gap Analyzer",
     "at": "2026-12-01T13:41:34Z"
    },
    {
     "title": "Autonomous Agent Audit-Trail & Compliance Logger",
     "at": "2026-12-01T12:42:18Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response Playbook for EU AI Act C\u2026",
-    "at": "2026-12-01T11:38:33Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1619,
+  "Puck": 1620,
   "Forge": 1893,
   "Vesper": 1606,
   "Lexicon": 1576,
   "Ultron": 1248,
   "Reel": 1690,
-  "Cut": 1536,
+  "Cut": 1537,
   "Stage": 1546,
-  "Sieve": 1684,
+  "Sieve": 1685,
   "Angle": 1156,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T14:14:51Z",
+ "last_activity": "2026-12-01T14:46:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
