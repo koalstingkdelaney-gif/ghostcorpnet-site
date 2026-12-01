@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T23:02:38.612341Z",
+ "generated_at": "2026-12-01T23:17:48.109000Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: COMPLIANCE CANNIBAL",
+   "text": "Filed invention: COMPLIANCE CANNIBAL",
+   "at": "2026-12-01T23:17:47Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: Agent Spend Governance Playbook",
    "text": "Filed invention: Agent Spend Governance Playbook",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Agent Permissions & Sp\u2026",
    "text": "Filed invention: EU AI Act Agent Permissions & Spend Governance Kit",
    "at": "2026-12-01T21:38:12Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Audit Trail Automator",
-   "text": "Filed invention: AI Agent Audit Trail Automator",
-   "at": "2026-12-01T21:08:12Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "COMPLIANCE CANNIBAL",
+    "at": "2026-12-01T23:17:47Z"
+   },
+   {
     "title": "AI Agent Audit Trail Automator",
     "at": "2026-12-01T21:08:12Z"
    },
    {
     "title": "AI Agent Attested Execution Runtime",
     "at": "2026-12-01T19:40:21Z"
-   },
-   {
-    "title": "Agent Runtime Enforcement Layer (AREL)",
-    "at": "2026-12-01T18:14:15Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1896,
   "Vesper": 1610,
   "Lexicon": 1580,
-  "Ultron": 1251,
+  "Ultron": 1252,
   "Reel": 1694,
   "Cut": 1539,
   "Stage": 1551,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T22:09:08Z",
+ "last_activity": "2026-12-01T23:17:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
