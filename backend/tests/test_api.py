@@ -190,3 +190,72 @@ def test_oauth_state_cookie_is_signed_and_bound_to_state(monkeypatch, tmp_path):
     assert verified["state"] == state
     assert vr_auth._verify(cookie + "tampered", "oauth_state") is None
     assert state not in cookie
+
+
+class FakeOAuthResponse:
+    def __init__(self, payload):
+        self.payload = payload
+
+    def raise_for_status(self):
+        return None
+
+    def json(self):
+        return self.payload
+
+
+class FakeAsyncOAuthClient:
+    email_payload = [{"email": "founder@example.invalid", "verified": True, "primary": True}]
+    login = "founder-test"
+
+    def __init__(self, *args, **kwargs):
+        pass
+
+    async def __aenter__(self):
+        return self
+
+    async def __aexit__(self, *args):
+        return False
+
+    async def post(self, url, **kwargs):
+        return FakeOAuthResponse({"access_token": "temporary-test-token"})
+
+    async def get(self, url, **kwargs):
+        if url.endswith("/user/emails"):
+            return FakeOAuthResponse(self.email_payload)
+        return FakeOAuthResponse({"login": self.login})
+
+
+def test_github_oauth_issues_owner_session_only_for_verified_configured_email(monkeypatch, tmp_path):
+    owner_env(monkeypatch)
+    client, _, vr_auth = load_app(monkeypatch, tmp_path)
+    monkeypatch.setattr(vr_auth.httpx, "AsyncClient", FakeAsyncOAuthClient)
+
+    authorization_url, state_cookie = vr_auth.issue_state()
+    from urllib.parse import parse_qs, urlsplit
+    state = parse_qs(urlsplit(authorization_url).query)["state"][0]
+
+    FakeAsyncOAuthClient.email_payload = [
+        {"email": "founder@example.invalid", "verified": False, "primary": True}
+    ]
+    rejected = client.get(
+        "/auth/github/callback",
+        params={"code": "test-code", "state": state},
+        cookies={vr_auth.STATE_COOKIE: state_cookie},
+        follow_redirects=False,
+    )
+    assert rejected.status_code == 403
+
+    FakeAsyncOAuthClient.email_payload = [
+        {"email": "founder@example.invalid", "verified": True, "primary": True}
+    ]
+    authorization_url, state_cookie = vr_auth.issue_state()
+    state = parse_qs(urlsplit(authorization_url).query)["state"][0]
+    accepted = client.get(
+        "/auth/github/callback",
+        params={"code": "test-code", "state": state},
+        cookies={vr_auth.STATE_COOKIE: state_cookie},
+        follow_redirects=False,
+    )
+    assert accepted.status_code == 303
+    assert accepted.headers["location"] == "https://ghostcorp.example/vr/"
+    assert client.get("/auth/me").json()["authenticated"] is True
