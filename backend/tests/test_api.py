@@ -156,3 +156,13 @@ def test_owner_vr_event_stream_returns_only_incremental_owner_events(monkeypatch
     next_page = client.get("/api/vr/events", cookies=cookie, params={"after": items[0]["seq"]})
     assert next_page.status_code == 200
     assert next_page.json()["items"] == []
+
+
+def test_private_api_responses_are_never_cacheable(monkeypatch, tmp_path):
+    client, _ = load_app(monkeypatch, tmp_path)
+    for path in ("/auth/status", "/auth/me", "/api/vr/session",
+                 "/api/vr/world/snapshot", "/api/vr/events", "/api/v1/status"):
+        response = client.get(path)
+        assert response.headers["cache-control"] == "no-store, private"
+        assert response.headers["pragma"] == "no-cache"
+        assert response.headers["vary"] == "Cookie"
