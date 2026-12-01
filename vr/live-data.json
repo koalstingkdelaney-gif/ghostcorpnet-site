@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T17:12:00.466116Z",
+ "generated_at": "2026-12-01T17:25:57.500724Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 241,
-  "ideas_total": 343,
+  "ideas_built": 242,
+  "ideas_total": 344,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook & Compliance Dashboard",
+   "at": "2026-12-01T17:22:24Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Governance & EU AI Act Com\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Autonomous Agent Incident Respon\u2026",
    "text": "Filed invention: Autonomous Agent Incident Response Playbook & Ledger",
    "at": "2026-12-01T16:15:31Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Latency & Cost-\u2026",
-   "text": "Filed invention: Autonomous Agent Latency & Cost-Optimization Profiler",
-   "at": "2026-12-01T16:15:15Z"
   },
   {
    "bot": "Cut",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Incident Response Playbook & Compliance Dashboard",
+    "at": "2026-12-01T17:22:24Z"
+   },
+   {
     "title": "Autonomous Agent Latency & Cost-Optimization Profiler",
     "at": "2026-12-01T16:15:15Z"
    },
    {
     "title": "EU AI Act Article 9 Compliance: Agent Incident Response & A\u2026",
     "at": "2026-12-01T15:17:02Z"
-   },
-   {
-    "title": "Autonomous Agent \"Drift\" Auditor & Alert System",
-    "at": "2026-12-01T14:12:48Z"
    }
   ],
   "Ultron": [
@@ -246,7 +246,7 @@
   "Puck": 1622,
   "Forge": 1895,
   "Vesper": 1608,
-  "Lexicon": 1578,
+  "Lexicon": 1579,
   "Ultron": 1248,
   "Reel": 1692,
   "Cut": 1538,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T16:50:54Z",
+ "last_activity": "2026-12-01T17:22:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
