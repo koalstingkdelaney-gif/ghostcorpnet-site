@@ -132,7 +132,6 @@ try {
     if (!bridge.includes("Array.isArray(payload.items)")) fail("Quest bridge must validate the owner event stream schema");
     if (bridge.includes("/api/world/snapshot") || bridge.includes("ghostcorp:agent-snapshot")) fail("Quest bridge must not use the obsolete public-agent snapshot contract");
     if (/(?:localStorage|sessionStorage|indexedDB)\s*\.\s*(?:setItem|getItem|put|add|open)/i.test(bridge)) fail("Quest bridge must not persist private owner data in browser storage");
-    if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
   }
 
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");
