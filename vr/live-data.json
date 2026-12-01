@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T10:08:37.772327Z",
+ "generated_at": "2026-12-01T10:23:46.838975Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Sidecar: Zero-Code Observa\u2026",
+   "text": "Filed invention: Agent Sidecar: Zero-Code Observability & Enforcement Proxy",
+   "at": "2026-12-01T10:16:15Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Cost-Control &\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Autonomous Agent Guardrail & Kil\u2026",
    "text": "Filed invention: Autonomous Agent Guardrail & Kill-Switch Policy Kit",
    "at": "2026-12-01T09:56:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Production Compliance\u2026",
-   "text": "Filed invention: EU AI Act Production Compliance Middleware \u2014 LangChain/AutoGen/CrewAI",
-   "at": "2026-12-01T09:33:47Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Sidecar: Zero-Code Observability & Enforcement Proxy",
+    "at": "2026-12-01T10:16:15Z"
+   },
+   {
     "title": "EU AI Act Production Compliance Middleware \u2014 LangChain/Auto\u2026",
     "at": "2026-12-01T09:33:47Z"
    },
    {
     "title": "AI Agent Compliance Evidence Engine",
     "at": "2026-12-01T08:50:08Z"
-   },
-   {
-    "title": "AI Vendor Risk Assessment Scorecard Kit",
-    "at": "2026-12-01T08:07:56Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1889,
   "Vesper": 1602,
   "Lexicon": 1571,
-  "Ultron": 1243,
+  "Ultron": 1244,
   "Reel": 1685,
   "Cut": 1532,
   "Stage": 1543,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T09:56:57Z",
+ "last_activity": "2026-12-01T10:16:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
