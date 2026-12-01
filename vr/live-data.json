@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T04:00:02.638736Z",
+ "generated_at": "2026-12-01T04:15:22.372807Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 221,
-  "ideas_total": 318,
+  "ideas_built": 222,
+  "ideas_total": 319,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-01T04:05:45Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Cost Attribution Ledger",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Permissions & Spend Con\u2026",
    "text": "Filed invention: AI Agent Permissions & Spend Control Playbook",
    "at": "2026-12-01T03:33:39Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-01T03:17:08Z"
   },
   {
    "bot": "Reel",
@@ -76,15 +76,15 @@
   "Puck": [
    {
     "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-01T04:05:45Z"
+   },
+   {
+    "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-01T03:17:08Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-01T02:07:39Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook Kit",
-    "at": "2026-12-01T01:01:42Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1610,
+  "Puck": 1611,
   "Forge": 1887,
   "Vesper": 1599,
   "Lexicon": 1568,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T03:51:02Z",
+ "last_activity": "2026-12-01T04:05:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
