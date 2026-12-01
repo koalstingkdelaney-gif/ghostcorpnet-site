@@ -25,6 +25,7 @@ MONETIZATION_STATES = {
 }
 RIGHTS_BASES = {"owned", "licensed", "creator_permission", "public_domain", "platform_native"}
 RIGHTS_STATES = {"pending", "cleared", "rejected", "expired"}
+CLIP_JOB_STATES = {"blocked_account", "blocked_rights", "blocked_originality", "awaiting_owner_approval", "approved", "exported", "published"}
 _SECRETISH = re.compile(r"(?:token|secret|password|api[_-]?key|bearer)\s*[:=]", re.I)
 
 
@@ -69,6 +70,16 @@ class ContentRights:
     original_contribution: str = ""
 
 
+@dataclass(frozen=True)
+class ClipJob:
+    job_id: str
+    account_id: str
+    asset_id: str
+    platform: str
+    source_asset_ref: str
+    editorial_brief: str
+
+
 def _required(value: str, label: str) -> str:
     if not isinstance(value, str) or not value.strip():
         raise SocialRegistryError(f"{label} is required")
@@ -89,6 +100,22 @@ def _credentials_reference(value: str | None) -> str | None:
     value = _required(value, "credentials_ref")
     if _SECRETISH.search(value) or not value.startswith(("vault://", "secrets://")):
         raise SocialRegistryError("Store only a vault:// or secrets:// reference, never a credential value")
+    return value
+
+
+def _media_reference(value: str, label: str) -> str:
+    value = _required(value, label)
+    parsed = urlparse(value)
+    if parsed.scheme not in {"media", "artifact"} or not parsed.netloc or parsed.username or parsed.password or _SECRETISH.search(value):
+        raise SocialRegistryError(f"{label} must be a media:// or artifact:// reference")
+    return value
+
+
+def _workflow_reference(value: str, scheme: str, label: str) -> str:
+    value = _required(value, label)
+    parsed = urlparse(value)
+    if parsed.scheme != scheme or not parsed.netloc or parsed.username or parsed.password:
+        raise SocialRegistryError(f"{label} must use the {scheme}:// reference scheme")
     return value
 
 
@@ -139,6 +166,23 @@ class SocialMediaRegistry:
                     evidence_ref TEXT,
                     expires_at REAL,
                     original_contribution TEXT NOT NULL,
+                    updated_at REAL NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS clip_jobs (
+                    job_id TEXT PRIMARY KEY,
+                    account_id TEXT NOT NULL,
+                    asset_id TEXT NOT NULL,
+                    platform TEXT NOT NULL,
+                    source_asset_ref TEXT NOT NULL,
+                    editorial_brief TEXT NOT NULL,
+                    status TEXT NOT NULL,
+                    approval_ref TEXT,
+                    editorial_review_ref TEXT,
+                    output_asset_ref TEXT,
+                    provider_post_id TEXT,
+                    published_url TEXT,
+                    provider_receipt_ref TEXT,
+                    created_at REAL NOT NULL,
                     updated_at REAL NOT NULL
                 );
                 CREATE TABLE IF NOT EXISTS social_registry_events (
@@ -318,9 +362,151 @@ class SocialMediaRegistry:
         record = self.content_rights(asset_id)
         if record is None or record["status"] != "cleared":
             return False
-        if record["expires_at"] is not None and record["expires_at"] <= (now or time.time()):
+        if record["expires_at"] is not None and record["expires_at"] <= (time.time() if now is None else now):
             return False
         return platform.lower() in record["permitted_platforms"] or "*" in record["permitted_platforms"]
+
+    def queue_clip_job(self, job: ClipJob, actor_id: str, now: float | None = None) -> dict[str, Any]:
+        """Create a rights-gated clip job; this records work but downloads nothing."""
+        actor_id = _required(actor_id, "actor_id")
+        job_id = _required(job.job_id, "job_id")
+        account_id = _required(job.account_id, "account_id")
+        asset_id = _required(job.asset_id, "asset_id")
+        platform = _required(job.platform, "platform").lower()
+        source_ref = _media_reference(job.source_asset_ref, "source_asset_ref")
+        editorial_brief = _required(job.editorial_brief, "editorial_brief")
+        account = self.account(account_id)
+        if account is None:
+            raise KeyError(account_id)
+        if account["platform"] != platform:
+            raise SocialRegistryError("Clip platform must match the registered destination account")
+        rights = self.content_rights(asset_id)
+        checked_at = time.time() if now is None else now
+        if account["status"] != "active":
+            status = "blocked_account"
+        elif rights is None or not self.can_publish(asset_id, platform, now=checked_at):
+            status = "blocked_rights"
+        elif not rights["original_contribution"].strip():
+            status = "blocked_originality"
+        else:
+            status = "awaiting_owner_approval"
+        with self._db:
+            self._db.execute(
+                """INSERT INTO clip_jobs
+                   (job_id,account_id,asset_id,platform,source_asset_ref,editorial_brief,
+                    status,approval_ref,editorial_review_ref,output_asset_ref,provider_post_id,
+                    published_url,provider_receipt_ref,created_at,updated_at)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                (job_id, account_id, asset_id, platform, source_ref, editorial_brief,
+                 status, None, None, None, None, None, None, checked_at, checked_at),
+            )
+            self._event(actor_id, "clip_job_queued", {
+                "job_id": job_id, "account_id": account_id, "asset_id": asset_id,
+                "platform": platform, "status": status,
+            })
+        return self.clip_job(job_id)  # type: ignore[return-value]
+
+    def clip_job(self, job_id: str) -> dict[str, Any] | None:
+        row = self._db.execute("SELECT * FROM clip_jobs WHERE job_id=?", (job_id,)).fetchone()
+        return dict(row) if row else None
+
+    def clip_jobs(self, account_id: str | None = None) -> list[dict[str, Any]]:
+        if account_id:
+            rows = self._db.execute(
+                "SELECT * FROM clip_jobs WHERE account_id=? ORDER BY created_at DESC",
+                (account_id,),
+            ).fetchall()
+        else:
+            rows = self._db.execute("SELECT * FROM clip_jobs ORDER BY created_at DESC").fetchall()
+        return [dict(row) for row in rows]
+
+    def _clip_job_can_advance(self, job: dict[str, Any], now: float | None = None) -> bool:
+        account = self.account(job["account_id"])
+        return bool(
+            account and account["status"] == "active" and
+            account["platform"] == job["platform"] and
+            self.can_publish(job["asset_id"], job["platform"], now=now)
+        )
+
+    def approve_clip_job(
+        self, job_id: str, approver_id: str, approval_ref: str,
+        editorial_review_ref: str, now: float | None = None,
+    ) -> dict[str, Any]:
+        approver_id = _required(approver_id, "approver_id")
+        approval_ref = _workflow_reference(approval_ref, "approval", "approval_ref")
+        editorial_review_ref = _workflow_reference(editorial_review_ref, "review", "editorial_review_ref")
+        job = self.clip_job(_required(job_id, "job_id"))
+        if job is None:
+            raise KeyError(job_id)
+        if job["status"] != "awaiting_owner_approval":
+            raise SocialRegistryError("Clip job is not awaiting owner approval")
+        rights = self.content_rights(job["asset_id"])
+        if not self._clip_job_can_advance(job, now=now):
+            raise SocialRegistryError("Destination account or content rights are no longer valid")
+        if rights is None or not rights["original_contribution"].strip():
+            raise SocialRegistryError("A documented original contribution is required")
+        with self._db:
+            self._db.execute(
+                """UPDATE clip_jobs SET status='approved',approval_ref=?,editorial_review_ref=?,updated_at=?
+                   WHERE job_id=?""",
+                (approval_ref, editorial_review_ref, time.time() if now is None else now, job_id),
+            )
+            self._event(approver_id, "clip_job_approved", {
+                "job_id": job_id, "approval_ref": approval_ref,
+                "editorial_review_ref": editorial_review_ref,
+            })
+        return self.clip_job(job_id)  # type: ignore[return-value]
+
+    def record_clip_export(
+        self, job_id: str, output_asset_ref: str, actor_id: str,
+        now: float | None = None,
+    ) -> dict[str, Any]:
+        actor_id = _required(actor_id, "actor_id")
+        output_ref = _media_reference(output_asset_ref, "output_asset_ref")
+        job = self.clip_job(_required(job_id, "job_id"))
+        if job is None:
+            raise KeyError(job_id)
+        if job["status"] != "approved":
+            raise SocialRegistryError("Only an approved clip job can be exported")
+        if not self._clip_job_can_advance(job, now=now):
+            raise SocialRegistryError("Destination account or content rights are no longer valid")
+        with self._db:
+            self._db.execute(
+                "UPDATE clip_jobs SET status='exported',output_asset_ref=?,updated_at=? WHERE job_id=?",
+                (output_ref, time.time() if now is None else now, job_id),
+            )
+            self._event(actor_id, "clip_export_recorded", {
+                "job_id": job_id, "output_asset_ref": output_ref,
+            })
+        return self.clip_job(job_id)  # type: ignore[return-value]
+
+    def record_clip_publication(
+        self, job_id: str, provider_post_id: str, published_url: str,
+        provider_receipt_ref: str, actor_id: str, now: float | None = None,
+    ) -> dict[str, Any]:
+        actor_id = _required(actor_id, "actor_id")
+        post_id = _required(provider_post_id, "provider_post_id")
+        url = _http_url(published_url, "published_url")
+        receipt_ref = _workflow_reference(provider_receipt_ref, "provider", "provider_receipt_ref")
+        job = self.clip_job(_required(job_id, "job_id"))
+        if job is None:
+            raise KeyError(job_id)
+        if job["status"] != "exported":
+            raise SocialRegistryError("Only an exported, approved clip can be recorded as published")
+        if not self._clip_job_can_advance(job, now=now):
+            raise SocialRegistryError("Destination account or content rights are no longer valid")
+        with self._db:
+            self._db.execute(
+                """UPDATE clip_jobs SET status='published',provider_post_id=?,published_url=?,
+                   provider_receipt_ref=?,updated_at=? WHERE job_id=?""",
+                (post_id, url, receipt_ref, time.time() if now is None else now, job_id),
+            )
+            self._event(actor_id, "clip_publication_recorded", {
+                "job_id": job_id, "platform": job["platform"],
+                "provider_post_id": post_id, "published_url": url,
+                "provider_receipt_ref": receipt_ref,
+            })
+        return self.clip_job(job_id)  # type: ignore[return-value]
 
     def events(self, limit: int = 100) -> list[dict[str, Any]]:
         if limit < 1:
@@ -335,6 +521,6 @@ class SocialMediaRegistry:
 
 
 __all__ = [
-    "ContentRights", "MonetizationProgram", "SocialAccount",
+    "ClipJob", "ContentRights", "MonetizationProgram", "SocialAccount",
     "SocialMediaRegistry", "SocialRegistryError",
 ]
