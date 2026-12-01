@@ -1,19 +1,18 @@
-// GhostCorp Quest agent presence bridge — V7.
-// The old bridge polled /auth/status + /api/world/snapshot, backend routes
-// that were never built, so it always reported the backend unavailable.
-// It now polls the live business-data feed (rotation tier 1 Workers
-// /live-data, tier 5 static /vr/live-data.json) and drives the HUD's
-// #agentStatus pill + the ghostcorp:agent-snapshot event with REAL counts.
-// Never caches private snapshots in localStorage. No sign-in is needed:
-// the feed carries public business counts only, never private data.
+// GhostCorp Quest private world bridge.
+// Public visitors never request or receive private world data. The browser only
+// receives a short-lived HttpOnly owner session; the backend keeps API secrets.
+// PRIVATE DATA NOT CACHED: snapshots and events remain in memory for this tab only.
 const statusNode = document.getElementById("agentStatus");
 const signInLink = document.getElementById("ownerSignIn");
-const POLL_MS = 30000;
+const POLL_MS = 5000;
+const MAX_ENTITIES = 1000;
+const MAX_EVENTS = 200;
+
 let stopped = false;
 let timer = null;
 let inFlight = false;
-
-const WORKER_URL = "https://kestrelattice-approvals.ghostcorpnet.workers.dev/live-data";
+let csrfToken = "";
+let eventCursor = 0;
 
 function label(value) {
   if (statusNode) statusNode.textContent = value;
@@ -21,40 +20,87 @@ function label(value) {
 function showSignIn(show) {
   if (signInLink) signInLink.hidden = !show;
 }
-function asOf(iso) {
-  const d = new Date(iso);
-  return d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "UTC" }) + " UTC";
-}
-async function fetchLive() {
-  for (const u of [WORKER_URL, "/vr/live-data.json"]) {
-    try {
-      const r = await fetch(u, { cache: "no-store", headers: { Accept: "application/json" }, signal: AbortSignal.timeout(6000) });
-      if (!r.ok) continue;
-      const snap = await r.json();
-      if (!snap || typeof snap.generated_at !== "string" || !snap.metrics || typeof snap.metrics !== "object") continue;
-      const ageMin = (Date.now() - Date.parse(snap.generated_at)) / 60000;
-      if (!isFinite(ageMin) || ageMin < 0 || ageMin > 30) continue;
-      return snap;
-    } catch (e) { /* next endpoint */ }
+async function getJson(path) {
+  const response = await fetch(path, {
+    method: "GET",
+    credentials: "same-origin",
+    cache: "no-store",
+    headers: { Accept: "application/json" },
+    signal: AbortSignal.timeout(8000)
+  });
+  const payload = await response.json().catch(() => null);
+  if (!response.ok) {
+    const error = new Error(payload?.detail || ("HTTP " + response.status));
+    error.status = response.status;
+    throw error;
   }
-  return null;
+  return payload;
+}
+function validSnapshot(snapshot) {
+  if (!snapshot || snapshot.schema_version !== 1 || !Array.isArray(snapshot.entities)) return false;
+  if (snapshot.entities.length > MAX_ENTITIES || !Number.isSafeInteger(snapshot.event_cursor) || snapshot.event_cursor < 0) return false;
+  if (!Number.isSafeInteger(snapshot.count) || snapshot.count !== snapshot.entities.length) return false;
+  return snapshot.entities.every((entity) =>
+    entity && typeof entity === "object" &&
+    typeof entity.entity_id === "string" && entity.entity_id.length > 0 && entity.entity_id.length <= 200 &&
+    (entity.entity_type === "world" || entity.entity_type === "scene") &&
+    entity.data && typeof entity.data === "object" && !Array.isArray(entity.data) &&
+    Number.isSafeInteger(entity.revision) && entity.revision >= 1 &&
+    Number.isFinite(entity.updated_at)
+  );
+}
+function validEvents(payload) {
+  return payload && Array.isArray(payload.items) && payload.items.length <= MAX_EVENTS &&
+    payload.items.every((event) =>
+      event && typeof event === "object" &&
+      Number.isSafeInteger(event.seq) && event.seq > 0 &&
+      typeof event.event_id === "string" &&
+      typeof event.event_type === "string" &&
+      event.payload && typeof event.payload === "object" && !Array.isArray(event.payload)
+    );
+}
+function lockPrivateView(message, needsSignIn = false) {
+  showSignIn(needsSignIn);
+  csrfToken = "";
+  eventCursor = 0;
+  label(message);
 }
 async function syncOnce() {
-  showSignIn(false);
-  const snap = await fetchLive();
-  if (!snap) {
-    label("FEED OFFLINE — STANDBY · NO ACTIVITY FAKED");
-    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-      detail: { live: false, agents: [], counts: { total: 16, live: 0 } }
-    }));
+  const status = await getJson("/auth/status");
+  if (!status || status.configured !== true) {
+    lockPrivateView("OWNER SIGN-IN NOT CONFIGURED");
     return;
   }
-  const m = snap.metrics, fmt = (n) => Number(n || 0).toLocaleString("en-US");
-  const recent = Array.isArray(snap.recent) ? snap.recent : [];
-  label("LIVE · LEADS " + fmt(m.leads_total) + " · IDEAS " + (m.ideas_built ?? "—") + "/" + (m.ideas_total ?? "—") + " · SENT " + fmt(m.outreach_sent_total) + " · AS OF " + asOf(snap.generated_at));
-  window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-    detail: { live: true, generated_at: snap.generated_at, metrics: m, recent, agents: recent.map((e) => e.bot), counts: { total: 16, live: recent.length } }
-  }));
+
+  const me = await getJson("/auth/me");
+  if (!me || me.authenticated !== true || typeof me.csrf_token !== "string" || me.csrf_token.length < 20) {
+    lockPrivateView("OWNER_SESSION_REQUIRED", true);
+    return;
+  }
+  csrfToken = me.csrf_token;
+  showSignIn(false);
+
+  const session = await getJson("/api/vr/session");
+  if (!session || session.authenticated !== true || session.role !== "owner") {
+    lockPrivateView("OWNER_SESSION_REQUIRED", true);
+    return;
+  }
+
+  const snapshot = await getJson("/api/vr/world/snapshot");
+  if (!validSnapshot(snapshot)) {
+    lockPrivateView("PRIVATE WORLD SNAPSHOT INVALID — ACCESS LOCKED");
+    throw new Error("Quest world snapshot schema validation failed");
+  }
+  window.dispatchEvent(new CustomEvent("ghostcorp:world-snapshot", { detail: snapshot }));
+  eventCursor = Math.max(eventCursor, snapshot.event_cursor);
+  label("PRIVATE OWNER SESSION · WORLD SYNCED · " + snapshot.count + " ENTITIES");
+
+  const events = await getJson("/api/vr/events?after=" + encodeURIComponent(eventCursor) + "&limit=" + MAX_EVENTS);
+  if (!validEvents(events)) throw new Error("Quest world event schema validation failed");
+  for (const event of events.items) {
+    window.dispatchEvent(new CustomEvent("ghostcorp:world-event", { detail: event }));
+    eventCursor = Math.max(eventCursor, event.seq);
+  }
 }
 async function tick() {
   if (stopped || inFlight) return;
@@ -62,8 +108,13 @@ async function tick() {
   try {
     await syncOnce();
   } catch (error) {
-    showSignIn(false);
-    label("FEED OFFLINE — STANDBY · NO ACTIVITY FAKED");
+    if (error.status === 401 || error.status === 403) {
+      lockPrivateView("OWNER_SESSION_REQUIRED", true);
+    } else if (error.status === 503) {
+      lockPrivateView("BACKEND NOT DEPLOYED — PRIVATE DATA LOCKED");
+    } else {
+      lockPrivateView("PRIVATE WORLD SYNC UNAVAILABLE — ACCESS LOCKED");
+    }
   } finally {
     inFlight = false;
     if (!stopped) timer = setTimeout(tick, POLL_MS);
@@ -76,5 +127,7 @@ window.addEventListener("online", () => {
 window.addEventListener("pagehide", () => {
   stopped = true;
   if (timer) clearTimeout(timer);
+  csrfToken = "";
+  eventCursor = 0;
 });
 tick();
