@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T15:10:27.415807Z",
+ "generated_at": "2026-12-01T15:25:38.152301Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 238,
-  "ideas_total": 339,
+  "ideas_built": 239,
+  "ideas_total": 340,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent \"Kill-Switch\" P\u2026",
+   "text": "Filed invention: Autonomous Agent \"Kill-Switch\" Protocol & Compliance Documentation Kit",
+   "at": "2026-12-01T15:18:33Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Security Postur\u2026",
+   "text": "Filed invention: Autonomous Agent Security Posture Assessment Tool",
+   "at": "2026-12-01T15:18:19Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Audit Trail & Incident\u2026",
+   "text": "Filed invention: AI Agent Audit Trail & Incident Response Kit",
+   "at": "2026-12-01T15:18:12Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent \"Circuit Breake\u2026",
+   "text": "Filed invention: Autonomous Agent \"Circuit Breaker\" Middleware",
+   "at": "2026-12-01T15:18:08Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Latency & Cost-\u2026",
+   "text": "Filed invention: Autonomous Agent Latency & Cost-Optimization Profiler",
+   "at": "2026-12-01T15:18:02Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9 Compliance:\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Compliance: Agent Incident Response & Audit Framework",
+   "at": "2026-12-01T15:17:02Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Incident Respon\u2026",
@@ -30,46 +66,10 @@
    "at": "2026-12-01T14:45:21Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent Governance & Cost-Control\u2026",
-   "text": "Filed invention: Agent Governance & Cost-Control Policy Template Suite",
-   "at": "2026-12-01T14:14:51Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent \"Drift\" Auditor\u2026",
-   "text": "Filed invention: Autonomous Agent \"Drift\" Auditor & Alert System",
-   "at": "2026-12-01T14:14:01Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Evidence Pack",
-   "at": "2026-12-01T14:13:13Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent \"Drift\" Auditor\u2026",
-   "text": "Filed invention: Autonomous Agent \"Drift\" Auditor & Alert System",
-   "at": "2026-12-01T14:12:48Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent Control Plane: Policy-as-C\u2026",
    "text": "Filed invention: Agent Control Plane: Policy-as-Code Middleware for Production AI Agents",
    "at": "2026-12-01T13:50:34Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent \"Kill Switch\" P\u2026",
-   "text": "Filed invention: Autonomous Agent \"Kill Switch\" Policy Framework",
-   "at": "2026-12-01T13:15:20Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Template Suite",
-   "at": "2026-12-01T13:13:31Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous Agent Latency & Cost-Optimization Profiler",
+    "at": "2026-12-01T15:18:02Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human-Oversight Evidence Pack",
     "at": "2026-12-01T14:13:13Z"
    },
    {
     "title": "Autonomous Agent \"Blast Radius\" Governance Dashboard",
     "at": "2026-12-01T13:13:25Z"
-   },
-   {
-    "title": "Autonomous Agent \"Kill-Switch\" Circuit Breaker Library",
-    "at": "2026-12-01T12:09:50Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent \"Circuit Breaker\" Middleware",
+    "at": "2026-12-01T15:18:08Z"
+   },
    {
     "title": "Autonomous Agent Incident Response Playbook & Template Suite",
     "at": "2026-12-01T13:13:31Z"
@@ -109,13 +113,13 @@
    {
     "title": "Autonomous Agent Incident-Response Playbook: EU AI Act Anne\u2026",
     "at": "2026-12-01T12:10:17Z"
-   },
-   {
-    "title": "Autonomous Agent Race-Condition Integrity Suite",
-    "at": "2026-12-01T11:30:00Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 9 Compliance: Agent Incident Response & A\u2026",
+    "at": "2026-12-01T15:17:02Z"
+   },
    {
     "title": "Autonomous Agent \"Drift\" Auditor & Alert System",
     "at": "2026-12-01T14:12:48Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Annex IV Automated Evidence Vault",
     "at": "2026-12-01T13:12:57Z"
-   },
-   {
-    "title": "Autonomous Agent EU AI Act Data-Governance Policy Generator",
-    "at": "2026-12-01T12:09:27Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Audit Trail & Incident Response Kit",
+    "at": "2026-12-01T15:18:12Z"
+   },
+   {
     "title": "Autonomous Agent \"Drift\" Auditor & Alert System",
     "at": "2026-12-01T14:14:01Z"
    },
    {
     "title": "The GhostCorpnet Workflow Audit",
     "at": "2026-12-01T13:14:15Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response Playbook: EU AI Act Anne\u2026",
-    "at": "2026-12-01T12:10:23Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Security Posture Assessment Tool",
+    "at": "2026-12-01T15:18:19Z"
+   },
+   {
     "title": "Autonomous Agent \"Kill Switch\" Policy Framework",
     "at": "2026-12-01T13:15:20Z"
    },
    {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-01T12:10:35Z"
-   },
-   {
-    "title": "Autonomous Agent Forensic Audit-Trail Validator",
-    "at": "2026-12-01T11:30:27Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent \"Kill-Switch\" Protocol & Compliance Docume\u2026",
+    "at": "2026-12-01T15:18:33Z"
+   },
+   {
     "title": "Agent Governance & Cost-Control Policy Template Suite",
     "at": "2026-12-01T14:14:51Z"
    },
    {
     "title": "EU AI Act \"Human-in-the-Loop\" Evidence Generator",
     "at": "2026-12-01T13:15:50Z"
-   },
-   {
-    "title": "Autonomous Agent \"Kill-Switch\" Circuit Breaker Library",
-    "at": "2026-12-01T12:10:44Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1620,
-  "Forge": 1893,
-  "Vesper": 1606,
-  "Lexicon": 1576,
+  "Forge": 1894,
+  "Vesper": 1607,
+  "Lexicon": 1577,
   "Ultron": 1248,
-  "Reel": 1690,
+  "Reel": 1691,
   "Cut": 1537,
-  "Stage": 1546,
+  "Stage": 1547,
   "Sieve": 1685,
-  "Angle": 1156,
+  "Angle": 1157,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T14:46:38Z",
+ "last_activity": "2026-12-01T15:18:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
