@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T16:41:35.415522Z",
+ "generated_at": "2026-12-01T16:56:46.184536Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 241,
-  "ideas_total": 342,
+  "ideas_total": 343,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Governance & EU AI Act Com\u2026",
+   "text": "Filed invention: Agent Governance & EU AI Act Compliance Playbook",
+   "at": "2026-12-01T16:50:54Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Production Agent Failure Recover\u2026",
+   "text": "Filed invention: Production Agent Failure Recovery & Rollback Kit",
+   "at": "2026-12-01T16:47:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Latency & Cost-\u2026",
@@ -48,22 +60,10 @@
    "at": "2026-12-01T16:15:15Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Regulatory Read\u2026",
-   "text": "Filed invention: Autonomous Agent Regulatory Readiness Validator",
-   "at": "2026-12-01T15:44:20Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous Agent State-Snapshot\u2026",
    "text": "Filed invention: Autonomous Agent State-Snapshot & Rollback Middleware",
    "at": "2026-12-01T15:44:13Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent \"Black Box\" Forensic Ex\u2026",
-   "text": "Filed invention: AI Agent \"Black Box\" Forensic Exporter",
-   "at": "2026-12-01T15:41:55Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Production Agent Failure Recovery & Rollback Kit",
+    "at": "2026-12-01T16:47:40Z"
+   },
+   {
     "title": "AI Agent \"Black Box\" Forensic Exporter",
     "at": "2026-12-01T15:41:55Z"
    },
    {
     "title": "Agent Governance & Cost-Control Policy Template Suite",
     "at": "2026-12-01T14:45:21Z"
-   },
-   {
-    "title": "Agent Spend Guardrails & Cost Anomaly Detector",
-    "at": "2026-12-01T13:40:24Z"
    }
   ],
   "Forge": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Governance & EU AI Act Compliance Playbook",
+    "at": "2026-12-01T16:50:54Z"
+   },
+   {
     "title": "Autonomous Agent Regulatory Readiness Validator",
     "at": "2026-12-01T15:44:20Z"
    },
    {
     "title": "Autonomous Agent Incident Response Playbook & Evidence Kit",
     "at": "2026-12-01T14:46:38Z"
-   },
-   {
-    "title": "Autonomous Agent \"Regulatory Readiness\" Gap Analyzer",
-    "at": "2026-12-01T13:41:34Z"
    }
   ],
   "Angle": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1621,
+  "Puck": 1622,
   "Forge": 1895,
   "Vesper": 1608,
   "Lexicon": 1578,
@@ -251,13 +251,13 @@
   "Reel": 1692,
   "Cut": 1538,
   "Stage": 1548,
-  "Sieve": 1686,
+  "Sieve": 1687,
   "Angle": 1158,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T16:16:43Z",
+ "last_activity": "2026-12-01T16:50:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
