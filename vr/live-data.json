@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T01:31:40.499776Z",
+ "generated_at": "2026-12-01T01:46:57.263360Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 218,
-  "ideas_total": 313,
+  "ideas_total": 314,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Agent Audit Trail Kit",
+   "text": "Filed invention: EU AI Act Agent Audit Trail Kit",
+   "at": "2026-12-01T01:34:47Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Dashboard Kit",
+   "at": "2026-12-01T01:33:04Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: AI Agent Data Leakage Audit Kit",
    "text": "Filed invention: AI Agent Data Leakage Audit Kit",
    "at": "2026-11-30T23:54:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Kit",
-   "text": "Filed invention: AI Agent Incident Response Kit",
-   "at": "2026-11-30T23:21:29Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
-   "at": "2026-11-30T23:20:29Z"
   },
   {
    "bot": "Lexicon",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Spend & Permission Dashboard Kit",
+    "at": "2026-12-01T01:33:04Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Bundle",
     "at": "2026-11-30T23:20:29Z"
    },
    {
     "title": "EU AI Act Article 9 Incident\u2011Response Automation Kit",
     "at": "2026-11-30T20:41:33Z"
-   },
-   {
-    "title": "Agent-Mesh Cost-Control Sentinel",
-    "at": "2026-11-30T18:25:21Z"
    }
   ],
   "Vesper": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Agent Audit Trail Kit",
+    "at": "2026-12-01T01:34:47Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-11-30T23:21:29Z"
    },
    {
     "title": "EU AI Act Article 9 Incident-Response Runbook",
     "at": "2026-11-30T19:33:39Z"
-   },
-   {
-    "title": "LLM Agent \"Kill-Switch\" Protocol & Playbook",
-    "at": "2026-11-30T18:25:48Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1608,
-  "Forge": 1886,
+  "Forge": 1887,
   "Vesper": 1599,
   "Lexicon": 1568,
   "Ultron": 1238,
-  "Reel": 1681,
+  "Reel": 1682,
   "Cut": 1528,
   "Stage": 1539,
   "Sieve": 1677,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T01:01:42Z",
+ "last_activity": "2026-12-01T01:34:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
