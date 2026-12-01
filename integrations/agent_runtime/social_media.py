@@ -114,7 +114,7 @@ def _media_reference(value: str, label: str) -> str:
 def _workflow_reference(value: str, scheme: str, label: str) -> str:
     value = _required(value, label)
     parsed = urlparse(value)
-    if parsed.scheme != scheme or not parsed.netloc or parsed.username or parsed.password:
+    if parsed.scheme != scheme or not parsed.netloc or parsed.username or parsed.password or _SECRETISH.search(value):
         raise SocialRegistryError(f"{label} must use the {scheme}:// reference scheme")
     return value
 
@@ -323,6 +323,7 @@ class SocialMediaRegistry:
         if not platforms:
             raise SocialRegistryError("At least one permitted platform is required")
         evidence = _required(rights.evidence_ref, "evidence_ref") if rights.evidence_ref else None
+        contribution = rights.original_contribution.strip() if isinstance(rights.original_contribution, str) else ""
         if rights.status == "cleared" and not evidence:
             raise SocialRegistryError("Cleared rights require an evidence reference")
         with self._db:
@@ -339,7 +340,7 @@ class SocialMediaRegistry:
                     updated_at=excluded.updated_at""",
                 (asset_id, source_url, rights.rights_basis, rights.status,
                  json.dumps(platforms), holder, evidence, rights.expires_at,
-                 rights.original_contribution, time.time()),
+                 contribution, time.time()),
             )
             self._event(actor_id, "content_rights_recorded", {
                 "asset_id": asset_id, "rights_basis": rights.rights_basis,
@@ -390,6 +391,8 @@ class SocialMediaRegistry:
             status = "blocked_originality"
         else:
             status = "awaiting_owner_approval"
+        if status not in CLIP_JOB_STATES:
+            raise SocialRegistryError("Unsupported clip job state")
         with self._db:
             self._db.execute(
                 """INSERT INTO clip_jobs
