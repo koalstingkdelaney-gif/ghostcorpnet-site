@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T20:51:11.558903Z",
+ "generated_at": "2026-12-01T21:06:20.058311Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 15 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 15 Incident Response Playbook",
+   "at": "2026-12-01T20:51:54Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Evidence Package Genera\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Attested Execution Runt\u2026",
    "text": "Filed invention: AI Agent Attested Execution Runtime",
    "at": "2026-12-01T19:40:21Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Immutable Audit Trail S\u2026",
-   "text": "Filed invention: AI Agent Immutable Audit Trail SDK",
-   "at": "2026-12-01T19:38:15Z"
   },
   {
    "bot": "Forge",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 15 Incident Response Playbook",
+    "at": "2026-12-01T20:51:54Z"
+   },
+   {
     "title": "AI Agent Immutable Audit Trail SDK",
     "at": "2026-12-01T19:38:15Z"
    },
    {
     "title": "EU AI Act Article 9 Incident Reporting CLI",
     "at": "2026-12-01T18:36:30Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Compliance Audit Suite",
-    "at": "2026-12-01T16:16:24Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1250,
   "Reel": 1694,
   "Cut": 1539,
-  "Stage": 1550,
+  "Stage": 1551,
   "Sieve": 1687,
   "Angle": 1158,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T20:51:08Z",
+ "last_activity": "2026-12-01T20:51:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
