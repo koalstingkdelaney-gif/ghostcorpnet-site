@@ -69,7 +69,7 @@ try {
     }
     const links = [...html.matchAll(/(?:href|src)=["']([^"'#]+)["']/gi)]
       .map(match => match[1])
-      .filter(link => link.startsWith("./") && !/^\.\//.test(link.slice(0, 2)) === false);
+      .filter(link => link.startsWith("./"));
     for (const link of links) {
       const target = path.resolve(path.dirname(file), link.split(/[?#]/)[0]);
       if (link.endsWith(".html") && !fs.existsSync(target)) {
