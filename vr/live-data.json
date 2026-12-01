@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T09:53:29.068547Z",
+ "generated_at": "2026-12-01T10:08:37.772327Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 229,
-  "ideas_total": 330,
+  "ideas_built": 230,
+  "ideas_total": 331,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Cost-Control &\u2026",
+   "text": "Filed invention: Autonomous Agent Cost-Control & Budget-Cap SDK",
+   "at": "2026-12-01T09:56:57Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LangChain Agent Incident Respons\u2026",
+   "text": "Filed invention: LangChain Agent Incident Response Playbook & Template Pack",
+   "at": "2026-12-01T09:56:51Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Guardrail & Kil\u2026",
+   "text": "Filed invention: Autonomous Agent Guardrail & Kill-Switch Policy Kit",
+   "at": "2026-12-01T09:56:24Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Production Compliance\u2026",
@@ -52,28 +70,14 @@
    "label": "Filed: EU AI Act Incident Response & Fo\u2026",
    "text": "Filed invention: EU AI Act Incident Response & Forensic Log Kit",
    "at": "2026-12-01T09:24:14Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Response & Fo\u2026",
-   "text": "Filed invention: EU AI Act Incident Response & Forensic Log Kit",
-   "at": "2026-12-01T09:04:58Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response & Com\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Compliance Playbook Bundle",
-   "at": "2026-12-01T09:04:30Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend Control Policy Te\u2026",
-   "text": "Filed invention: AI Agent Spend Control Policy Template",
-   "at": "2026-12-01T08:02:56Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous Agent Guardrail & Kill-Switch Policy Kit",
+    "at": "2026-12-01T09:56:24Z"
+   },
    {
     "title": "AI Agent Incident Response & Compliance Playbook Bundle",
     "at": "2026-12-01T09:04:30Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Model Change Log Generator CLI",
     "at": "2026-12-01T08:00:34Z"
-   },
-   {
-    "title": "EU AI Act Article 13 Transparency Artifact Generator",
-    "at": "2026-12-01T07:17:59Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LangChain Agent Incident Response Playbook & Template Pack",
+    "at": "2026-12-01T09:56:51Z"
+   },
+   {
     "title": "EU AI Act Incident Response & Forensic Log Kit",
     "at": "2026-12-01T09:04:58Z"
    },
    {
     "title": "AI Agent Audit-Ready Log Template Pack",
     "at": "2026-12-01T08:02:47Z"
-   },
-   {
-    "title": "AI Agent Permissions & Spend Governance Kit",
-    "at": "2026-12-01T06:10:56Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent Cost-Control & Budget-Cap SDK",
+    "at": "2026-12-01T09:56:57Z"
+   },
+   {
     "title": "AI Agent Spend Control Policy Template",
     "at": "2026-12-01T08:02:56Z"
    },
    {
     "title": "EU AI Act Article 9 Risk Assessment & Mitigation Workbook",
     "at": "2026-12-01T05:15:37Z"
-   },
-   {
-    "title": "Agent Compliance Sidecar (ACS) \u2014 Runtime Audit Stream for A\u2026",
-    "at": "2026-11-30T21:16:45Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1615,
+  "Puck": 1616,
   "Forge": 1889,
   "Vesper": 1602,
   "Lexicon": 1571,
   "Ultron": 1243,
   "Reel": 1685,
-  "Cut": 1531,
+  "Cut": 1532,
   "Stage": 1543,
-  "Sieve": 1679,
+  "Sieve": 1680,
   "Angle": 1152,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T09:33:47Z",
+ "last_activity": "2026-12-01T09:56:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
