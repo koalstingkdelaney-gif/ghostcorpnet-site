@@ -61,6 +61,20 @@ For each asset, record:
 
 YouTube's reused-content and inauthentic-content rules apply separately from copyright permission. Meta's monetization guidance also emphasizes original value and meaningful enhancement of licensed footage. GhostCorp should therefore prioritize original reporting, commentary, analysis, interviews, creator collaborations and original entertainment rather than minimally edited reposts.
 
+## Clip-job workflow now represented in the registry
+
+The local registry now records a fail-closed clip lifecycle for authorized source media:
+
+1. A job must target an existing registered account whose provider-confirmed status is `active`.
+2. The source media must be supplied through a `media://` or `artifact://` reference. The registry does not scrape or download a public social-media URL.
+3. The asset must have cleared, unexpired rights for the exact destination platform.
+4. The rights record must document GhostCorp's original contribution; otherwise the job remains blocked for originality review.
+5. The job remains `awaiting_owner_approval` until an owner approval reference and editorial review reference are recorded.
+6. Rights and account status are rechecked before an export or publication record can advance.
+7. A `published` state requires a provider post ID, public URL, and provider receipt reference from a trusted adapter.
+
+This is a workflow and audit layer, not a video editor or publisher. It does not download, clip, upload, or post content. A creator's public video is not automatically reusable, and rights clearance does not guarantee platform monetization eligibility. Platform reused-content/originality review remains a separate decision.
+
 ## Publishing and monetization workflow
 
 1. Discover a trend or creator opportunity using public, permitted sources.
