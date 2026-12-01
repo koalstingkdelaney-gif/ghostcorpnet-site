@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T20:36:00.860838Z",
+ "generated_at": "2026-12-01T20:51:11.558903Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 245,
-  "ideas_total": 350,
+  "ideas_built": 246,
+  "ideas_total": 351,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Evidence Package Genera\u2026",
+   "text": "Filed invention: AI Agent Evidence Package Generator",
+   "at": "2026-12-01T20:51:08Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 15 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 15 Compliance Evidence Kit",
+   "at": "2026-12-01T20:51:03Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Attested Execution Runt\u2026",
@@ -22,12 +34,6 @@
    "label": "Filed: AI Agent Immutable Audit Trail S\u2026",
    "text": "Filed invention: AI Agent Immutable Audit Trail SDK",
    "at": "2026-12-01T19:38:15Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Incident Response Runbook\u2026",
-   "text": "Filed invention: Agent Incident Response Runbook Kit",
-   "at": "2026-12-01T19:37:14Z"
   },
   {
    "bot": "Forge",
@@ -52,12 +58,6 @@
    "label": "Filed: Agent Incident Replay & Auditabl\u2026",
    "text": "Filed invention: Agent Incident Replay & Auditable Snapshot Kit",
    "at": "2026-12-01T18:01:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Guardrail & Compliance Aud\u2026",
-   "text": "Filed invention: Agent Guardrail & Compliance Audit Kit",
-   "at": "2026-12-01T17:27:04Z"
   },
   {
    "bot": "Sieve",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Article 15 Compliance Evidence Kit",
+    "at": "2026-12-01T20:51:03Z"
+   },
+   {
     "title": "Agent Incident Response Runbook Kit",
     "at": "2026-12-01T19:37:14Z"
    },
    {
     "title": "AI Agent Incident Response & Audit Kit",
     "at": "2026-12-01T16:15:52Z"
-   },
-   {
-    "title": "Autonomous Agent \"Circuit Breaker\" Middleware",
-    "at": "2026-12-01T15:18:08Z"
    }
   ],
   "Lexicon": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Evidence Package Generator",
+    "at": "2026-12-01T20:51:08Z"
+   },
+   {
     "title": "Agent Guardrail & Compliance Audit Kit",
     "at": "2026-12-01T17:27:04Z"
    },
    {
     "title": "Autonomous Agent State-Snapshot & Rollback Middleware",
     "at": "2026-12-01T16:15:57Z"
-   },
-   {
-    "title": "AI Agent Audit Trail & Incident Response Kit",
-    "at": "2026-12-01T15:18:12Z"
    }
   ],
   "Cut": [
@@ -245,10 +245,10 @@
  "totals": {
   "Puck": 1623,
   "Forge": 1896,
-  "Vesper": 1609,
+  "Vesper": 1610,
   "Lexicon": 1580,
   "Ultron": 1250,
-  "Reel": 1693,
+  "Reel": 1694,
   "Cut": 1539,
   "Stage": 1550,
   "Sieve": 1687,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T19:40:21Z",
+ "last_activity": "2026-12-01T20:51:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
