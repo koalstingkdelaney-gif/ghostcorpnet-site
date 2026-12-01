@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T18:26:45.831254Z",
+ "generated_at": "2026-12-01T18:41:58.411848Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 243,
-  "ideas_total": 346,
+  "ideas_total": 347,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 9 Incident Rep\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Incident Reporting CLI",
+   "at": "2026-12-01T18:36:30Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Spend & Permission Complia\u2026",
+   "text": "Filed invention: Agent Spend & Permission Compliance Toolkit",
+   "at": "2026-12-01T18:35:22Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Runtime Enforcement Layer\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-01T17:27:04Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook & Compliance Dashboard",
-   "at": "2026-12-01T17:22:24Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: Agent Governance & EU AI Act Com\u2026",
    "text": "Filed invention: Agent Governance & EU AI Act Compliance Playbook",
@@ -46,12 +52,6 @@
    "label": "Filed: Autonomous Agent Latency & Cost-\u2026",
    "text": "Filed invention: Autonomous Agent Latency & Cost-Optimization Middleware",
    "at": "2026-12-01T16:16:43Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 9 Compliance A\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Compliance Audit Suite",
-   "at": "2026-12-01T16:16:24Z"
   },
   {
    "bot": "Vesper",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Spend & Permission Compliance Toolkit",
+    "at": "2026-12-01T18:35:22Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook & Compliance Dashboard",
     "at": "2026-12-01T17:22:24Z"
    },
    {
     "title": "Autonomous Agent Latency & Cost-Optimization Profiler",
     "at": "2026-12-01T16:15:15Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Compliance: Agent Incident Response & A\u2026",
-    "at": "2026-12-01T15:17:02Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 9 Incident Reporting CLI",
+    "at": "2026-12-01T18:36:30Z"
+   },
+   {
     "title": "EU AI Act Article 9 Compliance Audit Suite",
     "at": "2026-12-01T16:16:24Z"
    },
    {
     "title": "Autonomous Agent Security Posture Assessment Tool",
     "at": "2026-12-01T15:18:19Z"
-   },
-   {
-    "title": "Autonomous Agent \"Kill Switch\" Policy Framework",
-    "at": "2026-12-01T13:15:20Z"
    }
   ],
   "Sieve": [
@@ -246,18 +246,18 @@
   "Puck": 1623,
   "Forge": 1895,
   "Vesper": 1608,
-  "Lexicon": 1579,
+  "Lexicon": 1580,
   "Ultron": 1249,
   "Reel": 1693,
   "Cut": 1538,
-  "Stage": 1548,
+  "Stage": 1549,
   "Sieve": 1687,
   "Angle": 1158,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T18:14:15Z",
+ "last_activity": "2026-12-01T18:36:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
