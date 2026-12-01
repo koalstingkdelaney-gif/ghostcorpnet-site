@@ -40,6 +40,14 @@ Run tests with `python -m unittest discover -s integrations/agent_runtime -v`.
 - `SimulationRunner` runs deterministic dry-runs using only actions declared by the manifest. It never calls external tools, providers, networks, or payment rails.
 - High-risk actions remain in an approval-required state; caller-supplied approval booleans do not change simulation results.
 
+## Social media account and monetization registry
+
+The provider-neutral module in `social_media.py` records truthful account ownership separately from AI operator identities, tracks platform account lifecycle and sourced monetization eligibility, and enforces a fail-closed content-rights check. It stores only vault references, never raw credentials.
+
+See [Social Media Accounts, Content Rights, and Monetization](../../docs/agent-world/social-media-monetization.md) for platform coverage, monetization categories, account-provisioning boundaries, the content workflow, and the next integration acceptance criteria.
+
+The registry is a local data layer only. It does not create third-party accounts, connect OAuth, download or publish media, apply for creator programs, or process payouts.
+
 ## Memory and goals
 
 - Facts retain their source, confidence, sensitivity label, version, and optional expiry.
