@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T22:01:52.709082Z",
+ "generated_at": "2026-12-01T22:17:01.037158Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Governance Playbook",
+   "text": "Filed invention: Agent Spend Governance Playbook",
+   "at": "2026-12-01T22:09:08Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Permissions & Sp\u2026",
    "text": "Filed invention: EU AI Act Agent Permissions & Spend Governance Kit",
    "at": "2026-12-01T21:38:12Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-01T21:23:27Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend Governance Playbook",
+    "at": "2026-12-01T22:09:08Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-01T21:23:27Z"
    },
    {
     "title": "Agent Incident Replay & Auditable Snapshot Kit",
     "at": "2026-12-01T18:01:30Z"
-   },
-   {
-    "title": "Production Agent Failure Recovery & Rollback Kit",
-    "at": "2026-12-01T16:47:40Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1624,
+  "Puck": 1625,
   "Forge": 1896,
   "Vesper": 1610,
   "Lexicon": 1580,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T21:38:12Z",
+ "last_activity": "2026-12-01T22:09:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
