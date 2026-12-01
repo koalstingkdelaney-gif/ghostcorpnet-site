@@ -258,4 +258,6 @@ def test_github_oauth_issues_owner_session_only_for_verified_configured_email(mo
     )
     assert accepted.status_code == 303
     assert accepted.headers["location"] == "https://ghostcorp.example/vr/"
-    assert client.get("/auth/me").json()["authenticated"] is True
+    session_cookie = accepted.cookies.get(vr_auth.SESSION_COOKIE)
+    assert session_cookie
+    assert client.get("/auth/me", cookies={vr_auth.SESSION_COOKIE: session_cookie}).json()["authenticated"] is True
