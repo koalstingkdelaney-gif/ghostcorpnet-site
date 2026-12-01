@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T18:11:36.369976Z",
+ "generated_at": "2026-12-01T18:26:45.831254Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Runtime Enforcement Layer\u2026",
+   "text": "Filed invention: Agent Runtime Enforcement Layer (AREL)",
+   "at": "2026-12-01T18:14:15Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: Agent Incident Replay & Auditabl\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous Agent State-Snapshot\u2026",
    "text": "Filed invention: Autonomous Agent State-Snapshot & Rollback Middleware",
    "at": "2026-12-01T15:44:13Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Control Plane: Policy-as-C\u2026",
-   "text": "Filed invention: Agent Control Plane: Policy-as-Code Middleware for Production AI Agents",
-   "at": "2026-12-01T13:50:34Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Runtime Enforcement Layer (AREL)",
+    "at": "2026-12-01T18:14:15Z"
+   },
+   {
     "title": "Agent Control Plane: Policy-as-Code Middleware for Producti\u2026",
     "at": "2026-12-01T13:50:34Z"
    },
    {
     "title": "Autonomous Agent Policy Enforcement Runtime (APER)",
     "at": "2026-12-01T13:06:53Z"
-   },
-   {
-    "title": "Autonomous Agent Runtime Compliance Sentinel",
-    "at": "2026-12-01T12:24:26Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1895,
   "Vesper": 1608,
   "Lexicon": 1579,
-  "Ultron": 1248,
+  "Ultron": 1249,
   "Reel": 1693,
   "Cut": 1538,
   "Stage": 1548,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T18:01:30Z",
+ "last_activity": "2026-12-01T18:14:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
