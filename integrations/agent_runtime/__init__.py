@@ -2,7 +2,7 @@
 from .core import ActionRequest, JournalLine, PolicyDecision, RuntimeStore
 from .memory import Memory, MemoryStore
 from .social_media import (
-    ContentRights, MonetizationProgram, SocialAccount,
+    ClipJob, ContentRights, MonetizationProgram, SocialAccount,
     SocialMediaRegistry, SocialRegistryError,
 )
 from .world import ManifestError, SimulationResult, SimulationRunner, validate_manifest
@@ -10,7 +10,7 @@ from .world import ManifestError, SimulationResult, SimulationRunner, validate_m
 __all__ = [
     "ActionRequest", "JournalLine", "PolicyDecision", "RuntimeStore",
     "Memory", "MemoryStore", "ManifestError", "SimulationResult",
-    "SimulationRunner", "validate_manifest", "ContentRights",
+    "SimulationRunner", "validate_manifest", "ClipJob", "ContentRights",
     "MonetizationProgram", "SocialAccount", "SocialMediaRegistry",
     "SocialRegistryError",
 ]
