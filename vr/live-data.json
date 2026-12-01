@@ -1,10 +1,10 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T19:35:08.125283Z",
+ "generated_at": "2026-12-01T19:50:21.565390Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 243,
+  "ideas_built": 244,
   "ideas_total": 349,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
@@ -12,28 +12,40 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Attested Execution Runt\u2026",
+   "text": "Filed invention: AI Agent Attested Execution Runtime",
+   "at": "2026-12-01T19:40:21Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Immutable Audit Trail S\u2026",
+   "text": "Filed invention: AI Agent Immutable Audit Trail SDK",
+   "at": "2026-12-01T19:38:15Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Incident Response Runbook\u2026",
+   "text": "Filed invention: Agent Incident Response Runbook Kit",
+   "at": "2026-12-01T19:37:14Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response SDK",
+   "text": "Filed invention: AI Agent Incident Response SDK",
+   "at": "2026-12-01T19:37:06Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: AI Agent Immutable Audit Trail S\u2026",
    "text": "Filed invention: AI Agent Immutable Audit Trail SDK",
    "at": "2026-12-01T19:09:40Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 9 Incident Rep\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Incident Reporting CLI",
-   "at": "2026-12-01T18:36:30Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent Spend & Permission Complia\u2026",
    "text": "Filed invention: Agent Spend & Permission Compliance Toolkit",
    "at": "2026-12-01T18:35:22Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Runtime Enforcement Layer\u2026",
-   "text": "Filed invention: Agent Runtime Enforcement Layer (AREL)",
-   "at": "2026-12-01T18:14:15Z"
   },
   {
    "bot": "Puck",
@@ -58,18 +70,6 @@
    "label": "Filed: Autonomous Agent Latency & Cost-\u2026",
    "text": "Filed invention: Autonomous Agent Latency & Cost-Optimization Middleware",
    "at": "2026-12-01T16:16:43Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response & Aud\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Audit Kit",
-   "at": "2026-12-01T16:15:52Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Ledger",
-   "at": "2026-12-01T16:15:31Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response SDK",
+    "at": "2026-12-01T19:37:06Z"
+   },
+   {
     "title": "Autonomous Agent Incident Response Playbook & Ledger",
     "at": "2026-12-01T16:15:31Z"
    },
    {
     "title": "Autonomous Agent Latency & Cost-Optimization Profiler",
     "at": "2026-12-01T15:18:02Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human-Oversight Evidence Pack",
-    "at": "2026-12-01T14:13:13Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent Incident Response Runbook Kit",
+    "at": "2026-12-01T19:37:14Z"
+   },
    {
     "title": "AI Agent Incident Response & Audit Kit",
     "at": "2026-12-01T16:15:52Z"
@@ -109,10 +113,6 @@
    {
     "title": "Autonomous Agent \"Circuit Breaker\" Middleware",
     "at": "2026-12-01T15:18:08Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Response Playbook & Template Suite",
-    "at": "2026-12-01T13:13:31Z"
    }
   ],
   "Lexicon": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Attested Execution Runtime",
+    "at": "2026-12-01T19:40:21Z"
+   },
+   {
     "title": "Agent Runtime Enforcement Layer (AREL)",
     "at": "2026-12-01T18:14:15Z"
    },
    {
     "title": "Agent Control Plane: Policy-as-Code Middleware for Producti\u2026",
     "at": "2026-12-01T13:50:34Z"
-   },
-   {
-    "title": "Autonomous Agent Policy Enforcement Runtime (APER)",
-    "at": "2026-12-01T13:06:53Z"
    }
   ],
   "Reel": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Immutable Audit Trail SDK",
+    "at": "2026-12-01T19:38:15Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident Reporting CLI",
     "at": "2026-12-01T18:36:30Z"
    },
    {
     "title": "EU AI Act Article 9 Compliance Audit Suite",
     "at": "2026-12-01T16:16:24Z"
-   },
-   {
-    "title": "Autonomous Agent Security Posture Assessment Tool",
-    "at": "2026-12-01T15:18:19Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1623,
-  "Forge": 1895,
-  "Vesper": 1608,
+  "Forge": 1896,
+  "Vesper": 1609,
   "Lexicon": 1580,
-  "Ultron": 1249,
+  "Ultron": 1250,
   "Reel": 1693,
   "Cut": 1539,
-  "Stage": 1549,
+  "Stage": 1550,
   "Sieve": 1687,
   "Angle": 1158,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T19:09:40Z",
+ "last_activity": "2026-12-01T19:40:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
