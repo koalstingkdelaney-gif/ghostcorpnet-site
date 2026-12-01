@@ -46,7 +46,7 @@ The provider-neutral module in `social_media.py` records truthful account owners
 
 See [Social Media Accounts, Content Rights, and Monetization](../../docs/agent-world/social-media-monetization.md) for platform coverage, monetization categories, account-provisioning boundaries, the content workflow, and the next integration acceptance criteria.
 
-The registry is a local data layer only. It does not create third-party accounts, connect OAuth, download or edit media, call platform publishing APIs, apply for creator programs, or process payouts. A `published` clip state is recorded only after a trusted provider adapter supplies the provider post ID, public URL, and receipt reference.
+The registry is a local data layer only. It does not create third-party accounts, connect OAuth, download or edit media, call platform publishing APIs, apply for creator programs, or process payouts. A `published` clip state records a provider adapter's reported post ID, public URL, and receipt reference. The registry cannot authenticate owners, prove editorial review, or verify provider receipts; the authenticated host must enforce approver/adapter capabilities and verify provider responses before calling these methods.
 
 ## Memory and goals
 
