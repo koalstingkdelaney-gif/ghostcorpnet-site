@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T21:21:30.298192Z",
+ "generated_at": "2026-12-01T21:31:26.781757Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-01T21:23:27Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Audit Trail Automator",
@@ -54,12 +60,6 @@
    "at": "2026-12-01T18:35:22Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent Incident Replay & Auditabl\u2026",
-   "text": "Filed invention: Agent Incident Replay & Auditable Snapshot Kit",
-   "at": "2026-12-01T18:01:30Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: Agent Governance & EU AI Act Com\u2026",
    "text": "Filed invention: Agent Governance & EU AI Act Compliance Playbook",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-01T21:23:27Z"
+   },
+   {
     "title": "Agent Incident Replay & Auditable Snapshot Kit",
     "at": "2026-12-01T18:01:30Z"
    },
    {
     "title": "Production Agent Failure Recovery & Rollback Kit",
     "at": "2026-12-01T16:47:40Z"
-   },
-   {
-    "title": "AI Agent \"Black Box\" Forensic Exporter",
-    "at": "2026-12-01T15:41:55Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1623,
+  "Puck": 1624,
   "Forge": 1896,
   "Vesper": 1610,
   "Lexicon": 1580,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T21:08:12Z",
+ "last_activity": "2026-12-01T21:23:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
