@@ -108,7 +108,7 @@ def _verify(token: str, purpose: str) -> dict | None:
         return None
 
 
-def issue_state() -> str:
+def issue_state() -> tuple[str, str]:
     s = _settings()
     if not configured():
         raise HTTPException(status_code=503, detail="Owner sign-in is not configured")
