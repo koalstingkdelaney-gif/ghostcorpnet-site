@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T08:56:42.941089Z",
+ "generated_at": "2026-12-01T09:12:00.187595Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 228,
-  "ideas_total": 328,
+  "ideas_built": 229,
+  "ideas_total": 329,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response & Fo\u2026",
+   "text": "Filed invention: EU AI Act Incident Response & Forensic Log Kit",
+   "at": "2026-12-01T09:04:58Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response & Com\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Compliance Playbook Bundle",
+   "at": "2026-12-01T09:04:30Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Compliance Evidence Eng\u2026",
@@ -54,18 +66,6 @@
    "at": "2026-12-01T08:02:56Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Audit-Ready Log Templat\u2026",
-   "text": "Filed invention: AI Agent Audit-Ready Log Template Pack",
-   "at": "2026-12-01T08:02:47Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Model Change Log Generator CLI",
-   "text": "Filed invention: AI Model Change Log Generator CLI",
-   "at": "2026-12-01T08:00:34Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Permissions Governance\u2026",
    "text": "Filed invention: AI Agent Permissions Governance Kit",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response & Compliance Playbook Bundle",
+    "at": "2026-12-01T09:04:30Z"
+   },
+   {
     "title": "AI Model Change Log Generator CLI",
     "at": "2026-12-01T08:00:34Z"
    },
    {
     "title": "EU AI Act Article 13 Transparency Artifact Generator",
     "at": "2026-12-01T07:17:59Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Audit Kit",
-    "at": "2026-12-01T05:13:42Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response & Forensic Log Kit",
+    "at": "2026-12-01T09:04:58Z"
+   },
+   {
     "title": "AI Agent Audit-Ready Log Template Pack",
     "at": "2026-12-01T08:02:47Z"
    },
    {
     "title": "AI Agent Permissions & Spend Governance Kit",
     "at": "2026-12-01T06:10:56Z"
-   },
-   {
-    "title": "AI Agent Data Leakage Audit Kit",
-    "at": "2026-11-30T23:54:39Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1614,
+  "Puck": 1615,
   "Forge": 1888,
   "Vesper": 1601,
   "Lexicon": 1570,
   "Ultron": 1242,
   "Reel": 1684,
-  "Cut": 1530,
+  "Cut": 1531,
   "Stage": 1542,
   "Sieve": 1679,
   "Angle": 1151,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T08:50:08Z",
+ "last_activity": "2026-12-01T09:04:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
