@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T21:31:26.781757Z",
+ "generated_at": "2026-12-01T21:46:41.362387Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 246,
-  "ideas_total": 352,
+  "ideas_total": 353,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent Permissions & Sp\u2026",
+   "text": "Filed invention: EU AI Act Agent Permissions & Spend Governance Kit",
+   "at": "2026-12-01T21:38:12Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Governance & EU AI Act Com\u2026",
    "text": "Filed invention: Agent Governance & EU AI Act Compliance Playbook",
    "at": "2026-12-01T16:50:54Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Latency & Cost-\u2026",
-   "text": "Filed invention: Autonomous Agent Latency & Cost-Optimization Middleware",
-   "at": "2026-12-01T16:16:43Z"
   }
  ],
  "outputs": {
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agent Permissions & Spend Governance Kit",
+    "at": "2026-12-01T21:38:12Z"
+   },
+   {
     "title": "Autonomous Agent Latency & Cost-Optimization Middleware",
     "at": "2026-12-01T16:16:43Z"
    },
    {
     "title": "Autonomous Agent \"Kill-Switch\" Protocol & Compliance Docume\u2026",
     "at": "2026-12-01T15:18:33Z"
-   },
-   {
-    "title": "Agent Governance & Cost-Control Policy Template Suite",
-    "at": "2026-12-01T14:14:51Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1539,
   "Stage": 1551,
   "Sieve": 1687,
-  "Angle": 1158,
+  "Angle": 1159,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T21:23:27Z",
+ "last_activity": "2026-12-01T21:38:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
