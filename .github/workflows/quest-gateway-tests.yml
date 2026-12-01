@@ -8,6 +8,9 @@ on:
       - "vr/index.html"
       - "vr/world-connection.js"
       - "scripts/check-vr-pages.mjs"
+      - "vr/IMPLEMENTATION_ROADMAP.md"
+      - "backend/README.md"
+      - "backend/QUEST_GATEWAY_CONTRACT.md"
       - ".github/workflows/quest-gateway-tests.yml"
   pull_request:
     paths:
