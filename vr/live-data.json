@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T13:39:11.838921Z",
+ "generated_at": "2026-12-01T13:54:28.515070Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 235,
-  "ideas_total": 336,
+  "ideas_built": 236,
+  "ideas_total": 337,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Control Plane: Policy-as-C\u2026",
+   "text": "Filed invention: Agent Control Plane: Policy-as-Code Middleware for Production AI Agents",
+   "at": "2026-12-01T13:50:34Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent \"Regulatory Rea\u2026",
+   "text": "Filed invention: Autonomous Agent \"Regulatory Readiness\" Gap Analyzer",
+   "at": "2026-12-01T13:41:34Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Spend & Permissions Dashbo\u2026",
+   "text": "Filed invention: Agent Spend & Permissions Dashboard",
+   "at": "2026-12-01T13:41:27Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Guardrails & Cost An\u2026",
+   "text": "Filed invention: Agent Spend Guardrails & Cost Anomaly Detector",
+   "at": "2026-12-01T13:40:24Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act \"Human-in-the-Loop\" Ev\u2026",
@@ -46,34 +70,14 @@
    "label": "Filed: EU AI Act Annex IV Automated Evi\u2026",
    "text": "Filed invention: EU AI Act Annex IV Automated Evidence Vault",
    "at": "2026-12-01T13:12:57Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Policy Enforcem\u2026",
-   "text": "Filed invention: Autonomous Agent Policy Enforcement Runtime (APER)",
-   "at": "2026-12-01T13:06:53Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Audit-Trail & C\u2026",
-   "text": "Filed invention: Autonomous Agent Audit-Trail & Compliance Logger",
-   "at": "2026-12-01T12:42:18Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act \"Compliance-as-Code\" A\u2026",
-   "text": "Filed invention: EU AI Act \"Compliance-as-Code\" Auditor",
-   "at": "2026-12-01T12:42:03Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Latency & Cost-\u2026",
-   "text": "Filed invention: Autonomous Agent Latency & Cost-Attribution Monitor",
-   "at": "2026-12-01T11:37:18Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent Spend Guardrails & Cost Anomaly Detector",
+    "at": "2026-12-01T13:40:24Z"
+   },
    {
     "title": "Autonomous Agent Latency & Cost-Attribution Monitor",
     "at": "2026-12-01T11:37:18Z"
@@ -81,10 +85,6 @@
    {
     "title": "Autonomous Agent \"Circuit Breaker\" Configuration Pack",
     "at": "2026-12-01T10:58:17Z"
-   },
-   {
-    "title": "Autonomous Agent Guardrail & Kill-Switch Policy Kit",
-    "at": "2026-12-01T09:56:24Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Control Plane: Policy-as-Code Middleware for Producti\u2026",
+    "at": "2026-12-01T13:50:34Z"
+   },
+   {
     "title": "Autonomous Agent Policy Enforcement Runtime (APER)",
     "at": "2026-12-01T13:06:53Z"
    },
    {
     "title": "Autonomous Agent Runtime Compliance Sentinel",
     "at": "2026-12-01T12:24:26Z"
-   },
-   {
-    "title": "Autonomous Agent Audit-Evidence Pack Generator",
-    "at": "2026-12-01T11:42:13Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Spend & Permissions Dashboard",
+    "at": "2026-12-01T13:41:27Z"
+   },
+   {
     "title": "EU AI Act \"Compliance-as-Code\" Auditor",
     "at": "2026-12-01T12:42:03Z"
    },
    {
     "title": "Autonomous Agent EU AI Act Risk-Assessment CLI",
     "at": "2026-12-01T11:38:13Z"
-   },
-   {
-    "title": "Autonomous Agent Audit & Compliance Kit: EU AI Act Edition",
-    "at": "2026-12-01T10:59:04Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent \"Regulatory Readiness\" Gap Analyzer",
+    "at": "2026-12-01T13:41:34Z"
+   },
+   {
     "title": "Autonomous Agent Audit-Trail & Compliance Logger",
     "at": "2026-12-01T12:42:18Z"
    },
    {
     "title": "Autonomous Agent Incident-Response Playbook for EU AI Act C\u2026",
     "at": "2026-12-01T11:38:33Z"
-   },
-   {
-    "title": "Autonomous Agent Audit-Trail Middleware for EU AI Act Compl\u2026",
-    "at": "2026-12-01T10:59:20Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1618,
+  "Puck": 1619,
   "Forge": 1892,
   "Vesper": 1606,
   "Lexicon": 1575,
-  "Ultron": 1247,
+  "Ultron": 1248,
   "Reel": 1689,
-  "Cut": 1535,
+  "Cut": 1536,
   "Stage": 1546,
-  "Sieve": 1683,
+  "Sieve": 1684,
   "Angle": 1155,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T13:15:50Z",
+ "last_activity": "2026-12-01T13:50:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
