@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T08:41:33.631327Z",
+ "generated_at": "2026-12-01T08:56:42.941089Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Evidence Eng\u2026",
+   "text": "Filed invention: AI Agent Compliance Evidence Engine",
+   "at": "2026-12-01T08:50:08Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Compliance Gap Analysi\u2026",
    "text": "Filed invention: EU AI Act Compliance Gap Analysis & Remediation Toolkit",
    "at": "2026-12-01T08:33:31Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Vendor Risk Assessment Scorec\u2026",
-   "text": "Filed invention: AI Vendor Risk Assessment Scorecard Kit",
-   "at": "2026-12-01T08:07:56Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Evidence Engine",
+    "at": "2026-12-01T08:50:08Z"
+   },
+   {
     "title": "AI Vendor Risk Assessment Scorecard Kit",
     "at": "2026-12-01T08:07:56Z"
    },
    {
     "title": "AI Agent Cost Attribution Ledger",
     "at": "2026-12-01T03:51:02Z"
-   },
-   {
-    "title": "AI Agent Compliance Drift Monitor \u2014 GitHub App",
-    "at": "2026-12-01T03:08:30Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1888,
   "Vesper": 1601,
   "Lexicon": 1570,
-  "Ultron": 1241,
+  "Ultron": 1242,
   "Reel": 1684,
   "Cut": 1530,
   "Stage": 1542,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T08:34:18Z",
+ "last_activity": "2026-12-01T08:50:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
