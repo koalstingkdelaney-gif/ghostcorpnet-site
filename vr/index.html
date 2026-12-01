@@ -755,12 +755,12 @@ function gcApplyLive(snap){
  for(const ev of recent)gcBotEvents[ev.bot]=ev;
  gcBrainActivity=recent.length;
  gcSnapOutputs=snap.outputs||{};gcSnapTotals=snap.totals||{};
- // V7: each brain cluster shows its lane's real live state.
+ // Each brain cluster reflects public metrics or recorded activity, not agent heartbeats.
  for(const c of rootNodes){
   const liveLane=c.metric?true:(c.bots||[]).some(b=>byBot[b]);
   c.live=liveLane;
-  c.node.material.color.set(liveLane?0x39ff88:0xffb020);
-  c.halo.material.opacity=liveLane?.9:.3;
+  c.node.material.color.set(c.metric?0x39ff88:0xffb020);
+  c.halo.material.opacity=c.metric?.9:(liveLane?.55:.3);
   // V9: a lane's node grows with its real total output — the brain's
   // structure is the work, not a shape. Log scale, capped at 2x.
   let laneTotal=0;
