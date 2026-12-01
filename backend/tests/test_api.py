@@ -12,65 +12,79 @@ def load_app(monkeypatch, tmp_path):
     importlib.reload(main)
     main.init_db()
     from fastapi.testclient import TestClient
-    return TestClient(main.app), main
+    return TestClient(main.app), main, vr_auth
 
 
 def headers():
-    return {"Authorization":"Bearer test-secret-token"}
+    return {"Authorization": "Bearer test-secret-token"}
+
+
+def owner_env(monkeypatch):
+    monkeypatch.setenv("GITHUB_OAUTH_CLIENT_ID", "test-client")
+    monkeypatch.setenv("GITHUB_OAUTH_CLIENT_SECRET", "test-oauth-secret")
+    monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
+    monkeypatch.setenv("GHOSTCORP_OWNER_EMAIL", "founder@example.invalid")
+    monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
+    monkeypatch.setenv("GHOSTCORP_PUBLIC_ORIGIN", "https://ghostcorp.example")
+
+
+def owner_cookie(vr_auth):
+    token, csrf = vr_auth._issue_session("founder-test")
+    return {"__Host-ghostcorp_owner": token}, csrf
 
 
 def test_health_and_auth(monkeypatch, tmp_path):
-    client, _ = load_app(monkeypatch, tmp_path)
+    client, _, _ = load_app(monkeypatch, tmp_path)
     assert client.get("/health").json()["status"] == "ok"
     assert client.get("/api/v1/status").status_code == 401
     assert client.get("/api/v1/status", headers=headers()).status_code == 200
 
 
 def test_task_checkpoint_persists_and_emits_event(monkeypatch, tmp_path):
-    client, _ = load_app(monkeypatch, tmp_path)
-    created = client.post("/api/v1/tasks", headers=headers(), json={"title":"Build world scene","payload":{"scene":"atrium"}})
+    client, _, _ = load_app(monkeypatch, tmp_path)
+    created = client.post("/api/v1/tasks", headers=headers(), json={"title": "Build world scene", "payload": {"scene": "atrium"}})
     assert created.status_code == 201
     task_id = created.json()["id"]
     saved = client.put(f"/api/v1/tasks/{task_id}/checkpoint", headers=headers(),
-                       json={"checkpoint":{"step":"geometry","done":3},"status":"running"})
+                       json={"checkpoint": {"step": "geometry", "done": 3}, "status": "running"})
     assert saved.status_code == 200
     item = client.get("/api/v1/tasks", headers=headers()).json()["items"][0]
     assert item["checkpoint"]["step"] == "geometry"
     events = client.get("/api/v1/events", headers=headers()).json()["items"]
-    assert [e["event_type"] for e in events] == ["TaskCreated","TaskCheckpointed"]
+    assert [e["event_type"] for e in events] == ["TaskCreated", "TaskCheckpointed"]
 
 
 def test_world_revision_and_agent_state(monkeypatch, tmp_path):
-    client, _ = load_app(monkeypatch, tmp_path)
+    client, _, _ = load_app(monkeypatch, tmp_path)
     first = client.put("/api/v1/world/entities/scene:atrium", headers=headers(),
-                       json={"entity_type":"scene","data":{"objects":[]}})
+                       json={"entity_type": "scene", "data": {"objects": []}})
     second = client.put("/api/v1/world/entities/scene:atrium", headers=headers(),
-                        json={"entity_type":"scene","data":{"objects":[{"id":"core"}]}})
+                        json={"entity_type": "scene", "data": {"objects": [{"id": "core"}]}})
     assert first.json()["revision"] == 1
     assert second.json()["revision"] == 2
     assert client.get("/api/v1/world/entities/scene:atrium", headers=headers()).json()["data"]["objects"][0]["id"] == "core"
     assert client.put("/api/v1/agents/jarvis", headers=headers(),
-                      json={"status":"idle","data":{"mode":"local-first"}}).status_code == 200
+                      json={"status": "idle", "data": {"mode": "local-first"}}).status_code == 200
 
 
 def test_world_scene_objects_revisions_and_conflict(monkeypatch, tmp_path):
-    client, _ = load_app(monkeypatch, tmp_path)
+    client, _, _ = load_app(monkeypatch, tmp_path)
     created = client.post("/api/v1/world/scenes", headers=headers(),
-                          json={"name":"Central Atrium","description":"Main headquarters"})
+                          json={"name": "Central Atrium", "description": "Main headquarters"})
     assert created.status_code == 201
     scene_id = created.json()["scene_id"]
     assert created.json()["revision"] == 1
 
-    obj = {"object_id":"central-core","asset":"assets/core.glb",
-           "position":[0,1,0],"rotation":[0,0,0],"scale":[1,1,1],
-           "properties":{"interactive":True}}
+    obj = {"object_id": "central-core", "asset": "assets/core.glb",
+           "position": [0, 1, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1],
+           "properties": {"interactive": True}}
     placed = client.put(f"/api/v1/world/scenes/{scene_id}/objects/central-core",
-                        headers=headers(), json={"object":obj,"expected_revision":1})
+                        headers=headers(), json={"object": obj, "expected_revision": 1})
     assert placed.status_code == 200
     assert placed.json()["revision"] == 2
 
     stale = client.put(f"/api/v1/world/scenes/{scene_id}/objects/central-core",
-                       headers=headers(), json={"object":obj,"expected_revision":1})
+                       headers=headers(), json={"object": obj, "expected_revision": 1})
     assert stale.status_code == 409
 
     scene = client.get(f"/api/v1/world/scenes/{scene_id}", headers=headers()).json()
@@ -78,7 +92,7 @@ def test_world_scene_objects_revisions_and_conflict(monkeypatch, tmp_path):
     assert scene["data"]["objects"][0]["object_id"] == "central-core"
 
     deleted = client.delete(f"/api/v1/world/scenes/{scene_id}/objects/central-core",
-                            headers=headers(), params={"expected_revision":2})
+                            headers=headers(), params={"expected_revision": 2})
     assert deleted.status_code == 200
     assert deleted.json()["revision"] == 3
 
@@ -88,30 +102,34 @@ def test_world_scene_objects_revisions_and_conflict(monkeypatch, tmp_path):
 
 
 def test_quest_gateway_is_private_by_default(monkeypatch, tmp_path):
-    client, _ = load_app(monkeypatch, tmp_path)
+    client, _, _ = load_app(monkeypatch, tmp_path)
     assert client.get("/auth/me").json()["authenticated"] is False
     assert client.get("/api/vr/session").status_code == 401
     assert client.get("/api/vr/world/snapshot").status_code == 401
     assert client.get("/api/vr/events").status_code == 401
 
 
-def test_quest_gateway_does_not_claim_oauth_is_configured_without_secrets(monkeypatch, tmp_path):
-    for key in ("GITHUB_OAUTH_CLIENT_ID", "GITHUB_OAUTH_CLIENT_SECRET",
-                "GHOSTCORP_OWNER_GITHUB_LOGIN", "GHOSTCORP_SESSION_SECRET",
-                "GHOSTCORP_PUBLIC_ORIGIN"):
-        monkeypatch.delenv(key, raising=False)
-    client, _ = load_app(monkeypatch, tmp_path)
+def test_quest_gateway_requires_verified_owner_email_configuration(monkeypatch, tmp_path):
+    owner_env(monkeypatch)
+    monkeypatch.delenv("GHOSTCORP_OWNER_EMAIL")
+    client, _, _ = load_app(monkeypatch, tmp_path)
     assert client.get("/auth/status").json()["configured"] is False
     assert client.get("/auth/github/start").status_code == 503
 
 
-def test_owner_vr_snapshot_excludes_non_world_records(monkeypatch, tmp_path):
-    monkeypatch.setenv("GITHUB_OAUTH_CLIENT_ID", "test-client")
-    monkeypatch.setenv("GITHUB_OAUTH_CLIENT_SECRET", "test-oauth-secret")
-    monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
-    monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
-    monkeypatch.setenv("GHOSTCORP_PUBLIC_ORIGIN", "https://ghostcorp.example")
-    client, _ = load_app(monkeypatch, tmp_path)
+def test_quest_gateway_does_not_claim_oauth_is_configured_without_secrets(monkeypatch, tmp_path):
+    for key in ("GITHUB_OAUTH_CLIENT_ID", "GITHUB_OAUTH_CLIENT_SECRET",
+                "GHOSTCORP_OWNER_GITHUB_LOGIN", "GHOSTCORP_OWNER_EMAIL",
+                "GHOSTCORP_SESSION_SECRET", "GHOSTCORP_PUBLIC_ORIGIN"):
+        monkeypatch.delenv(key, raising=False)
+    client, _, _ = load_app(monkeypatch, tmp_path)
+    assert client.get("/auth/status").json()["configured"] is False
+    assert client.get("/auth/github/start").status_code == 503
+
+
+def test_owner_vr_snapshot_is_scoped_and_session_is_revocable(monkeypatch, tmp_path):
+    owner_env(monkeypatch)
+    client, _, vr_auth = load_app(monkeypatch, tmp_path)
 
     scene = client.post("/api/v1/world/scenes", headers=headers(),
                         json={"name": "Research Lab"}).json()
@@ -119,12 +137,56 @@ def test_owner_vr_snapshot_excludes_non_world_records(monkeypatch, tmp_path):
                headers=headers(),
                json={"entity_type": "customer", "data": {"email": "private@example.invalid"}})
 
-    import app.vr_auth as vr_auth
-    signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
-    cookie = {"__Host-ghostcorp_owner": signed}
+    cookie, csrf = owner_cookie(vr_auth)
+    assert client.get("/api/vr/session", cookies=cookie).json()["authenticated"] is True
     snapshot = client.get("/api/vr/world/snapshot", cookies=cookie)
     assert snapshot.status_code == 200
+    assert snapshot.json()["schema_version"] == 1
     entities = snapshot.json()["entities"]
     assert any(item["entity_id"] == "scene:" + scene["scene_id"] for item in entities)
     assert all(item["entity_type"] in ("world", "scene") for item in entities)
     assert all("customer" not in item["entity_id"] for item in entities)
+
+    events = client.get("/api/vr/events", cookies=cookie)
+    assert events.status_code == 200
+    assert isinstance(events.json()["items"], list)
+
+    logout = client.post(
+        "/auth/logout",
+        cookies=cookie,
+        headers={"Origin": "https://ghostcorp.example", "X-CSRF-Token": csrf},
+    )
+    assert logout.status_code == 200
+    assert client.get("/api/vr/session", cookies=cookie).status_code == 401
+
+
+def test_owner_logout_rejects_missing_csrf_or_wrong_origin(monkeypatch, tmp_path):
+    owner_env(monkeypatch)
+    client, _, vr_auth = load_app(monkeypatch, tmp_path)
+    cookie, csrf = owner_cookie(vr_auth)
+
+    missing_csrf = client.post(
+        "/auth/logout", cookies=cookie,
+        headers={"Origin": "https://ghostcorp.example"},
+    )
+    assert missing_csrf.status_code == 403
+
+    wrong_origin = client.post(
+        "/auth/logout", cookies=cookie,
+        headers={"Origin": "https://attacker.example", "X-CSRF-Token": csrf},
+    )
+    assert wrong_origin.status_code == 403
+
+    assert client.get("/api/vr/session", cookies=cookie).status_code == 200
+
+
+def test_oauth_state_cookie_is_signed_and_bound_to_state(monkeypatch, tmp_path):
+    owner_env(monkeypatch)
+    _, _, vr_auth = load_app(monkeypatch, tmp_path)
+    url, cookie = vr_auth.issue_state()
+    from urllib.parse import parse_qs, urlsplit
+    state = parse_qs(urlsplit(url).query)["state"][0]
+    verified = vr_auth._verify(cookie, "oauth_state")
+    assert verified["state"] == state
+    assert vr_auth._verify(cookie + "tampered", "oauth_state") is None
+    assert state not in cookie
