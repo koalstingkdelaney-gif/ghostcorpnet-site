@@ -131,7 +131,6 @@ def test_owner_vr_snapshot_excludes_non_world_records(monkeypatch, tmp_path):
 
 
 def test_owner_vr_event_stream_returns_only_incremental_owner_events(monkeypatch, tmp_path):
-    client, _ = load_app(monkeypatch, tmp_path)
     monkeypatch.setenv("GITHUB_OAUTH_CLIENT_ID", "test-client")
     monkeypatch.setenv("GITHUB_OAUTH_CLIENT_SECRET", "test-oauth-secret")
     monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
