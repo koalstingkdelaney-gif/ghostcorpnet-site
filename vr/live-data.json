@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T12:22:15.331156Z",
+ "generated_at": "2026-12-01T12:37:25.742724Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Runtime Complia\u2026",
+   "text": "Filed invention: Autonomous Agent Runtime Compliance Sentinel",
+   "at": "2026-12-01T12:24:26Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent \"Kill-Switch\" C\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: Autonomous Agent EU AI Act Data-\u2026",
    "text": "Filed invention: Autonomous Agent EU AI Act Data-Governance Policy Generator",
    "at": "2026-12-01T12:09:27Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Audit-Evidence\u2026",
-   "text": "Filed invention: Autonomous Agent Audit-Evidence Pack Generator",
-   "at": "2026-12-01T11:42:13Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Agent Runtime Compliance Sentinel",
+    "at": "2026-12-01T12:24:26Z"
+   },
+   {
     "title": "Autonomous Agent Audit-Evidence Pack Generator",
     "at": "2026-12-01T11:42:13Z"
    },
    {
     "title": "Agent Sidecar: Zero-Code Observability & Enforcement Proxy",
     "at": "2026-12-01T10:16:15Z"
-   },
-   {
-    "title": "EU AI Act Production Compliance Middleware \u2014 LangChain/Auto\u2026",
-    "at": "2026-12-01T09:33:47Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1891,
   "Vesper": 1605,
   "Lexicon": 1574,
-  "Ultron": 1245,
+  "Ultron": 1246,
   "Reel": 1688,
   "Cut": 1534,
   "Stage": 1545,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T12:10:44Z",
+ "last_activity": "2026-12-01T12:24:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
