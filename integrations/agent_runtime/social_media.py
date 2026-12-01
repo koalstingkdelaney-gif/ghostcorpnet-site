@@ -435,6 +435,7 @@ class SocialMediaRegistry:
         self, job_id: str, approver_id: str, approval_ref: str,
         editorial_review_ref: str, now: float | None = None,
     ) -> dict[str, Any]:
+        """Record an approval after the host authenticates the owner and scope."""
         approver_id = _required(approver_id, "approver_id")
         approval_ref = _workflow_reference(approval_ref, "approval", "approval_ref")
         editorial_review_ref = _workflow_reference(editorial_review_ref, "review", "editorial_review_ref")
@@ -487,6 +488,7 @@ class SocialMediaRegistry:
         self, job_id: str, provider_post_id: str, published_url: str,
         provider_receipt_ref: str, actor_id: str, now: float | None = None,
     ) -> dict[str, Any]:
+        """Record an adapter-reported result; this method does not call or verify a platform."""
         actor_id = _required(actor_id, "actor_id")
         post_id = _required(provider_post_id, "provider_post_id")
         url = _http_url(published_url, "published_url")
