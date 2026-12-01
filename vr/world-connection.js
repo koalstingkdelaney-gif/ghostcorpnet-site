@@ -4,6 +4,7 @@
 // PRIVATE DATA NOT CACHED: snapshots and events remain in memory for this tab only.
 const statusNode = document.getElementById("agentStatus");
 const signInLink = document.getElementById("ownerSignIn");
+const signOutButton = document.getElementById("ownerSignOut");
 const POLL_MS = 5000;
 const MAX_ENTITIES = 1000;
 const MAX_EVENTS = 200;
@@ -19,6 +20,9 @@ function label(value) {
 }
 function showSignIn(show) {
   if (signInLink) signInLink.hidden = !show;
+}
+function showSignOut(show) {
+  if (signOutButton) signOutButton.hidden = !show;
 }
 async function getJson(path) {
   const response = await fetch(path, {
@@ -61,6 +65,7 @@ function validEvents(payload) {
 }
 function lockPrivateView(message, needsSignIn = false) {
   showSignIn(needsSignIn);
+  showSignOut(false);
   csrfToken = "";
   eventCursor = 0;
   label(message);
@@ -79,6 +84,7 @@ async function syncOnce() {
   }
   csrfToken = me.csrf_token;
   showSignIn(false);
+  showSignOut(true);
 
   const session = await getJson("/api/vr/session");
   if (!session || session.authenticated !== true || session.role !== "owner") {
@@ -120,6 +126,23 @@ async function tick() {
     if (!stopped) timer = setTimeout(tick, POLL_MS);
   }
 }
+if (signOutButton) signOutButton.addEventListener("click", async () => {
+  signOutButton.disabled = true;
+  try {
+    const response = await fetch("/auth/logout", {
+      method: "POST",
+      credentials: "same-origin",
+      cache: "no-store",
+      headers: { "X-CSRF-Token": csrfToken, Accept: "application/json" }
+    });
+    if (!response.ok) throw new Error("Owner sign-out failed");
+    lockPrivateView("OWNER_SESSION_REQUIRED", true);
+  } catch (error) {
+    label("OWNER SIGN-OUT FAILED — SESSION STILL ACTIVE");
+  } finally {
+    signOutButton.disabled = false;
+  }
+});
 window.addEventListener("online", () => {
   if (timer) clearTimeout(timer);
   tick();
