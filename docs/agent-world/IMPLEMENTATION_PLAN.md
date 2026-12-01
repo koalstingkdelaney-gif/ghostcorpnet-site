@@ -65,6 +65,8 @@ The executable runtime foundation lives under `integrations/agent_runtime/`:
 - Versioned world-manifest validation and deterministic dry-run simulation; simulation cannot execute external side effects.
 - Dedicated GitHub Actions tests cover the runtime, memory, approval, and world-manifest modules on Python 3.11, 3.12, and 3.13.
 
+- Social media registry: SQLite account inventory with owner/operator separation, account lifecycle states, vault-reference-only credential metadata, sourced monetization-program eligibility, content-rights evidence, platform-scoped expiry checks, and audit events. Unit tests are in test_social_media.py. This is a local registry only; no provider accounts or publishing integrations are live.
+
 These tests validate the isolated runtime slice only. They do not validate or replace the existing website build, production hosting, payment providers, or VR application.
 
 ## Next build increments
@@ -75,3 +77,4 @@ These tests validate the isolated runtime slice only. They do not validate or re
 4. Add provider sandbox adapters and verified webhook ingestion; map provider events into the internal ledger without treating the ledger as proof of external settlement.
 5. Add owner-only API endpoints and authorization for the private VR adapter; keep public worlds isolated from business systems.
 6. Add deployment, backup, observability, dependency scanning, and security checks before any live external actions are enabled.
+7. Connect the social registry to authenticated provider OAuth adapters; refresh platform monetization programs from official sources; add creator-rights intake, policy-aware clipping, approved publishing, analytics, and provider-confirmed revenue reconciliation. Keep all live account creation and publishing behind capability checks and the existing owner-approval policy.
