@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from social_media import (
-    ContentRights, MonetizationProgram, SocialAccount,
+    ClipJob, ContentRights, MonetizationProgram, SocialAccount,
     SocialMediaRegistry, SocialRegistryError,
 )
 
