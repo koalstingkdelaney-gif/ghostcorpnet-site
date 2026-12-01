@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T03:44:51.404918Z",
+ "generated_at": "2026-12-01T04:00:02.638736Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cost Attribution Ledger",
+   "text": "Filed invention: AI Agent Cost Attribution Ledger",
+   "at": "2026-12-01T03:51:02Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: AI Agent Permissions & Spend Con\u2026",
    "text": "Filed invention: AI Agent Permissions & Spend Control Playbook",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Kit",
    "at": "2026-12-01T03:17:08Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Drift Monito\u2026",
-   "text": "Filed invention: AI Agent Compliance Drift Monitor \u2014 GitHub App",
-   "at": "2026-12-01T03:08:30Z"
   },
   {
    "bot": "Reel",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cost Attribution Ledger",
+    "at": "2026-12-01T03:51:02Z"
+   },
+   {
     "title": "AI Agent Compliance Drift Monitor \u2014 GitHub App",
     "at": "2026-12-01T03:08:30Z"
    },
    {
     "title": "AI Agent Policy Gateway",
     "at": "2026-12-01T00:58:37Z"
-   },
-   {
-    "title": "AI Agent Runtime Guardrail Platform",
-    "at": "2026-12-01T00:16:34Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1887,
   "Vesper": 1599,
   "Lexicon": 1568,
-  "Ultron": 1239,
+  "Ultron": 1240,
   "Reel": 1682,
   "Cut": 1528,
   "Stage": 1540,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T03:33:39Z",
+ "last_activity": "2026-12-01T03:51:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
