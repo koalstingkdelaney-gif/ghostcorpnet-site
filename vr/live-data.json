@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T07:03:20.877894Z",
+ "generated_at": "2026-12-01T07:18:31.580132Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 226,
-  "ideas_total": 324,
+  "ideas_total": 325,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 13 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 13 Transparency Artifact Generator",
+   "at": "2026-12-01T07:17:59Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 9 Risk Assessm\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 9 Risk Assessm\u2026",
    "text": "Filed invention: EU AI Act Article 9 Risk Assessment & Mitigation Workbook",
    "at": "2026-12-01T05:15:37Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Agent Compliance Audit\u2026",
-   "text": "Filed invention: EU AI Act Agent Compliance Audit Kit",
-   "at": "2026-12-01T05:13:42Z"
   },
   {
    "bot": "Vesper",
@@ -69,16 +69,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 13 Transparency Artifact Generator",
+    "at": "2026-12-01T07:17:59Z"
+   },
+   {
     "title": "EU AI Act Agent Compliance Audit Kit",
     "at": "2026-12-01T05:13:42Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-01T04:05:45Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-01T03:17:08Z"
    }
   ],
   "Forge": [
@@ -237,7 +237,7 @@
   ]
  },
  "totals": {
-  "Puck": 1612,
+  "Puck": 1613,
   "Forge": 1887,
   "Vesper": 1600,
   "Lexicon": 1569,
@@ -251,7 +251,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T06:46:27Z",
+ "last_activity": "2026-12-01T07:17:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
