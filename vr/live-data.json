@@ -1,33 +1,33 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T00:49:57.175499Z",
+ "generated_at": "2026-12-01T01:05:07.327196Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 217,
-  "ideas_total": 312,
+  "ideas_total": 313,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
+   "at": "2026-12-01T01:01:42Z"
+  },
+  {
    "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Guardrail Platf\u2026",
-   "text": "Filed invention: AI Agent Runtime Guardrail Platform",
-   "at": "2026-12-01T00:16:34Z"
+   "label": "Filed: AI Agent Policy Gateway",
+   "text": "Filed invention: AI Agent Policy Gateway",
+   "at": "2026-12-01T00:58:37Z"
   },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Data Leakage Audit Kit",
    "text": "Filed invention: AI Agent Data Leakage Audit Kit",
    "at": "2026-11-30T23:54:39Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Forensics: The One-P\u2026",
-   "text": "Filed invention: Agent Spend Forensics: The One-Page Audit Report",
-   "at": "2026-11-30T23:53:14Z"
   },
   {
    "bot": "Reel",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Runbook Kit",
+    "at": "2026-12-01T01:01:42Z"
+   },
+   {
     "title": "Agent Spend Forensics: The One-Page Audit Report",
     "at": "2026-11-30T23:53:14Z"
    },
    {
     "title": "LLM Agent \"Kill-Switch\" Protocol & Playbook",
     "at": "2026-11-30T17:51:15Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Automated Evidence Generator",
-    "at": "2026-11-30T16:55:37Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Policy Gateway",
+    "at": "2026-12-01T00:58:37Z"
+   },
+   {
     "title": "AI Agent Runtime Guardrail Platform",
     "at": "2026-12-01T00:16:34Z"
    },
    {
     "title": "AI Agent Shadow Inventory Scanner",
     "at": "2026-11-30T23:34:40Z"
-   },
-   {
-    "title": "AI Agent Gateway \u2014 Reverse Proxy for Cost, Compliance & Con\u2026",
-    "at": "2026-11-30T22:06:25Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1607,
+  "Puck": 1608,
   "Forge": 1886,
   "Vesper": 1599,
   "Lexicon": 1568,
-  "Ultron": 1237,
+  "Ultron": 1238,
   "Reel": 1681,
   "Cut": 1528,
   "Stage": 1539,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T00:16:34Z",
+ "last_activity": "2026-12-01T01:01:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
