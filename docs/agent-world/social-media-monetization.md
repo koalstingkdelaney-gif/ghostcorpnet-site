@@ -73,7 +73,7 @@ The local registry now records a fail-closed clip lifecycle for authorized sourc
 6. Rights and account status are rechecked before an export or publication record can advance.
 7. A `published` state requires a provider post ID, public URL, and provider receipt reference from a trusted adapter.
 
-This is a workflow and audit layer, not a video editor or publisher. It does not download, clip, upload, or post content. A creator's public video is not automatically reusable, and rights clearance does not guarantee platform monetization eligibility. Platform reused-content/originality review remains a separate decision.
+This is a workflow and audit layer, not a video editor or publisher. It does not download, clip, upload, or post content. The SQLite layer validates state transitions and reference formats only; it cannot authenticate the owner, prove an editorial review occurred, or independently verify a provider receipt. The authenticated host must enforce owner/adapter permissions and verify provider responses before calling the approval/publication methods. A creator's public video is not automatically reusable, and rights clearance does not guarantee platform monetization eligibility. Platform reused-content/originality review remains a separate decision.
 
 ## Publishing and monetization workflow
 
