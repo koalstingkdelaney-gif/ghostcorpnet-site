@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T17:25:57.500724Z",
+ "generated_at": "2026-12-01T17:41:08.897151Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 242,
-  "ideas_total": 344,
+  "ideas_total": 345,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Guardrail & Compliance Aud\u2026",
+   "text": "Filed invention: Agent Guardrail & Compliance Audit Kit",
+   "at": "2026-12-01T17:27:04Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Article 9 Compliance A\u2026",
    "text": "Filed invention: EU AI Act Article 9 Compliance Audit Suite",
    "at": "2026-12-01T16:16:24Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent State-Snapshot\u2026",
-   "text": "Filed invention: Autonomous Agent State-Snapshot & Rollback Middleware",
-   "at": "2026-12-01T16:15:57Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Guardrail & Compliance Audit Kit",
+    "at": "2026-12-01T17:27:04Z"
+   },
+   {
     "title": "Autonomous Agent State-Snapshot & Rollback Middleware",
     "at": "2026-12-01T16:15:57Z"
    },
    {
     "title": "AI Agent Audit Trail & Incident Response Kit",
     "at": "2026-12-01T15:18:12Z"
-   },
-   {
-    "title": "Autonomous Agent \"Drift\" Auditor & Alert System",
-    "at": "2026-12-01T14:14:01Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1608,
   "Lexicon": 1579,
   "Ultron": 1248,
-  "Reel": 1692,
+  "Reel": 1693,
   "Cut": 1538,
   "Stage": 1548,
   "Sieve": 1687,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T17:22:24Z",
+ "last_activity": "2026-12-01T17:27:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
