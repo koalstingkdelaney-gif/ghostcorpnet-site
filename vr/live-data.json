@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T13:07:47.702560Z",
+ "generated_at": "2026-12-01T13:22:57.722503Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 234,
-  "ideas_total": 335,
+  "ideas_built": 235,
+  "ideas_total": 336,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act \"Human-in-the-Loop\" Ev\u2026",
+   "text": "Filed invention: EU AI Act \"Human-in-the-Loop\" Evidence Generator",
+   "at": "2026-12-01T13:15:50Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent \"Kill Switch\" P\u2026",
+   "text": "Filed invention: Autonomous Agent \"Kill Switch\" Policy Framework",
+   "at": "2026-12-01T13:15:20Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: The GhostCorpnet Workflow Audit",
+   "text": "Filed invention: The GhostCorpnet Workflow Audit",
+   "at": "2026-12-01T13:14:15Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Template Suite",
+   "at": "2026-12-01T13:13:31Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent \"Blast Radius\"\u2026",
+   "text": "Filed invention: Autonomous Agent \"Blast Radius\" Governance Dashboard",
+   "at": "2026-12-01T13:13:25Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Annex IV Automated Evi\u2026",
+   "text": "Filed invention: EU AI Act Annex IV Automated Evidence Vault",
+   "at": "2026-12-01T13:12:57Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous Agent Policy Enforcem\u2026",
@@ -28,42 +64,6 @@
    "label": "Filed: EU AI Act \"Compliance-as-Code\" A\u2026",
    "text": "Filed invention: EU AI Act \"Compliance-as-Code\" Auditor",
    "at": "2026-12-01T12:42:03Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent \"Kill-Switch\" C\u2026",
-   "text": "Filed invention: Autonomous Agent \"Kill-Switch\" Circuit Breaker Library",
-   "at": "2026-12-01T12:10:44Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Generator",
-   "at": "2026-12-01T12:10:35Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response Playbook: EU AI Act Annex IV Compliance",
-   "at": "2026-12-01T12:10:23Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response Playbook: EU AI Act Annex IV Compliance",
-   "at": "2026-12-01T12:10:17Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent \"Kill-Switch\" C\u2026",
-   "text": "Filed invention: Autonomous Agent \"Kill-Switch\" Circuit Breaker Library",
-   "at": "2026-12-01T12:09:50Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent EU AI Act Data-\u2026",
-   "text": "Filed invention: Autonomous Agent EU AI Act Data-Governance Policy Generator",
-   "at": "2026-12-01T12:09:27Z"
   },
   {
    "bot": "Puck",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous Agent \"Blast Radius\" Governance Dashboard",
+    "at": "2026-12-01T13:13:25Z"
+   },
+   {
     "title": "Autonomous Agent \"Kill-Switch\" Circuit Breaker Library",
     "at": "2026-12-01T12:09:50Z"
    },
    {
     "title": "Autonomous Agent State-Recovery & Transaction Replay Engine",
     "at": "2026-12-01T11:29:56Z"
-   },
-   {
-    "title": "LangChain/AutoGen Forensic Audit Schema & Middleware Kit",
-    "at": "2026-12-01T09:24:24Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Incident Response Playbook & Template Suite",
+    "at": "2026-12-01T13:13:31Z"
+   },
    {
     "title": "Autonomous Agent Incident-Response Playbook: EU AI Act Anne\u2026",
     "at": "2026-12-01T12:10:17Z"
@@ -109,13 +113,13 @@
    {
     "title": "Autonomous Agent Race-Condition Integrity Suite",
     "at": "2026-12-01T11:30:00Z"
-   },
-   {
-    "title": "Agent Forensic Audit & Compliance Schema Pack",
-    "at": "2026-12-01T10:27:39Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Annex IV Automated Evidence Vault",
+    "at": "2026-12-01T13:12:57Z"
+   },
    {
     "title": "Autonomous Agent EU AI Act Data-Governance Policy Generator",
     "at": "2026-12-01T12:09:27Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Incident Response & Audit Resilience Playbook",
     "at": "2026-12-01T11:29:42Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Documentation Generator",
-    "at": "2026-12-01T10:27:20Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "The GhostCorpnet Workflow Audit",
+    "at": "2026-12-01T13:14:15Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response Playbook: EU AI Act Anne\u2026",
     "at": "2026-12-01T12:10:23Z"
    },
    {
     "title": "The GhostCorp Content Sprint Kit",
     "at": "2026-12-01T11:30:21Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Response Playbook & Template Pack",
-    "at": "2026-12-01T10:27:46Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent \"Kill Switch\" Policy Framework",
+    "at": "2026-12-01T13:15:20Z"
+   },
+   {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-01T12:10:35Z"
    },
    {
     "title": "Autonomous Agent Forensic Audit-Trail Validator",
     "at": "2026-12-01T11:30:27Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Trail Gap Analysis Checklist",
-    "at": "2026-12-01T09:25:38Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act \"Human-in-the-Loop\" Evidence Generator",
+    "at": "2026-12-01T13:15:50Z"
+   },
+   {
     "title": "Autonomous Agent \"Kill-Switch\" Circuit Breaker Library",
     "at": "2026-12-01T12:10:44Z"
    },
    {
     "title": "Autonomous Agent \"Kill-Switch\" Protocol Pack",
     "at": "2026-12-01T10:28:01Z"
-   },
-   {
-    "title": "EU AI Act Agent Drift & Forensic Log Kit",
-    "at": "2026-12-01T09:25:48Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1618,
-  "Forge": 1891,
-  "Vesper": 1605,
-  "Lexicon": 1574,
+  "Forge": 1892,
+  "Vesper": 1606,
+  "Lexicon": 1575,
   "Ultron": 1247,
-  "Reel": 1688,
+  "Reel": 1689,
   "Cut": 1535,
-  "Stage": 1545,
+  "Stage": 1546,
   "Sieve": 1683,
-  "Angle": 1154,
+  "Angle": 1155,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T13:06:53Z",
+ "last_activity": "2026-12-01T13:15:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
