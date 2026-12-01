@@ -18,7 +18,8 @@ const expected = {
     "function interact(",
     "intersectObject(floor",
     "./project-board.html",
-    "BACKEND NOT DEPLOYED",
+    "PRIVATE AGENT DATA LOCKED",
+    "/auth/github/start",
     "manifest.webmanifest",
     "serviceWorker.register",
     "OPEN GITHUB EDITOR",
@@ -124,10 +125,13 @@ try {
     const bridgeCheck = spawnSync(process.execPath, ["--check", bridgeFile], { encoding: "utf8" });
     if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
     else console.log("PASS: vr/world-connection.js");
-    for (const token of ["/auth/status", "/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER SIGN-IN NOT CONFIGURED", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
+    for (const token of ["/auth/status", "/auth/me", "/api/vr/session", "/api/vr/world/snapshot", "/api/vr/events", "/auth/logout", "OWNER SIGN-IN NOT CONFIGURED", "OWNER SESSION REQUIRED", "PRIVATE DATA LOCKED", "ghostcorp:world-snapshot", "ghostcorp:world-event"]) {
       if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
     }
-    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist private agent snapshots in browser storage");
+    if (!bridge.includes("Array.isArray(snapshot.entities)") || !bridge.includes("snapshot.schema_version !== 1")) fail("Quest bridge must validate the owner world snapshot schema");
+    if (!bridge.includes("Array.isArray(payload.items)")) fail("Quest bridge must validate the owner event stream schema");
+    if (bridge.includes("/api/world/snapshot") || bridge.includes("ghostcorp:agent-snapshot")) fail("Quest bridge must not use the obsolete public-agent snapshot contract");
+    if (/(?:localStorage|sessionStorage|indexedDB)\\s*\\.\\s*(?:setItem|getItem|put|add|open)/i.test(bridge)) fail("Quest bridge must not persist private owner data in browser storage");
     if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
   }
 
