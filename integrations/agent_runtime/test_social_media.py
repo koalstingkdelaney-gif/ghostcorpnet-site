@@ -192,6 +192,10 @@ class SocialMediaRegistryTests(unittest.TestCase):
         )
         queued = self.registry.queue_clip_job(job, actor_id="ghostmedia", now=100)
         self.assertEqual(queued["status"], "awaiting_owner_approval")
+        with self.assertRaises(SocialRegistryError):
+            self.registry.approve_clip_job(
+                job.job_id, "owner", "approval://owner/api_key=not-a-secret-store", "review://editor/3", now=100
+            )
         approved = self.registry.approve_clip_job(
             job.job_id, "owner", "approval://owner/3", "review://editor/3", now=100
         )
