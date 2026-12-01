@@ -18,6 +18,16 @@ API_TOKEN = os.getenv("GHOSTCORP_API_TOKEN", "")
 app = FastAPI(title="GhostCorp Shared Core", version="0.1.0", docs_url="/api/docs", openapi_url="/api/openapi.json")
 app.include_router(vr_auth_router)
 
+@app.middleware("http")
+async def prevent_private_api_caching(request, call_next):
+    response = await call_next(request)
+    if request.url.path.startswith(("/auth/", "/api/")):
+        response.headers["Cache-Control"] = "no-store, private"
+        response.headers["Pragma"] = "no-cache"
+        response.headers["Vary"] = "Cookie"
+    return response
+
+
 
 @contextmanager
 def db():
