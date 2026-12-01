@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-11-30T23:49:20.370552Z",
+ "generated_at": "2026-12-01T00:04:29.819538Z",
  "metrics": {
   "leads_total": 24629,
-  "leads_today": 23,
+  "leads_today": 0,
   "ideas_built": 216,
-  "ideas_total": 310,
+  "ideas_total": 311,
   "outreach_sent_total": 1190,
-  "outreach_sent_today": 4,
+  "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Data Leakage Audit Kit",
+   "text": "Filed invention: AI Agent Data Leakage Audit Kit",
+   "at": "2026-11-30T23:54:39Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Forensics: The One-P\u2026",
+   "text": "Filed invention: Agent Spend Forensics: The One-Page Audit Report",
+   "at": "2026-11-30T23:53:14Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Shadow Inventory Scanner",
@@ -42,12 +54,6 @@
    "at": "2026-11-30T21:16:45Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Agent-Mesh Runtime Kill-Switch S\u2026",
-   "text": "Filed invention: Agent-Mesh Runtime Kill-Switch Suite",
-   "at": "2026-11-30T18:59:02Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent-Mesh Article 9 Audit-Packer",
    "text": "Filed invention: Agent-Mesh Article 9 Audit-Packer",
@@ -60,12 +66,6 @@
    "at": "2026-11-30T18:25:41Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: LLM Agent \"Kill-Switch\" Protocol\u2026",
-   "text": "Filed invention: LLM Agent \"Kill-Switch\" Protocol & Playbook",
-   "at": "2026-11-30T17:51:15Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9 Audit\u2011Ready\u2026",
    "text": "Filed invention: EU AI Act Article\u202f9 Audit\u2011Ready Logging Toolkit",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend Forensics: The One-Page Audit Report",
+    "at": "2026-11-30T23:53:14Z"
+   },
+   {
     "title": "LLM Agent \"Kill-Switch\" Protocol & Playbook",
     "at": "2026-11-30T17:51:15Z"
    },
    {
     "title": "EU AI Act Article 9 Automated Evidence Generator",
     "at": "2026-11-30T16:55:37Z"
-   },
-   {
-    "title": "Agent \"Kill-Switch\" Policy & Documentation Pack",
-    "at": "2026-11-30T15:51:17Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Data Leakage Audit Kit",
+    "at": "2026-11-30T23:54:39Z"
+   },
+   {
     "title": "Agent-Mesh Runtime Kill-Switch Suite",
     "at": "2026-11-30T18:59:02Z"
    },
    {
     "title": "AI Agent Audit-Trail Maturity Scorer",
     "at": "2026-11-30T17:52:03Z"
-   },
-   {
-    "title": "EU AI Act: Article 9 Audit-Ready Logging Schema Kit",
-    "at": "2026-11-30T16:56:44Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1606,
+  "Puck": 1607,
   "Forge": 1886,
   "Vesper": 1599,
   "Lexicon": 1568,
   "Ultron": 1236,
   "Reel": 1681,
-  "Cut": 1527,
+  "Cut": 1528,
   "Stage": 1539,
   "Sieve": 1677,
   "Angle": 1150,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-11-30T23:34:40Z",
+ "last_activity": "2026-11-30T23:54:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
