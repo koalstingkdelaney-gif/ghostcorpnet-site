@@ -42,11 +42,11 @@ Run tests with `python -m unittest discover -s integrations/agent_runtime -v`.
 
 ## Social media account and monetization registry
 
-The provider-neutral module in `social_media.py` records truthful account ownership separately from AI operator identities, tracks platform account lifecycle and sourced monetization eligibility, and enforces a fail-closed content-rights check. It stores only vault references, never raw credentials.
+The provider-neutral module in `social_media.py` records truthful account ownership separately from AI operator identities, tracks sourced monetization eligibility, and enforces platform-scoped content rights. Its clip-job state machine requires an active provider-confirmed destination account, cleared rights, a documented original contribution, an owner approval reference, an editorial review reference, and a fresh rights check before export and publication can be recorded. Media inputs/outputs are references only; this registry does not download, edit, or publish media.
 
 See [Social Media Accounts, Content Rights, and Monetization](../../docs/agent-world/social-media-monetization.md) for platform coverage, monetization categories, account-provisioning boundaries, the content workflow, and the next integration acceptance criteria.
 
-The registry is a local data layer only. It does not create third-party accounts, connect OAuth, download or publish media, apply for creator programs, or process payouts.
+The registry is a local data layer only. It does not create third-party accounts, connect OAuth, download or edit media, call platform publishing APIs, apply for creator programs, or process payouts. A `published` clip state is recorded only after a trusted provider adapter supplies the provider post ID, public URL, and receipt reference.
 
 ## Memory and goals
 
