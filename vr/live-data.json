@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T12:05:36.600716Z",
+ "generated_at": "2026-12-02T12:20:45.616528Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 263,
-  "ideas_total": 375,
+  "ideas_total": 376,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Mesh IAM Compliance Auditor",
+   "text": "Filed invention: Agent-Mesh IAM Compliance Auditor",
+   "at": "2026-12-02T12:09:31Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent-Governance Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent-Governance Audit CLI",
+   "at": "2026-12-02T12:09:18Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Agent-Governance Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent-Governance Audit CLI",
+   "at": "2026-12-02T12:07:49Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: Agent-Mesh EU AI Act Incident Re\u2026",
    "text": "Filed invention: Agent-Mesh EU AI Act Incident Response Playbook & CLI Suite",
    "at": "2026-12-02T11:32:38Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Mesh EU AI Act Policy-as-C\u2026",
-   "text": "Filed invention: Agent-Mesh EU AI Act Policy-as-Code Library",
-   "at": "2026-12-02T11:02:19Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Mesh EU AI Act Compliance\u2026",
-   "text": "Filed invention: Agent-Mesh EU AI Act Compliance Engine",
-   "at": "2026-12-02T11:02:12Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent IAM Exposure Calculator",
-   "text": "Filed invention: AI Agent IAM Exposure Calculator",
-   "at": "2026-12-02T11:00:34Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Agent-Governance Audit CLI",
+    "at": "2026-12-02T12:07:49Z"
+   },
+   {
     "title": "AI Agent IAM Exposure Calculator",
     "at": "2026-12-02T11:00:34Z"
    },
    {
     "title": "Agent-Kill-Switch & Forensic Snapshot CLI",
     "at": "2026-12-02T09:02:08Z"
-   },
-   {
-    "title": "AI Compliance Incident Response Playbook \u2013 72\u2011Hour EU AI Ac\u2026",
-    "at": "2026-12-02T07:07:02Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent-Governance Audit CLI",
+    "at": "2026-12-02T12:09:18Z"
+   },
+   {
     "title": "Agent-Mesh EU AI Act Compliance Engine",
     "at": "2026-12-02T11:02:12Z"
    },
    {
     "title": "Agent-Mesh Drift Detector & Remediation CLI",
     "at": "2026-12-02T09:02:38Z"
-   },
-   {
-    "title": "AI Agent Immutable Audit Trail SDK",
-    "at": "2026-12-01T19:09:40Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Mesh IAM Compliance Auditor",
+    "at": "2026-12-02T12:09:31Z"
+   },
+   {
     "title": "Agent-Mesh EU AI Act Policy-as-Code Library",
     "at": "2026-12-02T11:02:19Z"
    },
    {
     "title": "Agent-Mesh IAM Forensic Audit & Recovery Kit",
     "at": "2026-12-02T09:58:08Z"
-   },
-   {
-    "title": "AI Agent Compliance Risk Calculator",
-    "at": "2026-12-02T09:02:48Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1633,
+  "Puck": 1634,
   "Forge": 1904,
   "Vesper": 1614,
   "Lexicon": 1590,
   "Ultron": 1259,
   "Reel": 1696,
-  "Cut": 1541,
+  "Cut": 1542,
   "Stage": 1556,
-  "Sieve": 1691,
+  "Sieve": 1692,
   "Angle": 1164,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T11:34:15Z",
+ "last_activity": "2026-12-02T12:09:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
