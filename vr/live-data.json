@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T09:53:47.120704Z",
+ "generated_at": "2026-12-02T10:09:05.868563Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 259,
-  "ideas_total": 370,
+  "ideas_built": 260,
+  "ideas_total": 371,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Mesh IAM Forensic Audit &\u2026",
+   "text": "Filed invention: Agent-Mesh IAM Forensic Audit & Recovery Kit",
+   "at": "2026-12-02T09:58:08Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Mesh IAM Lockdown & Forens\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: Agent-Mesh Remediation & Complia\u2026",
    "text": "Filed invention: Agent-Mesh Remediation & Compliance Hardening Kit",
    "at": "2026-12-02T09:24:12Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Compliance Risk Calcula\u2026",
-   "text": "Filed invention: AI Agent Compliance Risk Calculator",
-   "at": "2026-12-02T09:02:48Z"
   },
   {
    "bot": "Cut",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Mesh IAM Forensic Audit & Recovery Kit",
+    "at": "2026-12-02T09:58:08Z"
+   },
+   {
     "title": "AI Agent Compliance Risk Calculator",
     "at": "2026-12-02T09:02:48Z"
    },
    {
     "title": "AI Agent Incident Evidence Pack \u2014 72-Hour EU AI Act Complia\u2026",
     "at": "2026-12-02T07:59:12Z"
-   },
-   {
-    "title": "Agent Governance & EU AI Act Compliance Playbook",
-    "at": "2026-12-01T16:50:54Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1695,
   "Cut": 1540,
   "Stage": 1555,
-  "Sieve": 1689,
+  "Sieve": 1690,
   "Angle": 1164,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T09:27:12Z",
+ "last_activity": "2026-12-02T09:58:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
