@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T23:33:35.671275Z",
+ "generated_at": "2026-12-02T23:57:28.239233Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 279,
-  "ideas_total": 399,
+  "ideas_total": 400,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Governance Evidence Vault",
+   "text": "Filed invention: AI Governance Evidence Vault",
+   "at": "2026-12-02T23:47:45Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Permission Matrix Build\u2026",
+   "text": "Filed invention: AI Agent Permission Matrix Builder",
+   "at": "2026-12-02T23:44:21Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Agent Incident Respons\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-02T22:55:18Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
-   "at": "2026-12-02T22:55:09Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Compliance Playbook: EU\u2026",
    "text": "Filed invention: AI Agent Compliance Playbook: EU AI Act & Incident Response Kit",
    "at": "2026-12-02T22:22:15Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Autopilot",
-   "text": "Filed invention: AI Agent Compliance Autopilot",
-   "at": "2026-12-02T22:18:32Z"
   },
   {
    "bot": "Vesper",
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Permission Matrix Builder",
+    "at": "2026-12-02T23:44:21Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-02T22:55:09Z"
    },
    {
     "title": "EU AI Act Article 14 Human-Oversight Log & Audit Kit",
     "at": "2026-12-02T18:45:50Z"
-   },
-   {
-    "title": "AI Incident Response Kit for Model Misbehavior",
-    "at": "2026-12-02T16:46:26Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "AI Governance Evidence Vault",
+    "at": "2026-12-02T23:47:45Z"
+   },
    {
     "title": "AI Agent Compliance Autopilot",
     "at": "2026-12-02T22:18:32Z"
@@ -137,10 +141,6 @@
    {
     "title": "AI Agent Audit Evidence Pack",
     "at": "2026-12-02T20:11:55Z"
-   },
-   {
-    "title": "Agent Fleet Governance Runtime",
-    "at": "2026-12-02T19:29:52Z"
    }
   ],
   "Reel": [
@@ -246,8 +246,8 @@
   "Puck": 1639,
   "Forge": 1914,
   "Vesper": 1618,
-  "Lexicon": 1596,
-  "Ultron": 1269,
+  "Lexicon": 1597,
+  "Ultron": 1270,
   "Reel": 1702,
   "Cut": 1545,
   "Stage": 1562,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T23:29:56Z",
+ "last_activity": "2026-12-02T23:47:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
