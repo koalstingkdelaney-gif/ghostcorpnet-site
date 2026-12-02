@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T12:35:57.373340Z",
+ "generated_at": "2026-12-02T12:51:09.602126Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 263,
-  "ideas_total": 376,
+  "ideas_total": 377,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent-Governance Polic\u2026",
+   "text": "Filed invention: EU AI Act Agent-Governance Policy-as-Code Generator",
+   "at": "2026-12-02T12:41:52Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Policy-as-Code Generator",
+   "text": "Filed invention: AI Agent Policy-as-Code Generator",
+   "at": "2026-12-02T12:41:37Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Agent-Governance Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent-Governance Audit Kit",
+   "at": "2026-12-02T12:41:26Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Mesh IAM Hardening Playbook",
+   "text": "Filed invention: Agent-Mesh IAM Hardening Playbook",
+   "at": "2026-12-02T12:41:18Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Mesh Drift Detector & Reme\u2026",
+   "text": "Filed invention: Agent-Mesh Drift Detector & Remediation Playbook",
+   "at": "2026-12-02T12:41:14Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent-Governance Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent-Governance Audit CLI",
+   "at": "2026-12-02T12:41:07Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-Mesh IAM Compliance Auditor",
@@ -30,46 +66,10 @@
    "at": "2026-12-02T12:07:49Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
-   "at": "2026-12-02T11:34:15Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
-   "at": "2026-12-02T11:33:02Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Mesh EU AI Act Incident Re\u2026",
-   "text": "Filed invention: Agent-Mesh EU AI Act Incident Response Playbook & CLI Suite",
-   "at": "2026-12-02T11:32:38Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent-Mesh Trust Ledger",
    "text": "Filed invention: Agent-Mesh Trust Ledger",
    "at": "2026-12-02T10:48:46Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Mesh IAM Drift Calculator",
-   "text": "Filed invention: Agent-Mesh IAM Drift Calculator",
-   "at": "2026-12-02T10:29:27Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Mesh Incident Response Aut\u2026",
-   "text": "Filed invention: Agent-Mesh Incident Response Automation Pack",
-   "at": "2026-12-02T10:29:12Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent-Mesh IAM Lockdown & Forens\u2026",
-   "text": "Filed invention: Agent-Mesh IAM Lockdown & Forensic Audit Kit",
-   "at": "2026-12-02T09:27:12Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-Mesh Drift Detector & Remediation Playbook",
+    "at": "2026-12-02T12:41:14Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-02T11:33:02Z"
    },
    {
     "title": "Agent-Mesh IAM Drift Monitor & Auto-Remediator",
     "at": "2026-12-02T10:28:42Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response & Audit Playbook",
-    "at": "2026-12-02T09:25:49Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-Mesh IAM Hardening Playbook",
+    "at": "2026-12-02T12:41:18Z"
+   },
    {
     "title": "Agent-Mesh Incident Response Automation Pack",
     "at": "2026-12-02T10:29:12Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Spend & Permission Audit CLI",
     "at": "2026-12-02T08:31:07Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Dashboard",
-    "at": "2026-12-02T05:20:44Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Agent-Governance Audit CLI",
+    "at": "2026-12-02T12:41:07Z"
+   },
    {
     "title": "Agent-Mesh EU AI Act Incident Response Playbook & CLI Suite",
     "at": "2026-12-02T11:32:38Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent-Mesh IAM Forensic Audit & Recovery Subscription",
     "at": "2026-12-02T10:28:35Z"
-   },
-   {
-    "title": "Agent-Mesh Remediation & Compliance Hardening Kit",
-    "at": "2026-12-02T09:24:12Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Agent-Governance Audit Kit",
+    "at": "2026-12-02T12:41:26Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-02T11:34:15Z"
    },
    {
     "title": "Agent Incident Response Playbook & CLI",
     "at": "2026-12-02T08:31:16Z"
-   },
-   {
-    "title": "AI Agent Evidence Package Generator",
-    "at": "2026-12-01T20:51:08Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Policy-as-Code Generator",
+    "at": "2026-12-02T12:41:37Z"
+   },
+   {
     "title": "Agent-Mesh IAM Drift Calculator",
     "at": "2026-12-02T10:29:27Z"
    },
    {
     "title": "Agent-Mesh Audit & Incident Response Playbook",
     "at": "2026-12-02T09:27:05Z"
-   },
-   {
-    "title": "AI Agent Unauthorized Access Playbook & CLI",
-    "at": "2026-12-02T08:31:38Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agent-Governance Policy-as-Code Generator",
+    "at": "2026-12-02T12:41:52Z"
+   },
+   {
     "title": "Agent-Mesh IAM Lockdown & Forensic Audit Kit",
     "at": "2026-12-02T09:27:12Z"
    },
    {
     "title": "EU AI Act Incident Response & Remediation CLI",
     "at": "2026-12-02T08:31:59Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook Kit \u2014 72-Hour Notifica\u2026",
-    "at": "2026-12-02T06:35:58Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1634,
-  "Forge": 1904,
-  "Vesper": 1614,
-  "Lexicon": 1590,
+  "Forge": 1905,
+  "Vesper": 1615,
+  "Lexicon": 1591,
   "Ultron": 1259,
-  "Reel": 1696,
+  "Reel": 1697,
   "Cut": 1542,
-  "Stage": 1556,
+  "Stage": 1557,
   "Sieve": 1692,
-  "Angle": 1164,
+  "Angle": 1165,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T12:09:31Z",
+ "last_activity": "2026-12-02T12:41:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
