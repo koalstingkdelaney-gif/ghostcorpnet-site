@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T10:39:25.499133Z",
+ "generated_at": "2026-12-02T10:54:36.648202Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Mesh Trust Ledger",
+   "text": "Filed invention: Agent-Mesh Trust Ledger",
+   "at": "2026-12-02T10:48:46Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent-Mesh IAM Drift Calculator",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Incident Response Playbook\u2026",
    "text": "Filed invention: Agent Incident Response Playbook & CLI",
    "at": "2026-12-02T08:31:16Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Incident Evidence Engine",
-   "text": "Filed invention: AI Agent Incident Evidence Engine",
-   "at": "2026-12-02T07:15:41Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Mesh Trust Ledger",
+    "at": "2026-12-02T10:48:46Z"
+   },
+   {
     "title": "AI Agent Incident Evidence Engine",
     "at": "2026-12-02T07:15:41Z"
    },
    {
     "title": "AI Agent Cost Attribution Engine",
     "at": "2026-12-02T06:32:56Z"
-   },
-   {
-    "title": "AI Compliance Evidence Packager",
-    "at": "2026-12-02T05:50:36Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1903,
   "Vesper": 1614,
   "Lexicon": 1589,
-  "Ultron": 1258,
+  "Ultron": 1259,
   "Reel": 1695,
   "Cut": 1540,
   "Stage": 1556,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T10:29:27Z",
+ "last_activity": "2026-12-02T10:48:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
