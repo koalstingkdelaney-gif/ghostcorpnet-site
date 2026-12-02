@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T05:20:21.619797Z",
+ "generated_at": "2026-12-02T05:21:54.047271Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
+   "at": "2026-12-02T05:20:44Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Spend & Permission Dash\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Spend Governance Playbo\u2026",
    "text": "Filed invention: AI Agent Spend Governance Playbook for Enterprise Teams",
    "at": "2026-12-02T01:06:53Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Governance Playbo\u2026",
-   "text": "Filed invention: AI Agent Spend Governance Playbook for Enterprise Teams",
-   "at": "2026-12-02T01:05:17Z"
   },
   {
    "bot": "Reel",
@@ -97,16 +97,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend & Permission Dashboard",
+    "at": "2026-12-02T05:20:44Z"
+   },
+   {
     "title": "AI Agent Spend Governance Playbook for Enterprise Teams",
     "at": "2026-12-02T01:05:17Z"
    },
    {
     "title": "EU AI Act Article 15 Compliance Evidence Kit",
     "at": "2026-12-01T20:51:03Z"
-   },
-   {
-    "title": "Agent Incident Response Runbook Kit",
-    "at": "2026-12-01T19:37:14Z"
    }
   ],
   "Lexicon": [
@@ -239,7 +239,7 @@
  "totals": {
   "Puck": 1629,
   "Forge": 1899,
-  "Vesper": 1611,
+  "Vesper": 1612,
   "Lexicon": 1585,
   "Ultron": 1255,
   "Reel": 1694,
@@ -251,7 +251,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T05:19:58Z",
+ "last_activity": "2026-12-02T05:20:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
