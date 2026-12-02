@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T14:04:17.151012Z",
+ "generated_at": "2026-12-02T14:19:27.673645Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 265,
-  "ideas_total": 379,
+  "ideas_built": 266,
+  "ideas_total": 380,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent-Governance Compl\u2026",
+   "text": "Filed invention: EU AI Act Agent-Governance Compliance SaaS-Bundle",
+   "at": "2026-12-02T14:08:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent-Governance CI/CD\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act High-Risk Agent Classi\u2026",
    "text": "Filed invention: EU AI Act High-Risk Agent Classifier",
    "at": "2026-12-02T13:34:40Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Mesh IAM Hardening CLI",
-   "text": "Filed invention: Agent-Mesh IAM Hardening CLI",
-   "at": "2026-12-02T13:13:09Z"
   },
   {
    "bot": "Cut",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent-Governance Compliance SaaS-Bundle",
+    "at": "2026-12-02T14:08:01Z"
+   },
+   {
     "title": "Agent-Mesh IAM Hardening CLI",
     "at": "2026-12-02T13:13:09Z"
    },
    {
     "title": "Agent-Mesh IAM Compliance Auditor",
     "at": "2026-12-02T12:09:31Z"
-   },
-   {
-    "title": "Agent-Mesh EU AI Act Policy-as-Code Library",
-    "at": "2026-12-02T11:02:19Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1698,
   "Cut": 1543,
   "Stage": 1558,
-  "Sieve": 1693,
+  "Sieve": 1694,
   "Angle": 1166,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T13:35:55Z",
+ "last_activity": "2026-12-02T14:08:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
