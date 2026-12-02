@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T16:04:54.583794Z",
+ "generated_at": "2026-12-02T16:20:05.897156Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 268,
-  "ideas_total": 383,
+  "ideas_built": 269,
+  "ideas_total": 384,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Telemetry Hash Notary",
+   "text": "Filed invention: Agent-Telemetry Hash Notary",
+   "at": "2026-12-02T16:14:58Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Evidence Stream",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Agent-Log Audit & Reme\u2026",
    "text": "Filed invention: EU AI Act Agent-Log Audit & Remediation Kit",
    "at": "2026-12-02T14:39:33Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent-Governance Compl\u2026",
-   "text": "Filed invention: EU AI Act Agent-Governance Compliance SaaS-Bundle",
-   "at": "2026-12-02T14:08:01Z"
   },
   {
    "bot": "Angle",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Telemetry Hash Notary",
+    "at": "2026-12-02T16:14:58Z"
+   },
+   {
     "title": "EU AI Act Agent-Governance Compliance SaaS-Bundle",
     "at": "2026-12-02T14:08:01Z"
    },
    {
     "title": "Agent-Mesh IAM Hardening CLI",
     "at": "2026-12-02T13:13:09Z"
-   },
-   {
-    "title": "Agent-Mesh IAM Compliance Auditor",
-    "at": "2026-12-02T12:09:31Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1699,
   "Cut": 1543,
   "Stage": 1560,
-  "Sieve": 1694,
+  "Sieve": 1695,
   "Angle": 1166,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T15:55:12Z",
+ "last_activity": "2026-12-02T16:14:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
