@@ -294,3 +294,12 @@ Status: requirements documented; these features are not yet implemented or deplo
 - Acceptance tests: AI crews complete a capture run visibly; capture totals reconcile with outpost inventory; recruited companions persist across sessions; XP and levels cannot be duplicated; squad commands work in solo and multiplayer; offline/stale worker states are explicit; public game AI cannot call private business tools; performance remains within agreed Quest 3 budgets.
 
 Status: requirements documented; AI crew simulation, recruitment, leveling, population streaming, and commercial-quality game implementation remain unbuilt/unverified.
+
+## Current data and security contract (2026-12-02)
+
+- The current `vr/world-connection.js` is a **public aggregate-feed bridge**. It reads publisher-supplied metrics and recent activity from the Worker `/live-data` endpoint, with the checked-in `live-data.json` snapshot as fallback.
+- It rejects snapshots older than 30 minutes, bounds each request with a six-second timeout, and does not persist feed data in browser storage.
+- This public feed is not the private owner-world API. It is not proof of autonomous agent heartbeats, private agent state, customer records, or reconciled financial results.
+- The Command Center remains owner-locked in the VR scene. Private business/agent data must stay unavailable until the owner-authenticated backend gateway is actually deployed and verified.
+- The static smoke test checks this current separation: public metrics can render, but private business operations remain locked. It must not require private-gateway code to be present in the public feed bridge.
+- Owner gateway implementation work exists in separate draft PRs and is not merged or verified deployed. See [Quest gateway integration PR #14](https://github.com/koalstingkdelaney-gif/ghostcorpnet-site/pull/14) and [owner-session bridge PR #13](https://github.com/koalstingkdelaney-gif/ghostcorpnet-site/pull/13). Reconcile these against current `main` before integrating; do not merge their stale branches as-is.
