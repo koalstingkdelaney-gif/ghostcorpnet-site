@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-01T23:48:14.003241Z",
+ "generated_at": "2026-12-02T00:03:28.079721Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -13,21 +13,27 @@
  "recent": [
   {
    "bot": "Ultron",
-   "label": "Filed: COMPLIANCE CANNIBAL",
-   "text": "Filed invention: COMPLIANCE CANNIBAL",
-   "at": "2026-12-01T23:17:47Z"
+   "label": "Filed: SOC2 Evidence Harvester",
+   "text": "Filed invention: SOC2 Evidence Harvester",
+   "at": "2026-12-02T00:00:32Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for AI Teams",
+   "at": "2026-12-01T23:58:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for AI Teams",
+   "at": "2026-12-01T23:51:16Z"
   },
   {
    "bot": "Puck",
    "label": "Filed: Agent Spend Governance Playbook",
    "text": "Filed invention: Agent Spend Governance Playbook",
    "at": "2026-12-01T22:09:08Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Permissions & Sp\u2026",
-   "text": "Filed invention: EU AI Act Agent Permissions & Spend Governance Kit",
-   "at": "2026-12-01T21:38:12Z"
   },
   {
    "bot": "Stage",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Immutable Audit Trail S\u2026",
    "text": "Filed invention: AI Agent Immutable Audit Trail SDK",
    "at": "2026-12-01T19:09:40Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent Spend & Permission Complia\u2026",
-   "text": "Filed invention: Agent Spend & Permission Compliance Toolkit",
-   "at": "2026-12-01T18:35:22Z"
   },
   {
    "bot": "Sieve",
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Incident Response Playbook for AI Teams",
+    "at": "2026-12-01T23:51:16Z"
+   },
+   {
     "title": "Agent Spend & Permission Compliance Toolkit",
     "at": "2026-12-01T18:35:22Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook & Compliance Dashboard",
     "at": "2026-12-01T17:22:24Z"
-   },
-   {
-    "title": "Autonomous Agent Latency & Cost-Optimization Profiler",
-    "at": "2026-12-01T16:15:15Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "SOC2 Evidence Harvester",
+    "at": "2026-12-02T00:00:32Z"
+   },
    {
     "title": "COMPLIANCE CANNIBAL",
     "at": "2026-12-01T23:17:47Z"
@@ -137,10 +141,6 @@
    {
     "title": "AI Agent Audit Trail Automator",
     "at": "2026-12-01T21:08:12Z"
-   },
-   {
-    "title": "AI Agent Attested Execution Runtime",
-    "at": "2026-12-01T19:40:21Z"
    }
   ],
   "Reel": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Incident Response Playbook for AI Teams",
+    "at": "2026-12-01T23:58:33Z"
+   },
+   {
     "title": "EU AI Act Agent Permissions & Spend Governance Kit",
     "at": "2026-12-01T21:38:12Z"
    },
    {
     "title": "Autonomous Agent Latency & Cost-Optimization Middleware",
     "at": "2026-12-01T16:16:43Z"
-   },
-   {
-    "title": "Autonomous Agent \"Kill-Switch\" Protocol & Compliance Docume\u2026",
-    "at": "2026-12-01T15:18:33Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1625,
   "Forge": 1896,
   "Vesper": 1610,
-  "Lexicon": 1580,
-  "Ultron": 1252,
+  "Lexicon": 1581,
+  "Ultron": 1253,
   "Reel": 1694,
   "Cut": 1539,
   "Stage": 1551,
   "Sieve": 1687,
-  "Angle": 1159,
+  "Angle": 1160,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-01T23:17:47Z",
+ "last_activity": "2026-12-02T00:00:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
