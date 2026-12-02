@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T18:04:57.471963Z",
+ "generated_at": "2026-12-02T18:20:05.801736Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 271,
-  "ideas_total": 387,
+  "ideas_built": 272,
+  "ideas_total": 388,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Failure Runbook Kit",
+   "at": "2026-12-02T18:12:36Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Audit Dashboard",
+   "text": "Filed invention: AI Compliance Audit Dashboard",
+   "at": "2026-12-02T18:05:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
@@ -22,18 +34,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook \u2014 EU AI Act Edition",
    "at": "2026-12-02T17:37:55Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Governance Hub",
-   "at": "2026-12-02T17:19:34Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Liability Underwriting\u2026",
-   "text": "Filed invention: AI Agent Liability Underwriting Engine",
-   "at": "2026-12-02T17:18:49Z"
   },
   {
    "bot": "Stage",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 14 Human-Oversight Failure Runbook Kit",
+    "at": "2026-12-02T18:12:36Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Governance Hub",
     "at": "2026-12-02T17:19:34Z"
    },
    {
     "title": "EU AI Act High-Risk Classifier",
     "at": "2026-12-02T13:12:01Z"
-   },
-   {
-    "title": "EU AI Act Agent-Governance Audit CLI",
-    "at": "2026-12-02T12:07:49Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Audit Dashboard",
+    "at": "2026-12-02T18:05:59Z"
+   },
+   {
     "title": "AI Agent Liability Underwriting Engine",
     "at": "2026-12-02T17:18:49Z"
    },
    {
     "title": "Agent Audit Trail Notary",
     "at": "2026-12-02T16:36:59Z"
-   },
-   {
-    "title": "AI Compliance Evidence Stream",
-    "at": "2026-12-02T15:55:12Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1636,
+  "Puck": 1637,
   "Forge": 1910,
   "Vesper": 1617,
   "Lexicon": 1594,
-  "Ultron": 1264,
+  "Ultron": 1265,
   "Reel": 1700,
   "Cut": 1543,
   "Stage": 1561,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T17:41:30Z",
+ "last_activity": "2026-12-02T18:12:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
