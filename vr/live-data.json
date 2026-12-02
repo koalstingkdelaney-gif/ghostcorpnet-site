@@ -1,27 +1,39 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T15:34:37.862365Z",
+ "generated_at": "2026-12-02T15:49:43.772123Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 267,
-  "ideas_total": 382,
+  "ideas_built": 268,
+  "ideas_total": 383,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for AI Agents",
+   "at": "2026-12-02T15:38:13Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend Firewall: The EU\u2026",
+   "text": "Filed invention: AI Agent Spend Firewall: The EU AI Act Ledger",
+   "at": "2026-12-02T15:36:46Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Risk-Assessment Calcul\u2026",
+   "text": "Filed invention: EU AI Act Risk-Assessment Calculator",
+   "at": "2026-12-02T15:35:49Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Compliance Evidence Ch\u2026",
    "text": "Filed invention: EU AI Act Compliance Evidence Chain",
    "at": "2026-12-02T15:10:27Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent Permission & Spe\u2026",
-   "text": "Filed invention: EU AI Act Agent Permission & Spend Governance Kit",
-   "at": "2026-12-02T14:40:43Z"
   },
   {
    "bot": "Reel",
@@ -36,12 +48,6 @@
    "at": "2026-12-02T14:39:33Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook \u2014 EU AI Act Edition",
-   "at": "2026-12-02T14:39:24Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent-Governance Compl\u2026",
    "text": "Filed invention: EU AI Act Agent-Governance Compliance SaaS-Bundle",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Agent-Governance CI/CD\u2026",
    "text": "Filed invention: EU AI Act Agent-Governance CI/CD Integration Kit",
    "at": "2026-12-02T13:35:55Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act High-Risk Agent Classi\u2026",
-   "text": "Filed invention: EU AI Act High-Risk Agent Classifier",
-   "at": "2026-12-02T13:34:40Z"
   },
   {
    "bot": "Cut",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Spend Firewall: The EU AI Act Ledger",
+    "at": "2026-12-02T15:36:46Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook \u2014 EU AI Act Edition",
     "at": "2026-12-02T14:39:24Z"
    },
    {
     "title": "EU AI Act Compliance Gap-Analysis Engine",
     "at": "2026-12-02T13:34:51Z"
-   },
-   {
-    "title": "Agent-Mesh Drift Detector & Remediation Playbook",
-    "at": "2026-12-02T12:41:14Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Risk-Assessment Calculator",
+    "at": "2026-12-02T15:35:49Z"
+   },
+   {
     "title": "EU AI Act High-Risk Agent Classifier",
     "at": "2026-12-02T13:34:40Z"
    },
    {
     "title": "EU AI Act Agent-Governance Audit CLI",
     "at": "2026-12-02T12:41:07Z"
-   },
-   {
-    "title": "Agent-Mesh EU AI Act Incident Response Playbook & CLI Suite",
-    "at": "2026-12-02T11:32:38Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Incident Response Playbook for AI Agents",
+    "at": "2026-12-02T15:38:13Z"
+   },
+   {
     "title": "EU AI Act Agent Permission & Spend Governance Kit",
     "at": "2026-12-02T14:40:43Z"
    },
    {
     "title": "EU AI Act Agent-Log Auditor & Gap Reporter",
     "at": "2026-12-02T13:35:41Z"
-   },
-   {
-    "title": "AI Agent Policy-as-Code Generator",
-    "at": "2026-12-02T12:41:37Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1635,
-  "Forge": 1907,
+  "Forge": 1908,
   "Vesper": 1617,
-  "Lexicon": 1592,
+  "Lexicon": 1593,
   "Ultron": 1261,
   "Reel": 1699,
   "Cut": 1543,
-  "Stage": 1559,
+  "Stage": 1560,
   "Sieve": 1694,
   "Angle": 1166,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T15:10:27Z",
+ "last_activity": "2026-12-02T15:38:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
