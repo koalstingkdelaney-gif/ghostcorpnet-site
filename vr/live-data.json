@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T14:19:27.673645Z",
+ "generated_at": "2026-12-02T14:34:37.079855Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Agent Compliance Obser\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Observatory",
+   "at": "2026-12-02T14:27:26Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent-Governance Compl\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act High-Risk Classifier",
    "text": "Filed invention: EU AI Act High-Risk Classifier",
    "at": "2026-12-02T13:12:01Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Mesh Trust Ledger",
-   "text": "Filed invention: Agent-Mesh Trust Ledger",
-   "at": "2026-12-02T10:48:46Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Agent Compliance Observatory",
+    "at": "2026-12-02T14:27:26Z"
+   },
+   {
     "title": "Agent-Mesh Trust Ledger",
     "at": "2026-12-02T10:48:46Z"
    },
    {
     "title": "AI Agent Incident Evidence Engine",
     "at": "2026-12-02T07:15:41Z"
-   },
-   {
-    "title": "AI Agent Cost Attribution Engine",
-    "at": "2026-12-02T06:32:56Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1906,
   "Vesper": 1616,
   "Lexicon": 1592,
-  "Ultron": 1259,
+  "Ultron": 1260,
   "Reel": 1698,
   "Cut": 1543,
   "Stage": 1558,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T14:08:01Z",
+ "last_activity": "2026-12-02T14:27:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
