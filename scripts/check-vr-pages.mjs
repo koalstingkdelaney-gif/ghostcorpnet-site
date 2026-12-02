@@ -18,7 +18,11 @@ const expected = {
     "function interact(",
     "intersectObject(floor",
     "./project-board.html",
-    "BACKEND NOT DEPLOYED",
+    "PRIVATE AGENT DATA LOCKED",
+    "Live agent data stays locked",
+    `id="ownerSignIn"`,
+    `id="ownerSignOut"`,
+    "/auth/github/start",
     "manifest.webmanifest",
     "serviceWorker.register",
     "OPEN GITHUB EDITOR",
@@ -65,7 +69,7 @@ try {
     }
     const links = [...html.matchAll(/(?:href|src)=["']([^"'#]+)["']/gi)]
       .map(match => match[1])
-      .filter(link => link.startsWith("./") && !/^\.\//.test(link.slice(0, 2)) === false);
+      .filter(link => link.startsWith("./"));
     for (const link of links) {
       const target = path.resolve(path.dirname(file), link.split(/[?#]/)[0]);
       if (link.endsWith(".html") && !fs.existsSync(target)) {
@@ -124,11 +128,12 @@ try {
     const bridgeCheck = spawnSync(process.execPath, ["--check", bridgeFile], { encoding: "utf8" });
     if (bridgeCheck.status !== 0) fail("vr/world-connection.js syntax error:\\n" + (bridgeCheck.stderr || bridgeCheck.stdout));
     else console.log("PASS: vr/world-connection.js");
-    for (const token of ["/auth/status", "/auth/me", "/api/world/snapshot", "ghostcorp:agent-snapshot", "OWNER SIGN-IN NOT CONFIGURED", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED"]) {
+    for (const token of ["/auth/status", "/auth/me", "/api/vr/session", "/api/vr/world/snapshot", "/api/vr/events", "OWNER SIGN-IN NOT CONFIGURED", "OWNER_SESSION_REQUIRED", "PRIVATE DATA NOT CACHED", 'credentials: "same-origin"', 'fetch("/auth/logout"', 'X-CSRF-Token', 'cache: "no-store"']) {
       if (!bridge.includes(token)) fail("Quest bridge missing owner-session/sync marker: " + token);
     }
-    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist private agent snapshots in browser storage");
-    if (!bridge.includes("Array.isArray(snapshot.agents)")) fail("Quest bridge must validate the backend agent snapshot schema");
+    if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem") || bridge.includes("sessionStorage")) fail("Quest bridge must not persist private world snapshots in browser storage");
+    if (!bridge.includes("Array.isArray(snapshot.entities)") || !bridge.includes("snapshot.schema_version !== 1")) fail("Quest bridge must validate the private world snapshot schema");
+    if (!bridge.includes('entity.entity_type === "world" || entity.entity_type === "scene"')) fail("Quest bridge must reject non-world entity types");
   }
 
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");

@@ -62,12 +62,13 @@ The backend includes a same-origin GitHub OAuth owner-session gateway for the Qu
 - `GITHUB_OAUTH_CLIENT_ID`: OAuth App client ID.
 - `GITHUB_OAUTH_CLIENT_SECRET`: OAuth App client secret; secret only.
 - `GHOSTCORP_OWNER_GITHUB_LOGIN`: exact GitHub login allowed to administer this GhostCorp instance.
-- `GHOSTCORP_SESSION_SECRET`: long random secret used to sign owner sessions.
+- `GHOSTCORP_OWNER_EMAIL`: exact email address on that GitHub account; GitHub must report it as verified.
+- `GHOSTCORP_SESSION_SECRET`: at least 32 random characters, used to sign owner sessions and OAuth state.
 - `GHOSTCORP_PUBLIC_ORIGIN`: exact HTTPS origin, e.g. `https://ghostcorpnet.com`.
 - `GHOSTCORP_API_TOKEN`: separate backend service bearer token.
 - `GHOSTCORP_DB_PATH`: path on a persistent disk/volume.
 
-Set the GitHub OAuth App callback URL to `https://YOUR-ORIGIN/auth/github/callback`. Use the actual production origin; do not use a wildcard. The OAuth app must request only `read:user`. The server verifies the returned GitHub login against `GHOSTCORP_OWNER_GITHUB_LOGIN`, uses a signed, HttpOnly, Secure, SameSite=Lax session cookie, and exposes the private Quest snapshot/events only to that owner session.
+Set the GitHub OAuth App callback URL to `https://YOUR-ORIGIN/auth/github/callback`. Use the actual production origin; do not use a wildcard. The OAuth app requests `read:user user:email`. The server verifies both the exact GitHub login and the configured email's `verified: true` status, validates a signed, short-lived OAuth state cookie, and issues an eight-hour HttpOnly, Secure, SameSite=Lax owner session. Session IDs are stored server-side and revoked on CSRF- and same-origin-protected logout. Private Quest snapshots/events are exposed only to an active owner session.
 
 Browser/Quest routes:
 - `GET /auth/status`

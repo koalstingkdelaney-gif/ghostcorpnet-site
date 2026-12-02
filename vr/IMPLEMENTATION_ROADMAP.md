@@ -6,6 +6,17 @@ Status: plan committed; implementation and deployment are not implied by this do
 
 Build operational persistence and revenue capability together. They are not competing priorities: persistence, identity, permissions, audit, task recovery, and observability are the foundation that makes revenue workflows safe and repeatable. Revenue workflows are the first meaningful business workload used to prove that foundation.
 
+
+## Repository-first engineering rule
+
+Before any implementation, inspect the latest state of both existing GhostCorp repositories, their active branches and pull requests, source files, docs, tests, CI, deployment status, and cross-repository API contracts. Search for an existing implementation before creating a new file, service, route, schema, or project. Extend the current architecture and correct verified defects instead of creating replacements. Make focused feature-branch changes, preserve unrelated work, run the affected tests against the exact final commit, and report commit/CI/deployment/hardware status separately. Update existing status docs when the verified state changes. Never treat a passing test or static-site deployment as proof that an external service or physical Quest integration is live.
+
+Primary source boundaries:
+- `koalstingkdelaney-gif/Ghostcorp`: agency backend, owner identity/session, business APIs, worker lifecycle and finance/business controls.
+- `koalstingkdelaney-gif/ghostcorpnet-site`: public website, VR/WebXR client, shared site backend/gateway and creator-facing surfaces.
+
+If a change crosses those boundaries, inspect and document the contract on both sides before implementation.
+
 ## Track A — Persistent operating core
 
 1. Inventory existing site, backend source, deployment configuration, connected integrations, and tests. Preserve existing architecture; do not create a replacement project.
