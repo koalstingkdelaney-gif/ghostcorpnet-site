@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T03:07:55.466800Z",
+ "generated_at": "2026-12-02T03:23:05.368060Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Incident Response Runbook",
+   "at": "2026-12-02T03:09:24Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 9 Incident Rep\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Toolk\u2026",
    "text": "Filed invention: AI Agent Incident Response Toolkit",
    "at": "2026-12-02T02:01:57Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend Governance Toolkit",
-   "text": "Filed invention: AI Agent Spend Governance Toolkit",
-   "at": "2026-12-02T02:01:29Z"
   },
   {
    "bot": "Stage",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 9 Incident Response Runbook",
+    "at": "2026-12-02T03:09:24Z"
+   },
+   {
     "title": "AI Agent Spend Governance Toolkit",
     "at": "2026-12-02T02:01:29Z"
    },
    {
     "title": "AI Agent Spend Governance Playbook for Enterprise Teams",
     "at": "2026-12-02T01:05:00Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for AI Teams",
-    "at": "2026-12-01T23:51:16Z"
    }
   ],
   "Ultron": [
@@ -246,7 +246,7 @@
   "Puck": 1628,
   "Forge": 1897,
   "Vesper": 1611,
-  "Lexicon": 1583,
+  "Lexicon": 1584,
   "Ultron": 1255,
   "Reel": 1694,
   "Cut": 1539,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T02:50:19Z",
+ "last_activity": "2026-12-02T03:09:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
