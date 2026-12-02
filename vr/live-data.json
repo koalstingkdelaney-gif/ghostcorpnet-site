@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T00:18:38.597864Z",
+ "generated_at": "2026-12-02T00:33:48.558096Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Governance Dashboard",
+   "text": "Filed invention: Agent Spend Governance Dashboard",
+   "at": "2026-12-02T00:30:32Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: SOC2 Evidence Harvester",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook for AI Teams",
    "at": "2026-12-01T23:51:16Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Governance Playbook",
-   "text": "Filed invention: Agent Spend Governance Playbook",
-   "at": "2026-12-01T22:09:08Z"
   },
   {
    "bot": "Stage",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend Governance Dashboard",
+    "at": "2026-12-02T00:30:32Z"
+   },
+   {
     "title": "Agent Spend Governance Playbook",
     "at": "2026-12-01T22:09:08Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-01T21:23:27Z"
-   },
-   {
-    "title": "Agent Incident Replay & Auditable Snapshot Kit",
-    "at": "2026-12-01T18:01:30Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1625,
+  "Puck": 1626,
   "Forge": 1896,
   "Vesper": 1610,
   "Lexicon": 1581,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T00:00:32Z",
+ "last_activity": "2026-12-02T00:30:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
