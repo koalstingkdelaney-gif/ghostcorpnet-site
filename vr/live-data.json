@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T10:24:15.529135Z",
+ "generated_at": "2026-12-02T10:39:25.499133Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 260,
-  "ideas_total": 371,
+  "ideas_total": 372,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Mesh IAM Drift Calculator",
+   "text": "Filed invention: Agent-Mesh IAM Drift Calculator",
+   "at": "2026-12-02T10:29:27Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Mesh Incident Response Aut\u2026",
+   "text": "Filed invention: Agent-Mesh Incident Response Automation Pack",
+   "at": "2026-12-02T10:29:12Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Mesh IAM Drift Monitor & A\u2026",
+   "text": "Filed invention: Agent-Mesh IAM Drift Monitor & Auto-Remediator",
+   "at": "2026-12-02T10:28:42Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Mesh IAM Forensic Audit &\u2026",
+   "text": "Filed invention: Agent-Mesh IAM Forensic Audit & Recovery Subscription",
+   "at": "2026-12-02T10:28:35Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-Mesh IAM Forensic Audit &\u2026",
@@ -22,24 +46,6 @@
    "label": "Filed: Agent-Mesh IAM Lockdown & Forens\u2026",
    "text": "Filed invention: Agent-Mesh IAM Lockdown & Forensic Audit Kit",
    "at": "2026-12-02T09:27:12Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Mesh Audit & Incident Resp\u2026",
-   "text": "Filed invention: Agent-Mesh Audit & Incident Response Playbook",
-   "at": "2026-12-02T09:27:05Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Mesh Incident Response & A\u2026",
-   "text": "Filed invention: Agent-Mesh Incident Response & Audit Playbook",
-   "at": "2026-12-02T09:25:49Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Mesh Remediation & Complia\u2026",
-   "text": "Filed invention: Agent-Mesh Remediation & Compliance Hardening Kit",
-   "at": "2026-12-02T09:24:12Z"
   },
   {
    "bot": "Cut",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent Incident Response Playbook\u2026",
    "text": "Filed invention: Agent Incident Response Playbook & CLI",
    "at": "2026-12-02T08:31:16Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Audit CLI",
-   "at": "2026-12-02T08:31:07Z"
   },
   {
    "bot": "Ultron",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-Mesh IAM Drift Monitor & Auto-Remediator",
+    "at": "2026-12-02T10:28:42Z"
+   },
+   {
     "title": "Agent-Mesh Incident Response & Audit Playbook",
     "at": "2026-12-02T09:25:49Z"
    },
    {
     "title": "AI Agent Guardrail Auditor & Policy Pack",
     "at": "2026-12-02T08:31:02Z"
-   },
-   {
-    "title": "AI Agent Incident Evidence Pack \u2014 72-Hour EU AI Act Complia\u2026",
-    "at": "2026-12-02T07:24:06Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-Mesh Incident Response Automation Pack",
+    "at": "2026-12-02T10:29:12Z"
+   },
    {
     "title": "AI Agent Spend & Permission Audit CLI",
     "at": "2026-12-02T08:31:07Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-02T05:20:44Z"
-   },
-   {
-    "title": "AI Agent Spend Governance Playbook for Enterprise Teams",
-    "at": "2026-12-02T01:05:17Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-Mesh IAM Forensic Audit & Recovery Subscription",
+    "at": "2026-12-02T10:28:35Z"
+   },
    {
     "title": "Agent-Mesh Remediation & Compliance Hardening Kit",
     "at": "2026-12-02T09:24:12Z"
@@ -123,10 +127,6 @@
    {
     "title": "CloudTrail & K8s Audit Integrity CLI",
     "at": "2026-12-02T08:30:54Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Dashboard",
-    "at": "2026-12-02T06:32:08Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Mesh IAM Drift Calculator",
+    "at": "2026-12-02T10:29:27Z"
+   },
+   {
     "title": "Agent-Mesh Audit & Incident Response Playbook",
     "at": "2026-12-02T09:27:05Z"
    },
    {
     "title": "AI Agent Unauthorized Access Playbook & CLI",
     "at": "2026-12-02T08:31:38Z"
-   },
-   {
-    "title": "AI Agent Incident Evidence Pack \u2014 72-Hour EU AI Act Complia\u2026",
-    "at": "2026-12-02T07:25:19Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1632,
-  "Forge": 1902,
-  "Vesper": 1613,
-  "Lexicon": 1588,
+  "Forge": 1903,
+  "Vesper": 1614,
+  "Lexicon": 1589,
   "Ultron": 1258,
   "Reel": 1695,
   "Cut": 1540,
-  "Stage": 1555,
+  "Stage": 1556,
   "Sieve": 1690,
   "Angle": 1164,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T09:58:08Z",
+ "last_activity": "2026-12-02T10:29:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
