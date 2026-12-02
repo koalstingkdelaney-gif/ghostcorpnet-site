@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T15:05:05.124786Z",
+ "generated_at": "2026-12-02T15:20:15.180689Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 266,
-  "ideas_total": 381,
+  "ideas_built": 267,
+  "ideas_total": 382,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Compliance Evidence Ch\u2026",
+   "text": "Filed invention: EU AI Act Compliance Evidence Chain",
+   "at": "2026-12-02T15:10:27Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Agent Permission & Spe\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook \u2014 EU AI Act Edition",
    "at": "2026-12-02T14:39:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Agent Compliance Obser\u2026",
-   "text": "Filed invention: EU AI Act Agent Compliance Observatory",
-   "at": "2026-12-02T14:27:26Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Compliance Evidence Chain",
+    "at": "2026-12-02T15:10:27Z"
+   },
+   {
     "title": "EU AI Act Agent Compliance Observatory",
     "at": "2026-12-02T14:27:26Z"
    },
    {
     "title": "Agent-Mesh Trust Ledger",
     "at": "2026-12-02T10:48:46Z"
-   },
-   {
-    "title": "AI Agent Incident Evidence Engine",
-    "at": "2026-12-02T07:15:41Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1907,
   "Vesper": 1617,
   "Lexicon": 1592,
-  "Ultron": 1260,
+  "Ultron": 1261,
   "Reel": 1699,
   "Cut": 1543,
   "Stage": 1559,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T14:40:43Z",
+ "last_activity": "2026-12-02T15:10:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
