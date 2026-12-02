@@ -1,21 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T04:04:36.675344Z",
+ "generated_at": "2026-12-02T04:19:45.047784Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 250,
-  "ideas_total": 359,
+  "ideas_built": 251,
+  "ideas_total": 360,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
+   "at": "2026-12-02T04:10:51Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Incident Response Runbook",
-   "at": "2026-12-02T03:09:24Z"
+   "text": "Filed invention: EU AI Act Article\u202f9 Incident Response Kit",
+   "at": "2026-12-02T04:10:47Z"
   },
   {
    "bot": "Ultron",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook Kit",
    "at": "2026-12-02T02:04:10Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Toolk\u2026",
-   "text": "Filed invention: AI Agent Incident Response Toolkit",
-   "at": "2026-12-02T02:01:57Z"
   },
   {
    "bot": "Stage",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Spend & Permission Dashboard",
+    "at": "2026-12-02T04:10:51Z"
+   },
+   {
     "title": "AI Agent Incident Response Toolkit",
     "at": "2026-12-02T02:01:57Z"
    },
    {
     "title": "AI Agent Incident Response SDK",
     "at": "2026-12-01T19:37:06Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Response Playbook & Ledger",
-    "at": "2026-12-01T16:15:31Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 9 Incident Response Kit",
+    "at": "2026-12-02T04:10:47Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident Response Runbook",
     "at": "2026-12-02T03:09:24Z"
    },
    {
     "title": "AI Agent Spend Governance Toolkit",
     "at": "2026-12-02T02:01:29Z"
-   },
-   {
-    "title": "AI Agent Spend Governance Playbook for Enterprise Teams",
-    "at": "2026-12-02T01:05:00Z"
    }
   ],
   "Ultron": [
@@ -244,9 +244,9 @@
  },
  "totals": {
   "Puck": 1628,
-  "Forge": 1897,
+  "Forge": 1898,
   "Vesper": 1611,
-  "Lexicon": 1584,
+  "Lexicon": 1585,
   "Ultron": 1255,
   "Reel": 1694,
   "Cut": 1539,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T03:09:24Z",
+ "last_activity": "2026-12-02T04:10:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
