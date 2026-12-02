@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T02:22:20.362790Z",
+ "generated_at": "2026-12-02T02:37:31.335908Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 248,
-  "ideas_total": 355,
+  "ideas_built": 249,
+  "ideas_total": 356,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Kill Switch Config Gene\u2026",
+   "text": "Filed invention: AI Agent Kill Switch Config Generator",
+   "at": "2026-12-02T02:35:00Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Compliance Evidence Eng\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Spend Governance Toolkit",
    "text": "Filed invention: AI Agent Spend Governance Toolkit",
    "at": "2026-12-02T02:01:29Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend Governance Playbo\u2026",
-   "text": "Filed invention: AI Agent Spend Governance Playbook",
-   "at": "2026-12-02T01:22:21Z"
   },
   {
    "bot": "Stage",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Kill Switch Config Generator",
+    "at": "2026-12-02T02:35:00Z"
+   },
+   {
     "title": "AI Agent Spend Governance Playbook",
     "at": "2026-12-02T01:22:21Z"
    },
    {
     "title": "Agent Spend Governance Dashboard",
     "at": "2026-12-02T00:30:32Z"
-   },
-   {
-    "title": "Agent Spend Governance Playbook",
-    "at": "2026-12-01T22:09:08Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1627,
+  "Puck": 1628,
   "Forge": 1897,
   "Vesper": 1611,
   "Lexicon": 1583,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T02:08:32Z",
+ "last_activity": "2026-12-02T02:35:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
