@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T05:05:13.082013Z",
+ "generated_at": "2026-12-02T05:20:21.619797Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 251,
-  "ideas_total": 361,
+  "ideas_built": 252,
+  "ideas_total": 362,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
+   "at": "2026-12-02T05:19:58Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: AI Agent Spend & Permission Dash\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Dashboard",
    "at": "2026-12-02T04:44:39Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
-   "at": "2026-12-02T04:10:51Z"
   },
   {
    "bot": "Lexicon",
@@ -84,15 +84,15 @@
   "Forge": [
    {
     "title": "AI Agent Spend & Permission Dashboard",
+    "at": "2026-12-02T05:19:58Z"
+   },
+   {
+    "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-02T04:10:51Z"
    },
    {
     "title": "AI Agent Incident Response Toolkit",
     "at": "2026-12-02T02:01:57Z"
-   },
-   {
-    "title": "AI Agent Incident Response SDK",
-    "at": "2026-12-01T19:37:06Z"
    }
   ],
   "Vesper": [
@@ -238,7 +238,7 @@
  },
  "totals": {
   "Puck": 1629,
-  "Forge": 1898,
+  "Forge": 1899,
   "Vesper": 1611,
   "Lexicon": 1585,
   "Ultron": 1255,
@@ -251,7 +251,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T04:44:39Z",
+ "last_activity": "2026-12-02T05:19:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
