@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T19:05:33.489150Z",
+ "generated_at": "2026-12-02T19:20:41.790929Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 273,
-  "ideas_total": 389,
+  "ideas_total": 390,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Enterprise AI Agent Incident Res\u2026",
+   "text": "Filed invention: Enterprise AI Agent Incident Response Playbook with IAM Connectors",
+   "at": "2026-12-02T19:18:43Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Compliance Adapter Layer",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human-Oversight Log & Audit Kit",
    "at": "2026-12-02T18:45:50Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Failure Runbook Kit",
-   "at": "2026-12-02T18:12:36Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Enterprise AI Agent Incident Response Playbook with IAM Con\u2026",
+    "at": "2026-12-02T19:18:43Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human-Oversight Failure Runbook Kit",
     "at": "2026-12-02T18:12:36Z"
    },
    {
     "title": "AI Agent Spend & Permission Governance Hub",
     "at": "2026-12-02T17:19:34Z"
-   },
-   {
-    "title": "EU AI Act High-Risk Classifier",
-    "at": "2026-12-02T13:12:01Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1637,
+  "Puck": 1638,
   "Forge": 1911,
   "Vesper": 1617,
   "Lexicon": 1595,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T18:48:17Z",
+ "last_activity": "2026-12-02T19:18:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
