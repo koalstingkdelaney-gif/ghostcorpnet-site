@@ -128,3 +128,41 @@ def test_owner_vr_snapshot_excludes_non_world_records(monkeypatch, tmp_path):
     assert any(item["entity_id"] == "scene:" + scene["scene_id"] for item in entities)
     assert all(item["entity_type"] in ("world", "scene") for item in entities)
     assert all("customer" not in item["entity_id"] for item in entities)
+
+
+def test_owner_vr_event_stream_returns_only_incremental_owner_events(monkeypatch, tmp_path):
+    monkeypatch.setenv("GITHUB_OAUTH_CLIENT_ID", "test-client")
+    monkeypatch.setenv("GITHUB_OAUTH_CLIENT_SECRET", "test-oauth-secret")
+    monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
+    monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
+    monkeypatch.setenv("GHOSTCORP_PUBLIC_ORIGIN", "https://ghostcorp.example")
+    client, _ = load_app(monkeypatch, tmp_path)
+
+    created = client.post("/api/v1/world/scenes", headers=headers(),
+                          json={"name": "Owner Event Stream Test"})
+    assert created.status_code == 201
+
+    import app.vr_auth as vr_auth
+    signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
+    cookie = {"__Host-ghostcorp_owner": signed}
+
+    response = client.get("/api/vr/events", cookies=cookie, params={"after": 0})
+    assert response.status_code == 200
+    items = response.json()["items"]
+    assert len(items) == 1
+    assert items[0]["event_type"] == "WorldSceneCreated"
+    assert items[0]["payload"]["name"] == "Owner Event Stream Test"
+
+    next_page = client.get("/api/vr/events", cookies=cookie, params={"after": items[0]["seq"]})
+    assert next_page.status_code == 200
+    assert next_page.json()["items"] == []
+
+
+def test_private_api_responses_are_never_cacheable(monkeypatch, tmp_path):
+    client, _ = load_app(monkeypatch, tmp_path)
+    for path in ("/auth/status", "/auth/me", "/api/vr/session",
+                 "/api/vr/world/snapshot", "/api/vr/events", "/api/v1/status"):
+        response = client.get(path)
+        assert response.headers["cache-control"] == "no-store, private"
+        assert response.headers["pragma"] == "no-cache"
+        assert response.headers["vary"] == "Cookie"

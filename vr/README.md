@@ -28,7 +28,7 @@ The headquarters is now a business world: every part of the business is reachabl
 - The snapshot reports gross verified revenue of $0 across two orders, verified on 2026-11-29. No revenue claim or owner payout is inferred from that field.
 - Fleet activity shown in the world is derived from the snapshot's recent events and totals. It is not proof that 16 autonomous agents are continuously executing tasks; heartbeat-backed runtime presence remains a separate requirement.
 - The public `POST /vr-task` endpoint records bounded task submissions in the Worker KV inbox. It does not itself execute the task or guarantee a bot response; the private fleet bridge must drain and process it.
-- The private Command Center remains locked until the private backend, owner sign-in, and authorized session bridge are deployed and verified. No secrets, internal ledgers, or customer records are exposed in the public VR page.
+- The private Command Center remains locked until the private backend, owner sign-in, and authorized session bridge are deployed and verified. The Quest client now has an owner-only sign-in/snapshot/event bridge in source; it fails closed when same-origin routing or OAuth configuration is absent. No secrets, internal ledgers, or customer records are exposed in the public VR page.
 - Payhip is deliberately not linked because the previous repository check recorded provider trial-wall responses; recheck before enabling it.
 - The VR page is a WebXR/PWA experience, not a signed native Quest APK. Actual Quest 3 controller, thermal, frame-rate, and long-session testing still needs a physical headset session.
 

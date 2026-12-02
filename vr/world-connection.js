@@ -1,60 +1,130 @@
-// GhostCorp Quest agent presence bridge — V7.
-// The old bridge polled /auth/status + /api/world/snapshot, backend routes
-// that were never built, so it always reported the backend unavailable.
-// It now polls the live business-data feed (rotation tier 1 Workers
-// /live-data, tier 5 static /vr/live-data.json) and drives the HUD's
-// #agentStatus pill + the ghostcorp:agent-snapshot event with REAL counts.
-// Never caches private snapshots in localStorage. No sign-in is needed:
-// the feed carries public business counts only, never private data.
+// GhostCorp Quest private-world bridge.
+// Public business metrics are handled by the existing page feed. This bridge
+// is exclusively for owner-authenticated world/scene data and never persists
+// private snapshots in localStorage, sessionStorage, IndexedDB, or the service worker.
 const statusNode = document.getElementById("agentStatus");
 const signInLink = document.getElementById("ownerSignIn");
-const POLL_MS = 30000;
+const signOutButton = document.getElementById("ownerSignOut");
+const POLL_MS = 5000;
 let stopped = false;
 let timer = null;
 let inFlight = false;
+let hasSnapshot = false;
+let eventCursor = 0;
 
-const WORKER_URL = "https://kestrelattice-approvals.ghostcorpnet.workers.dev/live-data";
+class GatewayError extends Error {
+  constructor(message, status = 0) {
+    super(message);
+    this.status = status;
+  }
+}
 
 function label(value) {
   if (statusNode) statusNode.textContent = value;
 }
-function showSignIn(show) {
-  if (signInLink) signInLink.hidden = !show;
+function visible(node, show) {
+  if (!node) return;
+  node.hidden = !show;
+  node.style.display = show ? "" : "none";
 }
-function asOf(iso) {
-  const d = new Date(iso);
-  return d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "UTC" }) + " UTC";
+function clearPrivateWorld() {
+  hasSnapshot = false;
+  eventCursor = 0;
+  window.dispatchEvent(new CustomEvent("ghostcorp:world-snapshot", {
+    detail: { schema_version: 1, entities: [], count: 0, event_cursor: 0 }
+  }));
 }
-async function fetchLive() {
-  for (const u of [WORKER_URL, "/vr/live-data.json"]) {
-    try {
-      const r = await fetch(u, { cache: "no-store", headers: { Accept: "application/json" }, signal: AbortSignal.timeout(6000) });
-      if (!r.ok) continue;
-      const snap = await r.json();
-      if (!snap || typeof snap.generated_at !== "string" || !snap.metrics || typeof snap.metrics !== "object") continue;
-      const ageMin = (Date.now() - Date.parse(snap.generated_at)) / 60000;
-      if (!isFinite(ageMin) || ageMin < 0 || ageMin > 30) continue;
-      return snap;
-    } catch (e) { /* next endpoint */ }
+async function requestJson(url, options = {}) {
+  let response;
+  try {
+    response = await fetch(url, {
+      ...options,
+      credentials: "same-origin",
+      cache: "no-store",
+      headers: { Accept: "application/json", ...(options.headers || {}) },
+      signal: AbortSignal.timeout(8000)
+    });
+  } catch (error) {
+    throw new GatewayError("Owner gateway is unreachable");
   }
-  return null;
+  let body;
+  try { body = await response.json(); } catch (error) {
+    throw new GatewayError("Owner gateway returned invalid JSON", response.status);
+  }
+  if (!response.ok) {
+    throw new GatewayError(body && body.detail ? String(body.detail) : "Owner gateway request failed", response.status);
+  }
+  return body;
+}
+function validSnapshot(snapshot) {
+  if (!snapshot || snapshot.schema_version !== 1 || !Array.isArray(snapshot.entities)) return false;
+  if (!Number.isSafeInteger(snapshot.count) || snapshot.count !== snapshot.entities.length) return false;
+  if (!Number.isSafeInteger(snapshot.event_cursor) || snapshot.event_cursor < 0) return false;
+  return snapshot.entities.every((entity) =>
+    entity && typeof entity.entity_id === "string" &&
+    (entity.entity_type === "world" || entity.entity_type === "scene") &&
+    entity.data && typeof entity.data === "object" && !Array.isArray(entity.data) &&
+    Number.isSafeInteger(entity.revision) && entity.revision >= 1 &&
+    typeof entity.updated_at === "number" && Number.isFinite(entity.updated_at)
+  );
+}
+function validEvents(payload) {
+  return payload && Array.isArray(payload.items) && payload.items.every((event) =>
+    event && Number.isSafeInteger(event.seq) && event.seq > 0 &&
+    typeof event.event_type === "string" &&
+    event.payload && typeof event.payload === "object" && !Array.isArray(event.payload)
+  );
+}
+function requireOwner() {
+  visible(signInLink, true);
+  visible(signOutButton, false);
+  clearPrivateWorld();
+  label("OWNER SESSION REQUIRED · PRIVATE DATA LOCKED");
 }
 async function syncOnce() {
-  showSignIn(false);
-  const snap = await fetchLive();
-  if (!snap) {
-    label("FEED OFFLINE — STANDBY · NO ACTIVITY FAKED");
-    window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-      detail: { live: false, agents: [], counts: { total: 16, live: 0 } }
-    }));
+  const config = await requestJson("/auth/status");
+  if (config.configured !== true) {
+    visible(signInLink, false);
+    visible(signOutButton, false);
+    clearPrivateWorld();
+    label("OWNER SIGN-IN NOT CONFIGURED · PRIVATE DATA LOCKED");
     return;
   }
-  const m = snap.metrics, fmt = (n) => Number(n || 0).toLocaleString("en-US");
-  const recent = Array.isArray(snap.recent) ? snap.recent : [];
-  label("LIVE · LEADS " + fmt(m.leads_total) + " · IDEAS " + (m.ideas_built ?? "—") + "/" + (m.ideas_total ?? "—") + " · SENT " + fmt(m.outreach_sent_total) + " · AS OF " + asOf(snap.generated_at));
-  window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-    detail: { live: true, generated_at: snap.generated_at, metrics: m, recent, agents: recent.map((e) => e.bot), counts: { total: 16, live: recent.length } }
-  }));
+
+  const me = await requestJson("/auth/me");
+  if (me.authenticated !== true) {
+    requireOwner();
+    return;
+  }
+  visible(signInLink, false);
+  visible(signOutButton, true);
+
+  const session = await requestJson("/api/vr/session");
+  if (session.authenticated !== true || session.role !== "owner") {
+    requireOwner();
+    return;
+  }
+
+  if (!hasSnapshot) {
+    const snapshot = await requestJson("/api/vr/world/snapshot");
+    if (!validSnapshot(snapshot)) {
+      clearPrivateWorld();
+      label("INVALID WORLD SNAPSHOT · PRIVATE SYNC BLOCKED");
+      return;
+    }
+    eventCursor = snapshot.event_cursor;
+    hasSnapshot = true;
+    window.dispatchEvent(new CustomEvent("ghostcorp:world-snapshot", { detail: snapshot }));
+    label("PRIVATE WORLD SYNCED · " + snapshot.count + " WORLD RECORDS");
+  }
+
+  const events = await requestJson("/api/vr/events?after=" + encodeURIComponent(eventCursor));
+  if (!validEvents(events)) throw new GatewayError("Owner event stream schema is invalid");
+  for (const event of events.items) {
+    if (event.seq <= eventCursor) continue;
+    eventCursor = event.seq;
+    window.dispatchEvent(new CustomEvent("ghostcorp:world-event", { detail: event }));
+  }
 }
 async function tick() {
   if (stopped || inFlight) return;
@@ -62,12 +132,26 @@ async function tick() {
   try {
     await syncOnce();
   } catch (error) {
-    showSignIn(false);
-    label("FEED OFFLINE — STANDBY · NO ACTIVITY FAKED");
+    if (error.status === 401 || error.status === 403) {
+      requireOwner();
+    } else {
+      clearPrivateWorld();
+      visible(signInLink, false);
+      visible(signOutButton, false);
+      label("OWNER GATEWAY OFFLINE · PRIVATE DATA LOCKED");
+    }
   } finally {
     inFlight = false;
     if (!stopped) timer = setTimeout(tick, POLL_MS);
   }
+}
+if (signOutButton) {
+  signOutButton.addEventListener("click", async () => {
+    try { await requestJson("/auth/logout", { method: "POST" }); } catch (error) { /* local view still locks */ }
+    requireOwner();
+    if (timer) clearTimeout(timer);
+    tick();
+  });
 }
 window.addEventListener("online", () => {
   if (timer) clearTimeout(timer);
