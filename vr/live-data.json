@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T07:08:05.643102Z",
+ "generated_at": "2026-12-02T07:21:54.594250Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Incident Evidence Engine",
+   "text": "Filed invention: AI Agent Incident Evidence Engine",
+   "at": "2026-12-02T07:15:41Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: AI Compliance Incident Response\u2026",
    "text": "Filed invention: AI Compliance Incident Response Playbook \u2013 72\u2011Hour EU AI Act Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook Kit \u2014 72-Hour Notification Template Pack",
    "at": "2026-12-02T06:35:58Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Attribution Engine",
-   "text": "Filed invention: AI Agent Cost Attribution Engine",
-   "at": "2026-12-02T06:32:56Z"
   },
   {
    "bot": "Lexicon",
@@ -58,12 +58,6 @@
    "label": "Filed: AI Agent Evidence Package Genera\u2026",
    "text": "Filed invention: AI Agent Evidence Package Generator",
    "at": "2026-12-01T20:51:08Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Immutable Audit Trail S\u2026",
-   "text": "Filed invention: AI Agent Immutable Audit Trail SDK",
-   "at": "2026-12-01T19:09:40Z"
   }
  ],
  "outputs": {
@@ -125,16 +119,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Incident Evidence Engine",
+    "at": "2026-12-02T07:15:41Z"
+   },
+   {
     "title": "AI Agent Cost Attribution Engine",
     "at": "2026-12-02T06:32:56Z"
    },
    {
     "title": "AI Compliance Evidence Packager",
     "at": "2026-12-02T05:50:36Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Incident Reporter GitHub Action",
-    "at": "2026-12-02T02:50:19Z"
    }
   ],
   "Reel": [
@@ -241,7 +235,7 @@
   "Forge": 1899,
   "Vesper": 1612,
   "Lexicon": 1586,
-  "Ultron": 1257,
+  "Ultron": 1258,
   "Reel": 1694,
   "Cut": 1539,
   "Stage": 1552,
@@ -251,7 +245,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T07:07:02Z",
+ "last_activity": "2026-12-02T07:15:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
