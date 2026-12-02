@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T19:59:52.925480Z",
+ "generated_at": "2026-12-02T20:15:02.629142Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 273,
-  "ideas_total": 391,
+  "ideas_built": 274,
+  "ideas_total": 392,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Evidence Pack",
+   "text": "Filed invention: AI Agent Audit Evidence Pack",
+   "at": "2026-12-02T20:11:55Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: EU AI Act Technical Documentatio\u2026",
    "text": "Filed invention: EU AI Act Technical Documentation & Audit Trail Kit",
    "at": "2026-12-02T19:31:42Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Fleet Governance Runtime",
-   "text": "Filed invention: Agent Fleet Governance Runtime",
-   "at": "2026-12-02T19:29:52Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Evidence Pack",
+    "at": "2026-12-02T20:11:55Z"
+   },
+   {
     "title": "Agent Fleet Governance Runtime",
     "at": "2026-12-02T19:29:52Z"
    },
    {
     "title": "Agent Compliance Adapter Layer",
     "at": "2026-12-02T18:48:17Z"
-   },
-   {
-    "title": "AI Compliance Audit Dashboard",
-    "at": "2026-12-02T18:05:59Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1912,
   "Vesper": 1617,
   "Lexicon": 1595,
-  "Ultron": 1267,
+  "Ultron": 1268,
   "Reel": 1700,
   "Cut": 1543,
   "Stage": 1562,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T19:31:42Z",
+ "last_activity": "2026-12-02T20:11:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
