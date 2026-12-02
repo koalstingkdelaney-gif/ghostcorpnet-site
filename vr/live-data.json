@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T01:19:22.576265Z",
+ "generated_at": "2026-12-02T01:36:42.236064Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend Governance Playbo\u2026",
+   "text": "Filed invention: AI Agent Spend Governance Playbook",
+   "at": "2026-12-02T01:22:21Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend Governance Playbo\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Spend Governance Playbo\u2026",
    "text": "Filed invention: AI Agent Spend Governance Playbook for Enterprise Teams",
    "at": "2026-12-02T01:05:00Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Governance Dashboard",
-   "text": "Filed invention: Agent Spend Governance Dashboard",
-   "at": "2026-12-02T00:30:32Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend Governance Playbook",
+    "at": "2026-12-02T01:22:21Z"
+   },
+   {
     "title": "Agent Spend Governance Dashboard",
     "at": "2026-12-02T00:30:32Z"
    },
    {
     "title": "Agent Spend Governance Playbook",
     "at": "2026-12-01T22:09:08Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-01T21:23:27Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1626,
+  "Puck": 1627,
   "Forge": 1896,
   "Vesper": 1611,
   "Lexicon": 1582,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T01:06:53Z",
+ "last_activity": "2026-12-02T01:22:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
