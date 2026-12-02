@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T05:37:04.213139Z",
+ "generated_at": "2026-12-02T05:52:12.137732Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Evidence Packager",
+   "text": "Filed invention: AI Compliance Evidence Packager",
+   "at": "2026-12-02T05:50:36Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend & Permission Dash\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
    "text": "Filed invention: EU AI Act Article\u202f9 Incident Response Kit",
    "at": "2026-12-02T04:10:47Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 9 Incident Rep\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Incident Reporter GitHub Action",
-   "at": "2026-12-02T02:50:19Z"
   },
   {
    "bot": "Angle",
@@ -125,16 +125,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Evidence Packager",
+    "at": "2026-12-02T05:50:36Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident Reporter GitHub Action",
     "at": "2026-12-02T02:50:19Z"
    },
    {
     "title": "AI Agent Compliance Evidence Engine",
     "at": "2026-12-02T02:08:32Z"
-   },
-   {
-    "title": "SOC2 Evidence Harvester",
-    "at": "2026-12-02T00:00:32Z"
    }
   ],
   "Reel": [
@@ -241,7 +241,7 @@
   "Forge": 1899,
   "Vesper": 1612,
   "Lexicon": 1585,
-  "Ultron": 1255,
+  "Ultron": 1256,
   "Reel": 1694,
   "Cut": 1539,
   "Stage": 1552,
@@ -251,7 +251,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T05:20:44Z",
+ "last_activity": "2026-12-02T05:50:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
