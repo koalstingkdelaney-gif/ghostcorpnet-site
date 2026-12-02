@@ -20,7 +20,7 @@ const expected = {
     "./project-board.html",
     "Live agent data stays locked until the private backend is deployed",
     "OWNER ACCESS REQUIRED",
-    "secure sign-in and server-side authorization",
+    "secure sign-in, server-side authorization and audited session controls are deployed",
     "No business data is exposed in this preview.",
     "manifest.webmanifest",
     "serviceWorker.register",
