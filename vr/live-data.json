@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T02:07:06.634511Z",
+ "generated_at": "2026-12-02T02:22:20.362790Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Evidence Eng\u2026",
+   "text": "Filed invention: AI Agent Compliance Evidence Engine",
+   "at": "2026-12-02T02:08:32Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Spend Governance Playbo\u2026",
    "text": "Filed invention: AI Agent Spend Governance Playbook for Enterprise Teams",
    "at": "2026-12-02T01:05:17Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: SOC2 Evidence Harvester",
-   "text": "Filed invention: SOC2 Evidence Harvester",
-   "at": "2026-12-02T00:00:32Z"
   },
   {
    "bot": "Reel",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Evidence Engine",
+    "at": "2026-12-02T02:08:32Z"
+   },
+   {
     "title": "SOC2 Evidence Harvester",
     "at": "2026-12-02T00:00:32Z"
    },
    {
     "title": "COMPLIANCE CANNIBAL",
     "at": "2026-12-01T23:17:47Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Automator",
-    "at": "2026-12-01T21:08:12Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1897,
   "Vesper": 1611,
   "Lexicon": 1583,
-  "Ultron": 1253,
+  "Ultron": 1254,
   "Reel": 1694,
   "Cut": 1539,
   "Stage": 1552,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T02:04:10Z",
+ "last_activity": "2026-12-02T02:08:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
