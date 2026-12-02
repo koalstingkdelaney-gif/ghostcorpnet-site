@@ -1,27 +1,39 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T21:47:00.499695Z",
+ "generated_at": "2026-12-02T22:02:35.219527Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 276,
-  "ideas_total": 395,
+  "ideas_built": 277,
+  "ideas_total": 396,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
+   "at": "2026-12-02T21:49:49Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Agent Registry Kit",
+   "text": "Filed invention: EU AI Act Agent Registry Kit",
+   "at": "2026-12-02T21:49:24Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent Registry Kit",
+   "text": "Filed invention: EU AI Act Agent Registry Kit",
+   "at": "2026-12-02T21:49:05Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Audit Evidence Pack",
    "text": "Filed invention: AI Agent Audit Evidence Pack",
    "at": "2026-12-02T20:11:55Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Technical Documentatio\u2026",
-   "text": "Filed invention: EU AI Act Technical Documentation & Audit Trail Kit",
-   "at": "2026-12-02T19:31:42Z"
   },
   {
    "bot": "Puck",
@@ -48,22 +60,10 @@
    "at": "2026-12-02T17:41:30Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Kit \u2014\u2026",
-   "text": "Filed invention: AI Agent Incident Response Kit \u2014 EU AI Act Edition",
-   "at": "2026-12-02T16:47:32Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: Agent-Telemetry Hash Notary",
    "text": "Filed invention: Agent-Telemetry Hash Notary",
    "at": "2026-12-02T16:14:58Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Agent-Log Audit & Reme\u2026",
-   "text": "Filed invention: EU AI Act Agent-Log Audit & Remediation Kit",
-   "at": "2026-12-02T14:39:33Z"
   },
   {
    "bot": "Cut",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Agent Registry Kit",
+    "at": "2026-12-02T21:49:05Z"
+   },
+   {
     "title": "EU AI Act Technical Documentation & Audit Trail Kit",
     "at": "2026-12-02T19:31:42Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-02T18:46:01Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook \u2014 EU AI Act Edition",
-    "at": "2026-12-02T17:37:55Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Agent Registry Kit",
+    "at": "2026-12-02T21:49:24Z"
+   },
    {
     "title": "EU AI Act Agent-Log Audit & Remediation Kit",
     "at": "2026-12-02T14:39:33Z"
@@ -109,10 +113,6 @@
    {
     "title": "Agent-Mesh IAM Hardening CLI",
     "at": "2026-12-02T13:35:05Z"
-   },
-   {
-    "title": "Agent-Mesh IAM Hardening Playbook",
-    "at": "2026-12-02T12:41:18Z"
    }
   ],
   "Lexicon": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend & Permission Governance Kit",
+    "at": "2026-12-02T21:49:49Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit \u2014 EU AI Act Edition",
     "at": "2026-12-02T16:47:32Z"
    },
    {
     "title": "EU AI Act Agent Compliance Audit Kit",
     "at": "2026-12-02T14:39:52Z"
-   },
-   {
-    "title": "Agent-Mesh IAM Hardening CLI",
-    "at": "2026-12-02T13:35:11Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1638,
-  "Forge": 1912,
-  "Vesper": 1617,
+  "Forge": 1913,
+  "Vesper": 1618,
   "Lexicon": 1595,
   "Ultron": 1268,
-  "Reel": 1700,
+  "Reel": 1701,
   "Cut": 1543,
   "Stage": 1562,
   "Sieve": 1695,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T20:11:55Z",
+ "last_activity": "2026-12-02T21:49:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
