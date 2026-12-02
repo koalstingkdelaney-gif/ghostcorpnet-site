@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T02:37:31.335908Z",
+ "generated_at": "2026-12-02T02:52:42.828066Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 9 Incident Rep\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Incident Reporter GitHub Action",
+   "at": "2026-12-02T02:50:19Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: AI Agent Kill Switch Config Gene\u2026",
    "text": "Filed invention: AI Agent Kill Switch Config Generator",
    "at": "2026-12-02T02:35:00Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Evidence Eng\u2026",
-   "text": "Filed invention: AI Agent Compliance Evidence Engine",
-   "at": "2026-12-02T02:08:32Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 9 Incident Reporter GitHub Action",
+    "at": "2026-12-02T02:50:19Z"
+   },
+   {
     "title": "AI Agent Compliance Evidence Engine",
     "at": "2026-12-02T02:08:32Z"
    },
    {
     "title": "SOC2 Evidence Harvester",
     "at": "2026-12-02T00:00:32Z"
-   },
-   {
-    "title": "COMPLIANCE CANNIBAL",
-    "at": "2026-12-01T23:17:47Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1897,
   "Vesper": 1611,
   "Lexicon": 1583,
-  "Ultron": 1254,
+  "Ultron": 1255,
   "Reel": 1694,
   "Cut": 1539,
   "Stage": 1552,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T02:35:00Z",
+ "last_activity": "2026-12-02T02:50:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
