@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T07:21:54.594250Z",
+ "generated_at": "2026-12-02T07:37:05.476729Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 255,
-  "ideas_total": 365,
+  "ideas_total": 366,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Evidence Pack\u2026",
+   "text": "Filed invention: AI Agent Incident Evidence Pack \u2014 72-Hour EU AI Act Compliance Kit",
+   "at": "2026-12-02T07:25:19Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Evidence Pack\u2026",
+   "text": "Filed invention: AI Agent Incident Evidence Pack \u2014 72-Hour EU AI Act Compliance Kit",
+   "at": "2026-12-02T07:24:06Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Incident Evidence Engine",
@@ -42,18 +54,6 @@
    "at": "2026-12-02T05:20:44Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
-   "at": "2026-12-02T05:19:58Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend Governance Playbo\u2026",
-   "text": "Filed invention: AI Agent Spend Governance Playbook for Enterprise Teams",
-   "at": "2026-12-02T01:06:53Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Evidence Package Genera\u2026",
    "text": "Filed invention: AI Agent Evidence Package Generator",
@@ -77,16 +77,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Evidence Pack \u2014 72-Hour EU AI Act Complia\u2026",
+    "at": "2026-12-02T07:24:06Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-02T05:19:58Z"
    },
    {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-02T04:10:51Z"
-   },
-   {
-    "title": "AI Agent Incident Response Toolkit",
-    "at": "2026-12-02T02:01:57Z"
    }
   ],
   "Vesper": [
@@ -161,16 +161,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Evidence Pack \u2014 72-Hour EU AI Act Complia\u2026",
+    "at": "2026-12-02T07:25:19Z"
+   },
+   {
     "title": "AI Agent Spend Governance Playbook for Enterprise Teams",
     "at": "2026-12-02T01:06:53Z"
    },
    {
     "title": "EU AI Act Article 15 Incident Response Playbook",
     "at": "2026-12-01T20:51:54Z"
-   },
-   {
-    "title": "AI Agent Immutable Audit Trail SDK",
-    "at": "2026-12-01T19:38:15Z"
    }
   ],
   "Sieve": [
@@ -232,20 +232,20 @@
  },
  "totals": {
   "Puck": 1631,
-  "Forge": 1899,
+  "Forge": 1900,
   "Vesper": 1612,
   "Lexicon": 1586,
   "Ultron": 1258,
   "Reel": 1694,
   "Cut": 1539,
-  "Stage": 1552,
+  "Stage": 1553,
   "Sieve": 1687,
   "Angle": 1162,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T07:15:41Z",
+ "last_activity": "2026-12-02T07:25:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
