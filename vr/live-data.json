@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-02T22:17:45.935713Z",
+ "generated_at": "2026-12-02T22:32:56.211682Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 277,
-  "ideas_total": 396,
+  "ideas_total": 397,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
+   "text": "Filed invention: EU AI Act Agent Incident Response Runbook",
+   "at": "2026-12-02T22:23:23Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Compliance Playbook: EU\u2026",
+   "text": "Filed invention: AI Agent Compliance Playbook: EU AI Act & Incident Response Kit",
+   "at": "2026-12-02T22:22:15Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Autopilot",
+   "text": "Filed invention: AI Agent Compliance Autopilot",
+   "at": "2026-12-02T22:18:32Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend & Permission Gove\u2026",
@@ -28,18 +46,6 @@
    "label": "Filed: EU AI Act Agent Registry Kit",
    "text": "Filed invention: EU AI Act Agent Registry Kit",
    "at": "2026-12-02T21:49:05Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Audit Evidence Pack",
-   "text": "Filed invention: AI Agent Audit Evidence Pack",
-   "at": "2026-12-02T20:11:55Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Enterprise AI Agent Incident Res\u2026",
-   "text": "Filed invention: Enterprise AI Agent Incident Response Playbook with IAM Connectors",
-   "at": "2026-12-02T19:18:43Z"
   },
   {
    "bot": "Stage",
@@ -64,16 +70,14 @@
    "label": "Filed: Agent-Telemetry Hash Notary",
    "text": "Filed invention: Agent-Telemetry Hash Notary",
    "at": "2026-12-02T16:14:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act High-Risk Agent Classi\u2026",
-   "text": "Filed invention: EU AI Act High-Risk Agent Classifier",
-   "at": "2026-12-02T13:13:01Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Compliance Playbook: EU AI Act & Incident Response\u2026",
+    "at": "2026-12-02T22:22:15Z"
+   },
    {
     "title": "Enterprise AI Agent Incident Response Playbook with IAM Con\u2026",
     "at": "2026-12-02T19:18:43Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act Article 14 Human-Oversight Failure Runbook Kit",
     "at": "2026-12-02T18:12:36Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Governance Hub",
-    "at": "2026-12-02T17:19:34Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Autopilot",
+    "at": "2026-12-02T22:18:32Z"
+   },
+   {
     "title": "AI Agent Audit Evidence Pack",
     "at": "2026-12-02T20:11:55Z"
    },
    {
     "title": "Agent Fleet Governance Runtime",
     "at": "2026-12-02T19:29:52Z"
-   },
-   {
-    "title": "Agent Compliance Adapter Layer",
-    "at": "2026-12-02T18:48:17Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Incident Response Runbook",
+    "at": "2026-12-02T22:23:23Z"
+   },
+   {
     "title": "EU AI Act High-Risk Agent Classifier",
     "at": "2026-12-02T13:13:01Z"
    },
    {
     "title": "EU AI Act Agent-Governance Audit CLI",
     "at": "2026-12-02T12:09:18Z"
-   },
-   {
-    "title": "Agent-Mesh EU AI Act Compliance Engine",
-    "at": "2026-12-02T11:02:12Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1638,
+  "Puck": 1639,
   "Forge": 1913,
   "Vesper": 1618,
   "Lexicon": 1595,
-  "Ultron": 1268,
+  "Ultron": 1269,
   "Reel": 1701,
-  "Cut": 1543,
+  "Cut": 1544,
   "Stage": 1562,
   "Sieve": 1695,
   "Angle": 1168,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T21:49:49Z",
+ "last_activity": "2026-12-02T22:23:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
