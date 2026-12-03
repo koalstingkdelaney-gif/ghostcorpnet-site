@@ -24,7 +24,14 @@ const expected = {
     "INSTALL / UPDATE",
     "world-connection.js",
     "renderRemoteWorld",
-    "moveVelocity"
+    "moveVelocity",
+    "GHOSTCORP ANATOMICAL INTELLIGENCE CORE",
+    "makeBrainHemisphere",
+    "SphereGeometry(1,112,80)",
+    "cerebellum",
+    "brainStem",
+    "spinalCord",
+    "brainRim"
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
