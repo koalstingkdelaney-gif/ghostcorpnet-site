@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T01:42:14.958962Z",
+ "generated_at": "2026-12-03T01:57:25.446824Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 282,
-  "ideas_total": 403,
+  "ideas_built": 283,
+  "ideas_total": 404,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 9 Risk Managem\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Risk Management System Kit",
+   "at": "2026-12-03T01:45:55Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
+   "at": "2026-12-03T01:45:24Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 14 Oversight E\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Oversight Evidence Pack",
+   "at": "2026-12-03T01:44:33Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Cost & Compliance Dashb\u2026",
@@ -22,12 +40,6 @@
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human Oversight Runbook Kit",
    "at": "2026-12-03T00:56:48Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
-   "at": "2026-12-03T00:52:20Z"
   },
   {
    "bot": "Cut",
@@ -48,22 +60,10 @@
    "at": "2026-12-02T23:44:21Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Runbook",
-   "at": "2026-12-02T22:56:11Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Agent Registry Kit",
    "text": "Filed invention: EU AI Act Agent Registry Kit",
    "at": "2026-12-02T21:49:24Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
-   "at": "2026-12-02T18:47:33Z"
   },
   {
    "bot": "Sieve",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 14 Oversight Evidence Pack",
+    "at": "2026-12-03T01:44:33Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-03T00:52:20Z"
    },
    {
     "title": "AI Agent Incident Response Tabletop Simulator",
     "at": "2026-12-02T22:55:18Z"
-   },
-   {
-    "title": "EU AI Act Agent Registry Kit",
-    "at": "2026-12-02T21:49:05Z"
    }
   ],
   "Vesper": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Runbook Kit",
+    "at": "2026-12-03T01:45:24Z"
+   },
+   {
     "title": "EU AI Act Agent Incident Response Runbook",
     "at": "2026-12-02T22:56:11Z"
    },
    {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-02T21:49:49Z"
-   },
-   {
-    "title": "AI Agent Incident Response Kit \u2014 EU AI Act Edition",
-    "at": "2026-12-02T16:47:32Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 9 Risk Management System Kit",
+    "at": "2026-12-03T01:45:55Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-02T18:47:33Z"
    },
    {
     "title": "AI Agent Permission & Spend Governance Kit",
     "at": "2026-12-02T16:47:58Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for AI Agents",
-    "at": "2026-12-02T15:38:13Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1641,
-  "Forge": 1915,
+  "Forge": 1916,
   "Vesper": 1618,
   "Lexicon": 1597,
   "Ultron": 1270,
-  "Reel": 1702,
+  "Reel": 1703,
   "Cut": 1546,
-  "Stage": 1562,
+  "Stage": 1563,
   "Sieve": 1695,
   "Angle": 1170,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T01:27:40Z",
+ "last_activity": "2026-12-03T01:45:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
