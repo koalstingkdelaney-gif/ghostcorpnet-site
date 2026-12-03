@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T02:12:34.738877Z",
+ "generated_at": "2026-12-03T02:27:43.827192Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 283,
-  "ideas_total": 404,
+  "ideas_built": 284,
+  "ideas_total": 405,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
+   "at": "2026-12-03T02:18:03Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 9 Risk Managem\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human Oversight Runbook Kit",
    "at": "2026-12-03T00:56:48Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Permission Matrix Build\u2026",
-   "text": "Filed invention: AI Agent Permission Matrix Builder",
-   "at": "2026-12-03T00:19:46Z"
   },
   {
    "bot": "Ultron",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Incident Response Playbook for EU AI Act Compliance",
+    "at": "2026-12-03T02:18:03Z"
+   },
+   {
     "title": "AI Agent Permission Matrix Builder",
     "at": "2026-12-03T00:19:46Z"
    },
    {
     "title": "EU AI Act Agent Incident Response Runbook",
     "at": "2026-12-02T23:29:56Z"
-   },
-   {
-    "title": "EU AI Act Agent Incident Response Runbook",
-    "at": "2026-12-02T22:23:23Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1597,
   "Ultron": 1270,
   "Reel": 1703,
-  "Cut": 1546,
+  "Cut": 1547,
   "Stage": 1563,
   "Sieve": 1695,
   "Angle": 1170,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T01:45:55Z",
+ "last_activity": "2026-12-03T02:18:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
