@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T08:49:56.076092Z",
+ "generated_at": "2026-12-03T09:05:07.581056Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12: Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Compliance Autopilot \u2014 Hosted Logging & Evidence Service",
+   "at": "2026-12-03T09:03:44Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 12: Incident R\u2026",
    "text": "Filed invention: EU AI Act Article 12: Incident Response Documentation Bundle",
    "at": "2026-12-03T08:09:44Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 12 Continuous\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Continuous Compliance Layer",
-   "at": "2026-12-03T07:39:03Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 12: Compliance Autopilot \u2014 Hosted Logging\u2026",
+    "at": "2026-12-03T09:03:44Z"
+   },
+   {
     "title": "EU AI Act Article 12 Continuous Compliance Layer",
     "at": "2026-12-03T07:39:03Z"
    },
    {
     "title": "Article 12 Evidence Engine",
     "at": "2026-12-03T06:52:11Z"
-   },
-   {
-    "title": "Article 12 Autopilot",
-    "at": "2026-12-03T06:10:09Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1918,
   "Vesper": 1619,
   "Lexicon": 1599,
-  "Ultron": 1275,
+  "Ultron": 1276,
   "Reel": 1706,
   "Cut": 1548,
   "Stage": 1566,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T08:42:26Z",
+ "last_activity": "2026-12-03T09:03:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
