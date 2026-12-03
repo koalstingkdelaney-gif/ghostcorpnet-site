@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T02:42:53.827650Z",
+ "generated_at": "2026-12-03T02:58:02.466779Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 284,
-  "ideas_total": 405,
+  "ideas_built": 285,
+  "ideas_total": 406,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Audit Log Validator for\u2026",
+   "text": "Filed invention: AI Agent Audit Log Validator for EU AI Act",
+   "at": "2026-12-03T02:51:17Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
    "at": "2026-12-03T02:18:03Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 9 Risk Managem\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Risk Management System Kit",
-   "at": "2026-12-03T01:45:55Z"
   },
   {
    "bot": "Reel",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Audit Log Validator for EU AI Act",
+    "at": "2026-12-03T02:51:17Z"
+   },
+   {
     "title": "EU AI Act Article 9 Risk Management System Kit",
     "at": "2026-12-03T01:45:55Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-02T18:47:33Z"
-   },
-   {
-    "title": "AI Agent Permission & Spend Governance Kit",
-    "at": "2026-12-02T16:47:58Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1270,
   "Reel": 1703,
   "Cut": 1547,
-  "Stage": 1563,
+  "Stage": 1564,
   "Sieve": 1695,
   "Angle": 1170,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T02:18:03Z",
+ "last_activity": "2026-12-03T02:51:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
