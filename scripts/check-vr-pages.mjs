@@ -31,7 +31,12 @@ const expected = {
     "cerebellum",
     "brainStem",
     "spinalCord",
-    "brainRim"
+    "brainRim",
+    "navigator.getGamepads",
+    "gcReadStandardGamepad",
+    "mapping==='standard'",
+    "GAMEPAD CONNECTED",
+    "gcGamepadPressed"
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
