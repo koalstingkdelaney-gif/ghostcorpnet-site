@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T22:10:39.789494Z",
+ "generated_at": "2026-12-03T22:25:53.095109Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 307,
-  "ideas_total": 444,
+  "ideas_total": 445,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Governed Agent Mesh Starter Kit",
+   "text": "Filed invention: Governed Agent Mesh Starter Kit",
+   "at": "2026-12-03T22:16:49Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 23 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 23 Incident Response Kit for High-Risk AI Systems",
+   "at": "2026-12-03T22:15:58Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 11 Compliance\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook with Live Log Capture",
    "at": "2026-12-03T21:29:01Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Gumroad Link Verifier for Ghostc\u2026",
-   "text": "Filed invention: Gumroad Link Verifier for Ghostcorpnet",
-   "at": "2026-12-03T21:28:05Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook: From Alert to Evidence in 30 Minutes",
-   "at": "2026-12-03T21:27:17Z"
   },
   {
    "bot": "Sieve",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 23 Incident Response Kit for High-Risk AI\u2026",
+    "at": "2026-12-03T22:15:58Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook: From Alert to Evidence\u2026",
     "at": "2026-12-03T21:27:17Z"
    },
    {
     "title": "EU AI Act Article 11 Audit-Trail Generator Kit",
     "at": "2026-12-03T20:20:10Z"
-   },
-   {
-    "title": "EU AI Act Transparency Record Generator",
-    "at": "2026-12-03T17:38:58Z"
    }
   ],
   "Vesper": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Governed Agent Mesh Starter Kit",
+    "at": "2026-12-03T22:16:49Z"
+   },
+   {
     "title": "Gumroad Link Verifier for Ghostcorpnet",
     "at": "2026-12-03T21:28:05Z"
    },
    {
     "title": "Gumroad Link Verifier for Ghostcorpnet",
     "at": "2026-12-03T20:21:35Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Incident Response & Logging Audit Kit",
-    "at": "2026-12-03T12:20:09Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1650,
-  "Forge": 1925,
+  "Forge": 1926,
   "Vesper": 1622,
   "Lexicon": 1607,
   "Ultron": 1286,
-  "Reel": 1711,
+  "Reel": 1712,
   "Cut": 1554,
   "Stage": 1574,
   "Sieve": 1705,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T21:43:41Z",
+ "last_activity": "2026-12-03T22:16:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
