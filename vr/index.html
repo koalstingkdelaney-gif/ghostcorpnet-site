@@ -32,7 +32,7 @@ button:hover,a.btn:hover{transform:translateY(-2px);border-color:var(--cyan);bac
 #hint{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-size:10px;color:#9bb8cb;text-align:center;white-space:nowrap}
 @media(max-width:680px){.bottom{align-items:stretch;flex-direction:column}.welcome{max-width:100%}.controls{justify-content:flex-start}.status{max-width:44vw;font-size:9px}.brand strong{font-size:10px}}
 @media(hover:none){button:hover{transform:none}}
-#devPanel{position:fixed;z-index:20;inset:4% 3%;display:none;pointer-events:auto;background:rgba(5,12,23,.98);border:1px solid #6cecff;border-radius:16px;padding:12px;color:#eaf5ff;overflow:auto}#devPanel.open{display:flex;flex-direction:column;gap:9px}#devPanel header,.devActions{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:space-between}#devPanel h2{font:800 13px system-ui;color:#6cecff;margin:0}#devPanel button,#devPanel a{font:700 11px system-ui;color:#eaf5ff;background:#102b42;border:1px solid #39718b;border-radius:8px;padding:10px;text-decoration:none;min-height:38px}#devPanel textarea{width:100%;min-height:40vh;flex:1;background:#050a12;color:#d8f4ff;border:1px solid #31546a;border-radius:10px;padding:12px;font:13px/1.5 monospace;tab-size:2}#devPanel .devNote{font:11px/1.4 system-ui;color:#9eb5c9}#devPanel iframe{width:100%;height:20vh;border:1px solid #31546a;background:white}#devPanel input{background:#050a12;color:white;border:1px solid #31546a;padding:8px;min-width:0}@media(max-width:680px){#devPanel{inset:2%}#devPanel textarea{min-height:34vh}}
+#memoryArchive{position:fixed;z-index:25;inset:3% 3%;display:none;pointer-events:auto;background:rgba(4,11,22,.985);border:1px solid #6cecff;border-radius:16px;padding:14px;color:#eaf5ff;overflow:hidden;box-shadow:0 24px 90px rgba(0,0,0,.72)}#memoryArchive.open{display:flex;flex-direction:column;gap:10px}#memoryArchive header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}#memoryArchive h2{font:800 17px system-ui;color:#6cecff;margin:2px 0 4px}#memoryArchive p{font:12px/1.45 system-ui;color:#a9bfd1;margin:0}#memoryArchive button,#memoryArchive a,#memoryArchive label{font:700 11px system-ui;color:#eaf5ff;background:#102b42;border:1px solid #39718b;border-radius:8px;padding:9px 11px;text-decoration:none;min-height:38px;cursor:pointer}#memoryArchive input[type=search]{min-width:150px;flex:1;background:#050a12;color:white;border:1px solid #31546a;border-radius:8px;padding:9px;font:13px system-ui}#memoryArchive input[type=file]{display:none}#memoryArchive .memoryToolbar{display:flex;gap:7px;flex-wrap:wrap;align-items:center}#memoryStatus{min-height:18px;color:#8edfff!important}#memoryLayout{display:grid;grid-template-columns:minmax(220px,34%) minmax(0,1fr);gap:10px;min-height:0;flex:1}#memoryList{overflow:auto;display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}#memoryList button{width:100%;text-align:left;display:block;background:#0a1a2a}#memoryList button strong{display:block;font-size:12px;color:#eaf5ff}#memoryList button small{display:block;font-size:10px;color:#9db5c9;margin-top:4px}#memoryDetail{overflow:auto;border:1px solid #24445a;border-radius:10px;padding:12px;background:#071321;min-width:0}#memoryDetail h3{font:700 14px system-ui;color:#6cecff;margin:0 0 8px}#memoryDetail .memoryMessage{border-top:1px solid #1c3549;padding:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}#memoryDetail .memoryMessage strong{font:700 10px system-ui;color:#75dfff;text-transform:uppercase}#memoryDetail .memoryMessage p{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0;color:#e1edf6;font:12px/1.5 system-ui}#memoryDetail .memoryDanger{border-color:#8b4c58;background:#401d2a}@media(max-width:680px){#memoryArchive{inset:2%;padding:10px}#memoryLayout{grid-template-columns:1fr;grid-template-rows:minmax(130px,35%) minmax(0,1fr)}#memoryList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#memoryArchive h2{font-size:14px}}#devPanel{position:fixed;z-index:20;inset:4% 3%;display:none;pointer-events:auto;background:rgba(5,12,23,.98);border:1px solid #6cecff;border-radius:16px;padding:12px;color:#eaf5ff;overflow:auto}#devPanel.open{display:flex;flex-direction:column;gap:9px}#devPanel header,.devActions{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:space-between}#devPanel h2{font:800 13px system-ui;color:#6cecff;margin:0}#devPanel button,#devPanel a{font:700 11px system-ui;color:#eaf5ff;background:#102b42;border:1px solid #39718b;border-radius:8px;padding:10px;text-decoration:none;min-height:38px}#devPanel textarea{width:100%;min-height:40vh;flex:1;background:#050a12;color:#d8f4ff;border:1px solid #31546a;border-radius:10px;padding:12px;font:13px/1.5 monospace;tab-size:2}#devPanel .devNote{font:11px/1.4 system-ui;color:#9eb5c9}#devPanel iframe{width:100%;height:20vh;border:1px solid #31546a;background:white}#devPanel input{background:#050a12;color:white;border:1px solid #31546a;padding:8px;min-width:0}@media(max-width:680px){#devPanel{inset:2%}#devPanel textarea{min-height:34vh}}
 /* GHOSTCORP VISUAL SYSTEM V3 — cinematic depth treatment, Quest-safe and GPU-light. */
 #stage::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse at 50% 46%,transparent 42%,rgba(2,7,16,.18) 76%,rgba(1,4,12,.52) 120%),linear-gradient(180deg,rgba(30,93,130,.08),transparent 28%,transparent 76%,rgba(1,8,18,.22));mix-blend-mode:screen;}
 #stage::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:2;opacity:.11;background:repeating-linear-gradient(0deg,rgba(175,231,255,.16) 0,rgba(175,231,255,.16) 1px,transparent 1px,transparent 5px);}
@@ -52,7 +52,7 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
  <div class="bottom">
   <section class="glass welcome"><div class="eyebrow" id="eyebrow">WELCOME · OWNER EXPERIENCE</div><h1 id="heading">A business world beyond the screen.</h1><p id="copy">This is the GhostCorp business world — walk the Brand District, meet the fleet on the Fleet Deck, and open the store, services, and articles. Every part of the business is reachable from inside here. Live agent data stays locked until the private backend is deployed; the roster you see is the real crew, shown on standby.</p></section>
   <div class="controls">
-   <button id="installApp">INSTALL / UPDATE</button><button id="map">DEPARTMENTS</button><button id="devOpen">DEV WORKBENCH</button><a class="btn" href="./chat.html">GHOSTCORP AI CHAT</a><a class="btn" href="./action-center.html">ACTION CENTER</a><button id="reset">RECENTER</button><button id="enter" class="primary">ENTER QUEST VR</button><a class="btn" href="/">WEBSITE</a>
+   <button id="installApp">INSTALL / UPDATE</button><button id="map">DEPARTMENTS</button><button id="memoryOpen">MEMORY ARCHIVE</button><button id="devOpen">DEV WORKBENCH</button><a class="btn" href="./chat.html">GHOSTCORP AI CHAT</a><a class="btn" href="./action-center.html">ACTION CENTER</a><button id="reset">RECENTER</button><button id="enter" class="primary">ENTER QUEST VR</button><a class="btn" href="/">WEBSITE</a>
   </div>
  </div>
  <div id="hint">QUEST 3 · Point + Trigger: tools/portals · Trigger at floor: teleport · Left stick: move · Right stick: snap turn</div>
@@ -69,6 +69,12 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
  <button data-room="fleet">Fleet Deck<small>Bot quarters · roster</small></button>
  </div></section>
 <section id="detail" class="glass" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="eyebrow">GHOSTCORP DIRECTORY</div><h2 id="detailTitle"></h2><p id="detailCopy"></p><div id="taskBox" hidden><label id="taskLabel" for="taskText">SEND A TASK</label><textarea id="taskText" rows="3" maxlength="500" placeholder="Tell Jarvis or this agent what to do…"></textarea><div class="row"><button id="taskSend" class="primary">SEND TASK</button></div><p id="taskStatus"></p></div><div class="row"><button id="visit" class="primary">VISIT LOCATION</button><button id="close">CLOSE</button></div></section>
+<section id="memoryArchive" class="glass" role="dialog" aria-modal="true" aria-labelledby="memoryTitle" hidden>
+ <header><div><div class="eyebrow">ANATOMICAL INTELLIGENCE CORE · OWNER ONLY</div><h2 id="memoryTitle">GHOSTCORP CONVERSATION ARCHIVE</h2><p>Import an official ChatGPT export or inspect conversations already stored in the encrypted owner archive.</p></div><button id="memoryClose">CLOSE</button></header>
+ <div class="memoryToolbar"><button id="memoryRefresh">REFRESH</button><a id="memorySignIn" href="/auth/github/start">OWNER SIGN-IN</a><label for="memoryImport">IMPORT CHATGPT EXPORT<input id="memoryImport" type="file" accept=".json,application/json"></label><input id="memorySearch" type="search" placeholder="Search imported titles…" aria-label="Search conversation titles"></div>
+ <p id="memoryStatus" role="status" aria-live="polite">Archive is owner-only. Sign in to load conversations.</p>
+ <div id="memoryLayout"><ul id="memoryList" aria-label="Archived conversations"></ul><article id="memoryDetail"><p>Select a conversation to inspect its original transcript.</p></article></div>
+</section>
 <section id="devPanel" aria-label="GhostCorp VR developer workbench"><header><h2>GHOSTCORP / VR DEVELOPER WORKBENCH</h2><div class="devActions"><button id="devSave">SAVE DRAFT</button><button id="devDownload">DOWNLOAD FILE</button><button id="devPreview">PREVIEW</button><a href="https://github.dev/koalstingkdelaney-gif/ghostcorpnet-site/blob/main/vr/index.html" target="_blank" rel="noopener">OPEN GITHUB EDITOR</a><button id="devClose">CLOSE</button></div></header><div class="devActions"><label class="devNote" for="devFilename">File</label><input id="devFilename" value="index.html" maxlength="80"><span id="devState" class="devNote">Local draft · not published</span></div><textarea id="devCode" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor"></textarea><div class="devNote">Edit and preview local drafts here. To publish a website update, open the exact VR source in GitHub Editor, sign in, commit your change, and let the existing Pages workflow deploy it. Never paste access tokens into this editor. Local drafts do not change the live site.</div><iframe id="devPreviewFrame" title="Sandboxed project preview" sandbox="allow-scripts"></iframe></section><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from 'three';
@@ -1187,6 +1193,135 @@ function visitRoom(key){
  $('#eyebrow').textContent=room.eyebrow;$('#heading').textContent=room.title;$('#copy').textContent=room.copy;
  status.textContent='LOCATION · '+room.title.toUpperCase();
 }
+
+const memoryArchivePanel=document.getElementById('memoryArchive');
+const memoryList=document.getElementById('memoryList');
+const memoryDetail=document.getElementById('memoryDetail');
+const memoryStatus=document.getElementById('memoryStatus');
+const memorySearch=document.getElementById('memorySearch');
+let gcMemoryItems=[];
+function gcMemoryStatus(message){if(memoryStatus)memoryStatus.textContent=message;}
+async function gcMemoryApi(path,options={}){
+ const init={credentials:'same-origin',...options};
+ if(init.body)init.headers={...(init.headers||{}),'Content-Type':'application/json'};
+ const response=await fetch(path,init);
+ let data={};try{data=await response.json()}catch{}
+ if(!response.ok){const error=new Error(data.detail||('Request failed · '+response.status));error.status=response.status;throw error;}
+ return data;
+}
+function gcRenderMemoryList(){
+ if(!memoryList)return;
+ memoryList.replaceChildren();
+ const term=(memorySearch?.value||'').trim().toLowerCase();
+ const visible=gcMemoryItems.filter(item=>!term||item.title.toLowerCase().includes(term));
+ for(const item of visible){
+  const li=document.createElement('li'),button=document.createElement('button');
+  const title=document.createElement('strong'),meta=document.createElement('small');
+  title.textContent=item.title;meta.textContent=(item.source||'archive')+' · '+item.message_count+' messages';
+  button.append(title,meta);button.addEventListener('click',()=>gcOpenMemoryConversation(item.id));li.append(button);memoryList.append(li);
+ }
+ if(!visible.length){const empty=document.createElement('li');empty.textContent=term?'No matching conversation titles.':'No conversations imported yet.';memoryList.append(empty);}
+}
+async function gcRefreshMemoryArchive(){
+ gcMemoryStatus('Connecting to the private conversation archive…');
+ try{
+  const result=await gcMemoryApi('/api/vr/conversations?limit=100&offset=0');
+  gcMemoryItems=result.items||[];gcRenderMemoryList();
+  gcMemoryStatus(result.total+' archived conversations · owner session active');
+ }catch(error){
+  gcMemoryItems=[];gcRenderMemoryList();
+  gcMemoryStatus(error.status===401?'Owner sign-in required. Use OWNER SIGN-IN to connect this browser.':error.status===503?'Archive unavailable. Configure the backend and GHOSTCORP_ARCHIVE_ENCRYPTION_KEY.':error.message);
+ }
+}
+async function gcOpenMemoryConversation(id){
+ memoryDetail.replaceChildren();
+ const loading=document.createElement('p');loading.textContent='Decrypting owner-authorized transcript…';memoryDetail.append(loading);
+ try{
+  const result=await gcMemoryApi('/api/vr/conversations/'+encodeURIComponent(id));
+  const meta=result.conversation||{},heading=document.createElement('h3'),info=document.createElement('p');
+  heading.textContent=meta.title||'Conversation';info.textContent=(meta.source||'archive')+' · '+meta.message_count+' messages · '+(meta.started_at||'Original date unavailable');
+  memoryDetail.replaceChildren(heading,info);
+  const remove=document.createElement('button');remove.textContent='DELETE ARCHIVED CONVERSATION';remove.className='memoryDanger';
+  remove.addEventListener('click',async()=>{
+   if(!confirm('Delete this archived conversation? This removes its encrypted transcript from GhostCorp.'))return;
+   try{await gcMemoryApi('/api/vr/conversations/'+encodeURIComponent(id),{method:'DELETE'});gcMemoryStatus('Conversation deleted.');memoryDetail.replaceChildren();await gcRefreshMemoryArchive();}
+   catch(error){gcMemoryStatus(error.message);}
+  });
+  memoryDetail.append(remove);
+  for(const message of result.messages||[]){
+   const block=document.createElement('section'),role=document.createElement('strong'),text=document.createElement('p');
+   block.className='memoryMessage';role.textContent=message.role||'message';text.textContent=message.content||'';
+   block.append(role,text);memoryDetail.append(block);
+  }
+ }catch(error){memoryDetail.replaceChildren();const message=document.createElement('p');message.textContent=error.message;memoryDetail.append(message);gcMemoryStatus(error.message);}
+}
+function gcParseChatExportConversation(conversation){
+ const id=conversation.id||conversation.conversation_id||conversation.uuid;
+ if(!id)return null;
+ const mapping=conversation.mapping||{};
+ const nodes=Object.entries(mapping).map(([nodeId,node])=>({nodeId,node})).filter(x=>x.node?.message);
+ nodes.sort((a,b)=>(Number(a.node.message.create_time||a.node.create_time||0)-Number(b.node.message.create_time||b.node.create_time||0))||a.nodeId.localeCompare(b.nodeId));
+ const messages=[];
+ for(const entry of nodes){
+  const message=entry.node.message,author=message.author||{},rawRole=String(author.role||'');
+  const role=['system','developer','user','assistant'].includes(rawRole)?rawRole:(['tool','function'].includes(rawRole)?'tool':null);
+  if(!role)continue;
+  const content=message.content||{};
+  const parts=Array.isArray(content.parts)?content.parts.filter(part=>typeof part==='string'):[];
+  const text=parts.length?parts.join('\n'):(typeof content.text==='string'?content.text:'');
+  if(!text.trim())continue;
+  if(text.length>12000)throw new Error('A message in "'+(conversation.title||id)+'" exceeds the 12,000-character import limit.');
+  messages.push({role,content:text});
+ }
+ if(!messages.length)return null;
+ if(messages.length>500)throw new Error('Conversation "'+(conversation.title||id)+'" exceeds the 500-message import limit.');
+ const timestamp=Number(conversation.create_time||conversation.update_time||0);
+ const started_at=timestamp>0?new Date(timestamp*1000).toISOString():null;
+ return {source:'chatgpt_export',external_id:String(id),title:String(conversation.title||'Untitled conversation').slice(0,300),started_at,messages};
+}
+async function gcImportChatExport(file){
+ if(!file)return;
+ if(file.size>100*1024*1024){gcMemoryStatus('Export exceeds the 100 MiB browser import limit.');return;}
+ gcMemoryStatus('Reading ChatGPT export…');
+ try{
+  const parsed=JSON.parse(await file.text());
+  const conversations=Array.isArray(parsed)?parsed:(Array.isArray(parsed.conversations)?parsed.conversations:null);
+  if(!conversations)throw new Error('Expected a ChatGPT export JSON array or an object containing conversations[].');
+  let imported=0,duplicates=0,skipped=0,failed=0;
+  for(let i=0;i<conversations.length;i++){
+   let normalized;
+   try{normalized=gcParseChatExportConversation(conversations[i]);}
+   catch(error){failed++;gcMemoryStatus('Import stopped at conversation '+(i+1)+': '+error.message);break;}
+   if(!normalized){skipped++;continue;}
+   try{
+    const result=await gcMemoryApi('/api/vr/conversations',{method:'POST',body:JSON.stringify(normalized)});
+    if(result.duplicate)duplicates++;else imported++;
+   }catch(error){
+    failed++;gcMemoryStatus('Import stopped at conversation '+(i+1)+': '+error.message);break;
+   }
+   if((i+1)%10===0||i===conversations.length-1)gcMemoryStatus('Importing '+(i+1)+' / '+conversations.length+' · '+imported+' new · '+duplicates+' already present');
+  }
+  gcMemoryStatus('Import finished · '+imported+' new · '+duplicates+' duplicates · '+skipped+' empty/non-text · '+failed+' errors');
+  await gcRefreshMemoryArchive();
+ }catch(error){gcMemoryStatus('Import failed: '+error.message);}
+}
+function openMemoryArchive(){
+ if(!memoryArchivePanel)return;
+ detail.classList.remove('open');nav.classList.remove('open');
+ memoryArchivePanel.hidden=false;memoryArchivePanel.classList.add('open');
+ gcRefreshMemoryArchive();
+}
+function closeMemoryArchive(){
+ if(!memoryArchivePanel)return;
+ memoryArchivePanel.classList.remove('open');memoryArchivePanel.hidden=true;
+}
+document.getElementById('memoryOpen')?.addEventListener('click',openMemoryArchive);
+document.getElementById('memoryClose')?.addEventListener('click',closeMemoryArchive);
+document.getElementById('memoryRefresh')?.addEventListener('click',gcRefreshMemoryArchive);
+memorySearch?.addEventListener('input',gcRenderMemoryList);
+document.getElementById('memoryImport')?.addEventListener('change',event=>{
+ const file=event.target.files?.[0];gcImportChatExport(file);event.target.value='';
+});
 function interact(origin,direction){
  raycaster.set(origin,direction);
  const toolHit=raycaster.intersectObjects(workspaceTargets,false)[0];
@@ -1196,7 +1331,7 @@ function interact(origin,direction){
  const botHit=raycaster.intersectObjects(botTargets,false)[0];
  if(botHit){openDetail(botHit.object.userData);return;}
  const brainHit=raycaster.intersectObjects(brainTargets,false)[0];
- if(brainHit){openDetail({type:'hivemind'});return;}
+ if(brainHit){openMemoryArchive();return;}
  const hit=raycaster.intersectObjects(interactables,false)[0];
  if(hit){const key=hit.object.userData.key;if(rooms[key]?.locked)openDetail(hit.object.userData);else visitRoom(key);return;}
  const groundHit=raycaster.intersectObject(floor,false)[0];
@@ -1211,7 +1346,7 @@ $('#visit').onclick=()=>{const url=$('#visit').dataset.url;if(url){navigateFromW
 nav.querySelectorAll('[data-room]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.room;openDetail({key:k});}));
 $('#reset').onclick=()=>{rig.position.set(0,0,0);rig.rotation.set(0,0,0);camera.position.set(0,1.68,13);camera.rotation.set(0,0,0);detail.classList.remove('open');nav.classList.remove('open');};
 renderer.domElement.addEventListener('pointerdown',e=>{if(renderer.xr.isPresenting)return;const p=new THREE.Vector2(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);raycaster.setFromCamera(p,camera);interact(raycaster.ray.origin,raycaster.ray.direction)});
-const keys={};addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key==='Escape'){detail.classList.remove('open');nav.classList.remove('open')}});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
+const keys={};addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key==='Escape'){detail.classList.remove('open');nav.classList.remove('open');closeMemoryArchive()}});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
 let last=performance.now(),turnCooldown=0;
 let moveVelocity=new THREE.Vector3(),jumpWasDown=false;
 const gcGamepadButtonState=new Map();
