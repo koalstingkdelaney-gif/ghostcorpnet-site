@@ -142,7 +142,7 @@ def auth_logout():
 
 class ConversationMessage(BaseModel):
     role: Literal["system", "developer", "user", "assistant", "tool"]
-    content: str = Field(min_length=1, max_length=50000)
+    content: str = Field(min_length=1, max_length=12000)
 
 
 class ConversationImport(BaseModel):
@@ -150,7 +150,7 @@ class ConversationImport(BaseModel):
     external_id: str = Field(min_length=1, max_length=200)
     title: str = Field(min_length=1, max_length=300)
     started_at: str | None = Field(default=None, max_length=80)
-    messages: list[ConversationMessage] = Field(min_length=1, max_length=1000)
+    messages: list[ConversationMessage] = Field(min_length=1, max_length=500)
 
 
 def archive_cipher():
@@ -181,8 +181,11 @@ def import_conversation(body: ConversationImport, request: Request, response: Re
         raise HTTPException(status_code=422, detail="Conversation title cannot be blank")
     messages = [item.model_dump() for item in body.messages]
     plaintext = json.dumps(messages, ensure_ascii=False, separators=(",", ":"))
-    content_hash = hashlib.sha256(plaintext.encode("utf-8")).hexdigest()
-    encrypted = cipher.encrypt(plaintext.encode("utf-8")).decode("ascii")
+    plaintext_bytes = plaintext.encode("utf-8")
+    if len(plaintext_bytes) > 5 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail="Conversation exceeds the 5 MiB import limit")
+    content_hash = hashlib.sha256(plaintext_bytes).hexdigest()
+    encrypted = cipher.encrypt(plaintext_bytes).decode("ascii")
     conversation_id = secrets.token_urlsafe(18)
     now = time.time()
     conn = db()
