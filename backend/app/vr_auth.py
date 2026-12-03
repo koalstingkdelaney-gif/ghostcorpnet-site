@@ -180,19 +180,23 @@ def import_conversation(body: ConversationImport, request: Request, response: Re
     if not title:
         raise HTTPException(status_code=422, detail="Conversation title cannot be blank")
     messages = [item.model_dump() for item in body.messages]
-    plaintext = json.dumps(messages, ensure_ascii=False, separators=(",", ":"))
+    archive_data = {"external_id": body.external_id, "title": title,
+                    "started_at": body.started_at, "messages": messages}
+    plaintext = json.dumps(archive_data, ensure_ascii=False, separators=(",", ":"))
     plaintext_bytes = plaintext.encode("utf-8")
     if len(plaintext_bytes) > 5 * 1024 * 1024:
         raise HTTPException(status_code=413, detail="Conversation exceeds the 5 MiB import limit")
     content_hash = hashlib.sha256(plaintext_bytes).hexdigest()
+    external_id_hash = hashlib.sha256((body.source + "\\0" + body.external_id).encode("utf-8")).hexdigest()
     encrypted = cipher.encrypt(plaintext_bytes).decode("ascii")
     conversation_id = secrets.token_urlsafe(18)
     now = time.time()
     conn = db()
     try:
+        conn.execute("BEGIN IMMEDIATE")
         existing = conn.execute(
-            "SELECT id,content_sha256,message_count,created_at FROM conversations WHERE source=? AND external_id=?",
-            (body.source, body.external_id)
+            "SELECT id,content_sha256,message_count,created_at FROM conversations WHERE source=? AND external_id_hash=?",
+            (body.source, external_id_hash)
         ).fetchone()
         if existing:
             if not hmac.compare_digest(existing["content_sha256"], content_hash):
@@ -201,10 +205,9 @@ def import_conversation(body: ConversationImport, request: Request, response: Re
             return {"conversation_id": existing["id"], "duplicate": True,
                     "message_count": existing["message_count"], "created_at": existing["created_at"]}
         conn.execute(
-            """INSERT INTO conversations(id,source,external_id,title,started_at,message_count,
-               content_sha256,ciphertext,created_at) VALUES(?,?,?,?,?,?,?,?,?)""",
-            (conversation_id, body.source, body.external_id, title, body.started_at,
-             len(messages), content_hash, encrypted, now)
+            """INSERT INTO conversations(id,source,external_id_hash,message_count,
+               content_sha256,ciphertext,created_at) VALUES(?,?,?,?,?,?,?)""",
+            (conversation_id, body.source, external_id_hash, len(messages), content_hash, encrypted, now)
         )
         event_id, correlation_id = secrets.token_hex(16), secrets.token_hex(16)
         conn.execute(
@@ -230,15 +233,29 @@ def list_conversations(request: Request, limit: int = 50, offset: int = 0):
     conn = db()
     try:
         rows = conn.execute(
-            """SELECT id,source,external_id,title,started_at,message_count,content_sha256,created_at
+            """SELECT id,source,message_count,content_sha256,ciphertext,created_at
                FROM conversations ORDER BY created_at DESC,id LIMIT ? OFFSET ?""",
             (limit, offset)
         ).fetchall()
         total = conn.execute("SELECT COUNT(*) AS n FROM conversations").fetchone()["n"]
     finally:
         conn.close()
-    return {"items": [dict(row) for row in rows], "total": total,
-            "limit": limit, "offset": offset}
+    cipher = archive_cipher()
+    if cipher is None:
+        raise HTTPException(status_code=503, detail="Encrypted conversation archive is not configured")
+    items = []
+    for row in rows:
+        try:
+            archive_data = json.loads(cipher.decrypt(row["ciphertext"].encode("ascii")))
+        except (InvalidToken, ValueError, json.JSONDecodeError):
+            raise HTTPException(status_code=503, detail="Archive key does not match stored conversation data")
+        items.append({
+            "id": row["id"], "source": row["source"], "title": archive_data["title"],
+            "external_id": archive_data["external_id"], "started_at": archive_data["started_at"],
+            "message_count": row["message_count"], "content_sha256": row["content_sha256"],
+            "created_at": row["created_at"]
+        })
+    return {"items": items, "total": total, "limit": limit, "offset": offset}
 
 
 @router.get("/api/vr/conversations/{conversation_id}")
@@ -256,13 +273,15 @@ def get_conversation(conversation_id: str, request: Request):
         raise HTTPException(status_code=404, detail="Conversation not found")
     try:
         plaintext = cipher.decrypt(row["ciphertext"].encode("ascii"))
-        messages = json.loads(plaintext)
+        archive_data = json.loads(plaintext)
     except (InvalidToken, ValueError, json.JSONDecodeError):
         raise HTTPException(status_code=503, detail="Archive key does not match stored conversation data")
-    return {"conversation": {key: row[key] for key in (
-        "id", "source", "external_id", "title", "started_at", "message_count",
-        "content_sha256", "created_at"
-    )}, "messages": messages}
+    return {"conversation": {
+        "id": row["id"], "source": row["source"],
+        "external_id": archive_data["external_id"], "title": archive_data["title"],
+        "started_at": archive_data["started_at"], "message_count": row["message_count"],
+        "content_sha256": row["content_sha256"], "created_at": row["created_at"]
+    }, "messages": archive_data["messages"]}
 
 
 @router.delete("/api/vr/conversations/{conversation_id}")
