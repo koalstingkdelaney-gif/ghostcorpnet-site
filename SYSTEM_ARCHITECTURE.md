@@ -19,7 +19,8 @@ GhostCorp is one operating system with multiple connected surfaces—not a colle
 5. AI model router: local models first when available; approved free quotas as optional burst capacity; explicit quota/rate-limit tracking; no paid fallback. Model outputs are artifacts/checkpoints, not the only copy of memory.
 6. Persistent data: durable database for users, permissions, tasks, checkpoints, world revisions, agent state, research artifacts, and audit events. Backups are encrypted; secrets and customer data are never committed to Git.
 7. Capability/integration layer: provider adapters, tool permissions, health checks, and evidence records. No third-party compute or accounts without the owner's/provider's authorization.
-8. Build/release pipeline: one source of truth, automated lint/test/build, artifact versioning, staged deployment, health checks, and rollback. Website edits and VR updates flow through the same release process.
+8. Agent memory and treasury vault: one server-side service with separate, least-privilege namespaces for memory, work artifacts, credential references, wallet metadata, and double-entry treasury ledgers. Raw secrets and signing keys never enter model context or client code.
+9. Build/release pipeline: one source of truth, automated lint/test/build, artifact versioning, staged deployment, health checks, and rollback. Website edits and VR updates flow through the same release process.
 
 ## Movement and visual quality are first-class features
 The VR client should have responsive, high-speed locomotion: smooth stick movement, sprint, air control, jump, momentum-aware acceleration/deceleration, and optional dash. Include comfort controls: snap/smooth turning, vignette, seated mode, and adjustable speed. Fast movement must not cause motion sickness by default. The visual pass follows the locomotion foundation: coherent art direction, high-quality lighting/materials, environmental depth, readable wayfinding, optimized geometry, animation, restrained particles, and Quest performance budgets. Do not copy another game's assets or distinctive design.
@@ -78,3 +79,50 @@ A feature is not working because a file exists. It must have:
 - Docker packaging and operational setup documentation are present.
 - These files have been fetched back from GitHub to verify their contents.
 - CI execution, live deployment, persistent production storage, Quest-client integration, and end-to-end operation are NOT yet verified. GitHub Actions is a test runner, not the always-on backend host.
+
+
+## Agent Memory and Treasury Vault
+
+The vault is a private backend capability shared by Jarvis and approved agents. It is not a public VR room, a shared password folder, or a wallet that every agent can freely drain. The VR interface is only a view into server-authorized vault operations; the backend remains the authority.
+
+### Separate data compartments
+
+- **Memory:** durable agent-specific memories, goals, task checkpoints, decisions, and learned operating notes. Store provenance, source, creation time, expiry/retention policy, confidence, and access scope. Agents may read only their own memory plus explicitly shared project knowledge.
+- **Work artifacts:** plans, code patches, research, test evidence, and generated assets. Each artifact has an owner, project, version, integrity hash, classification, and retention state.
+- **Credential references:** store provider/secret-manager references and metadata only. Do not store plaintext passwords, API tokens, recovery phrases, or private keys in memory records, logs, browser storage, prompts, or Git.
+- **Wallet registry:** record agent-to-wallet ownership, chain/network, public address, signer type, policy, spending limits, and lifecycle state. This registry is not the wallet key store.
+- **Treasury ledger:** keep separate double-entry ledgers for each agent/business, with pending, available, reserved, settled, refunded, and disputed balances. Reconcile only from provider- or chain-confirmed events.
+
+### Wallet and key custody
+
+- Give each approved business agent a separate wallet identity and address where the selected chain and wallet provider support it. Do not reuse addresses merely for convenience.
+- Prefer non-custodial signing or a policy-enforcing signer. Private keys or seed phrases must be generated and protected in an appropriate secure signing boundary; they must never be returned to an LLM, browser, VR client, public repository, or ordinary application logs.
+- The vault may hold encrypted key material only where the selected custody design supports it safely. Use envelope encryption, key rotation, strict service identity, and an owner-controlled recovery path. A signer should accept a narrowly scoped transaction request and return a signature/result, not disclose the key.
+- Require owner approval or a separately approved policy for first wallet creation, ownership changes, large transfers, contract interactions, chain bridging, swaps, and recovery actions. Enforce per-agent and per-business limits, daily caps, allowlists, and a global kill switch.
+- A blockchain address is generally publicly observable. Separate addresses improve compartmentalization but do not make on-chain activity anonymous. Do not promise an invisible or untraceable wallet.
+
+### Identity and provider constraints
+
+- Prefer tools and wallet infrastructure that agents can actually call through documented APIs, supported SDKs, and authorized service credentials. Record capability evidence and test connectivity before advertising an integration as available.
+- Use self-custody and providers that do not require identity checks where legally available and supported. Never evade KYC/AML, sanctions screening, age restrictions, tax reporting, provider terms, or account-ownership rules. Fiat on-ramps, exchanges, custodians, and payout providers may require human identity verification even when a wallet itself does not.
+- Agents may not create accounts by impersonating people, borrow another person's identity, bypass verification, or use third-party infrastructure without permission. If a provider requires human action, mark the capability blocked pending that action rather than pretending it is automated.
+- Keep owner distributions and business treasury settlement distinct from agent operating wallets. A crypto-to-fiat payout is complete only after the provider confirms settlement to the owner's authorized destination.
+
+### Memory and financial isolation
+
+- Agent A cannot read Agent B's private memory, wallet metadata, credentials, or transaction history unless a narrowly scoped share grant exists. Revocation takes effect on the next authorization check.
+- Business staff/visitor accounts, public VR visitors, Community members, and public showcase agents cannot access owner vault routes or private treasury data.
+- Every read, write, export, signing request, approval, denial, and recovery event is attributable to an actor and correlation ID. Never log secret values or full recovery material.
+- Use encrypted backups with tested restore procedures. Backups must preserve ledger integrity and provenance without exposing plaintext keys. Recovery requires owner-controlled authorization and an auditable rotation of affected credentials.
+- Memory retention and financial-record retention are separate policies. Deleting a memory must not silently delete accounting evidence or legally required records; exporting a business ledger must not expose private agent reasoning or credentials.
+
+### First implementation slice and acceptance tests
+
+1. Add typed vault records and migrations for agent memory metadata, artifact references, wallet registry entries, ledger accounts, journal entries, approvals, and audit events.
+2. Add owner/service authentication and per-agent authorization middleware. Deny by default; never trust a client-supplied agent ID as proof of identity.
+3. Implement memory CRUD with provenance, expiry, size limits, and scoped sharing before connecting any signing capability.
+4. Implement a double-entry ledger with idempotent event ingestion and reconciliation tests; initially use simulated/testnet transactions only.
+5. Add a signer adapter interface with a disabled-by-default implementation. Enable a real provider only after its API, custody model, legal requirements, and owner authorization are verified.
+6. Test cross-agent access denial, revoked grants, secret redaction, key non-disclosure, replay protection, duplicate webhook/chain event handling, spend-limit enforcement, kill switch, backup restore, and ledger balance invariants.
+
+Status: architecture specification added; vault APIs, key custody, agent wallets, live signing, and treasury transfers are not yet implemented or deployed. No real funds should be placed under autonomous control until the complete authorization, recovery, reconciliation, and audit path passes review.
