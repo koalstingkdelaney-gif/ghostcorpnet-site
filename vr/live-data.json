@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T04:28:56.742846Z",
+ "generated_at": "2026-12-03T04:44:05.054188Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Incident Ledger & Reporting Module",
+   "at": "2026-12-03T04:31:22Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
@@ -181,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12: Automated Incident Ledger & Reporting\u2026",
+    "at": "2026-12-03T04:31:22Z"
+   },
+   {
     "title": "Agent-Telemetry Hash Notary",
     "at": "2026-12-02T16:14:58Z"
    },
    {
     "title": "EU AI Act Agent-Governance Compliance SaaS-Bundle",
     "at": "2026-12-02T14:08:01Z"
-   },
-   {
-    "title": "Agent-Mesh IAM Hardening CLI",
-    "at": "2026-12-02T13:13:09Z"
    }
   ],
   "Angle": [
@@ -245,13 +251,13 @@
   "Reel": 1703,
   "Cut": 1547,
   "Stage": 1565,
-  "Sieve": 1695,
+  "Sieve": 1696,
   "Angle": 1170,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T04:28:47Z",
+ "last_activity": "2026-12-03T04:31:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
