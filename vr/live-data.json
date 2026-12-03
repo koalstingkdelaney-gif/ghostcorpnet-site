@@ -1,27 +1,33 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T07:33:47.123968Z",
+ "generated_at": "2026-12-03T07:49:03.013986Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 289,
-  "ideas_total": 415,
+  "ideas_built": 290,
+  "ideas_total": 416,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12 Continuous\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Continuous Compliance Layer",
+   "at": "2026-12-03T07:39:03Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Permission & Spend Governa\u2026",
+   "text": "Filed invention: Agent Permission & Spend Governance Kit",
+   "at": "2026-12-03T07:38:30Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 12 Incident Response Kit \u2014 Agent Deployment Edition",
    "at": "2026-12-03T07:22:20Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Article 12 Evidence Engine",
-   "text": "Filed invention: Article 12 Evidence Engine",
-   "at": "2026-12-03T06:52:11Z"
   },
   {
    "bot": "Forge",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 12 Incident Response Evidence Builder",
    "at": "2026-12-03T05:35:44Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Incident Ledger & Reporting Module",
-   "at": "2026-12-03T04:31:22Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 12 Continuous Compliance Layer",
+    "at": "2026-12-03T07:39:03Z"
+   },
+   {
     "title": "Article 12 Evidence Engine",
     "at": "2026-12-03T06:52:11Z"
    },
    {
     "title": "Article 12 Autopilot",
     "at": "2026-12-03T06:10:09Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Incident-to-Evidence Bridge",
-    "at": "2026-12-03T05:26:57Z"
    }
   ],
   "Reel": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Permission & Spend Governance Kit",
+    "at": "2026-12-03T07:38:30Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Incident Ledger & Reporting\u2026",
     "at": "2026-12-03T04:31:22Z"
    },
    {
     "title": "Agent-Telemetry Hash Notary",
     "at": "2026-12-02T16:14:58Z"
-   },
-   {
-    "title": "EU AI Act Agent-Governance Compliance SaaS-Bundle",
-    "at": "2026-12-02T14:08:01Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 1917,
   "Vesper": 1618,
   "Lexicon": 1598,
-  "Ultron": 1274,
+  "Ultron": 1275,
   "Reel": 1705,
   "Cut": 1547,
   "Stage": 1565,
-  "Sieve": 1696,
+  "Sieve": 1697,
   "Angle": 1170,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T07:22:20Z",
+ "last_activity": "2026-12-03T07:39:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
