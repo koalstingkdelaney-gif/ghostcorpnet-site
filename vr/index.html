@@ -79,6 +79,7 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
 <script type="module">
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { attachWorldAddressLayer } from './world-addresses.js';
 const $=s=>document.querySelector(s),status=$('#status'),stage=$('#stage'),nav=$('#nav'),detail=$('#detail');
 const devPanel=$('#devPanel'),devCode=$('#devCode'),devFilename=$('#devFilename'),devState=$('#devState');
 const installButton=$('#installApp');
@@ -200,6 +201,8 @@ function renderRemoteWorld(snapshot){
 }
 window.addEventListener('ghostcorp:world-snapshot',event=>renderRemoteWorld(event.detail));
 const world=new THREE.Group();scene.add(world);
+const worldAddressLayer=attachWorldAddressLayer({THREE,world,sourceUrl:'./world-buildings.json'});
+window.addEventListener('ghostcorp:address-layer-updated',event=>{const badge=document.getElementById('liveBadge');if(badge&&event.detail?.rendered)badge.textContent='WORLD LOCATIONS · '+event.detail.rendered;});
 world.add(remoteWorldRoot);
 
 // GHOSTCORP VISUAL SYSTEM V2 — high-detail art, bounded draw calls, adaptive ambience.
