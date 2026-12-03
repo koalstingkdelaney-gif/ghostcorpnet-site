@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T16:22:29.687086Z",
+ "generated_at": "2026-12-03T16:37:41.166842Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 302,
-  "ideas_total": 433,
+  "ideas_total": 434,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Dashboard \u2013 EU AI Act Edition",
+   "at": "2026-12-03T16:27:39Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Verification Kit",
+   "at": "2026-12-03T16:27:31Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Permission Boundary Audit\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: CI/CD Artifact Integrity Auditor",
    "text": "Filed invention: CI/CD Artifact Integrity Auditor",
    "at": "2026-12-03T13:23:47Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Evidence-Collector SDK",
-   "at": "2026-12-03T13:23:16Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12: CI/CD Comp\u2026",
-   "text": "Filed invention: EU AI Act Article 12: CI/CD Compliance Gatekeeper Kit",
-   "at": "2026-12-03T13:23:02Z"
   },
   {
    "bot": "Cut",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Spend & Permission Dashboard \u2013 EU AI Act Edition",
+    "at": "2026-12-03T16:27:39Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Evidence-Collector SDK",
     "at": "2026-12-03T13:23:16Z"
    },
    {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-03T11:14:43Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Incident Response & Logging Playbook\u2026",
-    "at": "2026-12-03T09:13:19Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 14 Human Oversight Verification Kit",
+    "at": "2026-12-03T16:27:31Z"
+   },
+   {
     "title": "EU AI Act Article 12: CI/CD Compliance Gatekeeper Kit",
     "at": "2026-12-03T13:23:02Z"
    },
    {
     "title": "EU AI Act Article 12 Continuous Compliance Agent",
     "at": "2026-12-03T12:19:39Z"
-   },
-   {
-    "title": "Article 12 Incident Response Playbook",
-    "at": "2026-12-03T11:14:20Z"
    }
   ],
   "Ultron": [
@@ -244,9 +244,9 @@
  },
  "totals": {
   "Puck": 1648,
-  "Forge": 1921,
+  "Forge": 1922,
   "Vesper": 1622,
-  "Lexicon": 1604,
+  "Lexicon": 1605,
   "Ultron": 1284,
   "Reel": 1709,
   "Cut": 1552,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T15:55:53Z",
+ "last_activity": "2026-12-03T16:27:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
