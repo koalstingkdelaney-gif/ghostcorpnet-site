@@ -132,6 +132,7 @@ try {
     }
     if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist agent snapshots in browser storage");
     if (!bridge.includes("ageMin > 30")) fail("Quest bridge must reject stale public-feed snapshots");
+    if (!bridge.includes("inFlight")) fail("Quest bridge must prevent overlapping feed requests");
     if (!bridge.includes("AbortSignal.timeout(6000)")) fail("Quest bridge must bound each public-feed request");
   }
 
