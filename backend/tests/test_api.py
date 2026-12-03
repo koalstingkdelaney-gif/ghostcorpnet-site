@@ -160,9 +160,12 @@ def test_owner_conversation_archive_encrypts_deduplicates_and_deletes(monkeypatc
     assert imported.json()["duplicate"] is False
 
     with main.db() as conn:
-        row = conn.execute("SELECT ciphertext FROM conversations WHERE id=?", (conversation_id,)).fetchone()
+        row = conn.execute("SELECT * FROM conversations WHERE id=?", (conversation_id,)).fetchone()
         assert row is not None
         assert "Build the GhostCorp memory chamber" not in row["ciphertext"]
+        assert "GhostCorp planning" not in str(dict(row))
+        columns = {item["name"] for item in conn.execute("PRAGMA table_info(conversations)")}
+        assert "title" not in columns and "external_id" not in columns
 
     listed = client.get("/api/vr/conversations", cookies=owner_cookie)
     assert listed.status_code == 200
