@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T11:47:56.378679Z",
+ "generated_at": "2026-12-03T12:33:35.636279Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 297,
-  "ideas_total": 424,
+  "ideas_built": 298,
+  "ideas_total": 426,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12: Immutable\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Immutable Log-Vault Blueprint",
+   "at": "2026-12-03T12:21:06Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Logging Validation Suite",
+   "at": "2026-12-03T12:20:52Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12: Incident R\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Incident Response & Logging Audit Kit",
+   "at": "2026-12-03T12:20:09Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Continuous\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f12 Continuous Compliance Agent",
+   "at": "2026-12-03T12:19:39Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12: Sentinel \u2014\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Sentinel \u2014 Continuous Compliance Runtime",
+   "at": "2026-12-03T11:58:24Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act: Article 12 Logging Re\u2026",
@@ -30,18 +60,6 @@
    "at": "2026-12-03T11:45:26Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Audit-Trail CLI",
-   "at": "2026-12-03T11:15:11Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Incident-Response CLI",
-   "at": "2026-12-03T11:14:59Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
@@ -52,24 +70,6 @@
    "label": "Filed: AI Agent Spend & Permission Dash\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Dashboard",
    "at": "2026-12-03T11:14:43Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Article 12 Incident Response Pla\u2026",
-   "text": "Filed invention: Article 12 Incident Response Playbook",
-   "at": "2026-12-03T11:14:20Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Article 12 Continuous Attestatio\u2026",
-   "text": "Filed invention: Article 12 Continuous Attestation Engine (ACE)",
-   "at": "2026-12-03T11:11:51Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12: Continuous\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Continuous Audit-Trail Deployment Kit",
-   "at": "2026-12-03T10:09:25Z"
   }
  ],
  "outputs": {
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 12 Continuous Compliance Agent",
+    "at": "2026-12-03T12:19:39Z"
+   },
+   {
     "title": "Article 12 Incident Response Playbook",
     "at": "2026-12-03T11:14:20Z"
    },
    {
     "title": "EU AI Act Article 12: Continuous Audit-Trail Deployment Kit",
     "at": "2026-12-03T10:09:12Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Log-to-Audit Mapper",
-    "at": "2026-12-03T09:13:09Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "EU AI Act Article 12: Sentinel \u2014 Continuous Compliance Runt\u2026",
+    "at": "2026-12-03T11:58:24Z"
+   },
    {
     "title": "Article 12 Continuous Attestation Engine (ACE)",
     "at": "2026-12-03T11:11:51Z"
@@ -137,13 +141,13 @@
    {
     "title": "EU AI Act Article 12: Compliance Evidence Vault",
     "at": "2026-12-03T10:30:13Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Active Compliance Navigator",
-    "at": "2026-12-03T09:47:27Z"
    }
   ],
   "Reel": [
+   {
+    "title": "EU AI Act Article 12: Incident Response & Logging Audit Kit",
+    "at": "2026-12-03T12:20:09Z"
+   },
    {
     "title": "EU AI Act Article 12: Continuous Audit-Trail Deployment Kit",
     "at": "2026-12-03T10:09:25Z"
@@ -151,10 +155,6 @@
    {
     "title": "EU AI Act Article 12: Incident Response & Logging Playbook\u2026",
     "at": "2026-12-03T09:13:31Z"
-   },
-   {
-    "title": "EU AI Act Article 12: 72-Hour Response Playbook",
-    "at": "2026-12-03T08:10:15Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 12: Automated Logging Validation Suite",
+    "at": "2026-12-03T12:20:52Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Incident-Response CLI",
     "at": "2026-12-03T11:14:59Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Audit-Trail Middleware Kit",
     "at": "2026-12-03T10:10:02Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Gap Scanner",
-    "at": "2026-12-03T09:13:59Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
+    "at": "2026-12-03T12:21:06Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Audit-Trail CLI",
     "at": "2026-12-03T11:15:11Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Audit-Trail Middleware Kit",
     "at": "2026-12-03T10:10:18Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Compliance Self-Audit Tool",
-    "at": "2026-12-03T08:10:53Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1646,
   "Forge": 1920,
   "Vesper": 1621,
-  "Lexicon": 1602,
-  "Ultron": 1279,
-  "Reel": 1708,
+  "Lexicon": 1603,
+  "Ultron": 1280,
+  "Reel": 1709,
   "Cut": 1551,
-  "Stage": 1569,
+  "Stage": 1570,
   "Sieve": 1701,
-  "Angle": 1173,
+  "Angle": 1174,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T11:45:51Z",
+ "last_activity": "2026-12-03T12:21:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
