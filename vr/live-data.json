@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T15:51:59.166356Z",
+ "generated_at": "2026-12-03T16:07:14.917799Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 302,
-  "ideas_total": 432,
+  "ideas_total": 433,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Agent Permission Boundary Audit\u2026",
+   "text": "Filed invention: Agent Permission Boundary Audit Kit",
+   "at": "2026-12-03T15:55:53Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Article 12 Continuous Evidence E\u2026",
    "text": "Filed invention: Article 12 Continuous Evidence Engine",
    "at": "2026-12-03T15:29:37Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act: Automated Incident-Re\u2026",
-   "text": "Filed invention: EU AI Act: Automated Incident-Response Runbook Generator",
-   "at": "2026-12-03T13:54:08Z"
   },
   {
    "bot": "Puck",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Permission Boundary Audit Kit",
+    "at": "2026-12-03T15:55:53Z"
+   },
+   {
     "title": "EU AI Act: Automated Incident-Response Runbook Generator",
     "at": "2026-12-03T13:54:08Z"
    },
    {
     "title": "EU AI Act: Article 12 Logging Readiness Grader",
     "at": "2026-12-03T11:45:51Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Audit-Trail Deployment Kit",
-    "at": "2026-12-03T10:43:40Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1709,
   "Cut": 1552,
   "Stage": 1570,
-  "Sieve": 1702,
+  "Sieve": 1703,
   "Angle": 1175,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T15:29:37Z",
+ "last_activity": "2026-12-03T15:55:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
