@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T10:37:48.489705Z",
+ "generated_at": "2026-12-03T10:52:57.481484Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 295,
-  "ideas_total": 421,
+  "ideas_total": 422,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Audit-Trail Deployment Kit",
+   "at": "2026-12-03T10:43:40Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Incident-Response Playbook",
+   "at": "2026-12-03T10:43:23Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 12: Compliance\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: EU AI Act Article 12: Continuous\u2026",
    "text": "Filed invention: EU AI Act Article 12: Continuous Audit-Trail Deployment Kit",
    "at": "2026-12-03T10:09:12Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Incident Response & Logging Schema Kit",
-   "at": "2026-12-03T09:38:45Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12: Continuous\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Continuous Audit-Trail Generator",
-   "at": "2026-12-03T09:38:31Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12: Automated Incident-Response Playbook",
+    "at": "2026-12-03T10:43:23Z"
+   },
+   {
     "title": "EU AI Act Article 12: Continuous Audit-Trail Generator",
     "at": "2026-12-03T09:38:31Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Logging & Audit-Ready Suite",
     "at": "2026-12-03T08:42:07Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for EU AI Act Compliance",
-    "at": "2026-12-03T02:18:03Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12: Automated Audit-Trail Deployment Kit",
+    "at": "2026-12-03T10:43:40Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-03T09:38:45Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Logging & Audit-Ready Suite",
     "at": "2026-12-03T08:42:26Z"
-   },
-   {
-    "title": "Agent Permission & Spend Governance Kit",
-    "at": "2026-12-03T07:38:30Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1601,
   "Ultron": 1278,
   "Reel": 1708,
-  "Cut": 1549,
+  "Cut": 1550,
   "Stage": 1568,
-  "Sieve": 1699,
+  "Sieve": 1700,
   "Angle": 1172,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T10:30:13Z",
+ "last_activity": "2026-12-03T10:43:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
