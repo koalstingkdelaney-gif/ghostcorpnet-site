@@ -1,36 +1,44 @@
-# Contributing to GhostCorp
+# Contributing to GhostCorpNet
 
-Thank you for helping improve GhostCorp. Contributions should make the existing platform more reliable, useful, secure and verifiable.
+Contributions should improve one integrated product, not create competing implementations of an existing feature.
 
 ## Before opening a change
 
-1. Read [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) and the relevant component README.
-2. Check existing issues and pull requests before creating duplicate work.
-3. Preserve the canonical website and VR application. Do not create a replacement project for an existing capability.
-4. State the problem, expected behavior, security implications and acceptance tests.
-5. Keep changes focused and reviewable.
+1. Read [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) and the relevant component README or roadmap.
+2. Inspect current `main` and open pull requests to avoid duplicating or overwriting newer work.
+3. Choose a narrowly scoped change with an observable user benefit.
+4. Confirm dependency, asset, and content licenses. Preserve attribution and provenance.
+5. Never add secrets, private data, user credentials, customer exports, or generated production databases.
 
-## Required evidence
+## Engineering requirements
 
-- Backend changes: add or update pytest coverage for success, validation, authorization and failure cases.
-- VR changes: run `node scripts/check-vr-pages.mjs`; test keyboard/mouse fallback and document Quest-specific validation still required.
-- API changes: update OpenAPI/Pydantic contracts and backend documentation.
-- Data/security changes: include isolation, access-denial, redaction, replay/idempotency and recovery tests as applicable.
-- Visual changes: include before/after screenshots or a short capture where possible, plus performance notes.
-- Deployment claims: include the deployed URL, version/commit, health check and rollback procedure. A passing CI job is not deployment evidence.
+- Preserve existing architecture unless a documented security or deployment boundary justifies a new service.
+- Prefer typed API contracts, validation, idempotency, explicit failure states, and server-side authorization.
+- Do not label simulated or cached metrics as live agent activity, verified money, or provider-confirmed outcomes.
+- Keep paid API spend disabled unless an explicit policy authorizes it.
+- Test that public visitors cannot access owner-only records or operations.
+- Keep changes reviewable. Avoid giant generated dumps, unrelated refactors, and unnecessary dependencies.
+
+## Tests
+
+Run the relevant suite and record the exact command and result.
+
+Backend:
+
+```bash
+cd backend
+pip install -r requirements.txt
+PYTHONPATH=. pytest -q
+```
+
+VR changes must pass the GitHub Actions VR smoke checks. A static check does not prove production deployment or physical Quest 3 behavior.
 
 ## Pull request checklist
 
-- [ ] Builds and relevant tests pass.
-- [ ] No secrets, private keys, customer data or personal information are committed.
-- [ ] No private owner data is exposed to public pages or visitor accounts.
-- [ ] New dependencies and assets have compatible licenses.
-- [ ] Accessibility and reduced-motion behavior are considered.
-- [ ] Documentation and status labels are updated.
-- [ ] Limitations and unverified behavior are stated honestly.
-
-## Commit guidance
-
-Use descriptive commit messages such as `feat: add owner world snapshots`, `fix: reject stale scene revisions`, `test: cover cross-tenant access denial`, or `docs: clarify Quest deployment gates`.
-
-Do not commit generated credentials, local databases, build caches, private exports or unreviewed binaries.
+- [ ] Explains the user problem and the change.
+- [ ] Includes tests for expected and failure/permission cases.
+- [ ] Updates docs and status labels.
+- [ ] Reviews secrets, permissions, privacy, and third-party access.
+- [ ] Includes source/license attribution for new assets.
+- [ ] Does not claim deployment, live agent execution, or revenue without evidence.
+- [ ] Includes a rollback or disable path for risky changes.
