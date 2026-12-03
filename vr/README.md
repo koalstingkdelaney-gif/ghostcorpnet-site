@@ -294,3 +294,16 @@ Status: requirements documented; these features are not yet implemented or deplo
 - Acceptance tests: AI crews complete a capture run visibly; capture totals reconcile with outpost inventory; recruited companions persist across sessions; XP and levels cannot be duplicated; squad commands work in solo and multiplayer; offline/stale worker states are explicit; public game AI cannot call private business tools; performance remains within agreed Quest 3 budgets.
 
 Status: requirements documented; AI crew simulation, recruitment, leveling, population streaming, and commercial-quality game implementation remain unbuilt/unverified.
+
+## Desktop and standard gamepad controls
+
+The VR headquarters supports the following browser input paths:
+
+- **Keyboard:** WASD / arrow keys move, Shift sprints, Space jumps, Q/E snap-turn, Escape closes open panels.
+- **Mouse:** click the world to interact; click the 3D canvas to request pointer lock, then move the mouse to look around. Browser pointer-lock permission is user initiated.
+- **Standard Xbox / PlayStation gamepads:** connect a controller and press a button to expose it to the browser. Left stick moves, right stick looks, A / Cross jumps, B / Circle interacts with the center reticle, and Start / Options opens the map. Y / Triangle sprints.
+- **Meta Quest:** Quest WebXR controllers retain their existing tracked-pointer interaction and stick locomotion.
+
+The desktop gamepad adapter uses the browser Gamepad API standard mapping only. Controller layouts reported as non-standard are not guessed or remapped automatically. Controller detection, vibration, microphone support and browser availability vary by device. Xbox and PlayStation console-browser compatibility is not certified by desktop controller support; test each actual console and browser version before listing it as supported.
+
+Status: standard desktop gamepad input has been added to the shared VR locomotion path and static smoke assertions. Physical Xbox/PlayStation controller testing, console-browser validation and per-device calibration remain required.
