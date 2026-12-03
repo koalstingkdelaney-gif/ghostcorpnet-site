@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T19:44:54.924106Z",
+ "generated_at": "2026-12-03T20:00:22.695140Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 305,
-  "ideas_total": 439,
+  "ideas_total": 440,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Vendor Liability Shield",
+   "text": "Filed invention: AI Vendor Liability Shield",
+   "at": "2026-12-03T19:50:13Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act High-Risk System Docum\u2026",
+   "text": "Filed invention: EU AI Act High-Risk System Documentation Kit",
+   "at": "2026-12-03T19:48:37Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Permission Audit Genera\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: EU AI Act Transparency Record Ge\u2026",
    "text": "Filed invention: EU AI Act Transparency Record Generator",
    "at": "2026-12-03T17:38:58Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Act Audit Evidence Packager",
-   "text": "Filed invention: AI Act Audit Evidence Packager",
-   "at": "2026-12-03T17:37:01Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent Permission Boundary Audit\u2026",
-   "text": "Filed invention: Agent Permission Boundary Audit Kit",
-   "at": "2026-12-03T15:55:53Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Vendor Liability Shield",
+    "at": "2026-12-03T19:50:13Z"
+   },
+   {
     "title": "AI Act Audit Evidence Packager",
     "at": "2026-12-03T17:37:01Z"
    },
    {
     "title": "Article 12 Continuous Evidence Engine",
     "at": "2026-12-03T15:29:37Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Audit-Ready Evidence Packager",
-    "at": "2026-12-03T14:05:09Z"
    }
   ],
   "Reel": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act High-Risk System Documentation Kit",
+    "at": "2026-12-03T19:48:37Z"
+   },
+   {
     "title": "Agent Permission Boundary Audit Kit",
     "at": "2026-12-03T15:55:53Z"
    },
    {
     "title": "EU AI Act: Automated Incident-Response Runbook Generator",
     "at": "2026-12-03T13:54:08Z"
-   },
-   {
-    "title": "EU AI Act: Article 12 Logging Readiness Grader",
-    "at": "2026-12-03T11:45:51Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 1923,
   "Vesper": 1622,
   "Lexicon": 1606,
-  "Ultron": 1285,
+  "Ultron": 1286,
   "Reel": 1709,
   "Cut": 1552,
   "Stage": 1572,
-  "Sieve": 1703,
+  "Sieve": 1704,
   "Angle": 1175,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T19:39:27Z",
+ "last_activity": "2026-12-03T19:50:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
