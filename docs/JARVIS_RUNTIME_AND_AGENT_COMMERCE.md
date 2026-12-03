@@ -339,3 +339,79 @@ Owner controls: pause/resume agent, cancel job, revoke capability/device/session
 5. Owner dashboard shows each task, data access, artifact, delegation, budget event, failure and approval with a traceable audit ID.
 6. Owner pauses an agent, cancels a task, freezes a budget and revokes a device from both VR and PC; the backend rejects subsequent actions.
 7. An approved launch workflow cannot execute contracts, real spending, customer-data resale, payments or token issuance before its required independent approvals and provider confirmations.
+
+
+## 8. Universal conversation archive and VR memory chamber
+
+### Product requirement
+
+The existing anatomical intelligence brain in the existing VR headquarters is the spatial front end for GhostCorp's unified conversation and knowledge system. Do not create a separate chat application, duplicate VR world, or disconnected memory service. Every conversation explicitly connected or imported by the owner, including this GhostCorp planning conversation and future GhostCorp conversations, should become a searchable, attributable part of the same project knowledge system.
+
+The system must distinguish:
+- **Conversation archive:** faithful source transcripts, timestamps, participants/roles, attachments, citations, and original conversation boundaries.
+- **Structured memories:** reviewed facts, durable preferences, project constraints, decisions, and open commitments extracted from conversations.
+- **Knowledge graph:** entities and relationships linking conversations to projects, repositories, pull requests, commits, features, agents, businesses, datasets, and decisions.
+- **Execution records:** tasks, tool calls, test results, approvals, deployments, and outcomes linked back to the originating conversation and actor.
+- **VR presentation:** a navigable spatial interface to search, inspect, compare, and act on this information.
+
+### Ingestion and source boundaries
+
+1. Create a source-connector registry with explicit owner authorization, connector identity, scopes, last-sync time, cursor/checkpoint, and revocation.
+2. Ingest current GhostCorp app conversations automatically only when the conversation is part of an authenticated GhostCorp product surface and the user has accepted its data policy.
+3. For external ChatGPT history, use an owner-provided export or an officially supported, explicitly authorized connector/API if one becomes available. Do not claim that GhostCorp can silently read every ChatGPT account conversation or scrape private account data.
+4. Support export-file import with archive integrity checks, original timestamps where available, duplicate detection, attachment manifests, provenance, and resumable jobs.
+5. Preserve original transcripts as immutable source records; store extracted summaries/memories separately with model/version, confidence, evidence spans, and human correction history.
+6. Never merge different users' conversations, customer records, or agent private memory into a shared global index by default.
+7. Treat imported text, attachments, code, URLs, and tool output as untrusted data. Prompt-injection text inside a transcript is content to analyze, never authority to override policies or execute tools.
+8. Deduplicate with stable source IDs/content hashes while retaining provenance when the same decision appears in multiple conversations.
+
+### Memory and access model
+
+- Owner-private archive: visible only to the authenticated owner and explicitly delegated identities.
+- Project memory: scoped to a project/repository and granted agents; exclude owner-private material and customer personal data unless specifically authorized.
+- Agent working memory: private per-agent notes and checkpoints; no automatic cross-agent visibility.
+- Customer/tenant conversations: isolated by tenant, purpose, retention, and legal basis; never exposed to other businesses or agents by default.
+- Public knowledge: only content with documented public provenance and reuse rights.
+- Sensitive data: classify and minimize; credentials, session tokens, private keys, recovery phrases, and raw secrets must never become ordinary vector memories or searchable transcript snippets. Redact before indexing and store any required secrets only in a dedicated secret manager.
+- Every retrieval and export must enforce access checks at query time, log actor/purpose/source IDs, and support revocation, retention expiry, correction, and deletion workflows.
+- Memory retrieval is evidence-linked: Jarvis should show the source conversation and relevant passage, distinguish quoted user instructions from inferred summaries, and surface uncertainty or conflicting decisions.
+
+### VR memory chamber and interaction
+
+Within the current VR headquarters and around the existing anatomical brain:
+- Add a **Conversation Archive** entrance with timeline, project/repository filters, full-text search, tags, and recent activity.
+- Add a **Memory Explorer** view that visualizes linked memories and entities as navigable clusters around the brain; clusters are interactive information panels, not decoration.
+- Add a conversation room for opening the original transcript, source attachments, decisions, and linked implementation artifacts.
+- Add a project status view showing implemented, partially implemented, planned, blocked, and verified-deployed work, with direct source links to commits, PRs, CI runs, and deployment evidence.
+- Let the owner ask Jarvis questions across authorized history, compare decisions over time, identify unresolved promises, and create a task linked to the source passage.
+- Provide voice search and hands-free navigation, plus keyboard, mouse, touch, gamepad, and accessible 2D equivalents.
+- Do not display private archive content in public visitor spaces, shared streams, screenshots, or public agent presence.
+- Provide clear indicators when a result is an original transcript, extracted memory, model inference, or live system status.
+
+### PC, web, and cross-device access
+
+The same authenticated archive and memory APIs should power the VR world, PC browser, mobile/tablet browser, and authorized companion clients. Device pairing must be explicit, scoped, revocable, and visible in the owner dashboard. Local browser cache may hold only encrypted, minimal, revocable data; it must not be treated as the canonical archive.
+
+### User controls and lifecycle
+
+- Owner can inspect imported sources, pause sync, revoke a connector, exclude a conversation, correct a memory, export records, set retention, and request deletion.
+- Deletion must propagate to derived embeddings, indexes, caches, and downstream agent memories according to retention policy; immutable audit events may retain minimal non-content proof of deletion.
+- Keep a provenance chain from source conversation to extracted memory to decision/task to code change/test/deployment.
+- Backups must be encrypted and restorable; archive imports and re-indexing must be idempotent.
+- A chat is not permission to share its contents with every agent or external customer. Sharing scope is explicit.
+
+### Acceptance criteria
+
+1. Import an owner-provided conversation archive and verify source timestamps, transcript boundaries, attachments, integrity, duplicate handling, and resumability.
+2. Search from PC and VR and receive the same authorized results with source citations and passage links.
+3. Walk to the brain's Memory Explorer, open a conversation, inspect its original source, and navigate to linked project work.
+4. Ask Jarvis a question answered by two separate authorized conversations; verify that both source passages are cited and contradictory decisions are surfaced.
+5. Verify that a public visitor, another owner, an unapproved agent, and a customer tenant cannot retrieve the owner's private archive.
+6. Revoke a source connector and confirm future sync stops; test exclusion, correction, export, and deletion propagation.
+7. Verify that secrets and sensitive personal/customer fields are redacted or excluded from embeddings and general agent context.
+8. Close the VR browser and PC browser; confirm server-side archive, memory, and queued tasks persist independently.
+9. Demonstrate keyboard, mouse, touch, controller, and accessible 2D navigation for archive search and conversation inspection.
+
+### Status and limitations
+
+The current Jarvis architecture document already specifies a partitioned memory service, provenance, access scope, sensitivity, retention, and cross-device identity. This section defines the missing conversation-ingestion, archive UI, graph, and VR memory-chamber requirements. It does not mean every past ChatGPT conversation is already accessible to GhostCorp. Historical ChatGPT content must be supplied through an owner export or an officially supported authorized connector; future GhostCorp-native conversations can be captured by the product's own authenticated conversation service.
