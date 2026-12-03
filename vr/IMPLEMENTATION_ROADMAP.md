@@ -56,3 +56,49 @@ Acceptance: a test-mode or otherwise authorized end-to-end transaction is create
 ## Progress reporting
 
 For each milestone, record changed files, commit, tests actually run and their results, deployment run and result, and remaining blockers. A commit is not a deployment; a successful static-site deployment is not proof that the private backend or payment workflow is live.
+
+
+## New integrated milestone — Jarvis persistent presence, voice, PC access, data vault and bot commerce (2026-12-03)
+
+This extends the paired implementation tracks above. All work remains inside the existing GhostCorp codebase and shared contracts.
+
+### A. Jarvis living presence
+- Status: **PLANNED**. The VR client currently has a local WebGPU chat experiment, but there is no verified 24/7 Jarvis runtime or wake-word/voice loop.
+- Build a persistent server-side supervisor, durable queue, heartbeat, checkpoint/recovery and model router.
+- Give Jarvis one server-authoritative avatar that navigates the existing world while the headset can disconnect.
+- Implement explicit “Hey Jarvis” wake phrase handling with microphone permission, visible listening state, local wake detection where possible, cancellable speech-to-text/TTS, and keyboard fallback.
+- Acceptance: a synthetic voice test can wake Jarvis, interrupt a response, navigate to a department waypoint, persist a task, close the Quest client, and resume from desktop without losing state.
+
+### B. Shared PC + Quest operation
+- Status: **PLANNED**. Existing desktop browser and WebXR clients do not yet share a verified live owner session with a deployed private API.
+- Add a secure PC companion using device pairing and per-capability grants. Initial scope is read-only browser status and selected file import/export. Broader filesystem, screen, clipboard or command execution requires separate grants and visible audit.
+- Acceptance: PC and Quest reflect the same task/world revision; revoke the PC device and prove it cannot read or mutate private state.
+
+### C. Federated data vault and data products
+- Status: **PLANNED / LEGAL REVIEW REQUIRED**. No bulk broker metadata collection or metadata resale is authorized by this roadmap.
+- Implement a source/provenance registry and quarantine intake for public non-personal and properly licensed datasets first.
+- Add classification, deduplication, freshness, retention, access/deletion request, export permissions, customer tenancy, buyer license records and audit logs.
+- Do not harvest or sell sensitive personal profiles, leaked data, credentials, precise location histories, or broker data whose terms do not permit resale. Publicly viewable does not mean licensed for resale.
+- Start with synthetic and aggregated non-personal analytics products. Each catalog listing must disclose source, methodology, date, coverage, fields, limitations, license and allowed use.
+- Acceptance: test fixtures prove unlicensed, sensitive, stale and provenance-missing records cannot be exported or listed; rights/takedown request suppresses affected records.
+
+### D. Bot business and internal currency simulator
+- Status: **PLANNED**. Bots do not currently possess legal personhood, independent merchant accounts or independently verified valuable currencies.
+- Give each business bot a subledger, catalog namespace, budget, product and order records. Start with non-transferable internal usage credits in a sandbox.
+- Add supply/issuance policy, balance invariants, transfer limits, redemption rules, idempotent double-entry accounting and independent audit trail.
+- Keep credits distinct from transferable tokens and fiat. No valuation, return, investment or liquidity promises.
+- Real customer sales begin with one existing approved GhostCorp product using provider-hosted checkout, test transactions, signed payment webhooks, refund reconciliation and clear seller identity/consumer terms.
+- External custody, payouts, bank changes, token transfers, new merchants, legal agreements and material spending remain behind owner approvals and applicable provider verification.
+- Acceptance: sandbox proves no negative balances/duplicate postings/unauthorized issuance; a payment-provider test-mode order reconciles with its refund and fees.
+
+### E. Delivery order
+1. Persistent Jarvis supervisor and shared API/event/memory contracts.
+2. Server-side avatar presence and in-world path navigation.
+3. User-activated voice pipeline and wake phrase prototype.
+4. Secure shared PC/Quest session plus revocable device pairing.
+5. Provenance-aware non-personal metadata vault.
+6. Internal credits simulator and per-bot subledgers.
+7. One verified real-customer product/checkout path.
+8. Legal/security review, production deployment, recovery drill, Quest performance test.
+
+Keep each workstream in a small pull request with tests, measured acceptance results, cost and permission boundaries. Do not call a planned capability operational until its acceptance tests and production verification pass.
