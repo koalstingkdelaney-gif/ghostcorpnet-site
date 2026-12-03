@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T04:13:47.951471Z",
+ "generated_at": "2026-12-03T04:28:56.742846Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 287,
-  "ideas_total": 408,
+  "ideas_built": 288,
+  "ideas_total": 409,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Incident Response Runbook \u2014 72-Hour Filing Kit",
+   "at": "2026-12-03T04:28:47Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Generator",
    "at": "2026-12-03T03:56:21Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Compliance Log Analyzer for E\u2026",
-   "text": "Filed invention: AI Compliance Log Analyzer for EU AI Act",
-   "at": "2026-12-03T03:22:50Z"
   },
   {
    "bot": "Cut",
@@ -64,16 +64,14 @@
    "label": "Filed: EU AI Act Agent Registry Kit",
    "text": "Filed invention: EU AI Act Agent Registry Kit",
    "at": "2026-12-02T21:49:24Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Telemetry Hash Notary",
-   "text": "Filed invention: Agent-Telemetry Hash Notary",
-   "at": "2026-12-02T16:14:58Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act Article 12 Incident Response Runbook \u2014 72-Hour Fi\u2026",
+    "at": "2026-12-03T04:28:47Z"
+   },
    {
     "title": "AI Compliance Log Analyzer for EU AI Act",
     "at": "2026-12-03T03:22:50Z"
@@ -81,10 +79,6 @@
    {
     "title": "AI Agent Cost & Compliance Dashboard Kit",
     "at": "2026-12-03T01:27:40Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Tabletop Simulator",
-    "at": "2026-12-03T00:17:00Z"
    }
   ],
   "Forge": [
@@ -243,7 +237,7 @@
   ]
  },
  "totals": {
-  "Puck": 1642,
+  "Puck": 1643,
   "Forge": 1916,
   "Vesper": 1618,
   "Lexicon": 1598,
@@ -257,7 +251,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T03:57:48Z",
+ "last_activity": "2026-12-03T04:28:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
