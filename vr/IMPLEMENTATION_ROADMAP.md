@@ -56,3 +56,33 @@ Acceptance: a test-mode or otherwise authorized end-to-end transaction is create
 ## Progress reporting
 
 For each milestone, record changed files, commit, tests actually run and their results, deployment run and result, and remaining blockers. A commit is not a deployment; a successful static-site deployment is not proof that the private backend or payment workflow is live.
+
+
+## New integrated milestone — cross-platform browsers, controller input and offline distribution (2026-12-03)
+
+### Targets
+- Desktop browsers on Windows, macOS and Linux.
+- Phone and tablet browsers on Android and iOS.
+- Meta Quest Browser with WebXR.
+- Xbox and PlayStation console browsers where supported, with a reliable 2D fallback. Native console applications are not assumed or claimed.
+- Linux server deployment for static assets, FastAPI, persistent database/queue, workers, health checks and backup/restore.
+
+### Implementation
+1. Extract movement and interaction into one semantic input layer.
+2. Add Gamepad API mapping and calibration for Xbox-style and PlayStation-style controllers, preserving keyboard/mouse, touch and Quest inputs.
+3. Add user remapping, dead zones, sensitivity, accessibility and reduced-motion settings.
+4. Build device capability profiles with tested graphics budgets and dynamic fallbacks for WebXR/WebGPU limitations.
+5. Make the 2D web control surface usable without 3D acceleration and without any controller.
+6. Add a public release page with version, device requirements, release notes, checksums/signatures, file size, license, SBOM and provenance.
+7. Document self-hosting on Linux, including static hosting, TLS, container image, durable volume, server secrets, health checks, updates, backup/restore and rollback.
+8. Add optional downloadable offline bundles and local-LAN/USB sharing. A device that has never received the file cannot download it while disconnected from all networks; first-time offline handoff requires a peer or physical medium already holding the file.
+9. Test real console browsers and platform restrictions before describing them as supported. Native console apps require official developer access and certification.
+
+### Acceptance
+- One input-action test suite runs against keyboard/mouse, touch, representative Xbox and PlayStation gamepads, and Quest controllers.
+- Device/browser matrix records successful launch, controls, fallback, performance, offline cache and update behavior with exact tested versions.
+- A fresh Linux host can follow the self-host guide and pass health/restore tests.
+- A first-time offline recipient can verify and open a package transferred from a local peer or USB device.
+- Public release artifacts include verifiable checksums and provenance; rollback to the previous release is demonstrated.
+
+Status: current code already includes the Quest controls, desktop pointer-look, PWA manifest and a service worker. The generalized controller mapping, console verification, Linux operator guide, signed installers and offline transfer package remain planned.
