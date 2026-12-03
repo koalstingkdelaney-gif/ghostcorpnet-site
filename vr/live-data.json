@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T21:31:27.715222Z",
+ "generated_at": "2026-12-03T21:55:19.563280Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 307,
-  "ideas_total": 443,
+  "ideas_total": 444,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 11 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f11 Compliance Automation Suite",
+   "at": "2026-12-03T21:43:41Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Article 11 Audit-Trail\u2026",
    "text": "Filed invention: EU AI Act Article 11 Audit-Trail Kit for AI Agent Deployments",
    "at": "2026-12-03T20:56:17Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 11 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Incident Response Kit for AI Agent Deployments",
-   "at": "2026-12-03T20:55:39Z"
   },
   {
    "bot": "Lexicon",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 11 Compliance Automation Suite",
+    "at": "2026-12-03T21:43:41Z"
+   },
+   {
     "title": "EU AI Act Article 11 Incident Response Kit for AI Agent Dep\u2026",
     "at": "2026-12-03T20:55:39Z"
    },
    {
     "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
     "at": "2026-12-03T12:51:55Z"
-   },
-   {
-    "title": "Article 12 AI Incident Response & Logging Audit Kit",
-    "at": "2026-12-03T11:45:43Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1607,
   "Ultron": 1286,
   "Reel": 1711,
-  "Cut": 1553,
+  "Cut": 1554,
   "Stage": 1574,
   "Sieve": 1705,
   "Angle": 1176,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T21:30:00Z",
+ "last_activity": "2026-12-03T21:43:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
