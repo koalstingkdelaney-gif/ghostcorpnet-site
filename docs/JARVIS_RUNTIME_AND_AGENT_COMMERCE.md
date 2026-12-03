@@ -257,3 +257,85 @@ Data products are not launch-ready until each source's license and onward resale
 - Production backend host, durable volume, owner OAuth configuration, and same-origin routing remain unverified.
 - The WebXR client needs voice activation, avatar synchronization, and Quest 3 hardware validation.
 - No approved dataset catalogue, data resale permissions, real token issuer, or production agent treasury has been verified.
+
+
+## 5A. Business knowledge access, founder agents, and owner observability
+
+The goal is for agents to learn the repeatable methods that built GhostCorp and use those methods to create and operate additional businesses. This is a governed business capability, not unrestricted access to every credential, customer record, or private account.
+
+### Business knowledge vault and access grants
+
+Create one canonical, searchable business knowledge layer with source-level permissions. It should contain approved business plans, operating procedures, product/service catalogues, code and deployment documentation, approved supplier/vendor information, marketing playbooks, support policies, unit-economics templates, and historical operating/performance summaries.
+
+Each record and source connector must carry:
+- business/tenant and owner identifiers;
+- data owner, source, provenance, collection purpose, and license/contractual basis;
+- sensitivity and classification labels;
+- permitted agent roles and explicit capabilities (read, summarize, derive, create, update, export);
+- customer/employee personal-data flags and purpose limitations;
+- retention, deletion, correction, export and access-review requirements;
+- allowed derived uses, including whether aggregation, model training, or external resale is permitted.
+
+### Agent learning and business-data permissions
+
+- Owner may grant a business-founder agent read access to the approved GhostCorp business playbook and selected operating datasets so it can learn how the original business works.
+- Agents should be able to retrieve and reason over all records within their granted business scope without needing repeated per-file approval. Enforce authorization at retrieval time, not just when a document is first indexed.
+- Provide safe analytical access to aggregate financial/operational metrics (costs, conversion, churn, margins, inventory, support volume, campaign performance) when the agent's role requires it.
+- Customer, employee, payment, identity, health, legal, credential, and other sensitive records are not automatically copied into a founder agent's memory. Use minimized fields, aggregation, pseudonymization, purpose-bound queries, or narrowly scoped case access where lawful and necessary.
+- Credentials, API secrets, signing keys, private keys, recovery phrases, session cookies, and raw authentication tokens are never exposed as model-readable business data. Agents call authorized tools through a capability broker that keeps secrets server-side.
+- No agent may use one business's data to benefit another business or external customer unless an explicit cross-business sharing grant permits the exact purpose. Do not train shared models on confidential customer/business data by default.
+- Revocation must take effect on the next authorization check and propagate to search indexes, caches, derived artifacts, and delegated agents. Preserve legally required accounting/audit records under separate retention rules.
+
+### Founder agent: repeatable business creation
+
+A founder agent may autonomously complete research, planning, prototype and internal setup tasks inside its budget and permission tier:
+
+1. Learn from the approved GhostCorp playbook and permitted historical operating data.
+2. Identify a market problem and document evidence, source provenance, competition and uncertainty.
+3. Draft a business charter: name candidates, customer segment, offer, pricing hypothesis, operating model, risk classification and success metrics.
+4. Build a sandbox business workspace with isolated memory, task board, repository/workspace, product catalogue, website draft, support workflow and internal ledger.
+5. Produce a budget, cash-flow assumptions, break-even model, resource requirements and downside scenarios.
+6. Test product/offer demand using permitted research and opted-in discovery; never fabricate customers, testimonials, revenue or market validation.
+7. Run internal QA, security, license, privacy, accessibility and unit-economics checks.
+8. Present an owner-ready launch packet with evidence, unresolved questions, cost ceiling, legal/provider dependencies and rollback plan.
+9. After the required approval, launch through authorized providers and continue operating within the approved charter and limits.
+10. Review outcomes, report lessons, and propose improvements or additional ventures without silently increasing its authority.
+
+### Separate business identity and operational autonomy
+
+Each launched venture gets a separate business/tenant ID, founder/operator identity, scoped service credentials, isolated memory and workspace, product/service catalogue, customer records, budget, ledger/subledger, treasury policy, and audit stream. Businesses may share approved infrastructure and reusable playbooks but must not share private customer data or secrets by default.
+
+An agent can create child agents and delegate work only within its own authority. A child agent's permissions, budget and network reach must be equal to or narrower than its parent. Agents cannot self-grant privileges, raise their own spending ceiling, approve their own high-risk actions, or modify global governance.
+
+### Owner's live business operations observatory
+
+Provide an owner-only dashboard in the VR headquarters and the PC/web control center, backed by the same authenticated API. For every agent and business, show:
+- current state (online only with fresh heartbeat), role, parent/child relationships and assigned business;
+- current task, recent actions, task timeline, checkpoints, blockers and next planned step;
+- source records accessed, access purpose, capability used, and any denied/revoked access;
+- documents, code changes, websites, offers, campaigns and other artifacts created, with version/diff and test status;
+- budget allocated, committed, spent, remaining, and any pending approval;
+- verified sales, refunds, fees, expenses, net receipts, unsettled amounts and ledger reconciliation status;
+- customer-impacting actions, complaints, disputes, security alerts, policy violations and external integrations;
+- agent-to-agent delegation, messages, handoffs and failed/retried jobs.
+
+Every displayed action links to its audit event and resulting artifact. Distinguish planned, running, blocked, failed, completed, externally confirmed and owner-approved states. Show timestamps and source evidence. Do not represent a model's internal chain-of-thought as an audit log; provide concise decision summaries, cited inputs, tool calls, outputs and policy outcomes instead.
+
+Owner controls: pause/resume agent, cancel job, revoke capability/device/session, freeze a business budget, disable external publishing, disable payment execution, and trigger a global emergency stop. These controls must be server-authorized, logged, and available outside VR. Public visitors see none of these panels.
+
+### Business autonomy tiers
+
+- **Autonomous within approved scope:** research, drafting, coding in isolated workspaces, internal QA, aggregate analytics, sandbox product experiments, internal ledger simulation, and reversible housekeeping.
+- **Pre-approved bounded external work:** publishing pre-approved content, responding to opted-in inquiries using approved scripts, and executing low-risk workflows under explicit caps and monitored provider permissions.
+- **Owner approval required:** legal entity formation, accepting contracts, bank/payment account opening, provider onboarding, customer-data access beyond approved minimization, external data resale, paid advertising/spend, hiring/contracting, real token issuance or sale, custody changes, payouts, material purchases, and changes to global policies.
+- **Never permitted:** impersonation, bypassing identity/compliance controls, unauthorized access to third-party systems/data, self-approval of restricted actions, or representing sandbox currency as real money.
+
+### Acceptance tests
+
+1. A founder agent can read approved GhostCorp playbook and aggregate business metrics, but receives 403/denial for ungranted customer rows, secrets, another business's private data and owner-only vault records.
+2. Revoking a grant blocks the next retrieval and invalidates cached/indexed access for the affected scope.
+3. Founder agent creates a complete sandbox business charter, workspace, product draft, budget and simulated ledger without external side effects.
+4. Child agents inherit only equal or narrower permissions and budgets; privilege escalation and self-approval tests fail closed.
+5. Owner dashboard shows each task, data access, artifact, delegation, budget event, failure and approval with a traceable audit ID.
+6. Owner pauses an agent, cancels a task, freezes a budget and revokes a device from both VR and PC; the backend rejects subsequent actions.
+7. An approved launch workflow cannot execute contracts, real spending, customer-data resale, payments or token issuance before its required independent approvals and provider confirmations.
