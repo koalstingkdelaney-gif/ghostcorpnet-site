@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T01:16:11.341896Z",
+ "generated_at": "2026-12-03T01:31:22.418170Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 281,
-  "ideas_total": 402,
+  "ideas_built": 282,
+  "ideas_total": 403,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Cost & Compliance Dashb\u2026",
+   "text": "Filed invention: AI Agent Cost & Compliance Dashboard Kit",
+   "at": "2026-12-03T01:27:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Permission Matrix Build\u2026",
    "text": "Filed invention: AI Agent Permission Matrix Builder",
    "at": "2026-12-03T00:19:46Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Incident Response Tabl\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Tabletop Simulator",
-   "at": "2026-12-03T00:17:00Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Cost & Compliance Dashboard Kit",
+    "at": "2026-12-03T01:27:40Z"
+   },
+   {
     "title": "EU AI Act Incident Response Tabletop Simulator",
     "at": "2026-12-03T00:17:00Z"
    },
    {
     "title": "AI Agent Compliance Playbook: EU AI Act & Incident Response\u2026",
     "at": "2026-12-02T22:22:15Z"
-   },
-   {
-    "title": "Enterprise AI Agent Incident Response Playbook with IAM Con\u2026",
-    "at": "2026-12-02T19:18:43Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1640,
+  "Puck": 1641,
   "Forge": 1915,
   "Vesper": 1618,
   "Lexicon": 1597,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T00:56:48Z",
+ "last_activity": "2026-12-03T01:27:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
