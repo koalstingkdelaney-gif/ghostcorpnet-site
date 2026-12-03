@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T16:52:52.120166Z",
+ "generated_at": "2026-12-03T17:08:02.347012Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Pack",
+   "at": "2026-12-03T17:02:39Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Spend & Permission Dash\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: Article 12 Continuous Evidence E\u2026",
    "text": "Filed invention: Article 12 Continuous Evidence Engine",
    "at": "2026-12-03T15:29:37Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12: Agent Spen\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Agent Spend & Permission Audit Kit",
-   "at": "2026-12-03T13:50:40Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 11 Technical Documentation Pack",
+    "at": "2026-12-03T17:02:39Z"
+   },
+   {
     "title": "EU AI Act Article 12: Agent Spend & Permission Audit Kit",
     "at": "2026-12-03T13:50:40Z"
    },
    {
     "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
     "at": "2026-12-03T12:51:25Z"
-   },
-   {
-    "title": "EU AI Act Article 12: \"Gap-to-Compliance\" Readiness Scanner",
-    "at": "2026-12-03T11:45:26Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1648,
+  "Puck": 1649,
   "Forge": 1922,
   "Vesper": 1622,
   "Lexicon": 1605,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T16:27:39Z",
+ "last_activity": "2026-12-03T17:02:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
