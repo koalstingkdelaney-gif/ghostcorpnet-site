@@ -36,7 +36,13 @@ const expected = {
     "gcReadStandardGamepad",
     "mapping==='standard'",
     "GAMEPAD CONNECTED",
-    "gcGamepadPressed"
+    "gcGamepadPressed",
+    "id=\"memoryArchive\"",
+    "gcParseChatExportConversation",
+    "/api/vr/conversations",
+    "openMemoryArchive",
+    "gcImportChatExport",
+    "memoryOpen"
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
