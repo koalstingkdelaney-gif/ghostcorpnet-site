@@ -1214,10 +1214,53 @@ renderer.domElement.addEventListener('pointerdown',e=>{if(renderer.xr.isPresenti
 const keys={};addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key==='Escape'){detail.classList.remove('open');nav.classList.remove('open')}});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
 let last=performance.now(),turnCooldown=0;
 let moveVelocity=new THREE.Vector3(),jumpWasDown=false;
+const gcGamepadButtonState=new Map();
+let gcGamepadNoticeAt=0;
+function gcReadStandardGamepad(){
+ if(renderer.xr.isPresenting||!navigator.getGamepads)return null;
+ const pads=Array.from(navigator.getGamepads()).filter(p=>p&&p.connected);
+ return pads.find(p=>p.mapping==='standard')||null;
+}
+function gcGamepadPressed(gp,index){
+ const pressed=!!gp.buttons[index]?.pressed;
+ const key=gp.index+':'+index;
+ const was=gcGamepadButtonState.get(key)||false;
+ gcGamepadButtonState.set(key,pressed);
+ return {pressed,justPressed:pressed&&!was};
+}
 function locomotion(dt){
  let forward=(keys.w||keys.arrowup?1:0)-(keys.s||keys.arrowdown?1:0);
  let strafe=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0);
  let turn=(keys.q?1:0)-(keys.e?1:0),sprint=!!keys.shift,jump=!!keys[' '];
+ const desktopPad=gcReadStandardGamepad();
+ if(desktopPad){
+  const axis=(i)=>{const v=desktopPad.axes[i]||0;return Math.abs(v)<.16?0:v;};
+  strafe+=axis(0);forward-=axis(1);
+  const lookX=axis(2),lookY=axis(3);
+  if(Math.abs(lookX)>.04){
+   rig.rotation.y-=lookX*2.35*dt;
+   mouseYaw=rig.rotation.y;
+  }
+  if(Math.abs(lookY)>.04){
+   camera.rotation.x=THREE.MathUtils.clamp(camera.rotation.x+lookY*1.7*dt,-1.05,1.05);
+   mousePitch=camera.rotation.x;
+  }
+  sprint=sprint||desktopPad.buttons[3]?.pressed||false;
+  jump=jump||desktopPad.buttons[0]?.pressed||false;
+  const interactButton=gcGamepadPressed(desktopPad,1);
+  const menuButton=gcGamepadPressed(desktopPad,9);
+  gcGamepadPressed(desktopPad,0);gcGamepadPressed(desktopPad,2);gcGamepadPressed(desktopPad,3);
+  if(interactButton.justPressed){
+   camera.updateMatrixWorld(true);
+   raycaster.setFromCamera(new THREE.Vector2(0,0),camera);
+   interact(raycaster.ray.origin,raycaster.ray.direction);
+  }
+  if(menuButton.justPressed)nav.classList.toggle('open');
+  if(performance.now()-gcGamepadNoticeAt>5000){
+   status.textContent='GAMEPAD CONNECTED · LEFT STICK MOVE · RIGHT STICK LOOK · A JUMP · B INTERACT · START MENU';
+   gcGamepadNoticeAt=performance.now();
+  }
+ }
  if(renderer.xr.isPresenting){
   for(const source of renderer.xr.getSession()?.inputSources||[]){
    const gp=source.gamepad;if(!gp)continue;const axes=gp.axes,buttons=gp.buttons||[];
