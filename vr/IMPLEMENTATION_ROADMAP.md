@@ -56,3 +56,29 @@ Acceptance: a test-mode or otherwise authorized end-to-end transaction is create
 ## Progress reporting
 
 For each milestone, record changed files, commit, tests actually run and their results, deployment run and result, and remaining blockers. A commit is not a deployment; a successful static-site deployment is not proof that the private backend or payment workflow is live.
+
+
+## New integrated milestone — founder agents and owner business observatory (2026-12-03)
+
+Build on the existing Jarvis runtime, vault, agent governance, accounting and data-product architecture. Do not create a parallel business-builder application.
+
+### Deliverables
+1. Canonical business knowledge vault with source provenance, classification, license/purpose, tenant ownership, retention and scoped agent grants.
+2. Founder-agent role that can study approved GhostCorp playbooks and aggregate operational metrics without receiving raw secrets or unrestricted customer records.
+3. Sandbox business creation flow: evidence-backed opportunity research, charter, offer/pricing, budget, workspace, repository, product catalogue, website draft, support workflow and simulated ledger.
+4. Per-business tenant isolation for memory, tasks, credentials, customers, budgets, subledgers and audit events.
+5. Hierarchical agent delegation with child permissions and budgets no broader than the parent.
+6. Owner-only live observatory in VR and PC/web: heartbeats, task timeline, data access, decisions, artifacts/diffs, approvals, spend, verified sales, ledger reconciliation, failures and agent handoffs.
+7. Owner controls to pause agents, cancel tasks, revoke grants/devices, freeze budgets and invoke emergency stop from outside VR.
+8. Independent approval gates for legal formation/contracts, account onboarding, real spend, customer-data resale, payments, token issuance, custody and payouts.
+
+### Acceptance gates
+- Prove an agent can access the approved playbook and aggregate metrics while sensitive rows, credentials, owner-only data and other businesses' private records remain inaccessible.
+- Prove access revocation propagates to retrieval, indexes, caches and delegated agents.
+- Create a complete sandbox business without external side effects; test no fabricated customers, revenue or demand validation.
+- Prove child agents cannot escalate privileges or self-approve restricted actions.
+- Trace every owner dashboard activity to a backend audit event and artifact.
+- Prove pause, cancellation, budget freeze and emergency stop reject subsequent work from both VR and PC.
+- Launch one real business workflow only after legal/provider checks, owner approval, customer disclosures and payment reconciliation are independently verified.
+
+Status: specification and acceptance criteria are in PR #29. Founder-agent execution, comprehensive business-data connectors, observatory UI, sandbox workspace creation and production enforcement remain unimplemented until code and deployment tests pass.
