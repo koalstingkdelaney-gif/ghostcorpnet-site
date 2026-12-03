@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T04:44:05.054188Z",
+ "generated_at": "2026-12-03T04:59:13.904025Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 288,
-  "ideas_total": 409,
+  "ideas_total": 410,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12: Continuous\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Continuous Compliance Evidence Engine",
+   "at": "2026-12-03T04:45:22Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human Oversight Runbook Kit",
    "at": "2026-12-03T00:56:48Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Governance Evidence Vault",
-   "text": "Filed invention: AI Governance Evidence Vault",
-   "at": "2026-12-02T23:47:45Z"
   },
   {
    "bot": "Vesper",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 12: Continuous Compliance Evidence Engine",
+    "at": "2026-12-03T04:45:22Z"
+   },
+   {
     "title": "AI Governance Evidence Vault",
     "at": "2026-12-02T23:47:45Z"
    },
    {
     "title": "AI Agent Compliance Autopilot",
     "at": "2026-12-02T22:18:32Z"
-   },
-   {
-    "title": "AI Agent Audit Evidence Pack",
-    "at": "2026-12-02T20:11:55Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1916,
   "Vesper": 1618,
   "Lexicon": 1598,
-  "Ultron": 1270,
+  "Ultron": 1271,
   "Reel": 1703,
   "Cut": 1547,
   "Stage": 1565,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T04:31:22Z",
+ "last_activity": "2026-12-03T04:45:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
