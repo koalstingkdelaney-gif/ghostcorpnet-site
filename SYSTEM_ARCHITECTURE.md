@@ -124,3 +124,9 @@ The vault is a private backend capability shared by Jarvis and approved agents. 
 
 Status: architecture specification added; vault APIs, key custody, agent wallets, live signing, and treasury transfers are not yet implemented or deployed. No real funds should be placed under autonomous control until the complete authorization, recovery, reconciliation, and audit path passes review.
 
+
+## Conversation archive implementation status (2026-12-03)
+
+The first owner-only encrypted conversation archive API is now implemented on a review branch in `backend/app/vr_auth.py` and `backend/app/main.py`, with tests in `backend/tests/test_api.py`. It stores transcript metadata and messages together as Fernet ciphertext; source IDs are stored only as hashes for idempotency. It requires an owner OAuth session and a separately configured `GHOSTCORP_ARCHIVE_ENCRYPTION_KEY`, limits import sizes, avoids transcript text in event logs, and supports list/detail/delete with audit events.
+
+Not yet implemented: ChatGPT export parser, automatic native-chat capture, semantic indexing/vector memory, knowledge graph, conversation search, VR Memory Explorer UI, scoped per-agent/project sharing, encryption-key rotation tooling, and production archive deployment. Do not represent the archive as live until the backend host, OAuth gateway, encryption key, persistent database volume and deployed endpoints have been verified.

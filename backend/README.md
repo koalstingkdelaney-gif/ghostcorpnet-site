@@ -82,3 +82,24 @@ Browser/Quest routes:
 The VR snapshot intentionally returns only world and scene entities; it does not expose task payloads, agent metadata, finance records, or customer records. Never enable permissive CORS or put the bearer token in the Quest bundle.
 
 **Deployment prerequisite:** The static website must route these same-origin paths to the FastAPI backend (or an equivalent trusted gateway) over HTTPS. The OAuth secrets and persistent database volume must be configured in the hosting provider. The repository changes alone do not create that routing, configure OAuth credentials, provision persistent storage, or deploy the backend.
+
+## Owner conversation archive (initial API)
+
+The owner-only conversation archive is an encrypted storage foundation for the existing VR brain's future Memory Explorer. It is not a separate chat product.
+
+Configure `GHOSTCORP_ARCHIVE_ENCRYPTION_KEY` in the backend host's secret manager. Generate a key locally with:
+
+    python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
+
+Keep the generated key outside Git, browser code, VR assets, logs and chat. Back it up securely. If the key is lost, encrypted transcript contents cannot be recovered; if it is changed without a planned key rotation, existing records cannot be decrypted.
+
+Owner-session routes (GitHub OAuth must be configured as above):
+
+- `POST /api/vr/conversations` — import one transcript with source, stable external ID, title, optional original timestamp and role/content messages. Idempotent on source plus external ID; conflicting re-imports return 409.
+- `GET /api/vr/conversations?limit=50&offset=0` — list owner-only conversation metadata.
+- `GET /api/vr/conversations/{id}` — decrypt and return one transcript to the authenticated owner.
+- `DELETE /api/vr/conversations/{id}` — delete one transcript and emit a minimal audit event.
+
+Conversation metadata and transcript messages are encrypted together at rest. The database retains only an opaque record ID, source category, message count, content hash, ciphertext and creation timestamp. Imports are limited to 5 MiB, 500 messages and 12,000 characters per message. No transcript text is copied into the append-only event log. The archive API is owner-session-only and is not exposed through the public VR snapshot.
+
+This is the first storage/API milestone, not yet an automatic ChatGPT account connector, bulk export parser, semantic search engine, vector index, knowledge graph, VR archive interface or agent-sharing broker. Historical ChatGPT conversations must be supplied through an owner-authorized export; future native GhostCorp conversations can be captured by an authenticated GhostCorp conversation service. Per-agent/project sharing must be implemented with separate scoped authorization before agents can retrieve archive records.

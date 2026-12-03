@@ -52,6 +52,13 @@ def init_db():
           agent_id TEXT PRIMARY KEY, status TEXT NOT NULL,
           data TEXT NOT NULL, updated_at REAL NOT NULL
         );
+        CREATE TABLE IF NOT EXISTS conversations (
+          id TEXT PRIMARY KEY, source TEXT NOT NULL, external_id_hash TEXT NOT NULL,
+          message_count INTEGER NOT NULL, content_sha256 TEXT NOT NULL,
+          ciphertext TEXT NOT NULL, created_at REAL NOT NULL,
+          UNIQUE(source, external_id_hash)
+        );
+        CREATE INDEX IF NOT EXISTS idx_conversations_created ON conversations(created_at DESC);
         CREATE TABLE IF NOT EXISTS events (
           seq INTEGER PRIMARY KEY AUTOINCREMENT, event_id TEXT UNIQUE NOT NULL,
           event_type TEXT NOT NULL, actor TEXT NOT NULL,
