@@ -6,6 +6,7 @@ import time
 def load_app(monkeypatch, tmp_path):
     monkeypatch.setenv("GHOSTCORP_API_TOKEN", "test-secret-token")
     monkeypatch.setenv("GHOSTCORP_DB_PATH", str(tmp_path / "test.db"))
+    monkeypatch.setenv("GHOSTCORP_ARCHIVE_ENCRYPTION_KEY", "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=")
     import app.vr_auth as vr_auth
     importlib.reload(vr_auth)
     import app.main as main
@@ -128,3 +129,74 @@ def test_owner_vr_snapshot_excludes_non_world_records(monkeypatch, tmp_path):
     assert any(item["entity_id"] == "scene:" + scene["scene_id"] for item in entities)
     assert all(item["entity_type"] in ("world", "scene") for item in entities)
     assert all("customer" not in item["entity_id"] for item in entities)
+
+
+def test_owner_conversation_archive_encrypts_deduplicates_and_deletes(monkeypatch, tmp_path):
+    monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
+    monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
+    client, main = load_app(monkeypatch, tmp_path)
+
+    import app.vr_auth as vr_auth
+    signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
+    owner_cookie = {"__Host-ghostcorp_owner": signed}
+
+    payload = {
+        "source": "chatgpt_export",
+        "external_id": "conversation-001",
+        "title": "GhostCorp planning",
+        "started_at": "2026-12-03T12:00:00Z",
+        "messages": [
+            {"role": "user", "content": "Build the GhostCorp memory chamber."},
+            {"role": "assistant", "content": "Keep it inside the existing VR world."}
+        ]
+    }
+
+    denied = client.post("/api/vr/conversations", json=payload)
+    assert denied.status_code == 401
+
+    imported = client.post("/api/vr/conversations", cookies=owner_cookie, json=payload)
+    assert imported.status_code == 201
+    conversation_id = imported.json()["conversation_id"]
+    assert imported.json()["duplicate"] is False
+
+    with main.db() as conn:
+        row = conn.execute("SELECT ciphertext FROM conversations WHERE id=?", (conversation_id,)).fetchone()
+        assert row is not None
+        assert "Build the GhostCorp memory chamber" not in row["ciphertext"]
+
+    listed = client.get("/api/vr/conversations", cookies=owner_cookie)
+    assert listed.status_code == 200
+    assert listed.json()["total"] == 1
+    assert "messages" not in listed.json()["items"][0]
+
+    opened = client.get(f"/api/vr/conversations/{conversation_id}", cookies=owner_cookie)
+    assert opened.status_code == 200
+    assert opened.json()["messages"][0]["content"] == "Build the GhostCorp memory chamber."
+
+    duplicate = client.post("/api/vr/conversations", cookies=owner_cookie, json=payload)
+    assert duplicate.status_code == 200
+    assert duplicate.json()["duplicate"] is True
+    assert duplicate.json()["conversation_id"] == conversation_id
+
+    changed = {**payload, "messages": [{"role": "user", "content": "Different transcript."}]}
+    conflict = client.post("/api/vr/conversations", cookies=owner_cookie, json=changed)
+    assert conflict.status_code == 409
+
+    deleted = client.delete(f"/api/vr/conversations/{conversation_id}", cookies=owner_cookie)
+    assert deleted.status_code == 200
+    assert client.get(f"/api/vr/conversations/{conversation_id}", cookies=owner_cookie).status_code == 404
+
+
+def test_conversation_archive_fails_closed_without_encryption_key(monkeypatch, tmp_path):
+    monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
+    monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
+    client, _ = load_app(monkeypatch, tmp_path)
+    import app.vr_auth as vr_auth
+    signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
+    monkeypatch.delenv("GHOSTCORP_ARCHIVE_ENCRYPTION_KEY", raising=False)
+
+    response = client.post("/api/vr/conversations", cookies={"__Host-ghostcorp_owner": signed}, json={
+        "source": "ghostcorp", "external_id": "native-001", "title": "Native chat",
+        "messages": [{"role": "user", "content": "hello"}]
+    })
+    assert response.status_code == 503
