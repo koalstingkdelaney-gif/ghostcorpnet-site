@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T17:38:22.131193Z",
+ "generated_at": "2026-12-03T17:51:03.051871Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Transparency Record Ge\u2026",
+   "text": "Filed invention: EU AI Act Transparency Record Generator",
+   "at": "2026-12-03T17:38:58Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Act Audit Evidence Packager",
    "text": "Filed invention: AI Act Audit Evidence Packager",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Article 11 Technical D\u2026",
    "text": "Filed invention: EU AI Act Article 11 Technical Documentation Pack",
    "at": "2026-12-03T17:02:39Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Dashboard \u2013 EU AI Act Edition",
-   "at": "2026-12-03T16:27:39Z"
   },
   {
    "bot": "Lexicon",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Transparency Record Generator",
+    "at": "2026-12-03T17:38:58Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Dashboard \u2013 EU AI Act Edition",
     "at": "2026-12-03T16:27:39Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Evidence-Collector SDK",
     "at": "2026-12-03T13:23:16Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Dashboard",
-    "at": "2026-12-03T11:14:43Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1649,
-  "Forge": 1922,
+  "Forge": 1923,
   "Vesper": 1622,
   "Lexicon": 1605,
   "Ultron": 1285,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T17:37:01Z",
+ "last_activity": "2026-12-03T17:38:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
