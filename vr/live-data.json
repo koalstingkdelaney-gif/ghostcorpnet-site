@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T13:49:30.221377Z",
+ "generated_at": "2026-12-03T14:04:40.265343Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 300,
-  "ideas_total": 428,
+  "ideas_built": 301,
+  "ideas_total": 429,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act: Automated Incident-Re\u2026",
+   "text": "Filed invention: EU AI Act: Automated Incident-Response Runbook Generator",
+   "at": "2026-12-03T13:54:08Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 12: Agent Spen\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Agent Spend & Permission Audit Kit",
+   "at": "2026-12-03T13:50:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -48,12 +60,6 @@
    "at": "2026-12-03T12:51:55Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12: Immutable\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Immutable Log-Vault Blueprint",
-   "at": "2026-12-03T12:51:25Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
    "text": "Filed invention: EU AI Act Article 12: Automated Logging Validation Suite",
@@ -64,16 +70,14 @@
    "label": "Filed: EU AI Act Article 12: Incident R\u2026",
    "text": "Filed invention: EU AI Act Article 12: Incident Response & Logging Audit Kit",
    "at": "2026-12-03T12:20:09Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act: Article 12 Logging Re\u2026",
-   "text": "Filed invention: EU AI Act: Article 12 Logging Readiness Grader",
-   "at": "2026-12-03T11:45:51Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act Article 12: Agent Spend & Permission Audit Kit",
+    "at": "2026-12-03T13:50:40Z"
+   },
    {
     "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
     "at": "2026-12-03T12:51:25Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act Article 12: \"Gap-to-Compliance\" Readiness Scanner",
     "at": "2026-12-03T11:45:26Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Evidence-of-Compliance (EoC\u2026",
-    "at": "2026-12-03T09:38:00Z"
    }
   ],
   "Forge": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act: Automated Incident-Response Runbook Generator",
+    "at": "2026-12-03T13:54:08Z"
+   },
+   {
     "title": "EU AI Act: Article 12 Logging Readiness Grader",
     "at": "2026-12-03T11:45:51Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Audit-Trail Deployment Kit",
     "at": "2026-12-03T10:43:40Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
-    "at": "2026-12-03T09:38:45Z"
    }
   ],
   "Angle": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1647,
+  "Puck": 1648,
   "Forge": 1921,
   "Vesper": 1622,
   "Lexicon": 1604,
@@ -251,13 +251,13 @@
   "Reel": 1709,
   "Cut": 1552,
   "Stage": 1570,
-  "Sieve": 1701,
+  "Sieve": 1702,
   "Angle": 1175,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T13:26:12Z",
+ "last_activity": "2026-12-03T13:54:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
