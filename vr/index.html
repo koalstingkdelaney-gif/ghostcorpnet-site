@@ -458,6 +458,120 @@ const corePalette=[new THREE.Color(0x65f4ff),new THREE.Color(0xa38bff),new THREE
 const neuralPositions=[],neuralColors=[],neuralSizes=[];
 const white=new THREE.Color(0xeaffff);
 function addNeuralPoint(p,color,size=.045){neuralPositions.push(p.x,p.y,p.z);const c=color.clone().lerp(white,Math.random()*.58);neuralColors.push(c.r,c.g,c.b);neuralSizes.push(size)}
+// GHOSTCORP ANATOMICAL INTELLIGENCE CORE — a large, sculpted 3D brain.
+ // The neural network remains visible as the computational layer, while this
+ // anatomically shaped organ gives it a real physical form in the atrium.
+ const anatomicalBrain=new THREE.Group();
+ anatomicalBrain.position.set(0,9.2,0);
+ neuralCore.add(anatomicalBrain);
+ const brainSurfaceMaterials=[
+  new THREE.MeshPhysicalMaterial({color:0xc98591,roughness:.82,metalness:.02,clearcoat:.12,clearcoatRoughness:.7,vertexColors:true}),
+  new THREE.MeshPhysicalMaterial({color:0xd39aa0,roughness:.84,metalness:.01,clearcoat:.1,clearcoatRoughness:.75,vertexColors:true})
+ ];
+ const sulcusMaterial=new THREE.MeshStandardMaterial({color:0x673b58,roughness:.92,metalness:0});
+ const brainHemisphereMeshes=[];
+ function brainSurfacePoint(theta,phi,rx,ry,rz,side){
+  const fold=.045*Math.sin(theta*15+Math.sin(phi*7+side)*1.2)*Math.sin(phi*13+theta*3)
+    +.025*Math.sin(theta*23-phi*9+side)*Math.sin(phi*17+theta*5)
+    +.012*Math.sin(theta*31+phi*21);
+  const r=1+fold;
+  return new THREE.Vector3(rx*r*Math.sin(theta)*Math.cos(phi),ry*r*Math.cos(theta),rz*r*Math.sin(theta)*Math.sin(phi));
+ }
+ function makeBrainHemisphere(side){
+  const rx=3.45,ry=1.92,rz=4.25;
+  const geometry=new THREE.SphereGeometry(1,112,80);
+  const pos=geometry.attributes.position;
+  const colors=[];
+  const base=new THREE.Color(side<0?0xb96f82:0xc7838d);
+  const light=new THREE.Color(0xe5b0ad);
+  for(let i=0;i<pos.count;i++){
+   const x=pos.getX(i),y=pos.getY(i),z=pos.getZ(i);
+   const theta=Math.acos(THREE.MathUtils.clamp(y,-1,1)),phi=Math.atan2(z,x);
+   const fold=.045*Math.sin(theta*15+Math.sin(phi*7+side)*1.2)*Math.sin(phi*13+theta*3)
+    +.025*Math.sin(theta*23-phi*9+side)*Math.sin(phi*17+theta*5)
+    +.012*Math.sin(theta*31+phi*21);
+   const r=1+fold;
+   pos.setXYZ(i,x*r,y*r,z*r);
+   const shade=.5+.5*Math.sin(theta*8+phi*6+side);
+   const c=base.clone().lerp(light,shade*.28);
+   colors.push(c.r,c.g,c.b);
+  }
+  geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+  geometry.computeVertexNormals();
+  const hemisphere=new THREE.Mesh(geometry,brainSurfaceMaterials[side<0?0:1]);
+  hemisphere.scale.set(rx,ry,rz);
+  hemisphere.position.set(side*2.28,0,0);
+  hemisphere.castShadow=true;hemisphere.receiveShadow=true;
+  anatomicalBrain.add(hemisphere);brainHemisphereMeshes.push(hemisphere);
+  // Dark recessed sulci follow the curved surface; the raised geometry between
+  // them reads as gyri rather than a smooth decorative balloon.
+  for(let k=0;k<15;k++){
+   const phi0=(k/15)*Math.PI*2+side*.09;
+   const points=[];
+   for(let j=0;j<=44;j++){
+    const t=-1.23+j/44*2.46;
+    const theta=Math.PI/2+t*.88;
+    const phi=phi0+.17*Math.sin(t*5.2+k*.71)+.055*Math.sin(t*12+k);
+    const p=brainSurfacePoint(theta,phi,rx*1.006,ry*1.006,rz*1.006,side);
+    p.x+=side*2.28;
+    points.push(p);
+   }
+   const curve=new THREE.CatmullRomCurve3(points);
+   const groove=new THREE.Mesh(new THREE.TubeGeometry(curve,72,.038+(k%3)*.009,6,false),sulcusMaterial);
+   groove.frustumCulled=true;anatomicalBrain.add(groove);
+  }
+ }
+ makeBrainHemisphere(-1);makeBrainHemisphere(1);
+ // Longitudinal fissure and the internal bridge between hemispheres.
+ const fissurePoints=[];
+ for(let i=0;i<=48;i++){
+  const t=i/48,theta=.28+t*2.55;
+  fissurePoints.push(new THREE.Vector3(0,Math.cos(theta)*1.92,Math.sin(theta)*4.18));
+ }
+ anatomicalBrain.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(fissurePoints),80,.055,8,false),sulcusMaterial));
+ const bridgeMat=new THREE.MeshPhysicalMaterial({color:0xe8c6b4,roughness:.72,clearcoat:.12});
+ const callosum=new THREE.Mesh(new THREE.TorusGeometry(1.12,.22,18,96,Math.PI),bridgeMat);
+ callosum.rotation.set(Math.PI/2,0,Math.PI);callosum.position.set(0,-.1,-.05);anatomicalBrain.add(callosum);
+ // A separate cerebellum with tightly layered folia and a tapered brainstem.
+ const cerebellum=new THREE.Group();cerebellum.position.set(0,-2.05,-3.22);anatomicalBrain.add(cerebellum);
+ const cerebMat=new THREE.MeshPhysicalMaterial({color:0x9f596d,roughness:.9,clearcoat:.08});
+ const cerebLobe=new THREE.Mesh(new THREE.SphereGeometry(1,72,48),cerebMat);
+ cerebLobe.scale.set(1.9,.78,1.42);cerebLobe.castShadow=true;cerebellum.add(cerebLobe);
+ const foliaMat=new THREE.MeshStandardMaterial({color:0x633c5a,roughness:.95});
+ for(let row=0;row<17;row++){
+  const z=-1.18+row*.147,span=Math.sqrt(Math.max(.08,1-(z/1.48)**2));
+  const pts=[];
+  for(let j=0;j<=32;j++){
+   const u=-1+j/16;
+   const x=u*1.82*span;
+   const y=-.16+Math.sin(u*Math.PI*3+row*.58)*.16+Math.cos(u*Math.PI*6+row)*.045;
+   pts.push(new THREE.Vector3(x,y,z));
+  }
+  cerebellum.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),48,.025,5,false),foliaMat));
+ }
+ const stemProfile=[new THREE.Vector2(0,-1.85),new THREE.Vector2(.3,-1.8),new THREE.Vector2(.48,-1.35),new THREE.Vector2(.58,-.75),new THREE.Vector2(.72,-.1),new THREE.Vector2(.6,.45),new THREE.Vector2(.35,.72),new THREE.Vector2(0,.78)];
+ const brainStem=new THREE.Mesh(new THREE.LatheGeometry(stemProfile,48),new THREE.MeshPhysicalMaterial({color:0xb66d7d,roughness:.86,clearcoat:.08}));
+ brainStem.position.set(0,-2.65,-.35);brainStem.castShadow=true;anatomicalBrain.add(brainStem);
+ const spinalCord=new THREE.Mesh(new THREE.CylinderGeometry(.25,.34,2.2,32,8),new THREE.MeshStandardMaterial({color:0x9c6172,roughness:.9}));
+ spinalCord.position.set(0,-4.42,-.35);anatomicalBrain.add(spinalCord);
+ // Fine cortical surface vessels and fibre bundles, kept as one bounded group.
+ const vesselMat=new THREE.MeshStandardMaterial({color:0x6b496e,roughness:.86});
+ for(let side of [-1,1]){
+  for(let k=0;k<7;k++){
+   const points=[];
+   for(let j=0;j<=28;j++){
+    const t=j/28,theta=.48+t*2.05,phi=(k/7)*Math.PI*2+side*.12+.1*Math.sin(t*8+k);
+    const p=brainSurfacePoint(theta,phi,3.49,1.96,4.29,side);
+    p.x+=side*2.28;points.push(p);
+   }
+   anatomicalBrain.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points),48,.018,5,false),vesselMat));
+  }
+ }
+ // A restrained translucent silhouette shell makes the full organ legible
+ // from the atrium balcony without turning it into a glowing sphere.
+ const brainRim=new THREE.Mesh(new THREE.SphereGeometry(1,64,48),new THREE.MeshBasicMaterial({color:0xffc1d2,wireframe:true,transparent:true,opacity:.045,depthWrite:false}));
+ brainRim.scale.set(6.35,2.2,4.65);anatomicalBrain.add(brainRim);
+
 // Brain-like neural anatomy: two hemispheres, a horizontal bridge, and cross-linked clusters.
 // No central trunk or upward-growing branch silhouette: the network is a connected volume.
 const rootNodes=[];
@@ -567,14 +681,14 @@ gcPaintCanopy(0);
 // V7 hive-mind heart: an outer glow shell and a bright inner core make the
 // brain read as one mind from across the world. The core pulses with the
 // real fleet activity (gcBrainActivity = recent live events, 0 = standby).
-const brainShell=mesh(new THREE.SphereGeometry(5.6,32,24),new THREE.MeshBasicMaterial({color:0x2b7ea6,transparent:true,opacity:.05,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}),neuralCore,[0,9.2,0]);
-const brainCore=mesh(new THREE.SphereGeometry(1.15,32,24),new THREE.MeshBasicMaterial({color:0x8af7ff,transparent:true,opacity:.85}),neuralCore,[0,9.2,0]);
-const brainHeart=mesh(new THREE.SphereGeometry(.5,24,18),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.95}),neuralCore,[0,9.2,0]);
-const brainHit=mesh(new THREE.SphereGeometry(5,16,12),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),neuralCore,[0,9.2,0]);
+const brainShell=mesh(new THREE.SphereGeometry(7.35,40,28),new THREE.MeshBasicMaterial({color:0x2b7ea6,transparent:true,opacity:.05,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}),neuralCore,[0,9.2,0]);
+const brainCore=mesh(new THREE.SphereGeometry(1.55,40,28),new THREE.MeshBasicMaterial({color:0x8af7ff,transparent:true,opacity:.85}),neuralCore,[0,9.2,0]);
+const brainHeart=mesh(new THREE.SphereGeometry(.68,32,24),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.95}),neuralCore,[0,9.2,0]);
+const brainHit=mesh(new THREE.SphereGeometry(7.05,24,18),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),neuralCore,[0,9.2,0]);
 brainHit.userData={type:'hivemind'};
 brainTargets.push(brainHit);
-const coreTitleRec=makeRetainedLabel('GHOSTCORP INTELLIGENCE','JARVIS HIVE MIND · STANDBY — FEED OFFLINE');const coreTitle=mesh(new THREE.PlaneGeometry(4.2,.72),coreTitleRec.mat,neuralCore,[0,12.1,0]);coreTitle.lookAt(0,12.1,12);
-const coreHalo=mesh(new THREE.TorusGeometry(3.35,.018,8,120),M.light,neuralCore,[0,6.4,0]);coreHalo.rotation.x=Math.PI/2;
+const coreTitleRec=makeRetainedLabel('GHOSTCORP INTELLIGENCE','JARVIS HIVE MIND · STANDBY — FEED OFFLINE');const coreTitle=mesh(new THREE.PlaneGeometry(4.2,.72),coreTitleRec.mat,neuralCore,[0,12.1,0]);coreTitle.lookAt(0,14.2,12);
+const coreHalo=mesh(new THREE.TorusGeometry(6.55,.024,8,160),M.light,neuralCore,[0,6.4,0]);coreHalo.rotation.x=Math.PI/2;
 // V7: the brain's pulse is driven by the live feed — gcBrainActivity is the
 // count of recent real fleet events (0 when the feed is offline). The
 // cluster nodes above show each lane's live state from the same snapshot.
