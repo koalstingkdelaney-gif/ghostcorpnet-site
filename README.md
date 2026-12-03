@@ -2,7 +2,7 @@
 
 **GhostCorp is a governed agent operating environment with a persistent 3D world, shared backend, and owner-controlled business systems.**
 
-The canonical implementation lives in this repository. The website, WebXR headquarters, local AI lab, owner Action Center, and FastAPI shared core are parts of one product—not separate demo projects.
+The canonical implementation lives in this repository. The website, WebXR headquarters, local AI lab, owner Action Center, and FastAPI shared core are parts of one product, not separate demo projects.
 
 - Live website: https://ghostcorpnet.com/
 - WebXR headquarters: https://ghostcorpnet.com/vr/
