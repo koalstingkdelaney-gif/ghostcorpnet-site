@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T06:38:01.590629Z",
+ "generated_at": "2026-12-03T06:53:12.213862Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 289,
-  "ideas_total": 413,
+  "ideas_total": 414,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Article 12 Evidence Engine",
+   "text": "Filed invention: Article 12 Evidence Engine",
+   "at": "2026-12-03T06:52:11Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 12 Incident Response Kit \u2014 72-Hour Evidence Pack",
    "at": "2026-12-03T06:11:50Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Article 12 Autopilot",
-   "text": "Filed invention: Article 12 Autopilot",
-   "at": "2026-12-03T06:10:09Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Article 12 Evidence Engine",
+    "at": "2026-12-03T06:52:11Z"
+   },
+   {
     "title": "Article 12 Autopilot",
     "at": "2026-12-03T06:10:09Z"
    },
    {
     "title": "EU AI Act Article 12: Incident-to-Evidence Bridge",
     "at": "2026-12-03T05:26:57Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Continuous Compliance Evidence Engine",
-    "at": "2026-12-03T04:45:22Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1917,
   "Vesper": 1618,
   "Lexicon": 1598,
-  "Ultron": 1273,
+  "Ultron": 1274,
   "Reel": 1704,
   "Cut": 1547,
   "Stage": 1565,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T06:11:50Z",
+ "last_activity": "2026-12-03T06:52:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
