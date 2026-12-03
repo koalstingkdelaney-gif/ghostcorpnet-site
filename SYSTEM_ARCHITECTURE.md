@@ -124,3 +124,17 @@ The vault is a private backend capability shared by Jarvis and approved agents. 
 
 Status: architecture specification added; vault APIs, key custody, agent wallets, live signing, and treasury transfers are not yet implemented or deployed. No real funds should be placed under autonomous control until the complete authorization, recovery, reconciliation, and audit path passes review.
 
+
+
+## Jarvis continuous runtime and governed agent economy
+
+The detailed implementation contract is maintained in [docs/JARVIS_RUNTIME_AND_AGENT_COMMERCE.md](docs/JARVIS_RUNTIME_AND_AGENT_COMMERCE.md). It extends this unified OS architecture rather than creating a separate Jarvis product.
+
+The requirements cover:
+- A persistent, supervised Jarvis orchestrator with durable queue, scheduler, heartbeat-backed agent registry, model routing, partitioned memory, capability broker, observability, and recovery.
+- "Hey Jarvis" voice activation in the existing VR headquarters, with local wake-word detection where possible, push-to-talk fallback, spatial speech, visible microphone state, and cross-device conversation continuity.
+- Owner-controlled PC/web/mobile access using paired devices, server-side sessions, scoped permissions, and explicit approval for consequential actions.
+- A provenance-first catalogue of licensed, non-personal data products. Personal data-broker profiles, sensitive personal data, breach data, and sources without onward resale rights are excluded.
+- Agent-operated businesses with bounded autonomy, test-only internal currencies, double-entry ledgers, and compliance/owner approval before real token issuance, public sales, custody, or payouts.
+
+**Status:** Specification only. The FastAPI core currently persists tasks, world state, agent status, and events. It does not yet execute the Jarvis runtime, schedule background work, detect wake words, operate a PC companion, publish licensed data products, or issue real currencies. Production hosting, durable storage, Quest voice testing, and provider/legal approvals remain gates.
