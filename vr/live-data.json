@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T19:37:38.686219Z",
+ "generated_at": "2026-12-03T19:44:54.924106Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Permission Audit Genera\u2026",
+   "text": "Filed invention: AI Agent Permission Audit Generator",
+   "at": "2026-12-03T19:39:27Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Incident Response Auto\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Automation Platform",
+   "at": "2026-12-03T19:37:57Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Incident Response Auto\u2026",
    "text": "Filed invention: EU AI Act Incident Response Automation Toolkit",
    "at": "2026-12-03T19:03:02Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Incident Response Kit\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Kit for AI Deployments",
-   "at": "2026-12-03T18:31:14Z"
   },
   {
    "bot": "Forge",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Act Audit Evidence Packager",
    "text": "Filed invention: AI Act Audit Evidence Packager",
    "at": "2026-12-03T17:37:01Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Verification Kit",
-   "at": "2026-12-03T16:27:31Z"
   },
   {
    "bot": "Sieve",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Incident Response Automation Platform",
+    "at": "2026-12-03T19:37:57Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Verification Kit",
     "at": "2026-12-03T16:27:31Z"
    },
    {
     "title": "EU AI Act Article 12: CI/CD Compliance Gatekeeper Kit",
     "at": "2026-12-03T13:23:02Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Continuous Compliance Agent",
-    "at": "2026-12-03T12:19:39Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Permission Audit Generator",
+    "at": "2026-12-03T19:39:27Z"
+   },
+   {
     "title": "EU AI Act Incident Response Kit for AI Deployments",
     "at": "2026-12-03T18:31:14Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Logging Validation Suite",
     "at": "2026-12-03T12:20:52Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Incident-Response CLI",
-    "at": "2026-12-03T11:14:59Z"
    }
   ],
   "Sieve": [
@@ -246,18 +246,18 @@
   "Puck": 1650,
   "Forge": 1923,
   "Vesper": 1622,
-  "Lexicon": 1605,
+  "Lexicon": 1606,
   "Ultron": 1285,
   "Reel": 1709,
   "Cut": 1552,
-  "Stage": 1571,
+  "Stage": 1572,
   "Sieve": 1703,
   "Angle": 1175,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T19:03:02Z",
+ "last_activity": "2026-12-03T19:39:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
