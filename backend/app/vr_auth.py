@@ -14,6 +14,10 @@ import sqlite3
 import time
 from pathlib import Path
 from urllib.parse import urlencode
+from typing import Literal
+
+from cryptography.fernet import Fernet, InvalidToken
+from pydantic import BaseModel, Field
 
 import httpx
 from fastapi import APIRouter, HTTPException, Request, Response
@@ -134,6 +138,149 @@ def auth_logout():
     response = Response(content=json.dumps({"ok": True}), media_type="application/json")
     response.delete_cookie(SESSION_COOKIE, path="/")
     return response
+
+
+class ConversationMessage(BaseModel):
+    role: Literal["system", "developer", "user", "assistant", "tool"]
+    content: str = Field(min_length=1, max_length=50000)
+
+
+class ConversationImport(BaseModel):
+    source: Literal["ghostcorp", "chatgpt_export", "other"]
+    external_id: str = Field(min_length=1, max_length=200)
+    title: str = Field(min_length=1, max_length=300)
+    started_at: str | None = Field(default=None, max_length=80)
+    messages: list[ConversationMessage] = Field(min_length=1, max_length=1000)
+
+
+def archive_cipher():
+    key = os.getenv("GHOSTCORP_ARCHIVE_ENCRYPTION_KEY", "")
+    if not key:
+        return None
+    try:
+        return Fernet(key.encode())
+    except (ValueError, TypeError):
+        return None
+
+
+def owner_archive_login(request: Request) -> str:
+    login = session_login(request)
+    if not login:
+        raise HTTPException(status_code=401, detail="Owner sign-in required")
+    return login
+
+
+@router.post("/api/vr/conversations", status_code=201)
+def import_conversation(body: ConversationImport, request: Request, response: Response):
+    login = owner_archive_login(request)
+    cipher = archive_cipher()
+    if cipher is None:
+        raise HTTPException(status_code=503, detail="Encrypted conversation archive is not configured")
+    title = body.title.strip()
+    if not title:
+        raise HTTPException(status_code=422, detail="Conversation title cannot be blank")
+    messages = [item.model_dump() for item in body.messages]
+    plaintext = json.dumps(messages, ensure_ascii=False, separators=(",", ":"))
+    content_hash = hashlib.sha256(plaintext.encode("utf-8")).hexdigest()
+    encrypted = cipher.encrypt(plaintext.encode("utf-8")).decode("ascii")
+    conversation_id = secrets.token_urlsafe(18)
+    now = time.time()
+    conn = db()
+    try:
+        existing = conn.execute(
+            "SELECT id,content_sha256,message_count,created_at FROM conversations WHERE source=? AND external_id=?",
+            (body.source, body.external_id)
+        ).fetchone()
+        if existing:
+            if not hmac.compare_digest(existing["content_sha256"], content_hash):
+                raise HTTPException(status_code=409, detail="This source conversation ID already exists with different content")
+            response.status_code = 200
+            return {"conversation_id": existing["id"], "duplicate": True,
+                    "message_count": existing["message_count"], "created_at": existing["created_at"]}
+        conn.execute(
+            """INSERT INTO conversations(id,source,external_id,title,started_at,message_count,
+               content_sha256,ciphertext,created_at) VALUES(?,?,?,?,?,?,?,?,?)""",
+            (conversation_id, body.source, body.external_id, title, body.started_at,
+             len(messages), content_hash, encrypted, now)
+        )
+        event_id, correlation_id = secrets.token_hex(16), secrets.token_hex(16)
+        conn.execute(
+            """INSERT INTO events(event_id,event_type,actor,correlation_id,schema_version,payload,created_at)
+               VALUES(?,?,?,?,?,?,?)""",
+            (event_id, "ConversationImported", login, correlation_id, 1,
+             json.dumps({"conversation_id": conversation_id, "source": body.source,
+                         "message_count": len(messages), "content_sha256": content_hash}),
+             now)
+        )
+        conn.commit()
+    finally:
+        conn.close()
+    return {"conversation_id": conversation_id, "duplicate": False,
+            "message_count": len(messages), "created_at": now}
+
+
+@router.get("/api/vr/conversations")
+def list_conversations(request: Request, limit: int = 50, offset: int = 0):
+    owner_archive_login(request)
+    limit = max(1, min(limit, 100))
+    offset = max(0, offset)
+    conn = db()
+    try:
+        rows = conn.execute(
+            """SELECT id,source,external_id,title,started_at,message_count,content_sha256,created_at
+               FROM conversations ORDER BY created_at DESC,id LIMIT ? OFFSET ?""",
+            (limit, offset)
+        ).fetchall()
+        total = conn.execute("SELECT COUNT(*) AS n FROM conversations").fetchone()["n"]
+    finally:
+        conn.close()
+    return {"items": [dict(row) for row in rows], "total": total,
+            "limit": limit, "offset": offset}
+
+
+@router.get("/api/vr/conversations/{conversation_id}")
+def get_conversation(conversation_id: str, request: Request):
+    owner_archive_login(request)
+    cipher = archive_cipher()
+    if cipher is None:
+        raise HTTPException(status_code=503, detail="Encrypted conversation archive is not configured")
+    conn = db()
+    try:
+        row = conn.execute("SELECT * FROM conversations WHERE id=?", (conversation_id,)).fetchone()
+    finally:
+        conn.close()
+    if not row:
+        raise HTTPException(status_code=404, detail="Conversation not found")
+    try:
+        plaintext = cipher.decrypt(row["ciphertext"].encode("ascii"))
+        messages = json.loads(plaintext)
+    except (InvalidToken, ValueError, json.JSONDecodeError):
+        raise HTTPException(status_code=503, detail="Archive key does not match stored conversation data")
+    return {"conversation": {key: row[key] for key in (
+        "id", "source", "external_id", "title", "started_at", "message_count",
+        "content_sha256", "created_at"
+    )}, "messages": messages}
+
+
+@router.delete("/api/vr/conversations/{conversation_id}")
+def delete_conversation(conversation_id: str, request: Request):
+    login = owner_archive_login(request)
+    now = time.time()
+    conn = db()
+    try:
+        cur = conn.execute("DELETE FROM conversations WHERE id=?", (conversation_id,))
+        if cur.rowcount == 0:
+            raise HTTPException(status_code=404, detail="Conversation not found")
+        conn.execute(
+            """INSERT INTO events(event_id,event_type,actor,correlation_id,schema_version,payload,created_at)
+               VALUES(?,?,?,?,?,?,?)""",
+            (secrets.token_hex(16), "ConversationDeleted", login, secrets.token_hex(16), 1,
+             json.dumps({"conversation_id": conversation_id}), now)
+        )
+        conn.commit()
+    finally:
+        conn.close()
+    return {"deleted": True, "conversation_id": conversation_id}
 
 
 @router.get("/api/vr/session")
