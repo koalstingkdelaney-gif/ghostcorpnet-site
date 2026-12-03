@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T17:23:11.252669Z",
+ "generated_at": "2026-12-03T17:38:22.131193Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 302,
-  "ideas_total": 434,
+  "ideas_total": 435,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Act Audit Evidence Packager",
+   "text": "Filed invention: AI Act Audit Evidence Packager",
+   "at": "2026-12-03T17:37:01Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 11 Technical D\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: Agent Permission Boundary Audit\u2026",
    "text": "Filed invention: Agent Permission Boundary Audit Kit",
    "at": "2026-12-03T15:55:53Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Article 12 Continuous Evidence E\u2026",
-   "text": "Filed invention: Article 12 Continuous Evidence Engine",
-   "at": "2026-12-03T15:29:37Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Act Audit Evidence Packager",
+    "at": "2026-12-03T17:37:01Z"
+   },
+   {
     "title": "Article 12 Continuous Evidence Engine",
     "at": "2026-12-03T15:29:37Z"
    },
    {
     "title": "EU AI Act Article 12: Audit-Ready Evidence Packager",
     "at": "2026-12-03T14:05:09Z"
-   },
-   {
-    "title": "Article 12: CI/CD Evidence Forge",
-    "at": "2026-12-03T13:22:37Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1922,
   "Vesper": 1622,
   "Lexicon": 1605,
-  "Ultron": 1284,
+  "Ultron": 1285,
   "Reel": 1709,
   "Cut": 1552,
   "Stage": 1570,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T17:02:39Z",
+ "last_activity": "2026-12-03T17:37:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
