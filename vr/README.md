@@ -307,3 +307,16 @@ The VR headquarters supports the following browser input paths:
 The desktop gamepad adapter uses the browser Gamepad API standard mapping only. Controller layouts reported as non-standard are not guessed or remapped automatically. Controller detection, vibration, microphone support and browser availability vary by device. Xbox and PlayStation console-browser compatibility is not certified by desktop controller support; test each actual console and browser version before listing it as supported.
 
 Status: standard desktop gamepad input has been added to the shared VR locomotion path and static smoke assertions. Physical Xbox/PlayStation controller testing, console-browser validation and per-device calibration remain required.
+
+## Anatomical brain: Conversation Archive
+
+The anatomical intelligence core now opens the Conversation Archive panel inside the existing VR headquarters. The same panel is also available from the desktop HUD via **MEMORY ARCHIVE**.
+
+- Sign in through the configured owner OAuth gateway to list or open private conversations.
+- Import an official ChatGPT data export by selecting its `conversations.json` file. The browser parser extracts text messages and preserves conversation IDs, titles, timestamps and speaker roles where present.
+- Imports are sent to the owner-only `/api/vr/conversations` API and encrypted server-side. The UI does not save transcripts to localStorage.
+- Search currently filters the imported conversation titles in the loaded page; full-text semantic search and cross-chat knowledge retrieval are not implemented yet.
+- Non-text attachments and multimodal payloads are not imported by this first parser. Messages over 12,000 characters and conversations over 500 text messages are rejected rather than silently truncated.
+- The archive API requires `GHOSTCORP_ARCHIVE_ENCRYPTION_KEY` and a deployed owner-session backend. If either is missing, the panel reports the unavailable state rather than faking archive contents.
+
+Status: VR panel and ChatGPT `conversations.json` text importer are implemented in source with static smoke assertions. End-to-end production import requires deployed backend routing, configured OAuth, the archive encryption key, persistent storage and a real owner export test.
