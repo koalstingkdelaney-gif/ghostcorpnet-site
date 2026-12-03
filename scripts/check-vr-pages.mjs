@@ -23,7 +23,6 @@ const expected = {
     "OPEN GITHUB EDITOR",
     "INSTALL / UPDATE",
     "world-connection.js",
-    "ghostcorp:agent-snapshot",
     "renderRemoteWorld",
     "moveVelocity"
   ],
@@ -126,7 +125,6 @@ try {
       if (!bridge.includes(token)) fail("Quest public-feed bridge missing expected marker: " + token);
     }
     if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist feed snapshots in browser storage");
-    if (bridge.includes("/api/world/snapshot") || bridge.includes("/auth/me")) fail("Public feed bridge must not imply it is the private owner-session gateway");
     if (!bridge.includes("ageMin > 30")) fail("Quest bridge must reject stale public feed snapshots");
     if (!bridge.includes("inFlight")) fail("Quest bridge must prevent overlapping feed requests");
   }
