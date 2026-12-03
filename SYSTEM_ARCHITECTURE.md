@@ -124,3 +124,80 @@ The vault is a private backend capability shared by Jarvis and approved agents. 
 
 Status: architecture specification added; vault APIs, key custody, agent wallets, live signing, and treasury transfers are not yet implemented or deployed. No real funds should be placed under autonomous control until the complete authorization, recovery, reconciliation, and audit path passes review.
 
+
+
+## Jarvis 24/7 presence, voice, desktop access, and federated data economy (2026-12-03)
+
+This section extends the existing operating-system contract. It is an architectural target, not a claim that continuous operation, speech recognition, data-marketplace activity, or autonomous finance is already deployed.
+
+### Jarvis is a persistent service, not a headset process
+
+- Jarvis runs as a supervised server-side orchestrator with durable task leases, checkpoints, heartbeats, health checks, watchdog recovery, bounded retries, and restart-safe queues.
+- The VR and desktop/PC clients are separate authenticated clients of the same identity, memory, task and world services. Closing a browser tab or removing the headset must not stop Jarvis.
+- Availability targets must be published and measured. Do not claim literal zero downtime; use multi-zone or provider-supported failover only when provisioned and tested.
+- A versioned presence service distinguishes `online`, `degraded`, `offline`, `sleeping`, and `busy`. A heartbeat proves a process responded, not that it is intelligent or autonomously completing work.
+- Owner sessions and all client sessions are revocable. Private owner world, private memory, approvals, finance, customer records and secrets remain protected by server-side authorization.
+
+### Wake phrase, natural voice, and a persistent in-world avatar
+
+- The VR client may use an explicit microphone permission and a local wake-word detector for “Hey Jarvis”. Wake-word processing should remain local where supported; the microphone indicator must always be visible, and listening must be pausable.
+- After wake, stream speech to the selected speech-to-text/inference route under the user's configured privacy policy. Show a listening/thinking/speaking state. Do not record ambient audio continuously or upload it before activation.
+- Jarvis speaks through low-latency text-to-speech and can be interrupted by voice or a visible control. Transcripts and generated speech are subject to configurable retention and deletion policies.
+- Jarvis has one persistent avatar identity and a server-authoritative transform/state in the world. The avatar can walk between rooms, use navigation meshes, avoid obstacles, look toward the owner, gesture, and interact with approved objects.
+- Animation and movement are presentation of service state, not proof of sentience. Make the distinction clear in product language.
+- If voice or model services are unavailable, retain keyboard/text interaction and clearly show degraded operation. Do not hide a paid provider fallback in the voice path.
+
+### Desktop and PC access
+
+- Desktop/browser and Quest are clients of the same account, world, task, event, and memory APIs. A conversation should resume from another authorized device.
+- A PC companion, where introduced, must require explicit installation/connection and a user-visible permission grant for each capability: selected folders, selected applications, browser automation, clipboard, screen capture, microphone, camera, and local commands.
+- Start with a read-only browser companion and file picker, then allow narrowly scoped actions. No silent remote control, blanket filesystem access, arbitrary shell, or background capture.
+- Use pairing codes, short-lived device keys, device revocation, signed requests, TLS, audit events, and per-device capability limits. Device credentials must not be placed in the public website or shared VR bundle.
+- PC control must have a clear pause/kill switch and visible action log. High-impact external actions require owner approval.
+
+### AI routing and operational intelligence
+
+- Use a modular model router, not a single model hard-coded as Jarvis. Route tasks by benchmarked capability, latency, context, tool support, privacy and compute availability.
+- Prefer local/device or authorized self-hosted inference where feasible, then explicitly approved free quotas. No surprise paid fallback, quota circumvention, fake accounts, or provider-term evasion.
+- Keep deterministic orchestration, tools and memory functional when all model providers are unavailable. Model outputs must be validated, permission-checked, and recorded as evidence-bearing artifacts.
+- Track evaluations for tool correctness, task success, factuality, latency, cost, safety, retrieval accuracy, and recovery. Do not call it AGI or claim superiority without reproducible results.
+- Multi-agent workspaces are isolated by identity and tenant. Each bot receives only the tools and data required for its declared role.
+
+### Federated data vault and metadata products
+
+GhostCorp may research, acquire, enrich, store, and sell data only when the source, rights and intended use are documented. The vault stores provenance and governed records, not indiscriminately harvested personal dossiers.
+
+- Data source registry: source URL/provider, collection date, method, applicable terms/license, collection purpose, allowed fields, lawful-use assessment, jurisdiction, retention/refresh rules, and deletion route.
+- Dataset intake: validate schema, field types, source provenance, freshness, duplicates, injection/malware risks, sensitive-data flags, and license restrictions before import.
+- Data classes: public non-personal, licensed commercial, customer-provided, personal data, sensitive/special-category personal data, confidential business data, and restricted secrets. Default deny on unknown classification.
+- Exclude credentials, authentication tokens, financial account identifiers, precise location histories, protected/sensitive personal data and data obtained from leaks or unauthorized brokers. Do not infer sensitive traits or assemble shadow profiles.
+- For personal data, identify the actual legal basis, notice/transparency obligations, purpose limitation, data minimization, accuracy, retention, security, access/deletion/correction rights, and restrictions on sale/sharing. Verify source rights and whether broker terms permit resale; public availability is not resale permission.
+- Metadata marketplace listings must state the dataset origin, fields, coverage, date range, freshness, methodology, limitations, license, allowed uses, exclusions, and buyer obligations. Prefer aggregated, anonymized or synthetic statistics where practical; evaluate re-identification risk before release.
+- Keep customer data and owner data tenant-isolated. Buyers never receive the underlying raw vault by default. Use query-limited exports, row/field controls, audit logs, export approvals and revocation where legally/technically possible.
+- Provide source takedown and rights-request workflows. Ingested data whose permissions are withdrawn must be quarantined and excluded from new exports pending review.
+- Monetize products, analytics and licensed datasets with transparent contracts and provenance. No selling stolen, breached, scraped-against-terms, or unlawfully brokered personal data.
+
+### Bot-owned business identities, internal credits, and real-world settlement
+
+- Each bot or business can have a distinct internal accounting identity, cost center, approved catalog, and subledger. This is not a claim that a bot is a legal person or owns assets independently.
+- Internal credits/tokens can be issued only under explicit issuance rules: fixed supply or formula, backing/utility, issuance authority, redemption terms, transfer controls, expiry (if any), anti-abuse limits, accounting entries and audit.
+- Keep internal non-transferable usage credits distinct from transferable virtual assets and from fiat or regulated payment instruments. Do not promise appreciation, investment returns, or that a token is valuable merely because it exists.
+- Each business can draft products and offers, run approved marketing, serve customers, track provider-confirmed orders, handle refunds/support and record revenue only after verification.
+- External checkout uses a supported payment provider and its required merchant verification, customer disclosures, receipts, taxes, refunds and disputes. Bots cannot bypass KYC/AML, sanctions screening, consumer rules or provider terms.
+- A buyer does not need a crypto wallet to pay for a normal product. Fiat checkout remains a valid default; crypto conversion and withdrawal are optional provider-supported settlement routes with owner authorization.
+- Every bot wallet is a segregated, policy-controlled business wallet. Private keys/seed phrases remain in hardened custody (MPC/HSM or provider custody where available); never write them to bot memory, Git, browser storage, or chat.
+- Before any external transfers, require a reviewed legal/business structure, provider eligibility, KYB/KYC as applicable, sanctions/AML controls, tax treatment, reconciled double-entry ledger, limits, approvals and emergency freeze.
+- Autonomous reinvestment can operate only within pre-approved budgets and merchant/provider permissions. Owner approval remains required for new bank accounts, custody changes, off-platform transfers, payouts, legal agreements and material spending.
+- Revenue is reported separately as gross sales, refunds, fees, net proceeds, taxes/liabilities, and settled payouts. A token issuance or marketplace listing is not revenue until actual consideration is received and recognized appropriately.
+
+### Acceptance milestones
+
+1. **Persistent Jarvis service:** restart-safe task worker, durable heartbeats, watchdog, audit log, and client disconnect/reconnect test.
+2. **Voice loop:** user-triggered local wake-word experiment, visible microphone state, speech-to-text, cancellable response, TTS, and Quest latency test.
+3. **Shared desktop/VR session:** authorized PC + Quest clients observe the same world revision, messages, and durable task state; revoke one device and prove access stops.
+4. **Data vault:** provenance-aware intake, classification, retention, rights-request and export-denial tests using synthetic/non-personal sample records only.
+5. **Internal economy simulator:** test-only bots issue and spend non-transferable credits against a transparent ledger; invariants prevent negative balances, duplicate posting and unauthorized issuance.
+6. **First real commerce workflow:** one existing approved product, provider-hosted test checkout, signed webhook, idempotent receipt, refund test and ledger reconciliation.
+7. **Production hardening:** independent security review, backup restore exercise, load tests, owner access audit, legal review for data products and currency features, then staged deployment.
+
+No milestone is accepted solely because a design document, UI screen, mocked voice, or generated transaction exists.
