@@ -82,3 +82,22 @@ Build on the existing Jarvis runtime, vault, agent governance, accounting and da
 - Launch one real business workflow only after legal/provider checks, owner approval, customer disclosures and payment reconciliation are independently verified.
 
 Status: specification and acceptance criteria are in PR #29. Founder-agent execution, comprehensive business-data connectors, observatory UI, sandbox workspace creation and production enforcement remain unimplemented until code and deployment tests pass.
+
+
+## Integrated milestone: Universal Chat Archive and Anatomical Brain Memory Explorer
+
+This milestone extends the existing VR world and existing anatomical intelligence core. It is not a separate app or duplicate brain.
+
+1. Build an authenticated conversation ingestion API and connector registry for GhostCorp-native conversations.
+2. Add an owner-controlled ChatGPT export importer and documented adapter boundary for future official authorized connectors; never assume access to the user's full ChatGPT account history.
+3. Preserve original transcript, timestamp, attachment manifest and source identity; create separate evidence-linked memory records and knowledge-graph relationships.
+4. Connect each conversation to projects, repositories, issues, pull requests, commits, agents, business entities, tasks, approvals, tests and deployment evidence.
+5. Build the VR Conversation Archive, timeline, Memory Explorer, conversation rooms, project status panels and voice search around the existing brain.
+6. Deliver the same archive and memory experience in the PC/mobile web UI, with synchronized owner authentication and explicit device revocation.
+7. Enforce owner-private, project, per-agent, customer-tenant and public scopes at query time. Exclude secrets from embeddings and general model context.
+8. Add source pause/revoke, conversation exclusion, correction, export, retention and deletion propagation, with encrypted backups and restore drills.
+9. Ensure public visitors and unapproved agents cannot view owner history; all access and exports must be audited.
+
+Acceptance: import a supplied archive idempotently; search and cite original passages from both PC and VR; walk to the existing brain, open a conversation and follow its linked repository work; demonstrate cross-chat reasoning with source citations; prove isolation, revocation, deletion and secret redaction; verify archive persistence after browsers close.
+
+Status: architecture specified in `docs/JARVIS_RUNTIME_AND_AGENT_COMMERCE.md`; ingestion service, importer, VR archive UI, graph visualization and production authorization tests remain to be implemented and deployed.
