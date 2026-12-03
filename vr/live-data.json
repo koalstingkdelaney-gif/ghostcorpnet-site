@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T15:20:33.907663Z",
+ "generated_at": "2026-12-03T15:35:42.583508Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 301,
-  "ideas_total": 431,
+  "ideas_built": 302,
+  "ideas_total": 432,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 12: Audit-Read\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Audit-Ready Evidence Packager",
-   "at": "2026-12-03T14:05:09Z"
+   "label": "Filed: Article 12 Continuous Evidence E\u2026",
+   "text": "Filed invention: Article 12 Continuous Evidence Engine",
+   "at": "2026-12-03T15:29:37Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Article 12 Continuous Evidence Engine",
+    "at": "2026-12-03T15:29:37Z"
+   },
+   {
     "title": "EU AI Act Article 12: Audit-Ready Evidence Packager",
     "at": "2026-12-03T14:05:09Z"
    },
    {
     "title": "Article 12: CI/CD Evidence Forge",
     "at": "2026-12-03T13:22:37Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Auditor-Ready Evidence Pipeline",
-    "at": "2026-12-03T12:39:50Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1921,
   "Vesper": 1622,
   "Lexicon": 1604,
-  "Ultron": 1283,
+  "Ultron": 1284,
   "Reel": 1709,
   "Cut": 1552,
   "Stage": 1570,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T14:05:09Z",
+ "last_activity": "2026-12-03T15:29:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
