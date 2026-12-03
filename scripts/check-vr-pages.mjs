@@ -24,6 +24,11 @@ const expected = {
     "INSTALL / UPDATE",
     "world-connection.js",
     "renderRemoteWorld",
+    "JARVIS / VOICE LINK",
+    "ENABLE MICROPHONE",
+    "Hey Jarvis",
+    "VOICE RECOGNITION UNSUPPORTED"
+
     "moveVelocity",
     "GHOSTCORP ANATOMICAL INTELLIGENCE CORE",
     "makeBrainHemisphere",
