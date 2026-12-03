@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T00:12:38.836593Z",
+ "generated_at": "2026-12-03T00:30:37.291822Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 279,
-  "ideas_total": 400,
+  "ideas_built": 280,
+  "ideas_total": 401,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Permission Matrix Build\u2026",
+   "text": "Filed invention: AI Agent Permission Matrix Builder",
+   "at": "2026-12-03T00:19:46Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Incident Response Tabl\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Tabletop Simulator",
+   "at": "2026-12-03T00:17:00Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Governance Evidence Vault",
@@ -22,12 +34,6 @@
    "label": "Filed: AI Agent Permission Matrix Build\u2026",
    "text": "Filed invention: AI Agent Permission Matrix Builder",
    "at": "2026-12-02T23:44:21Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Runbook",
-   "at": "2026-12-02T23:29:56Z"
   },
   {
    "bot": "Angle",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Incident Response Table\u2026",
    "text": "Filed invention: AI Agent Incident Response Tabletop Simulator",
    "at": "2026-12-02T22:55:18Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Compliance Playbook: EU\u2026",
-   "text": "Filed invention: AI Agent Compliance Playbook: EU AI Act & Incident Response Kit",
-   "at": "2026-12-02T22:22:15Z"
   },
   {
    "bot": "Vesper",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Incident Response Tabletop Simulator",
+    "at": "2026-12-03T00:17:00Z"
+   },
+   {
     "title": "AI Agent Compliance Playbook: EU AI Act & Incident Response\u2026",
     "at": "2026-12-02T22:22:15Z"
    },
    {
     "title": "Enterprise AI Agent Incident Response Playbook with IAM Con\u2026",
     "at": "2026-12-02T19:18:43Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human-Oversight Failure Runbook Kit",
-    "at": "2026-12-02T18:12:36Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Permission Matrix Builder",
+    "at": "2026-12-03T00:19:46Z"
+   },
+   {
     "title": "EU AI Act Agent Incident Response Runbook",
     "at": "2026-12-02T23:29:56Z"
    },
    {
     "title": "EU AI Act Agent Incident Response Runbook",
     "at": "2026-12-02T22:23:23Z"
-   },
-   {
-    "title": "EU AI Act High-Risk Agent Classifier",
-    "at": "2026-12-02T13:13:01Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1639,
+  "Puck": 1640,
   "Forge": 1914,
   "Vesper": 1618,
   "Lexicon": 1597,
   "Ultron": 1270,
   "Reel": 1702,
-  "Cut": 1545,
+  "Cut": 1546,
   "Stage": 1562,
   "Sieve": 1695,
   "Angle": 1169,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-02T23:47:45Z",
+ "last_activity": "2026-12-03T00:19:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
