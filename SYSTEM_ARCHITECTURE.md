@@ -124,3 +124,62 @@ The vault is a private backend capability shared by Jarvis and approved agents. 
 
 Status: architecture specification added; vault APIs, key custody, agent wallets, live signing, and treasury transfers are not yet implemented or deployed. No real funds should be placed under autonomous control until the complete authorization, recovery, reconciliation, and audit path passes review.
 
+
+
+## Cross-platform compatibility, controllers, distribution and offline sharing (2026-12-03)
+
+GhostCorp should be browser-first, progressive-enhancement-first, and deployable on owner-controlled Linux infrastructure. Do not promise native console apps or console-browser compatibility until real device testing and platform policies permit it.
+
+### Supported experience targets
+
+- **Desktop:** current Chrome, Edge, Firefox and Safari on Windows, macOS and Linux, subject to tested WebGL/WebGPU/WebXR capability.
+- **Mobile/tablet:** current Android and iOS browsers with touch-first navigation, responsive layout, accessible controls and reduced graphics profiles.
+- **Meta Quest:** Meta Quest Browser WebXR experience, with physical headset/controller compatibility verified on device.
+- **Linux servers:** self-hostable backend, world state, worker and static asset distribution. Linux hosts are the persistent service layer, not an assumed interactive desktop browser.
+- **Console access:** Xbox and PlayStation browser access is a compatibility target where the console browser exposes supported web APIs and its platform terms permit the experience. Avoid claiming full WebXR, WebGPU, microphone, controller vibration, background service worker or install support until tested on each console model/OS. Provide a normal 2D web fallback where supported. Never attempt to bypass console browser or store restrictions.
+
+### Input abstraction
+
+- Define one input-action map: Move, Look, Sprint, Jump, Interact, Back, Menu, Voice/Push-to-talk, and optional Flight.
+- Browser Gamepad API adapters map standard gamepad button/axis layouts into semantic actions. Detect device at runtime; do not assume every controller has identical mappings.
+- Support keyboard/mouse, touch, Xbox-style controllers, PlayStation-style controllers, and Quest motion controllers. Let users remap sensitivity, dead zones, invert axes, snap/smooth turning and interaction bindings.
+- Controller identification is advisory. If the browser exposes no trusted controller name, offer a calibration prompt and neutral mapping.
+- Keep accessibility parity: visible focus, large touch targets, keyboard navigation, remappable actions, reduced motion, captions and screen-reader labels.
+- Input handling is client-side only; authorization is always validated by the server.
+
+### Browser performance profiles
+
+- Select a tested capability profile: desktop high, desktop balanced, mobile/tablet balanced, console fallback, Quest performance, and low-power/offline.
+- Dynamically adjust pixel ratio, shadow quality, post-processing, view distance, particle count, texture resolution and model detail under measured frame-time budgets.
+- Feature-detect WebGL/WebGPU/WebXR and gracefully fall back instead of crashing when unavailable.
+- Provide a non-3D accessible 2D operations view that exposes the same public routes and authorized owner workflows.
+- Do not promise a “GTA-quality” visual result on every low-power device; report actual frame-time and memory test results by device class.
+
+### Public distribution and download model
+
+- Keep a public HTTPS landing/download page with versioned release notes, signed checksums, file sizes, supported devices, minimum requirements, license and security advisories.
+- Publish immutable versioned artifacts and a stable latest link, with software bill of materials (SBOM), provenance, and checksum verification. Prefer reproducible release builds.
+- Use mirrors or CDN/object storage only with access controls and integrity checks; document authoritative release source and mirror freshness.
+- Linux self-hosting guide must cover static site serving, TLS, containerized backend, persistent volumes, secrets, backup/restore, health checks, updates and rollback. Provide a Docker image only after reproducible image build and vulnerability review.
+- Optional offline install packages can be copied by USB, local Wi-Fi/LAN, QR-assisted local transfer, or another device that already possesses the package. Include signed checksum verification so recipients can authenticate the file.
+- Browser PWA caching can preserve assets after a successful first visit/install; it cannot make an unknown file discoverable or downloadable to a device that has never received it while completely disconnected.
+- For first-time offline distribution, the file must already exist on an offline medium/device or be transferred over a reachable local network by a peer that has it. No architecture can retrieve new bytes from the global internet with no network path.
+
+### Console and store boundaries
+
+- A web link may be opened in a supported console browser; that does not make GhostCorp a native Xbox or PlayStation application.
+- Native console distribution requires the relevant developer program, platform approval, packaging, certification, signing and storefront terms. Do not scrape, bypass, sideload around, or automate restricted console systems.
+- Native console controller layouts, account integrations, cloud saves, microphones and commerce are separate integrations requiring their own approval and testing.
+
+### Acceptance testing matrix
+
+For each supported device/browser version, record:
+1. Landing page load, asset integrity, navigation and 2D fallback.
+2. Input device detection and movement/interact mapping, including reconnect/unplug.
+3. Rendering/frame-time, memory and thermal stability for a 30-minute session.
+4. Microphone permission/wake-word availability, if supported, with a visible mute/stop control.
+5. PWA/install/update/offline cache behavior where supported.
+6. Versioned package download, signature/checksum verification and rollback.
+7. Owner authorization and private-data isolation across every client profile.
+
+Status: existing VR source includes keyboard/mouse and Quest controller paths, PWA manifest, service worker caching, and local update controls. General desktop/mobile/console controller coverage, Linux self-host distribution, signed downloadable installers and first-time offline sharing remain partial/planned until implemented and tested.
