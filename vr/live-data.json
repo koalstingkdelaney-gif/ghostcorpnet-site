@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T11:38:25.506227Z",
+ "generated_at": "2026-12-03T11:47:56.378679Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 296,
-  "ideas_total": 423,
+  "ideas_built": 297,
+  "ideas_total": 424,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act: Article 12 Logging Re\u2026",
+   "text": "Filed invention: EU AI Act: Article 12 Logging Readiness Grader",
+   "at": "2026-12-03T11:45:51Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Article 12 AI Incident Response\u2026",
+   "text": "Filed invention: Article 12 AI Incident Response & Logging Audit Kit",
+   "at": "2026-12-03T11:45:43Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 12: \"Gap-to-Co\u2026",
+   "text": "Filed invention: EU AI Act Article 12: \"Gap-to-Compliance\" Readiness Scanner",
+   "at": "2026-12-03T11:45:26Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -48,32 +66,18 @@
    "at": "2026-12-03T11:11:51Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Audit-Trail Deployment Kit",
-   "at": "2026-12-03T10:43:40Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Incident-Response Playbook",
-   "at": "2026-12-03T10:43:23Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 12: Continuous\u2026",
    "text": "Filed invention: EU AI Act Article 12: Continuous Audit-Trail Deployment Kit",
    "at": "2026-12-03T10:09:25Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Evidence-of-Compliance (EoC) Snapshot Generator",
-   "at": "2026-12-03T09:38:00Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act Article 12: \"Gap-to-Compliance\" Readiness Scanner",
+    "at": "2026-12-03T11:45:26Z"
+   },
    {
     "title": "EU AI Act Article 12: Automated Evidence-of-Compliance (EoC\u2026",
     "at": "2026-12-03T09:38:00Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act Article 12 Incident Response Evidence Builder",
     "at": "2026-12-03T05:35:44Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Incident Response Runbook \u2014 72-Hour Fi\u2026",
-    "at": "2026-12-03T04:28:47Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Article 12 AI Incident Response & Logging Audit Kit",
+    "at": "2026-12-03T11:45:43Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Incident-Response Playbook",
     "at": "2026-12-03T10:43:23Z"
    },
    {
     "title": "EU AI Act Article 12: Continuous Audit-Trail Generator",
     "at": "2026-12-03T09:38:31Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Logging & Audit-Ready Suite",
-    "at": "2026-12-03T08:42:07Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act: Article 12 Logging Readiness Grader",
+    "at": "2026-12-03T11:45:51Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Audit-Trail Deployment Kit",
     "at": "2026-12-03T10:43:40Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-03T09:38:45Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Logging & Audit-Ready Suite",
-    "at": "2026-12-03T08:42:26Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1645,
+  "Puck": 1646,
   "Forge": 1920,
   "Vesper": 1621,
   "Lexicon": 1602,
   "Ultron": 1279,
   "Reel": 1708,
-  "Cut": 1550,
+  "Cut": 1551,
   "Stage": 1569,
-  "Sieve": 1700,
+  "Sieve": 1701,
   "Angle": 1173,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T11:15:11Z",
+ "last_activity": "2026-12-03T11:45:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
