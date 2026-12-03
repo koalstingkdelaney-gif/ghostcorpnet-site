@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T12:48:45.232646Z",
+ "generated_at": "2026-12-03T13:19:06.655895Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 298,
-  "ideas_total": 426,
+  "ideas_built": 299,
+  "ideas_total": 427,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12: Immutable\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Immutable Log-Vault Blueprint",
+   "at": "2026-12-03T12:51:55Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 12: Immutable\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Immutable Log-Vault Blueprint",
+   "at": "2026-12-03T12:51:25Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 12: Auditor-Re\u2026",
@@ -48,18 +60,6 @@
    "at": "2026-12-03T11:45:51Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Article 12 AI Incident Response\u2026",
-   "text": "Filed invention: Article 12 AI Incident Response & Logging Audit Kit",
-   "at": "2026-12-03T11:45:43Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12: \"Gap-to-Co\u2026",
-   "text": "Filed invention: EU AI Act Article 12: \"Gap-to-Compliance\" Readiness Scanner",
-   "at": "2026-12-03T11:45:26Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
+    "at": "2026-12-03T12:51:25Z"
+   },
+   {
     "title": "EU AI Act Article 12: \"Gap-to-Compliance\" Readiness Scanner",
     "at": "2026-12-03T11:45:26Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Evidence-of-Compliance (EoC\u2026",
     "at": "2026-12-03T09:38:00Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Incident Response Evidence Builder",
-    "at": "2026-12-03T05:35:44Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
+    "at": "2026-12-03T12:51:55Z"
+   },
+   {
     "title": "Article 12 AI Incident Response & Logging Audit Kit",
     "at": "2026-12-03T11:45:43Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Incident-Response Playbook",
     "at": "2026-12-03T10:43:23Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Continuous Audit-Trail Generator",
-    "at": "2026-12-03T09:38:31Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1646,
+  "Puck": 1647,
   "Forge": 1920,
   "Vesper": 1621,
   "Lexicon": 1603,
   "Ultron": 1281,
   "Reel": 1709,
-  "Cut": 1551,
+  "Cut": 1552,
   "Stage": 1570,
   "Sieve": 1701,
   "Angle": 1174,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T12:39:50Z",
+ "last_activity": "2026-12-03T12:51:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
