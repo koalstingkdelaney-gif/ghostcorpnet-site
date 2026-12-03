@@ -53,10 +53,10 @@ def init_db():
           data TEXT NOT NULL, updated_at REAL NOT NULL
         );
         CREATE TABLE IF NOT EXISTS conversations (
-          id TEXT PRIMARY KEY, source TEXT NOT NULL, external_id TEXT NOT NULL,
-          title TEXT NOT NULL, started_at TEXT, message_count INTEGER NOT NULL,
-          content_sha256 TEXT NOT NULL, ciphertext TEXT NOT NULL, created_at REAL NOT NULL,
-          UNIQUE(source, external_id)
+          id TEXT PRIMARY KEY, source TEXT NOT NULL, external_id_hash TEXT NOT NULL,
+          message_count INTEGER NOT NULL, content_sha256 TEXT NOT NULL,
+          ciphertext TEXT NOT NULL, created_at REAL NOT NULL,
+          UNIQUE(source, external_id_hash)
         );
         CREATE INDEX IF NOT EXISTS idx_conversations_created ON conversations(created_at DESC);
         CREATE TABLE IF NOT EXISTS events (
