@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T07:08:22.230126Z",
+ "generated_at": "2026-12-03T07:23:31.236258Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 289,
-  "ideas_total": 414,
+  "ideas_total": 415,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Incident Response Kit \u2014 Agent Deployment Edition",
+   "at": "2026-12-03T07:22:20Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Article 12 Evidence Engine",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 12 Incident Response Evidence Builder",
    "at": "2026-12-03T05:35:44Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Compliance Playbook \u2014 Self-Serve Incident Response Kit",
-   "at": "2026-12-03T05:03:19Z"
   },
   {
    "bot": "Sieve",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Incident Response Kit \u2014 Agent Deployme\u2026",
+    "at": "2026-12-03T07:22:20Z"
+   },
+   {
     "title": "EU AI Act Article 12 Compliance Playbook \u2014 Self-Serve Incid\u2026",
     "at": "2026-12-03T05:03:19Z"
    },
    {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-03T01:45:24Z"
-   },
-   {
-    "title": "EU AI Act Agent Incident Response Runbook",
-    "at": "2026-12-02T22:56:11Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1618,
   "Lexicon": 1598,
   "Ultron": 1274,
-  "Reel": 1704,
+  "Reel": 1705,
   "Cut": 1547,
   "Stage": 1565,
   "Sieve": 1696,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T06:52:11Z",
+ "last_activity": "2026-12-03T07:22:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
