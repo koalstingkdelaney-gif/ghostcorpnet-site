@@ -1,27 +1,33 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T06:07:35.812165Z",
+ "generated_at": "2026-12-03T06:22:44.824503Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 289,
-  "ideas_total": 412,
+  "ideas_total": 413,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Incident Response Kit \u2014 72-Hour Evidence Pack",
+   "at": "2026-12-03T06:11:50Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Article 12 Autopilot",
+   "text": "Filed invention: Article 12 Autopilot",
+   "at": "2026-12-03T06:10:09Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 12 Incident Response Evidence Builder",
    "at": "2026-12-03T05:35:44Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 12: Incident-t\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Incident-to-Evidence Bridge",
-   "at": "2026-12-03T05:26:57Z"
   },
   {
    "bot": "Reel",
@@ -54,12 +60,6 @@
    "at": "2026-12-03T02:18:03Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 14 Oversight E\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Oversight Evidence Pack",
-   "at": "2026-12-03T01:44:33Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human Oversight Runbook Kit",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 12 Incident Response Kit \u2014 72-Hour Eviden\u2026",
+    "at": "2026-12-03T06:11:50Z"
+   },
+   {
     "title": "EU AI Act Article 14 Oversight Evidence Pack",
     "at": "2026-12-03T01:44:33Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-03T00:52:20Z"
-   },
-   {
-    "title": "AI Agent Incident Response Tabletop Simulator",
-    "at": "2026-12-02T22:55:18Z"
    }
   ],
   "Vesper": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Article 12 Autopilot",
+    "at": "2026-12-03T06:10:09Z"
+   },
+   {
     "title": "EU AI Act Article 12: Incident-to-Evidence Bridge",
     "at": "2026-12-03T05:26:57Z"
    },
    {
     "title": "EU AI Act Article 12: Continuous Compliance Evidence Engine",
     "at": "2026-12-03T04:45:22Z"
-   },
-   {
-    "title": "AI Governance Evidence Vault",
-    "at": "2026-12-02T23:47:45Z"
    }
   ],
   "Reel": [
@@ -244,10 +244,10 @@
  },
  "totals": {
   "Puck": 1644,
-  "Forge": 1916,
+  "Forge": 1917,
   "Vesper": 1618,
   "Lexicon": 1598,
-  "Ultron": 1272,
+  "Ultron": 1273,
   "Reel": 1704,
   "Cut": 1547,
   "Stage": 1565,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T05:35:44Z",
+ "last_activity": "2026-12-03T06:11:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
