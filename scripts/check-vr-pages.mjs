@@ -27,7 +27,7 @@ const expected = {
     "JARVIS / VOICE LINK",
     "ENABLE MICROPHONE",
     "Hey Jarvis",
-    "VOICE RECOGNITION UNSUPPORTED",
+    "SPEECH RECOGNITION UNSUPPORTED",
     "moveVelocity",
     "GHOSTCORP ANATOMICAL INTELLIGENCE CORE",
     "makeBrainHemisphere",
