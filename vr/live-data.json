@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T03:13:12.172711Z",
+ "generated_at": "2026-12-03T03:28:21.957969Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 285,
-  "ideas_total": 406,
+  "ideas_built": 286,
+  "ideas_total": 407,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Compliance Log Analyzer for E\u2026",
+   "text": "Filed invention: AI Compliance Log Analyzer for EU AI Act",
+   "at": "2026-12-03T03:22:50Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Audit Log Validator for\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 14 Oversight E\u2026",
    "text": "Filed invention: EU AI Act Article 14 Oversight Evidence Pack",
    "at": "2026-12-03T01:44:33Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Cost & Compliance Dashb\u2026",
-   "text": "Filed invention: AI Agent Cost & Compliance Dashboard Kit",
-   "at": "2026-12-03T01:27:40Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Compliance Log Analyzer for EU AI Act",
+    "at": "2026-12-03T03:22:50Z"
+   },
+   {
     "title": "AI Agent Cost & Compliance Dashboard Kit",
     "at": "2026-12-03T01:27:40Z"
    },
    {
     "title": "EU AI Act Incident Response Tabletop Simulator",
     "at": "2026-12-03T00:17:00Z"
-   },
-   {
-    "title": "AI Agent Compliance Playbook: EU AI Act & Incident Response\u2026",
-    "at": "2026-12-02T22:22:15Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1641,
+  "Puck": 1642,
   "Forge": 1916,
   "Vesper": 1618,
   "Lexicon": 1597,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T02:51:17Z",
+ "last_activity": "2026-12-03T03:22:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
