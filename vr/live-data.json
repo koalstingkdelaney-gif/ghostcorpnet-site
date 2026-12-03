@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T20:45:56.674409Z",
+ "generated_at": "2026-12-03T21:01:06.431807Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 306,
-  "ideas_total": 441,
+  "ideas_built": 307,
+  "ideas_total": 442,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 11 Audit-Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Audit-Trail Kit for AI Agent Deployments",
+   "at": "2026-12-03T20:56:17Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 11 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Incident Response Kit for AI Agent Deployments",
+   "at": "2026-12-03T20:55:39Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 11 Audit-Trail\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-03T19:50:13Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act High-Risk System Docum\u2026",
-   "text": "Filed invention: EU AI Act High-Risk System Documentation Kit",
-   "at": "2026-12-03T19:48:37Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Incident Response Auto\u2026",
    "text": "Filed invention: EU AI Act Incident Response Automation Toolkit",
@@ -64,12 +70,6 @@
    "label": "Filed: CI/CD Artifact Integrity Auditor",
    "text": "Filed invention: CI/CD Artifact Integrity Auditor",
    "at": "2026-12-03T13:23:47Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12: Immutable\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Immutable Log-Vault Blueprint",
-   "at": "2026-12-03T12:51:55Z"
   }
  ],
  "outputs": {
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 11 Incident Response Kit for AI Agent Dep\u2026",
+    "at": "2026-12-03T20:55:39Z"
+   },
+   {
     "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
     "at": "2026-12-03T12:51:55Z"
    },
    {
     "title": "Article 12 AI Incident Response & Logging Audit Kit",
     "at": "2026-12-03T11:45:43Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Incident-Response Playbook",
-    "at": "2026-12-03T10:43:23Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 11 Audit-Trail Kit for AI Agent Deploymen\u2026",
+    "at": "2026-12-03T20:56:17Z"
+   },
+   {
     "title": "EU AI Act High-Risk System Documentation Kit",
     "at": "2026-12-03T19:48:37Z"
    },
    {
     "title": "Agent Permission Boundary Audit Kit",
     "at": "2026-12-03T15:55:53Z"
-   },
-   {
-    "title": "EU AI Act: Automated Incident-Response Runbook Generator",
-    "at": "2026-12-03T13:54:08Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1607,
   "Ultron": 1286,
   "Reel": 1710,
-  "Cut": 1552,
+  "Cut": 1553,
   "Stage": 1573,
-  "Sieve": 1704,
+  "Sieve": 1705,
   "Angle": 1175,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T20:22:15Z",
+ "last_activity": "2026-12-03T20:56:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
