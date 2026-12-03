@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T21:16:15.166825Z",
+ "generated_at": "2026-12-03T21:31:27.715222Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 307,
-  "ideas_total": 442,
+  "ideas_total": 443,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook Kit",
+   "at": "2026-12-03T21:30:00Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook with Live Log Capture",
+   "at": "2026-12-03T21:29:01Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Gumroad Link Verifier for Ghostc\u2026",
+   "text": "Filed invention: Gumroad Link Verifier for Ghostcorpnet",
+   "at": "2026-12-03T21:28:05Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook: From Alert to Evidence in 30 Minutes",
+   "at": "2026-12-03T21:27:17Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 11 Audit-Trail\u2026",
@@ -22,24 +46,6 @@
    "label": "Filed: EU AI Act Article 11 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 11 Incident Response Kit for AI Agent Deployments",
    "at": "2026-12-03T20:55:39Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 11 Audit-Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Audit-Trail Generator Kit",
-   "at": "2026-12-03T20:22:15Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Gumroad Link Verifier for Ghostc\u2026",
-   "text": "Filed invention: Gumroad Link Verifier for Ghostcorpnet",
-   "at": "2026-12-03T20:21:35Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 11 Audit-Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Audit-Trail Generator Kit",
-   "at": "2026-12-03T20:20:10Z"
   },
   {
    "bot": "Lexicon",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Incident Response Auto\u2026",
    "text": "Filed invention: EU AI Act Incident Response Automation Toolkit",
    "at": "2026-12-03T19:03:02Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Incident Response & Logging SDK",
-   "at": "2026-12-03T13:26:12Z"
   },
   {
    "bot": "Vesper",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Runbook: From Alert to Evidence\u2026",
+    "at": "2026-12-03T21:27:17Z"
+   },
+   {
     "title": "EU AI Act Article 11 Audit-Trail Generator Kit",
     "at": "2026-12-03T20:20:10Z"
    },
    {
     "title": "EU AI Act Transparency Record Generator",
     "at": "2026-12-03T17:38:58Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Dashboard \u2013 EU AI Act Edition",
-    "at": "2026-12-03T16:27:39Z"
    }
   ],
   "Vesper": [
@@ -146,15 +146,15 @@
   "Reel": [
    {
     "title": "Gumroad Link Verifier for Ghostcorpnet",
+    "at": "2026-12-03T21:28:05Z"
+   },
+   {
+    "title": "Gumroad Link Verifier for Ghostcorpnet",
     "at": "2026-12-03T20:21:35Z"
    },
    {
     "title": "EU AI Act Article 12: Incident Response & Logging Audit Kit",
     "at": "2026-12-03T12:20:09Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Continuous Audit-Trail Deployment Kit",
-    "at": "2026-12-03T10:09:25Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook with Live Log Capture",
+    "at": "2026-12-03T21:29:01Z"
+   },
+   {
     "title": "EU AI Act Article 11 Audit-Trail Generator Kit",
     "at": "2026-12-03T20:22:15Z"
    },
    {
     "title": "AI Agent Permission Audit Generator",
     "at": "2026-12-03T19:39:27Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Kit for AI Deployments",
-    "at": "2026-12-03T18:31:14Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Incident Response Playbook Kit",
+    "at": "2026-12-03T21:30:00Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-03T13:26:12Z"
    },
    {
     "title": "EU AI Act Article 12: Immutable Log-Vault Blueprint",
     "at": "2026-12-03T12:21:06Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Audit-Trail CLI",
-    "at": "2026-12-03T11:15:11Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1650,
-  "Forge": 1924,
+  "Forge": 1925,
   "Vesper": 1622,
   "Lexicon": 1607,
   "Ultron": 1286,
-  "Reel": 1710,
+  "Reel": 1711,
   "Cut": 1553,
-  "Stage": 1573,
+  "Stage": 1574,
   "Sieve": 1705,
-  "Angle": 1175,
+  "Angle": 1176,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T20:56:17Z",
+ "last_activity": "2026-12-03T21:30:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
