@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T12:33:35.636279Z",
+ "generated_at": "2026-12-03T12:48:45.232646Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12: Auditor-Re\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Auditor-Ready Evidence Pipeline",
+   "at": "2026-12-03T12:39:50Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Immutable\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 12 Continuous\u2026",
    "text": "Filed invention: EU AI Act Article\u202f12 Continuous Compliance Agent",
    "at": "2026-12-03T12:19:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 12: Sentinel \u2014\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Sentinel \u2014 Continuous Compliance Runtime",
-   "at": "2026-12-03T11:58:24Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 12: Auditor-Ready Evidence Pipeline",
+    "at": "2026-12-03T12:39:50Z"
+   },
+   {
     "title": "EU AI Act Article 12: Sentinel \u2014 Continuous Compliance Runt\u2026",
     "at": "2026-12-03T11:58:24Z"
    },
    {
     "title": "Article 12 Continuous Attestation Engine (ACE)",
     "at": "2026-12-03T11:11:51Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Compliance Evidence Vault",
-    "at": "2026-12-03T10:30:13Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1920,
   "Vesper": 1621,
   "Lexicon": 1603,
-  "Ultron": 1280,
+  "Ultron": 1281,
   "Reel": 1709,
   "Cut": 1551,
   "Stage": 1570,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T12:21:06Z",
+ "last_activity": "2026-12-03T12:39:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
