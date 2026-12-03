@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T18:21:34.981697Z",
+ "generated_at": "2026-12-03T18:36:45.709368Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 303,
-  "ideas_total": 436,
+  "ideas_built": 304,
+  "ideas_total": 437,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Incident Response Kit\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Kit for AI Deployments",
+   "at": "2026-12-03T18:31:14Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: EU AI Act Transparency Record Ge\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 12: Immutable\u2026",
    "text": "Filed invention: EU AI Act Article 12: Immutable Log-Vault Blueprint",
    "at": "2026-12-03T12:51:55Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Logging Validation Suite",
-   "at": "2026-12-03T12:20:52Z"
   },
   {
    "bot": "Reel",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Incident Response Kit for AI Deployments",
+    "at": "2026-12-03T18:31:14Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Logging Validation Suite",
     "at": "2026-12-03T12:20:52Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Incident-Response CLI",
     "at": "2026-12-03T11:14:59Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Audit-Trail Middleware Kit",
-    "at": "2026-12-03T10:10:02Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1285,
   "Reel": 1709,
   "Cut": 1552,
-  "Stage": 1570,
+  "Stage": 1571,
   "Sieve": 1703,
   "Angle": 1175,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T17:38:58Z",
+ "last_activity": "2026-12-03T18:31:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
