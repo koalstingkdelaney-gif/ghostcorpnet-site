@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T23:41:48.541006Z",
+ "generated_at": "2026-12-04T23:56:57.824803Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 337,
-  "ideas_total": 496,
+  "ideas_total": 497,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Permission Drift Audit Log",
+   "text": "Filed invention: Agent Permission Drift Audit Log",
+   "at": "2026-12-04T23:45:21Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Governance Layer",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Spend & Permission Gove\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
    "at": "2026-12-04T21:25:48Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-04T21:24:39Z"
   },
   {
    "bot": "Vesper",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Permission Drift Audit Log",
+    "at": "2026-12-04T23:45:21Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-04T21:24:39Z"
    },
    {
     "title": "EU AI Act Incident Readiness Playbook",
     "at": "2026-12-04T19:09:20Z"
-   },
-   {
-    "title": "Agentic PII Redaction & Compliance Middleware",
-    "at": "2026-12-04T17:12:36Z"
    }
   ],
   "Ultron": [
@@ -246,7 +246,7 @@
   "Puck": 1661,
   "Forge": 1934,
   "Vesper": 1632,
-  "Lexicon": 1620,
+  "Lexicon": 1621,
   "Ultron": 1302,
   "Reel": 1723,
   "Cut": 1570,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T23:21:35Z",
+ "last_activity": "2026-12-04T23:45:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
