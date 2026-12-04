@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T09:21:29.388296Z",
+ "generated_at": "2026-12-04T09:36:37.421958Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 317,
-  "ideas_total": 467,
+  "ideas_built": 318,
+  "ideas_total": 468,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9 Automated Au\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Automated Audit-Trail Generator",
+   "at": "2026-12-04T09:32:52Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident-Response Logb\u2026",
+   "text": "Filed invention: EU AI Act Incident-Response Logbook & YAML Schema",
+   "at": "2026-12-04T09:32:44Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 9 Incident\u2011Res\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: EU AI Act High-Risk System Techn\u2026",
    "text": "Filed invention: EU AI Act High-Risk System Technical Documentation Generator",
    "at": "2026-12-04T08:03:29Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Incident Response Kit \u2014 $49",
-   "at": "2026-12-04T07:23:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Response Kit\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Kit \u2014 $49",
-   "at": "2026-12-04T07:22:21Z"
   },
   {
    "bot": "Vesper",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident-Response Logbook & YAML Schema",
+    "at": "2026-12-04T09:32:44Z"
+   },
+   {
     "title": "EU AI Act Incident Response Kit \u2014 $49",
     "at": "2026-12-04T07:22:21Z"
    },
    {
     "title": "EU AI Act Article 11 Evidence Pack Generator \u2014 GitHub Actio\u2026",
     "at": "2026-12-04T01:05:51Z"
-   },
-   {
-    "title": "EU AI Act Article 11/12 Evidence Package Generator",
-    "at": "2026-12-03T23:58:45Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9 Automated Audit-Trail Generator",
+    "at": "2026-12-04T09:32:52Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident Response Kit \u2014 $49",
     "at": "2026-12-04T07:23:23Z"
    },
    {
     "title": "EU AI Act Article 71 Incident Response Evidence Kit",
     "at": "2026-12-04T06:34:17Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Technical Documentation Template Pack",
-    "at": "2026-12-04T03:14:10Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1610,
   "Ultron": 1293,
   "Reel": 1717,
-  "Cut": 1558,
+  "Cut": 1559,
   "Stage": 1576,
-  "Sieve": 1709,
+  "Sieve": 1710,
   "Angle": 1180,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T09:01:59Z",
+ "last_activity": "2026-12-04T09:32:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
