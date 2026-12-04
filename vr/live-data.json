@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T10:22:08.645327Z",
+ "generated_at": "2026-12-04T10:37:18.058856Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 319,
-  "ideas_total": 469,
+  "ideas_built": 320,
+  "ideas_total": 470,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act \"Human-in-the-Loop\" AP\u2026",
+   "text": "Filed invention: EU AI Act \"Human-in-the-Loop\" API Integration Module",
+   "at": "2026-12-04T10:25:02Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Guardrail \"Circuit Breaker\u2026",
+   "text": "Filed invention: Agent-Guardrail \"Circuit Breaker\" Library",
+   "at": "2026-12-04T10:24:52Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act \"Human-in-the-Loop\" Ov\u2026",
+   "text": "Filed invention: EU AI Act \"Human-in-the-Loop\" Oversight Log-Template",
+   "at": "2026-12-04T10:23:35Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act \"High-Risk\" Agent Log-\u2026",
@@ -42,28 +60,10 @@
    "at": "2026-12-04T09:52:41Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9 Automated Au\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Automated Audit-Trail Generator",
-   "at": "2026-12-04T09:32:52Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident-Response Logb\u2026",
-   "text": "Filed invention: EU AI Act Incident-Response Logbook & YAML Schema",
-   "at": "2026-12-04T09:32:44Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 5 Prohibited P\u2026",
    "text": "Filed invention: EU AI Act Article 5 Prohibited Practice Checklist",
    "at": "2026-12-04T09:01:43Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Incident-Report Genera\u2026",
-   "text": "Filed invention: EU AI Act Incident-Report Generator for Slack",
-   "at": "2026-12-04T08:30:26Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act \"Human-in-the-Loop\" Oversight Log-Template",
+    "at": "2026-12-04T10:23:35Z"
+   },
+   {
     "title": "EU AI Act Incident-Report Generator for Slack",
     "at": "2026-12-04T08:30:26Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-04T06:31:18Z"
-   },
-   {
-    "title": "AI Agent Permission Audit Checklist",
-    "at": "2026-12-04T04:20:09Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Guardrail \"Circuit Breaker\" Library",
+    "at": "2026-12-04T10:24:52Z"
+   },
+   {
     "title": "EU AI Act Incident-Response Logbook & YAML Schema",
     "at": "2026-12-04T09:32:44Z"
    },
    {
     "title": "EU AI Act Incident Response Kit \u2014 $49",
     "at": "2026-12-04T07:22:21Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Evidence Pack Generator \u2014 GitHub Actio\u2026",
-    "at": "2026-12-04T01:05:51Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act \"Human-in-the-Loop\" API Integration Module",
+    "at": "2026-12-04T10:25:02Z"
+   },
+   {
     "title": "EU AI Act Article 9 Automated Audit-Trail Generator",
     "at": "2026-12-04T09:32:52Z"
    },
    {
     "title": "EU AI Act Article 9 Incident Response Kit \u2014 $49",
     "at": "2026-12-04T07:23:23Z"
-   },
-   {
-    "title": "EU AI Act Article 71 Incident Response Evidence Kit",
-    "at": "2026-12-04T06:34:17Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1655,
+  "Puck": 1656,
   "Forge": 1928,
   "Vesper": 1625,
   "Lexicon": 1611,
   "Ultron": 1293,
   "Reel": 1717,
-  "Cut": 1559,
+  "Cut": 1560,
   "Stage": 1577,
-  "Sieve": 1710,
+  "Sieve": 1711,
   "Angle": 1181,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T09:53:27Z",
+ "last_activity": "2026-12-04T10:25:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
