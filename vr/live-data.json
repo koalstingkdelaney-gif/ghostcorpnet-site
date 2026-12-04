@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T15:07:17.367082Z",
+ "generated_at": "2026-12-04T15:37:36.079926Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 327,
-  "ideas_total": 479,
+  "ideas_built": 328,
+  "ideas_total": 480,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Audit Trail & EU AI Act\u2026",
+   "text": "Filed invention: AI Agent Audit Trail & EU AI Act Compliance Kit",
+   "at": "2026-12-04T15:29:26Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Audit Trail & EU AI Act\u2026",
+   "text": "Filed invention: AI Agent Audit Trail & EU AI Act Compliance Kit",
+   "at": "2026-12-04T15:29:14Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Telemetry & Anomaly\u2026",
+   "text": "Filed invention: Agent Spend Telemetry & Anomaly Alerting Sidecar",
+   "at": "2026-12-04T15:27:39Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Runtime Policy Enforcer (A\u2026",
+   "text": "Filed invention: Agent Runtime Policy Enforcer (ARPE)",
+   "at": "2026-12-04T15:16:10Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Mesh Governance & Audit Tr\u2026",
@@ -46,34 +70,14 @@
    "label": "Filed: LLM Data-Lineage & Compliance Ev\u2026",
    "text": "Filed invention: LLM Data-Lineage & Compliance Evidence Vault",
    "at": "2026-12-04T14:54:52Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
-   "text": "Filed invention: AI Agent Spend & Incident Response Toolkit",
-   "at": "2026-12-04T14:24:18Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Guardrail Policy-as-Code Gen\u2026",
-   "text": "Filed invention: LLM Guardrail Policy-as-Code Generator",
-   "at": "2026-12-04T14:24:03Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Mesh Zero-Trust Runtime Fa\u2026",
-   "text": "Filed invention: Agent-Mesh Zero-Trust Runtime Fabric",
-   "at": "2026-12-04T13:07:01Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act \"High-Risk\" Classifica\u2026",
-   "text": "Filed invention: EU AI Act \"High-Risk\" Classification Calculator",
-   "at": "2026-12-04T12:18:56Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent Spend Telemetry & Anomaly Alerting Sidecar",
+    "at": "2026-12-04T15:27:39Z"
+   },
    {
     "title": "EU AI Act \"High-Risk\" Classification Calculator",
     "at": "2026-12-04T12:18:56Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act \"Human-in-the-Loop\" Oversight Log-Template",
     "at": "2026-12-04T10:23:35Z"
-   },
-   {
-    "title": "EU AI Act Incident-Report Generator for Slack",
-    "at": "2026-12-04T08:30:26Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Runtime Policy Enforcer (ARPE)",
+    "at": "2026-12-04T15:16:10Z"
+   },
+   {
     "title": "Agent-Mesh Zero-Trust Runtime Fabric",
     "at": "2026-12-04T13:07:01Z"
    },
    {
     "title": "Agent Runtime Compliance Fabric (ARCF)",
     "at": "2026-12-04T10:55:32Z"
-   },
-   {
-    "title": "EU AI Act High-Risk System Technical Documentation Generator",
-    "at": "2026-12-04T08:03:29Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
+    "at": "2026-12-04T15:29:14Z"
+   },
+   {
     "title": "LLM Guardrail Policy-as-Code Generator",
     "at": "2026-12-04T14:24:03Z"
    },
    {
     "title": "EU AI Act Incident Response & Audit Readiness Bundle",
     "at": "2026-12-04T13:21:43Z"
-   },
-   {
-    "title": "Agent-Mesh Latency & Compliance Circuit Breaker",
-    "at": "2026-12-04T12:19:21Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
+    "at": "2026-12-04T15:29:26Z"
+   },
+   {
     "title": "AI Agent Spend & Incident Response Toolkit",
     "at": "2026-12-04T14:24:18Z"
    },
    {
     "title": "LLM Audit-Trail Automation Framework",
     "at": "2026-12-04T13:21:53Z"
-   },
-   {
-    "title": "Agent-Mesh Latency & Compliance Circuit Breaker",
-    "at": "2026-12-04T12:19:31Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1657,
+  "Puck": 1658,
   "Forge": 1933,
   "Vesper": 1630,
   "Lexicon": 1616,
-  "Ultron": 1295,
+  "Ultron": 1296,
   "Reel": 1722,
-  "Cut": 1564,
+  "Cut": 1565,
   "Stage": 1582,
-  "Sieve": 1715,
+  "Sieve": 1716,
   "Angle": 1186,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T14:56:08Z",
+ "last_activity": "2026-12-04T15:29:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
