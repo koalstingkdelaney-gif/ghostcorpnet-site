@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T22:00:34.559988Z",
+ "generated_at": "2026-12-04T22:15:47.082139Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 13 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 13 Incident Response Playbook for AI Agents",
+   "at": "2026-12-04T22:01:09Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Transparency Log Valid\u2026",
    "text": "Filed invention: EU AI Act Transparency Log Validator",
    "at": "2026-12-04T20:16:31Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Compliance Risk Auditor",
-   "text": "Filed invention: EU AI Act Compliance Risk Auditor",
-   "at": "2026-12-04T19:45:51Z"
   },
   {
    "bot": "Ultron",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 13 Incident Response Playbook for AI Agen\u2026",
+    "at": "2026-12-04T22:01:09Z"
+   },
+   {
     "title": "EU AI Act Compliance Risk Auditor",
     "at": "2026-12-04T19:45:51Z"
    },
    {
     "title": "EU AI Act Incident Readiness Playbook",
     "at": "2026-12-04T18:36:05Z"
-   },
-   {
-    "title": "EU AI Act Incident Simulation & Audit Kit",
-    "at": "2026-12-04T17:47:23Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1620,
   "Ultron": 1301,
   "Reel": 1723,
-  "Cut": 1569,
+  "Cut": 1570,
   "Stage": 1585,
   "Sieve": 1718,
   "Angle": 1190,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T21:58:44Z",
+ "last_activity": "2026-12-04T22:01:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
