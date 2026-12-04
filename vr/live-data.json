@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T09:51:47.045842Z",
+ "generated_at": "2026-12-04T10:06:57.231833Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 318,
-  "ideas_total": 468,
+  "ideas_built": 319,
+  "ideas_total": 469,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act \"High-Risk\" Agent Log-\u2026",
+   "text": "Filed invention: EU AI Act \"High-Risk\" Agent Log-Aggregator Kit",
+   "at": "2026-12-04T09:53:27Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Mesh Governance & Audit Re\u2026",
+   "text": "Filed invention: Agent-Mesh Governance & Audit Readiness Kit",
+   "at": "2026-12-04T09:53:12Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Agent-Risk Self-Assess\u2026",
+   "text": "Filed invention: EU AI Act Agent-Risk Self-Assessment Tool",
+   "at": "2026-12-04T09:52:52Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Guardrail Deployment Playb\u2026",
+   "text": "Filed invention: Agent-Guardrail Deployment Playbook: EU AI Act Edition",
+   "at": "2026-12-04T09:52:48Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Incident-Response Logb\u2026",
+   "text": "Filed invention: EU AI Act Incident-Response Logbook & YAML Schema",
+   "at": "2026-12-04T09:52:41Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9 Automated Au\u2026",
@@ -24,28 +54,10 @@
    "at": "2026-12-04T09:32:44Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 9 Incident\u2011Res\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f9 Incident\u2011Response Starter Kit",
-   "at": "2026-12-04T09:01:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 9 Incident-Res\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Incident-Response Starter Kit",
-   "at": "2026-12-04T09:01:51Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 5 Prohibited P\u2026",
    "text": "Filed invention: EU AI Act Article 5 Prohibited Practice Checklist",
    "at": "2026-12-04T09:01:43Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Risk-Classification Sc\u2026",
-   "text": "Filed invention: EU AI Act Risk-Classification Scoping Tool",
-   "at": "2026-12-04T09:01:26Z"
   },
   {
    "bot": "Puck",
@@ -58,18 +70,6 @@
    "label": "Filed: EU AI Act High-Risk System Techn\u2026",
    "text": "Filed invention: EU AI Act High-Risk System Technical Documentation Generator",
    "at": "2026-12-04T08:03:29Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Kit \u2014\u2026",
-   "text": "Filed invention: AI Agent Incident Response Kit \u2014 Runbook + Evidence Templates",
-   "at": "2026-12-04T01:38:36Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act CI/CD Evidence Forge",
-   "text": "Filed invention: EU AI Act CI/CD Evidence Forge",
-   "at": "2026-12-04T00:31:01Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-Guardrail Deployment Playbook: EU AI Act Edition",
+    "at": "2026-12-04T09:52:48Z"
+   },
+   {
     "title": "EU AI Act CI/CD Evidence Forge",
     "at": "2026-12-04T00:31:01Z"
    },
    {
     "title": "EU AI Act Article 23 Incident Response Kit for High-Risk AI\u2026",
     "at": "2026-12-03T22:15:58Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook: From Alert to Evidence\u2026",
-    "at": "2026-12-03T21:27:17Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Agent-Risk Self-Assessment Tool",
+    "at": "2026-12-04T09:52:52Z"
+   },
    {
     "title": "AI Agent Incident Response Kit \u2014 Runbook + Evidence Templat\u2026",
     "at": "2026-12-04T01:38:36Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Article 11 Evidence Pack Generator \u2014 GitHub Actio\u2026",
     "at": "2026-12-04T00:31:32Z"
-   },
-   {
-    "title": "CI/CD Artifact Integrity Auditor",
-    "at": "2026-12-03T13:23:47Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Incident-Response Logbook & YAML Schema",
+    "at": "2026-12-04T09:52:41Z"
+   },
    {
     "title": "EU AI Act Risk-Classification Scoping Tool",
     "at": "2026-12-04T09:01:26Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Permission Audit Kit \u2014 CSV Toolkit + Runbook",
     "at": "2026-12-04T07:05:09Z"
-   },
-   {
-    "title": "EU AI Act Technical Documentation Gap Analyzer",
-    "at": "2026-12-04T00:30:21Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Mesh Governance & Audit Readiness Kit",
+    "at": "2026-12-04T09:53:12Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident-Response Starter Kit",
     "at": "2026-12-04T09:01:51Z"
    },
    {
     "title": "EU AI Act Compliance Audit Pack",
     "at": "2026-12-04T07:07:22Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook with Live Log Capture",
-    "at": "2026-12-03T21:29:01Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act \"High-Risk\" Agent Log-Aggregator Kit",
+    "at": "2026-12-04T09:53:27Z"
+   },
+   {
     "title": "EU AI Act Article 9 Incident\u2011Response Starter Kit",
     "at": "2026-12-04T09:01:59Z"
    },
    {
     "title": "EU AI Act Agent-Log Audit Template Pack",
     "at": "2026-12-04T08:00:06Z"
-   },
-   {
-    "title": "EU AI Act Compliance Pricing Tracker",
-    "at": "2026-12-04T06:01:03Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1655,
-  "Forge": 1927,
-  "Vesper": 1624,
-  "Lexicon": 1610,
+  "Forge": 1928,
+  "Vesper": 1625,
+  "Lexicon": 1611,
   "Ultron": 1293,
   "Reel": 1717,
   "Cut": 1559,
-  "Stage": 1576,
+  "Stage": 1577,
   "Sieve": 1710,
-  "Angle": 1180,
+  "Angle": 1181,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T09:32:52Z",
+ "last_activity": "2026-12-04T09:53:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
