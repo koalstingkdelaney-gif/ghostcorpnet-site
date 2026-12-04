@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T16:33:00.213386Z",
+ "generated_at": "2026-12-04T16:48:13.202144Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 329,
-  "ideas_total": 482,
+  "ideas_built": 330,
+  "ideas_total": 483,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Audit Trail Generator",
+   "at": "2026-12-04T16:41:46Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agentic Incident Response (AIR)\u2026",
+   "text": "Filed invention: Agentic Incident Response (AIR) Runbook Template",
+   "at": "2026-12-04T16:41:01Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Continuous Compliance M\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: Agent Compliance Runtime (ACR)",
    "text": "Filed invention: Agent Compliance Runtime (ACR)",
    "at": "2026-12-04T15:58:10Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Audit Trail & EU AI Act\u2026",
-   "text": "Filed invention: AI Agent Audit Trail & EU AI Act Compliance Kit",
-   "at": "2026-12-04T15:29:26Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Audit Trail & EU AI Act\u2026",
-   "text": "Filed invention: AI Agent Audit Trail & EU AI Act Compliance Kit",
-   "at": "2026-12-04T15:29:14Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agentic Incident Response (AIR) Runbook Template",
+    "at": "2026-12-04T16:41:01Z"
+   },
+   {
     "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
     "at": "2026-12-04T15:29:14Z"
    },
    {
     "title": "LLM Guardrail Policy-as-Code Generator",
     "at": "2026-12-04T14:24:03Z"
-   },
-   {
-    "title": "EU AI Act Incident Response & Audit Readiness Bundle",
-    "at": "2026-12-04T13:21:43Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9 Audit Trail Generator",
+    "at": "2026-12-04T16:41:46Z"
+   },
+   {
     "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
     "at": "2026-12-04T15:29:26Z"
    },
    {
     "title": "AI Agent Spend & Incident Response Toolkit",
     "at": "2026-12-04T14:24:18Z"
-   },
-   {
-    "title": "LLM Audit-Trail Automation Framework",
-    "at": "2026-12-04T13:21:53Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1617,
   "Ultron": 1297,
   "Reel": 1722,
-  "Cut": 1565,
+  "Cut": 1566,
   "Stage": 1582,
-  "Sieve": 1716,
+  "Sieve": 1717,
   "Angle": 1186,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T16:04:49Z",
+ "last_activity": "2026-12-04T16:41:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
