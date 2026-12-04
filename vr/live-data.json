@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T11:22:57.268490Z",
+ "generated_at": "2026-12-04T11:38:09.143916Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 321,
-  "ideas_total": 471,
+  "ideas_total": 472,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
+   "at": "2026-12-04T11:27:09Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act \"High-Risk\" Agent Reme\u2026",
+   "text": "Filed invention: EU AI Act \"High-Risk\" Agent Remediation Kit",
+   "at": "2026-12-04T11:27:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: Agent-Mesh API Gateway Log-Valid\u2026",
    "text": "Filed invention: Agent-Mesh API Gateway Log-Validator",
    "at": "2026-12-04T10:55:19Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act \"Human-in-the-Loop\" AP\u2026",
-   "text": "Filed invention: EU AI Act \"Human-in-the-Loop\" API Integration Module",
-   "at": "2026-12-04T10:25:02Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Guardrail \"Circuit Breaker\u2026",
-   "text": "Filed invention: Agent-Guardrail \"Circuit Breaker\" Library",
-   "at": "2026-12-04T10:24:52Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act \"High-Risk\" Agent Remediation Kit",
+    "at": "2026-12-04T11:27:01Z"
+   },
+   {
     "title": "Agent-Guardrail \"Circuit Breaker\" Library",
     "at": "2026-12-04T10:24:52Z"
    },
    {
     "title": "EU AI Act Incident-Response Logbook & YAML Schema",
     "at": "2026-12-04T09:32:44Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Kit \u2014 $49",
-    "at": "2026-12-04T07:22:21Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent Audit Trail Generator",
+    "at": "2026-12-04T11:27:09Z"
+   },
+   {
     "title": "EU AI Act \"Human-in-the-Loop\" API Integration Module",
     "at": "2026-12-04T10:25:02Z"
    },
    {
     "title": "EU AI Act Article 9 Automated Audit-Trail Generator",
     "at": "2026-12-04T09:32:52Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Incident Response Kit \u2014 $49",
-    "at": "2026-12-04T07:23:23Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1612,
   "Ultron": 1294,
   "Reel": 1718,
-  "Cut": 1560,
+  "Cut": 1561,
   "Stage": 1578,
-  "Sieve": 1711,
+  "Sieve": 1712,
   "Angle": 1182,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T10:56:26Z",
+ "last_activity": "2026-12-04T11:27:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
