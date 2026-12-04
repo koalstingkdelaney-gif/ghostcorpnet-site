@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T16:02:23.960041Z",
+ "generated_at": "2026-12-04T16:17:40.096732Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 329,
-  "ideas_total": 481,
+  "ideas_total": 482,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Continuous Compliance M\u2026",
+   "text": "Filed invention: AI Agent Continuous Compliance Monitor",
+   "at": "2026-12-04T16:04:49Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 9 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Audit Trail Generator",
+   "at": "2026-12-04T16:04:09Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Compliance Runtime (ACR)",
@@ -54,22 +66,10 @@
    "at": "2026-12-04T14:55:21Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-04T14:55:15Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Mesh Governance & Audit Tr\u2026",
    "text": "Filed invention: Agent-Mesh Governance & Audit Trail API",
    "at": "2026-12-04T14:55:08Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Data-Lineage & Compliance Ev\u2026",
-   "text": "Filed invention: LLM Data-Lineage & Compliance Evidence Vault",
-   "at": "2026-12-04T14:54:52Z"
   }
  ],
  "outputs": {
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Continuous Compliance Monitor",
+    "at": "2026-12-04T16:04:49Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-04T14:55:15Z"
    },
    {
     "title": "EU AI Act Agent Risk-Tier Calculator",
     "at": "2026-12-04T13:52:34Z"
-   },
-   {
-    "title": "EU AI Act Agent-Audit Log Normalizer with Cryptographic Int\u2026",
-    "at": "2026-12-04T12:50:17Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 9 Audit Trail Generator",
+    "at": "2026-12-04T16:04:09Z"
+   },
    {
     "title": "LLM Data-Lineage & Compliance Evidence Vault",
     "at": "2026-12-04T14:54:52Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act: Automated Incident Response & Logging Validator",
     "at": "2026-12-04T13:52:18Z"
-   },
-   {
-    "title": "Agent-Mesh Audit-Ready Logging Middleware",
-    "at": "2026-12-04T12:50:00Z"
    }
   ],
   "Ultron": [
@@ -245,8 +245,8 @@
  "totals": {
   "Puck": 1658,
   "Forge": 1933,
-  "Vesper": 1630,
-  "Lexicon": 1616,
+  "Vesper": 1631,
+  "Lexicon": 1617,
   "Ultron": 1297,
   "Reel": 1722,
   "Cut": 1565,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T15:58:10Z",
+ "last_activity": "2026-12-04T16:04:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
