@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T20:12:41.329752Z",
+ "generated_at": "2026-12-04T20:29:23.078103Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 334,
-  "ideas_total": 489,
+  "ideas_built": 335,
+  "ideas_total": 490,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 13 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 13 Transparency Log Audit Kit",
+   "at": "2026-12-04T20:18:51Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Transparency Log Valid\u2026",
+   "text": "Filed invention: EU AI Act Transparency Log Validator",
+   "at": "2026-12-04T20:16:31Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Compliance Risk Auditor",
@@ -28,12 +40,6 @@
    "label": "Filed: EU AI Act Continuous Compliance\u2026",
    "text": "Filed invention: EU AI Act Continuous Compliance Engine",
    "at": "2026-12-04T19:43:20Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Governance Log-T\u2026",
-   "text": "Filed invention: EU AI Act Agent Governance Log-Template Suite",
-   "at": "2026-12-04T19:13:54Z"
   },
   {
    "bot": "Stage",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent Spend Guardrails: Pre-Depl\u2026",
    "text": "Filed invention: Agent Spend Guardrails: Pre-Deployment Cost Estimator",
    "at": "2026-12-04T17:13:42Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Continuous Compliance M\u2026",
-   "text": "Filed invention: AI Agent Continuous Compliance Monitor",
-   "at": "2026-12-04T16:04:49Z"
   },
   {
    "bot": "Reel",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Transparency Log Validator",
+    "at": "2026-12-04T20:16:31Z"
+   },
+   {
     "title": "AI Agent Continuous Compliance Monitor",
     "at": "2026-12-04T16:04:49Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-04T14:55:15Z"
-   },
-   {
-    "title": "EU AI Act Agent Risk-Tier Calculator",
-    "at": "2026-12-04T13:52:34Z"
    }
   ],
   "Lexicon": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 13 Transparency Log Audit Kit",
+    "at": "2026-12-04T20:18:51Z"
+   },
+   {
     "title": "EU AI Act Agent Governance Log-Template Suite",
     "at": "2026-12-04T19:13:54Z"
    },
    {
     "title": "EU AI Act Incident Response Evidence Kit",
     "at": "2026-12-04T18:02:51Z"
-   },
-   {
-    "title": "Agentic Incident Response (AIR) Runbook Template",
-    "at": "2026-12-04T17:15:45Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1660,
   "Forge": 1934,
-  "Vesper": 1631,
+  "Vesper": 1632,
   "Lexicon": 1619,
   "Ultron": 1301,
   "Reel": 1722,
   "Cut": 1569,
   "Stage": 1585,
   "Sieve": 1718,
-  "Angle": 1189,
+  "Angle": 1190,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T19:45:51Z",
+ "last_activity": "2026-12-04T20:18:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
