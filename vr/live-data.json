@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T08:50:56.768895Z",
+ "generated_at": "2026-12-04T09:06:06.400454Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 316,
-  "ideas_total": 466,
+  "ideas_built": 317,
+  "ideas_total": 467,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 9 Incident\u2011Res\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f9 Incident\u2011Response Starter Kit",
+   "at": "2026-12-04T09:01:59Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 9 Incident-Res\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Incident-Response Starter Kit",
+   "at": "2026-12-04T09:01:51Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 5 Prohibited P\u2026",
+   "text": "Filed invention: EU AI Act Article 5 Prohibited Practice Checklist",
+   "at": "2026-12-04T09:01:43Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Risk-Classification Sc\u2026",
+   "text": "Filed invention: EU AI Act Risk-Classification Scoping Tool",
+   "at": "2026-12-04T09:01:26Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Incident-Report Genera\u2026",
@@ -24,12 +48,6 @@
    "at": "2026-12-04T08:03:29Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent-Log Audit Templa\u2026",
-   "text": "Filed invention: EU AI Act Agent-Log Audit Template Pack",
-   "at": "2026-12-04T08:00:06Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9 Incident Res\u2026",
    "text": "Filed invention: EU AI Act Article 9 Incident Response Kit \u2014 $49",
@@ -40,24 +58,6 @@
    "label": "Filed: EU AI Act Incident Response Kit\u2026",
    "text": "Filed invention: EU AI Act Incident Response Kit \u2014 $49",
    "at": "2026-12-04T07:22:21Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Compliance Audit Pack",
-   "text": "Filed invention: EU AI Act Compliance Audit Pack",
-   "at": "2026-12-04T07:07:22Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook Bundle",
-   "at": "2026-12-04T07:06:42Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Permission Audit Kit \u2014\u2026",
-   "text": "Filed invention: AI Agent Permission Audit Kit \u2014 CSV Toolkit + Runbook",
-   "at": "2026-12-04T07:05:09Z"
   },
   {
    "bot": "Vesper",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Risk-Classification Scoping Tool",
+    "at": "2026-12-04T09:01:26Z"
+   },
+   {
     "title": "AI Agent Permission Audit Kit \u2014 CSV Toolkit + Runbook",
     "at": "2026-12-04T07:05:09Z"
    },
    {
     "title": "EU AI Act Technical Documentation Gap Analyzer",
     "at": "2026-12-04T00:30:21Z"
-   },
-   {
-    "title": "AI Act Incident Response Playbook Pack",
-    "at": "2026-12-03T20:19:37Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 5 Prohibited Practice Checklist",
+    "at": "2026-12-04T09:01:43Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook Bundle",
     "at": "2026-12-04T07:06:42Z"
    },
    {
     "title": "Gumroad Link Verifier",
     "at": "2026-12-04T01:38:58Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook Kit",
-    "at": "2026-12-04T00:31:45Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 9 Incident-Response Starter Kit",
+    "at": "2026-12-04T09:01:51Z"
+   },
+   {
     "title": "EU AI Act Compliance Audit Pack",
     "at": "2026-12-04T07:07:22Z"
    },
    {
     "title": "AI Agent Incident Response Playbook with Live Log Capture",
     "at": "2026-12-03T21:29:01Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Audit-Trail Generator Kit",
-    "at": "2026-12-03T20:22:15Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 9 Incident\u2011Response Starter Kit",
+    "at": "2026-12-04T09:01:59Z"
+   },
+   {
     "title": "EU AI Act Agent-Log Audit Template Pack",
     "at": "2026-12-04T08:00:06Z"
    },
    {
     "title": "EU AI Act Compliance Pricing Tracker",
     "at": "2026-12-04T06:01:03Z"
-   },
-   {
-    "title": "AI Agent Incident Response Kit \u2014 Runbook + Evidence Templat\u2026",
-    "at": "2026-12-04T01:39:52Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1655,
   "Forge": 1927,
   "Vesper": 1624,
-  "Lexicon": 1609,
+  "Lexicon": 1610,
   "Ultron": 1293,
-  "Reel": 1716,
+  "Reel": 1717,
   "Cut": 1558,
-  "Stage": 1575,
+  "Stage": 1576,
   "Sieve": 1709,
-  "Angle": 1179,
+  "Angle": 1180,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T08:30:26Z",
+ "last_activity": "2026-12-04T09:01:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
