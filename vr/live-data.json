@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T15:52:46.125927Z",
+ "generated_at": "2026-12-04T16:02:23.960041Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 328,
-  "ideas_total": 480,
+  "ideas_built": 329,
+  "ideas_total": 481,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Compliance Runtime (ACR)",
+   "text": "Filed invention: Agent Compliance Runtime (ACR)",
+   "at": "2026-12-04T15:58:10Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Audit Trail & EU AI Act\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent Spend Telemetry & Anomaly\u2026",
    "text": "Filed invention: Agent Spend Telemetry & Anomaly Alerting Sidecar",
    "at": "2026-12-04T15:27:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Runtime Policy Enforcer (A\u2026",
-   "text": "Filed invention: Agent Runtime Policy Enforcer (ARPE)",
-   "at": "2026-12-04T15:16:10Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Compliance Runtime (ACR)",
+    "at": "2026-12-04T15:58:10Z"
+   },
+   {
     "title": "Agent Runtime Policy Enforcer (ARPE)",
     "at": "2026-12-04T15:16:10Z"
    },
    {
     "title": "Agent-Mesh Zero-Trust Runtime Fabric",
     "at": "2026-12-04T13:07:01Z"
-   },
-   {
-    "title": "Agent Runtime Compliance Fabric (ARCF)",
-    "at": "2026-12-04T10:55:32Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1933,
   "Vesper": 1630,
   "Lexicon": 1616,
-  "Ultron": 1296,
+  "Ultron": 1297,
   "Reel": 1722,
   "Cut": 1565,
   "Stage": 1582,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T15:29:26Z",
+ "last_activity": "2026-12-04T15:58:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
