@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T03:01:28.008823Z",
+ "generated_at": "2026-12-04T03:16:39.290339Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 310,
-  "ideas_total": 454,
+  "ideas_total": 455,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Template Pack",
+   "at": "2026-12-04T03:14:10Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Kit",
+   "text": "Filed invention: AI Agent Incident Response Kit",
+   "at": "2026-12-04T03:10:54Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Act Article 11 Autodoc",
+   "text": "Filed invention: AI Act Article 11 Autodoc",
+   "at": "2026-12-04T03:04:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Kit \u2014\u2026",
@@ -30,22 +48,10 @@
    "at": "2026-12-04T01:38:36Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Conformity Assessment\u2026",
-   "text": "Filed invention: EU AI Act Conformity Assessment Autopilot",
-   "at": "2026-12-04T01:36:14Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 11 Evidence Pa\u2026",
    "text": "Filed invention: EU AI Act Article 11 Evidence Pack Generator \u2014 GitHub Actions Native",
    "at": "2026-12-04T01:05:51Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act GitHub Actions Complia\u2026",
-   "text": "Filed invention: EU AI Act GitHub Actions Compliance Scanner",
-   "at": "2026-12-04T01:03:54Z"
   },
   {
    "bot": "Forge",
@@ -60,12 +66,6 @@
    "at": "2026-12-04T00:30:21Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 11/12 CI/CD Ev\u2026",
-   "text": "Filed invention: EU AI Act Article 11/12 CI/CD Evidence Generator",
-   "at": "2026-12-03T23:59:07Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook with Live Log Capture",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Kit",
+    "at": "2026-12-04T03:10:54Z"
+   },
+   {
     "title": "EU AI Act GitHub Actions Compliance Scanner",
     "at": "2026-12-04T01:03:54Z"
    },
    {
     "title": "EU AI Act Incident Response Automation Toolkit",
     "at": "2026-12-03T19:03:02Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Technical Documentation Pack",
-    "at": "2026-12-03T17:02:39Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Act Article 11 Autodoc",
+    "at": "2026-12-04T03:04:01Z"
+   },
+   {
     "title": "EU AI Act Conformity Assessment Autopilot",
     "at": "2026-12-04T01:36:14Z"
    },
    {
     "title": "EU AI Act Article 11 Evidence Pack GitHub Action",
     "at": "2026-12-04T00:54:18Z"
-   },
-   {
-    "title": "EU AI Act Article 11/12 CI/CD Evidence Forge",
-    "at": "2026-12-04T00:12:46Z"
    }
   ],
   "Reel": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 11 Technical Documentation Template Pack",
+    "at": "2026-12-04T03:14:10Z"
+   },
+   {
     "title": "EU AI Act Article 11/12 CI/CD Evidence Generator",
     "at": "2026-12-03T23:59:07Z"
    },
    {
     "title": "EU AI Act Article 11 Audit-Trail Kit for AI Agent Deploymen\u2026",
     "at": "2026-12-03T20:56:17Z"
-   },
-   {
-    "title": "EU AI Act High-Risk System Documentation Kit",
-    "at": "2026-12-03T19:48:37Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1651,
+  "Puck": 1652,
   "Forge": 1927,
   "Vesper": 1624,
   "Lexicon": 1608,
-  "Ultron": 1289,
+  "Ultron": 1290,
   "Reel": 1715,
   "Cut": 1557,
   "Stage": 1574,
-  "Sieve": 1706,
+  "Sieve": 1707,
   "Angle": 1177,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T01:39:52Z",
+ "last_activity": "2026-12-04T03:14:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
