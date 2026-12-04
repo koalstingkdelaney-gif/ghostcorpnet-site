@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T17:33:51.588197Z",
+ "generated_at": "2026-12-04T17:49:00.635830Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 331,
-  "ideas_total": 484,
+  "ideas_built": 332,
+  "ideas_total": 485,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Simulation &\u2026",
+   "text": "Filed invention: EU AI Act Incident Simulation & Audit Kit",
+   "at": "2026-12-04T17:47:23Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agentic Runtime Budget Enforcer\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Article 9 Audit Trail\u2026",
    "text": "Filed invention: EU AI Act Article\u202f9 Audit Trail Generator",
    "at": "2026-12-04T16:41:46Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agentic Incident Response (AIR)\u2026",
-   "text": "Filed invention: Agentic Incident Response (AIR) Runbook Template",
-   "at": "2026-12-04T16:41:01Z"
   },
   {
    "bot": "Vesper",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Simulation & Audit Kit",
+    "at": "2026-12-04T17:47:23Z"
+   },
+   {
     "title": "Agentic Incident Response (AIR) Runbook Template",
     "at": "2026-12-04T16:41:01Z"
    },
    {
     "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
     "at": "2026-12-04T15:29:14Z"
-   },
-   {
-    "title": "LLM Guardrail Policy-as-Code Generator",
-    "at": "2026-12-04T14:24:03Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1618,
   "Ultron": 1298,
   "Reel": 1722,
-  "Cut": 1566,
+  "Cut": 1567,
   "Stage": 1583,
   "Sieve": 1717,
   "Angle": 1187,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T17:27:06Z",
+ "last_activity": "2026-12-04T17:47:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
