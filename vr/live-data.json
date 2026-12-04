@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T05:54:14.475485Z",
+ "generated_at": "2026-12-04T06:09:24.835219Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 312,
-  "ideas_total": 460,
+  "ideas_built": 313,
+  "ideas_total": 461,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Compliance Pricing Tra\u2026",
+   "text": "Filed invention: EU AI Act Compliance Pricing Tracker",
+   "at": "2026-12-04T06:01:03Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Act Evidence Harvester",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 11 Technical D\u2026",
    "text": "Filed invention: EU AI Act Article 11 Technical Documentation Template Pack",
    "at": "2026-12-04T03:14:10Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Incident Response Kit \u2014\u2026",
-   "text": "Filed invention: AI Agent Incident Response Kit \u2014 Runbook + Evidence Templates + GitHub Action",
-   "at": "2026-12-04T01:39:52Z"
   },
   {
    "bot": "Reel",
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Compliance Pricing Tracker",
+    "at": "2026-12-04T06:01:03Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit \u2014 Runbook + Evidence Templat\u2026",
     "at": "2026-12-04T01:39:52Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook Kit",
     "at": "2026-12-03T21:30:00Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
-    "at": "2026-12-03T13:26:12Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1557,
   "Stage": 1574,
   "Sieve": 1707,
-  "Angle": 1177,
+  "Angle": 1178,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T04:28:07Z",
+ "last_activity": "2026-12-04T06:01:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
