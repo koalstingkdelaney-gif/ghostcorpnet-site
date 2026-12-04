@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T13:02:44.842310Z",
+ "generated_at": "2026-12-04T13:17:53.182068Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Mesh Zero-Trust Runtime Fa\u2026",
+   "text": "Filed invention: Agent-Mesh Zero-Trust Runtime Fabric",
+   "at": "2026-12-04T13:07:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act \"Human-in-the-Loop\" Ga\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act \"High-Risk\" Classifica\u2026",
    "text": "Filed invention: EU AI Act \"High-Risk\" Classification Calculator",
    "at": "2026-12-04T12:18:56Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Runtime Compliance Fabric\u2026",
-   "text": "Filed invention: Agent Runtime Compliance Fabric (ARCF)",
-   "at": "2026-12-04T10:55:32Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Mesh Zero-Trust Runtime Fabric",
+    "at": "2026-12-04T13:07:01Z"
+   },
+   {
     "title": "Agent Runtime Compliance Fabric (ARCF)",
     "at": "2026-12-04T10:55:32Z"
    },
    {
     "title": "EU AI Act High-Risk System Technical Documentation Generator",
     "at": "2026-12-04T08:03:29Z"
-   },
-   {
-    "title": "EU AI Act Readiness Scanner",
-    "at": "2026-12-04T06:37:21Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1931,
   "Vesper": 1628,
   "Lexicon": 1614,
-  "Ultron": 1294,
+  "Ultron": 1295,
   "Reel": 1720,
   "Cut": 1562,
   "Stage": 1580,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T12:50:55Z",
+ "last_activity": "2026-12-04T13:07:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
