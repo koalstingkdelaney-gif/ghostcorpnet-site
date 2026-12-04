@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T22:30:57.079564Z",
+ "generated_at": "2026-12-04T22:46:07.103961Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
+   "at": "2026-12-04T22:37:31Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 13 Incident Re\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-04T21:24:39Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 13 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 13 Transparency Log Audit Kit",
-   "at": "2026-12-04T20:18:51Z"
   },
   {
    "bot": "Vesper",
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend & Permission Governance Kit",
+    "at": "2026-12-04T22:37:31Z"
+   },
+   {
     "title": "EU AI Act Article 13 Transparency Log Audit Kit",
     "at": "2026-12-04T20:18:51Z"
    },
    {
     "title": "EU AI Act Agent Governance Log-Template Suite",
     "at": "2026-12-04T19:13:54Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Evidence Kit",
-    "at": "2026-12-04T18:02:51Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1570,
   "Stage": 1585,
   "Sieve": 1718,
-  "Angle": 1190,
+  "Angle": 1191,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T22:01:09Z",
+ "last_activity": "2026-12-04T22:37:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
