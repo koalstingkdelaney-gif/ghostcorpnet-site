@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T04:17:22.879302Z",
+ "generated_at": "2026-12-04T04:32:33.504415Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,22 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Act Evidence Harvester",
+   "text": "Filed invention: AI Act Evidence Harvester",
+   "at": "2026-12-04T04:28:07Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Permission Audit Checkl\u2026",
+   "text": "Filed invention: AI Agent Permission Audit Checklist",
+   "at": "2026-12-04T04:20:09Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 11 Technical D\u2026",
    "text": "Filed invention: EU AI Act Article 11 Technical Documentation Template Pack",
    "at": "2026-12-04T03:14:10Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Kit",
-   "text": "Filed invention: AI Agent Incident Response Kit",
-   "at": "2026-12-04T03:10:54Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Act Article 11 Autodoc",
-   "text": "Filed invention: AI Act Article 11 Autodoc",
-   "at": "2026-12-04T03:04:01Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Permission Audit Checklist",
+    "at": "2026-12-04T04:20:09Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-04T03:10:54Z"
    },
    {
     "title": "EU AI Act GitHub Actions Compliance Scanner",
     "at": "2026-12-04T01:03:54Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Automation Toolkit",
-    "at": "2026-12-03T19:03:02Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Act Evidence Harvester",
+    "at": "2026-12-04T04:28:07Z"
+   },
+   {
     "title": "AI Act Article 11 Autodoc",
     "at": "2026-12-04T03:04:01Z"
    },
    {
     "title": "EU AI Act Conformity Assessment Autopilot",
     "at": "2026-12-04T01:36:14Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Evidence Pack GitHub Action",
-    "at": "2026-12-04T00:54:18Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1652,
+  "Puck": 1653,
   "Forge": 1927,
   "Vesper": 1624,
   "Lexicon": 1608,
-  "Ultron": 1290,
+  "Ultron": 1291,
   "Reel": 1715,
   "Cut": 1557,
   "Stage": 1574,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T03:14:10Z",
+ "last_activity": "2026-12-04T04:28:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
