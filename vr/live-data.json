@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T21:14:59.030886Z",
+ "generated_at": "2026-12-04T21:30:10.070784Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 335,
-  "ideas_total": 491,
+  "ideas_total": 492,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
+   "at": "2026-12-04T21:25:48Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-04T21:24:39Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 13 Transparenc\u2026",
@@ -48,12 +60,6 @@
    "at": "2026-12-04T19:13:26Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Incident Readiness Pla\u2026",
-   "text": "Filed invention: EU AI Act Incident Readiness Playbook",
-   "at": "2026-12-04T19:09:20Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Risk Calcula\u2026",
    "text": "Filed invention: AI Agent Compliance Risk Calculator",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Spend Guardrails: Pre-Depl\u2026",
    "text": "Filed invention: Agent Spend Guardrails: Pre-Deployment Cost Estimator",
    "at": "2026-12-04T17:13:42Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Cost-Control & Budget-Alerti\u2026",
-   "text": "Filed invention: LLM Cost-Control & Budget-Alerting Sidecar",
-   "at": "2026-12-04T14:55:21Z"
   }
  ],
  "outputs": {
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-04T21:24:39Z"
+   },
+   {
     "title": "EU AI Act Incident Readiness Playbook",
     "at": "2026-12-04T19:09:20Z"
    },
    {
     "title": "Agentic PII Redaction & Compliance Middleware",
     "at": "2026-12-04T17:12:36Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Audit Trail Generator",
-    "at": "2026-12-04T16:04:09Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend & Permission Governance Kit",
+    "at": "2026-12-04T21:25:48Z"
+   },
+   {
     "title": "LLM Cost-Control & Budget-Alerting Sidecar",
     "at": "2026-12-04T14:55:21Z"
    },
    {
     "title": "EU AI Act Incident Response & Audit Readiness Bundle",
     "at": "2026-12-04T13:52:50Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Runtime",
-    "at": "2026-12-04T12:50:35Z"
    }
   ],
   "Cut": [
@@ -246,9 +246,9 @@
   "Puck": 1660,
   "Forge": 1934,
   "Vesper": 1632,
-  "Lexicon": 1619,
+  "Lexicon": 1620,
   "Ultron": 1301,
-  "Reel": 1722,
+  "Reel": 1723,
   "Cut": 1569,
   "Stage": 1585,
   "Sieve": 1718,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T20:18:51Z",
+ "last_activity": "2026-12-04T21:25:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
