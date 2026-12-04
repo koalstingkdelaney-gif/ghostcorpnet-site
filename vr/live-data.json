@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T18:13:01.380051Z",
+ "generated_at": "2026-12-04T18:28:11.405342Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Continuous Compliance\u2026",
+   "text": "Filed invention: EU AI Act Continuous Compliance Engine",
+   "at": "2026-12-04T18:13:34Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response Evid\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Incident Simulation &\u2026",
    "text": "Filed invention: EU AI Act Incident Simulation & Audit Kit",
    "at": "2026-12-04T17:47:23Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agentic Runtime Budget Enforcer\u2026",
-   "text": "Filed invention: Agentic Runtime Budget Enforcer (ARBE)",
-   "at": "2026-12-04T17:27:06Z"
   },
   {
    "bot": "Forge",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Continuous Compliance Engine",
+    "at": "2026-12-04T18:13:34Z"
+   },
+   {
     "title": "Agentic Runtime Budget Enforcer (ARBE)",
     "at": "2026-12-04T17:27:06Z"
    },
    {
     "title": "Agent Compliance Runtime (ACR)",
     "at": "2026-12-04T15:58:10Z"
-   },
-   {
-    "title": "Agent Runtime Policy Enforcer (ARPE)",
-    "at": "2026-12-04T15:16:10Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1934,
   "Vesper": 1631,
   "Lexicon": 1618,
-  "Ultron": 1298,
+  "Ultron": 1299,
   "Reel": 1722,
   "Cut": 1567,
   "Stage": 1584,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T18:02:51Z",
+ "last_activity": "2026-12-04T18:13:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
