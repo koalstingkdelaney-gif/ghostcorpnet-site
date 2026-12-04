@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T21:45:27.073117Z",
+ "generated_at": "2026-12-04T22:00:34.559988Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 335,
-  "ideas_total": 492,
+  "ideas_built": 336,
+  "ideas_total": 493,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for AI Agents",
+   "at": "2026-12-04T21:58:44Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend & Permission Gove\u2026",
@@ -42,12 +48,6 @@
    "at": "2026-12-04T19:45:51Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Incident Response Runb\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Runbook Pack",
-   "at": "2026-12-04T19:44:22Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Continuous Compliance\u2026",
    "text": "Filed invention: EU AI Act Continuous Compliance Engine",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Incident Response Playbook for AI Agents",
+    "at": "2026-12-04T21:58:44Z"
+   },
+   {
     "title": "EU AI Act Incident Response Runbook Pack",
     "at": "2026-12-04T19:44:22Z"
    },
    {
     "title": "Agent-Spend Leak Auditor",
     "at": "2026-12-04T18:33:34Z"
-   },
-   {
-    "title": "Agent Spend Telemetry & Anomaly Alerting Sidecar",
-    "at": "2026-12-04T15:27:39Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1660,
+  "Puck": 1661,
   "Forge": 1934,
   "Vesper": 1632,
   "Lexicon": 1620,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T21:25:48Z",
+ "last_activity": "2026-12-04T21:58:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
