@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T00:12:03.410768Z",
+ "generated_at": "2026-12-04T00:27:17.473623Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 11/12 CI/CD Ev\u2026",
+   "text": "Filed invention: EU AI Act Article 11/12 CI/CD Evidence Forge",
+   "at": "2026-12-04T00:12:46Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 11/12 CI/CD Ev\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Act Incident Response Playboo\u2026",
    "text": "Filed invention: AI Act Incident Response Playbook Pack",
    "at": "2026-12-03T20:19:37Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Vendor Liability Shield",
-   "text": "Filed invention: AI Vendor Liability Shield",
-   "at": "2026-12-03T19:50:13Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 11/12 CI/CD Evidence Forge",
+    "at": "2026-12-04T00:12:46Z"
+   },
+   {
     "title": "AI Vendor Liability Shield",
     "at": "2026-12-03T19:50:13Z"
    },
    {
     "title": "AI Act Audit Evidence Packager",
     "at": "2026-12-03T17:37:01Z"
-   },
-   {
-    "title": "Article 12 Continuous Evidence Engine",
-    "at": "2026-12-03T15:29:37Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1926,
   "Vesper": 1622,
   "Lexicon": 1607,
-  "Ultron": 1286,
+  "Ultron": 1287,
   "Reel": 1713,
   "Cut": 1556,
   "Stage": 1574,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T23:59:07Z",
+ "last_activity": "2026-12-04T00:12:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
