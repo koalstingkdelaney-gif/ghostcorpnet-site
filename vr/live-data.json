@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T14:21:45.170295Z",
+ "generated_at": "2026-12-04T14:36:56.116482Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 325,
-  "ideas_total": 477,
+  "ideas_built": 326,
+  "ideas_total": 478,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Spend & Incident Response Toolkit",
+   "at": "2026-12-04T14:24:18Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Guardrail Policy-as-Code Gen\u2026",
+   "text": "Filed invention: LLM Guardrail Policy-as-Code Generator",
+   "at": "2026-12-04T14:24:03Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Audit-Log Middle\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: EU AI Act: Automated Incident Re\u2026",
    "text": "Filed invention: EU AI Act: Automated Incident Response & Logging Validator",
    "at": "2026-12-04T13:52:18Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Audit-Trail Automation Frame\u2026",
-   "text": "Filed invention: LLM Audit-Trail Automation Framework",
-   "at": "2026-12-04T13:21:53Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Response & Au\u2026",
-   "text": "Filed invention: EU AI Act Incident Response & Audit Readiness Bundle",
-   "at": "2026-12-04T13:21:43Z"
   },
   {
    "bot": "Ultron",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Guardrail Policy-as-Code Generator",
+    "at": "2026-12-04T14:24:03Z"
+   },
+   {
     "title": "EU AI Act Incident Response & Audit Readiness Bundle",
     "at": "2026-12-04T13:21:43Z"
    },
    {
     "title": "Agent-Mesh Latency & Compliance Circuit Breaker",
     "at": "2026-12-04T12:19:21Z"
-   },
-   {
-    "title": "EU AI Act \"High-Risk\" Agent Remediation Kit",
-    "at": "2026-12-04T11:27:01Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Spend & Incident Response Toolkit",
+    "at": "2026-12-04T14:24:18Z"
+   },
+   {
     "title": "LLM Audit-Trail Automation Framework",
     "at": "2026-12-04T13:21:53Z"
    },
    {
     "title": "Agent-Mesh Latency & Compliance Circuit Breaker",
     "at": "2026-12-04T12:19:31Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Trail Generator",
-    "at": "2026-12-04T11:27:09Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1615,
   "Ultron": 1295,
   "Reel": 1721,
-  "Cut": 1563,
+  "Cut": 1564,
   "Stage": 1581,
-  "Sieve": 1714,
+  "Sieve": 1715,
   "Angle": 1185,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T13:53:24Z",
+ "last_activity": "2026-12-04T14:24:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
