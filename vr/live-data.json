@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T17:49:00.635830Z",
+ "generated_at": "2026-12-04T18:13:01.380051Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 332,
-  "ideas_total": 485,
+  "ideas_total": 486,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response Evid\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Evidence Kit",
+   "at": "2026-12-04T18:02:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Audit Evidence Pack",
+   "text": "Filed invention: AI Agent Audit Evidence Pack",
+   "at": "2026-12-04T18:01:40Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Incident Simulation &\u2026",
@@ -22,18 +34,6 @@
    "label": "Filed: Agentic Runtime Budget Enforcer\u2026",
    "text": "Filed invention: Agentic Runtime Budget Enforcer (ARBE)",
    "at": "2026-12-04T17:27:06Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agentic Incident Response (AIR)\u2026",
-   "text": "Filed invention: Agentic Incident Response (AIR) Runbook Template",
-   "at": "2026-12-04T17:15:45Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 9 Compliance L\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Compliance Ledger",
-   "at": "2026-12-04T17:15:11Z"
   },
   {
    "bot": "Forge",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Audit Evidence Pack",
+    "at": "2026-12-04T18:01:40Z"
+   },
+   {
     "title": "EU AI Act Article 9 Compliance Ledger",
     "at": "2026-12-04T17:15:11Z"
    },
    {
     "title": "EU AI Act Compliance Documentation & Evidence Generator",
     "at": "2026-12-04T14:55:36Z"
-   },
-   {
-    "title": "EU AI Act Agent Risk-Tier Calculator",
-    "at": "2026-12-04T13:53:05Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Incident Response Evidence Kit",
+    "at": "2026-12-04T18:02:51Z"
+   },
+   {
     "title": "Agentic Incident Response (AIR) Runbook Template",
     "at": "2026-12-04T17:15:45Z"
    },
    {
     "title": "Agent-Mesh Governance & Audit Trail API",
     "at": "2026-12-04T14:56:08Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit-Log Middleware",
-    "at": "2026-12-04T13:53:24Z"
    }
   ],
   "Dork Scouts": [
@@ -250,14 +250,14 @@
   "Ultron": 1298,
   "Reel": 1722,
   "Cut": 1567,
-  "Stage": 1583,
+  "Stage": 1584,
   "Sieve": 1717,
-  "Angle": 1187,
+  "Angle": 1188,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T17:47:23Z",
+ "last_activity": "2026-12-04T18:02:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
