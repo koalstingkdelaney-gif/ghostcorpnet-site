@@ -1,27 +1,33 @@
 {
  "ok": true,
- "generated_at": "2026-12-03T23:56:50.351437Z",
+ "generated_at": "2026-12-04T00:12:03.410768Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 307,
-  "ideas_total": 448,
+  "ideas_total": 449,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 11/12 CI/CD Ev\u2026",
+   "text": "Filed invention: EU AI Act Article 11/12 CI/CD Evidence Generator",
+   "at": "2026-12-03T23:59:07Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 11/12 Evidence\u2026",
+   "text": "Filed invention: EU AI Act Article 11/12 Evidence Package Generator",
+   "at": "2026-12-03T23:58:45Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Compliance Checklist &\u2026",
    "text": "Filed invention: EU AI Act Compliance Checklist & Automation Kit",
    "at": "2026-12-03T23:29:24Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 11 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f11 Compliance Automation Suite",
-   "at": "2026-12-03T22:51:53Z"
   },
   {
    "bot": "Forge",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook with Live Log Capture",
    "at": "2026-12-03T21:29:01Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 11 Audit-Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Audit-Trail Kit for AI Agent Deployments",
-   "at": "2026-12-03T20:56:17Z"
   },
   {
    "bot": "Lexicon",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 11/12 Evidence Package Generator",
+    "at": "2026-12-03T23:58:45Z"
+   },
+   {
     "title": "EU AI Act Article 11 Compliance Automation Suite",
     "at": "2026-12-03T22:51:53Z"
    },
    {
     "title": "EU AI Act Article 11 Compliance Automation Suite",
     "at": "2026-12-03T21:43:41Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Incident Response Kit for AI Agent Dep\u2026",
-    "at": "2026-12-03T20:55:39Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 11/12 CI/CD Evidence Generator",
+    "at": "2026-12-03T23:59:07Z"
+   },
+   {
     "title": "EU AI Act Article 11 Audit-Trail Kit for AI Agent Deploymen\u2026",
     "at": "2026-12-03T20:56:17Z"
    },
    {
     "title": "EU AI Act High-Risk System Documentation Kit",
     "at": "2026-12-03T19:48:37Z"
-   },
-   {
-    "title": "Agent Permission Boundary Audit Kit",
-    "at": "2026-12-03T15:55:53Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1607,
   "Ultron": 1286,
   "Reel": 1713,
-  "Cut": 1555,
+  "Cut": 1556,
   "Stage": 1574,
-  "Sieve": 1705,
+  "Sieve": 1706,
   "Angle": 1176,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-03T23:29:24Z",
+ "last_activity": "2026-12-03T23:59:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
