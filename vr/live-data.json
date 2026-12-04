@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T23:11:22.432618Z",
+ "generated_at": "2026-12-04T23:26:36.590921Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 336,
-  "ideas_total": 495,
+  "ideas_built": 337,
+  "ideas_total": 496,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Runtime Governance Layer",
+   "text": "Filed invention: AI Agent Runtime Governance Layer",
+   "at": "2026-12-04T23:21:35Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend & Permission Gove\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Transparency Log Valid\u2026",
    "text": "Filed invention: EU AI Act Transparency Log Validator",
    "at": "2026-12-04T20:16:31Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Continuous Compliance\u2026",
-   "text": "Filed invention: EU AI Act Continuous Compliance Engine",
-   "at": "2026-12-04T19:43:20Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Runtime Governance Layer",
+    "at": "2026-12-04T23:21:35Z"
+   },
+   {
     "title": "EU AI Act Continuous Compliance Engine",
     "at": "2026-12-04T19:43:20Z"
    },
    {
     "title": "EU AI Act Evidence Pipeline",
     "at": "2026-12-04T18:58:32Z"
-   },
-   {
-    "title": "EU AI Act Continuous Compliance Engine",
-    "at": "2026-12-04T18:13:34Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1934,
   "Vesper": 1632,
   "Lexicon": 1620,
-  "Ultron": 1301,
+  "Ultron": 1302,
   "Reel": 1723,
   "Cut": 1570,
   "Stage": 1585,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T22:37:31Z",
+ "last_activity": "2026-12-04T23:21:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
