@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T18:28:11.405342Z",
+ "generated_at": "2026-12-04T18:43:21.374139Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 332,
-  "ideas_total": 486,
+  "ideas_total": 487,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Compliance Risk Calcula\u2026",
+   "text": "Filed invention: AI Agent Compliance Risk Calculator",
+   "at": "2026-12-04T18:38:23Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Readiness Pla\u2026",
+   "text": "Filed invention: EU AI Act Incident Readiness Playbook",
+   "at": "2026-12-04T18:36:05Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Spend Leak Auditor",
+   "text": "Filed invention: Agent-Spend Leak Auditor",
+   "at": "2026-12-04T18:33:34Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Continuous Compliance\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-04T18:01:40Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Simulation &\u2026",
-   "text": "Filed invention: EU AI Act Incident Simulation & Audit Kit",
-   "at": "2026-12-04T17:47:23Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent Spend Guardrails: Pre-Depl\u2026",
    "text": "Filed invention: Agent Spend Guardrails: Pre-Deployment Cost Estimator",
@@ -48,22 +60,10 @@
    "at": "2026-12-04T17:12:36Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9 Audit Trail\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f9 Audit Trail Generator",
-   "at": "2026-12-04T16:41:46Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Continuous Compliance M\u2026",
    "text": "Filed invention: AI Agent Continuous Compliance Monitor",
    "at": "2026-12-04T16:04:49Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Telemetry & Anomaly\u2026",
-   "text": "Filed invention: Agent Spend Telemetry & Anomaly Alerting Sidecar",
-   "at": "2026-12-04T15:27:39Z"
   },
   {
    "bot": "Reel",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Spend Leak Auditor",
+    "at": "2026-12-04T18:33:34Z"
+   },
+   {
     "title": "Agent Spend Telemetry & Anomaly Alerting Sidecar",
     "at": "2026-12-04T15:27:39Z"
    },
    {
     "title": "EU AI Act \"High-Risk\" Classification Calculator",
     "at": "2026-12-04T12:18:56Z"
-   },
-   {
-    "title": "EU AI Act \"Human-in-the-Loop\" Oversight Log-Template",
-    "at": "2026-12-04T10:23:35Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Readiness Playbook",
+    "at": "2026-12-04T18:36:05Z"
+   },
+   {
     "title": "EU AI Act Incident Simulation & Audit Kit",
     "at": "2026-12-04T17:47:23Z"
    },
    {
     "title": "Agentic Incident Response (AIR) Runbook Template",
     "at": "2026-12-04T16:41:01Z"
-   },
-   {
-    "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
-    "at": "2026-12-04T15:29:14Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Compliance Risk Calculator",
+    "at": "2026-12-04T18:38:23Z"
+   },
+   {
     "title": "EU AI Act Article 9 Audit Trail Generator",
     "at": "2026-12-04T16:41:46Z"
    },
    {
     "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
     "at": "2026-12-04T15:29:26Z"
-   },
-   {
-    "title": "AI Agent Spend & Incident Response Toolkit",
-    "at": "2026-12-04T14:24:18Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1658,
+  "Puck": 1659,
   "Forge": 1934,
   "Vesper": 1631,
   "Lexicon": 1618,
   "Ultron": 1299,
   "Reel": 1722,
-  "Cut": 1567,
+  "Cut": 1568,
   "Stage": 1584,
-  "Sieve": 1717,
+  "Sieve": 1718,
   "Angle": 1188,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T18:13:34Z",
+ "last_activity": "2026-12-04T18:38:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
