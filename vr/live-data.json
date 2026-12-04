@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T19:42:22.460983Z",
+ "generated_at": "2026-12-04T19:57:31.028148Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 333,
+  "ideas_built": 334,
   "ideas_total": 489,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance Risk Auditor",
+   "text": "Filed invention: EU AI Act Compliance Risk Auditor",
+   "at": "2026-12-04T19:45:51Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Incident Response Runb\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Runbook Pack",
+   "at": "2026-12-04T19:44:22Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Continuous Compliance\u2026",
+   "text": "Filed invention: EU AI Act Continuous Compliance Engine",
+   "at": "2026-12-04T19:43:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Governance Log-T\u2026",
@@ -30,28 +48,10 @@
    "at": "2026-12-04T19:09:20Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Evidence Pipeline",
-   "text": "Filed invention: EU AI Act Evidence Pipeline",
-   "at": "2026-12-04T18:58:32Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Risk Calcula\u2026",
    "text": "Filed invention: AI Agent Compliance Risk Calculator",
    "at": "2026-12-04T18:38:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Readiness Pla\u2026",
-   "text": "Filed invention: EU AI Act Incident Readiness Playbook",
-   "at": "2026-12-04T18:36:05Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Spend Leak Auditor",
-   "text": "Filed invention: Agent-Spend Leak Auditor",
-   "at": "2026-12-04T18:33:34Z"
   },
   {
    "bot": "Forge",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Incident Response Runbook Pack",
+    "at": "2026-12-04T19:44:22Z"
+   },
+   {
     "title": "Agent-Spend Leak Auditor",
     "at": "2026-12-04T18:33:34Z"
    },
    {
     "title": "Agent Spend Telemetry & Anomaly Alerting Sidecar",
     "at": "2026-12-04T15:27:39Z"
-   },
-   {
-    "title": "EU AI Act \"High-Risk\" Classification Calculator",
-    "at": "2026-12-04T12:18:56Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Continuous Compliance Engine",
+    "at": "2026-12-04T19:43:20Z"
+   },
+   {
     "title": "EU AI Act Evidence Pipeline",
     "at": "2026-12-04T18:58:32Z"
    },
    {
     "title": "EU AI Act Continuous Compliance Engine",
     "at": "2026-12-04T18:13:34Z"
-   },
-   {
-    "title": "Agentic Runtime Budget Enforcer (ARBE)",
-    "at": "2026-12-04T17:27:06Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Compliance Risk Auditor",
+    "at": "2026-12-04T19:45:51Z"
+   },
+   {
     "title": "EU AI Act Incident Readiness Playbook",
     "at": "2026-12-04T18:36:05Z"
    },
    {
     "title": "EU AI Act Incident Simulation & Audit Kit",
     "at": "2026-12-04T17:47:23Z"
-   },
-   {
-    "title": "Agentic Incident Response (AIR) Runbook Template",
-    "at": "2026-12-04T16:41:01Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1659,
+  "Puck": 1660,
   "Forge": 1934,
   "Vesper": 1631,
   "Lexicon": 1619,
-  "Ultron": 1300,
+  "Ultron": 1301,
   "Reel": 1722,
-  "Cut": 1568,
+  "Cut": 1569,
   "Stage": 1585,
   "Sieve": 1718,
   "Angle": 1189,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T19:13:54Z",
+ "last_activity": "2026-12-04T19:45:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
