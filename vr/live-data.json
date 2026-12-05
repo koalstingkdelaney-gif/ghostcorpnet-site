@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T11:46:13.195776Z",
+ "generated_at": "2026-12-05T12:01:28.525078Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 352,
-  "ideas_total": 519,
+  "ideas_built": 353,
+  "ideas_total": 520,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Drift IAM Auto-Remediator",
+   "text": "Filed invention: Agent-Drift IAM Auto-Remediator",
+   "at": "2026-12-05T11:48:01Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Drift IAM Auto-Remediator",
+   "text": "Filed invention: Agent-Drift IAM Auto-Remediator",
+   "at": "2026-12-05T11:47:41Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
+   "at": "2026-12-05T11:47:08Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Audit Compliance Bridge: E\u2026",
@@ -48,32 +66,18 @@
    "at": "2026-12-05T11:18:43Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-to-Audit Compliance Mappin\u2026",
-   "text": "Filed invention: Agent-to-Audit Compliance Mapping Kit",
-   "at": "2026-12-05T10:48:26Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Audit Log-to-Evidence Pipe\u2026",
-   "text": "Filed invention: Agent-Audit Log-to-Evidence Pipeline",
-   "at": "2026-12-05T10:48:17Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Conformity Assessment\u2026",
    "text": "Filed invention: EU AI Act Conformity Assessment Simulator",
    "at": "2026-12-05T10:47:16Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Hallucination Liability Sh\u2026",
-   "text": "Filed invention: Agent Hallucination Liability Shield: EU AI Act Edition",
-   "at": "2026-12-05T09:45:23Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-to-Human Handoff Protocol Kit",
+    "at": "2026-12-05T11:47:08Z"
+   },
    {
     "title": "Agent Hallucination Liability Shield: EU AI Act Edition",
     "at": "2026-12-05T09:45:23Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Agent Spend & Compliance Ledger",
     "at": "2026-12-05T08:51:08Z"
-   },
-   {
-    "title": "EU AI Act 72\u2011Hour Incident Response Playbook",
-    "at": "2026-12-05T07:46:45Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Drift IAM Auto-Remediator",
+    "at": "2026-12-05T11:47:41Z"
+   },
+   {
     "title": "Agent-Audit Log-to-Evidence Pipeline",
     "at": "2026-12-05T10:48:17Z"
    },
    {
     "title": "Agent Governance Audit-Trail Generator",
     "at": "2026-12-05T09:45:51Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Kit \u2014 72-Hour Compliance Package",
-    "at": "2026-12-05T04:37:53Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Drift IAM Auto-Remediator",
+    "at": "2026-12-05T11:48:01Z"
+   },
+   {
     "title": "Agent-to-Audit Compliance Mapping Kit",
     "at": "2026-12-05T10:48:26Z"
    },
    {
     "title": "EU AI Act Article 11 \"Intent-to-Action\" Mapping Suite",
     "at": "2026-12-05T09:46:05Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Kit \u2014 72-Hour Compliance Package",
-    "at": "2026-12-05T04:38:35Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1666,
+  "Puck": 1667,
   "Forge": 1943,
   "Vesper": 1638,
   "Lexicon": 1627,
   "Ultron": 1312,
   "Reel": 1731,
-  "Cut": 1574,
+  "Cut": 1575,
   "Stage": 1590,
-  "Sieve": 1722,
+  "Sieve": 1723,
   "Angle": 1198,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T11:19:20Z",
+ "last_activity": "2026-12-05T11:48:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
