@@ -20,6 +20,7 @@ assert.equal(manifest.display, "standalone");
 assert.ok(home.includes('href="/system-hub/"'), "main navigation should link to System Hub");
 assert.ok(html.includes("consent:true"), "installation enrollment must require explicit consent");
 assert.ok(html.includes("X-Installation-Token"), "heartbeats must authenticate with an installation token");
+assert.ok(html.includes("fleetBtn") && html.includes("revokeInstall"), "owner fleet view and revocation controls must exist");
 assert.ok(worker.includes("skipWaiting()"));
 assert.ok(worker.includes("self.clients.claim()"));
 assert.ok(worker.includes('url.pathname.startsWith("/api/")'), "API responses must not be cached");
