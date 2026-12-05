@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T21:44:43.623449Z",
+ "generated_at": "2026-12-05T21:53:20.949105Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
+   "at": "2026-12-05T21:46:51Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Compliance Evidence Forge",
    "text": "Filed invention: Compliance Evidence Forge",
    "at": "2026-12-05T20:45:45Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Mesh Governance Kit",
-   "text": "Filed invention: AI Agent Mesh Governance Kit",
-   "at": "2026-12-05T19:34:33Z"
   },
   {
    "bot": "Puck",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Spend & Permission Governance Kit",
+    "at": "2026-12-05T21:46:51Z"
+   },
+   {
     "title": "AI Agent Mesh Governance Kit",
     "at": "2026-12-05T19:34:33Z"
    },
    {
     "title": "EU AI Act Article 22: Forensic Evidence & Liability Shield",
     "at": "2026-12-05T18:27:52Z"
-   },
-   {
-    "title": "AI Agent Incident Forensics & EU AI Act Evidence Pack",
-    "at": "2026-12-05T17:23:03Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1738,
   "Cut": 1581,
   "Stage": 1598,
-  "Sieve": 1730,
+  "Sieve": 1731,
   "Angle": 1205,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T20:45:45Z",
+ "last_activity": "2026-12-05T21:46:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
