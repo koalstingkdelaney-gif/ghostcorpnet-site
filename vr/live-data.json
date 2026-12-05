@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T16:16:09.715973Z",
+ "generated_at": "2026-12-05T16:31:17.189905Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 362,
-  "ideas_total": 529,
+  "ideas_total": 530,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Article 22 Evidence Engine",
+   "text": "Filed invention: Article 22 Evidence Engine",
+   "at": "2026-12-05T16:27:52Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 22: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 22: Automated Human-in-the-Loop Audit Protocol",
+   "at": "2026-12-05T16:20:11Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 22: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 22: Automated Compliance Audit Kit",
+   "at": "2026-12-05T16:20:00Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 22 Compliance\u2026",
@@ -48,28 +66,10 @@
    "at": "2026-12-05T15:46:58Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-to-Human Handoff Complianc\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Compliance Architecture",
-   "at": "2026-12-05T15:34:07Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-to-Human Handoff Complianc\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Compliance Architecture",
-   "at": "2026-12-05T15:34:00Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
    "at": "2026-12-05T15:33:36Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Incident Evidence Build\u2026",
-   "text": "Filed invention: AI Agent Incident Evidence Builder",
-   "at": "2026-12-05T15:03:21Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Article 22 Evidence Engine",
+    "at": "2026-12-05T16:27:52Z"
+   },
+   {
     "title": "AI Agent Incident Evidence Builder",
     "at": "2026-12-05T15:03:21Z"
    },
    {
     "title": "AI Agent Liability Underwriting Engine",
     "at": "2026-12-05T14:20:48Z"
-   },
-   {
-    "title": "Agent IAM Drift Guardian \u2014 Continuous Compliance & Remediat\u2026",
-    "at": "2026-12-05T13:38:40Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 22: Automated Compliance Audit Kit",
+    "at": "2026-12-05T16:20:00Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Compliance Architecture",
     "at": "2026-12-05T15:34:00Z"
    },
    {
     "title": "EU AI Act Article 12 Audit-Ready Log Parser",
     "at": "2026-12-05T14:31:51Z"
-   },
-   {
-    "title": "Agent-to-Infrastructure Drift Auditor: EU AI Act Edition",
-    "at": "2026-12-05T13:29:47Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 22: Automated Human-in-the-Loop Audit Pro\u2026",
+    "at": "2026-12-05T16:20:11Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Compliance Architecture",
     "at": "2026-12-05T15:34:07Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Log-Anonymizer",
     "at": "2026-12-05T13:30:00Z"
-   },
-   {
-    "title": "EU AI Act Article 26 Provider Responsibility Mapping Kit",
-    "at": "2026-12-05T12:50:29Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 1947,
   "Vesper": 1641,
   "Lexicon": 1632,
-  "Ultron": 1316,
+  "Ultron": 1317,
   "Reel": 1736,
-  "Cut": 1579,
+  "Cut": 1580,
   "Stage": 1595,
-  "Sieve": 1726,
+  "Sieve": 1727,
   "Angle": 1203,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T15:48:08Z",
+ "last_activity": "2026-12-05T16:27:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
