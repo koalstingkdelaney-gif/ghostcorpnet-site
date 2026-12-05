@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T12:01:28.525078Z",
+ "generated_at": "2026-12-05T12:16:39.822287Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Behavior Regression Guardi\u2026",
+   "text": "Filed invention: Agent-Behavior Regression Guardian",
+   "at": "2026-12-05T12:12:39Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-Drift IAM Auto-Remediator",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Article 11 Technical D\u2026",
    "text": "Filed invention: EU AI Act Article 11 Technical Documentation Generator",
    "at": "2026-12-05T11:18:43Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Conformity Assessment\u2026",
-   "text": "Filed invention: EU AI Act Conformity Assessment Simulator",
-   "at": "2026-12-05T10:47:16Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Behavior Regression Guardian",
+    "at": "2026-12-05T12:12:39Z"
+   },
+   {
     "title": "EU AI Act Conformity Assessment Simulator",
     "at": "2026-12-05T10:47:16Z"
    },
    {
     "title": "EU AI Act Continuous Compliance Evidence Engine",
     "at": "2026-12-05T10:05:01Z"
-   },
-   {
-    "title": "EU AI Act Audit Vault",
-    "at": "2026-12-05T09:20:28Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1943,
   "Vesper": 1638,
   "Lexicon": 1627,
-  "Ultron": 1312,
+  "Ultron": 1313,
   "Reel": 1731,
   "Cut": 1575,
   "Stage": 1590,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T11:48:01Z",
+ "last_activity": "2026-12-05T12:12:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
