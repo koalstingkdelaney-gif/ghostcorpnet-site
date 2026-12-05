@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T10:45:10.579607Z",
+ "generated_at": "2026-12-05T11:00:18.928219Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 350,
-  "ideas_total": 517,
+  "ideas_built": 351,
+  "ideas_total": 518,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-to-Audit Compliance Mappin\u2026",
+   "text": "Filed invention: Agent-to-Audit Compliance Mapping Kit",
+   "at": "2026-12-05T10:48:26Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Audit Log-to-Evidence Pipe\u2026",
+   "text": "Filed invention: Agent-Audit Log-to-Evidence Pipeline",
+   "at": "2026-12-05T10:48:17Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Conformity Assessment\u2026",
+   "text": "Filed invention: EU AI Act Conformity Assessment Simulator",
+   "at": "2026-12-05T10:47:16Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Audit Trail Visualizer",
@@ -40,24 +58,6 @@
    "label": "Filed: Agent-to-Audit Traceability Fram\u2026",
    "text": "Filed invention: Agent-to-Audit Traceability Framework",
    "at": "2026-12-05T10:16:34Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Continuous Compliance\u2026",
-   "text": "Filed invention: EU AI Act Continuous Compliance Evidence Engine",
-   "at": "2026-12-05T10:05:01Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 11 \"Intent-to-\u2026",
-   "text": "Filed invention: EU AI Act Article 11 \"Intent-to-Action\" Mapping Suite",
-   "at": "2026-12-05T09:46:05Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent Governance Audit-Trail Gen\u2026",
-   "text": "Filed invention: Agent Governance Audit-Trail Generator",
-   "at": "2026-12-05T09:45:51Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Conformity Assessment Simulator",
+    "at": "2026-12-05T10:47:16Z"
+   },
+   {
     "title": "EU AI Act Continuous Compliance Evidence Engine",
     "at": "2026-12-05T10:05:01Z"
    },
    {
     "title": "EU AI Act Audit Vault",
     "at": "2026-12-05T09:20:28Z"
-   },
-   {
-    "title": "AI Asset Registry Automator",
-    "at": "2026-12-05T05:02:31Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Audit Log-to-Evidence Pipeline",
+    "at": "2026-12-05T10:48:17Z"
+   },
+   {
     "title": "Agent Governance Audit-Trail Generator",
     "at": "2026-12-05T09:45:51Z"
    },
    {
     "title": "EU AI Act Incident Response Kit \u2014 72-Hour Compliance Package",
     "at": "2026-12-05T04:37:53Z"
-   },
-   {
-    "title": "AI Agent Spend & Permissions Governance Kit",
-    "at": "2026-12-05T01:21:59Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-to-Audit Compliance Mapping Kit",
+    "at": "2026-12-05T10:48:26Z"
+   },
+   {
     "title": "EU AI Act Article 11 \"Intent-to-Action\" Mapping Suite",
     "at": "2026-12-05T09:46:05Z"
    },
    {
     "title": "EU AI Act Incident Response Kit \u2014 72-Hour Compliance Package",
     "at": "2026-12-05T04:38:35Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Toolkit \u2014 Self-Hosted Incident R\u2026",
-    "at": "2026-12-05T02:30:09Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 1942,
   "Vesper": 1637,
   "Lexicon": 1626,
-  "Ultron": 1311,
+  "Ultron": 1312,
   "Reel": 1730,
-  "Cut": 1573,
+  "Cut": 1574,
   "Stage": 1589,
-  "Sieve": 1721,
+  "Sieve": 1722,
   "Angle": 1197,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T10:17:34Z",
+ "last_activity": "2026-12-05T10:48:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
