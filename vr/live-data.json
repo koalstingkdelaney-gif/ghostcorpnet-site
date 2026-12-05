@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-04T23:56:57.824803Z",
+ "generated_at": "2026-12-05T00:12:06.531753Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Agent Compliance Continuous Evid\u2026",
+   "text": "Filed invention: Agent Compliance Continuous Evidence Engine",
+   "at": "2026-12-05T00:03:22Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: Agent Permission Drift Audit Log",
    "text": "Filed invention: Agent Permission Drift Audit Log",
    "at": "2026-12-04T23:45:21Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Governance Layer",
-   "text": "Filed invention: AI Agent Runtime Governance Layer",
-   "at": "2026-12-04T23:21:35Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Compliance Continuous Evidence Engine",
+    "at": "2026-12-05T00:03:22Z"
+   },
+   {
     "title": "AI Agent Runtime Governance Layer",
     "at": "2026-12-04T23:21:35Z"
    },
    {
     "title": "EU AI Act Continuous Compliance Engine",
     "at": "2026-12-04T19:43:20Z"
-   },
-   {
-    "title": "EU AI Act Evidence Pipeline",
-    "at": "2026-12-04T18:58:32Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1934,
   "Vesper": 1632,
   "Lexicon": 1621,
-  "Ultron": 1302,
+  "Ultron": 1303,
   "Reel": 1723,
   "Cut": 1570,
   "Stage": 1585,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-04T23:45:21Z",
+ "last_activity": "2026-12-05T00:03:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
