@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T13:28:19.887552Z",
+ "generated_at": "2026-12-05T13:43:34.958572Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 356,
-  "ideas_total": 523,
+  "ideas_built": 357,
+  "ideas_total": 524,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent IAM Drift Guardian \u2014 Conti\u2026",
+   "text": "Filed invention: Agent IAM Drift Guardian \u2014 Continuous Compliance & Remediation SaaS",
+   "at": "2026-12-05T13:38:40Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Log-Anonymizer",
+   "at": "2026-12-05T13:30:00Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-to-Infrastructure Drift Au\u2026",
+   "text": "Filed invention: Agent-to-Infrastructure Drift Auditor: EU AI Act Edition",
+   "at": "2026-12-05T13:29:47Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act \"High-Risk\" Agent Boun\u2026",
+   "text": "Filed invention: EU AI Act \"High-Risk\" Agent Boundary Hardener",
+   "at": "2026-12-05T13:29:14Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
@@ -46,34 +70,14 @@
    "label": "Filed: AI Agent Governance Mesh Guide:\u2026",
    "text": "Filed invention: AI Agent Governance Mesh Guide: $99 Self\u2011Serve Compliance Toolkit",
    "at": "2026-12-05T13:20:59Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 26 Provider Re\u2026",
-   "text": "Filed invention: EU AI Act Article 26 Provider Responsibility Mapping Kit",
-   "at": "2026-12-05T12:50:29Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook: Engineering Edition",
-   "at": "2026-12-05T12:50:18Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Behavior Regression Guardi\u2026",
-   "text": "Filed invention: Agent-Behavior Regression Guardian",
-   "at": "2026-12-05T12:12:39Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
-   "at": "2026-12-05T11:47:08Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act \"High-Risk\" Agent Boundary Hardener",
+    "at": "2026-12-05T13:29:14Z"
+   },
    {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-05T11:47:08Z"
@@ -81,10 +85,6 @@
    {
     "title": "Agent Hallucination Liability Shield: EU AI Act Edition",
     "at": "2026-12-05T09:45:23Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Ledger",
-    "at": "2026-12-05T08:51:08Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent IAM Drift Guardian \u2014 Continuous Compliance & Remediat\u2026",
+    "at": "2026-12-05T13:38:40Z"
+   },
+   {
     "title": "Agent-Behavior Regression Guardian",
     "at": "2026-12-05T12:12:39Z"
    },
    {
     "title": "EU AI Act Conformity Assessment Simulator",
     "at": "2026-12-05T10:47:16Z"
-   },
-   {
-    "title": "EU AI Act Continuous Compliance Evidence Engine",
-    "at": "2026-12-05T10:05:01Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-to-Infrastructure Drift Auditor: EU AI Act Edition",
+    "at": "2026-12-05T13:29:47Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook: Engineering Edition",
     "at": "2026-12-05T12:50:18Z"
    },
    {
     "title": "Agent-Drift IAM Auto-Remediator",
     "at": "2026-12-05T11:47:41Z"
-   },
-   {
-    "title": "Agent-Audit Log-to-Evidence Pipeline",
-    "at": "2026-12-05T10:48:17Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12 Automated Log-Anonymizer",
+    "at": "2026-12-05T13:30:00Z"
+   },
+   {
     "title": "EU AI Act Article 26 Provider Responsibility Mapping Kit",
     "at": "2026-12-05T12:50:29Z"
    },
    {
     "title": "Agent-Drift IAM Auto-Remediator",
     "at": "2026-12-05T11:48:01Z"
-   },
-   {
-    "title": "Agent-to-Audit Compliance Mapping Kit",
-    "at": "2026-12-05T10:48:26Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1667,
+  "Puck": 1668,
   "Forge": 1944,
   "Vesper": 1639,
   "Lexicon": 1629,
-  "Ultron": 1313,
+  "Ultron": 1314,
   "Reel": 1733,
-  "Cut": 1576,
+  "Cut": 1577,
   "Stage": 1592,
-  "Sieve": 1724,
+  "Sieve": 1725,
   "Angle": 1200,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T13:21:59Z",
+ "last_activity": "2026-12-05T13:38:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
