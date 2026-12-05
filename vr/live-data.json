@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T00:42:25.339216Z",
+ "generated_at": "2026-12-05T00:59:58.280027Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 337,
-  "ideas_total": 498,
+  "ideas_total": 499,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Evidence Pack",
+   "at": "2026-12-05T00:50:10Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Evidence Pack",
+   "at": "2026-12-05T00:48:22Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Compliance Continuous Evid\u2026",
@@ -24,12 +36,6 @@
    "at": "2026-12-04T23:45:21Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
-   "at": "2026-12-04T22:37:31Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 13 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 13 Incident Response Playbook for AI Agents",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook for AI Agents",
    "at": "2026-12-04T21:58:44Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
-   "at": "2026-12-04T21:25:48Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 14 Compliance Evidence Pack",
+    "at": "2026-12-05T00:48:22Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-04T21:25:48Z"
    },
    {
     "title": "LLM Cost-Control & Budget-Alerting Sidecar",
     "at": "2026-12-04T14:55:21Z"
-   },
-   {
-    "title": "EU AI Act Incident Response & Audit Readiness Bundle",
-    "at": "2026-12-04T13:52:50Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Human Oversight Evidence Pack",
+    "at": "2026-12-05T00:50:10Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-04T22:37:31Z"
    },
    {
     "title": "EU AI Act Article 13 Transparency Log Audit Kit",
     "at": "2026-12-04T20:18:51Z"
-   },
-   {
-    "title": "EU AI Act Agent Governance Log-Template Suite",
-    "at": "2026-12-04T19:13:54Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1632,
   "Lexicon": 1621,
   "Ultron": 1303,
-  "Reel": 1723,
+  "Reel": 1724,
   "Cut": 1570,
   "Stage": 1585,
   "Sieve": 1718,
-  "Angle": 1191,
+  "Angle": 1192,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T00:03:22Z",
+ "last_activity": "2026-12-05T00:50:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
