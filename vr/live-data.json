@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T07:45:37.724213Z",
+ "generated_at": "2026-12-05T08:00:54.014191Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 344,
-  "ideas_total": 511,
+  "ideas_built": 345,
+  "ideas_total": 512,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act 72\u2011Hour Incident Respo\u2026",
+   "text": "Filed invention: EU AI Act 72\u2011Hour Incident Response Playbook",
+   "at": "2026-12-05T07:46:45Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act 72\u2011Hour Incident Respo\u2026",
@@ -64,16 +70,14 @@
    "label": "Filed: EU AI Act Incident Response Kit",
    "text": "Filed invention: EU AI Act Incident Response Kit",
    "at": "2026-12-05T04:05:16Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Kill-Switch & Log Ex\u2026",
-   "text": "Filed invention: Agent Spend Kill-Switch & Log Exporter",
-   "at": "2026-12-05T03:28:59Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act 72\u2011Hour Incident Response Playbook",
+    "at": "2026-12-05T07:46:45Z"
+   },
    {
     "title": "Agent Spend Kill-Switch & Log Exporter",
     "at": "2026-12-05T03:28:59Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-05T01:20:51Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for AI Agents",
-    "at": "2026-12-04T21:58:44Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1663,
+  "Puck": 1664,
   "Forge": 1939,
   "Vesper": 1635,
   "Lexicon": 1623,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T07:17:18Z",
+ "last_activity": "2026-12-05T07:46:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
