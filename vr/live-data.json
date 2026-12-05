@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T07:17:15.528018Z",
+ "generated_at": "2026-12-05T07:32:30.645349Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act 72\u2011Hour Incident Respo\u2026",
+   "text": "Filed invention: EU AI Act 72\u2011Hour Incident Response Kit",
+   "at": "2026-12-05T07:17:18Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: EU AI Act 72\u2011Hour Incident Notif\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Incident Response Kit",
    "text": "Filed invention: EU AI Act Incident Response Kit",
    "at": "2026-12-05T04:05:16Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Incident Response Chec\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Checklist",
-   "at": "2026-12-05T04:04:43Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act 72\u2011Hour Incident Response Kit",
+    "at": "2026-12-05T07:17:18Z"
+   },
+   {
     "title": "EU AI Act Incident Response Checklist",
     "at": "2026-12-05T04:04:43Z"
    },
    {
     "title": "Gumroad Link Verifier",
     "at": "2026-12-05T03:03:40Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Evidence Pack",
-    "at": "2026-12-05T00:48:22Z"
    }
   ],
   "Cut": [
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T06:06:58Z",
+ "last_activity": "2026-12-05T07:17:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
