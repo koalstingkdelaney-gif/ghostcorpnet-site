@@ -16,7 +16,7 @@ self.addEventListener("fetch",function(event){
   if(request.method!=="GET")return;
   var url=new URL(request.url);
   if(url.origin!==self.location.origin)return;
-  if(url.search||url.pathname.indexOf("/admin")!==-1)return;
+  if(url.search)return;
   if(request.mode==="navigate"){
     event.respondWith(fetch(request).then(function(response){
       if(response.ok){var copy=response.clone();caches.open(CACHE).then(function(cache){cache.put("./index.html",copy);});}
