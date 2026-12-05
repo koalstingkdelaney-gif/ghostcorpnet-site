@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T14:29:04.226343Z",
+ "generated_at": "2026-12-05T14:44:12.549926Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 358,
-  "ideas_total": 525,
+  "ideas_built": 359,
+  "ideas_total": 526,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Audit-Ready\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Audit-Ready Log Parser",
+   "at": "2026-12-05T14:31:51Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Liability Underwriting\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Article 12 Automated L\u2026",
    "text": "Filed invention: EU AI Act Article 12 Automated Log-Anonymizer",
    "at": "2026-12-05T13:30:00Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-to-Infrastructure Drift Au\u2026",
-   "text": "Filed invention: Agent-to-Infrastructure Drift Auditor: EU AI Act Edition",
-   "at": "2026-12-05T13:29:47Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Audit-Ready Log Parser",
+    "at": "2026-12-05T14:31:51Z"
+   },
+   {
     "title": "Agent-to-Infrastructure Drift Auditor: EU AI Act Edition",
     "at": "2026-12-05T13:29:47Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook: Engineering Edition",
     "at": "2026-12-05T12:50:18Z"
-   },
-   {
-    "title": "Agent-Drift IAM Auto-Remediator",
-    "at": "2026-12-05T11:47:41Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1630,
   "Ultron": 1315,
   "Reel": 1734,
-  "Cut": 1577,
+  "Cut": 1578,
   "Stage": 1593,
   "Sieve": 1725,
   "Angle": 1201,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T14:20:48Z",
+ "last_activity": "2026-12-05T14:31:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
