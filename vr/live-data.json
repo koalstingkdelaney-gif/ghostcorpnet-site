@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T03:27:43.776044Z",
+ "generated_at": "2026-12-05T03:42:52.767908Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 339,
-  "ideas_total": 504,
+  "ideas_total": 505,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy-as-Code Compiler",
+   "text": "Filed invention: Agent Policy-as-Code Compiler",
+   "at": "2026-12-05T03:38:08Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Kill-Switch & Log Ex\u2026",
+   "text": "Filed invention: Agent Spend Kill-Switch & Log Exporter",
+   "at": "2026-12-05T03:28:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-05T03:02:25Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Gate for CI/CD",
-   "text": "Filed invention: Agent Policy Gate for CI/CD",
-   "at": "2026-12-05T02:51:04Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Compliance Toolk\u2026",
    "text": "Filed invention: EU AI Act Agent Compliance Toolkit \u2014 Self-Hosted Incident Response & Audit Pack",
@@ -60,12 +66,6 @@
    "at": "2026-12-05T01:21:59Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-05T01:20:51Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: EU AI Act Incident Response Runb\u2026",
    "text": "Filed invention: EU AI Act Incident Response Runbook Pack",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend Kill-Switch & Log Exporter",
+    "at": "2026-12-05T03:28:59Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-05T01:20:51Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook for AI Agents",
     "at": "2026-12-04T21:58:44Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Runbook Pack",
-    "at": "2026-12-04T19:44:22Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy-as-Code Compiler",
+    "at": "2026-12-05T03:38:08Z"
+   },
+   {
     "title": "Agent Policy Gate for CI/CD",
     "at": "2026-12-05T02:51:04Z"
    },
    {
     "title": "Agent Policy Decision Point (PDP) Gateway",
     "at": "2026-12-05T02:08:16Z"
-   },
-   {
-    "title": "Agent CI/CD Adversarial Test Harness",
-    "at": "2026-12-05T01:27:10Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1662,
+  "Puck": 1663,
   "Forge": 1936,
   "Vesper": 1634,
   "Lexicon": 1622,
-  "Ultron": 1306,
+  "Ultron": 1307,
   "Reel": 1725,
   "Cut": 1571,
   "Stage": 1585,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T03:05:27Z",
+ "last_activity": "2026-12-05T03:38:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
