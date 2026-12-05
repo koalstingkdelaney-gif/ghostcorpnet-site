@@ -24,7 +24,8 @@ self.addEventListener("fetch",function(event){
     }).catch(function(){return caches.match("./index.html");}));
     return;
   }
-  if(SHELL.indexOf(url.pathname.slice(url.pathname.lastIndexOf("/admin-app/")+1))!==-1||url.pathname.indexOf("/admin-app/")!==-1){
+  var relative=url.pathname.split("/admin-app/")[1];
+  if(relative&&SHELL.indexOf("./"+relative)!==-1){
     event.respondWith(caches.match(request).then(function(cached){
       var network=fetch(request).then(function(response){
         if(response.ok){var copy=response.clone();caches.open(CACHE).then(function(cache){cache.put(request,copy);});}
