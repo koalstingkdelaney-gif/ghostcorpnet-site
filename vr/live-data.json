@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T02:46:09.246973Z",
+ "generated_at": "2026-12-05T03:01:18.629828Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 339,
-  "ideas_total": 502,
+  "ideas_total": 503,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Gate for CI/CD",
+   "text": "Filed invention: Agent Policy Gate for CI/CD",
+   "at": "2026-12-05T02:51:04Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Compliance Toolk\u2026",
    "text": "Filed invention: EU AI Act Agent Compliance Toolkit \u2014 Self-Hosted Incident Response & Audit Pack",
    "at": "2026-12-05T02:30:09Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Decision Point (PDP\u2026",
-   "text": "Filed invention: Agent Policy Decision Point (PDP) Gateway",
-   "at": "2026-12-05T02:08:16Z"
   },
   {
    "bot": "Vesper",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy Gate for CI/CD",
+    "at": "2026-12-05T02:51:04Z"
+   },
+   {
     "title": "Agent Policy Decision Point (PDP) Gateway",
     "at": "2026-12-05T02:08:16Z"
    },
    {
     "title": "Agent CI/CD Adversarial Test Harness",
     "at": "2026-12-05T01:27:10Z"
-   },
-   {
-    "title": "Agent Compliance Continuous Evidence Engine",
-    "at": "2026-12-05T00:03:22Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1935,
   "Vesper": 1633,
   "Lexicon": 1622,
-  "Ultron": 1305,
+  "Ultron": 1306,
   "Reel": 1724,
   "Cut": 1571,
   "Stage": 1585,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T02:30:09Z",
+ "last_activity": "2026-12-05T02:51:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
