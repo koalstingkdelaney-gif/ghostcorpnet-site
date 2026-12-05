@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T21:53:20.949105Z",
+ "generated_at": "2026-12-05T22:08:30.845208Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 370,
-  "ideas_total": 541,
+  "ideas_built": 371,
+  "ideas_total": 542,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 5 Prohibited A\u2026",
+   "text": "Filed invention: EU AI Act Article 5 Prohibited AI Practices Compliance Playbook",
+   "at": "2026-12-05T21:55:14Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend & Permission Gove\u2026",
@@ -48,12 +54,6 @@
    "at": "2026-12-05T18:59:17Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Agent-to-Human Escalation Logic\u2026",
-   "text": "Filed invention: Agent-to-Human Escalation Logic Framework",
-   "at": "2026-12-05T18:58:55Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 22: Incident R\u2026",
    "text": "Filed invention: EU AI Act Article 22: Incident Response Runbook & Evidence Pack",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 5 Prohibited AI Practices Compliance Play\u2026",
+    "at": "2026-12-05T21:55:14Z"
+   },
+   {
     "title": "Agent-to-Human Escalation Logic Framework",
     "at": "2026-12-05T18:58:55Z"
    },
    {
     "title": "EU AI Act Article 22: Agent Permission & Evidence Audit Kit",
     "at": "2026-12-05T17:52:38Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-05T16:51:09Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1672,
-  "Forge": 1950,
+  "Forge": 1951,
   "Vesper": 1643,
   "Lexicon": 1635,
   "Ultron": 1321,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T21:46:51Z",
+ "last_activity": "2026-12-05T21:55:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
