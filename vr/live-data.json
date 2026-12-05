@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T02:15:47.498289Z",
+ "generated_at": "2026-12-05T02:30:57.777239Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 338,
-  "ideas_total": 501,
+  "ideas_built": 339,
+  "ideas_total": 502,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Compliance Toolk\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Toolkit \u2014 Self-Hosted Incident Response & Audit Pack",
+   "at": "2026-12-05T02:30:09Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Policy Decision Point (PDP\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Incident Response Runb\u2026",
    "text": "Filed invention: EU AI Act Incident Response Runbook Pack",
    "at": "2026-12-04T19:13:26Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Compliance Risk Calcula\u2026",
-   "text": "Filed invention: AI Agent Compliance Risk Calculator",
-   "at": "2026-12-04T18:38:23Z"
   }
  ],
  "outputs": {
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent Compliance Toolkit \u2014 Self-Hosted Incident R\u2026",
+    "at": "2026-12-05T02:30:09Z"
+   },
+   {
     "title": "AI Agent Compliance Risk Calculator",
     "at": "2026-12-04T18:38:23Z"
    },
    {
     "title": "EU AI Act Article 9 Audit Trail Generator",
     "at": "2026-12-04T16:41:46Z"
-   },
-   {
-    "title": "AI Agent Audit Trail & EU AI Act Compliance Kit",
-    "at": "2026-12-04T15:29:26Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1724,
   "Cut": 1571,
   "Stage": 1585,
-  "Sieve": 1718,
+  "Sieve": 1719,
   "Angle": 1192,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T02:08:16Z",
+ "last_activity": "2026-12-05T02:30:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
