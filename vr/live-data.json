@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T23:24:21.346923Z",
+ "generated_at": "2026-12-05T23:39:31.928945Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 373,
-  "ideas_total": 544,
+  "ideas_built": 374,
+  "ideas_total": 545,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Decision Point (PDP\u2026",
+   "text": "Filed invention: Agent Policy Decision Point (PDP) Engine",
+   "at": "2026-12-05T23:37:06Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Audit Evidence P\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response & For\u2026",
    "text": "Filed invention: AI Agent Incident Response & Forensic Audit Kit",
    "at": "2026-12-05T23:04:55Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Kill-Switch & Spend Ledger\u2026",
-   "text": "Filed invention: Agent Kill-Switch & Spend Ledger Appliance",
-   "at": "2026-12-05T22:55:42Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy Decision Point (PDP) Engine",
+    "at": "2026-12-05T23:37:06Z"
+   },
+   {
     "title": "Agent Kill-Switch & Spend Ledger Appliance",
     "at": "2026-12-05T22:55:42Z"
    },
    {
     "title": "Compliance Evidence Forge",
     "at": "2026-12-05T20:45:45Z"
-   },
-   {
-    "title": "AI Agent Compliance Evidence Pipeline",
-    "at": "2026-12-05T19:21:22Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1952,
   "Vesper": 1644,
   "Lexicon": 1636,
-  "Ultron": 1322,
+  "Ultron": 1323,
   "Reel": 1738,
   "Cut": 1581,
   "Stage": 1598,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T23:07:12Z",
+ "last_activity": "2026-12-05T23:37:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
