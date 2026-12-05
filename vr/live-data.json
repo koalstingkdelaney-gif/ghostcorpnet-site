@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T03:58:03.194659Z",
+ "generated_at": "2026-12-05T04:13:16.450556Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 339,
-  "ideas_total": 505,
+  "ideas_total": 506,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Incident Response Kit",
+   "text": "Filed invention: EU AI Act Incident Response Kit",
+   "at": "2026-12-05T04:05:16Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Incident Response Chec\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Checklist",
+   "at": "2026-12-05T04:04:43Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Incident Response Runb\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Runbook Self\u2011Hosted Kit",
+   "at": "2026-12-05T04:03:27Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Policy-as-Code Compiler",
@@ -30,22 +48,10 @@
    "at": "2026-12-05T03:05:27Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Gumroad Link Verifier",
-   "text": "Filed invention: Gumroad Link Verifier",
-   "at": "2026-12-05T03:03:40Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Agent Incident Respons\u2026",
    "text": "Filed invention: EU AI Act Agent Incident Response Playbook",
    "at": "2026-12-05T03:02:56Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Governance Dashboard",
-   "text": "Filed invention: AI Agent Governance Dashboard",
-   "at": "2026-12-05T03:02:25Z"
   },
   {
    "bot": "Sieve",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend & Permissions Gov\u2026",
    "text": "Filed invention: AI Agent Spend & Permissions Governance Kit",
    "at": "2026-12-05T01:21:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Incident Response Runb\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Runbook Pack",
-   "at": "2026-12-04T19:13:26Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Incident Response Runbook Self\u2011Hosted Kit",
+    "at": "2026-12-05T04:03:27Z"
+   },
+   {
     "title": "AI Agent Governance Dashboard",
     "at": "2026-12-05T03:02:25Z"
    },
    {
     "title": "Agent Spend & Permissions Governance Kit",
     "at": "2026-12-05T01:54:32Z"
-   },
-   {
-    "title": "Agent Spend Guardrails: Pre-Deployment Cost Estimator",
-    "at": "2026-12-04T17:13:42Z"
    }
   ],
   "Vesper": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Incident Response Checklist",
+    "at": "2026-12-05T04:04:43Z"
+   },
+   {
     "title": "Gumroad Link Verifier",
     "at": "2026-12-05T03:03:40Z"
    },
    {
     "title": "EU AI Act Article 14 Compliance Evidence Pack",
     "at": "2026-12-05T00:48:22Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-04T21:25:48Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Incident Response Kit",
+    "at": "2026-12-05T04:05:16Z"
+   },
+   {
     "title": "EU AI Act Incident Response Runbook Pack",
     "at": "2026-12-04T19:13:26Z"
    },
    {
     "title": "AI Agent Audit Evidence Pack",
     "at": "2026-12-04T18:01:40Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Compliance Ledger",
-    "at": "2026-12-04T17:15:11Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1663,
-  "Forge": 1936,
+  "Forge": 1937,
   "Vesper": 1634,
   "Lexicon": 1622,
   "Ultron": 1307,
-  "Reel": 1725,
+  "Reel": 1726,
   "Cut": 1571,
-  "Stage": 1585,
+  "Stage": 1586,
   "Sieve": 1719,
   "Angle": 1193,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T03:38:08Z",
+ "last_activity": "2026-12-05T04:05:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
