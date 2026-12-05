@@ -1,0 +1,15 @@
+{
+  "id": "/system-hub/",
+  "name": "GhostCorp System Hub",
+  "short_name": "System Hub",
+  "description": "Browser-based diagnostics, maintenance guidance and GhostCorp service health.",
+  "start_url": "/system-hub/",
+  "scope": "/system-hub/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "categories": ["productivity", "utilities", "developer"],
+  "icons": [{"src": "/system-hub/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
