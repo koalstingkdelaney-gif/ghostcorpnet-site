@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T12:16:39.822287Z",
+ "generated_at": "2026-12-05T12:31:47.417227Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 353,
-  "ideas_total": 520,
+  "ideas_built": 354,
+  "ideas_total": 521,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Infrastructure IaC Policy\u2026",
+   "text": "Filed invention: Agent-Infrastructure IaC Policy Sync",
+   "at": "2026-12-05T12:19:20Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 11 Automated A\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Automated Audit-Trail Generator",
+   "at": "2026-12-05T12:19:13Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Incident Response Playbook\u2026",
+   "text": "Filed invention: Agent-Incident Response Playbook: \"Containment & Recovery\"",
+   "at": "2026-12-05T12:18:55Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Infrastructure IaC Policy\u2026",
+   "text": "Filed invention: Agent-Infrastructure IaC Policy Sync",
+   "at": "2026-12-05T12:18:29Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent-Behavior Regression Guardi\u2026",
@@ -36,24 +60,6 @@
    "at": "2026-12-05T11:47:08Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Audit Compliance Bridge: E\u2026",
-   "text": "Filed invention: Agent-Audit Compliance Bridge: EU AI Act Article 11 Documentation Engine",
-   "at": "2026-12-05T11:19:20Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Incident Response Playbook\u2026",
-   "text": "Filed invention: Agent-Incident Response Playbook: \"Containment & Recovery\"",
-   "at": "2026-12-05T11:19:11Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 11 Documentati\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Documentation Engine",
-   "at": "2026-12-05T11:19:02Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Access Control and Permiss\u2026",
    "text": "Filed invention: Agent-Access Control and Permission Hardening Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Audit Integrity Ledger",
    "text": "Filed invention: Agent-Audit Integrity Ledger",
    "at": "2026-12-05T11:18:50Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Generator",
-   "at": "2026-12-05T11:18:43Z"
   }
  ],
  "outputs": {
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-Infrastructure IaC Policy Sync",
+    "at": "2026-12-05T12:18:29Z"
+   },
+   {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-05T11:18:43Z"
    },
    {
     "title": "Agent-to-Audit Traceability Framework",
     "at": "2026-12-05T10:16:34Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Documentation Engine",
-    "at": "2026-12-05T09:22:03Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Incident Response Playbook: \"Containment & Recovery\"",
+    "at": "2026-12-05T12:18:55Z"
+   },
+   {
     "title": "EU AI Act Article 11 Documentation Engine",
     "at": "2026-12-05T11:19:02Z"
    },
    {
     "title": "AI Agent Incident Response Runbook",
     "at": "2026-12-05T10:16:57Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Evidence Vault",
-    "at": "2026-12-05T09:22:19Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 11 Automated Audit-Trail Generator",
+    "at": "2026-12-05T12:19:13Z"
+   },
+   {
     "title": "Agent-Incident Response Playbook: \"Containment & Recovery\"",
     "at": "2026-12-05T11:19:11Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook for Agentic Systems",
     "at": "2026-12-05T10:17:07Z"
-   },
-   {
-    "title": "EU AI Act Article 11/12 Compliance Validator CLI",
-    "at": "2026-12-05T09:22:27Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-Infrastructure IaC Policy Sync",
+    "at": "2026-12-05T12:19:20Z"
+   },
+   {
     "title": "Agent-Audit Compliance Bridge: EU AI Act Article 11 Documen\u2026",
     "at": "2026-12-05T11:19:20Z"
    },
    {
     "title": "AI Agent Audit Trail Visualizer",
     "at": "2026-12-05T10:17:34Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Automated Audit-Ready Documentation Kit",
-    "at": "2026-12-05T09:22:36Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1667,
   "Forge": 1943,
   "Vesper": 1638,
-  "Lexicon": 1627,
+  "Lexicon": 1628,
   "Ultron": 1313,
-  "Reel": 1731,
+  "Reel": 1732,
   "Cut": 1575,
-  "Stage": 1590,
+  "Stage": 1591,
   "Sieve": 1723,
-  "Angle": 1198,
+  "Angle": 1199,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T12:12:39Z",
+ "last_activity": "2026-12-05T12:19:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
