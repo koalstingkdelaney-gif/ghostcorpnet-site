@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T18:36:38.229008Z",
+ "generated_at": "2026-12-05T18:51:48.335195Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 22: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 22: Automated Evidence Artifact Generator",
+   "at": "2026-12-05T18:38:09Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 22: Forensic E\u2026",
    "text": "Filed invention: EU AI Act Article 22: Forensic Evidence & Liability Shield",
@@ -22,12 +28,6 @@
    "label": "Filed: Rate Limit Radar",
    "text": "Filed invention: Rate Limit Radar",
    "at": "2026-12-05T18:24:49Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 22: Continuous\u2026",
-   "text": "Filed invention: EU AI Act Article 22: Continuous Compliance Evidence Platform",
-   "at": "2026-12-05T17:56:31Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 22: Automated Evidence Artifact Generator",
+    "at": "2026-12-05T18:38:09Z"
+   },
+   {
     "title": "EU AI Act Article 22: Continuous Compliance Evidence Platfo\u2026",
     "at": "2026-12-05T17:56:31Z"
    },
    {
     "title": "Article 22 Evidence Engine",
     "at": "2026-12-05T16:27:52Z"
-   },
-   {
-    "title": "AI Agent Incident Evidence Builder",
-    "at": "2026-12-05T15:03:21Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1949,
   "Vesper": 1642,
   "Lexicon": 1634,
-  "Ultron": 1318,
+  "Ultron": 1319,
   "Reel": 1737,
   "Cut": 1581,
   "Stage": 1597,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T18:27:52Z",
+ "last_activity": "2026-12-05T18:38:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
