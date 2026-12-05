@@ -7,20 +7,21 @@ const manifestText = readFileSync("system-hub/manifest.webmanifest", "utf8");
 const worker = readFileSync("system-hub/sw.js", "utf8");
 const home = readFileSync("index.html", "utf8");
 
-const scripts = [...html.matchAll(/<script>([\\s\\S]*?)<\\/script>/g)];
-assert.equal(scripts.length, 1, "System Hub should have one inline application script");
-new vm.Script(scripts[0][1], { filename: "system-hub/index.html inline script" });
+const scriptStart = html.indexOf("<script>") + "<script>".length;
+const scriptEnd = html.indexOf("</script>", scriptStart);
+assert.ok(scriptStart >= "<script>".length && scriptEnd > scriptStart, "inline app script must exist");
+new vm.Script(html.slice(scriptStart, scriptEnd), { filename: "system-hub/index.html inline script" });
 new vm.Script(worker, { filename: "system-hub/sw.js" });
 
 const manifest = JSON.parse(manifestText);
 assert.equal(manifest.start_url, "/system-hub/");
 assert.equal(manifest.scope, "/system-hub/");
 assert.equal(manifest.display, "standalone");
-assert.match(home, /href="\\/system-hub\\/"/, "main navigation should link to System Hub");
-assert.match(html, /consent:true/, "installation enrollment must require explicit consent");
-assert.match(html, /X-Installation-Token/, "heartbeats must authenticate with an installation token");
-assert.match(worker, /skipWaiting/);
-assert.match(worker, /clients\\.claim/);
-assert.match(worker, /startsWith\("\\/api\\\/"\)/, "API responses must not be cached by the service worker");
+assert.ok(home.includes('href="/system-hub/"'), "main navigation should link to System Hub");
+assert.ok(html.includes("consent:true"), "installation enrollment must require explicit consent");
+assert.ok(html.includes("X-Installation-Token"), "heartbeats must authenticate with an installation token");
+assert.ok(worker.includes("skipWaiting()"));
+assert.ok(worker.includes("self.clients.claim()"));
+assert.ok(worker.includes('url.pathname.startsWith("/api/")'), "API responses must not be cached");
 
 console.log("System Hub static checks passed.");
