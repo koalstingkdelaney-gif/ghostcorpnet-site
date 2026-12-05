@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T14:13:54.943753Z",
+ "generated_at": "2026-12-05T14:29:04.226343Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Liability Underwriting\u2026",
+   "text": "Filed invention: AI Agent Liability Underwriting Engine",
+   "at": "2026-12-05T14:20:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Permission Risk-\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 12 Incident Response Playbook & Evidence Template",
    "at": "2026-12-05T14:00:26Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent IAM Drift Guardian \u2014 Conti\u2026",
-   "text": "Filed invention: Agent IAM Drift Guardian \u2014 Continuous Compliance & Remediation SaaS",
-   "at": "2026-12-05T13:38:40Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Liability Underwriting Engine",
+    "at": "2026-12-05T14:20:48Z"
+   },
+   {
     "title": "Agent IAM Drift Guardian \u2014 Continuous Compliance & Remediat\u2026",
     "at": "2026-12-05T13:38:40Z"
    },
    {
     "title": "Agent-Behavior Regression Guardian",
     "at": "2026-12-05T12:12:39Z"
-   },
-   {
-    "title": "EU AI Act Conformity Assessment Simulator",
-    "at": "2026-12-05T10:47:16Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1945,
   "Vesper": 1639,
   "Lexicon": 1630,
-  "Ultron": 1314,
+  "Ultron": 1315,
   "Reel": 1734,
   "Cut": 1577,
   "Stage": 1593,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T14:01:05Z",
+ "last_activity": "2026-12-05T14:20:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
