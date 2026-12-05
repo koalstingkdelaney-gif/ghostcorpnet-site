@@ -94,8 +94,27 @@ try {
     for (const match of scripts) {
       const attrs = match[1];
       const source = match[2].trim();
-      if (!source || /\bsrc\s*=/.test(attrs) || /type=["']importmap["']/.test(attrs)) continue;
-      const isModule = /type=["']module["']/.test(attrs);
+      if (!source || /\bsrc\s*=/.test(attrs)) continue;
+      const typeMatch = attrs.match(/\btype\s*=\s*["']([^"']+)["']/i);
+      const scriptType = typeMatch ? typeMatch[1].trim().toLowerCase() : "";
+      if (scriptType === "application/ld+json") {
+        try {
+          JSON.parse(source);
+        } catch (error) {
+          fail(page + " has invalid JSON-LD: " + error.message);
+        }
+        continue;
+      }
+      const javascriptTypes = new Set([
+        "",
+        "module",
+        "text/javascript",
+        "application/javascript",
+        "text/ecmascript",
+        "application/ecmascript"
+      ]);
+      if (!javascriptTypes.has(scriptType)) continue;
+      const isModule = scriptType === "module";
       const extension = isModule ? ".mjs" : ".js";
       const tempFile = path.join(temp, path.basename(page).replace(".html", "") + "-" + index++ + extension);
       fs.writeFileSync(tempFile, source);
