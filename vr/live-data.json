@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T06:01:20.533220Z",
+ "generated_at": "2026-12-05T06:16:34.510551Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 340,
-  "ideas_total": 507,
+  "ideas_built": 341,
+  "ideas_total": 508,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act 72\u2011Hour Incident Notif\u2026",
+   "text": "Filed invention: EU AI Act 72\u2011Hour Incident Notification Toolkit",
+   "at": "2026-12-05T06:06:58Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend & Permissions Tra\u2026",
+   "text": "Filed invention: AI Agent Spend & Permissions Tracker",
+   "at": "2026-12-05T06:05:58Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act 72-Hour Incident Notif\u2026",
@@ -22,12 +34,6 @@
    "label": "Filed: AI Incident Response Playbook Pa\u2026",
    "text": "Filed invention: AI Incident Response Playbook Pack",
    "at": "2026-12-05T05:10:16Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act 72-Hour Incident Respo\u2026",
-   "text": "Filed invention: EU AI Act 72-Hour Incident Response Pack",
-   "at": "2026-12-05T05:10:11Z"
   },
   {
    "bot": "Ultron",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Spend Kill-Switch & Log Ex\u2026",
    "text": "Filed invention: Agent Spend Kill-Switch & Log Exporter",
    "at": "2026-12-05T03:28:59Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Article 14 Human Oversight Instr\u2026",
-   "text": "Filed invention: Article 14 Human Oversight Instrumentation Kit",
-   "at": "2026-12-05T01:53:43Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act 72\u2011Hour Incident Notification Toolkit",
+    "at": "2026-12-05T06:06:58Z"
+   },
+   {
     "title": "EU AI Act 72-Hour Incident Response Pack",
     "at": "2026-12-05T05:10:11Z"
    },
    {
     "title": "EU AI Act Incident Response Runbook Self\u2011Hosted Kit",
     "at": "2026-12-05T04:03:27Z"
-   },
-   {
-    "title": "AI Agent Governance Dashboard",
-    "at": "2026-12-05T03:02:25Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Spend & Permissions Tracker",
+    "at": "2026-12-05T06:05:58Z"
+   },
+   {
     "title": "Article 14 Human Oversight Instrumentation Kit",
     "at": "2026-12-05T01:53:43Z"
    },
    {
     "title": "Agent Permission Drift Audit Log",
     "at": "2026-12-04T23:45:21Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-04T21:24:39Z"
    }
   ],
   "Ultron": [
@@ -244,9 +244,9 @@
  },
  "totals": {
   "Puck": 1663,
-  "Forge": 1938,
+  "Forge": 1939,
   "Vesper": 1635,
-  "Lexicon": 1622,
+  "Lexicon": 1623,
   "Ultron": 1309,
   "Reel": 1726,
   "Cut": 1572,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T05:11:46Z",
+ "last_activity": "2026-12-05T06:06:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
