@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T13:17:16.804950Z",
+ "generated_at": "2026-12-05T13:28:19.887552Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 355,
-  "ideas_total": 522,
+  "ideas_built": 356,
+  "ideas_total": 523,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
+   "at": "2026-12-05T13:21:59Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Permission Opti\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Optimizer Kit",
+   "at": "2026-12-05T13:21:50Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent IAM Least-Privilege Auditor",
+   "text": "Filed invention: Agent IAM Least-Privilege Auditor",
+   "at": "2026-12-05T13:21:26Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent IAM Least-Privilege Auditor",
+   "text": "Filed invention: Agent IAM Least-Privilege Auditor",
+   "at": "2026-12-05T13:21:16Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Infrastructure Drift Au\u2026",
+   "text": "Filed invention: Agent-to-Infrastructure Drift Auditor: EU AI Act Edition",
+   "at": "2026-12-05T13:21:06Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Governance Mesh Guide:\u2026",
+   "text": "Filed invention: AI Agent Governance Mesh Guide: $99 Self\u2011Serve Compliance Toolkit",
+   "at": "2026-12-05T13:20:59Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 26 Provider Re\u2026",
@@ -24,30 +60,6 @@
    "at": "2026-12-05T12:50:18Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Infrastructure IaC Policy\u2026",
-   "text": "Filed invention: Agent-Infrastructure IaC Policy Sync",
-   "at": "2026-12-05T12:19:20Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 11 Automated A\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Automated Audit-Trail Generator",
-   "at": "2026-12-05T12:19:13Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-Incident Response Playbook\u2026",
-   "text": "Filed invention: Agent-Incident Response Playbook: \"Containment & Recovery\"",
-   "at": "2026-12-05T12:18:55Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Infrastructure IaC Policy\u2026",
-   "text": "Filed invention: Agent-Infrastructure IaC Policy Sync",
-   "at": "2026-12-05T12:18:29Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent-Behavior Regression Guardi\u2026",
    "text": "Filed invention: Agent-Behavior Regression Guardian",
@@ -58,18 +70,6 @@
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
    "at": "2026-12-05T11:47:08Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Access Control and Permiss\u2026",
-   "text": "Filed invention: Agent-Access Control and Permission Hardening Kit",
-   "at": "2026-12-05T11:18:55Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Audit Integrity Ledger",
-   "text": "Filed invention: Agent-Audit Integrity Ledger",
-   "at": "2026-12-05T11:18:50Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-to-Infrastructure Drift Auditor: EU AI Act Edition",
+    "at": "2026-12-05T13:21:06Z"
+   },
+   {
     "title": "Agent-Audit Integrity Ledger",
     "at": "2026-12-05T11:18:50Z"
    },
    {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-05T10:16:45Z"
-   },
-   {
-    "title": "Agent Guardrail Policy Generator",
-    "at": "2026-12-05T09:22:10Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent IAM Least-Privilege Auditor",
+    "at": "2026-12-05T13:21:16Z"
+   },
    {
     "title": "Agent-Access Control and Permission Hardening Kit",
     "at": "2026-12-05T11:18:55Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Article 11/12 Technical Documentation Generator",
     "at": "2026-12-05T09:22:13Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Transparency Ledger",
-    "at": "2026-12-05T08:20:38Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Governance Mesh Guide: $99 Self\u2011Serve Compliance T\u2026",
+    "at": "2026-12-05T13:20:59Z"
+   },
    {
     "title": "Agent-Infrastructure IaC Policy Sync",
     "at": "2026-12-05T12:18:29Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-05T11:18:43Z"
-   },
-   {
-    "title": "Agent-to-Audit Traceability Framework",
-    "at": "2026-12-05T10:16:34Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent IAM Least-Privilege Auditor",
+    "at": "2026-12-05T13:21:26Z"
+   },
+   {
     "title": "Agent-Incident Response Playbook: \"Containment & Recovery\"",
     "at": "2026-12-05T12:18:55Z"
    },
    {
     "title": "EU AI Act Article 11 Documentation Engine",
     "at": "2026-12-05T11:19:02Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook",
-    "at": "2026-12-05T10:16:57Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Permission Optimizer Kit",
+    "at": "2026-12-05T13:21:50Z"
+   },
+   {
     "title": "EU AI Act Article 11 Automated Audit-Trail Generator",
     "at": "2026-12-05T12:19:13Z"
    },
    {
     "title": "Agent-Incident Response Playbook: \"Containment & Recovery\"",
     "at": "2026-12-05T11:19:11Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for Agentic Systems",
-    "at": "2026-12-05T10:17:07Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agent Audit Trail Generator",
+    "at": "2026-12-05T13:21:59Z"
+   },
+   {
     "title": "Agent-Infrastructure IaC Policy Sync",
     "at": "2026-12-05T12:19:20Z"
    },
    {
     "title": "Agent-Audit Compliance Bridge: EU AI Act Article 11 Documen\u2026",
     "at": "2026-12-05T11:19:20Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Visualizer",
-    "at": "2026-12-05T10:17:34Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1667,
-  "Forge": 1943,
-  "Vesper": 1638,
-  "Lexicon": 1628,
+  "Forge": 1944,
+  "Vesper": 1639,
+  "Lexicon": 1629,
   "Ultron": 1313,
-  "Reel": 1732,
+  "Reel": 1733,
   "Cut": 1576,
-  "Stage": 1591,
+  "Stage": 1592,
   "Sieve": 1724,
-  "Angle": 1199,
+  "Angle": 1200,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T12:50:29Z",
+ "last_activity": "2026-12-05T13:21:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
