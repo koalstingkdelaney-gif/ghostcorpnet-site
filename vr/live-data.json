@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T18:21:29.256864Z",
+ "generated_at": "2026-12-05T18:36:38.229008Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 365,
-  "ideas_total": 533,
+  "ideas_total": 534,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 22: Forensic E\u2026",
+   "text": "Filed invention: EU AI Act Article 22: Forensic Evidence & Liability Shield",
+   "at": "2026-12-05T18:27:52Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Rate Limit Radar",
+   "text": "Filed invention: Rate Limit Radar",
+   "at": "2026-12-05T18:24:49Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 22: Continuous\u2026",
@@ -42,22 +54,10 @@
    "at": "2026-12-05T17:52:18Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Incident Forensics & EU\u2026",
-   "text": "Filed invention: AI Agent Incident Forensics & EU AI Act Evidence Pack",
-   "at": "2026-12-05T17:23:03Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Incident Response & Evi\u2026",
    "text": "Filed invention: AI Agent Incident Response & Evidence Pack",
    "at": "2026-12-05T17:22:10Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Guard: Hard-Stop Token Bud\u2026",
-   "text": "Filed invention: Agent-Guard: Hard-Stop Token Budget & Permission Policy Pack",
-   "at": "2026-12-05T17:21:46Z"
   },
   {
    "bot": "Reel",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Rate Limit Radar",
+    "at": "2026-12-05T18:24:49Z"
+   },
+   {
     "title": "Agent-Guard: Hard-Stop Token Budget & Permission Policy Pack",
     "at": "2026-12-05T17:21:46Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-05T15:33:36Z"
-   },
-   {
-    "title": "EU AI Act \"High-Risk\" Agent Boundary Hardener",
-    "at": "2026-12-05T13:29:14Z"
    }
   ],
   "Forge": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 22: Forensic Evidence & Liability Shield",
+    "at": "2026-12-05T18:27:52Z"
+   },
+   {
     "title": "AI Agent Incident Forensics & EU AI Act Evidence Pack",
     "at": "2026-12-05T17:23:03Z"
    },
    {
     "title": "EU AI Act Article 22: Automated Human-in-the-Loop Audit Pro\u2026",
     "at": "2026-12-05T16:20:11Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Compliance Architecture",
-    "at": "2026-12-05T15:34:07Z"
    }
   ],
   "Angle": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1670,
+  "Puck": 1671,
   "Forge": 1949,
   "Vesper": 1642,
   "Lexicon": 1634,
@@ -251,13 +251,13 @@
   "Reel": 1737,
   "Cut": 1581,
   "Stage": 1597,
-  "Sieve": 1728,
+  "Sieve": 1729,
   "Angle": 1205,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T17:56:31Z",
+ "last_activity": "2026-12-05T18:27:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
