@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T12:46:58.588606Z",
+ "generated_at": "2026-12-05T13:02:06.471382Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 354,
-  "ideas_total": 521,
+  "ideas_built": 355,
+  "ideas_total": 522,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 26 Provider Re\u2026",
+   "text": "Filed invention: EU AI Act Article 26 Provider Responsibility Mapping Kit",
+   "at": "2026-12-05T12:50:29Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook: Engineering Edition",
+   "at": "2026-12-05T12:50:18Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Infrastructure IaC Policy\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: Agent-Behavior Regression Guardi\u2026",
    "text": "Filed invention: Agent-Behavior Regression Guardian",
    "at": "2026-12-05T12:12:39Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Drift IAM Auto-Remediator",
-   "text": "Filed invention: Agent-Drift IAM Auto-Remediator",
-   "at": "2026-12-05T11:48:01Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Drift IAM Auto-Remediator",
-   "text": "Filed invention: Agent-Drift IAM Auto-Remediator",
-   "at": "2026-12-05T11:47:41Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response Playbook: Engineering Edition",
+    "at": "2026-12-05T12:50:18Z"
+   },
+   {
     "title": "Agent-Drift IAM Auto-Remediator",
     "at": "2026-12-05T11:47:41Z"
    },
    {
     "title": "Agent-Audit Log-to-Evidence Pipeline",
     "at": "2026-12-05T10:48:17Z"
-   },
-   {
-    "title": "Agent Governance Audit-Trail Generator",
-    "at": "2026-12-05T09:45:51Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 26 Provider Responsibility Mapping Kit",
+    "at": "2026-12-05T12:50:29Z"
+   },
+   {
     "title": "Agent-Drift IAM Auto-Remediator",
     "at": "2026-12-05T11:48:01Z"
    },
    {
     "title": "Agent-to-Audit Compliance Mapping Kit",
     "at": "2026-12-05T10:48:26Z"
-   },
-   {
-    "title": "EU AI Act Article 11 \"Intent-to-Action\" Mapping Suite",
-    "at": "2026-12-05T09:46:05Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1628,
   "Ultron": 1313,
   "Reel": 1732,
-  "Cut": 1575,
+  "Cut": 1576,
   "Stage": 1591,
-  "Sieve": 1723,
+  "Sieve": 1724,
   "Angle": 1199,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T12:19:20Z",
+ "last_activity": "2026-12-05T12:50:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
