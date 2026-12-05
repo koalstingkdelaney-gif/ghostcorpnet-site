@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T20:43:54.377975Z",
+ "generated_at": "2026-12-05T20:59:04.062940Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Compliance Evidence Forge",
+   "text": "Filed invention: Compliance Evidence Forge",
+   "at": "2026-12-05T20:45:45Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Mesh Governance Kit",
    "text": "Filed invention: AI Agent Mesh Governance Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act: Article 22 Liability\u2026",
    "text": "Filed invention: EU AI Act: Article 22 Liability Risk Calculator",
    "at": "2026-12-05T19:32:21Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Evidence Pip\u2026",
-   "text": "Filed invention: AI Agent Compliance Evidence Pipeline",
-   "at": "2026-12-05T19:21:22Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Compliance Evidence Forge",
+    "at": "2026-12-05T20:45:45Z"
+   },
+   {
     "title": "AI Agent Compliance Evidence Pipeline",
     "at": "2026-12-05T19:21:22Z"
    },
    {
     "title": "EU AI Act Article 22: Automated Evidence Artifact Generator",
     "at": "2026-12-05T18:38:09Z"
-   },
-   {
-    "title": "EU AI Act Article 22: Continuous Compliance Evidence Platfo\u2026",
-    "at": "2026-12-05T17:56:31Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1950,
   "Vesper": 1643,
   "Lexicon": 1635,
-  "Ultron": 1320,
+  "Ultron": 1321,
   "Reel": 1738,
   "Cut": 1581,
   "Stage": 1598,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T19:34:33Z",
+ "last_activity": "2026-12-05T20:45:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
