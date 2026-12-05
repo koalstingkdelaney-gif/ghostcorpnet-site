@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T04:58:46.443415Z",
+ "generated_at": "2026-12-05T05:13:55.576960Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act 72-Hour Incident Notif\u2026",
+   "text": "Filed invention: EU AI Act 72-Hour Incident Notification Compliance Toolkit",
+   "at": "2026-12-05T05:11:46Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Incident Response Playbook Pa\u2026",
+   "text": "Filed invention: AI Incident Response Playbook Pack",
+   "at": "2026-12-05T05:10:16Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act 72-Hour Incident Respo\u2026",
+   "text": "Filed invention: EU AI Act 72-Hour Incident Response Pack",
+   "at": "2026-12-05T05:10:11Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Asset Registry Automator",
+   "text": "Filed invention: AI Asset Registry Automator",
+   "at": "2026-12-05T05:02:31Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Incident Response Kit\u2026",
    "text": "Filed invention: EU AI Act Incident Response Kit \u2014 72-Hour Compliance Package",
@@ -22,12 +46,6 @@
    "label": "Filed: EU AI Act Incident Response Kit\u2026",
    "text": "Filed invention: EU AI Act Incident Response Kit \u2014 72-Hour Compliance Package",
    "at": "2026-12-05T04:37:53Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Vendor Compliance Drift Monit\u2026",
-   "text": "Filed invention: AI Vendor Compliance Drift Monitor",
-   "at": "2026-12-05T04:20:05Z"
   },
   {
    "bot": "Stage",
@@ -42,28 +60,10 @@
    "at": "2026-12-05T04:04:43Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Incident Response Runb\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Runbook Self\u2011Hosted Kit",
-   "at": "2026-12-05T04:03:27Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent Spend Kill-Switch & Log Ex\u2026",
    "text": "Filed invention: Agent Spend Kill-Switch & Log Exporter",
    "at": "2026-12-05T03:28:59Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Incident Response Runbook \u2014 Self-Hosted Edition",
-   "at": "2026-12-05T03:05:27Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Playbook",
-   "at": "2026-12-05T03:02:56Z"
   },
   {
    "bot": "Lexicon",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act 72-Hour Incident Response Pack",
+    "at": "2026-12-05T05:10:11Z"
+   },
+   {
     "title": "EU AI Act Incident Response Runbook Self\u2011Hosted Kit",
     "at": "2026-12-05T04:03:27Z"
    },
    {
     "title": "AI Agent Governance Dashboard",
     "at": "2026-12-05T03:02:25Z"
-   },
-   {
-    "title": "Agent Spend & Permissions Governance Kit",
-    "at": "2026-12-05T01:54:32Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Incident Response Playbook Pack",
+    "at": "2026-12-05T05:10:16Z"
+   },
    {
     "title": "EU AI Act Agent Incident Response Playbook",
     "at": "2026-12-05T03:02:56Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-05T01:54:40Z"
-   },
-   {
-    "title": "EU AI Act Transparency Log Validator",
-    "at": "2026-12-04T20:16:31Z"
    }
   ],
   "Lexicon": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Asset Registry Automator",
+    "at": "2026-12-05T05:02:31Z"
+   },
+   {
     "title": "AI Vendor Compliance Drift Monitor",
     "at": "2026-12-05T04:20:05Z"
    },
    {
     "title": "Agent Policy-as-Code Compiler",
     "at": "2026-12-05T03:38:08Z"
-   },
-   {
-    "title": "Agent Policy Gate for CI/CD",
-    "at": "2026-12-05T02:51:04Z"
    }
   ],
   "Reel": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act 72-Hour Incident Notification Compliance Toolkit",
+    "at": "2026-12-05T05:11:46Z"
+   },
+   {
     "title": "EU AI Act Article 14 Incident Response Runbook \u2014 Self-Hoste\u2026",
     "at": "2026-12-05T03:05:27Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Evidence Pack",
     "at": "2026-12-05T00:50:10Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-04T22:37:31Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1663,
-  "Forge": 1937,
-  "Vesper": 1634,
+  "Forge": 1938,
+  "Vesper": 1635,
   "Lexicon": 1622,
-  "Ultron": 1308,
+  "Ultron": 1309,
   "Reel": 1726,
   "Cut": 1572,
   "Stage": 1586,
   "Sieve": 1720,
-  "Angle": 1193,
+  "Angle": 1194,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T04:38:35Z",
+ "last_activity": "2026-12-05T05:11:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
