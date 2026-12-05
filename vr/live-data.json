@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T09:59:41.504066Z",
+ "generated_at": "2026-12-05T10:14:52.038601Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Continuous Compliance\u2026",
+   "text": "Filed invention: EU AI Act Continuous Compliance Evidence Engine",
+   "at": "2026-12-05T10:05:01Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 11 \"Intent-to-\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Article 11 Documentati\u2026",
    "text": "Filed invention: EU AI Act Article 11 Documentation Engine",
    "at": "2026-12-05T09:22:03Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Audit Vault",
-   "text": "Filed invention: EU AI Act Audit Vault",
-   "at": "2026-12-05T09:20:28Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Continuous Compliance Evidence Engine",
+    "at": "2026-12-05T10:05:01Z"
+   },
+   {
     "title": "EU AI Act Audit Vault",
     "at": "2026-12-05T09:20:28Z"
    },
    {
     "title": "AI Asset Registry Automator",
     "at": "2026-12-05T05:02:31Z"
-   },
-   {
-    "title": "AI Vendor Compliance Drift Monitor",
-    "at": "2026-12-05T04:20:05Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1941,
   "Vesper": 1637,
   "Lexicon": 1625,
-  "Ultron": 1310,
+  "Ultron": 1311,
   "Reel": 1729,
   "Cut": 1573,
   "Stage": 1588,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T09:46:05Z",
+ "last_activity": "2026-12-05T10:05:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
