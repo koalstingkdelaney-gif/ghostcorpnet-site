@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T18:51:48.335195Z",
+ "generated_at": "2026-12-05T19:06:57.320991Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 365,
-  "ideas_total": 534,
+  "ideas_built": 366,
+  "ideas_total": 535,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Permission Audit Kit",
+   "text": "Filed invention: AI Agent Permission Audit Kit",
+   "at": "2026-12-05T19:00:06Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act: Automated Agent Audit\u2026",
+   "text": "Filed invention: EU AI Act: Automated Agent Audit Trail Kit",
+   "at": "2026-12-05T18:59:30Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Incident Response Runb\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Runbook & Evidence Pack",
+   "at": "2026-12-05T18:59:17Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Human Escalation Logic\u2026",
+   "text": "Filed invention: Agent-to-Human Escalation Logic Framework",
+   "at": "2026-12-05T18:58:55Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 22: Incident R\u2026",
+   "text": "Filed invention: EU AI Act Article 22: Incident Response Runbook & Evidence Pack",
+   "at": "2026-12-05T18:58:47Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 22: Automated\u2026",
@@ -36,40 +66,10 @@
    "at": "2026-12-05T17:53:59Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 22 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f22 Compliance Toolkit",
-   "at": "2026-12-05T17:53:40Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 22: Agent Perm\u2026",
-   "text": "Filed invention: EU AI Act Article 22: Agent Permission & Evidence Audit Kit",
-   "at": "2026-12-05T17:52:38Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Liability Shield: Docum\u2026",
-   "text": "Filed invention: AI Agent Liability Shield: Documentation & Forensic Evidence Bundle",
-   "at": "2026-12-05T17:52:18Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Incident Response & Evi\u2026",
    "text": "Filed invention: AI Agent Incident Response & Evidence Pack",
    "at": "2026-12-05T17:22:10Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
-   "at": "2026-12-05T16:51:19Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act: High-Risk Agent Compl\u2026",
-   "text": "Filed invention: EU AI Act: High-Risk Agent Compliance Auditor",
-   "at": "2026-12-05T16:51:12Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-to-Human Escalation Logic Framework",
+    "at": "2026-12-05T18:58:55Z"
+   },
+   {
     "title": "EU AI Act Article 22: Agent Permission & Evidence Audit Kit",
     "at": "2026-12-05T17:52:38Z"
    },
    {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-05T16:51:09Z"
-   },
-   {
-    "title": "EU AI Act Article 22 Human-in-the-Loop Audit Framework",
-    "at": "2026-12-05T15:47:10Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Incident Response Runbook & Evidence Pack",
+    "at": "2026-12-05T18:59:17Z"
+   },
    {
     "title": "EU AI Act: High-Risk Agent Compliance Auditor",
     "at": "2026-12-05T16:51:12Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent-to-Human Handoff Compliance Architecture",
     "at": "2026-12-05T15:47:19Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook & Toolkit",
-    "at": "2026-12-05T15:03:01Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 22: Incident Response Runbook & Evidence\u2026",
+    "at": "2026-12-05T18:58:47Z"
+   },
    {
     "title": "AI Agent Liability Shield: Documentation & Forensic Evidenc\u2026",
     "at": "2026-12-05T17:52:18Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-05T16:50:42Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Compliance Architecture",
-    "at": "2026-12-05T15:46:58Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act: Automated Agent Audit Trail Kit",
+    "at": "2026-12-05T18:59:30Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-05T16:51:19Z"
    },
    {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-05T15:47:30Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Compliance & Incident Response Kit",
-    "at": "2026-12-05T15:03:11Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Permission Audit Kit",
+    "at": "2026-12-05T19:00:06Z"
+   },
+   {
     "title": "EU AI Act Article 22 Compliance Toolkit",
     "at": "2026-12-05T17:53:40Z"
    },
    {
     "title": "Agent Risk Governance & Article 22 Compliance Suite",
     "at": "2026-12-05T16:51:26Z"
-   },
-   {
-    "title": "EU AI Act Article 22 Compliance Audit Engine",
-    "at": "2026-12-05T15:48:00Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1671,
-  "Forge": 1949,
-  "Vesper": 1642,
-  "Lexicon": 1634,
+  "Forge": 1950,
+  "Vesper": 1643,
+  "Lexicon": 1635,
   "Ultron": 1319,
-  "Reel": 1737,
+  "Reel": 1738,
   "Cut": 1581,
-  "Stage": 1597,
+  "Stage": 1598,
   "Sieve": 1729,
   "Angle": 1205,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T18:38:09Z",
+ "last_activity": "2026-12-05T19:00:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
