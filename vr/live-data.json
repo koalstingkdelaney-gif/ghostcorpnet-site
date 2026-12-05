@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T04:13:16.450556Z",
+ "generated_at": "2026-12-05T04:28:27.886961Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Vendor Compliance Drift Monit\u2026",
+   "text": "Filed invention: AI Vendor Compliance Drift Monitor",
+   "at": "2026-12-05T04:20:05Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Incident Response Kit",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Incident Response Runb\u2026",
    "text": "Filed invention: EU AI Act Incident Response Runbook Self\u2011Hosted Kit",
    "at": "2026-12-05T04:03:27Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy-as-Code Compiler",
-   "text": "Filed invention: Agent Policy-as-Code Compiler",
-   "at": "2026-12-05T03:38:08Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Vendor Compliance Drift Monitor",
+    "at": "2026-12-05T04:20:05Z"
+   },
+   {
     "title": "Agent Policy-as-Code Compiler",
     "at": "2026-12-05T03:38:08Z"
    },
    {
     "title": "Agent Policy Gate for CI/CD",
     "at": "2026-12-05T02:51:04Z"
-   },
-   {
-    "title": "Agent Policy Decision Point (PDP) Gateway",
-    "at": "2026-12-05T02:08:16Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1937,
   "Vesper": 1634,
   "Lexicon": 1622,
-  "Ultron": 1307,
+  "Ultron": 1308,
   "Reel": 1726,
   "Cut": 1571,
   "Stage": 1586,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T04:05:16Z",
+ "last_activity": "2026-12-05T04:20:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
