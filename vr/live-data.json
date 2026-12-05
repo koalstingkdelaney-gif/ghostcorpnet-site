@@ -1,51 +1,57 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T08:16:04.623437Z",
+ "generated_at": "2026-12-05T08:31:13.614693Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 345,
-  "ideas_total": 512,
+  "ideas_built": 346,
+  "ideas_total": 513,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Compliance CLI",
+   "at": "2026-12-05T08:20:57Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Compliance CLI",
+   "at": "2026-12-05T08:20:51Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Transparency Ledger CLI",
+   "text": "Filed invention: EU AI Act Transparency Ledger CLI",
+   "at": "2026-12-05T08:20:42Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Transparency Ledger",
+   "at": "2026-12-05T08:20:38Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Transparency Record Ge\u2026",
+   "text": "Filed invention: EU AI Act Transparency Record Generator",
+   "at": "2026-12-05T08:20:22Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend Control & Audit L\u2026",
+   "text": "Filed invention: AI Agent Spend Control & Audit Log Template",
+   "at": "2026-12-05T08:20:02Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: EU AI Act 72\u2011Hour Incident Respo\u2026",
    "text": "Filed invention: EU AI Act 72\u2011Hour Incident Response Playbook",
    "at": "2026-12-05T07:46:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act 72\u2011Hour Incident Respo\u2026",
-   "text": "Filed invention: EU AI Act 72\u2011Hour Incident Response Kit",
-   "at": "2026-12-05T07:17:18Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act 72\u2011Hour Incident Notif\u2026",
-   "text": "Filed invention: EU AI Act 72\u2011Hour Incident Notification Toolkit",
-   "at": "2026-12-05T06:06:58Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend & Permissions Tra\u2026",
-   "text": "Filed invention: AI Agent Spend & Permissions Tracker",
-   "at": "2026-12-05T06:05:58Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act 72-Hour Incident Notif\u2026",
-   "text": "Filed invention: EU AI Act 72-Hour Incident Notification Compliance Toolkit",
-   "at": "2026-12-05T05:11:46Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Incident Response Playbook Pa\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Pack",
-   "at": "2026-12-05T05:10:16Z"
   },
   {
    "bot": "Ultron",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Incident Response Kit\u2026",
    "text": "Filed invention: EU AI Act Incident Response Kit \u2014 72-Hour Compliance Package",
    "at": "2026-12-05T04:37:53Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Incident Response Kit",
-   "text": "Filed invention: EU AI Act Incident Response Kit",
-   "at": "2026-12-05T04:05:16Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Transparency Record Generator",
+    "at": "2026-12-05T08:20:22Z"
+   },
+   {
     "title": "EU AI Act 72\u2011Hour Incident Notification Toolkit",
     "at": "2026-12-05T06:06:58Z"
    },
    {
     "title": "EU AI Act 72-Hour Incident Response Pack",
     "at": "2026-12-05T05:10:11Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Runbook Self\u2011Hosted Kit",
-    "at": "2026-12-05T04:03:27Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 12: Automated Transparency Ledger",
+    "at": "2026-12-05T08:20:38Z"
+   },
    {
     "title": "AI Incident Response Playbook Pack",
     "at": "2026-12-05T05:10:16Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Agent Incident Response Playbook",
     "at": "2026-12-05T03:02:56Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-05T01:54:40Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Spend Control & Audit Log Template",
+    "at": "2026-12-05T08:20:02Z"
+   },
    {
     "title": "AI Agent Spend & Permissions Tracker",
     "at": "2026-12-05T06:05:58Z"
@@ -123,10 +127,6 @@
    {
     "title": "Article 14 Human Oversight Instrumentation Kit",
     "at": "2026-12-05T01:53:43Z"
-   },
-   {
-    "title": "Agent Permission Drift Audit Log",
-    "at": "2026-12-04T23:45:21Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Transparency Ledger CLI",
+    "at": "2026-12-05T08:20:42Z"
+   },
+   {
     "title": "EU AI Act 72\u2011Hour Incident Response Kit",
     "at": "2026-12-05T07:17:18Z"
    },
    {
     "title": "EU AI Act Incident Response Checklist",
     "at": "2026-12-05T04:04:43Z"
-   },
-   {
-    "title": "Gumroad Link Verifier",
-    "at": "2026-12-05T03:03:40Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 12 Compliance CLI",
+    "at": "2026-12-05T08:20:51Z"
+   },
+   {
     "title": "EU AI Act Incident Response Kit",
     "at": "2026-12-05T04:05:16Z"
    },
    {
     "title": "EU AI Act Incident Response Runbook Pack",
     "at": "2026-12-04T19:13:26Z"
-   },
-   {
-    "title": "AI Agent Audit Evidence Pack",
-    "at": "2026-12-04T18:01:40Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12 Compliance CLI",
+    "at": "2026-12-05T08:20:57Z"
+   },
+   {
     "title": "EU AI Act 72-Hour Incident Notification Compliance Toolkit",
     "at": "2026-12-05T05:11:46Z"
    },
    {
     "title": "EU AI Act Article 14 Incident Response Runbook \u2014 Self-Hoste\u2026",
     "at": "2026-12-05T03:05:27Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Evidence Pack",
-    "at": "2026-12-05T00:50:10Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1664,
-  "Forge": 1939,
-  "Vesper": 1635,
-  "Lexicon": 1623,
+  "Forge": 1940,
+  "Vesper": 1636,
+  "Lexicon": 1624,
   "Ultron": 1309,
-  "Reel": 1727,
+  "Reel": 1728,
   "Cut": 1572,
-  "Stage": 1586,
+  "Stage": 1587,
   "Sieve": 1720,
-  "Angle": 1194,
+  "Angle": 1195,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T07:46:45Z",
+ "last_activity": "2026-12-05T08:20:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
