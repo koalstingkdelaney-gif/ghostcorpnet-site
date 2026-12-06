@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T07:15:02.840792Z",
+ "generated_at": "2026-12-06T07:30:10.578879Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 384,
-  "ideas_total": 558,
+  "ideas_built": 385,
+  "ideas_total": 559,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Compliance Evide\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Evidence Generator \u2014 CI/CD-Native Artifact Pipeline",
+   "at": "2026-12-06T07:27:28Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend & Permissions Gua\u2026",
+   "text": "Filed invention: AI Agent Spend & Permissions Guardrails \u2014 CI/CD-Native Policy Engine",
+   "at": "2026-12-06T07:27:01Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response & Aud\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Audit Pack",
+   "at": "2026-12-06T07:25:27Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Agent Evidence Forge",
+   "text": "Filed invention: EU AI Act Agent Evidence Forge",
+   "at": "2026-12-06T07:23:19Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Incident Respons\u2026",
@@ -30,18 +54,6 @@
    "at": "2026-12-06T06:53:05Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Conformity Evidence En\u2026",
-   "text": "Filed invention: EU AI Act Conformity Evidence Engine",
-   "at": "2026-12-06T06:41:59Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Audit Trail & Incident\u2026",
-   "text": "Filed invention: AI Agent Audit Trail & Incident Response Kit",
-   "at": "2026-12-06T06:21:42Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: EU AI Act Compliance Dashboard",
    "text": "Filed invention: EU AI Act Compliance Dashboard",
@@ -54,18 +66,6 @@
    "at": "2026-12-06T05:47:05Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Permissions & Spend Gov\u2026",
-   "text": "Filed invention: AI Agent Permissions & Spend Governance Kit",
-   "at": "2026-12-06T05:28:08Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend\u2011Kill Switch Kit",
-   "text": "Filed invention: AI Agent Spend\u2011Kill Switch Kit",
-   "at": "2026-12-06T03:36:44Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent Permissions & Spend Govern\u2026",
    "text": "Filed invention: Agent Permissions & Spend Governance Kit",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response & Audit Pack",
+    "at": "2026-12-06T07:25:27Z"
+   },
+   {
     "title": "AI Agent Spend\u2011Kill Switch Kit",
     "at": "2026-12-06T03:36:44Z"
    },
    {
     "title": "EU AI Act Article 9 Risk Management System Kit",
     "at": "2026-12-06T02:29:07Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Checklist & Log",
-    "at": "2026-12-06T01:41:42Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Agent Evidence Forge",
+    "at": "2026-12-06T07:23:19Z"
+   },
+   {
     "title": "EU AI Act Conformity Evidence Engine",
     "at": "2026-12-06T06:41:59Z"
    },
    {
     "title": "Agent Policy Enforcement Gateway",
     "at": "2026-12-06T03:09:05Z"
-   },
-   {
-    "title": "AI Agent Observability & Debugging Toolkit",
-    "at": "2026-12-06T02:27:32Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend & Permissions Guardrails \u2014 CI/CD-Native Poli\u2026",
+    "at": "2026-12-06T07:27:01Z"
+   },
+   {
     "title": "AI Agent Permissions & Spend Governance Kit",
     "at": "2026-12-06T05:28:08Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-06T00:35:46Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Evidence Pack",
-    "at": "2026-12-05T17:22:10Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent Compliance Evidence Generator \u2014 CI/CD-Nativ\u2026",
+    "at": "2026-12-06T07:27:28Z"
+   },
+   {
     "title": "AI Agent Audit Trail & Incident Response Kit",
     "at": "2026-12-06T06:21:42Z"
    },
    {
     "title": "AI Agent Audit Trail Automation Pack",
     "at": "2026-12-06T05:28:43Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-05T21:46:51Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1675,
+  "Puck": 1676,
   "Forge": 1956,
   "Vesper": 1647,
   "Lexicon": 1639,
-  "Ultron": 1327,
+  "Ultron": 1328,
   "Reel": 1742,
-  "Cut": 1583,
+  "Cut": 1584,
   "Stage": 1599,
-  "Sieve": 1733,
+  "Sieve": 1734,
   "Angle": 1211,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T06:54:47Z",
+ "last_activity": "2026-12-06T07:27:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
