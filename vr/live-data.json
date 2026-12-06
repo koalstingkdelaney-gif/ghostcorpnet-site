@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T14:23:08.971509Z",
+ "generated_at": "2026-12-06T14:38:18.256831Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 398,
-  "ideas_total": 574,
+  "ideas_built": 399,
+  "ideas_total": 575,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Runtime Enforcement Lay\u2026",
+   "text": "Filed invention: AI Agent Runtime Enforcement Layer (AREL)",
+   "at": "2026-12-06T14:35:17Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Incident Response & Do\u2026",
+   "text": "Filed invention: EU AI Act Incident Response & Documentation Kit",
+   "at": "2026-12-06T14:24:49Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Governance Playb\u2026",
+   "text": "Filed invention: EU AI Act Agent Governance Playbook & Audit Templates",
+   "at": "2026-12-06T14:24:37Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
@@ -42,12 +60,6 @@
    "at": "2026-12-06T13:49:51Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
-   "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
-   "at": "2026-12-06T13:19:31Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
    "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
@@ -58,18 +70,6 @@
    "label": "Filed: AI Agent Audit-Log Generator",
    "text": "Filed invention: AI Agent Audit-Log Generator",
    "at": "2026-12-06T12:48:29Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act: Automated CI/CD Compl\u2026",
-   "text": "Filed invention: EU AI Act: Automated CI/CD Compliance Bridge",
-   "at": "2026-12-06T12:17:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Ghost Protocol: Zero-Instrumenta\u2026",
-   "text": "Filed invention: Ghost Protocol: Zero-Instrumentation AI Compliance Sidecar",
-   "at": "2026-12-06T10:54:44Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Runtime Enforcement Layer (AREL)",
+    "at": "2026-12-06T14:35:17Z"
+   },
+   {
     "title": "Ghost Protocol: Zero-Instrumentation AI Compliance Sidecar",
     "at": "2026-12-06T10:54:44Z"
    },
    {
     "title": "EU AI Act Compliance Automation Platform: \"Iron Curtain\"",
     "at": "2026-12-06T10:13:07Z"
-   },
-   {
-    "title": "EU AI Act Article 9/15 Continuous Risk Ledger \u2014 CI/CD-Nativ\u2026",
-    "at": "2026-12-06T08:47:18Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Governance Playbook & Audit Templates",
+    "at": "2026-12-06T14:24:37Z"
+   },
+   {
     "title": "EU AI Act: Automated CI/CD Compliance Bridge",
     "at": "2026-12-06T12:17:24Z"
    },
    {
     "title": "EU AI Act: High-Risk Agent Compliance Mapper",
     "at": "2026-12-06T11:31:19Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready\u2026",
-    "at": "2026-12-06T10:29:00Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Incident Response & Documentation Kit",
+    "at": "2026-12-06T14:24:49Z"
+   },
+   {
     "title": "EU AI Act: Automated Guardrail Configuration Suite",
     "at": "2026-12-06T13:19:31Z"
    },
    {
     "title": "EU AI Act: Continuous Compliance Monitoring SaaS Playbook",
     "at": "2026-12-06T11:31:27Z"
-   },
-   {
-    "title": "EU AI Act Incident Response: The CTO\u2019s Audit-Ready Playbook",
-    "at": "2026-12-06T10:29:08Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 1962,
   "Vesper": 1651,
   "Lexicon": 1645,
-  "Ultron": 1332,
+  "Ultron": 1333,
   "Reel": 1749,
-  "Cut": 1589,
+  "Cut": 1590,
   "Stage": 1604,
-  "Sieve": 1738,
+  "Sieve": 1739,
   "Angle": 1216,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T13:50:38Z",
+ "last_activity": "2026-12-06T14:35:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
