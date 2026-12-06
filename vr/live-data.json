@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T17:00:18.881516Z",
+ "generated_at": "2026-12-06T17:15:26.904315Z",
  "metrics": {
-  "leads_total": 24641,
-  "leads_today": 12,
-  "ideas_built": 402,
-  "ideas_total": 580,
+  "leads_total": 24648,
+  "leads_today": 19,
+  "ideas_built": 403,
+  "ideas_total": 581,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
@@ -13,9 +13,39 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Bell-Air Heating and Cooling",
-   "text": "Filed lead: Bell-Air Heating and Cooling",
-   "at": "2026-12-06T16:48:26Z"
+   "label": "Filed lead: GlobalizeWe",
+   "text": "Filed lead: GlobalizeWe",
+   "at": "2026-12-06T17:13:44Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: Local-First EU AI Act Incident R\u2026",
+   "text": "Filed invention: Local-First EU AI Act Incident Response CLI",
+   "at": "2026-12-06T17:04:10Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 71 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 71 Incident Responder CLI",
+   "at": "2026-12-06T17:04:00Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Local-First EU AI Act Audit CLI",
+   "text": "Filed invention: Local-First EU AI Act Audit CLI",
+   "at": "2026-12-06T17:03:39Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Local-First EU AI Act Audit CLI",
+   "text": "Filed invention: Local-First EU AI Act Audit CLI",
+   "at": "2026-12-06T17:03:24Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Local-First Agent Log Auditor",
+   "text": "Filed invention: Local-First Agent Log Auditor",
+   "at": "2026-12-06T17:03:16Z"
   },
   {
    "bot": "ChatGPT",
@@ -40,36 +70,6 @@
    "label": "Filed: EU AI Act Evidence Vault \u2014 No-Co\u2026",
    "text": "Filed invention: EU AI Act Evidence Vault \u2014 No-Code Compliance Artifact Generator",
    "at": "2026-12-06T16:04:56Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent Log Sanitization & Complia\u2026",
-   "text": "Filed invention: Agent Log Sanitization & Compliance Mapping Template",
-   "at": "2026-12-06T16:01:00Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook",
-   "at": "2026-12-06T16:00:51Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
-   "at": "2026-12-06T15:57:58Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Audit-Trail Val\u2026",
-   "text": "Filed invention: Autonomous Agent Audit-Trail Validator",
-   "at": "2026-12-06T15:57:54Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
-   "at": "2026-12-06T15:57:46Z"
   },
   {
    "bot": "Lexicon",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "Local-First Agent Log Auditor",
+    "at": "2026-12-06T17:03:16Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-06T15:57:46Z"
    },
    {
     "title": "Agent-to-Human Escalation Protocol Kit",
     "at": "2026-12-06T14:55:39Z"
-   },
-   {
-    "title": "EU AI Act Agent Transparency Middleware",
-    "at": "2026-12-06T13:50:10Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Local-First EU AI Act Audit CLI",
+    "at": "2026-12-06T17:03:24Z"
+   },
    {
     "title": "Autonomous Agent Audit-Trail Validator",
     "at": "2026-12-06T15:57:54Z"
@@ -127,10 +131,6 @@
    {
     "title": "Agent-to-Human Escalation Protocol Kit",
     "at": "2026-12-06T14:55:44Z"
-   },
-   {
-    "title": "AI Agent Audit-Log Generator",
-    "at": "2026-12-06T12:48:29Z"
    }
   ],
   "Lexicon": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Local-First EU AI Act Audit CLI",
+    "at": "2026-12-06T17:03:39Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-06T15:57:58Z"
    },
    {
     "title": "AI Agent Spend & Permissions Audit Kit",
     "at": "2026-12-06T13:50:21Z"
-   },
-   {
-    "title": "EU AI Act: Agent Audit-Trail Generator",
-    "at": "2026-12-06T12:48:33Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 71 Incident Responder CLI",
+    "at": "2026-12-06T17:04:00Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-06T16:00:51Z"
    },
    {
     "title": "AI Agent Spend & Permission Tracker Kit",
     "at": "2026-12-06T14:55:57Z"
-   },
-   {
-    "title": "AI Agent Spend & Permissions Audit Kit",
-    "at": "2026-12-06T13:50:29Z"
    }
   ],
   "Sieve": [
@@ -219,30 +219,30 @@
   ],
   "Angle": [
    {
+    "title": "Local-First EU AI Act Incident Response CLI",
+    "at": "2026-12-06T17:04:10Z"
+   },
+   {
     "title": "Agent Log Sanitization & Compliance Mapping Template",
     "at": "2026-12-06T16:01:00Z"
    },
    {
     "title": "EU AI Act: Automated Guardrail Configuration Suite",
     "at": "2026-12-06T13:50:38Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Deployment & Liability Shield",
-    "at": "2026-12-06T11:46:48Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Penn Real Estate",
-    "at": "2026-12-06T16:48:26Z"
+    "title": "Lead: Hardy & Butler",
+    "at": "2026-12-06T17:13:44Z"
    },
    {
-    "title": "Lead: Bender's Auto Service & Repair Inc.",
-    "at": "2026-12-06T16:48:26Z"
+    "title": "Lead: LIXMIX",
+    "at": "2026-12-06T17:13:44Z"
    },
    {
-    "title": "Lead: Sammons Adams Orthodontics",
-    "at": "2026-12-06T16:48:26Z"
+    "title": "Lead: Little Arrows Candle",
+    "at": "2026-12-06T17:13:44Z"
    }
   ],
   "Jarvis": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1681,
-  "Forge": 1964,
-  "Vesper": 1653,
+  "Forge": 1965,
+  "Vesper": 1654,
   "Lexicon": 1647,
   "Ultron": 1335,
-  "Reel": 1750,
+  "Reel": 1751,
   "Cut": 1591,
-  "Stage": 1606,
+  "Stage": 1607,
   "Sieve": 1741,
-  "Angle": 1217,
-  "Dork Scouts": 22808,
+  "Angle": 1218,
+  "Dork Scouts": 22815,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T16:48:26Z",
+ "last_activity": "2026-12-06T17:13:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
