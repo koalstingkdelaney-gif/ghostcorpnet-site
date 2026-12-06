@@ -344,7 +344,7 @@
   <url><loc>https://ghostcorpnet.com/brands/supportwarden/articles/support-agent-refund-authority-guardrails.html</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://ghostcorpnet.com/brands/frontierlattice/</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://ghostcorpnet.com/code-bot/</loc><lastmod>2026-11-03</lastmod></url>
-<url><loc>https://ghostcorpnet.com/glossary/incidentlattice/</loc><lastmod>2026-11-03</lastmod></url>
+<url><loc>https://ghostcorpnet.com/glossary/incidentlattice/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ghostcorpnet.com/glossary/incidentlattice/incident-response-plan.html</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://ghostcorpnet.com/glossary/incidentlattice/kill-switch.html</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://ghostcorpnet.com/glossary/incidentlattice/blameless-postmortem.html</loc><lastmod>2026-11-03</lastmod></url>
@@ -6625,4 +6625,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://ghostcorpnet.com/glossary/incidentlattice/blast-radius.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ghostcorpnet.com/glossary/incidentlattice/escalation.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ghostcorpnet.com/glossary/incidentlattice/incident-commander.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ghostcorpnet.com/glossary/incidentlattice/runbook.html</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>
