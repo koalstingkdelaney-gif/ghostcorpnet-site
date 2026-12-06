@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T07:59:57.677131Z",
+ "generated_at": "2026-12-06T08:15:08.749439Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Agent Deployment Gate\u2026",
+   "text": "Filed invention: EU AI Act Agent Deployment Gate \u2014 CI/CD-Native Policy Enforcer",
+   "at": "2026-12-06T08:05:45Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 12/11/20 Evide\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Incident Response & Aud\u2026",
    "text": "Filed invention: AI Agent Incident Response & Audit Pack",
    "at": "2026-12-06T07:25:27Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Agent Evidence Forge",
-   "text": "Filed invention: EU AI Act Agent Evidence Forge",
-   "at": "2026-12-06T07:23:19Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Agent Deployment Gate \u2014 CI/CD-Native Policy Enfor\u2026",
+    "at": "2026-12-06T08:05:45Z"
+   },
+   {
     "title": "EU AI Act Agent Evidence Forge",
     "at": "2026-12-06T07:23:19Z"
    },
    {
     "title": "EU AI Act Conformity Evidence Engine",
     "at": "2026-12-06T06:41:59Z"
-   },
-   {
-    "title": "Agent Policy Enforcement Gateway",
-    "at": "2026-12-06T03:09:05Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1957,
   "Vesper": 1647,
   "Lexicon": 1640,
-  "Ultron": 1328,
+  "Ultron": 1329,
   "Reel": 1743,
   "Cut": 1584,
   "Stage": 1599,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T07:48:15Z",
+ "last_activity": "2026-12-06T08:05:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
