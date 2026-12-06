@@ -1,27 +1,39 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T02:55:28.381746Z",
+ "generated_at": "2026-12-06T03:10:38.368005Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 376,
-  "ideas_total": 549,
+  "ideas_built": 377,
+  "ideas_total": 550,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Enforcement Gateway",
+   "text": "Filed invention: Agent Policy Enforcement Gateway",
+   "at": "2026-12-06T03:09:05Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent Registry & Confo\u2026",
+   "text": "Filed invention: EU AI Act Agent Registry & Conformity Evidence Pack",
+   "at": "2026-12-06T03:05:49Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Pack",
+   "at": "2026-12-06T03:03:55Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 9 Risk Managem\u2026",
    "text": "Filed invention: EU AI Act Article 9 Risk Management System Kit",
    "at": "2026-12-06T02:29:07Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Observability & Debuggi\u2026",
-   "text": "Filed invention: AI Agent Observability & Debugging Toolkit",
-   "at": "2026-12-06T02:27:32Z"
   },
   {
    "bot": "Reel",
@@ -42,22 +54,10 @@
    "at": "2026-12-06T01:56:27Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Audit Trail Template Kit",
-   "text": "Filed invention: AI Agent Audit Trail Template Kit",
-   "at": "2026-12-06T01:10:50Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Kit",
    "at": "2026-12-06T00:35:46Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Spend & Permission Control\u2026",
-   "text": "Filed invention: Agent Spend & Permission Control Dashboard",
-   "at": "2026-12-06T00:00:13Z"
   },
   {
    "bot": "Sieve",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Runbook Pack",
+    "at": "2026-12-06T03:03:55Z"
+   },
+   {
     "title": "Agent Spend & Permission Control Dashboard",
     "at": "2026-12-06T00:00:13Z"
    },
    {
     "title": "Multi-Agent Mesh Governance Playbook",
     "at": "2026-12-05T23:05:14Z"
-   },
-   {
-    "title": "EU AI Act Article 5 Prohibited AI Practices Compliance Play\u2026",
-    "at": "2026-12-05T21:55:14Z"
    }
   ],
   "Vesper": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy Enforcement Gateway",
+    "at": "2026-12-06T03:09:05Z"
+   },
+   {
     "title": "AI Agent Observability & Debugging Toolkit",
     "at": "2026-12-06T02:27:32Z"
    },
    {
     "title": "Agent Policy Compiler & Runtime Enforcer",
     "at": "2026-12-06T00:20:12Z"
-   },
-   {
-    "title": "Agent Policy Decision Point (PDP) Engine",
-    "at": "2026-12-05T23:37:06Z"
    }
   ],
   "Reel": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agent Registry & Conformity Evidence Pack",
+    "at": "2026-12-06T03:05:49Z"
+   },
+   {
     "title": "AI Agent Audit Trail Template Kit",
     "at": "2026-12-06T01:10:50Z"
    },
    {
     "title": "EU AI Act Agent Audit Evidence Pack",
     "at": "2026-12-05T23:07:12Z"
-   },
-   {
-    "title": "EU AI Act Article 22: Board-Ready Agent Governance Evidence\u2026",
-    "at": "2026-12-05T17:53:59Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1674,
-  "Forge": 1953,
+  "Forge": 1954,
   "Vesper": 1646,
   "Lexicon": 1639,
-  "Ultron": 1325,
+  "Ultron": 1326,
   "Reel": 1741,
   "Cut": 1582,
   "Stage": 1598,
   "Sieve": 1731,
-  "Angle": 1207,
+  "Angle": 1208,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T02:29:07Z",
+ "last_activity": "2026-12-06T03:09:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
