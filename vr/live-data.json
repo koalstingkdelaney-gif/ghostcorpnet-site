@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T10:42:48.455026Z",
+ "generated_at": "2026-12-06T10:57:57.513105Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Ghost Protocol: Zero-Instrumenta\u2026",
+   "text": "Filed invention: Ghost Protocol: Zero-Instrumentation AI Compliance Sidecar",
+   "at": "2026-12-06T10:54:44Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Incident Response: The\u2026",
    "text": "Filed invention: EU AI Act Incident Response: The CTO\u2019s Audit-Ready Playbook",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready Template",
    "at": "2026-12-06T10:29:00Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Compliance Automation\u2026",
-   "text": "Filed invention: EU AI Act Compliance Automation Platform: \"Iron Curtain\"",
-   "at": "2026-12-06T10:13:07Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Ghost Protocol: Zero-Instrumentation AI Compliance Sidecar",
+    "at": "2026-12-06T10:54:44Z"
+   },
+   {
     "title": "EU AI Act Compliance Automation Platform: \"Iron Curtain\"",
     "at": "2026-12-06T10:13:07Z"
    },
    {
     "title": "EU AI Act Article 9/15 Continuous Risk Ledger \u2014 CI/CD-Nativ\u2026",
     "at": "2026-12-06T08:47:18Z"
-   },
-   {
-    "title": "EU AI Act Agent Deployment Gate \u2014 CI/CD-Native Policy Enfor\u2026",
-    "at": "2026-12-06T08:05:45Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1959,
   "Vesper": 1649,
   "Lexicon": 1642,
-  "Ultron": 1331,
+  "Ultron": 1332,
   "Reel": 1745,
   "Cut": 1587,
   "Stage": 1601,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T10:29:08Z",
+ "last_activity": "2026-12-06T10:54:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
