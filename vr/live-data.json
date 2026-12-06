@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T22:07:23.974785Z",
+ "generated_at": "2026-12-06T22:22:32.196842Z",
  "metrics": {
-  "leads_total": 24771,
-  "leads_today": 142,
+  "leads_total": 24789,
+  "leads_today": 160,
   "ideas_built": 410,
-  "ideas_total": 600,
+  "ideas_total": 601,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Advanced Heating, Inc.",
+   "text": "Filed lead: Advanced Heating, Inc.",
+   "at": "2026-12-06T22:17:58Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Immune System: Self-Healin\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Autonomous AI Agent Incident Pos\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Post-Mortem & Audit Trail Kit",
    "at": "2026-12-06T21:53:06Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Garrett Gutermuth",
-   "text": "Filed lead: Garrett Gutermuth",
-   "at": "2026-12-06T21:45:11Z"
   },
   {
    "bot": "Sieve",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Burell Built Roofing",
-    "at": "2026-12-06T21:45:11Z"
+    "title": "Lead: Magnolia Air Solutions",
+    "at": "2026-12-06T22:17:58Z"
    },
    {
-    "title": "Lead: Underdog Roofing",
-    "at": "2026-12-06T21:45:11Z"
+    "title": "Lead: Gro-Masters, Inc.",
+    "at": "2026-12-06T22:17:58Z"
    },
    {
-    "title": "Lead: Forest Landscaping Services LLC",
-    "at": "2026-12-06T21:45:11Z"
+    "title": "Lead: Threshold Plumbing, Maintenance, and Repair",
+    "at": "2026-12-06T22:17:58Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1611,
   "Sieve": 1744,
   "Angle": 1223,
-  "Dork Scouts": 22929,
+  "Dork Scouts": 22941,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T21:57:33Z",
+ "last_activity": "2026-12-06T22:17:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
