@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T23:38:10.832650Z",
+ "generated_at": "2026-12-06T23:53:19.943337Z",
  "metrics": {
-  "leads_total": 24813,
-  "leads_today": 184,
+  "leads_total": 24825,
+  "leads_today": 196,
   "ideas_built": 413,
-  "ideas_total": 606,
+  "ideas_total": 607,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
   {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Rapid Response Plumbing",
+   "text": "Filed lead: Rapid Response Plumbing",
+   "at": "2026-12-06T23:47:36Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: Local LLM Hallucination Canary K\u2026",
    "text": "Filed invention: Local LLM Hallucination Canary Kit",
    "at": "2026-12-06T23:30:52Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Golden Eagle Roofing",
-   "text": "Filed lead: Golden Eagle Roofing",
-   "at": "2026-12-06T23:14:40Z"
   },
   {
    "bot": "Angle",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Avella's Lawn Care",
-    "at": "2026-12-06T23:14:40Z"
+    "title": "Lead: J&J Mechanical LLC",
+    "at": "2026-12-06T23:47:36Z"
    },
    {
-    "title": "Lead: Vargas Curb",
-    "at": "2026-12-06T23:14:40Z"
+    "title": "Lead: MW Aesthetics",
+    "at": "2026-12-06T23:47:36Z"
    },
    {
-    "title": "Lead: Badger Roofing of Wisconsin",
-    "at": "2026-12-06T23:14:40Z"
+    "title": "Lead: Father & Son Roofing LLC",
+    "at": "2026-12-06T23:47:36Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1612,
   "Sieve": 1745,
   "Angle": 1224,
-  "Dork Scouts": 22965,
+  "Dork Scouts": 22977,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T23:30:52Z",
+ "last_activity": "2026-12-06T23:47:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
