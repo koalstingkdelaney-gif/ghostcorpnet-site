@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T15:08:36.070854Z",
+ "generated_at": "2026-12-06T15:23:45.777205Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Decision Log (APDL)",
+   "text": "Filed invention: Agent Policy Decision Log (APDL)",
+   "at": "2026-12-06T15:17:44Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend & Permission Trac\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 9: Technical I\u2026",
    "text": "Filed invention: EU AI Act Article 9: Technical Incident Response & Remediation Pack",
    "at": "2026-12-06T14:55:30Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Enforcement Lay\u2026",
-   "text": "Filed invention: AI Agent Runtime Enforcement Layer (AREL)",
-   "at": "2026-12-06T14:35:17Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy Decision Log (APDL)",
+    "at": "2026-12-06T15:17:44Z"
+   },
+   {
     "title": "AI Agent Runtime Enforcement Layer (AREL)",
     "at": "2026-12-06T14:35:17Z"
    },
    {
     "title": "Ghost Protocol: Zero-Instrumentation AI Compliance Sidecar",
     "at": "2026-12-06T10:54:44Z"
-   },
-   {
-    "title": "EU AI Act Compliance Automation Platform: \"Iron Curtain\"",
-    "at": "2026-12-06T10:13:07Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1963,
   "Vesper": 1652,
   "Lexicon": 1646,
-  "Ultron": 1333,
+  "Ultron": 1334,
   "Reel": 1749,
   "Cut": 1590,
   "Stage": 1605,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T14:55:57Z",
+ "last_activity": "2026-12-06T15:17:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
