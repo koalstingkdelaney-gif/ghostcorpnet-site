@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T15:54:04.221230Z",
+ "generated_at": "2026-12-06T15:59:33.061076Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
+   "at": "2026-12-06T15:57:58Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Audit-Trail Val\u2026",
+   "text": "Filed invention: Autonomous Agent Audit-Trail Validator",
+   "at": "2026-12-06T15:57:54Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
+   "at": "2026-12-06T15:57:46Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Compliance Risk Assess\u2026",
+   "text": "Filed invention: EU AI Act Compliance Risk Assessment Matrix",
+   "at": "2026-12-06T15:57:39Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-to-Human Handoff Trigger L\u2026",
@@ -42,34 +66,10 @@
    "at": "2026-12-06T14:55:57Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Agent-to-Human Escalation Protoc\u2026",
-   "text": "Filed invention: Agent-to-Human Escalation Protocol Kit",
-   "at": "2026-12-06T14:55:44Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-to-Human Escalation Protoc\u2026",
-   "text": "Filed invention: Agent-to-Human Escalation Protocol Kit",
-   "at": "2026-12-06T14:55:39Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 9: Technical I\u2026",
-   "text": "Filed invention: EU AI Act Article 9: Technical Incident Response & Remediation Pack",
-   "at": "2026-12-06T14:55:30Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
    "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
    "at": "2026-12-06T13:50:38Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend & Permissions Aud\u2026",
-   "text": "Filed invention: AI Agent Spend & Permissions Audit Kit",
-   "at": "2026-12-06T13:50:21Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-to-Human Handoff Protocol Kit",
+    "at": "2026-12-06T15:57:46Z"
+   },
+   {
     "title": "Agent-to-Human Escalation Protocol Kit",
     "at": "2026-12-06T14:55:39Z"
    },
    {
     "title": "EU AI Act Agent Transparency Middleware",
     "at": "2026-12-06T13:50:10Z"
-   },
-   {
-    "title": "AI Agent Spend & Permissions Dashboard",
-    "at": "2026-12-06T12:48:26Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Audit-Trail Validator",
+    "at": "2026-12-06T15:57:54Z"
+   },
    {
     "title": "Agent-to-Human Escalation Protocol Kit",
     "at": "2026-12-06T14:55:44Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Audit-Log Generator",
     "at": "2026-12-06T12:48:29Z"
-   },
-   {
-    "title": "The EU AI Act Incident Triage & Evidence Pack",
-    "at": "2026-12-06T10:59:57Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Compliance Risk Assessment Matrix",
+    "at": "2026-12-06T15:57:39Z"
+   },
    {
     "title": "EU AI Act Article 9: Technical Incident Response & Remediat\u2026",
     "at": "2026-12-06T14:55:30Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Permission & Spend Audit Framework",
     "at": "2026-12-06T13:49:51Z"
-   },
-   {
-    "title": "EU AI Act: Automated Audit-Trail Integration Kit",
-    "at": "2026-12-06T12:48:23Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-to-Human Handoff Protocol Kit",
+    "at": "2026-12-06T15:57:58Z"
+   },
+   {
     "title": "AI Agent Spend & Permissions Audit Kit",
     "at": "2026-12-06T13:50:21Z"
    },
    {
     "title": "EU AI Act: Agent Audit-Trail Generator",
     "at": "2026-12-06T12:48:33Z"
-   },
-   {
-    "title": "The EU AI Act Agent Governance & Audit Trail Blueprint",
-    "at": "2026-12-06T11:46:11Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1681,
-  "Forge": 1963,
-  "Vesper": 1652,
-  "Lexicon": 1646,
+  "Forge": 1964,
+  "Vesper": 1653,
+  "Lexicon": 1647,
   "Ultron": 1334,
-  "Reel": 1749,
+  "Reel": 1750,
   "Cut": 1591,
   "Stage": 1605,
   "Sieve": 1740,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T15:27:08Z",
+ "last_activity": "2026-12-06T15:57:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
