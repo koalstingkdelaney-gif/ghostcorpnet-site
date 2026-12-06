@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T21:50:06.678958Z",
+ "generated_at": "2026-12-06T22:07:23.974785Z",
  "metrics": {
   "leads_total": 24771,
   "leads_today": 142,
   "ideas_built": 410,
-  "ideas_total": 599,
+  "ideas_total": 600,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Immune System: Self-Healin\u2026",
+   "text": "Filed invention: Agent Immune System: Self-Healing Runtime with Compliance Audit Trail",
+   "at": "2026-12-06T21:57:33Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Oversight E\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Oversight Evidence Kit",
+   "at": "2026-12-06T21:55:15Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Risk Tier Audit Automa\u2026",
+   "text": "Filed invention: EU AI Act Risk Tier Audit Automated Runner",
+   "at": "2026-12-06T21:54:49Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Fail-Stop &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Fail-Stop & State Recovery Kit",
+   "at": "2026-12-06T21:53:48Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Incident Pos\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Post-Mortem & Audit Trail Kit",
+   "at": "2026-12-06T21:53:06Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Garrett Gutermuth",
@@ -36,24 +66,6 @@
    "at": "2026-12-06T21:38:10Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Toolkit",
-   "at": "2026-12-06T21:07:56Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Production AI Agent Guardrail &\u2026",
-   "text": "Filed invention: Production AI Agent Guardrail & Permission Audit Kit",
-   "at": "2026-12-06T21:07:44Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Guardrails &\u2026",
-   "text": "Filed invention: Production AI Agent Guardrails & Audit Kit",
-   "at": "2026-12-06T21:07:32Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Multi-Agent LLM Token Budget & P\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Budget & Permission Governor",
@@ -70,18 +82,6 @@
    "label": "Filed brief LD-20261206-023",
    "text": "Filed lead brief LD-20261206-023",
    "at": "2026-12-06T20:35:48.729053Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Log Verification Kit",
-   "at": "2026-12-06T20:03:31Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Chaos Harness: CI-Native F\u2026",
-   "text": "Filed invention: Agent Chaos Harness: CI-Native Fault Injection & Observability Validator",
-   "at": "2026-12-06T19:37:54Z"
   },
   {
    "bot": "ChatGPT",
@@ -135,19 +135,23 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous AI Agent Incident Post-Mortem & Audit Trail Kit",
+    "at": "2026-12-06T21:53:06Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human-Oversight Log Verification Kit",
     "at": "2026-12-06T20:03:31Z"
    },
    {
     "title": "EU AI Act Compliance Risk Assessment Matrix",
     "at": "2026-12-06T15:57:39Z"
-   },
-   {
-    "title": "EU AI Act Article 9: Technical Incident Response & Remediat\u2026",
-    "at": "2026-12-06T14:55:30Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Agent Immune System: Self-Healing Runtime with Compliance A\u2026",
+    "at": "2026-12-06T21:57:33Z"
+   },
    {
     "title": "Agent Chaos Harness: CI-Native Fault Injection & Observabil\u2026",
     "at": "2026-12-06T19:37:54Z"
@@ -155,13 +159,13 @@
    {
     "title": "Article 71 Evidence Packager",
     "at": "2026-12-06T17:28:20Z"
-   },
-   {
-    "title": "EU AI Act Evidence Vault \u2014 No-Code Compliance Artifact Gene\u2026",
-    "at": "2026-12-06T16:04:56Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Autonomous AI Agent Fail-Stop & State Recovery Kit",
+    "at": "2026-12-06T21:53:48Z"
+   },
    {
     "title": "Production AI Agent Guardrails & Audit Kit",
     "at": "2026-12-06T21:07:32Z"
@@ -169,10 +173,6 @@
    {
     "title": "Autonomous Agent Audit Trail Verification Script",
     "at": "2026-12-06T20:04:48Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
-    "at": "2026-12-06T19:02:04Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Risk Tier Audit Automated Runner",
+    "at": "2026-12-06T21:54:49Z"
+   },
+   {
     "title": "Production AI Agent Guardrail & Permission Audit Kit",
     "at": "2026-12-06T21:07:44Z"
    },
    {
     "title": "Autonomous Agent Fleet Cost & Token Burn Governor",
     "at": "2026-12-06T19:02:14Z"
-   },
-   {
-    "title": "EU AI Act Article 71 Compliance Audit & Log Continuity Pack",
-    "at": "2026-12-06T18:00:05Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Oversight Evidence Kit",
+    "at": "2026-12-06T21:55:15Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Compliance Toolkit",
     "at": "2026-12-06T21:07:56Z"
    },
    {
     "title": "Local-First AI Agent Audit Trail Verifier",
     "at": "2026-12-06T20:05:29Z"
-   },
-   {
-    "title": "Autonomous Agent Regulatory Readiness & Audit Prep Kit",
-    "at": "2026-12-06T19:02:33Z"
    }
   ],
   "Dork Scouts": [
@@ -278,18 +278,18 @@
   "Puck": 1684,
   "Forge": 1968,
   "Vesper": 1658,
-  "Lexicon": 1648,
-  "Ultron": 1337,
-  "Reel": 1755,
+  "Lexicon": 1649,
+  "Ultron": 1338,
+  "Reel": 1756,
   "Cut": 1594,
-  "Stage": 1610,
+  "Stage": 1611,
   "Sieve": 1744,
-  "Angle": 1222,
+  "Angle": 1223,
   "Dork Scouts": 22929,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T21:45:11Z",
+ "last_activity": "2026-12-06T21:57:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
