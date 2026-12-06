@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T04:42:05.718369Z",
+ "generated_at": "2026-12-06T04:57:15.681904Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 379,
-  "ideas_total": 553,
+  "ideas_built": 380,
+  "ideas_total": 554,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Compliance Playbook: F\u2026",
+   "text": "Filed invention: EU AI Act Compliance Playbook: Fine-Avoidance Edition",
+   "at": "2026-12-06T04:55:50Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Spend\u2011Kill Switch Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: Agent Policy Enforcement Gateway",
    "text": "Filed invention: Agent Policy Enforcement Gateway",
    "at": "2026-12-06T03:09:05Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Registry & Confo\u2026",
-   "text": "Filed invention: EU AI Act Agent Registry & Conformity Evidence Pack",
-   "at": "2026-12-06T03:05:49Z"
   },
   {
    "bot": "Forge",
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Compliance Playbook: Fine-Avoidance Edition",
+    "at": "2026-12-06T04:55:50Z"
+   },
+   {
     "title": "EU AI Act Agent Registry & Conformity Evidence Pack",
     "at": "2026-12-06T03:05:49Z"
    },
    {
     "title": "AI Agent Audit Trail Template Kit",
     "at": "2026-12-06T01:10:50Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Evidence Pack",
-    "at": "2026-12-05T23:07:12Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1582,
   "Stage": 1598,
   "Sieve": 1731,
-  "Angle": 1208,
+  "Angle": 1209,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T03:36:44Z",
+ "last_activity": "2026-12-06T04:55:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
