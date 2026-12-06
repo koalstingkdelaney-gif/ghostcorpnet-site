@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T18:29:10.542118Z",
+ "generated_at": "2026-12-06T18:44:18.621639Z",
  "metrics": {
-  "leads_total": 24681,
-  "leads_today": 52,
-  "ideas_built": 404,
-  "ideas_total": 585,
+  "leads_total": 24687,
+  "leads_today": 58,
+  "ideas_built": 405,
+  "ideas_total": 587,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
@@ -13,9 +13,15 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Unlimited Landscape Service\u2026",
-   "text": "Filed lead: Unlimited Landscape Services Inc",
-   "at": "2026-12-06T18:15:15Z"
+   "label": "Filed lead: GOODSTONE",
+   "text": "Filed lead: GOODSTONE",
+   "at": "2026-12-06T18:43:49Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 71 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 71 Incident Response Playbook & Runbook CLI",
+   "at": "2026-12-06T18:31:30Z"
   },
   {
    "bot": "Angle",
@@ -64,12 +70,6 @@
    "label": "Filed brief LD-20261206-022",
    "text": "Filed lead brief LD-20261206-022",
    "at": "2026-12-06T16:37:39.770318Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Incident Response & Di\u2026",
-   "text": "Filed invention: EU AI Act Incident Response & Disclosure Kit",
-   "at": "2026-12-06T16:32:40Z"
   },
   {
    "bot": "Lexicon",
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 71 Incident Response Playbook & Runbook C\u2026",
+    "at": "2026-12-06T18:31:30Z"
+   },
+   {
     "title": "EU AI Act Incident Response & Disclosure Kit",
     "at": "2026-12-06T16:32:40Z"
    },
    {
     "title": "Agent-to-Human Handoff Trigger Library",
     "at": "2026-12-06T15:27:08Z"
-   },
-   {
-    "title": "EU AI Act Incident Response & Documentation Kit",
-    "at": "2026-12-06T14:24:49Z"
    }
   ],
   "Angle": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: RM Landscaping and Bobcat Services",
-    "at": "2026-12-06T18:15:15Z"
+    "title": "Lead: clo-la",
+    "at": "2026-12-06T18:43:49Z"
    },
    {
-    "title": "Lead: Grass Roots Landscapes",
-    "at": "2026-12-06T18:15:15Z"
+    "title": "Lead: Botanic",
+    "at": "2026-12-06T18:43:49Z"
    },
    {
-    "title": "Lead: Proflow Exteriors",
-    "at": "2026-12-06T18:15:15Z"
+    "title": "Lead: Latitudes",
+    "at": "2026-12-06T18:43:49Z"
    }
   ],
   "Jarvis": [
@@ -283,13 +283,13 @@
   "Reel": 1752,
   "Cut": 1591,
   "Stage": 1608,
-  "Sieve": 1741,
+  "Sieve": 1742,
   "Angle": 1219,
-  "Dork Scouts": 22845,
+  "Dork Scouts": 22851,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T18:15:15Z",
+ "last_activity": "2026-12-06T18:43:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
