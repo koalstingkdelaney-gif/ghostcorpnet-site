@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T10:57:57.513105Z",
+ "generated_at": "2026-12-06T11:13:06.334079Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 391,
-  "ideas_total": 566,
+  "ideas_built": 392,
+  "ideas_total": 567,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act: The 48-Hour Incident\u2026",
+   "text": "Filed invention: EU AI Act: The 48-Hour Incident Response Audit Kit",
+   "at": "2026-12-06T11:00:36Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act: Automated Governance\u2026",
+   "text": "Filed invention: EU AI Act: Automated Governance & Logging Compliance Kit",
+   "at": "2026-12-06T11:00:21Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: The EU AI Act Incident Triage &\u2026",
+   "text": "Filed invention: The EU AI Act Incident Triage & Evidence Pack",
+   "at": "2026-12-06T11:00:07Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: The EU AI Act Incident Triage &\u2026",
+   "text": "Filed invention: The EU AI Act Incident Triage & Evidence Pack",
+   "at": "2026-12-06T10:59:57Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Risk Assessment & Regul\u2026",
+   "text": "Filed invention: AI Agent Risk Assessment & Regulatory Readiness Scorecard",
+   "at": "2026-12-06T10:59:50Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Ghost Protocol: Zero-Instrumenta\u2026",
@@ -28,36 +58,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready Template",
    "at": "2026-12-06T10:29:00Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Incident Response: Aut\u2026",
-   "text": "Filed invention: EU AI Act Incident Response: Automated Evidence Vault",
-   "at": "2026-12-06T09:53:53Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Incident Response \"Bla\u2026",
-   "text": "Filed invention: EU AI Act Incident Response \"Black Box\" CLI",
-   "at": "2026-12-06T09:53:47Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Incident Forensics Kit\u2026",
-   "text": "Filed invention: EU AI Act Incident Forensics Kit: Automated Evidence Capture CLI",
-   "at": "2026-12-06T09:53:38Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Incident Response: For\u2026",
-   "text": "Filed invention: EU AI Act Incident Response: Forensic Audit CLI",
-   "at": "2026-12-06T09:53:33Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Incident Forensics Kit\u2026",
-   "text": "Filed invention: EU AI Act Incident Forensics Kit: Automated Evidence Capture CLI",
-   "at": "2026-12-06T09:53:27Z"
   },
   {
    "bot": "Lexicon",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Risk Assessment & Regulatory Readiness Scorecard",
+    "at": "2026-12-06T10:59:50Z"
+   },
+   {
     "title": "EU AI Act Incident Forensics Kit: Automated Evidence Captur\u2026",
     "at": "2026-12-06T09:53:27Z"
    },
    {
     "title": "EU AI Act CI/CD Compliance Gatekeeper: Automated Evidence S\u2026",
     "at": "2026-12-06T08:51:46Z"
-   },
-   {
-    "title": "EU AI Act Agent Evidence Forge \u2014 CI/CD-Native Audit Artifac\u2026",
-    "at": "2026-12-06T07:47:17Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "The EU AI Act Incident Triage & Evidence Pack",
+    "at": "2026-12-06T10:59:57Z"
+   },
    {
     "title": "EU AI Act Incident Response: Forensic Audit CLI",
     "at": "2026-12-06T09:53:33Z"
@@ -109,10 +113,6 @@
    {
     "title": "EU AI Act Agent-Risk Profiler",
     "at": "2026-12-06T08:51:51Z"
-   },
-   {
-    "title": "EU AI Act Article 12/20 Evidence Pack for AI Agent Deployme\u2026",
-    "at": "2026-12-06T06:53:25Z"
    }
   ],
   "Lexicon": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "The EU AI Act Incident Triage & Evidence Pack",
+    "at": "2026-12-06T11:00:07Z"
+   },
+   {
     "title": "EU AI Act Incident Forensics Kit: Automated Evidence Captur\u2026",
     "at": "2026-12-06T09:53:38Z"
    },
    {
     "title": "EU AI Act Agent-Risk Profiler: Automated Compliance Kit",
     "at": "2026-12-06T08:51:58Z"
-   },
-   {
-    "title": "EU AI Act Article 12/11/20 Evidence Bundle \u2014 CI/CD-Native A\u2026",
-    "at": "2026-12-06T07:48:15Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act: Automated Governance & Logging Compliance Kit",
+    "at": "2026-12-06T11:00:21Z"
+   },
+   {
     "title": "EU AI Act Incident Response \"Black Box\" CLI",
     "at": "2026-12-06T09:53:47Z"
    },
    {
     "title": "EU AI Act Incident Evidence Collector \u2014 CI/CD-Native Runboo\u2026",
     "at": "2026-12-06T08:52:13Z"
-   },
-   {
-    "title": "EU AI Act Compliance Dashboard",
-    "at": "2026-12-06T05:47:50Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act: The 48-Hour Incident Response Audit Kit",
+    "at": "2026-12-06T11:00:36Z"
+   },
+   {
     "title": "EU AI Act Incident Response: Automated Evidence Vault",
     "at": "2026-12-06T09:53:53Z"
    },
    {
     "title": "EU AI Act Incident Response: Automated Evidence Vault",
     "at": "2026-12-06T08:52:21Z"
-   },
-   {
-    "title": "EU AI Act Agent Incident Response Kit \u2014 $49 Gumroad Download",
-    "at": "2026-12-06T06:54:47Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1677,
-  "Forge": 1959,
-  "Vesper": 1649,
+  "Forge": 1960,
+  "Vesper": 1650,
   "Lexicon": 1642,
   "Ultron": 1332,
-  "Reel": 1745,
+  "Reel": 1746,
   "Cut": 1587,
-  "Stage": 1601,
+  "Stage": 1602,
   "Sieve": 1736,
-  "Angle": 1213,
+  "Angle": 1214,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T10:54:44Z",
+ "last_activity": "2026-12-06T11:00:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
