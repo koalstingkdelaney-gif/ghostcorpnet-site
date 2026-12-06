@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T17:15:26.904315Z",
+ "generated_at": "2026-12-06T17:30:40.881699Z",
  "metrics": {
-  "leads_total": 24648,
-  "leads_today": 19,
+  "leads_total": 24654,
+  "leads_today": 25,
   "ideas_built": 403,
   "ideas_total": 581,
   "outreach_sent_total": 1190,
@@ -12,10 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Article 71 Evidence Packager",
+   "text": "Filed invention: Article 71 Evidence Packager",
+   "at": "2026-12-06T17:28:20Z"
+  },
+  {
    "bot": "Dork Scouts",
-   "label": "Filed lead: GlobalizeWe",
-   "text": "Filed lead: GlobalizeWe",
-   "at": "2026-12-06T17:13:44Z"
+   "label": "Filed lead: Southwest Electrolysis & Spa",
+   "text": "Filed lead: Southwest Electrolysis & Spa",
+   "at": "2026-12-06T17:16:59Z"
   },
   {
    "bot": "Angle",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Incident Response & Di\u2026",
    "text": "Filed invention: EU AI Act Incident Response & Disclosure Kit",
    "at": "2026-12-06T16:32:40Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Evidence Vault \u2014 No-Co\u2026",
-   "text": "Filed invention: EU AI Act Evidence Vault \u2014 No-Code Compliance Artifact Generator",
-   "at": "2026-12-06T16:04:56Z"
   },
   {
    "bot": "Lexicon",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Article 71 Evidence Packager",
+    "at": "2026-12-06T17:28:20Z"
+   },
+   {
     "title": "EU AI Act Evidence Vault \u2014 No-Code Compliance Artifact Gene\u2026",
     "at": "2026-12-06T16:04:56Z"
    },
    {
     "title": "Agent Policy Decision Log (APDL)",
     "at": "2026-12-06T15:17:44Z"
-   },
-   {
-    "title": "AI Agent Runtime Enforcement Layer (AREL)",
-    "at": "2026-12-06T14:35:17Z"
    }
   ],
   "Reel": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Hardy & Butler",
-    "at": "2026-12-06T17:13:44Z"
+    "title": "Lead: Al Marino Inc.",
+    "at": "2026-12-06T17:16:59Z"
    },
    {
-    "title": "Lead: LIXMIX",
-    "at": "2026-12-06T17:13:44Z"
+    "title": "Lead: General Mechanix",
+    "at": "2026-12-06T17:16:59Z"
    },
    {
-    "title": "Lead: Little Arrows Candle",
-    "at": "2026-12-06T17:13:44Z"
+    "title": "Lead: Alpenglow Landscaping",
+    "at": "2026-12-06T17:16:59Z"
    }
   ],
   "Jarvis": [
@@ -279,17 +279,17 @@
   "Forge": 1965,
   "Vesper": 1654,
   "Lexicon": 1647,
-  "Ultron": 1335,
+  "Ultron": 1336,
   "Reel": 1751,
   "Cut": 1591,
   "Stage": 1607,
   "Sieve": 1741,
   "Angle": 1218,
-  "Dork Scouts": 22815,
+  "Dork Scouts": 22821,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T17:13:44Z",
+ "last_activity": "2026-12-06T17:28:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
