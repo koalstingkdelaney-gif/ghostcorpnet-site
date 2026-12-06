@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T15:23:45.777205Z",
+ "generated_at": "2026-12-06T15:38:54.433870Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 400,
-  "ideas_total": 576,
+  "ideas_built": 401,
+  "ideas_total": 577,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-to-Human Handoff Trigger L\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Trigger Library",
+   "at": "2026-12-06T15:27:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Audit-Ready Log Parser\u2026",
+   "text": "Filed invention: AI Agent Audit-Ready Log Parser Kit",
+   "at": "2026-12-06T15:26:57Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Human Handoff Trigger L\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Trigger Library",
+   "at": "2026-12-06T15:26:30Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Policy Decision Log (APDL)",
@@ -42,18 +60,6 @@
    "at": "2026-12-06T14:55:30Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Incident Response & Do\u2026",
-   "text": "Filed invention: EU AI Act Incident Response & Documentation Kit",
-   "at": "2026-12-06T14:24:49Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Governance Playb\u2026",
-   "text": "Filed invention: EU AI Act Agent Governance Playbook & Audit Templates",
-   "at": "2026-12-06T14:24:37Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
    "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
@@ -64,16 +70,14 @@
    "label": "Filed: AI Agent Spend & Permissions Aud\u2026",
    "text": "Filed invention: AI Agent Spend & Permissions Audit Kit",
    "at": "2026-12-06T13:50:21Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
-   "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
-   "at": "2026-12-06T13:19:06Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-to-Human Handoff Trigger Library",
+    "at": "2026-12-06T15:26:30Z"
+   },
    {
     "title": "EU AI Act: Automated Guardrail Configuration Suite",
     "at": "2026-12-06T13:19:06Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act: High-Risk Agent Compliance Mapper",
     "at": "2026-12-06T12:16:59Z"
-   },
-   {
-    "title": "The EU AI Act \"Fines Calculator\"",
-    "at": "2026-12-06T11:30:57Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Audit-Ready Log Parser Kit",
+    "at": "2026-12-06T15:26:57Z"
+   },
+   {
     "title": "EU AI Act Agent Governance Playbook & Audit Templates",
     "at": "2026-12-06T14:24:37Z"
    },
    {
     "title": "EU AI Act: Automated CI/CD Compliance Bridge",
     "at": "2026-12-06T12:17:24Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Compliance Mapper",
-    "at": "2026-12-06T11:31:19Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-to-Human Handoff Trigger Library",
+    "at": "2026-12-06T15:27:08Z"
+   },
+   {
     "title": "EU AI Act Incident Response & Documentation Kit",
     "at": "2026-12-06T14:24:49Z"
    },
    {
     "title": "EU AI Act: Automated Guardrail Configuration Suite",
     "at": "2026-12-06T13:19:31Z"
-   },
-   {
-    "title": "EU AI Act: Continuous Compliance Monitoring SaaS Playbook",
-    "at": "2026-12-06T11:31:27Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1680,
+  "Puck": 1681,
   "Forge": 1963,
   "Vesper": 1652,
   "Lexicon": 1646,
   "Ultron": 1334,
   "Reel": 1749,
-  "Cut": 1590,
+  "Cut": 1591,
   "Stage": 1605,
-  "Sieve": 1739,
+  "Sieve": 1740,
   "Angle": 1216,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T15:17:44Z",
+ "last_activity": "2026-12-06T15:27:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
