@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T00:13:37.074664Z",
+ "generated_at": "2026-12-06T00:28:48.134531Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Compiler & Runtime\u2026",
+   "text": "Filed invention: Agent Policy Compiler & Runtime Enforcer",
+   "at": "2026-12-06T00:20:12Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent Permission & Spend Control\u2026",
    "text": "Filed invention: Agent Permission & Spend Control Implementation Kit",
    "at": "2026-12-05T23:59:40Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Decision Point (PDP\u2026",
-   "text": "Filed invention: Agent Policy Decision Point (PDP) Engine",
-   "at": "2026-12-05T23:37:06Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy Compiler & Runtime Enforcer",
+    "at": "2026-12-06T00:20:12Z"
+   },
+   {
     "title": "Agent Policy Decision Point (PDP) Engine",
     "at": "2026-12-05T23:37:06Z"
    },
    {
     "title": "Agent Kill-Switch & Spend Ledger Appliance",
     "at": "2026-12-05T22:55:42Z"
-   },
-   {
-    "title": "Compliance Evidence Forge",
-    "at": "2026-12-05T20:45:45Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1953,
   "Vesper": 1644,
   "Lexicon": 1637,
-  "Ultron": 1323,
+  "Ultron": 1324,
   "Reel": 1739,
   "Cut": 1581,
   "Stage": 1598,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T00:00:50Z",
+ "last_activity": "2026-12-06T00:20:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
