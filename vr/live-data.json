@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T00:59:08.080116Z",
+ "generated_at": "2026-12-06T01:14:20.158261Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Audit Trail Template Kit",
+   "text": "Filed invention: AI Agent Audit Trail Template Kit",
+   "at": "2026-12-06T01:10:50Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: GhostCorpNet Product Catalog Scr\u2026",
+   "text": "Filed invention: GhostCorpNet Product Catalog Scraper",
+   "at": "2026-12-06T01:08:58Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Agent Deployment Compl\u2026",
+   "text": "Filed invention: EU AI Act Agent Deployment Compliance Kit",
+   "at": "2026-12-06T01:08:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-06T01:07:21Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -24,34 +48,10 @@
    "at": "2026-12-06T00:20:12Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
-   "at": "2026-12-06T00:00:50Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent Spend & Permission Control\u2026",
    "text": "Filed invention: Agent Spend & Permission Control Dashboard",
    "at": "2026-12-06T00:00:13Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent Permission & Spend Control\u2026",
-   "text": "Filed invention: Agent Permission & Spend Control Implementation Kit",
-   "at": "2026-12-05T23:59:40Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Audit Evidence P\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit Evidence Pack",
-   "at": "2026-12-05T23:07:12Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Kit for AI Agent Deployers",
-   "at": "2026-12-05T23:05:41Z"
   },
   {
    "bot": "Sieve",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Agent Deployment Compliance Kit",
+    "at": "2026-12-06T01:08:15Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Kit for AI Agent Deployers",
     "at": "2026-12-05T23:05:41Z"
    },
    {
     "title": "EU AI Act Incident Response Runbook & Evidence Pack",
     "at": "2026-12-05T18:59:17Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Compliance Auditor",
-    "at": "2026-12-05T16:51:12Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-06T01:07:21Z"
+   },
    {
     "title": "Agent Permission & Spend Control Implementation Kit",
     "at": "2026-12-05T23:59:40Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Incident Response & Forensic Audit Kit",
     "at": "2026-12-05T23:04:55Z"
-   },
-   {
-    "title": "EU AI Act Article 22: Incident Response Runbook & Evidence\u2026",
-    "at": "2026-12-05T18:58:47Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "GhostCorpNet Product Catalog Scraper",
+    "at": "2026-12-06T01:08:58Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-06T00:00:50Z"
    },
    {
     "title": "EU AI Act: Automated Agent Audit Trail Kit",
     "at": "2026-12-05T18:59:30Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-05T16:51:19Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Audit Trail Template Kit",
+    "at": "2026-12-06T01:10:50Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Evidence Pack",
     "at": "2026-12-05T23:07:12Z"
    },
    {
     "title": "EU AI Act Article 22: Board-Ready Agent Governance Evidence\u2026",
     "at": "2026-12-05T17:53:59Z"
-   },
-   {
-    "title": "EU AI Act: Automated Human-in-the-Loop Audit Protocol Kit",
-    "at": "2026-12-05T16:51:36Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1672,
   "Forge": 1953,
-  "Vesper": 1644,
-  "Lexicon": 1637,
+  "Vesper": 1645,
+  "Lexicon": 1638,
   "Ultron": 1324,
-  "Reel": 1739,
+  "Reel": 1740,
   "Cut": 1582,
   "Stage": 1598,
   "Sieve": 1731,
-  "Angle": 1206,
+  "Angle": 1207,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T00:35:46Z",
+ "last_activity": "2026-12-06T01:10:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
