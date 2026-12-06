@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T06:14:25.834500Z",
+ "generated_at": "2026-12-06T06:29:34.826875Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 382,
-  "ideas_total": 556,
+  "ideas_built": 383,
+  "ideas_total": 557,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Audit Trail & Incident\u2026",
+   "text": "Filed invention: AI Agent Audit Trail & Incident Response Kit",
+   "at": "2026-12-06T06:21:42Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Compliance Playbook Ki\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Permissions & Spend Gov\u2026",
    "text": "Filed invention: AI Agent Permissions & Spend Governance Kit",
    "at": "2026-12-06T05:46:17Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Audit Trail Automation\u2026",
-   "text": "Filed invention: AI Agent Audit Trail Automation Pack",
-   "at": "2026-12-06T05:28:43Z"
   },
   {
    "bot": "Cut",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Audit Trail & Incident Response Kit",
+    "at": "2026-12-06T06:21:42Z"
+   },
+   {
     "title": "AI Agent Audit Trail Automation Pack",
     "at": "2026-12-06T05:28:43Z"
    },
    {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-05T21:46:51Z"
-   },
-   {
-    "title": "AI Agent Mesh Governance Kit",
-    "at": "2026-12-05T19:34:33Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1742,
   "Cut": 1583,
   "Stage": 1599,
-  "Sieve": 1732,
+  "Sieve": 1733,
   "Angle": 1210,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T05:48:21Z",
+ "last_activity": "2026-12-06T06:21:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
