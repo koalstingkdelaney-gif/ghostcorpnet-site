@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T03:25:48.382490Z",
+ "generated_at": "2026-12-06T03:41:11.003689Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 377,
-  "ideas_total": 550,
+  "ideas_built": 378,
+  "ideas_total": 551,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend\u2011Kill Switch Kit",
+   "text": "Filed invention: AI Agent Spend\u2011Kill Switch Kit",
+   "at": "2026-12-06T03:36:44Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Policy Enforcement Gateway",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook Pack",
    "at": "2026-12-06T03:03:55Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 9 Risk Managem\u2026",
-   "text": "Filed invention: EU AI Act Article 9 Risk Management System Kit",
-   "at": "2026-12-06T02:29:07Z"
   },
   {
    "bot": "Reel",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend\u2011Kill Switch Kit",
+    "at": "2026-12-06T03:36:44Z"
+   },
+   {
     "title": "EU AI Act Article 9 Risk Management System Kit",
     "at": "2026-12-06T02:29:07Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Checklist & Log",
     "at": "2026-12-06T01:41:42Z"
-   },
-   {
-    "title": "EU AI Act: Article 22 Liability Risk Calculator",
-    "at": "2026-12-05T19:32:21Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1674,
+  "Puck": 1675,
   "Forge": 1954,
   "Vesper": 1646,
   "Lexicon": 1639,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T03:09:05Z",
+ "last_activity": "2026-12-06T03:36:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
