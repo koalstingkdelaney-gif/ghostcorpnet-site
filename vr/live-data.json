@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T23:07:53.485990Z",
+ "generated_at": "2026-12-06T23:23:02.709928Z",
  "metrics": {
-  "leads_total": 24801,
-  "leads_today": 172,
+  "leads_total": 24813,
+  "leads_today": 184,
   "ideas_built": 412,
-  "ideas_total": 604,
+  "ideas_total": 605,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Golden Eagle Roofing",
+   "text": "Filed lead: Golden Eagle Roofing",
+   "at": "2026-12-06T23:14:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent Action Audit Trail Generat\u2026",
    "text": "Filed invention: Agent Action Audit Trail Generator",
    "at": "2026-12-06T22:59:00Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Endodontic Associates PC",
-   "text": "Filed lead: Endodontic Associates PC",
-   "at": "2026-12-06T22:45:17Z"
   },
   {
    "bot": "Ultron",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Pavers Plus Landscape Construction",
-    "at": "2026-12-06T22:45:17Z"
+    "title": "Lead: Avella's Lawn Care",
+    "at": "2026-12-06T23:14:40Z"
    },
    {
-    "title": "Lead: Paul's Auto Repair",
-    "at": "2026-12-06T22:45:17Z"
+    "title": "Lead: Vargas Curb",
+    "at": "2026-12-06T23:14:40Z"
    },
    {
-    "title": "Lead: Keady Landscaping",
-    "at": "2026-12-06T22:45:17Z"
+    "title": "Lead: Badger Roofing of Wisconsin",
+    "at": "2026-12-06T23:14:40Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1612,
   "Sieve": 1745,
   "Angle": 1224,
-  "Dork Scouts": 22953,
+  "Dork Scouts": 22965,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T23:00:35Z",
+ "last_activity": "2026-12-06T23:14:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
