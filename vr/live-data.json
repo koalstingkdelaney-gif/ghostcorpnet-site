@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T10:27:37.351020Z",
+ "generated_at": "2026-12-06T10:42:48.455026Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 390,
-  "ideas_total": 565,
+  "ideas_built": 391,
+  "ideas_total": 566,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Incident Response: The\u2026",
+   "text": "Filed invention: EU AI Act Incident Response: The CTO\u2019s Audit-Ready Playbook",
+   "at": "2026-12-06T10:29:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready Template",
+   "at": "2026-12-06T10:29:00Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Compliance Automation\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: EU AI Act Incident Response \"Evi\u2026",
    "text": "Filed invention: EU AI Act Incident Response \"Evidence-in-a-Box\" CLI",
    "at": "2026-12-06T09:53:21Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act \"Human-in-the-Loop\" Ov\u2026",
-   "text": "Filed invention: EU AI Act \"Human-in-the-Loop\" Oversight Logger",
-   "at": "2026-12-06T09:22:59Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act \"Compliance-as-Code\" R\u2026",
-   "text": "Filed invention: EU AI Act \"Compliance-as-Code\" Remediation Kit",
-   "at": "2026-12-06T09:22:50Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready\u2026",
+    "at": "2026-12-06T10:29:00Z"
+   },
+   {
     "title": "EU AI Act \"Compliance-as-Code\" Remediation Kit",
     "at": "2026-12-06T09:22:50Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook: AI Agent Edition",
     "at": "2026-12-06T08:21:11Z"
-   },
-   {
-    "title": "AI Agent Spend & Permissions Guardrails \u2014 CI/CD-Native Poli\u2026",
-    "at": "2026-12-06T07:27:01Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Incident Response: The CTO\u2019s Audit-Ready Playbook",
+    "at": "2026-12-06T10:29:08Z"
+   },
+   {
     "title": "EU AI Act \"Human-in-the-Loop\" Oversight Logger",
     "at": "2026-12-06T09:22:59Z"
    },
    {
     "title": "EU AI Act Agent Compliance Evidence Generator \u2014 CI/CD-Nativ\u2026",
     "at": "2026-12-06T07:27:28Z"
-   },
-   {
-    "title": "AI Agent Audit Trail & Incident Response Kit",
-    "at": "2026-12-06T06:21:42Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1642,
   "Ultron": 1331,
   "Reel": 1745,
-  "Cut": 1586,
+  "Cut": 1587,
   "Stage": 1601,
-  "Sieve": 1735,
+  "Sieve": 1736,
   "Angle": 1213,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T10:13:07Z",
+ "last_activity": "2026-12-06T10:29:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
