@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T13:45:58.774713Z",
+ "generated_at": "2026-12-06T13:52:42.346751Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 396,
-  "ideas_total": 572,
+  "ideas_built": 397,
+  "ideas_total": 573,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
+   "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
+   "at": "2026-12-06T13:50:38Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Permissions Aud\u2026",
+   "text": "Filed invention: AI Agent Spend & Permissions Audit Kit",
+   "at": "2026-12-06T13:50:29Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend & Permissions Aud\u2026",
+   "text": "Filed invention: AI Agent Spend & Permissions Audit Kit",
+   "at": "2026-12-06T13:50:21Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent Transparency Mid\u2026",
+   "text": "Filed invention: EU AI Act Agent Transparency Middleware",
+   "at": "2026-12-06T13:50:10Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Permission & Spend Audi\u2026",
+   "text": "Filed invention: AI Agent Permission & Spend Audit Framework",
+   "at": "2026-12-06T13:49:51Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
@@ -24,46 +54,16 @@
    "at": "2026-12-06T13:19:06Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act: Agent Deployment Comp\u2026",
-   "text": "Filed invention: EU AI Act: Agent Deployment Compliance Pack",
-   "at": "2026-12-06T12:48:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act: Agent Audit-Trail Gen\u2026",
-   "text": "Filed invention: EU AI Act: Agent Audit-Trail Generator",
-   "at": "2026-12-06T12:48:33Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Audit-Log Generator",
    "text": "Filed invention: AI Agent Audit-Log Generator",
    "at": "2026-12-06T12:48:29Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend & Permissions Das\u2026",
-   "text": "Filed invention: AI Agent Spend & Permissions Dashboard",
-   "at": "2026-12-06T12:48:26Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act: Automated Audit-Trail\u2026",
-   "text": "Filed invention: EU AI Act: Automated Audit-Trail Integration Kit",
-   "at": "2026-12-06T12:48:23Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: EU AI Act: Automated CI/CD Compl\u2026",
    "text": "Filed invention: EU AI Act: Automated CI/CD Compliance Bridge",
    "at": "2026-12-06T12:17:24Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act: High-Risk Agent Deplo\u2026",
-   "text": "Filed invention: EU AI Act: High-Risk Agent Deployment & Liability Shield",
-   "at": "2026-12-06T11:46:48Z"
   },
   {
    "bot": "Ultron",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Agent Transparency Middleware",
+    "at": "2026-12-06T13:50:10Z"
+   },
+   {
     "title": "AI Agent Spend & Permissions Dashboard",
     "at": "2026-12-06T12:48:26Z"
    },
    {
     "title": "AI Agent Risk Assessment & Regulatory Readiness Scorecard",
     "at": "2026-12-06T10:59:50Z"
-   },
-   {
-    "title": "EU AI Act Incident Forensics Kit: Automated Evidence Captur\u2026",
-    "at": "2026-12-06T09:53:27Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Permission & Spend Audit Framework",
+    "at": "2026-12-06T13:49:51Z"
+   },
+   {
     "title": "EU AI Act: Automated Audit-Trail Integration Kit",
     "at": "2026-12-06T12:48:23Z"
    },
    {
     "title": "EU AI Act: Agent Lifecycle Governance & Audit Log Playbook",
     "at": "2026-12-06T11:45:56Z"
-   },
-   {
-    "title": "EU AI Act Incident Response \"Evidence-in-a-Box\" CLI",
-    "at": "2026-12-06T09:53:21Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend & Permissions Audit Kit",
+    "at": "2026-12-06T13:50:21Z"
+   },
+   {
     "title": "EU AI Act: Agent Audit-Trail Generator",
     "at": "2026-12-06T12:48:33Z"
    },
    {
     "title": "The EU AI Act Agent Governance & Audit Trail Blueprint",
     "at": "2026-12-06T11:46:11Z"
-   },
-   {
-    "title": "The EU AI Act Incident Triage & Evidence Pack",
-    "at": "2026-12-06T11:00:07Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Permissions Audit Kit",
+    "at": "2026-12-06T13:50:29Z"
+   },
+   {
     "title": "EU AI Act: Agent Deployment Compliance Pack",
     "at": "2026-12-06T12:48:39Z"
    },
    {
     "title": "EU AI Act: Automated Governance & Logging Compliance Kit",
     "at": "2026-12-06T11:00:21Z"
-   },
-   {
-    "title": "EU AI Act Incident Response \"Black Box\" CLI",
-    "at": "2026-12-06T09:53:47Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act: Automated Guardrail Configuration Suite",
+    "at": "2026-12-06T13:50:38Z"
+   },
+   {
     "title": "EU AI Act: High-Risk Agent Deployment & Liability Shield",
     "at": "2026-12-06T11:46:48Z"
    },
    {
     "title": "EU AI Act: The 48-Hour Incident Response Audit Kit",
     "at": "2026-12-06T11:00:36Z"
-   },
-   {
-    "title": "EU AI Act Incident Response: Automated Evidence Vault",
-    "at": "2026-12-06T09:53:53Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1680,
-  "Forge": 1961,
+  "Forge": 1962,
   "Vesper": 1651,
-  "Lexicon": 1644,
+  "Lexicon": 1645,
   "Ultron": 1332,
-  "Reel": 1748,
+  "Reel": 1749,
   "Cut": 1589,
-  "Stage": 1603,
+  "Stage": 1604,
   "Sieve": 1738,
-  "Angle": 1215,
+  "Angle": 1216,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T13:19:31Z",
+ "last_activity": "2026-12-06T13:50:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
