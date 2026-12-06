@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-05T23:54:45.351697Z",
+ "generated_at": "2026-12-06T00:13:37.074664Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 374,
-  "ideas_total": 545,
+  "ideas_built": 375,
+  "ideas_total": 546,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
+   "at": "2026-12-06T00:00:50Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Spend & Permission Control\u2026",
+   "text": "Filed invention: Agent Spend & Permission Control Dashboard",
+   "at": "2026-12-06T00:00:13Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Permission & Spend Control\u2026",
+   "text": "Filed invention: Agent Permission & Spend Control Implementation Kit",
+   "at": "2026-12-05T23:59:40Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Policy Decision Point (PDP\u2026",
@@ -30,18 +48,6 @@
    "at": "2026-12-05T23:05:41Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Multi-Agent Mesh Governance Play\u2026",
-   "text": "Filed invention: Multi-Agent Mesh Governance Playbook",
-   "at": "2026-12-05T23:05:14Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response & For\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Forensic Audit Kit",
-   "at": "2026-12-05T23:04:55Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend & Permission Gove\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Permission Audit Kit",
    "text": "Filed invention: AI Agent Permission Audit Kit",
    "at": "2026-12-05T19:00:06Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act: Automated Agent Audit\u2026",
-   "text": "Filed invention: EU AI Act: Automated Agent Audit Trail Kit",
-   "at": "2026-12-05T18:59:30Z"
   },
   {
    "bot": "Cut",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent Spend & Permission Control Dashboard",
+    "at": "2026-12-06T00:00:13Z"
+   },
+   {
     "title": "Multi-Agent Mesh Governance Playbook",
     "at": "2026-12-05T23:05:14Z"
    },
    {
     "title": "EU AI Act Article 5 Prohibited AI Practices Compliance Play\u2026",
     "at": "2026-12-05T21:55:14Z"
-   },
-   {
-    "title": "Agent-to-Human Escalation Logic Framework",
-    "at": "2026-12-05T18:58:55Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Permission & Spend Control Implementation Kit",
+    "at": "2026-12-05T23:59:40Z"
+   },
+   {
     "title": "AI Agent Incident Response & Forensic Audit Kit",
     "at": "2026-12-05T23:04:55Z"
    },
    {
     "title": "EU AI Act Article 22: Incident Response Runbook & Evidence\u2026",
     "at": "2026-12-05T18:58:47Z"
-   },
-   {
-    "title": "AI Agent Liability Shield: Documentation & Forensic Evidenc\u2026",
-    "at": "2026-12-05T17:52:18Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Runbook Kit",
+    "at": "2026-12-06T00:00:50Z"
+   },
+   {
     "title": "EU AI Act: Automated Agent Audit Trail Kit",
     "at": "2026-12-05T18:59:30Z"
    },
    {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-05T16:51:19Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-05T15:47:30Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1672,
-  "Forge": 1952,
+  "Forge": 1953,
   "Vesper": 1644,
-  "Lexicon": 1636,
+  "Lexicon": 1637,
   "Ultron": 1323,
-  "Reel": 1738,
+  "Reel": 1739,
   "Cut": 1581,
   "Stage": 1598,
   "Sieve": 1731,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-05T23:37:06Z",
+ "last_activity": "2026-12-06T00:00:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
