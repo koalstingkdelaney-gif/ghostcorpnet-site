@@ -1,27 +1,27 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T17:30:40.881699Z",
+ "generated_at": "2026-12-06T17:45:56.880141Z",
  "metrics": {
-  "leads_total": 24654,
-  "leads_today": 25,
-  "ideas_built": 403,
-  "ideas_total": 581,
+  "leads_total": 24666,
+  "leads_today": 37,
+  "ideas_built": 404,
+  "ideas_total": 583,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: TexSun Heat & Air Inc.",
+   "text": "Filed lead: TexSun Heat & Air Inc.",
+   "at": "2026-12-06T17:44:15Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Article 71 Evidence Packager",
    "text": "Filed invention: Article 71 Evidence Packager",
    "at": "2026-12-06T17:28:20Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Southwest Electrolysis & Spa",
-   "text": "Filed lead: Southwest Electrolysis & Spa",
-   "at": "2026-12-06T17:16:59Z"
   },
   {
    "bot": "Angle",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Al Marino Inc.",
-    "at": "2026-12-06T17:16:59Z"
+    "title": "Lead: Goff Heating Air Conditioning & Plumbing",
+    "at": "2026-12-06T17:44:15Z"
    },
    {
-    "title": "Lead: General Mechanix",
-    "at": "2026-12-06T17:16:59Z"
+    "title": "Lead: TexSun Heat & Air Inc.",
+    "at": "2026-12-06T17:44:15Z"
    },
    {
-    "title": "Lead: Alpenglow Landscaping",
-    "at": "2026-12-06T17:16:59Z"
+    "title": "Lead: Central Air & Refrigeration",
+    "at": "2026-12-06T17:43:57Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1607,
   "Sieve": 1741,
   "Angle": 1218,
-  "Dork Scouts": 22821,
+  "Dork Scouts": 22833,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T17:28:20Z",
+ "last_activity": "2026-12-06T17:44:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
