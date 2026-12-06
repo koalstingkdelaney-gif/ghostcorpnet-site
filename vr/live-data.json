@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T13:15:38.740464Z",
+ "generated_at": "2026-12-06T13:30:48.740935Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 395,
-  "ideas_total": 571,
+  "ideas_built": 396,
+  "ideas_total": 572,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
+   "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
+   "at": "2026-12-06T13:19:31Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
+   "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
+   "at": "2026-12-06T13:19:06Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act: Agent Deployment Comp\u2026",
@@ -48,22 +60,10 @@
    "at": "2026-12-06T12:17:24Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act: High-Risk Agent Compl\u2026",
-   "text": "Filed invention: EU AI Act: High-Risk Agent Compliance Mapper",
-   "at": "2026-12-06T12:16:59Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act: High-Risk Agent Deplo\u2026",
    "text": "Filed invention: EU AI Act: High-Risk Agent Deployment & Liability Shield",
    "at": "2026-12-06T11:46:48Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act: Continuous Compliance\u2026",
-   "text": "Filed invention: EU AI Act: Continuous Compliance Monitoring SaaS Playbook",
-   "at": "2026-12-06T11:31:27Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act: Automated Guardrail Configuration Suite",
+    "at": "2026-12-06T13:19:06Z"
+   },
+   {
     "title": "EU AI Act: High-Risk Agent Compliance Mapper",
     "at": "2026-12-06T12:16:59Z"
    },
    {
     "title": "The EU AI Act \"Fines Calculator\"",
     "at": "2026-12-06T11:30:57Z"
-   },
-   {
-    "title": "EU AI Act \"Kill-Switch\" Auditor: Automated Deployment Block\u2026",
-    "at": "2026-12-06T09:22:30Z"
    }
   ],
   "Forge": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act: Automated Guardrail Configuration Suite",
+    "at": "2026-12-06T13:19:31Z"
+   },
+   {
     "title": "EU AI Act: Continuous Compliance Monitoring SaaS Playbook",
     "at": "2026-12-06T11:31:27Z"
    },
    {
     "title": "EU AI Act Incident Response: The CTO\u2019s Audit-Ready Playbook",
     "at": "2026-12-06T10:29:08Z"
-   },
-   {
-    "title": "EU AI Act \"Human-in-the-Loop\" Oversight Logger",
-    "at": "2026-12-06T09:22:59Z"
    }
   ],
   "Angle": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1679,
+  "Puck": 1680,
   "Forge": 1961,
   "Vesper": 1651,
   "Lexicon": 1644,
@@ -251,13 +251,13 @@
   "Reel": 1748,
   "Cut": 1589,
   "Stage": 1603,
-  "Sieve": 1737,
+  "Sieve": 1738,
   "Angle": 1215,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T12:48:39Z",
+ "last_activity": "2026-12-06T13:19:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
