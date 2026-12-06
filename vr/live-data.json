@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T18:14:00.672210Z",
+ "generated_at": "2026-12-06T18:29:10.542118Z",
  "metrics": {
-  "leads_total": 24672,
-  "leads_today": 43,
+  "leads_total": 24681,
+  "leads_today": 52,
   "ideas_built": 404,
   "ideas_total": 585,
   "outreach_sent_total": 1190,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Wiggly Whims",
-   "text": "Filed lead: Wiggly Whims",
-   "at": "2026-12-06T18:13:38Z"
+   "label": "Filed lead: Unlimited Landscape Service\u2026",
+   "text": "Filed lead: Unlimited Landscape Services Inc",
+   "at": "2026-12-06T18:15:15Z"
   },
   {
    "bot": "Angle",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Christinexploring",
-    "at": "2026-12-06T18:13:38Z"
+    "title": "Lead: RM Landscaping and Bobcat Services",
+    "at": "2026-12-06T18:15:15Z"
    },
    {
-    "title": "Lead: Faye Wilde Education",
-    "at": "2026-12-06T18:13:38Z"
+    "title": "Lead: Grass Roots Landscapes",
+    "at": "2026-12-06T18:15:15Z"
    },
    {
-    "title": "Lead: A Foundery",
-    "at": "2026-12-06T18:13:38Z"
+    "title": "Lead: Proflow Exteriors",
+    "at": "2026-12-06T18:15:15Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1608,
   "Sieve": 1741,
   "Angle": 1219,
-  "Dork Scouts": 22839,
+  "Dork Scouts": 22845,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T18:13:38Z",
+ "last_activity": "2026-12-06T18:15:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
