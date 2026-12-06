@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T12:14:53.598878Z",
+ "generated_at": "2026-12-06T12:30:02.567408Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 393,
-  "ideas_total": 569,
+  "ideas_built": 394,
+  "ideas_total": 570,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act: Automated CI/CD Compl\u2026",
+   "text": "Filed invention: EU AI Act: Automated CI/CD Compliance Bridge",
+   "at": "2026-12-06T12:17:24Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act: High-Risk Agent Compl\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Compliance Mapper",
+   "at": "2026-12-06T12:16:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act: High-Risk Agent Deplo\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: EU AI Act: Continuous Compliance\u2026",
    "text": "Filed invention: EU AI Act: Continuous Compliance Monitoring SaaS Playbook",
    "at": "2026-12-06T11:31:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act: High-Risk Agent Compl\u2026",
-   "text": "Filed invention: EU AI Act: High-Risk Agent Compliance Mapper",
-   "at": "2026-12-06T11:31:19Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: The EU AI Act \"Fines Calculator\"",
-   "text": "Filed invention: The EU AI Act \"Fines Calculator\"",
-   "at": "2026-12-06T11:30:57Z"
   },
   {
    "bot": "Stage",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act: High-Risk Agent Compliance Mapper",
+    "at": "2026-12-06T12:16:59Z"
+   },
+   {
     "title": "The EU AI Act \"Fines Calculator\"",
     "at": "2026-12-06T11:30:57Z"
    },
    {
     "title": "EU AI Act \"Kill-Switch\" Auditor: Automated Deployment Block\u2026",
     "at": "2026-12-06T09:22:30Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Pack",
-    "at": "2026-12-06T07:25:27Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act: Automated CI/CD Compliance Bridge",
+    "at": "2026-12-06T12:17:24Z"
+   },
+   {
     "title": "EU AI Act: High-Risk Agent Compliance Mapper",
     "at": "2026-12-06T11:31:19Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready\u2026",
     "at": "2026-12-06T10:29:00Z"
-   },
-   {
-    "title": "EU AI Act \"Compliance-as-Code\" Remediation Kit",
-    "at": "2026-12-06T09:22:50Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1678,
+  "Puck": 1679,
   "Forge": 1960,
   "Vesper": 1650,
   "Lexicon": 1643,
   "Ultron": 1332,
   "Reel": 1747,
-  "Cut": 1588,
+  "Cut": 1589,
   "Stage": 1602,
   "Sieve": 1737,
   "Angle": 1215,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T11:46:48Z",
+ "last_activity": "2026-12-06T12:17:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
