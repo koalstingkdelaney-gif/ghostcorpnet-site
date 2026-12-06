@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T22:52:46.196703Z",
+ "generated_at": "2026-12-06T23:07:53.485990Z",
  "metrics": {
   "leads_total": 24801,
   "leads_today": 172,
-  "ideas_built": 411,
-  "ideas_total": 603,
+  "ideas_built": 412,
+  "ideas_total": 604,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Kit",
+   "at": "2026-12-06T23:00:35Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
+   "text": "Filed invention: Multi-Agent LLM Budget Governor & Rate-Limit Guardrail Kit",
+   "at": "2026-12-06T23:00:15Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Action Audit Trail Generat\u2026",
+   "text": "Filed invention: Agent Action Audit Trail Generator",
+   "at": "2026-12-06T22:59:00Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Endodontic Associates PC",
@@ -42,18 +60,6 @@
    "at": "2026-12-06T22:26:07Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Oversight E\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Oversight Evidence Kit",
-   "at": "2026-12-06T21:55:15Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Risk Tier Audit Automa\u2026",
-   "text": "Filed invention: EU AI Act Risk Tier Audit Automated Runner",
-   "at": "2026-12-06T21:54:49Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Autonomous AI Agent Fail-Stop &\u2026",
    "text": "Filed invention: Autonomous AI Agent Fail-Stop & State Recovery Kit",
@@ -70,12 +76,6 @@
    "label": "Filed: Multi-Agent LLM Token Budget & P\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Budget & Permission Governor",
    "at": "2026-12-06T21:07:26Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Permission Guardrails Kit",
-   "at": "2026-12-06T21:07:20Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent Action Audit Trail Generator",
+    "at": "2026-12-06T22:59:00Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Permission Guardrails Kit",
     "at": "2026-12-06T21:07:20Z"
    },
    {
     "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
     "at": "2026-12-06T19:01:55Z"
-   },
-   {
-    "title": "EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
-    "at": "2026-12-06T17:59:21Z"
    }
   ],
   "Vesper": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent LLM Budget Governor & Rate-Limit Guardrail Kit",
+    "at": "2026-12-06T23:00:15Z"
+   },
+   {
     "title": "EU AI Act Risk Tier Audit Automated Runner",
     "at": "2026-12-06T21:54:49Z"
    },
    {
     "title": "Production AI Agent Guardrail & Permission Audit Kit",
     "at": "2026-12-06T21:07:44Z"
-   },
-   {
-    "title": "Autonomous Agent Fleet Cost & Token Burn Governor",
-    "at": "2026-12-06T19:02:14Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
+    "at": "2026-12-06T23:00:35Z"
+   },
+   {
     "title": "EU AI Act Article 14 Oversight Evidence Kit",
     "at": "2026-12-06T21:55:15Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Compliance Toolkit",
     "at": "2026-12-06T21:07:56Z"
-   },
-   {
-    "title": "Local-First AI Agent Audit Trail Verifier",
-    "at": "2026-12-06T20:05:29Z"
    }
   ],
   "Dork Scouts": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1685,
-  "Forge": 1968,
+  "Forge": 1969,
   "Vesper": 1658,
   "Lexicon": 1649,
   "Ultron": 1339,
   "Reel": 1756,
   "Cut": 1595,
-  "Stage": 1611,
+  "Stage": 1612,
   "Sieve": 1745,
-  "Angle": 1223,
+  "Angle": 1224,
   "Dork Scouts": 22953,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T22:45:17Z",
+ "last_activity": "2026-12-06T23:00:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
