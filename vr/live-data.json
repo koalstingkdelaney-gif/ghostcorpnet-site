@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T22:37:38.684124Z",
+ "generated_at": "2026-12-06T22:52:46.196703Z",
  "metrics": {
-  "leads_total": 24789,
-  "leads_today": 160,
+  "leads_total": 24801,
+  "leads_today": 172,
   "ideas_built": 411,
-  "ideas_total": 602,
+  "ideas_total": 603,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Endodontic Associates PC",
+   "text": "Filed lead: Endodontic Associates PC",
+   "at": "2026-12-06T22:45:17Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Crash-Evidence Engine: Automated\u2026",
+   "text": "Filed invention: Crash-Evidence Engine: Automated Fault-Injection & Recovery Audit Kit",
+   "at": "2026-12-06T22:38:18Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: EU AI Act Article 14 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 14 Compliance Kit: Human Oversight Runbook & Evidence Pack",
    "at": "2026-12-06T22:26:07Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Advanced Heating, Inc.",
-   "text": "Filed lead: Advanced Heating, Inc.",
-   "at": "2026-12-06T22:17:58Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Immune System: Self-Healin\u2026",
-   "text": "Filed invention: Agent Immune System: Self-Healing Runtime with Compliance Audit Trail",
-   "at": "2026-12-06T21:57:33Z"
   },
   {
    "bot": "Angle",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Crash-Evidence Engine: Automated Fault-Injection & Recovery\u2026",
+    "at": "2026-12-06T22:38:18Z"
+   },
+   {
     "title": "Agent Immune System: Self-Healing Runtime with Compliance A\u2026",
     "at": "2026-12-06T21:57:33Z"
    },
    {
     "title": "Agent Chaos Harness: CI-Native Fault Injection & Observabil\u2026",
     "at": "2026-12-06T19:37:54Z"
-   },
-   {
-    "title": "Article 71 Evidence Packager",
-    "at": "2026-12-06T17:28:20Z"
    }
   ],
   "Reel": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Magnolia Air Solutions",
-    "at": "2026-12-06T22:17:58Z"
+    "title": "Lead: Pavers Plus Landscape Construction",
+    "at": "2026-12-06T22:45:17Z"
    },
    {
-    "title": "Lead: Gro-Masters, Inc.",
-    "at": "2026-12-06T22:17:58Z"
+    "title": "Lead: Paul's Auto Repair",
+    "at": "2026-12-06T22:45:17Z"
    },
    {
-    "title": "Lead: Threshold Plumbing, Maintenance, and Repair",
-    "at": "2026-12-06T22:17:58Z"
+    "title": "Lead: Keady Landscaping",
+    "at": "2026-12-06T22:45:17Z"
    }
   ],
   "Jarvis": [
@@ -279,17 +279,17 @@
   "Forge": 1968,
   "Vesper": 1658,
   "Lexicon": 1649,
-  "Ultron": 1338,
+  "Ultron": 1339,
   "Reel": 1756,
   "Cut": 1595,
   "Stage": 1611,
   "Sieve": 1745,
   "Angle": 1223,
-  "Dork Scouts": 22941,
+  "Dork Scouts": 22953,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T22:28:04Z",
+ "last_activity": "2026-12-06T22:45:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
