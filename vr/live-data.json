@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T06:29:34.826875Z",
+ "generated_at": "2026-12-06T06:44:43.839586Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Conformity Evidence En\u2026",
+   "text": "Filed invention: EU AI Act Conformity Evidence Engine",
+   "at": "2026-12-06T06:41:59Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Audit Trail & Incident\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Spend\u2011Kill Switch Kit",
    "text": "Filed invention: AI Agent Spend\u2011Kill Switch Kit",
    "at": "2026-12-06T03:36:44Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Enforcement Gateway",
-   "text": "Filed invention: Agent Policy Enforcement Gateway",
-   "at": "2026-12-06T03:09:05Z"
   },
   {
    "bot": "Vesper",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Conformity Evidence Engine",
+    "at": "2026-12-06T06:41:59Z"
+   },
+   {
     "title": "Agent Policy Enforcement Gateway",
     "at": "2026-12-06T03:09:05Z"
    },
    {
     "title": "AI Agent Observability & Debugging Toolkit",
     "at": "2026-12-06T02:27:32Z"
-   },
-   {
-    "title": "Agent Policy Compiler & Runtime Enforcer",
-    "at": "2026-12-06T00:20:12Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1955,
   "Vesper": 1646,
   "Lexicon": 1639,
-  "Ultron": 1326,
+  "Ultron": 1327,
   "Reel": 1742,
   "Cut": 1583,
   "Stage": 1599,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T06:21:42Z",
+ "last_activity": "2026-12-06T06:41:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
