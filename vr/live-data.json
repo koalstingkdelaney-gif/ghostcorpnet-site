@@ -1,45 +1,63 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T08:45:27.417970Z",
+ "generated_at": "2026-12-06T09:00:35.489125Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 386,
-  "ideas_total": 561,
+  "ideas_built": 387,
+  "ideas_total": 562,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response: Aut\u2026",
+   "text": "Filed invention: EU AI Act Incident Response: Automated Evidence Vault",
+   "at": "2026-12-06T08:52:21Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Incident Evidence Coll\u2026",
+   "text": "Filed invention: EU AI Act Incident Evidence Collector \u2014 CI/CD-Native Runbook Executor",
+   "at": "2026-12-06T08:52:13Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Agent-Risk Profiler: A\u2026",
+   "text": "Filed invention: EU AI Act Agent-Risk Profiler: Automated Compliance Kit",
+   "at": "2026-12-06T08:51:58Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Agent-Risk Profiler",
+   "text": "Filed invention: EU AI Act Agent-Risk Profiler",
+   "at": "2026-12-06T08:51:51Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act CI/CD Compliance Gatek\u2026",
+   "text": "Filed invention: EU AI Act CI/CD Compliance Gatekeeper: Automated Evidence Suite",
+   "at": "2026-12-06T08:51:46Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act CI/CD Compliance Gatek\u2026",
+   "text": "Filed invention: EU AI Act CI/CD Compliance Gatekeeper",
+   "at": "2026-12-06T08:51:41Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 9/15 Continuou\u2026",
+   "text": "Filed invention: EU AI Act Article 9/15 Continuous Risk Ledger \u2014 CI/CD-Native Drift Detector",
+   "at": "2026-12-06T08:47:18Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook: AI Agent Edition",
    "at": "2026-12-06T08:21:11Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Agent Deployment Gate\u2026",
-   "text": "Filed invention: EU AI Act Agent Deployment Gate \u2014 CI/CD-Native Policy Enforcer",
-   "at": "2026-12-06T08:05:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12/11/20 Evide\u2026",
-   "text": "Filed invention: EU AI Act Article 12/11/20 Evidence Bundle \u2014 CI/CD-Native Artifacts",
-   "at": "2026-12-06T07:48:15Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Agent Evidence Forge \u2014\u2026",
-   "text": "Filed invention: EU AI Act Agent Evidence Forge \u2014 CI/CD-Native Audit Artifact Generator",
-   "at": "2026-12-06T07:47:17Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response & Audit Evidence Pack \u2014 CI/CD-Native Artifacts",
-   "at": "2026-12-06T07:46:34Z"
   },
   {
    "bot": "Sieve",
@@ -52,24 +70,6 @@
    "label": "Filed: AI Agent Incident Response & Aud\u2026",
    "text": "Filed invention: AI Agent Incident Response & Audit Pack",
    "at": "2026-12-06T07:25:27Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Kit \u2014 $49 Gumroad Download",
-   "at": "2026-12-06T06:54:47Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 12/20 Evidence\u2026",
-   "text": "Filed invention: EU AI Act Article 12/20 Evidence Pack for AI Agent Deployments",
-   "at": "2026-12-06T06:53:25Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Compliance Dashboard",
-   "text": "Filed invention: EU AI Act Compliance Dashboard",
-   "at": "2026-12-06T05:47:50Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act CI/CD Compliance Gatekeeper: Automated Evidence S\u2026",
+    "at": "2026-12-06T08:51:46Z"
+   },
+   {
     "title": "EU AI Act Agent Evidence Forge \u2014 CI/CD-Native Audit Artifac\u2026",
     "at": "2026-12-06T07:47:17Z"
    },
    {
     "title": "AI Agent Incident Response & Audit Evidence Pack",
     "at": "2026-12-06T06:53:05Z"
-   },
-   {
-    "title": "AI Agent Permissions & Spend Governance Kit",
-    "at": "2026-12-06T05:46:17Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Agent-Risk Profiler",
+    "at": "2026-12-06T08:51:51Z"
+   },
    {
     "title": "EU AI Act Article 12/20 Evidence Pack for AI Agent Deployme\u2026",
     "at": "2026-12-06T06:53:25Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent Permissions & Spend Governance Kit",
     "at": "2026-12-06T01:57:09Z"
-   },
-   {
-    "title": "EU AI Act Agent Deployment Compliance Kit",
-    "at": "2026-12-06T01:08:15Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act CI/CD Compliance Gatekeeper",
+    "at": "2026-12-06T08:51:41Z"
+   },
    {
     "title": "EU AI Act Agent Incident Response & Audit Evidence Pack \u2014 C\u2026",
     "at": "2026-12-06T07:46:34Z"
@@ -123,13 +127,13 @@
    {
     "title": "Agent Permissions & Spend Governance Kit",
     "at": "2026-12-06T01:56:27Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-06T01:07:21Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "EU AI Act Article 9/15 Continuous Risk Ledger \u2014 CI/CD-Nativ\u2026",
+    "at": "2026-12-06T08:47:18Z"
+   },
    {
     "title": "EU AI Act Agent Deployment Gate \u2014 CI/CD-Native Policy Enfor\u2026",
     "at": "2026-12-06T08:05:45Z"
@@ -137,13 +141,13 @@
    {
     "title": "EU AI Act Agent Evidence Forge",
     "at": "2026-12-06T07:23:19Z"
-   },
-   {
-    "title": "EU AI Act Conformity Evidence Engine",
-    "at": "2026-12-06T06:41:59Z"
    }
   ],
   "Reel": [
+   {
+    "title": "EU AI Act Agent-Risk Profiler: Automated Compliance Kit",
+    "at": "2026-12-06T08:51:58Z"
+   },
    {
     "title": "EU AI Act Article 12/11/20 Evidence Bundle \u2014 CI/CD-Native A\u2026",
     "at": "2026-12-06T07:48:15Z"
@@ -151,10 +155,6 @@
    {
     "title": "EU AI Act Playbook Builder",
     "at": "2026-12-06T05:47:05Z"
-   },
-   {
-    "title": "EU AI Act Conformity Assessment Evidence Pack",
-    "at": "2026-12-06T01:57:22Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Incident Evidence Collector \u2014 CI/CD-Native Runboo\u2026",
+    "at": "2026-12-06T08:52:13Z"
+   },
+   {
     "title": "EU AI Act Compliance Dashboard",
     "at": "2026-12-06T05:47:50Z"
    },
    {
     "title": "AI Agent Permission Audit Kit",
     "at": "2026-12-05T19:00:06Z"
-   },
-   {
-    "title": "EU AI Act Article 22 Compliance Toolkit",
-    "at": "2026-12-05T17:53:40Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Incident Response: Automated Evidence Vault",
+    "at": "2026-12-06T08:52:21Z"
+   },
+   {
     "title": "EU AI Act Agent Incident Response Kit \u2014 $49 Gumroad Download",
     "at": "2026-12-06T06:54:47Z"
    },
    {
     "title": "EU AI Act Compliance Playbook Kit for Gumroad",
     "at": "2026-12-06T05:48:21Z"
-   },
-   {
-    "title": "EU AI Act Compliance Playbook: Fine-Avoidance Edition",
-    "at": "2026-12-06T04:55:50Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1676,
-  "Forge": 1957,
-  "Vesper": 1647,
-  "Lexicon": 1640,
-  "Ultron": 1329,
-  "Reel": 1743,
+  "Forge": 1958,
+  "Vesper": 1648,
+  "Lexicon": 1641,
+  "Ultron": 1330,
+  "Reel": 1744,
   "Cut": 1585,
-  "Stage": 1599,
+  "Stage": 1600,
   "Sieve": 1734,
-  "Angle": 1211,
+  "Angle": 1212,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T08:21:11Z",
+ "last_activity": "2026-12-06T08:52:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
