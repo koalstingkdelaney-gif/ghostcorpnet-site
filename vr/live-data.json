@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T05:27:38.669921Z",
+ "generated_at": "2026-12-06T05:42:48.207298Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Audit Trail Automation\u2026",
+   "text": "Filed invention: AI Agent Audit Trail Automation Pack",
+   "at": "2026-12-06T05:28:43Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Permissions & Spend Gov\u2026",
+   "text": "Filed invention: AI Agent Permissions & Spend Governance Kit",
+   "at": "2026-12-06T05:28:08Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Compliance Playbook: F\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: Agent Permissions & Spend Govern\u2026",
    "text": "Filed invention: Agent Permissions & Spend Governance Kit",
    "at": "2026-12-06T01:56:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-06T00:35:46Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Governance Kit",
-   "at": "2026-12-05T21:46:51Z"
   },
   {
    "bot": "Stage",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Permissions & Spend Governance Kit",
+    "at": "2026-12-06T05:28:08Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-06T00:35:46Z"
    },
    {
     "title": "AI Agent Incident Response & Evidence Pack",
     "at": "2026-12-05T17:22:10Z"
-   },
-   {
-    "title": "EU AI Act Article 22: Automated Compliance Audit Kit",
-    "at": "2026-12-05T16:20:00Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Audit Trail Automation Pack",
+    "at": "2026-12-06T05:28:43Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-05T21:46:51Z"
    },
    {
     "title": "AI Agent Mesh Governance Kit",
     "at": "2026-12-05T19:34:33Z"
-   },
-   {
-    "title": "EU AI Act Article 22: Forensic Evidence & Liability Shield",
-    "at": "2026-12-05T18:27:52Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1639,
   "Ultron": 1326,
   "Reel": 1741,
-  "Cut": 1582,
+  "Cut": 1583,
   "Stage": 1598,
-  "Sieve": 1731,
+  "Sieve": 1732,
   "Angle": 1209,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T04:55:50Z",
+ "last_activity": "2026-12-06T05:28:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
