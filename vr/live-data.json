@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T10:12:27.366631Z",
+ "generated_at": "2026-12-06T10:27:37.351020Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Compliance Automation\u2026",
+   "text": "Filed invention: EU AI Act Compliance Automation Platform: \"Iron Curtain\"",
+   "at": "2026-12-06T10:13:07Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response: Aut\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act \"Kill-Switch\" Auditor:\u2026",
    "text": "Filed invention: EU AI Act \"Kill-Switch\" Auditor: Automated Deployment Blocker",
    "at": "2026-12-06T09:22:30Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 9/15 Continuou\u2026",
-   "text": "Filed invention: EU AI Act Article 9/15 Continuous Risk Ledger \u2014 CI/CD-Native Drift Detector",
-   "at": "2026-12-06T08:47:18Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Compliance Automation Platform: \"Iron Curtain\"",
+    "at": "2026-12-06T10:13:07Z"
+   },
+   {
     "title": "EU AI Act Article 9/15 Continuous Risk Ledger \u2014 CI/CD-Nativ\u2026",
     "at": "2026-12-06T08:47:18Z"
    },
    {
     "title": "EU AI Act Agent Deployment Gate \u2014 CI/CD-Native Policy Enfor\u2026",
     "at": "2026-12-06T08:05:45Z"
-   },
-   {
-    "title": "EU AI Act Agent Evidence Forge",
-    "at": "2026-12-06T07:23:19Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1959,
   "Vesper": 1649,
   "Lexicon": 1642,
-  "Ultron": 1330,
+  "Ultron": 1331,
   "Reel": 1745,
   "Cut": 1586,
   "Stage": 1601,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T09:53:53Z",
+ "last_activity": "2026-12-06T10:13:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
