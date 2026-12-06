@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T01:54:50.960331Z",
+ "generated_at": "2026-12-06T02:09:58.366119Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 375,
-  "ideas_total": 547,
+  "ideas_built": 376,
+  "ideas_total": 548,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Conformity Assessment\u2026",
+   "text": "Filed invention: EU AI Act Conformity Assessment Evidence Pack",
+   "at": "2026-12-06T01:57:22Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Permissions & Spend Govern\u2026",
+   "text": "Filed invention: Agent Permissions & Spend Governance Kit",
+   "at": "2026-12-06T01:57:09Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Permissions & Spend Govern\u2026",
+   "text": "Filed invention: Agent Permissions & Spend Governance Kit",
+   "at": "2026-12-06T01:56:27Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -22,24 +40,6 @@
    "label": "Filed: AI Agent Audit Trail Template Kit",
    "text": "Filed invention: AI Agent Audit Trail Template Kit",
    "at": "2026-12-06T01:10:50Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: GhostCorpNet Product Catalog Scr\u2026",
-   "text": "Filed invention: GhostCorpNet Product Catalog Scraper",
-   "at": "2026-12-06T01:08:58Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Agent Deployment Compl\u2026",
-   "text": "Filed invention: EU AI Act Agent Deployment Compliance Kit",
-   "at": "2026-12-06T01:08:15Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-06T01:07:21Z"
   },
   {
    "bot": "Cut",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Permissions & Spend Governance Kit",
+    "at": "2026-12-06T01:57:09Z"
+   },
+   {
     "title": "EU AI Act Agent Deployment Compliance Kit",
     "at": "2026-12-06T01:08:15Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Kit for AI Agent Deployers",
     "at": "2026-12-05T23:05:41Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Runbook & Evidence Pack",
-    "at": "2026-12-05T18:59:17Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent Permissions & Spend Governance Kit",
+    "at": "2026-12-06T01:56:27Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-06T01:07:21Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent Permission & Spend Control Implementation Kit",
     "at": "2026-12-05T23:59:40Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Forensic Audit Kit",
-    "at": "2026-12-05T23:04:55Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Conformity Assessment Evidence Pack",
+    "at": "2026-12-06T01:57:22Z"
+   },
+   {
     "title": "GhostCorpNet Product Catalog Scraper",
     "at": "2026-12-06T01:08:58Z"
    },
    {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-06T00:00:50Z"
-   },
-   {
-    "title": "EU AI Act: Automated Agent Audit Trail Kit",
-    "at": "2026-12-05T18:59:30Z"
    }
   ],
   "Cut": [
@@ -245,10 +245,10 @@
  "totals": {
   "Puck": 1673,
   "Forge": 1953,
-  "Vesper": 1645,
-  "Lexicon": 1638,
+  "Vesper": 1646,
+  "Lexicon": 1639,
   "Ultron": 1324,
-  "Reel": 1740,
+  "Reel": 1741,
   "Cut": 1582,
   "Stage": 1598,
   "Sieve": 1731,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T01:41:42Z",
+ "last_activity": "2026-12-06T01:57:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
