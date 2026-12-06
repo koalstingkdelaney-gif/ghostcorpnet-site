@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T16:45:05.939138Z",
+ "generated_at": "2026-12-06T17:00:18.881516Z",
  "metrics": {
-  "leads_total": 24635,
-  "leads_today": 6,
+  "leads_total": 24641,
+  "leads_today": 12,
   "ideas_built": 402,
   "ideas_total": 580,
   "outreach_sent_total": 1190,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Shine Candle Co.",
-   "text": "Filed lead: Shine Candle Co.",
-   "at": "2026-12-06T16:43:37Z"
+   "label": "Filed lead: Bell-Air Heating and Cooling",
+   "text": "Filed lead: Bell-Air Heating and Cooling",
+   "at": "2026-12-06T16:48:26Z"
   },
   {
    "bot": "ChatGPT",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Eunice Botanicals",
-    "at": "2026-12-06T16:43:37Z"
+    "title": "Lead: Penn Real Estate",
+    "at": "2026-12-06T16:48:26Z"
    },
    {
-    "title": "Lead: ProperBrew",
-    "at": "2026-12-06T16:43:37Z"
+    "title": "Lead: Bender's Auto Service & Repair Inc.",
+    "at": "2026-12-06T16:48:26Z"
    },
    {
-    "title": "Lead: Bellani Pets",
-    "at": "2026-12-06T16:43:37Z"
+    "title": "Lead: Sammons Adams Orthodontics",
+    "at": "2026-12-06T16:48:26Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1606,
   "Sieve": 1741,
   "Angle": 1217,
-  "Dork Scouts": 22802,
+  "Dork Scouts": 22808,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T16:43:37Z",
+ "last_activity": "2026-12-06T16:48:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
