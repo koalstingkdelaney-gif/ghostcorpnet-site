@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T21:34:55.469278Z",
+ "generated_at": "2026-12-06T21:50:06.678958Z",
  "metrics": {
-  "leads_total": 24759,
-  "leads_today": 130,
-  "ideas_built": 409,
-  "ideas_total": 597,
+  "leads_total": 24771,
+  "leads_today": 142,
+  "ideas_built": 410,
+  "ideas_total": 599,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
@@ -13,9 +13,27 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Roman Brothers Landscaping",
-   "text": "Filed lead: Roman Brothers Landscaping",
-   "at": "2026-12-06T21:17:49Z"
+   "label": "Filed lead: Garrett Gutermuth",
+   "text": "Filed lead: Garrett Gutermuth",
+   "at": "2026-12-06T21:45:11Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Governor & Circuit Breaker Kit",
+   "at": "2026-12-06T21:38:50Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Access Contr\u2026",
+   "text": "Filed invention: Autonomous AI Agent Access Control & Permission Boundary Kit",
+   "at": "2026-12-06T21:38:40Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Fail-Stop &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Fail-Stop & State Recovery Kit",
+   "at": "2026-12-06T21:38:10Z"
   },
   {
    "bot": "Angle",
@@ -48,22 +66,10 @@
    "at": "2026-12-06T21:07:20Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 14 Oversight &\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Oversight & Incident Response Runbook for Enterprise AI Leads",
-   "at": "2026-12-06T20:36:30Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261206-023",
    "text": "Filed lead brief LD-20261206-023",
    "at": "2026-12-06T20:35:48.729053Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Runbook Kit",
-   "at": "2026-12-06T20:35:47Z"
   },
   {
    "bot": "Lexicon",
@@ -78,12 +84,6 @@
    "at": "2026-12-06T19:37:54Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
-   "text": "Filed invention: Autonomous Agent Sandbox Escape Prevention & Isolation Playbook",
-   "at": "2026-12-06T19:33:12Z"
-  },
-  {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Fail-Stop & State Recovery Kit",
+    "at": "2026-12-06T21:38:10Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Runbook Kit",
     "at": "2026-12-06T20:35:47Z"
    },
    {
     "title": "Autonomous Agent Incident Response & Root\u2011Cause Playbook wi\u2026",
     "at": "2026-12-06T19:32:46Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Trigger Library",
-    "at": "2026-12-06T15:26:30Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Access Control & Permission Boundary Kit",
+    "at": "2026-12-06T21:38:40Z"
+   },
+   {
     "title": "EU AI Act Article 14 Oversight & Incident Response Runbook\u2026",
     "at": "2026-12-06T20:36:30Z"
    },
    {
     "title": "Autonomous Agent Security & Credential Isolation Hardening\u2026",
     "at": "2026-12-06T19:33:06Z"
-   },
-   {
-    "title": "AI Agent Audit-Ready Log Parser Kit",
-    "at": "2026-12-06T15:26:57Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Spend Governor & Circuit Breaker Kit",
+    "at": "2026-12-06T21:38:50Z"
+   },
+   {
     "title": "Autonomous Agent Sandbox Escape Prevention & Isolation Play\u2026",
     "at": "2026-12-06T19:33:12Z"
    },
    {
     "title": "EU AI Act Article 71 Incident Response Playbook & Runbook C\u2026",
     "at": "2026-12-06T18:31:30Z"
-   },
-   {
-    "title": "EU AI Act Incident Response & Disclosure Kit",
-    "at": "2026-12-06T16:32:40Z"
    }
   ],
   "Angle": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Joostens Roofing",
-    "at": "2026-12-06T21:17:49Z"
+    "title": "Lead: Burell Built Roofing",
+    "at": "2026-12-06T21:45:11Z"
    },
    {
-    "title": "Lead: Cassidy's Plumbing & Heating",
-    "at": "2026-12-06T21:17:49Z"
+    "title": "Lead: Underdog Roofing",
+    "at": "2026-12-06T21:45:11Z"
    },
    {
-    "title": "Lead: PNW Dental",
-    "at": "2026-12-06T21:17:49Z"
+    "title": "Lead: Forest Landscaping Services LLC",
+    "at": "2026-12-06T21:45:11Z"
    }
   ],
   "Jarvis": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1683,
+  "Puck": 1684,
   "Forge": 1968,
   "Vesper": 1658,
   "Lexicon": 1648,
   "Ultron": 1337,
   "Reel": 1755,
-  "Cut": 1593,
+  "Cut": 1594,
   "Stage": 1610,
-  "Sieve": 1743,
+  "Sieve": 1744,
   "Angle": 1222,
-  "Dork Scouts": 22917,
+  "Dork Scouts": 22929,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T21:17:49Z",
+ "last_activity": "2026-12-06T21:45:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
