@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T20:33:58.983906Z",
+ "generated_at": "2026-12-06T20:49:12.521099Z",
  "metrics": {
-  "leads_total": 24735,
-  "leads_today": 106,
-  "ideas_built": 407,
-  "ideas_total": 593,
+  "leads_total": 24747,
+  "leads_today": 118,
+  "ideas_built": 408,
+  "ideas_total": 595,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
@@ -13,9 +13,27 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Genesis Exteriors",
-   "text": "Filed lead: Genesis Exteriors",
-   "at": "2026-12-06T20:15:07Z"
+   "label": "Filed lead: Garot Plumbing & Heating",
+   "text": "Filed lead: Garot Plumbing & Heating",
+   "at": "2026-12-06T20:44:05Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 14 Oversight &\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Oversight & Incident Response Runbook for Enterprise AI Leads",
+   "at": "2026-12-06T20:36:30Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261206-023",
+   "text": "Filed lead brief LD-20261206-023",
+   "at": "2026-12-06T20:35:48.729053Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Runbook Kit",
+   "at": "2026-12-06T20:35:47Z"
   },
   {
    "bot": "Angle",
@@ -54,18 +72,6 @@
    "at": "2026-12-06T19:33:12Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Security & Cred\u2026",
-   "text": "Filed invention: Autonomous Agent Security & Credential Isolation Hardening Kit",
-   "at": "2026-12-06T19:33:06Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response & Root\u2011Cause Playbook with Live Log Stream Validator",
-   "at": "2026-12-06T19:32:46Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Fleet Cost & To\u2026",
    "text": "Filed invention: Autonomous Agent Fleet Cost & Token Burn Governor",
@@ -82,16 +88,14 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-06T16:39:40.611Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261206-022",
-   "text": "Filed lead brief LD-20261206-022",
-   "at": "2026-12-06T16:37:39.770318Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent Incident Response Runbook Kit",
+    "at": "2026-12-06T20:35:47Z"
+   },
    {
     "title": "Autonomous Agent Incident Response & Root\u2011Cause Playbook wi\u2026",
     "at": "2026-12-06T19:32:46Z"
@@ -99,10 +103,6 @@
    {
     "title": "Agent-to-Human Handoff Trigger Library",
     "at": "2026-12-06T15:26:30Z"
-   },
-   {
-    "title": "EU AI Act: Automated Guardrail Configuration Suite",
-    "at": "2026-12-06T13:19:06Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 14 Oversight & Incident Response Runbook\u2026",
+    "at": "2026-12-06T20:36:30Z"
+   },
+   {
     "title": "Autonomous Agent Security & Credential Isolation Hardening\u2026",
     "at": "2026-12-06T19:33:06Z"
    },
    {
     "title": "AI Agent Audit-Ready Log Parser Kit",
     "at": "2026-12-06T15:26:57Z"
-   },
-   {
-    "title": "EU AI Act Agent Governance Playbook & Audit Templates",
-    "at": "2026-12-06T14:24:37Z"
    }
   ],
   "Stage": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: H2 Lawn and Snow INC",
-    "at": "2026-12-06T20:15:07Z"
+    "title": "Lead: Reliable Lawn Duluth",
+    "at": "2026-12-06T20:44:05Z"
    },
    {
-    "title": "Lead: Genesis Exteriors",
-    "at": "2026-12-06T20:15:07Z"
+    "title": "Lead: Gray Duck Roofing",
+    "at": "2026-12-06T20:44:05Z"
    },
    {
-    "title": "Lead: Veterans Siding and Exteriors of Kansas",
-    "at": "2026-12-06T20:14:43Z"
+    "title": "Lead: Ronningen Roofing",
+    "at": "2026-12-06T20:44:05Z"
    }
   ],
   "Jarvis": [
@@ -261,35 +261,35 @@
   ],
   "Google Geek Crew": [
    {
+    "title": "Brief LD-20261206-023",
+    "at": "2026-12-06T20:35:48.729053Z"
+   },
+   {
     "title": "Brief LD-20261206-022",
-    "at": "2026-12-06T16:37:39.770318Z"
+    "at": "2026-12-06T20:35:48.729053Z"
    },
    {
-    "title": "Brief LD-20261206-021",
-    "at": "2026-12-06T16:37:39.770318Z"
-   },
-   {
-    "title": "Brief LD-20261206-020",
-    "at": "2026-12-06T16:37:39.770318Z"
+    "title": "Brief LD-20261206-023",
+    "at": "2026-12-06T20:35:48.729053Z"
    }
   ]
  },
  "totals": {
-  "Puck": 1682,
+  "Puck": 1683,
   "Forge": 1967,
   "Vesper": 1657,
   "Lexicon": 1648,
   "Ultron": 1337,
   "Reel": 1754,
-  "Cut": 1592,
+  "Cut": 1593,
   "Stage": 1609,
   "Sieve": 1743,
   "Angle": 1221,
-  "Dork Scouts": 22893,
+  "Dork Scouts": 22905,
   "Jarvis": 1190,
-  "Google Geek Crew": 1358
+  "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T20:15:07Z",
+ "last_activity": "2026-12-06T20:44:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
