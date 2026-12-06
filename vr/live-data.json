@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T15:59:33.061076Z",
+ "generated_at": "2026-12-06T16:14:40.875767Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 401,
-  "ideas_total": 577,
+  "ideas_total": 578,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Evidence Vault \u2014 No-Co\u2026",
+   "text": "Filed invention: EU AI Act Evidence Vault \u2014 No-Code Compliance Artifact Generator",
+   "at": "2026-12-06T16:04:56Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent Log Sanitization & Complia\u2026",
+   "text": "Filed invention: Agent Log Sanitization & Compliance Mapping Template",
+   "at": "2026-12-06T16:01:00Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-06T16:00:51Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
@@ -52,24 +70,6 @@
    "label": "Filed: Agent-to-Human Handoff Trigger L\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Trigger Library",
    "at": "2026-12-06T15:26:30Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Decision Log (APDL)",
-   "text": "Filed invention: Agent Policy Decision Log (APDL)",
-   "at": "2026-12-06T15:17:44Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend & Permission Trac\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Tracker Kit",
-   "at": "2026-12-06T14:55:57Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act: Automated Guardrail C\u2026",
-   "text": "Filed invention: EU AI Act: Automated Guardrail Configuration Suite",
-   "at": "2026-12-06T13:50:38Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Evidence Vault \u2014 No-Code Compliance Artifact Gene\u2026",
+    "at": "2026-12-06T16:04:56Z"
+   },
+   {
     "title": "Agent Policy Decision Log (APDL)",
     "at": "2026-12-06T15:17:44Z"
    },
    {
     "title": "AI Agent Runtime Enforcement Layer (AREL)",
     "at": "2026-12-06T14:35:17Z"
-   },
-   {
-    "title": "Ghost Protocol: Zero-Instrumentation AI Compliance Sidecar",
-    "at": "2026-12-06T10:54:44Z"
    }
   ],
   "Reel": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-06T16:00:51Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Tracker Kit",
     "at": "2026-12-06T14:55:57Z"
    },
    {
     "title": "AI Agent Spend & Permissions Audit Kit",
     "at": "2026-12-06T13:50:29Z"
-   },
-   {
-    "title": "EU AI Act: Agent Deployment Compliance Pack",
-    "at": "2026-12-06T12:48:39Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent Log Sanitization & Compliance Mapping Template",
+    "at": "2026-12-06T16:01:00Z"
+   },
+   {
     "title": "EU AI Act: Automated Guardrail Configuration Suite",
     "at": "2026-12-06T13:50:38Z"
    },
    {
     "title": "EU AI Act: High-Risk Agent Deployment & Liability Shield",
     "at": "2026-12-06T11:46:48Z"
-   },
-   {
-    "title": "EU AI Act: The 48-Hour Incident Response Audit Kit",
-    "at": "2026-12-06T11:00:36Z"
    }
   ],
   "Dork Scouts": [
@@ -247,17 +247,17 @@
   "Forge": 1964,
   "Vesper": 1653,
   "Lexicon": 1647,
-  "Ultron": 1334,
+  "Ultron": 1335,
   "Reel": 1750,
   "Cut": 1591,
-  "Stage": 1605,
+  "Stage": 1606,
   "Sieve": 1740,
-  "Angle": 1216,
+  "Angle": 1217,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T15:57:58Z",
+ "last_activity": "2026-12-06T16:04:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
