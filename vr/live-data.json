@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T02:25:08.384518Z",
+ "generated_at": "2026-12-06T02:40:18.382315Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 376,
-  "ideas_total": 548,
+  "ideas_total": 549,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 9 Risk Managem\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Risk Management System Kit",
+   "at": "2026-12-06T02:29:07Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Observability & Debuggi\u2026",
+   "text": "Filed invention: AI Agent Observability & Debugging Toolkit",
+   "at": "2026-12-06T02:27:32Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Conformity Assessment\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-06T01:56:27Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Checklist & Log",
-   "at": "2026-12-06T01:41:42Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: AI Agent Audit Trail Template Kit",
    "text": "Filed invention: AI Agent Audit Trail Template Kit",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Kit",
    "at": "2026-12-06T00:35:46Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Compiler & Runtime\u2026",
-   "text": "Filed invention: Agent Policy Compiler & Runtime Enforcer",
-   "at": "2026-12-06T00:20:12Z"
   },
   {
    "bot": "Forge",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 9 Risk Management System Kit",
+    "at": "2026-12-06T02:29:07Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Checklist & Log",
     "at": "2026-12-06T01:41:42Z"
    },
    {
     "title": "EU AI Act: Article 22 Liability Risk Calculator",
     "at": "2026-12-05T19:32:21Z"
-   },
-   {
-    "title": "Rate Limit Radar",
-    "at": "2026-12-05T18:24:49Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Observability & Debugging Toolkit",
+    "at": "2026-12-06T02:27:32Z"
+   },
+   {
     "title": "Agent Policy Compiler & Runtime Enforcer",
     "at": "2026-12-06T00:20:12Z"
    },
    {
     "title": "Agent Policy Decision Point (PDP) Engine",
     "at": "2026-12-05T23:37:06Z"
-   },
-   {
-    "title": "Agent Kill-Switch & Spend Ledger Appliance",
-    "at": "2026-12-05T22:55:42Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1673,
+  "Puck": 1674,
   "Forge": 1953,
   "Vesper": 1646,
   "Lexicon": 1639,
-  "Ultron": 1324,
+  "Ultron": 1325,
   "Reel": 1741,
   "Cut": 1582,
   "Stage": 1598,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T01:57:22Z",
+ "last_activity": "2026-12-06T02:29:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
