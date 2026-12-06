@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T21:04:31.253534Z",
+ "generated_at": "2026-12-06T21:19:43.730784Z",
  "metrics": {
-  "leads_total": 24747,
-  "leads_today": 118,
-  "ideas_built": 408,
-  "ideas_total": 595,
+  "leads_total": 24759,
+  "leads_today": 130,
+  "ideas_built": 409,
+  "ideas_total": 597,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
@@ -13,9 +13,39 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Garot Plumbing & Heating",
-   "text": "Filed lead: Garot Plumbing & Heating",
-   "at": "2026-12-06T20:44:05Z"
+   "label": "Filed lead: Roman Brothers Landscaping",
+   "text": "Filed lead: Roman Brothers Landscaping",
+   "at": "2026-12-06T21:17:49Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Toolkit",
+   "at": "2026-12-06T21:07:56Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Production AI Agent Guardrail &\u2026",
+   "text": "Filed invention: Production AI Agent Guardrail & Permission Audit Kit",
+   "at": "2026-12-06T21:07:44Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Guardrails &\u2026",
+   "text": "Filed invention: Production AI Agent Guardrails & Audit Kit",
+   "at": "2026-12-06T21:07:32Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Multi-Agent LLM Token Budget & P\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Budget & Permission Governor",
+   "at": "2026-12-06T21:07:26Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Permission Guardrails Kit",
+   "at": "2026-12-06T21:07:20Z"
   },
   {
    "bot": "Cut",
@@ -36,24 +66,6 @@
    "at": "2026-12-06T20:35:47Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Local-First AI Agent Audit Trail\u2026",
-   "text": "Filed invention: Local-First AI Agent Audit Trail Verifier",
-   "at": "2026-12-06T20:05:29Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Audit Trail Ver\u2026",
-   "text": "Filed invention: Autonomous Agent Audit Trail Verification Script",
-   "at": "2026-12-06T20:04:48Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Audit Script",
-   "at": "2026-12-06T20:04:28Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human-Oversight Log Verification Kit",
@@ -70,18 +82,6 @@
    "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
    "text": "Filed invention: Autonomous Agent Sandbox Escape Prevention & Isolation Playbook",
    "at": "2026-12-06T19:33:12Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Fleet Cost & To\u2026",
-   "text": "Filed invention: Autonomous Agent Fleet Cost & Token Burn Governor",
-   "at": "2026-12-06T19:02:14Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent Incident Post-M\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
-   "at": "2026-12-06T19:01:55Z"
   },
   {
    "bot": "ChatGPT",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent Spend & Permission Guardrails Kit",
+    "at": "2026-12-06T21:07:20Z"
+   },
+   {
     "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
     "at": "2026-12-06T19:01:55Z"
    },
    {
     "title": "EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
     "at": "2026-12-06T17:59:21Z"
-   },
-   {
-    "title": "Local-First Agent Log Auditor",
-    "at": "2026-12-06T17:03:16Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Multi-Agent LLM Token Budget & Permission Governor",
+    "at": "2026-12-06T21:07:26Z"
+   },
    {
     "title": "EU AI Act Article 14 Human-Oversight Audit Script",
     "at": "2026-12-06T20:04:28Z"
@@ -127,10 +131,6 @@
    {
     "title": "Autonomous Agent Audit Trail & Log Integrity Toolkit",
     "at": "2026-12-06T19:01:58Z"
-   },
-   {
-    "title": "EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
-    "at": "2026-12-06T17:59:35Z"
    }
   ],
   "Lexicon": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Guardrails & Audit Kit",
+    "at": "2026-12-06T21:07:32Z"
+   },
+   {
     "title": "Autonomous Agent Audit Trail Verification Script",
     "at": "2026-12-06T20:04:48Z"
    },
    {
     "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
     "at": "2026-12-06T19:02:04Z"
-   },
-   {
-    "title": "EU AI Act Article 71 Audit Readiness Checker",
-    "at": "2026-12-06T17:59:43Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "Production AI Agent Guardrail & Permission Audit Kit",
+    "at": "2026-12-06T21:07:44Z"
+   },
+   {
     "title": "Autonomous Agent Fleet Cost & Token Burn Governor",
     "at": "2026-12-06T19:02:14Z"
    },
    {
     "title": "EU AI Act Article 71 Compliance Audit & Log Continuity Pack",
     "at": "2026-12-06T18:00:05Z"
-   },
-   {
-    "title": "EU AI Act Article 71 Incident Responder CLI",
-    "at": "2026-12-06T17:04:00Z"
    }
   ],
   "Sieve": [
@@ -219,30 +219,30 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Human Oversight Compliance Toolkit",
+    "at": "2026-12-06T21:07:56Z"
+   },
+   {
     "title": "Local-First AI Agent Audit Trail Verifier",
     "at": "2026-12-06T20:05:29Z"
    },
    {
     "title": "Autonomous Agent Regulatory Readiness & Audit Prep Kit",
     "at": "2026-12-06T19:02:33Z"
-   },
-   {
-    "title": "EU AI Act Article 71 Truncated Log Recovery Kit",
-    "at": "2026-12-06T18:00:19Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Reliable Lawn Duluth",
-    "at": "2026-12-06T20:44:05Z"
+    "title": "Lead: Joostens Roofing",
+    "at": "2026-12-06T21:17:49Z"
    },
    {
-    "title": "Lead: Gray Duck Roofing",
-    "at": "2026-12-06T20:44:05Z"
+    "title": "Lead: Cassidy's Plumbing & Heating",
+    "at": "2026-12-06T21:17:49Z"
    },
    {
-    "title": "Lead: Ronningen Roofing",
-    "at": "2026-12-06T20:44:05Z"
+    "title": "Lead: PNW Dental",
+    "at": "2026-12-06T21:17:49Z"
    }
   ],
   "Jarvis": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1683,
-  "Forge": 1967,
-  "Vesper": 1657,
+  "Forge": 1968,
+  "Vesper": 1658,
   "Lexicon": 1648,
   "Ultron": 1337,
-  "Reel": 1754,
+  "Reel": 1755,
   "Cut": 1593,
-  "Stage": 1609,
+  "Stage": 1610,
   "Sieve": 1743,
-  "Angle": 1221,
-  "Dork Scouts": 22905,
+  "Angle": 1222,
+  "Dork Scouts": 22917,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T20:44:05Z",
+ "last_activity": "2026-12-06T21:17:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
