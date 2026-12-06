@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T00:28:48.134531Z",
+ "generated_at": "2026-12-06T00:43:59.074955Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 375,
-  "ideas_total": 546,
+  "ideas_total": 547,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-06T00:35:46Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Policy Compiler & Runtime\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Permission Audit Kit",
    "text": "Filed invention: AI Agent Permission Audit Kit",
    "at": "2026-12-05T19:00:06Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response & Evi\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Evidence Pack",
-   "at": "2026-12-05T17:22:10Z"
   }
  ],
  "outputs": {
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-06T00:35:46Z"
+   },
+   {
     "title": "AI Agent Incident Response & Evidence Pack",
     "at": "2026-12-05T17:22:10Z"
    },
    {
     "title": "EU AI Act Article 22: Automated Compliance Audit Kit",
     "at": "2026-12-05T16:20:00Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Compliance Architecture",
-    "at": "2026-12-05T15:34:00Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1637,
   "Ultron": 1324,
   "Reel": 1739,
-  "Cut": 1581,
+  "Cut": 1582,
   "Stage": 1598,
   "Sieve": 1731,
   "Angle": 1206,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T00:20:12Z",
+ "last_activity": "2026-12-06T00:35:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
