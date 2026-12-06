@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T11:28:16.065623Z",
+ "generated_at": "2026-12-06T11:43:24.603812Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 392,
-  "ideas_total": 567,
+  "ideas_built": 393,
+  "ideas_total": 568,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act: Continuous Compliance\u2026",
+   "text": "Filed invention: EU AI Act: Continuous Compliance Monitoring SaaS Playbook",
+   "at": "2026-12-06T11:31:27Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act: High-Risk Agent Compl\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Compliance Mapper",
+   "at": "2026-12-06T11:31:19Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: The EU AI Act \"Fines Calculator\"",
+   "text": "Filed invention: The EU AI Act \"Fines Calculator\"",
+   "at": "2026-12-06T11:30:57Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act: The 48-Hour Incident\u2026",
@@ -48,32 +66,18 @@
    "at": "2026-12-06T10:54:44Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Incident Response: The\u2026",
-   "text": "Filed invention: EU AI Act Incident Response: The CTO\u2019s Audit-Ready Playbook",
-   "at": "2026-12-06T10:29:08Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready Template",
-   "at": "2026-12-06T10:29:00Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Incident Response \"Evi\u2026",
    "text": "Filed invention: EU AI Act Incident Response \"Evidence-in-a-Box\" CLI",
    "at": "2026-12-06T09:53:21Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act \"Kill-Switch\" Auditor:\u2026",
-   "text": "Filed invention: EU AI Act \"Kill-Switch\" Auditor: Automated Deployment Blocker",
-   "at": "2026-12-06T09:22:30Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "The EU AI Act \"Fines Calculator\"",
+    "at": "2026-12-06T11:30:57Z"
+   },
    {
     "title": "EU AI Act \"Kill-Switch\" Auditor: Automated Deployment Block\u2026",
     "at": "2026-12-06T09:22:30Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Agent Incident Response & Audit Pack",
     "at": "2026-12-06T07:25:27Z"
-   },
-   {
-    "title": "AI Agent Spend\u2011Kill Switch Kit",
-    "at": "2026-12-06T03:36:44Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act: High-Risk Agent Compliance Mapper",
+    "at": "2026-12-06T11:31:19Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook: The CTO\u2019s Audit-Ready\u2026",
     "at": "2026-12-06T10:29:00Z"
    },
    {
     "title": "EU AI Act \"Compliance-as-Code\" Remediation Kit",
     "at": "2026-12-06T09:22:50Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook: AI Agent Edition",
-    "at": "2026-12-06T08:21:11Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act: Continuous Compliance Monitoring SaaS Playbook",
+    "at": "2026-12-06T11:31:27Z"
+   },
+   {
     "title": "EU AI Act Incident Response: The CTO\u2019s Audit-Ready Playbook",
     "at": "2026-12-06T10:29:08Z"
    },
    {
     "title": "EU AI Act \"Human-in-the-Loop\" Oversight Logger",
     "at": "2026-12-06T09:22:59Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Evidence Generator \u2014 CI/CD-Nativ\u2026",
-    "at": "2026-12-06T07:27:28Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1677,
+  "Puck": 1678,
   "Forge": 1960,
   "Vesper": 1650,
   "Lexicon": 1642,
   "Ultron": 1332,
   "Reel": 1746,
-  "Cut": 1587,
+  "Cut": 1588,
   "Stage": 1602,
-  "Sieve": 1736,
+  "Sieve": 1737,
   "Angle": 1214,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T11:00:36Z",
+ "last_activity": "2026-12-06T11:31:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
