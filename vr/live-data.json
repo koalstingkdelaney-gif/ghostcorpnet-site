@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T07:44:42.642613Z",
+ "generated_at": "2026-12-06T07:59:57.677131Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 385,
-  "ideas_total": 559,
+  "ideas_total": 560,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12/11/20 Evide\u2026",
+   "text": "Filed invention: EU AI Act Article 12/11/20 Evidence Bundle \u2014 CI/CD-Native Artifacts",
+   "at": "2026-12-06T07:48:15Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent Evidence Forge \u2014\u2026",
+   "text": "Filed invention: EU AI Act Agent Evidence Forge \u2014 CI/CD-Native Audit Artifact Generator",
+   "at": "2026-12-06T07:47:17Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
+   "text": "Filed invention: EU AI Act Agent Incident Response & Audit Evidence Pack \u2014 CI/CD-Native Artifacts",
+   "at": "2026-12-06T07:46:34Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Compliance Evide\u2026",
@@ -48,28 +66,10 @@
    "at": "2026-12-06T06:53:25Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response & Aud\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Audit Evidence Pack",
-   "at": "2026-12-06T06:53:05Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: EU AI Act Compliance Dashboard",
    "text": "Filed invention: EU AI Act Compliance Dashboard",
    "at": "2026-12-06T05:47:50Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Playbook Builder",
-   "text": "Filed invention: EU AI Act Playbook Builder",
-   "at": "2026-12-06T05:47:05Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent Permissions & Spend Govern\u2026",
-   "text": "Filed invention: Agent Permissions & Spend Governance Kit",
-   "at": "2026-12-06T01:56:27Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Agent Evidence Forge \u2014 CI/CD-Native Audit Artifac\u2026",
+    "at": "2026-12-06T07:47:17Z"
+   },
+   {
     "title": "AI Agent Incident Response & Audit Evidence Pack",
     "at": "2026-12-06T06:53:05Z"
    },
    {
     "title": "AI Agent Permissions & Spend Governance Kit",
     "at": "2026-12-06T05:46:17Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook Pack",
-    "at": "2026-12-06T03:03:55Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Agent Incident Response & Audit Evidence Pack \u2014 C\u2026",
+    "at": "2026-12-06T07:46:34Z"
+   },
+   {
     "title": "Agent Permissions & Spend Governance Kit",
     "at": "2026-12-06T01:56:27Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-06T01:07:21Z"
-   },
-   {
-    "title": "Agent Permission & Spend Control Implementation Kit",
-    "at": "2026-12-05T23:59:40Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12/11/20 Evidence Bundle \u2014 CI/CD-Native A\u2026",
+    "at": "2026-12-06T07:48:15Z"
+   },
+   {
     "title": "EU AI Act Playbook Builder",
     "at": "2026-12-06T05:47:05Z"
    },
    {
     "title": "EU AI Act Conformity Assessment Evidence Pack",
     "at": "2026-12-06T01:57:22Z"
-   },
-   {
-    "title": "GhostCorpNet Product Catalog Scraper",
-    "at": "2026-12-06T01:08:58Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1676,
-  "Forge": 1956,
+  "Forge": 1957,
   "Vesper": 1647,
-  "Lexicon": 1639,
+  "Lexicon": 1640,
   "Ultron": 1328,
-  "Reel": 1742,
+  "Reel": 1743,
   "Cut": 1584,
   "Stage": 1599,
   "Sieve": 1734,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T07:27:28Z",
+ "last_activity": "2026-12-06T07:48:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
