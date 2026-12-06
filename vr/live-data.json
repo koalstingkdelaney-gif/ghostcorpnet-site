@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T08:15:08.749439Z",
+ "generated_at": "2026-12-06T08:30:17.723060Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 385,
-  "ideas_total": 560,
+  "ideas_built": 386,
+  "ideas_total": 561,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook: AI Agent Edition",
+   "at": "2026-12-06T08:21:11Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Agent Deployment Gate\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Agent Compliance Evide\u2026",
    "text": "Filed invention: EU AI Act Agent Compliance Evidence Generator \u2014 CI/CD-Native Artifact Pipeline",
    "at": "2026-12-06T07:27:28Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend & Permissions Gua\u2026",
-   "text": "Filed invention: AI Agent Spend & Permissions Guardrails \u2014 CI/CD-Native Policy Engine",
-   "at": "2026-12-06T07:27:01Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response Playbook: AI Agent Edition",
+    "at": "2026-12-06T08:21:11Z"
+   },
+   {
     "title": "AI Agent Spend & Permissions Guardrails \u2014 CI/CD-Native Poli\u2026",
     "at": "2026-12-06T07:27:01Z"
    },
    {
     "title": "AI Agent Permissions & Spend Governance Kit",
     "at": "2026-12-06T05:28:08Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-06T00:35:46Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1640,
   "Ultron": 1329,
   "Reel": 1743,
-  "Cut": 1584,
+  "Cut": 1585,
   "Stage": 1599,
   "Sieve": 1734,
   "Angle": 1211,
@@ -257,7 +257,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T08:05:45Z",
+ "last_activity": "2026-12-06T08:21:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
