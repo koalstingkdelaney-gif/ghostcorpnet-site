@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T20:00:00.928450Z",
+ "generated_at": "2026-12-06T20:18:26.633385Z",
  "metrics": {
-  "leads_total": 24717,
-  "leads_today": 88,
+  "leads_total": 24735,
+  "leads_today": 106,
   "ideas_built": 407,
-  "ideas_total": 591,
+  "ideas_total": 593,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
@@ -13,9 +13,33 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: JG Landscaping",
-   "text": "Filed lead: JG Landscaping",
-   "at": "2026-12-06T19:44:08Z"
+   "label": "Filed lead: Genesis Exteriors",
+   "text": "Filed lead: Genesis Exteriors",
+   "at": "2026-12-06T20:15:07Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: Local-First AI Agent Audit Trail\u2026",
+   "text": "Filed invention: Local-First AI Agent Audit Trail Verifier",
+   "at": "2026-12-06T20:05:29Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Audit Trail Ver\u2026",
+   "text": "Filed invention: Autonomous Agent Audit Trail Verification Script",
+   "at": "2026-12-06T20:04:48Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Audit Script",
+   "at": "2026-12-06T20:04:28Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Log Verification Kit",
+   "at": "2026-12-06T20:03:31Z"
   },
   {
    "bot": "Ultron",
@@ -42,28 +66,10 @@
    "at": "2026-12-06T19:32:46Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Regulatory Read\u2026",
-   "text": "Filed invention: Autonomous Agent Regulatory Readiness & Audit Prep Kit",
-   "at": "2026-12-06T19:02:33Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Fleet Cost & To\u2026",
    "text": "Filed invention: Autonomous Agent Fleet Cost & Token Burn Governor",
    "at": "2026-12-06T19:02:14Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Incident Post-M\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
-   "at": "2026-12-06T19:02:04Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Audit Trail & L\u2026",
-   "text": "Filed invention: Autonomous Agent Audit Trail & Log Integrity Toolkit",
-   "at": "2026-12-06T19:01:58Z"
   },
   {
    "bot": "Forge",
@@ -82,12 +88,6 @@
    "label": "Filed brief LD-20261206-022",
    "text": "Filed lead brief LD-20261206-022",
    "at": "2026-12-06T16:37:39.770318Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Compliance Risk Assess\u2026",
-   "text": "Filed invention: EU AI Act Compliance Risk Assessment Matrix",
-   "at": "2026-12-06T15:57:39Z"
   }
  ],
  "outputs": {
@@ -121,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Article 14 Human-Oversight Audit Script",
+    "at": "2026-12-06T20:04:28Z"
+   },
+   {
     "title": "Autonomous Agent Audit Trail & Log Integrity Toolkit",
     "at": "2026-12-06T19:01:58Z"
    },
    {
     "title": "EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
     "at": "2026-12-06T17:59:35Z"
-   },
-   {
-    "title": "Local-First EU AI Act Audit CLI",
-    "at": "2026-12-06T17:03:24Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 14 Human-Oversight Log Verification Kit",
+    "at": "2026-12-06T20:03:31Z"
+   },
    {
     "title": "EU AI Act Compliance Risk Assessment Matrix",
     "at": "2026-12-06T15:57:39Z"
@@ -141,10 +145,6 @@
    {
     "title": "EU AI Act Article 9: Technical Incident Response & Remediat\u2026",
     "at": "2026-12-06T14:55:30Z"
-   },
-   {
-    "title": "AI Agent Permission & Spend Audit Framework",
-    "at": "2026-12-06T13:49:51Z"
    }
   ],
   "Ultron": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Audit Trail Verification Script",
+    "at": "2026-12-06T20:04:48Z"
+   },
+   {
     "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
     "at": "2026-12-06T19:02:04Z"
    },
    {
     "title": "EU AI Act Article 71 Audit Readiness Checker",
     "at": "2026-12-06T17:59:43Z"
-   },
-   {
-    "title": "Local-First EU AI Act Audit CLI",
-    "at": "2026-12-06T17:03:39Z"
    }
   ],
   "Cut": [
@@ -219,30 +219,30 @@
   ],
   "Angle": [
    {
+    "title": "Local-First AI Agent Audit Trail Verifier",
+    "at": "2026-12-06T20:05:29Z"
+   },
+   {
     "title": "Autonomous Agent Regulatory Readiness & Audit Prep Kit",
     "at": "2026-12-06T19:02:33Z"
    },
    {
     "title": "EU AI Act Article 71 Truncated Log Recovery Kit",
     "at": "2026-12-06T18:00:19Z"
-   },
-   {
-    "title": "Local-First EU AI Act Incident Response CLI",
-    "at": "2026-12-06T17:04:10Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Sellers Landscape & Construction",
-    "at": "2026-12-06T19:44:08Z"
+    "title": "Lead: H2 Lawn and Snow INC",
+    "at": "2026-12-06T20:15:07Z"
    },
    {
-    "title": "Lead: EEE Plumbing LLC",
-    "at": "2026-12-06T19:44:08Z"
+    "title": "Lead: Genesis Exteriors",
+    "at": "2026-12-06T20:15:07Z"
    },
    {
-    "title": "Lead: Prestige Dental Studio, Inc.",
-    "at": "2026-12-06T19:44:08Z"
+    "title": "Lead: Veterans Siding and Exteriors of Kansas",
+    "at": "2026-12-06T20:14:43Z"
    }
   ],
   "Jarvis": [
@@ -277,19 +277,19 @@
  "totals": {
   "Puck": 1682,
   "Forge": 1967,
-  "Vesper": 1656,
-  "Lexicon": 1647,
+  "Vesper": 1657,
+  "Lexicon": 1648,
   "Ultron": 1337,
-  "Reel": 1753,
+  "Reel": 1754,
   "Cut": 1592,
   "Stage": 1609,
   "Sieve": 1743,
-  "Angle": 1220,
-  "Dork Scouts": 22881,
+  "Angle": 1221,
+  "Dork Scouts": 22893,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T19:44:08Z",
+ "last_activity": "2026-12-06T20:15:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
