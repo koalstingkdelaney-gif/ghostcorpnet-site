@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T18:44:18.621639Z",
+ "generated_at": "2026-12-06T18:59:28.561396Z",
  "metrics": {
-  "leads_total": 24687,
-  "leads_today": 58,
+  "leads_total": 24693,
+  "leads_today": 64,
   "ideas_built": 405,
   "ideas_total": 587,
   "outreach_sent_total": 1190,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: GOODSTONE",
-   "text": "Filed lead: GOODSTONE",
-   "at": "2026-12-06T18:43:49Z"
+   "label": "Filed lead: Atlas Plumbing Company",
+   "text": "Filed lead: Atlas Plumbing Company",
+   "at": "2026-12-06T18:46:22Z"
   },
   {
    "bot": "Sieve",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: clo-la",
-    "at": "2026-12-06T18:43:49Z"
+    "title": "Lead: Brazile Realty and Notary Services",
+    "at": "2026-12-06T18:46:22Z"
    },
    {
-    "title": "Lead: Botanic",
-    "at": "2026-12-06T18:43:49Z"
+    "title": "Lead: Tempest Industries, Inc.",
+    "at": "2026-12-06T18:46:22Z"
    },
    {
-    "title": "Lead: Latitudes",
-    "at": "2026-12-06T18:43:49Z"
+    "title": "Lead: Atlas Plumbing Company",
+    "at": "2026-12-06T18:46:22Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1608,
   "Sieve": 1742,
   "Angle": 1219,
-  "Dork Scouts": 22851,
+  "Dork Scouts": 22857,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T18:43:49Z",
+ "last_activity": "2026-12-06T18:46:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
