@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T16:29:51.132669Z",
+ "generated_at": "2026-12-06T16:45:05.939138Z",
  "metrics": {
-  "leads_total": 24629,
-  "leads_today": 0,
-  "ideas_built": 401,
-  "ideas_total": 578,
+  "leads_total": 24635,
+  "leads_today": 6,
+  "ideas_built": 402,
+  "ideas_total": 580,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Shine Candle Co.",
+   "text": "Filed lead: Shine Candle Co.",
+   "at": "2026-12-06T16:43:37Z"
+  },
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-06T16:39:40.611Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261206-022",
+   "text": "Filed lead brief LD-20261206-022",
+   "at": "2026-12-06T16:37:39.770318Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Incident Response & Di\u2026",
+   "text": "Filed invention: EU AI Act Incident Response & Disclosure Kit",
+   "at": "2026-12-06T16:32:40Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Evidence Vault \u2014 No-Co\u2026",
@@ -52,12 +76,6 @@
    "label": "Filed: EU AI Act Compliance Risk Assess\u2026",
    "text": "Filed invention: EU AI Act Compliance Risk Assessment Matrix",
    "at": "2026-12-06T15:57:39Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-to-Human Handoff Trigger L\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Trigger Library",
-   "at": "2026-12-06T15:27:08Z"
   },
   {
    "bot": "Cut",
@@ -187,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Incident Response & Disclosure Kit",
+    "at": "2026-12-06T16:32:40Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Trigger Library",
     "at": "2026-12-06T15:27:08Z"
    },
    {
     "title": "EU AI Act Incident Response & Documentation Kit",
     "at": "2026-12-06T14:24:49Z"
-   },
-   {
-    "title": "EU AI Act: Automated Guardrail Configuration Suite",
-    "at": "2026-12-06T13:19:31Z"
    }
   ],
   "Angle": [
@@ -215,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: HomeTeam4u",
-    "at": "2026-11-30T00:51:00Z"
+    "title": "Lead: Eunice Botanicals",
+    "at": "2026-12-06T16:43:37Z"
    },
    {
-    "title": "Lead: Rico Sabatini",
-    "at": "2026-11-30T00:51:00Z"
+    "title": "Lead: ProperBrew",
+    "at": "2026-12-06T16:43:37Z"
    },
    {
-    "title": "Lead: Superior Plumber Boise",
-    "at": "2026-11-30T00:47:17Z"
+    "title": "Lead: Bellani Pets",
+    "at": "2026-12-06T16:43:37Z"
    }
   ],
   "Jarvis": [
@@ -240,6 +258,20 @@
     "title": "Pitch to hackernewsletter.com",
     "at": "2026-11-30T00:04:44.554088Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261206-022",
+    "at": "2026-12-06T16:37:39.770318Z"
+   },
+   {
+    "title": "Brief LD-20261206-021",
+    "at": "2026-12-06T16:37:39.770318Z"
+   },
+   {
+    "title": "Brief LD-20261206-020",
+    "at": "2026-12-06T16:37:39.770318Z"
+   }
   ]
  },
  "totals": {
@@ -251,13 +283,13 @@
   "Reel": 1750,
   "Cut": 1591,
   "Stage": 1606,
-  "Sieve": 1740,
+  "Sieve": 1741,
   "Angle": 1217,
-  "Dork Scouts": 22796,
+  "Dork Scouts": 22802,
   "Jarvis": 1190,
-  "Google Geek Crew": 1334
+  "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T16:04:56Z",
+ "last_activity": "2026-12-06T16:43:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
