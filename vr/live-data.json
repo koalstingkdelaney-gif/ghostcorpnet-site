@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T18:59:28.561396Z",
+ "generated_at": "2026-12-06T19:14:38.547413Z",
  "metrics": {
-  "leads_total": 24693,
-  "leads_today": 64,
-  "ideas_built": 405,
-  "ideas_total": 587,
+  "leads_total": 24699,
+  "leads_today": 70,
+  "ideas_built": 406,
+  "ideas_total": 589,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
@@ -13,45 +13,45 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Atlas Plumbing Company",
-   "text": "Filed lead: Atlas Plumbing Company",
-   "at": "2026-12-06T18:46:22Z"
+   "label": "Filed lead: Nublume Mushroom",
+   "text": "Filed lead: Nublume Mushroom",
+   "at": "2026-12-06T19:13:18Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Regulatory Read\u2026",
+   "text": "Filed invention: Autonomous Agent Regulatory Readiness & Audit Prep Kit",
+   "at": "2026-12-06T19:02:33Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Fleet Cost & To\u2026",
+   "text": "Filed invention: Autonomous Agent Fleet Cost & Token Burn Governor",
+   "at": "2026-12-06T19:02:14Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Incident Post-M\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
+   "at": "2026-12-06T19:02:04Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Audit Trail & L\u2026",
+   "text": "Filed invention: Autonomous Agent Audit Trail & Log Integrity Toolkit",
+   "at": "2026-12-06T19:01:58Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Incident Post-M\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
+   "at": "2026-12-06T19:01:55Z"
   },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 71 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 71 Incident Response Playbook & Runbook CLI",
    "at": "2026-12-06T18:31:30Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 71 Truncated L\u2026",
-   "text": "Filed invention: EU AI Act Article 71 Truncated Log Recovery Kit",
-   "at": "2026-12-06T18:00:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 71 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 71 Compliance Audit & Log Continuity Pack",
-   "at": "2026-12-06T18:00:05Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 71 Audit Readi\u2026",
-   "text": "Filed invention: EU AI Act Article 71 Audit Readiness Checker",
-   "at": "2026-12-06T17:59:43Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 71 Log Ingesti\u2026",
-   "text": "Filed invention: EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
-   "at": "2026-12-06T17:59:35Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 71 Log Ingesti\u2026",
-   "text": "Filed invention: EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
-   "at": "2026-12-06T17:59:21Z"
   },
   {
    "bot": "Ultron",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
+    "at": "2026-12-06T19:01:55Z"
+   },
+   {
     "title": "EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
     "at": "2026-12-06T17:59:21Z"
    },
    {
     "title": "Local-First Agent Log Auditor",
     "at": "2026-12-06T17:03:16Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Kit",
-    "at": "2026-12-06T15:57:46Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Audit Trail & Log Integrity Toolkit",
+    "at": "2026-12-06T19:01:58Z"
+   },
    {
     "title": "EU AI Act Article 71 Log Ingestion & Gap Auditor CLI",
     "at": "2026-12-06T17:59:35Z"
@@ -127,10 +131,6 @@
    {
     "title": "Local-First EU AI Act Audit CLI",
     "at": "2026-12-06T17:03:24Z"
-   },
-   {
-    "title": "Autonomous Agent Audit-Trail Validator",
-    "at": "2026-12-06T15:57:54Z"
    }
   ],
   "Lexicon": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
+    "at": "2026-12-06T19:02:04Z"
+   },
+   {
     "title": "EU AI Act Article 71 Audit Readiness Checker",
     "at": "2026-12-06T17:59:43Z"
    },
    {
     "title": "Local-First EU AI Act Audit CLI",
     "at": "2026-12-06T17:03:39Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Kit",
-    "at": "2026-12-06T15:57:58Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Fleet Cost & Token Burn Governor",
+    "at": "2026-12-06T19:02:14Z"
+   },
+   {
     "title": "EU AI Act Article 71 Compliance Audit & Log Continuity Pack",
     "at": "2026-12-06T18:00:05Z"
    },
    {
     "title": "EU AI Act Article 71 Incident Responder CLI",
     "at": "2026-12-06T17:04:00Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook",
-    "at": "2026-12-06T16:00:51Z"
    }
   ],
   "Sieve": [
@@ -219,30 +219,30 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Regulatory Readiness & Audit Prep Kit",
+    "at": "2026-12-06T19:02:33Z"
+   },
+   {
     "title": "EU AI Act Article 71 Truncated Log Recovery Kit",
     "at": "2026-12-06T18:00:19Z"
    },
    {
     "title": "Local-First EU AI Act Incident Response CLI",
     "at": "2026-12-06T17:04:10Z"
-   },
-   {
-    "title": "Agent Log Sanitization & Compliance Mapping Template",
-    "at": "2026-12-06T16:01:00Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Brazile Realty and Notary Services",
-    "at": "2026-12-06T18:46:22Z"
+    "title": "Lead: St. Louis Art Supply",
+    "at": "2026-12-06T19:13:18Z"
    },
    {
-    "title": "Lead: Tempest Industries, Inc.",
-    "at": "2026-12-06T18:46:22Z"
+    "title": "Lead: Dos Hermanos Authentic Mexican Hot Sauce",
+    "at": "2026-12-06T19:13:18Z"
    },
    {
-    "title": "Lead: Atlas Plumbing Company",
-    "at": "2026-12-06T18:46:22Z"
+    "title": "Lead: Purest Mushrooms",
+    "at": "2026-12-06T19:13:18Z"
    }
   ],
   "Jarvis": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1681,
-  "Forge": 1966,
-  "Vesper": 1655,
+  "Forge": 1967,
+  "Vesper": 1656,
   "Lexicon": 1647,
   "Ultron": 1336,
-  "Reel": 1752,
+  "Reel": 1753,
   "Cut": 1591,
-  "Stage": 1608,
+  "Stage": 1609,
   "Sieve": 1742,
-  "Angle": 1219,
-  "Dork Scouts": 22857,
+  "Angle": 1220,
+  "Dork Scouts": 22863,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T18:46:22Z",
+ "last_activity": "2026-12-06T19:13:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
