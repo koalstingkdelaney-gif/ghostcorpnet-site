@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T23:23:02.709928Z",
+ "generated_at": "2026-12-06T23:38:10.832650Z",
  "metrics": {
   "leads_total": 24813,
   "leads_today": 184,
-  "ideas_built": 412,
-  "ideas_total": 605,
+  "ideas_built": 413,
+  "ideas_total": 606,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Local LLM Hallucination Canary K\u2026",
+   "text": "Filed invention: Local LLM Hallucination Canary Kit",
+   "at": "2026-12-06T23:30:52Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Golden Eagle Roofing",
@@ -54,12 +60,6 @@
    "at": "2026-12-06T22:27:15Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Compliance Kit: Human Oversight Runbook & Evidence Pack",
-   "at": "2026-12-06T22:26:07Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Autonomous AI Agent Fail-Stop &\u2026",
    "text": "Filed invention: Autonomous AI Agent Fail-Stop & State Recovery Kit",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Local LLM Hallucination Canary Kit",
+    "at": "2026-12-06T23:30:52Z"
+   },
+   {
     "title": "EU AI Act Article 14 Compliance Kit: Human Oversight Runboo\u2026",
     "at": "2026-12-06T22:26:07Z"
    },
    {
     "title": "Autonomous AI Agent Fail-Stop & State Recovery Kit",
     "at": "2026-12-06T21:38:10Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Runbook Kit",
-    "at": "2026-12-06T20:35:47Z"
    }
   ],
   "Forge": [
@@ -275,7 +275,7 @@
   ]
  },
  "totals": {
-  "Puck": 1685,
+  "Puck": 1686,
   "Forge": 1969,
   "Vesper": 1658,
   "Lexicon": 1649,
@@ -289,7 +289,7 @@
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-06T23:14:40Z",
+ "last_activity": "2026-12-06T23:30:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
