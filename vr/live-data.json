@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T19:29:45.783050Z",
+ "generated_at": "2026-12-06T19:44:53.297856Z",
  "metrics": {
-  "leads_total": 24705,
-  "leads_today": 76,
-  "ideas_built": 406,
-  "ideas_total": 589,
+  "leads_total": 24717,
+  "leads_today": 88,
+  "ideas_built": 407,
+  "ideas_total": 591,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
@@ -13,9 +13,33 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Cornerstone Restoration",
-   "text": "Filed lead: Cornerstone Restoration",
-   "at": "2026-12-06T19:15:41Z"
+   "label": "Filed lead: JG Landscaping",
+   "text": "Filed lead: JG Landscaping",
+   "at": "2026-12-06T19:44:08Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Chaos Harness: CI-Native F\u2026",
+   "text": "Filed invention: Agent Chaos Harness: CI-Native Fault Injection & Observability Validator",
+   "at": "2026-12-06T19:37:54Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
+   "text": "Filed invention: Autonomous Agent Sandbox Escape Prevention & Isolation Playbook",
+   "at": "2026-12-06T19:33:12Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Security & Cred\u2026",
+   "text": "Filed invention: Autonomous Agent Security & Credential Isolation Hardening Kit",
+   "at": "2026-12-06T19:33:06Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response & Root\u2011Cause Playbook with Live Log Stream Validator",
+   "at": "2026-12-06T19:32:46Z"
   },
   {
    "bot": "Angle",
@@ -48,18 +72,6 @@
    "at": "2026-12-06T19:01:55Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 71 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 71 Incident Response Playbook & Runbook CLI",
-   "at": "2026-12-06T18:31:30Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Article 71 Evidence Packager",
-   "text": "Filed invention: Article 71 Evidence Packager",
-   "at": "2026-12-06T17:28:20Z"
-  },
-  {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
@@ -76,22 +88,14 @@
    "label": "Filed: EU AI Act Compliance Risk Assess\u2026",
    "text": "Filed invention: EU AI Act Compliance Risk Assessment Matrix",
    "at": "2026-12-06T15:57:39Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Audit-Ready Log Parser\u2026",
-   "text": "Filed invention: AI Agent Audit-Ready Log Parser Kit",
-   "at": "2026-12-06T15:26:57Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Human Handoff Trigger L\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Trigger Library",
-   "at": "2026-12-06T15:26:30Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous Agent Incident Response & Root\u2011Cause Playbook wi\u2026",
+    "at": "2026-12-06T19:32:46Z"
+   },
    {
     "title": "Agent-to-Human Handoff Trigger Library",
     "at": "2026-12-06T15:26:30Z"
@@ -99,10 +103,6 @@
    {
     "title": "EU AI Act: Automated Guardrail Configuration Suite",
     "at": "2026-12-06T13:19:06Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Compliance Mapper",
-    "at": "2026-12-06T12:16:59Z"
    }
   ],
   "Forge": [
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Chaos Harness: CI-Native Fault Injection & Observabil\u2026",
+    "at": "2026-12-06T19:37:54Z"
+   },
+   {
     "title": "Article 71 Evidence Packager",
     "at": "2026-12-06T17:28:20Z"
    },
    {
     "title": "EU AI Act Evidence Vault \u2014 No-Code Compliance Artifact Gene\u2026",
     "at": "2026-12-06T16:04:56Z"
-   },
-   {
-    "title": "Agent Policy Decision Log (APDL)",
-    "at": "2026-12-06T15:17:44Z"
    }
   ],
   "Reel": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous Agent Security & Credential Isolation Hardening\u2026",
+    "at": "2026-12-06T19:33:06Z"
+   },
+   {
     "title": "AI Agent Audit-Ready Log Parser Kit",
     "at": "2026-12-06T15:26:57Z"
    },
    {
     "title": "EU AI Act Agent Governance Playbook & Audit Templates",
     "at": "2026-12-06T14:24:37Z"
-   },
-   {
-    "title": "EU AI Act: Automated CI/CD Compliance Bridge",
-    "at": "2026-12-06T12:17:24Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent Sandbox Escape Prevention & Isolation Play\u2026",
+    "at": "2026-12-06T19:33:12Z"
+   },
+   {
     "title": "EU AI Act Article 71 Incident Response Playbook & Runbook C\u2026",
     "at": "2026-12-06T18:31:30Z"
    },
    {
     "title": "EU AI Act Incident Response & Disclosure Kit",
     "at": "2026-12-06T16:32:40Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Trigger Library",
-    "at": "2026-12-06T15:27:08Z"
    }
   ],
   "Angle": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: LandEscapes",
-    "at": "2026-12-06T19:15:41Z"
+    "title": "Lead: Sellers Landscape & Construction",
+    "at": "2026-12-06T19:44:08Z"
    },
    {
-    "title": "Lead: Paramount Roofing",
-    "at": "2026-12-06T19:15:41Z"
+    "title": "Lead: EEE Plumbing LLC",
+    "at": "2026-12-06T19:44:08Z"
    },
    {
-    "title": "Lead: EverGuard Roofing",
-    "at": "2026-12-06T19:15:41Z"
+    "title": "Lead: Prestige Dental Studio, Inc.",
+    "at": "2026-12-06T19:44:08Z"
    }
   ],
   "Jarvis": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1681,
+  "Puck": 1682,
   "Forge": 1967,
   "Vesper": 1656,
   "Lexicon": 1647,
-  "Ultron": 1336,
+  "Ultron": 1337,
   "Reel": 1753,
-  "Cut": 1591,
+  "Cut": 1592,
   "Stage": 1609,
-  "Sieve": 1742,
+  "Sieve": 1743,
   "Angle": 1220,
-  "Dork Scouts": 22869,
+  "Dork Scouts": 22881,
   "Jarvis": 1190,
   "Google Geek Crew": 1358
  },
- "last_activity": "2026-12-06T19:15:41Z",
+ "last_activity": "2026-12-06T19:44:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
