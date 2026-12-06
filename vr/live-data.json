@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T11:43:24.603812Z",
+ "generated_at": "2026-12-06T11:59:38.739412Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
   "ideas_built": 393,
-  "ideas_total": 568,
+  "ideas_total": 569,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act: High-Risk Agent Deplo\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Deployment & Liability Shield",
+   "at": "2026-12-06T11:46:48Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: The EU AI Act Agent Governance &\u2026",
+   "text": "Filed invention: The EU AI Act Agent Governance & Audit Trail Blueprint",
+   "at": "2026-12-06T11:46:11Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act: Agent Lifecycle Gover\u2026",
+   "text": "Filed invention: EU AI Act: Agent Lifecycle Governance & Audit Log Playbook",
+   "at": "2026-12-06T11:45:56Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act: Continuous Compliance\u2026",
@@ -30,22 +48,10 @@
    "at": "2026-12-06T11:30:57Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act: The 48-Hour Incident\u2026",
-   "text": "Filed invention: EU AI Act: The 48-Hour Incident Response Audit Kit",
-   "at": "2026-12-06T11:00:36Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: EU AI Act: Automated Governance\u2026",
    "text": "Filed invention: EU AI Act: Automated Governance & Logging Compliance Kit",
    "at": "2026-12-06T11:00:21Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: The EU AI Act Incident Triage &\u2026",
-   "text": "Filed invention: The EU AI Act Incident Triage & Evidence Pack",
-   "at": "2026-12-06T11:00:07Z"
   },
   {
    "bot": "Vesper",
@@ -64,12 +70,6 @@
    "label": "Filed: Ghost Protocol: Zero-Instrumenta\u2026",
    "text": "Filed invention: Ghost Protocol: Zero-Instrumentation AI Compliance Sidecar",
    "at": "2026-12-06T10:54:44Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Incident Response \"Evi\u2026",
-   "text": "Filed invention: EU AI Act Incident Response \"Evidence-in-a-Box\" CLI",
-   "at": "2026-12-06T09:53:21Z"
   }
  ],
  "outputs": {
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act: Agent Lifecycle Governance & Audit Log Playbook",
+    "at": "2026-12-06T11:45:56Z"
+   },
+   {
     "title": "EU AI Act Incident Response \"Evidence-in-a-Box\" CLI",
     "at": "2026-12-06T09:53:21Z"
    },
    {
     "title": "EU AI Act CI/CD Compliance Gatekeeper",
     "at": "2026-12-06T08:51:41Z"
-   },
-   {
-    "title": "EU AI Act Agent Incident Response & Audit Evidence Pack \u2014 C\u2026",
-    "at": "2026-12-06T07:46:34Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "The EU AI Act Agent Governance & Audit Trail Blueprint",
+    "at": "2026-12-06T11:46:11Z"
+   },
+   {
     "title": "The EU AI Act Incident Triage & Evidence Pack",
     "at": "2026-12-06T11:00:07Z"
    },
    {
     "title": "EU AI Act Incident Forensics Kit: Automated Evidence Captur\u2026",
     "at": "2026-12-06T09:53:38Z"
-   },
-   {
-    "title": "EU AI Act Agent-Risk Profiler: Automated Compliance Kit",
-    "at": "2026-12-06T08:51:58Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act: High-Risk Agent Deployment & Liability Shield",
+    "at": "2026-12-06T11:46:48Z"
+   },
+   {
     "title": "EU AI Act: The 48-Hour Incident Response Audit Kit",
     "at": "2026-12-06T11:00:36Z"
    },
    {
     "title": "EU AI Act Incident Response: Automated Evidence Vault",
     "at": "2026-12-06T09:53:53Z"
-   },
-   {
-    "title": "EU AI Act Incident Response: Automated Evidence Vault",
-    "at": "2026-12-06T08:52:21Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1678,
   "Forge": 1960,
   "Vesper": 1650,
-  "Lexicon": 1642,
+  "Lexicon": 1643,
   "Ultron": 1332,
-  "Reel": 1746,
+  "Reel": 1747,
   "Cut": 1588,
   "Stage": 1602,
   "Sieve": 1737,
-  "Angle": 1214,
+  "Angle": 1215,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T11:31:27Z",
+ "last_activity": "2026-12-06T11:46:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
