@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T05:42:48.207298Z",
+ "generated_at": "2026-12-06T05:59:16.877965Z",
  "metrics": {
   "leads_total": 24629,
   "leads_today": 0,
-  "ideas_built": 381,
-  "ideas_total": 555,
+  "ideas_built": 382,
+  "ideas_total": 556,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1374
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Compliance Playbook Ki\u2026",
+   "text": "Filed invention: EU AI Act Compliance Playbook Kit for Gumroad",
+   "at": "2026-12-06T05:48:21Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Compliance Dashboard",
+   "text": "Filed invention: EU AI Act Compliance Dashboard",
+   "at": "2026-12-06T05:47:50Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Playbook Builder",
+   "text": "Filed invention: EU AI Act Playbook Builder",
+   "at": "2026-12-06T05:47:05Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Permissions & Spend Gov\u2026",
+   "text": "Filed invention: AI Agent Permissions & Spend Governance Kit",
+   "at": "2026-12-06T05:46:17Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Audit Trail Automation\u2026",
@@ -22,12 +46,6 @@
    "label": "Filed: AI Agent Permissions & Spend Gov\u2026",
    "text": "Filed invention: AI Agent Permissions & Spend Governance Kit",
    "at": "2026-12-06T05:28:08Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Compliance Playbook: F\u2026",
-   "text": "Filed invention: EU AI Act Compliance Playbook: Fine-Avoidance Edition",
-   "at": "2026-12-06T04:55:50Z"
   },
   {
    "bot": "Puck",
@@ -42,18 +60,6 @@
    "at": "2026-12-06T03:09:05Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Pack",
-   "at": "2026-12-06T03:03:55Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Conformity Assessment\u2026",
-   "text": "Filed invention: EU AI Act Conformity Assessment Evidence Pack",
-   "at": "2026-12-06T01:57:22Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent Permissions & Spend Govern\u2026",
    "text": "Filed invention: Agent Permissions & Spend Governance Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Permissions & Spend Govern\u2026",
    "text": "Filed invention: Agent Permissions & Spend Governance Kit",
    "at": "2026-12-06T01:56:27Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Permission Audit Kit",
-   "text": "Filed invention: AI Agent Permission Audit Kit",
-   "at": "2026-12-05T19:00:06Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Permissions & Spend Governance Kit",
+    "at": "2026-12-06T05:46:17Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Pack",
     "at": "2026-12-06T03:03:55Z"
    },
    {
     "title": "Agent Spend & Permission Control Dashboard",
     "at": "2026-12-06T00:00:13Z"
-   },
-   {
-    "title": "Multi-Agent Mesh Governance Playbook",
-    "at": "2026-12-05T23:05:14Z"
    }
   ],
   "Vesper": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Playbook Builder",
+    "at": "2026-12-06T05:47:05Z"
+   },
+   {
     "title": "EU AI Act Conformity Assessment Evidence Pack",
     "at": "2026-12-06T01:57:22Z"
    },
    {
     "title": "GhostCorpNet Product Catalog Scraper",
     "at": "2026-12-06T01:08:58Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook Kit",
-    "at": "2026-12-06T00:00:50Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Compliance Dashboard",
+    "at": "2026-12-06T05:47:50Z"
+   },
+   {
     "title": "AI Agent Permission Audit Kit",
     "at": "2026-12-05T19:00:06Z"
    },
    {
     "title": "EU AI Act Article 22 Compliance Toolkit",
     "at": "2026-12-05T17:53:40Z"
-   },
-   {
-    "title": "Agent Risk Governance & Article 22 Compliance Suite",
-    "at": "2026-12-05T16:51:26Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Compliance Playbook Kit for Gumroad",
+    "at": "2026-12-06T05:48:21Z"
+   },
+   {
     "title": "EU AI Act Compliance Playbook: Fine-Avoidance Edition",
     "at": "2026-12-06T04:55:50Z"
    },
    {
     "title": "EU AI Act Agent Registry & Conformity Evidence Pack",
     "at": "2026-12-06T03:05:49Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Template Kit",
-    "at": "2026-12-06T01:10:50Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1675,
-  "Forge": 1954,
+  "Forge": 1955,
   "Vesper": 1646,
   "Lexicon": 1639,
   "Ultron": 1326,
-  "Reel": 1741,
+  "Reel": 1742,
   "Cut": 1583,
-  "Stage": 1598,
+  "Stage": 1599,
   "Sieve": 1732,
-  "Angle": 1209,
+  "Angle": 1210,
   "Dork Scouts": 22796,
   "Jarvis": 1190,
   "Google Geek Crew": 1334
  },
- "last_activity": "2026-12-06T05:28:43Z",
+ "last_activity": "2026-12-06T05:48:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
