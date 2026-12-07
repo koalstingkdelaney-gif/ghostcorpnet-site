@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-24T13:16:24Z",
+ "generated_at": "2026-12-07T13:16:22Z",
  "stats": {
   "money_made_usd": 0.0,
   "orders": 0,
   "sales_today_usd": 0.0,
   "orders_today": 0,
   "free_downloads": 2,
-  "as_of": "2026-11-24T13:16:24Z",
+  "as_of": "2026-12-07T13:16:22Z",
   "source": "Verified sales ledger + Gumroad sales check"
  },
  "bots": [
@@ -248,27 +248,27 @@
   {
    "name": "Customer swarm engine 1 — forum + Q&A hunters",
    "job": "Customer swarm engine 1 — forum + Q&A hunters",
-   "schedule": "Every 2 hr"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Customer swarm engine 2 — agency local + online-business hunters",
    "job": "Customer swarm engine 2 — agency local + online-business hunters",
-   "schedule": "Every 2 hr"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Customer swarm engine 3 — partner + affiliate hunters",
    "job": "Customer swarm engine 3 — partner + affiliate hunters",
-   "schedule": "Every 2 hr"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Customer swarm engine 4 — directory/backlink + social-listener hunters",
    "job": "Customer swarm engine 4 — directory/backlink + social-listener hunters",
-   "schedule": "Every 2 hr"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Customer swarm engine 5 — marketplace demand + follow-up hunters",
    "job": "Customer swarm engine 5 — marketplace demand + follow-up hunters",
-   "schedule": "Every 2 hr"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Daily content drafts",
@@ -383,17 +383,17 @@
   {
    "name": "Dork Scout 1 — local business leads via Google dorking",
    "job": "Dork Scout 1 — local business leads via Google dorking",
-   "schedule": "Every 30 min"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Dork Scout 2 — online business leads via Google dorking",
    "job": "Dork Scout 2 — online business leads via Google dorking",
-   "schedule": "Every 30 min"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Dork Scout 3 — live demand threads via Google dorking",
    "job": "Dork Scout 3 — live demand threads via Google dorking",
-   "schedule": "Every 30 min"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "DriveWarden weekly brand content",
@@ -526,11 +526,6 @@
    "schedule": "Daily · 8:05 AM"
   },
   {
-   "name": "GitHub ideas listener — build next pending idea (free dispatcher only)",
-   "job": "GitHub ideas listener — build next pending idea",
-   "schedule": "Every 30 min"
-  },
-  {
    "name": "GitHub new-repository watch — daily list for ghostcorpnet",
    "job": "GitHub new-repository watch — daily list for ghostcorpnet",
    "schedule": "Daily · 9:16 AM"
@@ -543,7 +538,7 @@
   {
    "name": "Google Geek crew — nonstop search research",
    "job": "Research crew — hunts leads, competitors, and answers online",
-   "schedule": "Every 2 hr"
+   "schedule": "Every 6 hr"
   },
   {
    "name": "Gumroad daily publisher (10/day cap)",
@@ -578,37 +573,32 @@
   {
    "name": "Hive worker 1",
    "job": "Hive worker 1",
-   "schedule": "Every 10 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Hive worker 2",
    "job": "Hive worker 2",
-   "schedule": "Every 10 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Hive worker 3",
    "job": "Hive worker 3",
-   "schedule": "Every 10 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Hive worker 4",
    "job": "Hive worker 4",
-   "schedule": "Every 10 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Hive worker 5",
    "job": "Hive worker 5",
-   "schedule": "Every 10 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Hive worker 6",
    "job": "Hive worker 6",
-   "schedule": "Every 10 min"
-  },
-  {
-   "name": "HiveBrain coordinator (live)",
-   "job": "Plans the hive workers' tasks and assigns the work",
-   "schedule": "Every 10 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Image Alt Writer (hive)",
@@ -658,7 +648,7 @@
   {
    "name": "Jarvis alert monitor — sales, Kalshi trades, safety halts (voice briefing)",
    "job": "Jarvis alert monitor — sales, Kalshi trades, safety halts",
-   "schedule": "Every 5 min"
+   "schedule": "Every 15 min"
   },
   {
    "name": "JobLattice weekly brand content",
@@ -753,7 +743,7 @@
   {
    "name": "Mesh sender (worker-outage failover)",
    "job": "Delivers queued fleet messages and retries failed sends",
-   "schedule": "Every 30 min"
+   "schedule": "Every 1 hr"
   },
   {
    "name": "Micro Forge Runner (hive)",
@@ -778,7 +768,7 @@
   {
    "name": "Notion bridge loop — Jarvis ↔ ChatGPT",
    "job": "Notion bridge loop — Jarvis ↔ ChatGPT",
-   "schedule": "Every 15 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Og Image Designer (hive)",
@@ -863,7 +853,7 @@
   {
    "name": "Outreach sync (leads → pitches → send queue)",
    "job": "Keeps the customer outreach queue in sync and deduplicated",
-   "schedule": "Every 30 min"
+   "schedule": "Every 2 hr"
   },
   {
    "name": "Outreach Sync Runner (hive)",
@@ -1086,11 +1076,6 @@
    "schedule": "Daily · 4:00 AM"
   },
   {
-   "name": "Self-repair",
-   "job": "Watches the fleet's own machinery and repairs breakage",
-   "schedule": "Every 1 hr"
-  },
-  {
    "name": "Self-scaling AI provider scout (twice weekly)",
    "job": "Scouts new free AI providers for the fleet",
    "schedule": "Weekly · Tue, Fri 6:16 AM"
@@ -1098,12 +1083,12 @@
   {
    "name": "Selfheal guardian — restores the self-healing daemon after VM damage",
    "job": "Selfheal guardian — restores the self-healing daemon after VM damage",
-   "schedule": "Every 5 min"
+   "schedule": "Every 30 min"
   },
   {
    "name": "Sentience operator loop",
    "job": "Fleet captain — coordinates the other bots' work",
-   "schedule": "Every 15 min"
+   "schedule": "Every 1 hr"
   },
   {
    "name": "Seo Meta Writer (hive)",
@@ -1178,7 +1163,7 @@
   {
    "name": "Social poster — drains post-queue to live channels",
    "job": "Social poster — drains post-queue to live channels",
-   "schedule": "Every 2 hr"
+   "schedule": "Every 24 hr"
   },
   {
    "name": "Sop Writer (hive)",
@@ -1221,11 +1206,6 @@
    "schedule": "On demand · hive"
   },
   {
-   "name": "Taps sync",
-   "job": "Syncs the owner's one-tap approvals to the fleet",
-   "schedule": "Every 30 min"
-  },
-  {
    "name": "Template Pack Assembler (hive)",
    "job": "Assemble template packs — collections of ready-to-customize governance templates (policy templates, email templates, meeting agendas, notice letters) — as…",
    "schedule": "On demand · hive"
@@ -1253,7 +1233,7 @@
   {
    "name": "UI scout (continuous site improvement)",
    "job": "Scouts the website's interface for improvements",
-   "schedule": "Every 15 min"
+   "schedule": "Every 2 hr"
   },
   {
    "name": "Vendor Questionnaire Builder (hive)",
