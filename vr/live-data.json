@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T18:24:11.586126Z",
+ "generated_at": "2026-12-07T18:39:20.583946Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Cost & Circu\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost & Circuit-Breaker Incident Response Pack ($199)",
+   "at": "2026-12-07T18:32:06Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production-Ready AI Agent Rate L\u2026",
+   "text": "Filed invention: Production-Ready AI Agent Rate Limiting & Cost Circuit-Breaker Middleware ($149)",
+   "at": "2026-12-07T18:31:22Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Budget Circuit-Breaker & Aud\u2026",
+   "text": "Filed invention: LLM Budget Circuit-Breaker & Audit Wrapper ($149)",
+   "at": "2026-12-07T18:31:19Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response & Aud\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Audit Trail Reconstruction Kit ($199)",
+   "at": "2026-12-07T18:30:46Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Secret Exfil\u2026",
@@ -30,40 +54,16 @@
    "at": "2026-12-07T17:54:47Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: SOC2 Type II AI Agent Access Con\u2026",
-   "text": "Filed invention: SOC2 Type II AI Agent Access Control & Audit Trail Kit ($199)",
-   "at": "2026-12-07T17:38:58Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook for EU AI Act Compliance ($199)",
    "at": "2026-12-07T17:38:22Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Log & Audit\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f12 Log & Audit Kit ($149)",
-   "at": "2026-12-07T17:37:39Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production-Ready AI Agent Cost &\u2026",
-   "text": "Filed invention: Production-Ready AI Agent Cost & Token Guardrails Kit ($149)",
-   "at": "2026-12-07T17:36:33Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Production-Ready AI Agent Cost &\u2026",
    "text": "Filed invention: Production-Ready AI Agent Cost & Token Guardrails Kit ($149)",
    "at": "2026-12-07T17:36:27Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Log Schema\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Schema & Audit Readiness Kit ($149)",
-   "at": "2026-12-07T17:36:17Z"
   },
   {
    "bot": "Dork Scouts",
@@ -121,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Budget Circuit-Breaker & Audit Wrapper ($149)",
+    "at": "2026-12-07T18:31:19Z"
+   },
+   {
     "title": "Production-Ready AI Agent Cost & Token Guardrails Kit ($149)",
     "at": "2026-12-07T17:36:33Z"
    },
    {
     "title": "Production-Ready EU AI Act Article 12 Logging & Audit Trail\u2026",
     "at": "2026-12-07T16:31:32Z"
-   },
-   {
-    "title": "AI Agent Production Incident Runbook & Post-Mortem Template\u2026",
-    "at": "2026-12-07T15:36:04Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Incident Response & Audit Trail Reconstruction Kit\u2026",
+    "at": "2026-12-07T18:30:46Z"
+   },
    {
     "title": "EU AI Act Article 12 Log Schema & Audit Readiness Kit ($149)",
     "at": "2026-12-07T17:36:17Z"
@@ -141,10 +145,6 @@
    {
     "title": "Autonomous AI Agent Prompt Injection Defense Kit",
     "at": "2026-12-07T16:30:53Z"
-   },
-   {
-    "title": "Agent-Compliance SOC2/EU AI Act Readiness Bundle",
-    "at": "2026-12-07T12:11:39Z"
    }
   ],
   "Ultron": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Production-Ready AI Agent Rate Limiting & Cost Circuit-Brea\u2026",
+    "at": "2026-12-07T18:31:22Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log & Audit Kit ($149)",
     "at": "2026-12-07T17:37:39Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection Guard & Runtime Saniti\u2026",
     "at": "2026-12-07T16:31:35Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
-    "at": "2026-12-07T15:36:11Z"
    }
   ],
   "Cut": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Cost & Circuit-Breaker Incident Respons\u2026",
+    "at": "2026-12-07T18:32:06Z"
+   },
+   {
     "title": "SOC2 Type II AI Agent Access Control & Audit Trail Kit ($19\u2026",
     "at": "2026-12-07T17:38:58Z"
    },
    {
     "title": "EU AI Act Article 12 Compliance & Automated Audit Trail Kit\u2026",
     "at": "2026-12-07T16:31:55Z"
-   },
-   {
-    "title": "AI Agent SOC2 Type II Audit Evidence Pack & Readiness Sprint",
-    "at": "2026-12-07T15:36:40Z"
    }
   ],
   "Dork Scouts": [
@@ -277,19 +277,19 @@
  "totals": {
   "Puck": 1698,
   "Forge": 1982,
-  "Vesper": 1667,
-  "Lexicon": 1656,
+  "Vesper": 1668,
+  "Lexicon": 1657,
   "Ultron": 1350,
-  "Reel": 1768,
+  "Reel": 1769,
   "Cut": 1609,
   "Stage": 1623,
   "Sieve": 1757,
-  "Angle": 1238,
+  "Angle": 1239,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T17:57:37Z",
+ "last_activity": "2026-12-07T18:32:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
