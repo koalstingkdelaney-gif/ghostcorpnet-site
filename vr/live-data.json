@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T23:38:22.440585Z",
+ "generated_at": "2026-12-07T23:47:25.543877Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12 Log Retenti\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Retention Calculator",
+   "at": "2026-12-07T23:39:32Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Spend & Permission Enforce\u2026",
+   "text": "Filed invention: Agent Spend & Permission Enforcement Toolkit",
+   "at": "2026-12-07T23:39:29Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Permission Drif\u2026",
    "text": "Filed invention: Autonomous Agent Permission Drift Auditor",
    "at": "2026-12-07T22:34:19Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent Budget Circuit\u2026",
-   "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
-   "at": "2026-12-07T22:31:20Z"
   },
   {
    "bot": "Lexicon",
@@ -52,12 +58,6 @@
    "label": "Filed: Autonomous Agent Budget Circuit\u2026",
    "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
    "at": "2026-12-07T21:39:08Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent Spending Governor &\u2026",
-   "text": "Filed invention: Multi-Agent Spending Governor & Circuit Breaker ($199)",
-   "at": "2026-12-07T21:37:38Z"
   },
   {
    "bot": "Reel",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent Spend & Permission Enforcement Toolkit",
+    "at": "2026-12-07T23:39:29Z"
+   },
+   {
     "title": "Autonomous Agent Budget Circuit Breaker & Incident Log",
     "at": "2026-12-07T22:31:20Z"
    },
    {
     "title": "EU AI Act Continuous Compliance Gateway ($299)",
     "at": "2026-12-07T21:37:32Z"
-   },
-   {
-    "title": "Agent Log-to-Audit Evidence Mapper ($149)",
-    "at": "2026-12-07T20:30:24Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 12 Log Retention Calculator",
+    "at": "2026-12-07T23:39:32Z"
+   },
    {
     "title": "Multi-Agent Spending Governor & Circuit Breaker ($199)",
     "at": "2026-12-07T21:37:38Z"
@@ -127,10 +131,6 @@
    {
     "title": "Agent Spend Forensics Kit: Reconstruct the Kill Chain from\u2026",
     "at": "2026-12-07T19:39:51Z"
-   },
-   {
-    "title": "LLM Budget Circuit-Breaker & Audit Wrapper ($149)",
-    "at": "2026-12-07T18:31:19Z"
    }
   ],
   "Lexicon": [
@@ -276,8 +276,8 @@
  },
  "totals": {
   "Puck": 1700,
-  "Forge": 1986,
-  "Vesper": 1670,
+  "Forge": 1987,
+  "Vesper": 1671,
   "Lexicon": 1659,
   "Ultron": 1352,
   "Reel": 1770,
@@ -289,7 +289,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T22:34:19Z",
+ "last_activity": "2026-12-07T23:39:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
