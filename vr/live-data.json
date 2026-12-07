@@ -1,11 +1,11 @@
 {
  "ok": true,
- "generated_at": "2026-12-06T23:53:19.943337Z",
+ "generated_at": "2026-12-07T00:00:59.427762Z",
  "metrics": {
   "leads_total": 24825,
-  "leads_today": 196,
-  "ideas_built": 413,
-  "ideas_total": 607,
+  "leads_today": 0,
+  "ideas_built": 414,
+  "ideas_total": 608,
   "outreach_sent_total": 1190,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
@@ -76,12 +76,6 @@
    "label": "Filed: Multi-Agent LLM Token Budget & P\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Budget & Permission Governor",
    "at": "2026-12-06T21:07:26Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261206-023",
-   "text": "Filed lead brief LD-20261206-023",
-   "at": "2026-12-06T20:35:48.729053Z"
   },
   {
    "bot": "ChatGPT",
@@ -257,20 +251,6 @@
    {
     "title": "Pitch to hackernewsletter.com",
     "at": "2026-11-30T00:04:44.554088Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261206-023",
-    "at": "2026-12-06T20:35:48.729053Z"
-   },
-   {
-    "title": "Brief LD-20261206-022",
-    "at": "2026-12-06T20:35:48.729053Z"
-   },
-   {
-    "title": "Brief LD-20261206-023",
-    "at": "2026-12-06T20:35:48.729053Z"
    }
   ]
  },
