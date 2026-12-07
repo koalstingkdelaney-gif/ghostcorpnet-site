@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T07:25:15.763471Z",
+ "generated_at": "2026-12-07T07:49:41.388762Z",
  "metrics": {
   "leads_total": 24883,
   "leads_today": 58,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Compliance + SOC2 Type II Rea\u2026",
+   "text": "Filed invention: AI Compliance + SOC2 Type II Readiness Sprint for Mid-Market SaaS",
+   "at": "2026-12-07T07:38:57Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Audit Evidence Pack Genera\u2026",
+   "text": "Filed invention: Agent Audit Evidence Pack Generator",
+   "at": "2026-12-07T07:38:15Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -66,12 +78,6 @@
    "at": "2026-12-07T05:03:33Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act High-Risk AI Complianc\u2026",
-   "text": "Filed invention: EU AI Act High-Risk AI Compliance Audit Pack",
-   "at": "2026-12-07T03:26:49Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Incident Evidence Temp\u2026",
    "text": "Filed invention: EU AI Act Incident Evidence Template Pack",
@@ -82,12 +88,6 @@
    "label": "Sent pitch to bestructured.com",
    "text": "Sent pitch to bestructured.com",
    "at": "2026-12-07T01:48:55.477333Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for Mid-Market AI Teams",
-   "at": "2026-12-07T01:10:20Z"
   }
  ],
  "outputs": {
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent Audit Evidence Pack Generator",
+    "at": "2026-12-07T07:38:15Z"
+   },
+   {
     "title": "AI Incident Response Playbook for Mid-Market AI Teams",
     "at": "2026-12-07T01:10:20Z"
    },
    {
     "title": "Multi-Agent LLM Budget Governor & Rate-Limit Guardrail Kit",
     "at": "2026-12-06T23:00:15Z"
-   },
-   {
-    "title": "EU AI Act Risk Tier Audit Automated Runner",
-    "at": "2026-12-06T21:54:49Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Compliance + SOC2 Type II Readiness Sprint for Mid-Marke\u2026",
+    "at": "2026-12-07T07:38:57Z"
+   },
+   {
     "title": "EU AI Act High-Risk AI Compliance Audit Pack",
     "at": "2026-12-07T03:26:49Z"
    },
    {
     "title": "AI Incident Response Playbook",
     "at": "2026-12-07T02:17:42Z"
-   },
-   {
-    "title": "Agent Permission Boundary Enforcer",
-    "at": "2026-12-07T00:05:11Z"
    }
   ],
   "Dork Scouts": [
@@ -268,14 +268,14 @@
   "Ultron": 1346,
   "Reel": 1760,
   "Cut": 1597,
-  "Stage": 1613,
+  "Stage": 1614,
   "Sieve": 1748,
-  "Angle": 1227,
+  "Angle": 1228,
   "Dork Scouts": 23024,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T07:23:06Z",
+ "last_activity": "2026-12-07T07:38:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
