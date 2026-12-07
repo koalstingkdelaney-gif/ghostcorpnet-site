@@ -1,27 +1,33 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T01:17:18.842790Z",
+ "generated_at": "2026-12-07T01:32:40.594369Z",
  "metrics": {
-  "leads_total": 24861,
-  "leads_today": 36,
+  "leads_total": 24866,
+  "leads_today": 41,
   "ideas_built": 426,
   "ideas_total": 613,
-  "outreach_sent_total": 1193,
-  "outreach_sent_today": 3,
+  "outreach_sent_total": 1196,
+  "outreach_sent_today": 6,
   "micro_drafts_total": 1422
  },
  "recent": [
   {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: MELINDAWOLF",
-   "text": "Filed lead: MELINDAWOLF",
-   "at": "2026-12-07T01:14:22Z"
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Evidence Collector",
+   "text": "Filed invention: AI Compliance Evidence Collector",
+   "at": "2026-12-07T01:30:42Z"
   },
   {
    "bot": "Jarvis",
-   "label": "Sent pitch to synacktiv.com",
-   "text": "Sent pitch to synacktiv.com",
-   "at": "2026-12-07T01:13:12.520938Z"
+   "label": "Sent pitch to leansecurity.com.au",
+   "text": "Sent pitch to leansecurity.com.au",
+   "at": "2026-12-07T01:26:21.020308Z"
+  },
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Chittenden Dental",
+   "text": "Filed lead: Chittenden Dental",
+   "at": "2026-12-07T01:18:04Z"
   },
   {
    "bot": "Stage",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Incident Response Temp\u2026",
    "text": "Filed invention: EU AI Act Incident Response Template Pack",
    "at": "2026-12-07T01:08:52Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Real-Time Legal Citation Guard",
-   "text": "Filed invention: Real-Time Legal Citation Guard",
-   "at": "2026-12-07T00:45:38Z"
   },
   {
    "bot": "Sieve",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Evidence Collector",
+    "at": "2026-12-07T01:30:42Z"
+   },
+   {
     "title": "Real-Time Legal Citation Guard",
     "at": "2026-12-07T00:45:38Z"
    },
    {
     "title": "Crash-Evidence Engine: Automated Fault-Injection & Recovery\u2026",
     "at": "2026-12-06T22:38:18Z"
-   },
-   {
-    "title": "Agent Immune System: Self-Healing Runtime with Compliance A\u2026",
-    "at": "2026-12-06T21:57:33Z"
    }
   ],
   "Reel": [
@@ -233,30 +233,30 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Tesoro Collezione",
-    "at": "2026-12-07T01:14:22Z"
+    "title": "Lead: The Lord Group, Powered by Landing Real Estate",
+    "at": "2026-12-07T01:18:04Z"
    },
    {
-    "title": "Lead: Legion Leo",
-    "at": "2026-12-07T01:14:22Z"
+    "title": "Lead: TMC Landscaping and Plowing",
+    "at": "2026-12-07T01:18:04Z"
    },
    {
-    "title": "Lead: WayFriend",
-    "at": "2026-12-07T01:14:22Z"
+    "title": "Lead: Air Temp Mechanical Services",
+    "at": "2026-12-07T01:18:04Z"
    }
   ],
   "Jarvis": [
    {
-    "title": "Pitch to synacktiv.com",
-    "at": "2026-12-07T01:13:12.520938Z"
+    "title": "Pitch to leansecurity.com.au",
+    "at": "2026-12-07T01:26:21.020308Z"
    },
    {
-    "title": "Pitch to silentsignal.hu",
-    "at": "2026-12-07T01:06:25.467317Z"
+    "title": "Pitch to cyberduo.com",
+    "at": "2026-12-07T01:16:29.751558Z"
    },
    {
-    "title": "Pitch to palsolutions.agency",
-    "at": "2026-12-07T00:32:39.952936Z"
+    "title": "Pitch to mail.my.onepeloton.com",
+    "at": "2026-12-07T01:21:44Z"
    }
   ]
  },
@@ -265,17 +265,17 @@
   "Forge": 1970,
   "Vesper": 1659,
   "Lexicon": 1649,
-  "Ultron": 1340,
+  "Ultron": 1341,
   "Reel": 1758,
   "Cut": 1595,
   "Stage": 1613,
   "Sieve": 1746,
   "Angle": 1225,
-  "Dork Scouts": 23007,
-  "Jarvis": 1193,
+  "Dork Scouts": 23012,
+  "Jarvis": 1196,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T01:14:22Z",
+ "last_activity": "2026-12-07T01:30:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
