@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T20:21:54.426730Z",
+ "generated_at": "2026-12-07T20:37:09.444825Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -12,16 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Evidence-Pack Generator ($249)",
+   "at": "2026-12-07T20:31:40Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Agent-Loggi\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Agent-Logging Forensic Kit ($199)",
+   "at": "2026-12-07T20:30:36Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Log-to-Audit Evidence Mapp\u2026",
+   "text": "Filed invention: Agent Log-to-Audit Evidence Mapper ($149)",
+   "at": "2026-12-07T20:30:24Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: Agent-Audit Log Sanitizer & Reda\u2026",
    "text": "Filed invention: Agent-Audit Log Sanitizer & Redactor ($149)",
    "at": "2026-12-07T19:54:27Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Compliance:\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Compliance: Agent-Logging Forensic Kit",
-   "at": "2026-12-07T19:40:32Z"
   },
   {
    "bot": "Ultron",
@@ -42,12 +54,6 @@
    "at": "2026-12-07T19:39:51Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Generator ($99)",
-   "at": "2026-12-07T19:39:47Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: LLM Cost Governance & Incident L\u2026",
    "text": "Filed invention: LLM Cost Governance & Incident Log Kit ($149)",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Spend Guard & Audit Mid\u2026",
    "text": "Filed invention: AI Agent Spend Guard & Audit Middleware",
    "at": "2026-12-07T19:03:49Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production-Ready AI Agent Rate L\u2026",
-   "text": "Filed invention: Production-Ready AI Agent Rate Limiting & Cost Circuit-Breaker Middleware ($149)",
-   "at": "2026-12-07T18:31:22Z"
   },
   {
    "bot": "Lexicon",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent Log-to-Audit Evidence Mapper ($149)",
+    "at": "2026-12-07T20:30:24Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Generator ($99)",
     "at": "2026-12-07T19:39:47Z"
    },
    {
     "title": "Production-Ready AI Agent Cost & Token Guardrails Kit ($149)",
     "at": "2026-12-07T17:36:27Z"
-   },
-   {
-    "title": "Production-Ready EU AI Act Article 12 Logging & Audit Trail\u2026",
-    "at": "2026-12-07T16:31:14Z"
    }
   ],
   "Vesper": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Agent-Logging Forensic Kit ($199)",
+    "at": "2026-12-07T20:30:36Z"
+   },
+   {
     "title": "Production-Ready AI Agent Rate Limiting & Cost Circuit-Brea\u2026",
     "at": "2026-12-07T18:31:22Z"
    },
    {
     "title": "EU AI Act Article 12 Log & Audit Kit ($149)",
     "at": "2026-12-07T17:37:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Guard & Runtime Saniti\u2026",
-    "at": "2026-12-07T16:31:35Z"
    }
   ],
   "Cut": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12: Automated Evidence-Pack Generator ($2\u2026",
+    "at": "2026-12-07T20:31:40Z"
+   },
+   {
     "title": "EU AI Act Article 12 Compliance: Agent-Logging Forensic Kit",
     "at": "2026-12-07T19:40:32Z"
    },
    {
     "title": "Autonomous AI Agent Cost & Circuit-Breaker Incident Respons\u2026",
     "at": "2026-12-07T18:32:06Z"
-   },
-   {
-    "title": "SOC2 Type II AI Agent Access Control & Audit Trail Kit ($19\u2026",
-    "at": "2026-12-07T17:38:58Z"
    }
   ],
   "Dork Scouts": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1699,
-  "Forge": 1983,
+  "Forge": 1984,
   "Vesper": 1669,
   "Lexicon": 1657,
   "Ultron": 1351,
-  "Reel": 1769,
+  "Reel": 1770,
   "Cut": 1610,
   "Stage": 1624,
   "Sieve": 1758,
-  "Angle": 1240,
+  "Angle": 1241,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T19:54:27Z",
+ "last_activity": "2026-12-07T20:31:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
