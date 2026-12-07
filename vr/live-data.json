@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T12:07:48.406217Z",
+ "generated_at": "2026-12-07T12:23:05.474957Z",
  "metrics": {
   "leads_total": 24908,
   "leads_today": 83,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Audit Risk Heatmap Generat\u2026",
+   "text": "Filed invention: Agent-Audit Risk Heatmap Generator",
+   "at": "2026-12-07T12:17:23Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Log Evidence Compiler: SOC\u2026",
+   "text": "Filed invention: Agent-Log Evidence Compiler: SOC2 CC6.1 & EU AI Act Article 12 Automated Evidence Pack",
+   "at": "2026-12-07T12:12:39Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Compliance SOC2/EU AI Act\u2026",
+   "text": "Filed invention: Agent-Compliance SOC2/EU AI Act Readiness Bundle",
+   "at": "2026-12-07T12:11:39Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-Compliance Evidence-Genera\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-07T11:37:11Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent-Compliance Audit\u2026",
-   "text": "Filed invention: EU AI Act Agent-Compliance Audit Kit",
-   "at": "2026-12-07T11:29:43Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent-Guard Governance Dashboard\u2026",
    "text": "Filed invention: Agent-Guard Governance Dashboard: SOC2 & EU AI Act",
@@ -48,12 +60,6 @@
    "at": "2026-12-07T11:28:59Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Agent Log Forensic Sanitizer CLI",
-   "text": "Filed invention: Agent Log Forensic Sanitizer CLI",
-   "at": "2026-12-07T11:28:55Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Dorsher Dentistry",
    "text": "Filed lead: Dorsher Dentistry",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Incident Response \"Fire\u2026",
    "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
    "at": "2026-12-07T10:25:56Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: SOC2 CC6.1 Agent Log Audit Trail\u2026",
-   "text": "Filed invention: SOC2 CC6.1 Agent Log Audit Trail Validator",
-   "at": "2026-12-07T10:24:59Z"
   },
   {
    "bot": "Ultron",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent-Log Evidence Compiler: SOC2 CC6.1 & EU AI Act Article\u2026",
+    "at": "2026-12-07T12:12:39Z"
+   },
+   {
     "title": "Agent Log Forensic Sanitizer CLI",
     "at": "2026-12-07T11:28:55Z"
    },
    {
     "title": "SOC2 CC6.1 Agent-Log Sanitization & Validation CLI",
     "at": "2026-12-07T10:25:20Z"
-   },
-   {
-    "title": "Agent-Log SOC2 Evidence Auditor CLI",
-    "at": "2026-12-07T09:46:57Z"
    }
   ],
   "Vesper": [
@@ -135,16 +135,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-Compliance SOC2/EU AI Act Readiness Bundle",
+    "at": "2026-12-07T12:11:39Z"
+   },
+   {
     "title": "SOC2 CC6.1 Agent Log Audit Trail Validator",
     "at": "2026-12-07T10:24:59Z"
    },
    {
     "title": "SOC2-AI Readiness Auditor",
     "at": "2026-12-07T09:46:47Z"
-   },
-   {
-    "title": "SOC2 AI-Agent Evidence-Lock CLI",
-    "at": "2026-12-07T08:42:14Z"
    }
   ],
   "Ultron": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-Audit Risk Heatmap Generator",
+    "at": "2026-12-07T12:17:23Z"
+   },
+   {
     "title": "EU AI Act Agent-Compliance Audit Kit",
     "at": "2026-12-07T11:29:43Z"
    },
    {
     "title": "AI Agent Incident Response \"Fire Drill\" Kit",
     "at": "2026-12-07T10:26:13Z"
-   },
-   {
-    "title": "SOC2 CC6.1 AI-Agent Log Sanitizer CLI",
-    "at": "2026-12-07T09:47:57Z"
    }
   ],
   "Dork Scouts": [
@@ -262,20 +262,20 @@
  },
  "totals": {
   "Puck": 1694,
-  "Forge": 1976,
+  "Forge": 1977,
   "Vesper": 1663,
-  "Lexicon": 1653,
+  "Lexicon": 1654,
   "Ultron": 1349,
   "Reel": 1763,
   "Cut": 1602,
   "Stage": 1618,
   "Sieve": 1753,
-  "Angle": 1232,
+  "Angle": 1233,
   "Dork Scouts": 23036,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T11:40:45Z",
+ "last_activity": "2026-12-07T12:17:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
