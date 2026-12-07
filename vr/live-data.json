@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T06:39:37.671589Z",
+ "generated_at": "2026-12-07T06:54:53.006062Z",
  "metrics": {
   "leads_total": 24883,
   "leads_today": 58,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: Free-Tier Hosting Availability S\u2026",
+   "text": "Filed invention: Free-Tier Hosting Availability Scanner",
+   "at": "2026-12-07T06:46:57Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Sentinel",
@@ -60,12 +66,6 @@
    "at": "2026-12-07T03:26:49Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook (PagerDuty/Slack/Jira Native)",
-   "at": "2026-12-07T03:23:47Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Incident Evidence Temp\u2026",
    "text": "Filed invention: EU AI Act Incident Evidence Template Pack",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "Free-Tier Hosting Availability Scanner",
+    "at": "2026-12-07T06:46:57Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook (PagerDuty/Slack/Jira Na\u2026",
     "at": "2026-12-07T03:23:47Z"
    },
    {
     "title": "EU AI Act Incident Response Template Pack",
     "at": "2026-12-07T01:08:52Z"
-   },
-   {
-    "title": "Agent Action Audit Trail Generator",
-    "at": "2026-12-06T22:59:00Z"
    }
   ],
   "Vesper": [
@@ -262,7 +262,7 @@
  },
  "totals": {
   "Puck": 1690,
-  "Forge": 1971,
+  "Forge": 1972,
   "Vesper": 1660,
   "Lexicon": 1650,
   "Ultron": 1346,
@@ -275,7 +275,7 @@
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T06:30:45Z",
+ "last_activity": "2026-12-07T06:46:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
