@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T10:23:01.612566Z",
+ "generated_at": "2026-12-07T10:38:10.601324Z",
  "metrics": {
   "leads_total": 24889,
   "leads_today": 64,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Response \"Fire\u2026",
+   "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
+   "at": "2026-12-07T10:26:13Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Audit-Trail Compliance\u2026",
+   "text": "Filed invention: AI Agent Audit-Trail Compliance Kit",
+   "at": "2026-12-07T10:26:05Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response \"Fire\u2026",
+   "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
+   "at": "2026-12-07T10:25:56Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: SOC2 CC6.1 Agent-Log Sanitizatio\u2026",
+   "text": "Filed invention: SOC2 CC6.1 Agent-Log Sanitization & Validation CLI",
+   "at": "2026-12-07T10:25:20Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: SOC2 CC6.1 Agent Log Audit Trail\u2026",
+   "text": "Filed invention: SOC2 CC6.1 Agent Log Audit Trail Validator",
+   "at": "2026-12-07T10:24:59Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: SOC2 CC6.1 AI-Agent Compliance V\u2026",
@@ -36,40 +66,10 @@
    "at": "2026-12-07T09:53:46Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: SOC2 CC6.1 AI-Agent Log Sanitize\u2026",
-   "text": "Filed invention: SOC2 CC6.1 AI-Agent Log Sanitizer CLI",
-   "at": "2026-12-07T09:47:57Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: SOC2 CC6.1 AI-Agent Audit Log Sa\u2026",
-   "text": "Filed invention: SOC2 CC6.1 AI-Agent Audit Log Sanitizer",
-   "at": "2026-12-07T09:47:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: The AI Incident Response Playbook",
-   "text": "Filed invention: The AI Incident Response Playbook",
-   "at": "2026-12-07T09:47:22Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Access Control Matrix Temp\u2026",
    "text": "Filed invention: Agent-Access Control Matrix Template",
    "at": "2026-12-07T09:47:01Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Log SOC2 Evidence Auditor\u2026",
-   "text": "Filed invention: Agent-Log SOC2 Evidence Auditor CLI",
-   "at": "2026-12-07T09:46:57Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: SOC2-AI Readiness Auditor",
-   "text": "Filed invention: SOC2-AI Readiness Auditor",
-   "at": "2026-12-07T09:46:47Z"
   },
   {
    "bot": "Dork Scouts",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "SOC2 CC6.1 Agent-Log Sanitization & Validation CLI",
+    "at": "2026-12-07T10:25:20Z"
+   },
+   {
     "title": "Agent-Log SOC2 Evidence Auditor CLI",
     "at": "2026-12-07T09:46:57Z"
    },
    {
     "title": "Agent-Log SOC2 Evidence Manifest Generator",
     "at": "2026-12-07T08:42:27Z"
-   },
-   {
-    "title": "Free-Tier Hosting Availability Scanner",
-    "at": "2026-12-07T06:46:57Z"
    }
   ],
   "Vesper": [
@@ -135,16 +135,16 @@
   ],
   "Lexicon": [
    {
+    "title": "SOC2 CC6.1 Agent Log Audit Trail Validator",
+    "at": "2026-12-07T10:24:59Z"
+   },
+   {
     "title": "SOC2-AI Readiness Auditor",
     "at": "2026-12-07T09:46:47Z"
    },
    {
     "title": "SOC2 AI-Agent Evidence-Lock CLI",
     "at": "2026-12-07T08:42:14Z"
-   },
-   {
-    "title": "EU AI Act Incident Evidence Template Pack",
-    "at": "2026-12-07T02:15:00Z"
    }
   ],
   "Ultron": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response \"Fire Drill\" Kit",
+    "at": "2026-12-07T10:25:56Z"
+   },
+   {
     "title": "The AI Incident Response Playbook",
     "at": "2026-12-07T09:47:22Z"
    },
    {
     "title": "SOC2 AI-Agent Evidence-Lock Previewer",
     "at": "2026-12-07T08:42:37Z"
-   },
-   {
-    "title": "AI Incident Response Playbook: 2025 Edition",
-    "at": "2026-12-07T05:36:06Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Audit-Trail Compliance Kit",
+    "at": "2026-12-07T10:26:05Z"
+   },
+   {
     "title": "SOC2 CC6.1 AI-Agent Audit Log Sanitizer",
     "at": "2026-12-07T09:47:39Z"
    },
    {
     "title": "SOC2 AI-Agent Evidence-Lock CLI",
     "at": "2026-12-07T08:42:47Z"
-   },
-   {
-    "title": "Agent Audit Evidence Pack Generator",
-    "at": "2026-12-07T07:38:15Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Incident Response \"Fire Drill\" Kit",
+    "at": "2026-12-07T10:26:13Z"
+   },
+   {
     "title": "SOC2 CC6.1 AI-Agent Log Sanitizer CLI",
     "at": "2026-12-07T09:47:57Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Playbook for Agent-Deployin\u2026",
     "at": "2026-12-07T08:43:06Z"
-   },
-   {
-    "title": "AI Compliance + SOC2 Type II Readiness Sprint for Mid-Marke\u2026",
-    "at": "2026-12-07T07:38:57Z"
    }
   ],
   "Dork Scouts": [
@@ -262,20 +262,20 @@
  },
  "totals": {
   "Puck": 1692,
-  "Forge": 1974,
+  "Forge": 1975,
   "Vesper": 1662,
-  "Lexicon": 1652,
+  "Lexicon": 1653,
   "Ultron": 1349,
-  "Reel": 1762,
+  "Reel": 1763,
   "Cut": 1600,
-  "Stage": 1616,
+  "Stage": 1617,
   "Sieve": 1751,
-  "Angle": 1230,
+  "Angle": 1231,
   "Dork Scouts": 23024,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T10:08:17Z",
+ "last_activity": "2026-12-07T10:26:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
