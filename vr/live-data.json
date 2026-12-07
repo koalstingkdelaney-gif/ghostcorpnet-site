@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T13:39:14.252492Z",
+ "generated_at": "2026-12-07T13:55:36.064762Z",
  "metrics": {
   "leads_total": 24908,
   "leads_today": 83,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Automated E\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Evidence Package Builder",
+   "at": "2026-12-07T13:53:20Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Token Burn & Cos\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Burn & Cost-Control Gateway Kit",
+   "at": "2026-12-07T13:52:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Audit-Ready\u2026",
@@ -60,22 +72,10 @@
    "at": "2026-12-07T12:49:08Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Audit Trail Exporter",
-   "at": "2026-12-07T12:48:56Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent-Compliance SOC2/EU AI Act\u2026",
    "text": "Filed invention: Agent-Compliance SOC2/EU AI Act Readiness Bundle",
    "at": "2026-12-07T12:11:39Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Shadow Incident Replay & F\u2026",
-   "text": "Filed invention: Agent-Shadow Incident Replay & Forensics Kit",
-   "at": "2026-12-07T11:37:11Z"
   },
   {
    "bot": "Dork Scouts",
@@ -88,16 +88,14 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-07T05:08:21.263Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to bestructured.com",
-   "text": "Sent pitch to bestructured.com",
-   "at": "2026-12-07T01:48:55.477333Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Multi-Agent LLM Token Burn & Cost-Control Gateway Kit",
+    "at": "2026-12-07T13:52:48Z"
+   },
    {
     "title": "Agent-Shadow Incident Replay & Forensics Kit",
     "at": "2026-12-07T11:37:11Z"
@@ -105,10 +103,6 @@
    {
     "title": "Agent Log Audit Evidence Pipeline (CC6.1 + EU AI Act Articl\u2026",
     "at": "2026-12-07T10:56:52Z"
-   },
-   {
-    "title": "AI-Agent Audit Gap Scanner",
-    "at": "2026-12-07T09:53:46Z"
    }
   ],
   "Forge": [
@@ -183,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Automated Evidence Package Builder",
+    "at": "2026-12-07T13:53:20Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Audit Trail Exporter",
     "at": "2026-12-07T12:48:56Z"
    },
    {
     "title": "Agent-Audit Compliance Blueprint: EU AI Act & SOC2 Readiness",
     "at": "2026-12-07T11:39:25Z"
-   },
-   {
-    "title": "Agent-Audit Compliance Bash Toolkit: SOC2 & EU AI Act",
-    "at": "2026-12-07T10:57:30Z"
    }
   ],
   "Stage": [
@@ -281,13 +275,13 @@
   ]
  },
  "totals": {
-  "Puck": 1694,
+  "Puck": 1695,
   "Forge": 1978,
   "Vesper": 1664,
   "Lexicon": 1654,
   "Ultron": 1350,
   "Reel": 1764,
-  "Cut": 1603,
+  "Cut": 1604,
   "Stage": 1619,
   "Sieve": 1754,
   "Angle": 1234,
@@ -295,7 +289,7 @@
   "Jarvis": 1199,
   "Google Geek Crew": 1382
  },
- "last_activity": "2026-12-07T13:21:48Z",
+ "last_activity": "2026-12-07T13:53:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
