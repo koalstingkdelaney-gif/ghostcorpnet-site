@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T05:19:31.410272Z",
+ "generated_at": "2026-12-07T05:34:39.876363Z",
  "metrics": {
-  "leads_total": 24871,
-  "leads_today": 46,
+  "leads_total": 24883,
+  "leads_today": 58,
   "ideas_built": 431,
   "ideas_total": 613,
   "outreach_sent_total": 1199,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: ResolveTech",
+   "text": "Filed lead: ResolveTech",
+   "at": "2026-12-07T05:30:11Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -70,12 +76,6 @@
    "label": "Filed: EU AI Act Compliance Gap Scanner",
    "text": "Filed invention: EU AI Act Compliance Gap Scanner",
    "at": "2026-12-07T01:42:41Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Chittenden Dental",
-   "text": "Filed lead: Chittenden Dental",
-   "at": "2026-12-07T01:18:04Z"
   },
   {
    "bot": "Stage",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: The Lord Group, Powered by Landing Real Estate",
-    "at": "2026-12-07T01:18:04Z"
+    "title": "Lead: Moonflower Aesthetics",
+    "at": "2026-12-07T05:30:11Z"
    },
    {
-    "title": "Lead: TMC Landscaping and Plowing",
-    "at": "2026-12-07T01:18:04Z"
+    "title": "Lead: Deborah Edgar Real Estate Group",
+    "at": "2026-12-07T05:30:11Z"
    },
    {
-    "title": "Lead: Air Temp Mechanical Services",
-    "at": "2026-12-07T01:18:04Z"
+    "title": "Lead: Harris Lawn Care, LLC",
+    "at": "2026-12-07T05:30:11Z"
    }
   ],
   "Jarvis": [
@@ -271,11 +271,11 @@
   "Stage": 1613,
   "Sieve": 1748,
   "Angle": 1227,
-  "Dork Scouts": 23012,
+  "Dork Scouts": 23024,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T05:08:21.263Z",
+ "last_activity": "2026-12-07T05:30:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
