@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T21:22:45.244380Z",
+ "generated_at": "2026-12-07T21:37:59.182600Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: Multi-Agent Spending Governor &\u2026",
+   "text": "Filed invention: Multi-Agent Spending Governor & Circuit Breaker ($199)",
+   "at": "2026-12-07T21:37:38Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Continuous Compliance\u2026",
+   "text": "Filed invention: EU AI Act Continuous Compliance Gateway ($299)",
+   "at": "2026-12-07T21:37:32Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Log Sanitiz\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Sanitizer & Evidence Pack",
+   "at": "2026-12-07T21:37:24Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
    "text": "Filed invention: EU AI Act Article 12: Automated Evidence-Pack Generator ($249)",
@@ -22,12 +40,6 @@
    "label": "Filed: EU AI Act Article 12 Agent-Loggi\u2026",
    "text": "Filed invention: EU AI Act Article 12 Agent-Logging Forensic Kit ($199)",
    "at": "2026-12-07T20:30:36Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Log-to-Audit Evidence Mapp\u2026",
-   "text": "Filed invention: Agent Log-to-Audit Evidence Mapper ($149)",
-   "at": "2026-12-07T20:30:24Z"
   },
   {
    "bot": "Cut",
@@ -48,12 +60,6 @@
    "at": "2026-12-07T19:40:18Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Agent Spend Forensics Kit: Recon\u2026",
-   "text": "Filed invention: Agent Spend Forensics Kit: Reconstruct the Kill Chain from a Single API Bill",
-   "at": "2026-12-07T19:39:51Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: LLM Cost Governance & Incident L\u2026",
    "text": "Filed invention: LLM Cost Governance & Incident Log Kit ($149)",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend Guard & Audit Mid\u2026",
    "text": "Filed invention: AI Agent Spend Guard & Audit Middleware",
    "at": "2026-12-07T19:03:49Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response & Aud\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Audit Trail Reconstruction Kit ($199)",
-   "at": "2026-12-07T18:30:46Z"
   },
   {
    "bot": "Dork Scouts",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Continuous Compliance Gateway ($299)",
+    "at": "2026-12-07T21:37:32Z"
+   },
+   {
     "title": "Agent Log-to-Audit Evidence Mapper ($149)",
     "at": "2026-12-07T20:30:24Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Generator ($99)",
     "at": "2026-12-07T19:39:47Z"
-   },
-   {
-    "title": "Production-Ready AI Agent Cost & Token Guardrails Kit ($149)",
-    "at": "2026-12-07T17:36:27Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Multi-Agent Spending Governor & Circuit Breaker ($199)",
+    "at": "2026-12-07T21:37:38Z"
+   },
    {
     "title": "Agent Spend Forensics Kit: Reconstruct the Kill Chain from\u2026",
     "at": "2026-12-07T19:39:51Z"
@@ -127,13 +131,13 @@
    {
     "title": "LLM Budget Circuit-Breaker & Audit Wrapper ($149)",
     "at": "2026-12-07T18:31:19Z"
-   },
-   {
-    "title": "Production-Ready AI Agent Cost & Token Guardrails Kit ($149)",
-    "at": "2026-12-07T17:36:33Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 12 Log Sanitizer & Evidence Pack",
+    "at": "2026-12-07T21:37:24Z"
+   },
    {
     "title": "AI Agent Incident Response & Audit Trail Reconstruction Kit\u2026",
     "at": "2026-12-07T18:30:46Z"
@@ -141,10 +145,6 @@
    {
     "title": "EU AI Act Article 12 Log Schema & Audit Readiness Kit ($149)",
     "at": "2026-12-07T17:36:17Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Defense Kit",
-    "at": "2026-12-07T16:30:53Z"
    }
   ],
   "Ultron": [
@@ -276,9 +276,9 @@
  },
  "totals": {
   "Puck": 1699,
-  "Forge": 1984,
-  "Vesper": 1669,
-  "Lexicon": 1657,
+  "Forge": 1985,
+  "Vesper": 1670,
+  "Lexicon": 1658,
   "Ultron": 1351,
   "Reel": 1770,
   "Cut": 1610,
@@ -289,7 +289,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T20:31:40Z",
+ "last_activity": "2026-12-07T21:37:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
