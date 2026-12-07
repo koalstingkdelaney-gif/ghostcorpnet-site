@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T09:51:19.220267Z",
+ "generated_at": "2026-12-07T10:07:52.535742Z",
  "metrics": {
   "leads_total": 24883,
   "leads_today": 58,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent SOC2 CC6.1 Readiness Di\u2026",
+   "text": "Filed invention: AI Agent SOC2 CC6.1 Readiness Diagnostic",
+   "at": "2026-12-07T09:54:39Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response \"Fire\u2026",
+   "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
+   "at": "2026-12-07T09:54:27Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI-Agent Audit Gap Scanner",
+   "text": "Filed invention: AI-Agent Audit Gap Scanner",
+   "at": "2026-12-07T09:53:46Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC2 CC6.1 AI-Agent Log Sanitize\u2026",
@@ -54,24 +72,6 @@
    "at": "2026-12-07T09:18:31Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: SOC2 CC6.1 AI-Agent Log-to-Evide\u2026",
-   "text": "Filed invention: SOC2 CC6.1 AI-Agent Log-to-Evidence Sanitizer",
-   "at": "2026-12-07T09:15:55Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: SOC2 CC6.1 AI-Agent Audit Log Sa\u2026",
-   "text": "Filed invention: SOC2 CC6.1 AI-Agent Audit Log Sanitizer",
-   "at": "2026-12-07T09:14:48Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Audit Evidence Mapping\u2026",
-   "text": "Filed invention: Agent-to-Audit Evidence Mapping Kit",
-   "at": "2026-12-07T08:09:38Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: ResolveTech",
    "text": "Filed lead: ResolveTech",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI-Agent Audit Gap Scanner",
+    "at": "2026-12-07T09:53:46Z"
+   },
+   {
     "title": "Agent-to-Audit Evidence Mapping Kit",
     "at": "2026-12-07T08:09:38Z"
    },
    {
     "title": "AI Incident Response Playbook for LLM Operations",
     "at": "2026-12-07T06:11:25Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for AI Teams",
-    "at": "2026-12-07T03:49:33Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response \"Fire Drill\" Kit",
+    "at": "2026-12-07T09:54:27Z"
+   },
+   {
     "title": "SOC2 CC6.1 AI-Agent Audit Log Sanitizer",
     "at": "2026-12-07T09:14:48Z"
    },
    {
     "title": "Agent-Logs-to-Evidence Validator",
     "at": "2026-12-07T08:11:07Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
-    "at": "2026-12-07T07:23:06Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent SOC2 CC6.1 Readiness Diagnostic",
+    "at": "2026-12-07T09:54:39Z"
+   },
+   {
     "title": "SOC2 CC6.1 AI-Agent Log-to-Evidence Sanitizer",
     "at": "2026-12-07T09:15:55Z"
    },
    {
     "title": "SOC2 AI-Agent Scope Calculator",
     "at": "2026-12-07T08:11:51Z"
-   },
-   {
-    "title": "EU AI Act Article 9 Compliance Kit: Risk Management System\u2026",
-    "at": "2026-12-07T05:03:33Z"
    }
   ],
   "Angle": [
@@ -261,21 +261,21 @@
   ]
  },
  "totals": {
-  "Puck": 1691,
+  "Puck": 1692,
   "Forge": 1974,
   "Vesper": 1662,
   "Lexicon": 1652,
   "Ultron": 1348,
   "Reel": 1762,
-  "Cut": 1599,
+  "Cut": 1600,
   "Stage": 1616,
-  "Sieve": 1750,
+  "Sieve": 1751,
   "Angle": 1230,
   "Dork Scouts": 23024,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T09:47:57Z",
+ "last_activity": "2026-12-07T09:54:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
