@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T04:49:13.866368Z",
+ "generated_at": "2026-12-07T05:04:22.358248Z",
  "metrics": {
   "leads_total": 24871,
   "leads_today": 46,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 9 Compliance K\u2026",
+   "text": "Filed invention: EU AI Act Article 9 Compliance Kit: Risk Management System Template Pack",
+   "at": "2026-12-07T05:03:33Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: Quarantine Court Shorts Script P\u2026",
@@ -52,12 +58,6 @@
    "label": "Sent pitch to bestructured.com",
    "text": "Sent pitch to bestructured.com",
    "at": "2026-12-07T01:48:55.477333Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Incident Evidence Kit",
-   "text": "Filed invention: EU AI Act Incident Evidence Kit",
-   "at": "2026-12-07T01:43:30Z"
   },
   {
    "bot": "Cut",
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 9 Compliance Kit: Risk Management System\u2026",
+    "at": "2026-12-07T05:03:33Z"
+   },
+   {
     "title": "EU AI Act Incident Evidence Kit",
     "at": "2026-12-07T01:43:30Z"
    },
    {
     "title": "AI Agent Security Audit Playbook",
     "at": "2026-12-07T00:37:46Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Evidence Kit",
-    "at": "2026-12-06T22:28:04Z"
    }
   ],
   "Angle": [
@@ -263,13 +263,13 @@
   "Reel": 1759,
   "Cut": 1596,
   "Stage": 1613,
-  "Sieve": 1747,
+  "Sieve": 1748,
   "Angle": 1227,
   "Dork Scouts": 23012,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T04:26:37Z",
+ "last_activity": "2026-12-07T05:03:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
