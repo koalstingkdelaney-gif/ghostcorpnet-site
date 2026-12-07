@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T12:53:30.792729Z",
+ "generated_at": "2026-12-07T13:08:47.616379Z",
  "metrics": {
   "leads_total": 24908,
   "leads_today": 83,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261207-015",
+   "text": "Filed lead brief LD-20261207-015",
+   "at": "2026-12-07T13:08:14.002632Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous EU AI Act Article 12\u2026",
+   "text": "Filed invention: Autonomous EU AI Act Article 12 Cryptographic Log Notary",
+   "at": "2026-12-07T13:07:40Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12 Agent Audit\u2026",
@@ -70,12 +82,6 @@
    "label": "Filed: AI Agent Incident Response \"Fire\u2026",
    "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
    "at": "2026-12-07T10:25:56Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: SOC2 CC6.1 AI-Agent Compliance V\u2026",
-   "text": "Filed invention: SOC2 CC6.1 AI-Agent Compliance Vault",
-   "at": "2026-12-07T10:08:17Z"
   },
   {
    "bot": "ChatGPT",
@@ -149,16 +155,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous EU AI Act Article 12 Cryptographic Log Notary",
+    "at": "2026-12-07T13:07:40Z"
+   },
+   {
     "title": "SOC2 CC6.1 AI-Agent Compliance Vault",
     "at": "2026-12-07T10:08:17Z"
    },
    {
     "title": "AI-Agent Audit Evidence Vault",
     "at": "2026-12-07T09:18:31Z"
-   },
-   {
-    "title": "Agent-Log Forensic Auto-Reviewer",
-    "at": "2026-12-07T08:35:45Z"
    }
   ],
   "Reel": [
@@ -258,6 +264,20 @@
     "title": "Pitch to silentsector.com",
     "at": "2026-12-07T01:31:49.124076Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261207-015",
+    "at": "2026-12-07T13:08:14.002632Z"
+   },
+   {
+    "title": "Brief LD-20261207-014",
+    "at": "2026-12-07T13:08:14.002632Z"
+   },
+   {
+    "title": "Brief LD-20261207-013",
+    "at": "2026-12-07T13:08:14.002632Z"
+   }
   ]
  },
  "totals": {
@@ -265,7 +285,7 @@
   "Forge": 1977,
   "Vesper": 1663,
   "Lexicon": 1654,
-  "Ultron": 1349,
+  "Ultron": 1350,
   "Reel": 1763,
   "Cut": 1603,
   "Stage": 1618,
@@ -273,9 +293,9 @@
   "Angle": 1233,
   "Dork Scouts": 23036,
   "Jarvis": 1199,
-  "Google Geek Crew": 1366
+  "Google Geek Crew": 1382
  },
- "last_activity": "2026-12-07T12:49:08Z",
+ "last_activity": "2026-12-07T13:08:14.002632Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
