@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T14:10:46.994677Z",
+ "generated_at": "2026-12-07T14:25:58.488195Z",
  "metrics": {
-  "leads_total": 24908,
+  "leads_total": 24911,
   "leads_today": 83,
   "ideas_built": 431,
   "ideas_total": 613,
-  "outreach_sent_total": 1199,
-  "outreach_sent_today": 9,
+  "outreach_sent_total": 1219,
+  "outreach_sent_today": 29,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261207-027",
+   "text": "Filed lead brief LD-20261207-027",
+   "at": "2026-12-07T14:19:51.036207Z"
+  },
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to blackorchidsalon.com",
+   "text": "Sent pitch to blackorchidsalon.com",
+   "at": "2026-12-07T14:18:59.603901Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 12 Automated E\u2026",
@@ -52,12 +64,6 @@
    "label": "Filed: EU AI Act Article 12 Production\u2026",
    "text": "Filed invention: EU AI Act Article 12 Production Readiness Pack",
    "at": "2026-12-07T13:20:34Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261207-015",
-   "text": "Filed lead brief LD-20261207-015",
-   "at": "2026-12-07T13:08:14.002632Z"
   },
   {
    "bot": "Ultron",
@@ -247,30 +253,30 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to bestructured.com",
-    "at": "2026-12-07T01:48:55.477333Z"
+    "title": "Pitch to blackorchidsalon.com",
+    "at": "2026-12-07T14:18:59.603901Z"
    },
    {
-    "title": "Pitch to mytek.net",
-    "at": "2026-12-07T01:42:35.021389Z"
+    "title": "Pitch to spokeandweal.com",
+    "at": "2026-12-07T14:18:55.251597Z"
    },
    {
-    "title": "Pitch to silentsector.com",
-    "at": "2026-12-07T01:31:49.124076Z"
+    "title": "Pitch to silverinthecity.com",
+    "at": "2026-12-07T14:18:49.701256Z"
    }
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261207-015",
-    "at": "2026-12-07T13:08:14.002632Z"
+    "title": "Brief LD-20261207-027",
+    "at": "2026-12-07T14:19:51.036207Z"
    },
    {
-    "title": "Brief LD-20261207-014",
-    "at": "2026-12-07T13:08:14.002632Z"
+    "title": "Brief LD-20261207-026",
+    "at": "2026-12-07T14:19:51.036207Z"
    },
    {
-    "title": "Brief LD-20261207-013",
-    "at": "2026-12-07T13:08:14.002632Z"
+    "title": "Brief LD-20261207-025",
+    "at": "2026-12-07T14:19:51.036207Z"
    }
   ]
  },
@@ -286,10 +292,10 @@
   "Sieve": 1754,
   "Angle": 1234,
   "Dork Scouts": 23036,
-  "Jarvis": 1199,
-  "Google Geek Crew": 1382
+  "Jarvis": 1219,
+  "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T13:53:20Z",
+ "last_activity": "2026-12-07T14:19:51.036207Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
