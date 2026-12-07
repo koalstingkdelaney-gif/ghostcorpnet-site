@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T17:13:59.210636Z",
+ "generated_at": "2026-12-07T17:29:09.012730Z",
  "metrics": {
-  "leads_total": 24917,
-  "leads_today": 89,
+  "leads_total": 24929,
+  "leads_today": 101,
   "ideas_built": 431,
   "ideas_total": 613,
   "outreach_sent_total": 1224,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: A&H Roofing & Contracting,\u2026",
+   "text": "Filed lead: A&H Roofing & Contracting, LLC",
+   "at": "2026-12-07T17:26:35Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12 Automated L\u2026",
@@ -82,12 +88,6 @@
    "label": "Filed: Autonomous EU AI Act Article 12\u2026",
    "text": "Filed invention: Autonomous EU AI Act Article 12 Cryptographic Log Notary",
    "at": "2026-12-07T13:07:40Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Dorsher Dentistry",
-   "text": "Filed lead: Dorsher Dentistry",
-   "at": "2026-12-07T11:28:52Z"
   }
  ],
  "outputs": {
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Premier Dental",
-    "at": "2026-12-07T11:28:52Z"
+    "title": "Lead: Cold Zone Refrigeration",
+    "at": "2026-12-07T17:26:35Z"
    },
    {
-    "title": "Lead: Thrive Dental Studio",
-    "at": "2026-12-07T11:28:52Z"
+    "title": "Lead: DELTA T Heating and Cooling, LLC",
+    "at": "2026-12-07T17:26:35Z"
    },
    {
-    "title": "Lead: Berkshire Hathaway HomeServices Gateway Real Estate",
-    "at": "2026-12-07T11:28:52Z"
+    "title": "Lead: Texas Summer Air & Heat",
+    "at": "2026-12-07T17:26:35Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1622,
   "Sieve": 1756,
   "Angle": 1237,
-  "Dork Scouts": 23036,
+  "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T17:05:53Z",
+ "last_activity": "2026-12-07T17:26:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
