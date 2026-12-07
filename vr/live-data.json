@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T05:34:39.876363Z",
+ "generated_at": "2026-12-07T05:38:27.312531Z",
  "metrics": {
   "leads_total": 24883,
   "leads_today": 58,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Incident Response Playbook: 2\u2026",
+   "text": "Filed invention: AI Incident Response Playbook: 2025 Edition",
+   "at": "2026-12-07T05:36:06Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Permission Boundary Kit\u2026",
+   "text": "Filed invention: AI Agent Permission Boundary Kit: Template Pack for Human Oversight Evidence",
+   "at": "2026-12-07T05:35:43Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: ResolveTech",
@@ -28,12 +40,6 @@
    "label": "Filed: EU AI Act Article 9 Compliance K\u2026",
    "text": "Filed invention: EU AI Act Article 9 Compliance Kit: Risk Management System Template Pack",
    "at": "2026-12-07T05:03:33Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Quarantine Court Shorts Script P\u2026",
-   "text": "Filed invention: Quarantine Court Shorts Script Pack: AI Hallucination Audit Kit",
-   "at": "2026-12-07T04:26:37Z"
   },
   {
    "bot": "Ultron",
@@ -82,12 +88,6 @@
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for Mid-Market AI Teams",
    "at": "2026-12-07T01:10:20Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-07T01:09:36Z"
   }
  ],
  "outputs": {
@@ -121,16 +121,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Permission Boundary Kit: Template Pack for Human O\u2026",
+    "at": "2026-12-07T05:35:43Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-07T01:09:36Z"
    },
    {
     "title": "Multi-Agent LLM Token Budget & Permission Governor",
     "at": "2026-12-06T21:07:26Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human-Oversight Audit Script",
-    "at": "2026-12-06T20:04:28Z"
    }
   ],
   "Lexicon": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Incident Response Playbook: 2025 Edition",
+    "at": "2026-12-07T05:36:06Z"
+   },
+   {
     "title": "Quarantine Court Shorts Script Pack: AI Hallucination Audit\u2026",
     "at": "2026-12-07T04:26:37Z"
    },
    {
     "title": "AI Hallucination Incident Response Kit",
     "at": "2026-12-07T01:09:42Z"
-   },
-   {
-    "title": "Agent Permission Boundary Checker",
-    "at": "2026-12-07T00:04:09Z"
    }
   ],
   "Cut": [
@@ -263,10 +263,10 @@
  "totals": {
   "Puck": 1689,
   "Forge": 1971,
-  "Vesper": 1659,
+  "Vesper": 1660,
   "Lexicon": 1650,
   "Ultron": 1345,
-  "Reel": 1759,
+  "Reel": 1760,
   "Cut": 1596,
   "Stage": 1613,
   "Sieve": 1748,
@@ -275,7 +275,7 @@
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T05:30:11Z",
+ "last_activity": "2026-12-07T05:36:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
