@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T11:36:59.605689Z",
+ "generated_at": "2026-12-07T11:52:33.144751Z",
  "metrics": {
   "leads_total": 24908,
   "leads_today": 83,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Compliance Evidence-Genera\u2026",
+   "text": "Filed invention: Agent-Compliance Evidence-Generator & SOC2 Mapping Suite",
+   "at": "2026-12-07T11:40:45Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Audit Compliance Blueprint\u2026",
+   "text": "Filed invention: Agent-Audit Compliance Blueprint: EU AI Act & SOC2 Readiness",
+   "at": "2026-12-07T11:39:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Shadow Incident Replay & F\u2026",
+   "text": "Filed invention: Agent-Shadow Incident Replay & Forensics Kit",
+   "at": "2026-12-07T11:37:11Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent-Compliance Audit\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed lead: Dorsher Dentistry",
    "text": "Filed lead: Dorsher Dentistry",
    "at": "2026-12-07T11:28:52Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: SOC2 CC6.1 Automated Agent-Log R\u2026",
-   "text": "Filed invention: SOC2 CC6.1 Automated Agent-Log Redactor",
-   "at": "2026-12-07T10:57:45Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Audit Compliance Bash Tool\u2026",
-   "text": "Filed invention: Agent-Audit Compliance Bash Toolkit: SOC2 & EU AI Act",
-   "at": "2026-12-07T10:57:30Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Log Audit Evidence Pipelin\u2026",
-   "text": "Filed invention: Agent Log Audit Evidence Pipeline (CC6.1 + EU AI Act Article 12)",
-   "at": "2026-12-07T10:56:52Z"
   },
   {
    "bot": "Reel",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Shadow Incident Replay & Forensics Kit",
+    "at": "2026-12-07T11:37:11Z"
+   },
+   {
     "title": "Agent Log Audit Evidence Pipeline (CC6.1 + EU AI Act Articl\u2026",
     "at": "2026-12-07T10:56:52Z"
    },
    {
     "title": "AI-Agent Audit Gap Scanner",
     "at": "2026-12-07T09:53:46Z"
-   },
-   {
-    "title": "Agent-to-Audit Evidence Mapping Kit",
-    "at": "2026-12-07T08:09:38Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Audit Compliance Blueprint: EU AI Act & SOC2 Readiness",
+    "at": "2026-12-07T11:39:25Z"
+   },
+   {
     "title": "Agent-Audit Compliance Bash Toolkit: SOC2 & EU AI Act",
     "at": "2026-12-07T10:57:30Z"
    },
    {
     "title": "AI Agent Incident Response \"Fire Drill\" Kit",
     "at": "2026-12-07T09:54:27Z"
-   },
-   {
-    "title": "SOC2 CC6.1 AI-Agent Audit Log Sanitizer",
-    "at": "2026-12-07T09:14:48Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Compliance Evidence-Generator & SOC2 Mapping Suite",
+    "at": "2026-12-07T11:40:45Z"
+   },
+   {
     "title": "SOC2 CC6.1 Automated Agent-Log Redactor",
     "at": "2026-12-07T10:57:45Z"
    },
    {
     "title": "AI Agent SOC2 CC6.1 Readiness Diagnostic",
     "at": "2026-12-07T09:54:39Z"
-   },
-   {
-    "title": "SOC2 CC6.1 AI-Agent Log-to-Evidence Sanitizer",
-    "at": "2026-12-07T09:15:55Z"
    }
   ],
   "Angle": [
@@ -261,21 +261,21 @@
   ]
  },
  "totals": {
-  "Puck": 1693,
+  "Puck": 1694,
   "Forge": 1976,
   "Vesper": 1663,
   "Lexicon": 1653,
   "Ultron": 1349,
   "Reel": 1763,
-  "Cut": 1601,
+  "Cut": 1602,
   "Stage": 1618,
-  "Sieve": 1752,
+  "Sieve": 1753,
   "Angle": 1232,
   "Dork Scouts": 23036,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T11:29:43Z",
+ "last_activity": "2026-12-07T11:40:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
