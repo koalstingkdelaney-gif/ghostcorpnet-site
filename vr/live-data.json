@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T16:58:50.903695Z",
+ "generated_at": "2026-12-07T17:13:59.210636Z",
  "metrics": {
   "leads_total": 24917,
   "leads_today": 89,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f12 Automated Logging & Audit Toolkit",
+   "at": "2026-12-07T17:05:53Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guard & Runtime Sanitizer Kit",
+   "at": "2026-12-07T17:04:50Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Compliance\u2026",
@@ -48,18 +60,6 @@
    "at": "2026-12-07T16:30:53Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Secret Leak\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret Leak & API Key Exfiltration Shield",
-   "at": "2026-12-07T16:00:08Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Pack",
-   "at": "2026-12-07T15:59:56Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Autonomous AI Agent Cost Capping\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost Capping & Runaway Loop Circuit Breaker",
@@ -88,12 +88,6 @@
    "label": "Filed lead: Dorsher Dentistry",
    "text": "Filed lead: Dorsher Dentistry",
    "at": "2026-12-07T11:28:52Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-07T05:08:21.263Z"
   }
  ],
  "outputs": {
@@ -183,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Prompt Injection Guard & Runtime Saniti\u2026",
+    "at": "2026-12-07T17:04:50Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Pack",
     "at": "2026-12-07T15:59:56Z"
    },
    {
     "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
     "at": "2026-12-07T15:04:55Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for AI Deployers",
-    "at": "2026-12-07T14:30:40Z"
    }
   ],
   "Stage": [
@@ -211,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12 Automated Logging & Audit Toolkit",
+    "at": "2026-12-07T17:05:53Z"
+   },
+   {
     "title": "Autonomous AI Agent Secret Leak & API Key Exfiltration Shie\u2026",
     "at": "2026-12-07T16:00:08Z"
    },
    {
     "title": "EU AI Act Article 12 Agent Audit Trail Exporter Kit",
     "at": "2026-12-07T12:49:08Z"
-   },
-   {
-    "title": "Agent-Compliance Evidence-Generator & SOC2 Mapping Suite",
-    "at": "2026-12-07T11:40:45Z"
    }
   ],
   "Angle": [
@@ -287,15 +281,15 @@
   "Lexicon": 1655,
   "Ultron": 1350,
   "Reel": 1767,
-  "Cut": 1607,
+  "Cut": 1608,
   "Stage": 1622,
-  "Sieve": 1755,
+  "Sieve": 1756,
   "Angle": 1237,
   "Dork Scouts": 23036,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T16:31:55Z",
+ "last_activity": "2026-12-07T17:05:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
