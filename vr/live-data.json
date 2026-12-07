@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T21:37:59.182600Z",
+ "generated_at": "2026-12-07T21:52:09.553924Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Budget Circuit\u2026",
+   "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
+   "at": "2026-12-07T21:39:08Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Regulatory Sand\u2026",
+   "text": "Filed invention: Autonomous Agent Regulatory Sandbox Validator ($299)",
+   "at": "2026-12-07T21:38:53Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: Multi-Agent Spending Governor &\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-07T21:37:24Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Evidence-Pack Generator ($249)",
-   "at": "2026-12-07T20:31:40Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 12 Agent-Loggi\u2026",
    "text": "Filed invention: EU AI Act Article 12 Agent-Logging Forensic Kit ($199)",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Kill-Switch Dashboard (\u2026",
    "text": "Filed invention: AI Agent Kill-Switch Dashboard ($299)",
    "at": "2026-12-07T19:40:28Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-to-Audit Gap Anal\u2026",
-   "text": "Filed invention: AI Agent Spend-to-Audit Gap Analyzer",
-   "at": "2026-12-07T19:40:18Z"
   },
   {
    "bot": "Sieve",
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Regulatory Sandbox Validator ($299)",
+    "at": "2026-12-07T21:38:53Z"
+   },
+   {
     "title": "AI Agent Spend-to-Audit Gap Analyzer",
     "at": "2026-12-07T19:40:18Z"
    },
    {
     "title": "AI Agent Incident Response Playbook for EU AI Act Complianc\u2026",
     "at": "2026-12-07T17:38:22Z"
-   },
-   {
-    "title": "Production-Ready EU AI Act Article 12 Logging & Audit Trail\u2026",
-    "at": "2026-12-07T16:31:47Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Budget Circuit Breaker & Incident Log",
+    "at": "2026-12-07T21:39:08Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Evidence-Pack Generator ($2\u2026",
     "at": "2026-12-07T20:31:40Z"
    },
    {
     "title": "EU AI Act Article 12 Compliance: Agent-Logging Forensic Kit",
     "at": "2026-12-07T19:40:32Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Circuit-Breaker Incident Respons\u2026",
-    "at": "2026-12-07T18:32:06Z"
    }
   ],
   "Dork Scouts": [
@@ -282,14 +282,14 @@
   "Ultron": 1351,
   "Reel": 1770,
   "Cut": 1610,
-  "Stage": 1624,
+  "Stage": 1625,
   "Sieve": 1758,
-  "Angle": 1241,
+  "Angle": 1242,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T21:37:38Z",
+ "last_activity": "2026-12-07T21:39:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
