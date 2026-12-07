@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T22:22:32.705835Z",
+ "generated_at": "2026-12-07T22:37:45.888859Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Permission Drif\u2026",
+   "text": "Filed invention: Autonomous Agent Permission Drift Auditor",
+   "at": "2026-12-07T22:34:19Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Budget Circuit\u2026",
+   "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
+   "at": "2026-12-07T22:31:20Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Permission Drift Auditor (\u2026",
+   "text": "Filed invention: Agent Permission Drift Auditor ($249)",
+   "at": "2026-12-07T22:30:34Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
@@ -36,28 +54,10 @@
    "at": "2026-12-07T21:39:08Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Regulatory Sand\u2026",
-   "text": "Filed invention: Autonomous Agent Regulatory Sandbox Validator ($299)",
-   "at": "2026-12-07T21:38:53Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Multi-Agent Spending Governor &\u2026",
    "text": "Filed invention: Multi-Agent Spending Governor & Circuit Breaker ($199)",
    "at": "2026-12-07T21:37:38Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Continuous Compliance\u2026",
-   "text": "Filed invention: EU AI Act Continuous Compliance Gateway ($299)",
-   "at": "2026-12-07T21:37:32Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Log Sanitiz\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Sanitizer & Evidence Pack",
-   "at": "2026-12-07T21:37:24Z"
   },
   {
    "bot": "Reel",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous Agent Budget Circuit Breaker & Incident Log",
+    "at": "2026-12-07T22:31:20Z"
+   },
+   {
     "title": "EU AI Act Continuous Compliance Gateway ($299)",
     "at": "2026-12-07T21:37:32Z"
    },
    {
     "title": "Agent Log-to-Audit Evidence Mapper ($149)",
     "at": "2026-12-07T20:30:24Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Generator ($99)",
-    "at": "2026-12-07T19:39:47Z"
    }
   ],
   "Vesper": [
@@ -135,16 +135,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Permission Drift Auditor ($249)",
+    "at": "2026-12-07T22:30:34Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log Sanitizer & Evidence Pack",
     "at": "2026-12-07T21:37:24Z"
    },
    {
     "title": "AI Agent Incident Response & Audit Trail Reconstruction Kit\u2026",
     "at": "2026-12-07T18:30:46Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Schema & Audit Readiness Kit ($149)",
-    "at": "2026-12-07T17:36:17Z"
    }
   ],
   "Ultron": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Permission Drift Auditor",
+    "at": "2026-12-07T22:34:19Z"
+   },
+   {
     "title": "Autonomous Agent Regulatory Sandbox Validator ($299)",
     "at": "2026-12-07T21:38:53Z"
    },
    {
     "title": "AI Agent Spend-to-Audit Gap Analyzer",
     "at": "2026-12-07T19:40:18Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook for EU AI Act Complianc\u2026",
-    "at": "2026-12-07T17:38:22Z"
    }
   ],
   "Sieve": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1700,
-  "Forge": 1985,
+  "Forge": 1986,
   "Vesper": 1670,
-  "Lexicon": 1658,
+  "Lexicon": 1659,
   "Ultron": 1352,
   "Reel": 1770,
   "Cut": 1610,
-  "Stage": 1625,
+  "Stage": 1626,
   "Sieve": 1759,
   "Angle": 1242,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T21:57:58Z",
+ "last_activity": "2026-12-07T22:34:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
