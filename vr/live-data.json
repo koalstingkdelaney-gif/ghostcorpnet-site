@@ -1,27 +1,45 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T01:32:40.594369Z",
+ "generated_at": "2026-12-07T01:47:49.597396Z",
  "metrics": {
   "leads_total": 24866,
   "leads_today": 41,
-  "ideas_built": 426,
+  "ideas_built": 427,
   "ideas_total": 613,
-  "outreach_sent_total": 1196,
-  "outreach_sent_today": 6,
+  "outreach_sent_total": 1198,
+  "outreach_sent_today": 8,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Incident Evidence Kit",
+   "text": "Filed invention: EU AI Act Incident Evidence Kit",
+   "at": "2026-12-07T01:43:30Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance Gap Scanner",
+   "text": "Filed invention: EU AI Act Compliance Gap Scanner",
+   "at": "2026-12-07T01:42:41Z"
+  },
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to mytek.net",
+   "text": "Sent pitch to mytek.net",
+   "at": "2026-12-07T01:42:35.021389Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Citation Audit Report as a Servi\u2026",
+   "text": "Filed invention: Citation Audit Report as a Service",
+   "at": "2026-12-07T01:41:59Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Evidence Collector",
    "text": "Filed invention: AI Compliance Evidence Collector",
    "at": "2026-12-07T01:30:42Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to leansecurity.com.au",
-   "text": "Sent pitch to leansecurity.com.au",
-   "at": "2026-12-07T01:26:21.020308Z"
   },
   {
    "bot": "Dork Scouts",
@@ -54,28 +72,10 @@
    "at": "2026-12-07T01:08:52Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Security Audit Playbook",
-   "text": "Filed invention: AI Agent Security Audit Playbook",
-   "at": "2026-12-07T00:37:46Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Hallucination Sentinel: Real-Tim\u2026",
-   "text": "Filed invention: Hallucination Sentinel: Real-Time Citation Validator",
-   "at": "2026-12-07T00:35:59Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: Agent Permission Boundary Enforc\u2026",
    "text": "Filed invention: Agent Permission Boundary Enforcer",
    "at": "2026-12-07T00:05:11Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 14 Oversight R\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Oversight Runbook & Audit Pack",
-   "at": "2026-12-06T22:27:15Z"
   },
   {
    "bot": "Lexicon",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Citation Audit Report as a Service",
+    "at": "2026-12-07T01:41:59Z"
+   },
+   {
     "title": "Hallucination Sentinel: Real-Time Citation Validator",
     "at": "2026-12-07T00:35:59Z"
    },
    {
     "title": "Local LLM Hallucination Canary Kit",
     "at": "2026-12-06T23:30:52Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Kit: Human Oversight Runboo\u2026",
-    "at": "2026-12-06T22:26:07Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Compliance Gap Scanner",
+    "at": "2026-12-07T01:42:41Z"
+   },
+   {
     "title": "EU AI Act Article 14 Oversight Runbook & Audit Pack",
     "at": "2026-12-06T22:27:15Z"
    },
    {
     "title": "Autonomous AI Agent Access Control & Permission Boundary Kit",
     "at": "2026-12-06T21:38:40Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Oversight & Incident Response Runbook\u2026",
-    "at": "2026-12-06T20:36:30Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Incident Evidence Kit",
+    "at": "2026-12-07T01:43:30Z"
+   },
+   {
     "title": "AI Agent Security Audit Playbook",
     "at": "2026-12-07T00:37:46Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Evidence Kit",
     "at": "2026-12-06T22:28:04Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Governor & Circuit Breaker Kit",
-    "at": "2026-12-06T21:38:50Z"
    }
   ],
   "Angle": [
@@ -247,35 +247,35 @@
   ],
   "Jarvis": [
    {
+    "title": "Pitch to mytek.net",
+    "at": "2026-12-07T01:42:35.021389Z"
+   },
+   {
+    "title": "Pitch to silentsector.com",
+    "at": "2026-12-07T01:31:49.124076Z"
+   },
+   {
     "title": "Pitch to leansecurity.com.au",
     "at": "2026-12-07T01:26:21.020308Z"
-   },
-   {
-    "title": "Pitch to cyberduo.com",
-    "at": "2026-12-07T01:16:29.751558Z"
-   },
-   {
-    "title": "Pitch to mail.my.onepeloton.com",
-    "at": "2026-12-07T01:21:44Z"
    }
   ]
  },
  "totals": {
-  "Puck": 1687,
+  "Puck": 1688,
   "Forge": 1970,
   "Vesper": 1659,
   "Lexicon": 1649,
   "Ultron": 1341,
   "Reel": 1758,
-  "Cut": 1595,
+  "Cut": 1596,
   "Stage": 1613,
-  "Sieve": 1746,
+  "Sieve": 1747,
   "Angle": 1225,
   "Dork Scouts": 23012,
-  "Jarvis": 1196,
+  "Jarvis": 1198,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T01:30:42Z",
+ "last_activity": "2026-12-07T01:43:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
