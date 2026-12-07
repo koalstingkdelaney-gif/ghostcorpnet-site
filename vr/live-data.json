@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T18:54:31.616755Z",
+ "generated_at": "2026-12-07T19:09:39.341677Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Cost Governance & Incident L\u2026",
+   "text": "Filed invention: LLM Cost Governance & Incident Log Kit ($149)",
+   "at": "2026-12-07T19:07:05Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend Guard & Audit Mid\u2026",
+   "text": "Filed invention: AI Agent Spend Guard & Audit Middleware",
+   "at": "2026-12-07T19:03:49Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Cost & Circu\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-07T18:30:46Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Secret Exfil\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret Exfiltration and Data Leak Guard ($149)",
-   "at": "2026-12-07T17:57:37Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Production-Ready AI Agent Rate L\u2026",
    "text": "Filed invention: Production-Ready AI Agent Rate Limiting & Cost Circuit-Breaker Middleware ($149)",
    "at": "2026-12-07T17:57:15Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Out-of-Bound\u2026",
-   "text": "Filed invention: Autonomous AI Agent Out-of-Bounds Spend & Circuit-Breaker Kit ($49)",
-   "at": "2026-12-07T17:54:47Z"
   },
   {
    "bot": "Stage",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend Guard & Audit Middleware",
+    "at": "2026-12-07T19:03:49Z"
+   },
+   {
     "title": "Autonomous AI Agent Out-of-Bounds Spend & Circuit-Breaker K\u2026",
     "at": "2026-12-07T17:54:47Z"
    },
    {
     "title": "Autonomous AI Agent Cost Capping & Runaway Loop Circuit Bre\u2026",
     "at": "2026-12-07T15:59:06Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
-    "at": "2026-12-07T15:03:51Z"
    }
   ],
   "Forge": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Cost Governance & Incident Log Kit ($149)",
+    "at": "2026-12-07T19:07:05Z"
+   },
+   {
     "title": "Autonomous AI Agent Secret Exfiltration and Data Leak Guard\u2026",
     "at": "2026-12-07T17:57:37Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Logging & Audit Toolkit",
     "at": "2026-12-07T17:05:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret Leak & API Key Exfiltration Shie\u2026",
-    "at": "2026-12-07T16:00:08Z"
    }
   ],
   "Angle": [
@@ -275,7 +275,7 @@
   ]
  },
  "totals": {
-  "Puck": 1698,
+  "Puck": 1699,
   "Forge": 1982,
   "Vesper": 1668,
   "Lexicon": 1657,
@@ -283,13 +283,13 @@
   "Reel": 1769,
   "Cut": 1609,
   "Stage": 1623,
-  "Sieve": 1757,
+  "Sieve": 1758,
   "Angle": 1239,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T18:32:06Z",
+ "last_activity": "2026-12-07T19:07:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
