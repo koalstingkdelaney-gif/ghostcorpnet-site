@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T05:04:22.358248Z",
+ "generated_at": "2026-12-07T05:19:31.410272Z",
  "metrics": {
   "leads_total": 24871,
   "leads_today": 46,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-07T05:08:21.263Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9 Compliance K\u2026",
@@ -269,7 +275,7 @@
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T05:03:33Z",
+ "last_activity": "2026-12-07T05:08:21.263Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
