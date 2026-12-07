@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T12:38:17.774982Z",
+ "generated_at": "2026-12-07T12:53:30.792729Z",
  "metrics": {
   "leads_total": 24908,
   "leads_today": 83,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12 Agent Audit\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Agent Audit Trail Exporter Kit",
+   "at": "2026-12-07T12:49:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Audit Trail Exporter",
+   "at": "2026-12-07T12:48:56Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Audit Risk Heatmap Generat\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: Agent-Compliance SOC2/EU AI Act\u2026",
    "text": "Filed invention: Agent-Compliance SOC2/EU AI Act Readiness Bundle",
    "at": "2026-12-07T12:11:39Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Compliance Evidence-Genera\u2026",
-   "text": "Filed invention: Agent-Compliance Evidence-Generator & SOC2 Mapping Suite",
-   "at": "2026-12-07T11:40:45Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Audit Compliance Blueprint\u2026",
-   "text": "Filed invention: Agent-Audit Compliance Blueprint: EU AI Act & SOC2 Readiness",
-   "at": "2026-12-07T11:39:25Z"
   },
   {
    "bot": "Puck",
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Automated Audit Trail Exporter",
+    "at": "2026-12-07T12:48:56Z"
+   },
+   {
     "title": "Agent-Audit Compliance Blueprint: EU AI Act & SOC2 Readiness",
     "at": "2026-12-07T11:39:25Z"
    },
    {
     "title": "Agent-Audit Compliance Bash Toolkit: SOC2 & EU AI Act",
     "at": "2026-12-07T10:57:30Z"
-   },
-   {
-    "title": "AI Agent Incident Response \"Fire Drill\" Kit",
-    "at": "2026-12-07T09:54:27Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12 Agent Audit Trail Exporter Kit",
+    "at": "2026-12-07T12:49:08Z"
+   },
+   {
     "title": "Agent-Compliance Evidence-Generator & SOC2 Mapping Suite",
     "at": "2026-12-07T11:40:45Z"
    },
    {
     "title": "SOC2 CC6.1 Automated Agent-Log Redactor",
     "at": "2026-12-07T10:57:45Z"
-   },
-   {
-    "title": "AI Agent SOC2 CC6.1 Readiness Diagnostic",
-    "at": "2026-12-07T09:54:39Z"
    }
   ],
   "Angle": [
@@ -267,15 +267,15 @@
   "Lexicon": 1654,
   "Ultron": 1349,
   "Reel": 1763,
-  "Cut": 1602,
+  "Cut": 1603,
   "Stage": 1618,
-  "Sieve": 1753,
+  "Sieve": 1754,
   "Angle": 1233,
   "Dork Scouts": 23036,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T12:17:23Z",
+ "last_activity": "2026-12-07T12:49:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
