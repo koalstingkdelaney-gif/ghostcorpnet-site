@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T04:18:53.367182Z",
+ "generated_at": "2026-12-07T04:34:03.444493Z",
  "metrics": {
-  "leads_total": 24866,
-  "leads_today": 41,
+  "leads_total": 24871,
+  "leads_today": 46,
   "ideas_built": 431,
   "ideas_total": 613,
   "outreach_sent_total": 1199,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Reel",
+   "label": "Filed: Quarantine Court Shorts Script P\u2026",
+   "text": "Filed invention: Quarantine Court Shorts Script Pack: AI Hallucination Audit Kit",
+   "at": "2026-12-07T04:26:37Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Conformity Evidence Engine",
+   "text": "Filed invention: Conformity Evidence Engine",
+   "at": "2026-12-07T04:20:05Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook for AI Teams",
    "at": "2026-12-07T03:49:33Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Technical File Generat\u2026",
-   "text": "Filed invention: EU AI Act Technical File Generator (ML Pipeline Native)",
-   "at": "2026-12-07T03:39:11Z"
   },
   {
    "bot": "Angle",
@@ -70,12 +76,6 @@
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for Mid-Market AI Teams",
    "at": "2026-12-07T01:10:20Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Hallucination Incident Respon\u2026",
-   "text": "Filed invention: AI Hallucination Incident Response Kit",
-   "at": "2026-12-07T01:09:42Z"
   },
   {
    "bot": "Vesper",
@@ -149,19 +149,23 @@
   ],
   "Ultron": [
    {
+    "title": "Conformity Evidence Engine",
+    "at": "2026-12-07T04:20:05Z"
+   },
+   {
     "title": "EU AI Act Technical File Generator (ML Pipeline Native)",
     "at": "2026-12-07T03:39:11Z"
    },
    {
     "title": "EU AI Act Technical File Generator (CI/CD Native)",
     "at": "2026-12-07T02:58:15Z"
-   },
-   {
-    "title": "AI Incident Evidence Autopilot",
-    "at": "2026-12-07T02:12:09Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Quarantine Court Shorts Script Pack: AI Hallucination Audit\u2026",
+    "at": "2026-12-07T04:26:37Z"
+   },
    {
     "title": "AI Hallucination Incident Response Kit",
     "at": "2026-12-07T01:09:42Z"
@@ -169,10 +173,6 @@
    {
     "title": "Agent Permission Boundary Checker",
     "at": "2026-12-07T00:04:09Z"
-   },
-   {
-    "title": "Autonomous AI Agent Fail-Stop & State Recovery Kit",
-    "at": "2026-12-06T21:53:48Z"
    }
   ],
   "Cut": [
@@ -265,8 +265,8 @@
   "Forge": 1971,
   "Vesper": 1659,
   "Lexicon": 1650,
-  "Ultron": 1344,
-  "Reel": 1758,
+  "Ultron": 1345,
+  "Reel": 1759,
   "Cut": 1596,
   "Stage": 1613,
   "Sieve": 1747,
@@ -275,7 +275,7 @@
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T03:49:33Z",
+ "last_activity": "2026-12-07T04:26:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
