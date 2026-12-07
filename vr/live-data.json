@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T04:34:03.444493Z",
+ "generated_at": "2026-12-07T04:49:13.866368Z",
  "metrics": {
   "leads_total": 24871,
   "leads_today": 46,
@@ -82,12 +82,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-07T01:09:36Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-06T16:39:40.611Z"
   }
  ],
  "outputs": {
