@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T15:58:14.850175Z",
+ "generated_at": "2026-12-07T16:13:23.892980Z",
  "metrics": {
   "leads_total": 24911,
   "leads_today": 83,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Secret Leak\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret Leak & API Key Exfiltration Shield",
+   "at": "2026-12-07T16:00:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Pack",
+   "at": "2026-12-07T15:59:56Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Cost Capping\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Capping & Runaway Loop Circuit Breaker",
+   "at": "2026-12-07T15:59:06Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent SOC2 Type II Audit Evid\u2026",
@@ -42,18 +60,6 @@
    "at": "2026-12-07T15:35:35Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Audit Trail & Lo\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit Trail & Logging Template Pack",
-   "at": "2026-12-07T15:04:55Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Agent Audit Trail & Lo\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit Trail & Logging Template Pack",
-   "at": "2026-12-07T15:03:51Z"
-  },
-  {
    "bot": "Jarvis",
    "label": "Sent pitch to kyladuffy.com",
    "text": "Sent pitch to kyladuffy.com",
@@ -70,12 +76,6 @@
    "label": "Filed: Autonomous EU AI Act Article 12\u2026",
    "text": "Filed invention: Autonomous EU AI Act Article 12 Cryptographic Log Notary",
    "at": "2026-12-07T13:07:40Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12 Agent Audit\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Agent Audit Trail Exporter Kit",
-   "at": "2026-12-07T12:49:08Z"
   },
   {
    "bot": "Lexicon",
@@ -99,16 +99,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Cost Capping & Runaway Loop Circuit Bre\u2026",
+    "at": "2026-12-07T15:59:06Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
     "at": "2026-12-07T15:03:51Z"
    },
    {
     "title": "Multi-Agent LLM Token Burn & Cost-Control Gateway Kit",
     "at": "2026-12-07T13:52:48Z"
-   },
-   {
-    "title": "Agent-Shadow Incident Replay & Forensics Kit",
-    "at": "2026-12-07T11:37:11Z"
    }
   ],
   "Forge": [
@@ -183,16 +183,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Incident Response & Post-Mortem Pack",
+    "at": "2026-12-07T15:59:56Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
     "at": "2026-12-07T15:04:55Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook for AI Deployers",
     "at": "2026-12-07T14:30:40Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Evidence Package Builder",
-    "at": "2026-12-07T13:53:20Z"
    }
   ],
   "Stage": [
@@ -211,16 +211,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Secret Leak & API Key Exfiltration Shie\u2026",
+    "at": "2026-12-07T16:00:08Z"
+   },
+   {
     "title": "EU AI Act Article 12 Agent Audit Trail Exporter Kit",
     "at": "2026-12-07T12:49:08Z"
    },
    {
     "title": "Agent-Compliance Evidence-Generator & SOC2 Mapping Suite",
     "at": "2026-12-07T11:40:45Z"
-   },
-   {
-    "title": "SOC2 CC6.1 Automated Agent-Log Redactor",
-    "at": "2026-12-07T10:57:45Z"
    }
   ],
   "Angle": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1696,
+  "Puck": 1697,
   "Forge": 1980,
   "Vesper": 1665,
   "Lexicon": 1654,
   "Ultron": 1350,
   "Reel": 1766,
-  "Cut": 1606,
+  "Cut": 1607,
   "Stage": 1621,
-  "Sieve": 1754,
+  "Sieve": 1755,
   "Angle": 1236,
   "Dork Scouts": 23036,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T15:36:40Z",
+ "last_activity": "2026-12-07T16:00:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
