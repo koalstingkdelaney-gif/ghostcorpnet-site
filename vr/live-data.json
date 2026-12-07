@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T14:41:13.049225Z",
+ "generated_at": "2026-12-07T14:56:22.240791Z",
  "metrics": {
   "leads_total": 24911,
   "leads_today": 83,
   "ideas_built": 431,
   "ideas_total": 613,
-  "outreach_sent_total": 1219,
-  "outreach_sent_today": 29,
+  "outreach_sent_total": 1224,
+  "outreach_sent_today": 34,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to kyladuffy.com",
+   "text": "Sent pitch to kyladuffy.com",
+   "at": "2026-12-07T14:41:36.866537Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Autonomous Spend & Perm\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed brief LD-20261207-027",
    "text": "Filed lead brief LD-20261207-027",
    "at": "2026-12-07T14:19:51.036207Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to blackorchidsalon.com",
-   "text": "Sent pitch to blackorchidsalon.com",
-   "at": "2026-12-07T14:18:59.603901Z"
   },
   {
    "bot": "Puck",
@@ -253,16 +253,16 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to blackorchidsalon.com",
-    "at": "2026-12-07T14:18:59.603901Z"
+    "title": "Pitch to kyladuffy.com",
+    "at": "2026-12-07T14:41:36.866537Z"
    },
    {
-    "title": "Pitch to spokeandweal.com",
-    "at": "2026-12-07T14:18:55.251597Z"
+    "title": "Pitch to busybudgeter.com",
+    "at": "2026-12-07T14:41:33.886605Z"
    },
    {
-    "title": "Pitch to silverinthecity.com",
-    "at": "2026-12-07T14:18:49.701256Z"
+    "title": "Pitch to gmail.com",
+    "at": "2026-12-07T14:41:30.702044Z"
    }
   ],
   "Google Geek Crew": [
@@ -292,10 +292,10 @@
   "Sieve": 1754,
   "Angle": 1235,
   "Dork Scouts": 23036,
-  "Jarvis": 1219,
+  "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T14:32:49Z",
+ "last_activity": "2026-12-07T14:41:36.866537Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
