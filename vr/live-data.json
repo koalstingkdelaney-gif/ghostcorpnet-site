@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T10:07:52.535742Z",
+ "generated_at": "2026-12-07T10:23:01.612566Z",
  "metrics": {
-  "leads_total": 24883,
-  "leads_today": 58,
+  "leads_total": 24889,
+  "leads_today": 64,
   "ideas_built": 431,
   "ideas_total": 613,
   "outreach_sent_total": 1199,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: SOC2 CC6.1 AI-Agent Compliance V\u2026",
+   "text": "Filed invention: SOC2 CC6.1 AI-Agent Compliance Vault",
+   "at": "2026-12-07T10:08:17Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent SOC2 CC6.1 Readiness Di\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: SOC2-AI Readiness Auditor",
    "text": "Filed invention: SOC2-AI Readiness Auditor",
    "at": "2026-12-07T09:46:47Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI-Agent Audit Evidence Vault",
-   "text": "Filed invention: AI-Agent Audit Evidence Vault",
-   "at": "2026-12-07T09:18:31Z"
   },
   {
    "bot": "Dork Scouts",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "SOC2 CC6.1 AI-Agent Compliance Vault",
+    "at": "2026-12-07T10:08:17Z"
+   },
+   {
     "title": "AI-Agent Audit Evidence Vault",
     "at": "2026-12-07T09:18:31Z"
    },
    {
     "title": "Agent-Log Forensic Auto-Reviewer",
     "at": "2026-12-07T08:35:45Z"
-   },
-   {
-    "title": "AI Compliance Sentinel",
-    "at": "2026-12-07T06:30:45Z"
    }
   ],
   "Reel": [
@@ -265,7 +265,7 @@
   "Forge": 1974,
   "Vesper": 1662,
   "Lexicon": 1652,
-  "Ultron": 1348,
+  "Ultron": 1349,
   "Reel": 1762,
   "Cut": 1600,
   "Stage": 1616,
@@ -275,7 +275,7 @@
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T09:54:39Z",
+ "last_activity": "2026-12-07T10:08:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
