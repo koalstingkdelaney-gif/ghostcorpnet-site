@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T07:10:03.781210Z",
+ "generated_at": "2026-12-07T07:25:15.763471Z",
  "metrics": {
   "leads_total": 24883,
   "leads_today": 58,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for Agent-Deploying Teams",
+   "at": "2026-12-07T07:23:06Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: Free-Tier Hosting Availability S\u2026",
@@ -76,12 +82,6 @@
    "label": "Sent pitch to bestructured.com",
    "text": "Sent pitch to bestructured.com",
    "at": "2026-12-07T01:48:55.477333Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Compliance Gap Scanner",
-   "text": "Filed invention: EU AI Act Compliance Gap Scanner",
-   "at": "2026-12-07T01:42:41Z"
   },
   {
    "bot": "Stage",
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
+    "at": "2026-12-07T07:23:06Z"
+   },
+   {
     "title": "EU AI Act Compliance Gap Scanner",
     "at": "2026-12-07T01:42:41Z"
    },
    {
     "title": "EU AI Act Article 14 Oversight Runbook & Audit Pack",
     "at": "2026-12-06T22:27:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent Access Control & Permission Boundary Kit",
-    "at": "2026-12-06T21:38:40Z"
    }
   ],
   "Stage": [
@@ -267,7 +267,7 @@
   "Lexicon": 1650,
   "Ultron": 1346,
   "Reel": 1760,
-  "Cut": 1596,
+  "Cut": 1597,
   "Stage": 1613,
   "Sieve": 1748,
   "Angle": 1227,
@@ -275,7 +275,7 @@
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T06:46:57Z",
+ "last_activity": "2026-12-07T07:23:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
