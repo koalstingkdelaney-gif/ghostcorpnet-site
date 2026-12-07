@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T09:05:37.181922Z",
+ "generated_at": "2026-12-07T09:20:52.699907Z",
  "metrics": {
   "leads_total": 24883,
   "leads_today": 58,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI-Agent Audit Evidence Vault",
+   "text": "Filed invention: AI-Agent Audit Evidence Vault",
+   "at": "2026-12-07T09:18:31Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: SOC2 CC6.1 AI-Agent Log-to-Evide\u2026",
+   "text": "Filed invention: SOC2 CC6.1 AI-Agent Log-to-Evidence Sanitizer",
+   "at": "2026-12-07T09:15:55Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: SOC2 CC6.1 AI-Agent Audit Log Sa\u2026",
+   "text": "Filed invention: SOC2 CC6.1 AI-Agent Audit Log Sanitizer",
+   "at": "2026-12-07T09:14:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 50 Compliance\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: SOC2 AI-Agent Evidence-Lock CLI",
    "text": "Filed invention: SOC2 AI-Agent Evidence-Lock CLI",
    "at": "2026-12-07T08:42:14Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Log Forensic Auto-Reviewer",
-   "text": "Filed invention: Agent-Log Forensic Auto-Reviewer",
-   "at": "2026-12-07T08:35:45Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: SOC2 AI-Agent Scope Calculator",
-   "text": "Filed invention: SOC2 AI-Agent Scope Calculator",
-   "at": "2026-12-07T08:11:51Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Logs-to-Evidence Validator",
-   "text": "Filed invention: Agent-Logs-to-Evidence Validator",
-   "at": "2026-12-07T08:11:07Z"
   },
   {
    "bot": "Puck",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI-Agent Audit Evidence Vault",
+    "at": "2026-12-07T09:18:31Z"
+   },
+   {
     "title": "Agent-Log Forensic Auto-Reviewer",
     "at": "2026-12-07T08:35:45Z"
    },
    {
     "title": "AI Compliance Sentinel",
     "at": "2026-12-07T06:30:45Z"
-   },
-   {
-    "title": "Conformity Evidence Engine",
-    "at": "2026-12-07T04:20:05Z"
    }
   ],
   "Reel": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "SOC2 CC6.1 AI-Agent Audit Log Sanitizer",
+    "at": "2026-12-07T09:14:48Z"
+   },
+   {
     "title": "Agent-Logs-to-Evidence Validator",
     "at": "2026-12-07T08:11:07Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
     "at": "2026-12-07T07:23:06Z"
-   },
-   {
-    "title": "EU AI Act Compliance Gap Scanner",
-    "at": "2026-12-07T01:42:41Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "SOC2 CC6.1 AI-Agent Log-to-Evidence Sanitizer",
+    "at": "2026-12-07T09:15:55Z"
+   },
+   {
     "title": "SOC2 AI-Agent Scope Calculator",
     "at": "2026-12-07T08:11:51Z"
    },
    {
     "title": "EU AI Act Article 9 Compliance Kit: Risk Management System\u2026",
     "at": "2026-12-07T05:03:33Z"
-   },
-   {
-    "title": "EU AI Act Incident Evidence Kit",
-    "at": "2026-12-07T01:43:30Z"
    }
   ],
   "Angle": [
@@ -265,17 +265,17 @@
   "Forge": 1973,
   "Vesper": 1661,
   "Lexicon": 1651,
-  "Ultron": 1347,
+  "Ultron": 1348,
   "Reel": 1761,
-  "Cut": 1598,
+  "Cut": 1599,
   "Stage": 1615,
-  "Sieve": 1749,
+  "Sieve": 1750,
   "Angle": 1229,
   "Dork Scouts": 23024,
   "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T08:43:06Z",
+ "last_activity": "2026-12-07T09:18:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
