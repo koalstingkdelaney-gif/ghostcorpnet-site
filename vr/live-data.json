@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T00:16:34.968587Z",
+ "generated_at": "2026-12-07T00:31:46.920145Z",
  "metrics": {
-  "leads_total": 24831,
-  "leads_today": 6,
+  "leads_total": 24843,
+  "leads_today": 18,
   "ideas_built": 414,
   "ideas_total": 608,
   "outreach_sent_total": 1190,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Beverleyskin",
-   "text": "Filed lead: Beverleyskin",
-   "at": "2026-12-07T00:14:07Z"
+   "label": "Filed lead: B Town Auto Repair",
+   "text": "Filed lead: B Town Auto Repair",
+   "at": "2026-12-07T00:17:01Z"
   },
   {
    "bot": "Angle",
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Baitmasters of South Florida",
-    "at": "2026-12-07T00:14:07Z"
+    "title": "Lead: Thomas Plumbing & Heating",
+    "at": "2026-12-07T00:17:01Z"
    },
    {
-    "title": "Lead: Tungsten Edge",
-    "at": "2026-12-07T00:14:07Z"
+    "title": "Lead: Sentinel Mechanical Plumbing & Heating",
+    "at": "2026-12-07T00:17:01Z"
    },
    {
-    "title": "Lead: Clarice Skincare",
-    "at": "2026-12-07T00:14:07Z"
+    "title": "Lead: Decker\u2019s Landscaping & Lawn Care",
+    "at": "2026-12-07T00:17:01Z"
    }
   ],
   "Jarvis": [
@@ -265,11 +265,11 @@
   "Stage": 1612,
   "Sieve": 1745,
   "Angle": 1225,
-  "Dork Scouts": 22983,
+  "Dork Scouts": 22989,
   "Jarvis": 1190,
   "Google Geek Crew": 1361
  },
- "last_activity": "2026-12-07T00:14:07Z",
+ "last_activity": "2026-12-07T00:17:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
