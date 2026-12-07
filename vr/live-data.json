@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T00:46:59.687802Z",
+ "generated_at": "2026-12-07T01:02:09.615788Z",
  "metrics": {
-  "leads_total": 24849,
-  "leads_today": 24,
+  "leads_total": 24855,
+  "leads_today": 30,
   "ideas_built": 415,
   "ideas_total": 610,
   "outreach_sent_total": 1191,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Jen Richardson",
+   "text": "Filed lead: Jen Richardson",
+   "at": "2026-12-07T00:49:10Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Real-Time Legal Citation Guard",
    "text": "Filed invention: Real-Time Legal Citation Guard",
    "at": "2026-12-07T00:45:38Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Fragrant Heaven",
-   "text": "Filed lead: Fragrant Heaven",
-   "at": "2026-12-07T00:44:02Z"
   },
   {
    "bot": "Sieve",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Mambobaby",
-    "at": "2026-12-07T00:44:02Z"
+    "title": "Lead: Area Diesel Service, Inc.",
+    "at": "2026-12-07T00:49:10Z"
    },
    {
-    "title": "Lead: Centience",
-    "at": "2026-12-07T00:44:02Z"
+    "title": "Lead: Rich Roofing Systems, Inc.",
+    "at": "2026-12-07T00:49:10Z"
    },
    {
-    "title": "Lead: EPICORTEK Technologies Inc.",
-    "at": "2026-12-07T00:44:02Z"
+    "title": "Lead: Kimberly Sut Group",
+    "at": "2026-12-07T00:49:10Z"
    }
   ],
   "Jarvis": [
@@ -271,11 +271,11 @@
   "Stage": 1612,
   "Sieve": 1746,
   "Angle": 1225,
-  "Dork Scouts": 22995,
+  "Dork Scouts": 23001,
   "Jarvis": 1191,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T00:45:38Z",
+ "last_activity": "2026-12-07T00:49:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
