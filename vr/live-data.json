@@ -1,21 +1,51 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T01:02:09.615788Z",
+ "generated_at": "2026-12-07T01:17:18.842790Z",
  "metrics": {
-  "leads_total": 24855,
-  "leads_today": 30,
-  "ideas_built": 415,
-  "ideas_total": 610,
-  "outreach_sent_total": 1191,
-  "outreach_sent_today": 1,
+  "leads_total": 24861,
+  "leads_today": 36,
+  "ideas_built": 426,
+  "ideas_total": 613,
+  "outreach_sent_total": 1193,
+  "outreach_sent_today": 3,
   "micro_drafts_total": 1422
  },
  "recent": [
   {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Jen Richardson",
-   "text": "Filed lead: Jen Richardson",
-   "at": "2026-12-07T00:49:10Z"
+   "label": "Filed lead: MELINDAWOLF",
+   "text": "Filed lead: MELINDAWOLF",
+   "at": "2026-12-07T01:14:22Z"
+  },
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to synacktiv.com",
+   "text": "Sent pitch to synacktiv.com",
+   "at": "2026-12-07T01:13:12.520938Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for Mid-Market AI Teams",
+   "at": "2026-12-07T01:10:20Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Hallucination Incident Respon\u2026",
+   "text": "Filed invention: AI Hallucination Incident Response Kit",
+   "at": "2026-12-07T01:09:42Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-07T01:09:36Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Incident Response Temp\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Template Pack",
+   "at": "2026-12-07T01:08:52Z"
   },
   {
    "bot": "Ultron",
@@ -36,34 +66,10 @@
    "at": "2026-12-07T00:35:59Z"
   },
   {
-   "bot": "Jarvis",
-   "label": "Sent pitch to palsolutions.agency",
-   "text": "Sent pitch to palsolutions.agency",
-   "at": "2026-12-07T00:32:39.952936Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: Agent Permission Boundary Enforc\u2026",
    "text": "Filed invention: Agent Permission Boundary Enforcer",
    "at": "2026-12-07T00:05:11Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Permission Boundary Checker",
-   "text": "Filed invention: Agent Permission Boundary Checker",
-   "at": "2026-12-07T00:04:09Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget Governor & Rate-Limit Guardrail Kit",
-   "at": "2026-12-06T23:00:15Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Action Audit Trail Generat\u2026",
-   "text": "Filed invention: Agent Action Audit Trail Generator",
-   "at": "2026-12-06T22:59:00Z"
   },
   {
    "bot": "Cut",
@@ -76,12 +82,6 @@
    "label": "Filed: Autonomous AI Agent Incident Pos\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Post-Mortem & Audit Trail Kit",
    "at": "2026-12-06T21:53:06Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent LLM Token Budget & P\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Budget & Permission Governor",
-   "at": "2026-12-06T21:07:26Z"
   },
   {
    "bot": "ChatGPT",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Incident Response Template Pack",
+    "at": "2026-12-07T01:08:52Z"
+   },
+   {
     "title": "Agent Action Audit Trail Generator",
     "at": "2026-12-06T22:59:00Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Permission Guardrails Kit",
     "at": "2026-12-06T21:07:20Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Post-Mortem & Root-Cause Playbook",
-    "at": "2026-12-06T19:01:55Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-07T01:09:36Z"
+   },
    {
     "title": "Multi-Agent LLM Token Budget & Permission Governor",
     "at": "2026-12-06T21:07:26Z"
@@ -127,10 +131,6 @@
    {
     "title": "EU AI Act Article 14 Human-Oversight Audit Script",
     "at": "2026-12-06T20:04:28Z"
-   },
-   {
-    "title": "Autonomous Agent Audit Trail & Log Integrity Toolkit",
-    "at": "2026-12-06T19:01:58Z"
    }
   ],
   "Lexicon": [
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Hallucination Incident Response Kit",
+    "at": "2026-12-07T01:09:42Z"
+   },
+   {
     "title": "Agent Permission Boundary Checker",
     "at": "2026-12-07T00:04:09Z"
    },
    {
     "title": "Autonomous AI Agent Fail-Stop & State Recovery Kit",
     "at": "2026-12-06T21:53:48Z"
-   },
-   {
-    "title": "Production AI Agent Guardrails & Audit Kit",
-    "at": "2026-12-06T21:07:32Z"
    }
   ],
   "Cut": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Incident Response Playbook for Mid-Market AI Teams",
+    "at": "2026-12-07T01:10:20Z"
+   },
+   {
     "title": "Multi-Agent LLM Budget Governor & Rate-Limit Guardrail Kit",
     "at": "2026-12-06T23:00:15Z"
    },
    {
     "title": "EU AI Act Risk Tier Audit Automated Runner",
     "at": "2026-12-06T21:54:49Z"
-   },
-   {
-    "title": "Production AI Agent Guardrail & Permission Audit Kit",
-    "at": "2026-12-06T21:07:44Z"
    }
   ],
   "Sieve": [
@@ -233,49 +233,49 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Area Diesel Service, Inc.",
-    "at": "2026-12-07T00:49:10Z"
+    "title": "Lead: Tesoro Collezione",
+    "at": "2026-12-07T01:14:22Z"
    },
    {
-    "title": "Lead: Rich Roofing Systems, Inc.",
-    "at": "2026-12-07T00:49:10Z"
+    "title": "Lead: Legion Leo",
+    "at": "2026-12-07T01:14:22Z"
    },
    {
-    "title": "Lead: Kimberly Sut Group",
-    "at": "2026-12-07T00:49:10Z"
+    "title": "Lead: WayFriend",
+    "at": "2026-12-07T01:14:22Z"
    }
   ],
   "Jarvis": [
    {
+    "title": "Pitch to synacktiv.com",
+    "at": "2026-12-07T01:13:12.520938Z"
+   },
+   {
+    "title": "Pitch to silentsignal.hu",
+    "at": "2026-12-07T01:06:25.467317Z"
+   },
+   {
     "title": "Pitch to palsolutions.agency",
     "at": "2026-12-07T00:32:39.952936Z"
-   },
-   {
-    "title": "Pitch to athena.lawyer",
-    "at": "2026-11-30T00:04:57.188134Z"
-   },
-   {
-    "title": "Pitch to onerehab.com",
-    "at": "2026-11-30T00:04:51.103560Z"
    }
   ]
  },
  "totals": {
   "Puck": 1687,
-  "Forge": 1969,
-  "Vesper": 1658,
+  "Forge": 1970,
+  "Vesper": 1659,
   "Lexicon": 1649,
   "Ultron": 1340,
-  "Reel": 1757,
+  "Reel": 1758,
   "Cut": 1595,
-  "Stage": 1612,
+  "Stage": 1613,
   "Sieve": 1746,
   "Angle": 1225,
-  "Dork Scouts": 23001,
-  "Jarvis": 1191,
+  "Dork Scouts": 23007,
+  "Jarvis": 1193,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T00:49:10Z",
+ "last_activity": "2026-12-07T01:14:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
