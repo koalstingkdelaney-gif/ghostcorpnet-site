@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T01:47:49.597396Z",
+ "generated_at": "2026-12-07T02:02:58.461060Z",
  "metrics": {
   "leads_total": 24866,
   "leads_today": 41,
   "ideas_built": 427,
   "ideas_total": 613,
-  "outreach_sent_total": 1198,
-  "outreach_sent_today": 8,
+  "outreach_sent_total": 1199,
+  "outreach_sent_today": 9,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to bestructured.com",
+   "text": "Sent pitch to bestructured.com",
+   "at": "2026-12-07T01:48:55.477333Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Incident Evidence Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Compliance Gap Scanner",
    "text": "Filed invention: EU AI Act Compliance Gap Scanner",
    "at": "2026-12-07T01:42:41Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to mytek.net",
-   "text": "Sent pitch to mytek.net",
-   "at": "2026-12-07T01:42:35.021389Z"
   },
   {
    "bot": "Puck",
@@ -247,16 +247,16 @@
   ],
   "Jarvis": [
    {
+    "title": "Pitch to bestructured.com",
+    "at": "2026-12-07T01:48:55.477333Z"
+   },
+   {
     "title": "Pitch to mytek.net",
     "at": "2026-12-07T01:42:35.021389Z"
    },
    {
     "title": "Pitch to silentsector.com",
     "at": "2026-12-07T01:31:49.124076Z"
-   },
-   {
-    "title": "Pitch to leansecurity.com.au",
-    "at": "2026-12-07T01:26:21.020308Z"
    }
   ]
  },
@@ -272,10 +272,10 @@
   "Sieve": 1747,
   "Angle": 1225,
   "Dork Scouts": 23012,
-  "Jarvis": 1198,
+  "Jarvis": 1199,
   "Google Geek Crew": 1366
  },
- "last_activity": "2026-12-07T01:43:30Z",
+ "last_activity": "2026-12-07T01:48:55.477333Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
