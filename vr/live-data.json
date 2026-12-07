@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T14:56:22.240791Z",
+ "generated_at": "2026-12-07T15:11:34.326188Z",
  "metrics": {
   "leads_total": 24911,
   "leads_today": 83,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Audit Trail & Lo\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail & Logging Template Pack",
+   "at": "2026-12-07T15:04:55Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Agent Audit Trail & Lo\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail & Logging Template Pack",
+   "at": "2026-12-07T15:03:51Z"
+  },
   {
    "bot": "Jarvis",
    "label": "Sent pitch to kyladuffy.com",
@@ -30,12 +42,6 @@
    "at": "2026-12-07T14:31:10Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook for AI Deployers",
-   "at": "2026-12-07T14:30:40Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Incident Response Reta\u2026",
    "text": "Filed invention: EU AI Act Incident Response Retainer Kit",
@@ -52,12 +58,6 @@
    "label": "Filed brief LD-20261207-027",
    "text": "Filed lead brief LD-20261207-027",
    "at": "2026-12-07T14:19:51.036207Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Token Burn & Cos\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Burn & Cost-Control Gateway Kit",
-   "at": "2026-12-07T13:52:48Z"
   },
   {
    "bot": "Vesper",
@@ -99,16 +99,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
+    "at": "2026-12-07T15:03:51Z"
+   },
+   {
     "title": "Multi-Agent LLM Token Burn & Cost-Control Gateway Kit",
     "at": "2026-12-07T13:52:48Z"
    },
    {
     "title": "Agent-Shadow Incident Replay & Forensics Kit",
     "at": "2026-12-07T11:37:11Z"
-   },
-   {
-    "title": "Agent Log Audit Evidence Pipeline (CC6.1 + EU AI Act Articl\u2026",
-    "at": "2026-12-07T10:56:52Z"
    }
   ],
   "Forge": [
@@ -183,16 +183,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
+    "at": "2026-12-07T15:04:55Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook for AI Deployers",
     "at": "2026-12-07T14:30:40Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Evidence Package Builder",
     "at": "2026-12-07T13:53:20Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Audit Trail Exporter",
-    "at": "2026-12-07T12:48:56Z"
    }
   ],
   "Stage": [
@@ -281,13 +281,13 @@
   ]
  },
  "totals": {
-  "Puck": 1695,
+  "Puck": 1696,
   "Forge": 1979,
   "Vesper": 1664,
   "Lexicon": 1654,
   "Ultron": 1350,
   "Reel": 1765,
-  "Cut": 1605,
+  "Cut": 1606,
   "Stage": 1620,
   "Sieve": 1754,
   "Angle": 1235,
@@ -295,7 +295,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T14:41:36.866537Z",
+ "last_activity": "2026-12-07T15:04:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
