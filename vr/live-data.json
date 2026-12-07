@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T21:52:09.553924Z",
+ "generated_at": "2026-12-07T22:07:18.506170Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leakage & API Cost Circuit Breaker ($149)",
+   "at": "2026-12-07T21:57:58Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Cost Governor &\u2026",
+   "text": "Filed invention: Autonomous Agent Cost Governor & Real-Time Compliance Dashboard",
+   "at": "2026-12-07T21:53:41Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-CISO Incident Response\u2026",
+   "text": "Filed invention: Agent-to-CISO Incident Response Playbook Generator ($149)",
+   "at": "2026-12-07T21:52:58Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Budget Circuit\u2026",
@@ -54,24 +72,6 @@
    "at": "2026-12-07T19:54:27Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Kill-Switch Dashboard (\u2026",
-   "text": "Filed invention: AI Agent Kill-Switch Dashboard ($299)",
-   "at": "2026-12-07T19:40:28Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Cost Governance & Incident L\u2026",
-   "text": "Filed invention: LLM Cost Governance & Incident Log Kit ($149)",
-   "at": "2026-12-07T19:07:05Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend Guard & Audit Mid\u2026",
-   "text": "Filed invention: AI Agent Spend Guard & Audit Middleware",
-   "at": "2026-12-07T19:03:49Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: A&H Roofing & Contracting,\u2026",
    "text": "Filed lead: A&H Roofing & Contracting, LLC",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-to-CISO Incident Response Playbook Generator ($149)",
+    "at": "2026-12-07T21:52:58Z"
+   },
+   {
     "title": "AI Agent Spend Guard & Audit Middleware",
     "at": "2026-12-07T19:03:49Z"
    },
    {
     "title": "Autonomous AI Agent Out-of-Bounds Spend & Circuit-Breaker K\u2026",
     "at": "2026-12-07T17:54:47Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Capping & Runaway Loop Circuit Bre\u2026",
-    "at": "2026-12-07T15:59:06Z"
    }
   ],
   "Forge": [
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Agent Cost Governor & Real-Time Compliance Dashb\u2026",
+    "at": "2026-12-07T21:53:41Z"
+   },
+   {
     "title": "AI Agent Kill-Switch Dashboard ($299)",
     "at": "2026-12-07T19:40:28Z"
    },
    {
     "title": "Autonomous EU AI Act Article 12 Cryptographic Log Notary",
     "at": "2026-12-07T13:07:40Z"
-   },
-   {
-    "title": "SOC2 CC6.1 AI-Agent Compliance Vault",
-    "at": "2026-12-07T10:08:17Z"
    }
   ],
   "Reel": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "Multi-Agent LLM Token Leakage & API Cost Circuit Breaker ($\u2026",
+    "at": "2026-12-07T21:57:58Z"
+   },
+   {
     "title": "LLM Cost Governance & Incident Log Kit ($149)",
     "at": "2026-12-07T19:07:05Z"
    },
    {
     "title": "Autonomous AI Agent Secret Exfiltration and Data Leak Guard\u2026",
     "at": "2026-12-07T17:57:37Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Logging & Audit Toolkit",
-    "at": "2026-12-07T17:05:53Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1699,
+  "Puck": 1700,
   "Forge": 1985,
   "Vesper": 1670,
   "Lexicon": 1658,
-  "Ultron": 1351,
+  "Ultron": 1352,
   "Reel": 1770,
   "Cut": 1610,
   "Stage": 1625,
-  "Sieve": 1758,
+  "Sieve": 1759,
   "Angle": 1242,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T21:39:08Z",
+ "last_activity": "2026-12-07T21:57:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
