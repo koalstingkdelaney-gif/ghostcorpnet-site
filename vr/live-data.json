@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T17:44:17.421776Z",
+ "generated_at": "2026-12-07T18:09:02.140474Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 101,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Secret Exfil\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret Exfiltration and Data Leak Guard ($149)",
+   "at": "2026-12-07T17:57:37Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production-Ready AI Agent Rate L\u2026",
+   "text": "Filed invention: Production-Ready AI Agent Rate Limiting & Cost Circuit-Breaker Middleware ($149)",
+   "at": "2026-12-07T17:57:15Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Out-of-Bound\u2026",
+   "text": "Filed invention: Autonomous AI Agent Out-of-Bounds Spend & Circuit-Breaker Kit ($49)",
+   "at": "2026-12-07T17:54:47Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC2 Type II AI Agent Access Con\u2026",
@@ -54,24 +72,6 @@
    "at": "2026-12-07T17:26:35Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article\u202f12 Automated Logging & Audit Toolkit",
-   "at": "2026-12-07T17:05:53Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guard & Runtime Sanitizer Kit",
-   "at": "2026-12-07T17:04:50Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Cost Capping\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Capping & Runaway Loop Circuit Breaker",
-   "at": "2026-12-07T15:59:06Z"
-  },
-  {
    "bot": "Jarvis",
    "label": "Sent pitch to kyladuffy.com",
    "text": "Sent pitch to kyladuffy.com",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Out-of-Bounds Spend & Circuit-Breaker K\u2026",
+    "at": "2026-12-07T17:54:47Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost Capping & Runaway Loop Circuit Bre\u2026",
     "at": "2026-12-07T15:59:06Z"
    },
    {
     "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
     "at": "2026-12-07T15:03:51Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Burn & Cost-Control Gateway Kit",
-    "at": "2026-12-07T13:52:48Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Production-Ready AI Agent Rate Limiting & Cost Circuit-Brea\u2026",
+    "at": "2026-12-07T17:57:15Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Guard & Runtime Saniti\u2026",
     "at": "2026-12-07T17:04:50Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Pack",
     "at": "2026-12-07T15:59:56Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Trail & Logging Template Pack",
-    "at": "2026-12-07T15:04:55Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Secret Exfiltration and Data Leak Guard\u2026",
+    "at": "2026-12-07T17:57:37Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Logging & Audit Toolkit",
     "at": "2026-12-07T17:05:53Z"
    },
    {
     "title": "Autonomous AI Agent Secret Leak & API Key Exfiltration Shie\u2026",
     "at": "2026-12-07T16:00:08Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Agent Audit Trail Exporter Kit",
-    "at": "2026-12-07T12:49:08Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1697,
+  "Puck": 1698,
   "Forge": 1982,
   "Vesper": 1667,
   "Lexicon": 1656,
   "Ultron": 1350,
   "Reel": 1768,
-  "Cut": 1608,
+  "Cut": 1609,
   "Stage": 1623,
-  "Sieve": 1756,
+  "Sieve": 1757,
   "Angle": 1238,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T17:38:58Z",
+ "last_activity": "2026-12-07T17:57:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
