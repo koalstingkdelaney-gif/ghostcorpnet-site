@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T14:25:58.488195Z",
+ "generated_at": "2026-12-07T14:41:13.049225Z",
  "metrics": {
   "leads_total": 24911,
   "leads_today": 83,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Autonomous Spend & Perm\u2026",
+   "text": "Filed invention: AI Agent Autonomous Spend & Permission Guardrail Kit",
+   "at": "2026-12-07T14:32:49Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Audit Trail Blueprint f\u2026",
+   "text": "Filed invention: AI Agent Audit Trail Blueprint for SOC2 Compliance",
+   "at": "2026-12-07T14:31:10Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for AI Deployers",
+   "at": "2026-12-07T14:30:40Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Incident Response Reta\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Retainer Kit",
+   "at": "2026-12-07T14:29:22Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Incident Response Playbook \u2013\u2026",
+   "text": "Filed invention: AI Incident Response Playbook \u2013 Rapid Containment & Audit Trail Kit",
+   "at": "2026-12-07T14:28:26Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261207-027",
@@ -24,46 +54,16 @@
    "at": "2026-12-07T14:18:59.603901Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Automated E\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Evidence Package Builder",
-   "at": "2026-12-07T13:53:20Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Multi-Agent LLM Token Burn & Cos\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Burn & Cost-Control Gateway Kit",
    "at": "2026-12-07T13:52:48Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Audit-Ready\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Audit-Ready Agent Logger & Schema Kit",
-   "at": "2026-12-07T13:21:48Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Incident Response Playbook & Evidence Template Kit",
-   "at": "2026-12-07T13:21:25Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Pack",
-   "at": "2026-12-07T13:20:55Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 12 Production\u2026",
    "text": "Filed invention: EU AI Act Article 12 Production Readiness Pack",
    "at": "2026-12-07T13:20:41Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Pack",
-   "at": "2026-12-07T13:20:34Z"
   },
   {
    "bot": "Ultron",
@@ -113,16 +113,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Incident Response Playbook \u2013 Rapid Containment & Audit T\u2026",
+    "at": "2026-12-07T14:28:26Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Readiness Pack",
     "at": "2026-12-07T13:20:34Z"
    },
    {
     "title": "Agent-Log Evidence Compiler: SOC2 CC6.1 & EU AI Act Article\u2026",
     "at": "2026-12-07T12:12:39Z"
-   },
-   {
-    "title": "Agent Log Forensic Sanitizer CLI",
-    "at": "2026-12-07T11:28:55Z"
    }
   ],
   "Vesper": [
@@ -169,19 +169,23 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Incident Response Retainer Kit",
+    "at": "2026-12-07T14:29:22Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Readiness Pack",
     "at": "2026-12-07T13:20:55Z"
    },
    {
     "title": "AI Agent Incident Response \"Fire Drill\" Kit",
     "at": "2026-12-07T10:25:56Z"
-   },
-   {
-    "title": "The AI Incident Response Playbook",
-    "at": "2026-12-07T09:47:22Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Incident Response Playbook for AI Deployers",
+    "at": "2026-12-07T14:30:40Z"
+   },
    {
     "title": "EU AI Act Article 12 Automated Evidence Package Builder",
     "at": "2026-12-07T13:53:20Z"
@@ -189,13 +193,13 @@
    {
     "title": "EU AI Act Article 12 Automated Audit Trail Exporter",
     "at": "2026-12-07T12:48:56Z"
-   },
-   {
-    "title": "Agent-Audit Compliance Blueprint: EU AI Act & SOC2 Readiness",
-    "at": "2026-12-07T11:39:25Z"
    }
   ],
   "Stage": [
+   {
+    "title": "AI Agent Audit Trail Blueprint for SOC2 Compliance",
+    "at": "2026-12-07T14:31:10Z"
+   },
    {
     "title": "EU AI Act Article 12 Incident Response Playbook & Evidence\u2026",
     "at": "2026-12-07T13:21:25Z"
@@ -203,10 +207,6 @@
    {
     "title": "Agent-Guard Governance Dashboard: SOC2 & EU AI Act",
     "at": "2026-12-07T11:29:14Z"
-   },
-   {
-    "title": "AI Agent Audit-Trail Compliance Kit",
-    "at": "2026-12-07T10:26:05Z"
    }
   ],
   "Sieve": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Autonomous Spend & Permission Guardrail Kit",
+    "at": "2026-12-07T14:32:49Z"
+   },
+   {
     "title": "EU AI Act Article 12 Audit-Ready Agent Logger & Schema Kit",
     "at": "2026-12-07T13:21:48Z"
    },
    {
     "title": "Agent-Audit Risk Heatmap Generator",
     "at": "2026-12-07T12:17:23Z"
-   },
-   {
-    "title": "EU AI Act Agent-Compliance Audit Kit",
-    "at": "2026-12-07T11:29:43Z"
    }
   ],
   "Dork Scouts": [
@@ -282,20 +282,20 @@
  },
  "totals": {
   "Puck": 1695,
-  "Forge": 1978,
+  "Forge": 1979,
   "Vesper": 1664,
   "Lexicon": 1654,
   "Ultron": 1350,
-  "Reel": 1764,
-  "Cut": 1604,
-  "Stage": 1619,
+  "Reel": 1765,
+  "Cut": 1605,
+  "Stage": 1620,
   "Sieve": 1754,
-  "Angle": 1234,
+  "Angle": 1235,
   "Dork Scouts": 23036,
   "Jarvis": 1219,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T14:19:51.036207Z",
+ "last_activity": "2026-12-07T14:32:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
