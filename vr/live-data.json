@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T19:23:20.855277Z",
+ "generated_at": "2026-12-08T19:38:31.336424Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,6 +12,36 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: Agent-to-Audit SOC 2 Evidence Pi\u2026",
+   "text": "Filed invention: Agent-to-Audit SOC 2 Evidence Pipeline for AI SaaS",
+   "at": "2026-12-08T19:31:31Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
+   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
+   "at": "2026-12-08T19:31:20Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-to-Schema Log Normalizer:\u2026",
+   "text": "Filed invention: Agent-to-Schema Log Normalizer: SOC 2 Data Sanitizer",
+   "at": "2026-12-08T19:31:10Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-to-Schema Log Normalizer:\u2026",
+   "text": "Filed invention: Agent-to-Schema Log Normalizer: SOC 2 Data Sanitizer",
+   "at": "2026-12-08T19:31:01Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent SOC 2 Readiness Gap Sca\u2026",
+   "text": "Filed invention: AI Agent SOC 2 Readiness Gap Scanner",
+   "at": "2026-12-08T19:30:54Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: AI Agent Underwriter Loss-Preven\u2026",
    "text": "Filed invention: AI Agent Underwriter Loss-Prevention & Incident Playbook",
@@ -22,24 +52,6 @@
    "label": "Filed: AI Agent Cost Governance Engine",
    "text": "Filed invention: AI Agent Cost Governance Engine",
    "at": "2026-12-08T18:49:20Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
-   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
-   "at": "2026-12-08T18:25:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent EU AI Act Article 50 Tr\u2026",
-   "text": "Filed invention: AI Agent EU AI Act Article 50 Transparency Pack",
-   "at": "2026-12-08T18:25:17Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
-   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
-   "at": "2026-12-08T18:24:58Z"
   },
   {
    "bot": "Lexicon",
@@ -58,18 +70,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Builder",
    "at": "2026-12-08T17:50:10Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent SOC 2 Audit Exporter",
-   "text": "Filed invention: AI Agent SOC\u202f2 Audit Exporter",
-   "at": "2026-12-08T17:33:42Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent System Security Arch\u2026",
-   "text": "Filed invention: Multi-Agent System Security Architecture Playbook",
-   "at": "2026-12-08T15:36:17Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent SOC 2 Readiness Gap Scanner",
+    "at": "2026-12-08T19:30:54Z"
+   },
+   {
     "title": "Agent SOC 2 Evidence-as-Code Pipeline",
     "at": "2026-12-08T18:24:58Z"
    },
    {
     "title": "Autonomous AI Agent Budget & Token Expenditure Circuit Brea\u2026",
     "at": "2026-12-08T16:26:52Z"
-   },
-   {
-    "title": "Production AI Agent Circuit Breaker & Cost Governor",
-    "at": "2026-12-08T15:35:28Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-to-Schema Log Normalizer: SOC 2 Data Sanitizer",
+    "at": "2026-12-08T19:31:01Z"
+   },
    {
     "title": "AI Agent SOC 2 Audit Exporter",
     "at": "2026-12-08T17:33:42Z"
@@ -109,10 +113,6 @@
    {
     "title": "Mid-Market SaaS AI Agent SOC 2 Audit Trail Generator",
     "at": "2026-12-08T16:27:15Z"
-   },
-   {
-    "title": "Production AI Agent Prompt Injection & Jailbreak Mitigation\u2026",
-    "at": "2026-12-08T15:36:06Z"
    }
   ],
   "Lexicon": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-to-Schema Log Normalizer: SOC 2 Data Sanitizer",
+    "at": "2026-12-08T19:31:10Z"
+   },
+   {
     "title": "AI Agent EU AI Act Article 50 Transparency Pack",
     "at": "2026-12-08T18:25:17Z"
    },
    {
     "title": "AI Agent Budget Halt Trigger Kit",
     "at": "2026-12-08T17:33:47Z"
-   },
-   {
-    "title": "AI Agent Incident Severity Triage Calculator",
-    "at": "2026-12-08T16:27:31Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent SOC 2 Evidence-as-Code Pipeline",
+    "at": "2026-12-08T19:31:20Z"
+   },
+   {
     "title": "Multi-Agent System Security Architecture Playbook",
     "at": "2026-12-08T15:36:17Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-08T14:31:20Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret-Leak & PII Exposure Risk Calcula\u2026",
-    "at": "2026-12-08T13:28:15Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-to-Audit SOC 2 Evidence Pipeline for AI SaaS",
+    "at": "2026-12-08T19:31:31Z"
+   },
+   {
     "title": "Agent SOC 2 Evidence-as-Code Pipeline",
     "at": "2026-12-08T18:25:52Z"
    },
    {
     "title": "Mid-Market SaaS AI Agent SOC 2 Audit Readiness Kit",
     "at": "2026-12-08T15:36:47Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
-    "at": "2026-12-08T13:28:34Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1709,
-  "Forge": 1997,
-  "Vesper": 1680,
+  "Forge": 1998,
+  "Vesper": 1681,
   "Lexicon": 1669,
   "Ultron": 1362,
-  "Reel": 1780,
+  "Reel": 1781,
   "Cut": 1619,
-  "Stage": 1632,
+  "Stage": 1633,
   "Sieve": 1769,
-  "Angle": 1251,
+  "Angle": 1252,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T18:56:24Z",
+ "last_activity": "2026-12-08T19:31:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
