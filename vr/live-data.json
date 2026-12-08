@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T20:07:04.357813Z",
+ "generated_at": "2026-12-08T20:22:14.972271Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
+   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code Pipeline Bundle",
+   "at": "2026-12-08T20:10:08Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: SOC 2 AI Agent Audit-Ready Log C\u2026",
+   "text": "Filed invention: SOC 2 AI Agent Audit-Ready Log Connector",
+   "at": "2026-12-08T20:10:02Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
+   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code Pipeline",
+   "at": "2026-12-08T20:09:22Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-to-Schema SOC 2 Connector\u2026",
+   "text": "Filed invention: Agent-to-Schema SOC 2 Connector Bundle",
+   "at": "2026-12-08T20:08:07Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent SOC 2 CC.6.1/6.2 Evidence\u2026",
@@ -30,24 +54,6 @@
    "at": "2026-12-08T20:02:27Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-to-Audit SOC 2 Evidence Pi\u2026",
-   "text": "Filed invention: Agent-to-Audit SOC 2 Evidence Pipeline for AI SaaS",
-   "at": "2026-12-08T19:31:31Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
-   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
-   "at": "2026-12-08T19:31:20Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-to-Schema Log Normalizer:\u2026",
-   "text": "Filed invention: Agent-to-Schema Log Normalizer: SOC 2 Data Sanitizer",
-   "at": "2026-12-08T19:31:10Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-to-Schema Log Normalizer:\u2026",
    "text": "Filed invention: Agent-to-Schema Log Normalizer: SOC 2 Data Sanitizer",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Cost Governance Engine",
    "text": "Filed invention: AI Agent Cost Governance Engine",
    "at": "2026-12-08T18:49:20Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-to-Audit Mapping Kit",
-   "text": "Filed invention: Agent-to-Audit Mapping Kit",
-   "at": "2026-12-08T18:23:22Z"
   }
  ],
  "outputs": {
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-to-Schema SOC 2 Connector Bundle",
+    "at": "2026-12-08T20:08:07Z"
+   },
+   {
     "title": "Agent-to-Audit Mapping Kit",
     "at": "2026-12-08T18:23:22Z"
    },
    {
     "title": "Production AI Agent Guardrail & Compliance Policy Engine",
     "at": "2026-12-08T16:26:28Z"
-   },
-   {
-    "title": "Production AI Agent Audit Trail Exporter & Compliance Pack",
-    "at": "2026-12-08T14:26:44Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "SOC 2 AI Agent Evidence-as-Code Pipeline",
+    "at": "2026-12-08T20:09:22Z"
+   },
+   {
     "title": "Agent-to-Schema Log Normalizer: SOC 2 Data Sanitizer",
     "at": "2026-12-08T19:31:10Z"
    },
    {
     "title": "AI Agent EU AI Act Article 50 Transparency Pack",
     "at": "2026-12-08T18:25:17Z"
-   },
-   {
-    "title": "AI Agent Budget Halt Trigger Kit",
-    "at": "2026-12-08T17:33:47Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "SOC 2 AI Agent Audit-Ready Log Connector",
+    "at": "2026-12-08T20:10:02Z"
+   },
+   {
     "title": "Agent SOC 2 Evidence-as-Code Pipeline",
     "at": "2026-12-08T19:31:20Z"
    },
    {
     "title": "Multi-Agent System Security Architecture Playbook",
     "at": "2026-12-08T15:36:17Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-08T14:31:20Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "SOC 2 AI Agent Evidence-as-Code Pipeline Bundle",
+    "at": "2026-12-08T20:10:08Z"
+   },
+   {
     "title": "Agent-to-Audit SOC 2 Evidence Pipeline for AI SaaS",
     "at": "2026-12-08T19:31:31Z"
    },
    {
     "title": "Agent SOC 2 Evidence-as-Code Pipeline",
     "at": "2026-12-08T18:25:52Z"
-   },
-   {
-    "title": "Mid-Market SaaS AI Agent SOC 2 Audit Readiness Kit",
-    "at": "2026-12-08T15:36:47Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1710,
   "Forge": 1998,
   "Vesper": 1681,
-  "Lexicon": 1669,
+  "Lexicon": 1670,
   "Ultron": 1362,
-  "Reel": 1781,
+  "Reel": 1782,
   "Cut": 1620,
-  "Stage": 1633,
+  "Stage": 1634,
   "Sieve": 1770,
-  "Angle": 1252,
+  "Angle": 1253,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T20:03:41Z",
+ "last_activity": "2026-12-08T20:10:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
