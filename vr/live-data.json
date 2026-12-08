@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T20:22:14.972271Z",
+ "generated_at": "2026-12-08T20:37:28.007078Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: SOC 2 Evidence Pipeline \u2014 Hosted\u2026",
+   "text": "Filed invention: SOC 2 Evidence Pipeline \u2014 Hosted Runtime & Adapter Marketplace",
+   "at": "2026-12-08T20:34:13Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent SOC 2 Readiness Gap Sca\u2026",
    "text": "Filed invention: AI Agent SOC 2 Readiness Gap Scanner",
    "at": "2026-12-08T19:30:54Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Governance Engine",
-   "text": "Filed invention: AI Agent Cost Governance Engine",
-   "at": "2026-12-08T18:49:20Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "SOC 2 Evidence Pipeline \u2014 Hosted Runtime & Adapter Marketpl\u2026",
+    "at": "2026-12-08T20:34:13Z"
+   },
+   {
     "title": "AI Agent Cost Governance Engine",
     "at": "2026-12-08T18:49:20Z"
    },
    {
     "title": "AI Agent EU AI Act Article 50 Transparency Pack",
     "at": "2026-12-08T18:03:29Z"
-   },
-   {
-    "title": "AI Agent Log Validator & Compliance Gate",
-    "at": "2026-12-08T17:18:11Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1998,
   "Vesper": 1681,
   "Lexicon": 1670,
-  "Ultron": 1362,
+  "Ultron": 1363,
   "Reel": 1782,
   "Cut": 1620,
   "Stage": 1634,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T20:10:08Z",
+ "last_activity": "2026-12-08T20:34:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
