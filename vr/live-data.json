@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T17:38:50.973168Z",
+ "generated_at": "2026-12-08T18:03:04.493160Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Cost Overflow Calculator",
+   "text": "Filed invention: AI Agent Cost Overflow Calculator",
+   "at": "2026-12-08T17:50:40Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Builder",
+   "at": "2026-12-08T17:50:10Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Token Spend Circuit-Bre\u2026",
+   "text": "Filed invention: AI Agent Token Spend Circuit-Breaker Kit",
+   "at": "2026-12-08T17:48:51Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Budget Halt Trigger Kit",
@@ -30,18 +48,6 @@
    "at": "2026-12-08T17:18:11Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent SOC 2 Log Standardizati\u2026",
-   "text": "Filed invention: AI Agent SOC 2 Log Standardization Kit",
-   "at": "2026-12-08T17:01:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent SOC 2 Audit Trail Expor\u2026",
-   "text": "Filed invention: AI Agent SOC 2 Audit Trail Exporter",
-   "at": "2026-12-08T17:01:17Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Budget & Tok\u2026",
    "text": "Filed invention: Autonomous AI Agent Budget & Token Expenditure Circuit Breaker",
@@ -52,12 +58,6 @@
    "label": "Filed: Production AI Agent Guardrail &\u2026",
    "text": "Filed invention: Production AI Agent Guardrail & Compliance Policy Engine",
    "at": "2026-12-08T16:26:28Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Kill-Switch & F\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch & Forensic Log Extractor",
-   "at": "2026-12-08T15:53:54Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Token Spend Circuit-Breaker Kit",
+    "at": "2026-12-08T17:48:51Z"
+   },
+   {
     "title": "Autonomous Agent Kill-Switch & Forensic Log Extractor",
     "at": "2026-12-08T15:53:54Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection & Jailbreak Firewall S\u2026",
     "at": "2026-12-08T13:55:11Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-08T11:49:40Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Playbook Builder",
+    "at": "2026-12-08T17:50:10Z"
+   },
+   {
     "title": "AI Agent SOC 2 Audit Trail Exporter",
     "at": "2026-12-08T17:01:17Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
     "at": "2026-12-08T15:04:46Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Circuit Breaker SDK",
-    "at": "2026-12-08T13:56:13Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Cost Overflow Calculator",
+    "at": "2026-12-08T17:50:40Z"
+   },
+   {
     "title": "AI Agent SOC 2 Log Standardization Kit",
     "at": "2026-12-08T17:01:27Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-08T15:04:56Z"
-   },
-   {
-    "title": "Production Agent API Latency & Fallback Degradation Shield\u2026",
-    "at": "2026-12-08T13:56:18Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1707,
+  "Puck": 1708,
   "Forge": 1996,
   "Vesper": 1680,
   "Lexicon": 1668,
   "Ultron": 1360,
   "Reel": 1779,
-  "Cut": 1618,
+  "Cut": 1619,
   "Stage": 1632,
-  "Sieve": 1768,
+  "Sieve": 1769,
   "Angle": 1250,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T17:33:47Z",
+ "last_activity": "2026-12-08T17:50:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
