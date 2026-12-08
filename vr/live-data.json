@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T13:53:51.520298Z",
+ "generated_at": "2026-12-08T14:09:01.073913Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production Agent API Latency & F\u2026",
+   "text": "Filed invention: Production Agent API Latency & Fallback Degradation Shield SDK",
+   "at": "2026-12-08T13:56:18Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker SDK",
+   "at": "2026-12-08T13:56:13Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Firewall SDK",
+   "at": "2026-12-08T13:55:11Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -42,28 +60,10 @@
    "at": "2026-12-08T13:27:47Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Production LLM Rate-Limit & Toke\u2026",
-   "text": "Filed invention: Production LLM Rate-Limit & Token Spend Governor SDK",
-   "at": "2026-12-08T12:57:07Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Defense SDK",
    "at": "2026-12-08T12:24:45Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent \"Black Box\"\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Black Box\" Forensic Recorder",
-   "at": "2026-12-08T11:50:03Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-08T11:49:40Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Prompt Injection & Jailbreak Firewall S\u2026",
+    "at": "2026-12-08T13:55:11Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-08T11:49:40Z"
    },
    {
     "title": "Autonomous Multi-Agent Output Sanity Gate",
     "at": "2026-12-08T09:46:55Z"
-   },
-   {
-    "title": "Autonomous Agent Token Budget Governor",
-    "at": "2026-12-08T08:55:46Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Failover & Circuit Breaker SDK",
+    "at": "2026-12-08T13:56:13Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Black Box\" Forensic Recorder",
     "at": "2026-12-08T11:50:03Z"
    },
    {
     "title": "EU AI Act Article 12 Agent Audit Trail Kit",
     "at": "2026-12-08T10:48:43Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Readiness Kit",
-    "at": "2026-12-08T09:47:19Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Production Agent API Latency & Fallback Degradation Shield\u2026",
+    "at": "2026-12-08T13:56:18Z"
+   },
+   {
     "title": "Production LLM Rate-Limit & Token Spend Governor SDK",
     "at": "2026-12-08T12:57:07Z"
    },
    {
     "title": "EU AI Act Article 12 Compliance Readiness Auditor",
     "at": "2026-12-08T11:50:11Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
-    "at": "2026-12-08T09:47:29Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1705,
+  "Puck": 1706,
   "Forge": 1994,
   "Vesper": 1677,
   "Lexicon": 1666,
   "Ultron": 1358,
   "Reel": 1776,
-  "Cut": 1615,
+  "Cut": 1616,
   "Stage": 1630,
-  "Sieve": 1765,
+  "Sieve": 1766,
   "Angle": 1249,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T13:28:34Z",
+ "last_activity": "2026-12-08T13:56:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
