@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T22:26:58.132717Z",
+ "generated_at": "2026-12-08T22:42:15.003958Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
+   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code SDK",
+   "at": "2026-12-08T22:31:20Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
+   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code SDK",
+   "at": "2026-12-08T22:30:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: AI Agent Incident Response & Rec\u2026",
    "text": "Filed invention: AI Agent Incident Response & Recovery Playbook",
    "at": "2026-12-08T21:57:54Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent SOC 2 Remediation & Evi\u2026",
-   "text": "Filed invention: AI Agent SOC 2 Remediation & Evidence SDK",
-   "at": "2026-12-08T21:44:11Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
-   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code SDK",
-   "at": "2026-12-08T21:44:05Z"
   },
   {
    "bot": "Puck",
@@ -160,15 +160,15 @@
   "Cut": [
    {
     "title": "SOC 2 AI Agent Evidence-as-Code SDK",
+    "at": "2026-12-08T22:30:40Z"
+   },
+   {
+    "title": "SOC 2 AI Agent Evidence-as-Code SDK",
     "at": "2026-12-08T21:44:05Z"
    },
    {
     "title": "SOC 2 AI Agent Audit-Ready Log Connector",
     "at": "2026-12-08T20:41:35Z"
-   },
-   {
-    "title": "Agent SOC 2 Evidence-as-Code Pipeline",
-    "at": "2026-12-08T20:03:32Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "SOC 2 AI Agent Evidence-as-Code SDK",
+    "at": "2026-12-08T22:31:20Z"
+   },
+   {
     "title": "AI Agent SOC 2 Remediation & Evidence SDK",
     "at": "2026-12-08T21:44:11Z"
    },
    {
     "title": "SOC 2 AI Agent Evidence-as-Code Middleware",
     "at": "2026-12-08T20:41:49Z"
-   },
-   {
-    "title": "Agent SOC 2 CC.6.1/6.2 Evidence Collector & Normalizer",
-    "at": "2026-12-08T20:03:41Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1672,
   "Ultron": 1364,
   "Reel": 1784,
-  "Cut": 1622,
+  "Cut": 1623,
   "Stage": 1635,
-  "Sieve": 1772,
+  "Sieve": 1773,
   "Angle": 1255,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T21:59:18Z",
+ "last_activity": "2026-12-08T22:31:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
