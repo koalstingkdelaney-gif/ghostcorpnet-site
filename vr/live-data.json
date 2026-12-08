@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T16:22:59.623090Z",
+ "generated_at": "2026-12-08T16:38:07.981299Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Vendor Risk Scorecard",
+   "text": "Filed invention: AI Agent Vendor Risk Scorecard",
+   "at": "2026-12-08T16:35:29Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Severity Triag\u2026",
+   "text": "Filed invention: AI Agent Incident Severity Triage Calculator",
+   "at": "2026-12-08T16:27:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Mid-Market SaaS AI Agent SOC 2 A\u2026",
+   "text": "Filed invention: Mid-Market SaaS AI Agent SOC 2 Audit Trail Generator",
+   "at": "2026-12-08T16:27:15Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Budget & Tok\u2026",
+   "text": "Filed invention: Autonomous AI Agent Budget & Token Expenditure Circuit Breaker",
+   "at": "2026-12-08T16:26:52Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Production AI Agent Guardrail &\u2026",
+   "text": "Filed invention: Production AI Agent Guardrail & Compliance Policy Engine",
+   "at": "2026-12-08T16:26:28Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: Autonomous Agent Kill-Switch & F\u2026",
@@ -30,24 +60,6 @@
    "at": "2026-12-08T15:36:17Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Permission Governance Kit",
-   "at": "2026-12-08T15:36:12Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Mitigation Framework",
-   "at": "2026-12-08T15:36:06Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Production AI Agent Circuit Breaker & Cost Governor",
-   "at": "2026-12-08T15:35:28Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend & Permission Governance Kit",
@@ -58,18 +70,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook for Agent-Deploying Teams",
    "at": "2026-12-08T15:04:46Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Production AI Agent Audit Trail\u2026",
-   "text": "Filed invention: Production AI Agent Audit Trail Exporter & Compliance Pack",
-   "at": "2026-12-08T14:26:44Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 61 Post-Market\u2026",
-   "text": "Filed invention: EU AI Act Article 61 Post-Market Monitoring Evidence Engine",
-   "at": "2026-12-08T11:32:02Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent Budget & Token Expenditure Circuit Brea\u2026",
+    "at": "2026-12-08T16:26:52Z"
+   },
+   {
     "title": "Production AI Agent Circuit Breaker & Cost Governor",
     "at": "2026-12-08T15:35:28Z"
    },
    {
     "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
     "at": "2026-12-08T13:27:47Z"
-   },
-   {
-    "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
-    "at": "2026-12-08T12:24:54Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Mid-Market SaaS AI Agent SOC 2 Audit Trail Generator",
+    "at": "2026-12-08T16:27:15Z"
+   },
    {
     "title": "Production AI Agent Prompt Injection & Jailbreak Mitigation\u2026",
     "at": "2026-12-08T15:36:06Z"
@@ -109,13 +113,13 @@
    {
     "title": "Autonomous AI Agent Output PII Redaction & Secret-Leak Circ\u2026",
     "at": "2026-12-08T13:27:54Z"
-   },
-   {
-    "title": "Multi-Agent Production Kill-Switch and Permission Policy En\u2026",
-    "at": "2026-12-08T11:19:12Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Production AI Agent Guardrail & Compliance Policy Engine",
+    "at": "2026-12-08T16:26:28Z"
+   },
    {
     "title": "Production AI Agent Audit Trail Exporter & Compliance Pack",
     "at": "2026-12-08T14:26:44Z"
@@ -123,13 +127,13 @@
    {
     "title": "Autonomous AI Agent Prompt Injection & Jailbreak Defense SDK",
     "at": "2026-12-08T12:24:45Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Audit Trail and Log Sanitize\u2026",
-    "at": "2026-12-08T11:19:05Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "AI Agent Vendor Risk Scorecard",
+    "at": "2026-12-08T16:35:29Z"
+   },
    {
     "title": "EU AI Act Article 61 Post-Market Monitoring Evidence Engine",
     "at": "2026-12-08T11:32:02Z"
@@ -137,13 +141,13 @@
    {
     "title": "Compliance Evidence API",
     "at": "2026-12-08T07:12:28Z"
-   },
-   {
-    "title": "Agent Session Replay & Deterministic Replay Engine",
-    "at": "2026-12-08T06:29:48Z"
    }
   ],
   "Reel": [
+   {
+    "title": "AI Agent Incident Severity Triage Calculator",
+    "at": "2026-12-08T16:27:31Z"
+   },
    {
     "title": "Autonomous AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-08T15:36:12Z"
@@ -151,10 +155,6 @@
    {
     "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
     "at": "2026-12-08T13:28:03Z"
-   },
-   {
-    "title": "Multi-Agent Token Spend & Rate-Limit Middleware Kit",
-    "at": "2026-12-08T12:25:08Z"
    }
   ],
   "Cut": [
@@ -244,11 +244,11 @@
  },
  "totals": {
   "Puck": 1707,
-  "Forge": 1995,
-  "Vesper": 1678,
-  "Lexicon": 1667,
-  "Ultron": 1358,
-  "Reel": 1777,
+  "Forge": 1996,
+  "Vesper": 1679,
+  "Lexicon": 1668,
+  "Ultron": 1359,
+  "Reel": 1778,
   "Cut": 1617,
   "Stage": 1632,
   "Sieve": 1767,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T15:53:54Z",
+ "last_activity": "2026-12-08T16:35:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
