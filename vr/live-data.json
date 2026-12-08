@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T04:53:08.298747Z",
+ "generated_at": "2026-12-08T05:08:17.897299Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Log Parser & Evidence Mapp\u2026",
+   "text": "Filed invention: Agent Log Parser & Evidence Mapper (Local-First)",
+   "at": "2026-12-08T05:07:27Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: Agent Incident Forensics Playbook",
@@ -52,12 +58,6 @@
    "label": "Filed: Autonomous Agent Permission Drif\u2026",
    "text": "Filed invention: Autonomous Agent Permission Drift Auditor",
    "at": "2026-12-07T22:34:19Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leakage & API Cost Circuit Breaker ($149)",
-   "at": "2026-12-07T21:57:58Z"
   },
   {
    "bot": "Angle",
@@ -193,16 +193,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Log Parser & Evidence Mapper (Local-First)",
+    "at": "2026-12-08T05:07:27Z"
+   },
+   {
     "title": "Multi-Agent LLM Token Leakage & API Cost Circuit Breaker ($\u2026",
     "at": "2026-12-07T21:57:58Z"
    },
    {
     "title": "LLM Cost Governance & Incident Log Kit ($149)",
     "at": "2026-12-07T19:07:05Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret Exfiltration and Data Leak Guard\u2026",
-    "at": "2026-12-07T17:57:37Z"
    }
   ],
   "Angle": [
@@ -257,13 +257,13 @@
   "Reel": 1771,
   "Cut": 1610,
   "Stage": 1626,
-  "Sieve": 1759,
+  "Sieve": 1760,
   "Angle": 1242,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T04:29:03Z",
+ "last_activity": "2026-12-08T05:07:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
