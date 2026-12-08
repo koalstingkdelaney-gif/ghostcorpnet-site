@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T15:52:38.466682Z",
+ "generated_at": "2026-12-08T16:07:47.112131Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Kill-Switch & F\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Forensic Log Extractor",
+   "at": "2026-12-08T15:53:54Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Mid-Market SaaS AI Agent SOC 2 A\u2026",
@@ -60,12 +66,6 @@
    "at": "2026-12-08T14:26:44Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Firewall SDK",
-   "at": "2026-12-08T13:55:11Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 61 Post-Market\u2026",
    "text": "Filed invention: EU AI Act Article 61 Post-Market Monitoring Evidence Engine",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Kill-Switch & Forensic Log Extractor",
+    "at": "2026-12-08T15:53:54Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection & Jailbreak Firewall S\u2026",
     "at": "2026-12-08T13:55:11Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-08T11:49:40Z"
-   },
-   {
-    "title": "Autonomous Multi-Agent Output Sanity Gate",
-    "at": "2026-12-08T09:46:55Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1706,
+  "Puck": 1707,
   "Forge": 1995,
   "Vesper": 1678,
   "Lexicon": 1667,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T15:36:47Z",
+ "last_activity": "2026-12-08T15:53:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
