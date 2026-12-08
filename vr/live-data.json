@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T11:31:54.604211Z",
+ "generated_at": "2026-12-08T11:47:08.007857Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 61 Post-Market\u2026",
+   "text": "Filed invention: EU AI Act Article 61 Post-Market Monitoring Evidence Engine",
+   "at": "2026-12-08T11:32:02Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Production\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous Multi-Agent Output Sa\u2026",
    "text": "Filed invention: Autonomous Multi-Agent Output Sanity Gate",
    "at": "2026-12-08T09:46:55Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Compliance Evidence API",
-   "text": "Filed invention: Compliance Evidence API",
-   "at": "2026-12-08T07:12:28Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 61 Post-Market Monitoring Evidence Engine",
+    "at": "2026-12-08T11:32:02Z"
+   },
+   {
     "title": "Compliance Evidence API",
     "at": "2026-12-08T07:12:28Z"
    },
    {
     "title": "Agent Session Replay & Deterministic Replay Engine",
     "at": "2026-12-08T06:29:48Z"
-   },
-   {
-    "title": "Agent Forensics Workbench (Air-Gapped Edition)",
-    "at": "2026-12-08T05:37:48Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1992,
   "Vesper": 1676,
   "Lexicon": 1665,
-  "Ultron": 1357,
+  "Ultron": 1358,
   "Reel": 1774,
   "Cut": 1614,
   "Stage": 1629,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T11:19:29Z",
+ "last_activity": "2026-12-08T11:32:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
