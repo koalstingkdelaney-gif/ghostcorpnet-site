@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T03:52:20.777048Z",
+ "generated_at": "2026-12-08T04:07:36.300528Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: The \"Agent Autopsy\" Report Gener\u2026",
+   "text": "Filed invention: The \"Agent Autopsy\" Report Generator",
+   "at": "2026-12-08T03:54:21Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Compliance Evidence Pa\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Audit Evidence Pack",
    "text": "Filed invention: AI Agent Audit Evidence Pack",
    "at": "2026-12-08T01:02:32Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-08T00:56:42Z"
   },
   {
    "bot": "Reel",
@@ -81,16 +81,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "The \"Agent Autopsy\" Report Generator",
+    "at": "2026-12-08T03:54:21Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-08T00:56:42Z"
    },
    {
     "title": "Agent-to-CISO Incident Response Playbook Generator ($149)",
     "at": "2026-12-07T21:52:58Z"
-   },
-   {
-    "title": "AI Agent Spend Guard & Audit Middleware",
-    "at": "2026-12-07T19:03:49Z"
    }
   ],
   "Forge": [
@@ -249,7 +249,7 @@
   ]
  },
  "totals": {
-  "Puck": 1701,
+  "Puck": 1702,
   "Forge": 1988,
   "Vesper": 1672,
   "Lexicon": 1660,
@@ -263,7 +263,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T01:31:26Z",
+ "last_activity": "2026-12-08T03:54:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
