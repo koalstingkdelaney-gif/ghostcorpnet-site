@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T04:22:49.326785Z",
+ "generated_at": "2026-12-08T04:37:59.290764Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: Agent Incident Forensics Playbook",
+   "text": "Filed invention: Agent Incident Forensics Playbook",
+   "at": "2026-12-08T04:29:03Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: The \"Agent Autopsy\" Report Gener\u2026",
    "text": "Filed invention: The \"Agent Autopsy\" Report Generator",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Compliance Evidence Pa\u2026",
    "text": "Filed invention: EU AI Act Compliance Evidence Pack for Agent-Deploying Teams",
    "at": "2026-12-08T01:31:26Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook for Enterprise Teams",
-   "at": "2026-12-08T01:30:35Z"
   },
   {
    "bot": "Lexicon",
@@ -95,16 +95,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent Incident Forensics Playbook",
+    "at": "2026-12-08T04:29:03Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook for Enterprise Teams",
     "at": "2026-12-08T01:30:35Z"
    },
    {
     "title": "Agent Spend & Permission Enforcement Toolkit",
     "at": "2026-12-07T23:39:29Z"
-   },
-   {
-    "title": "Autonomous Agent Budget Circuit Breaker & Incident Log",
-    "at": "2026-12-07T22:31:20Z"
    }
   ],
   "Vesper": [
@@ -250,7 +250,7 @@
  },
  "totals": {
   "Puck": 1702,
-  "Forge": 1988,
+  "Forge": 1989,
   "Vesper": 1672,
   "Lexicon": 1660,
   "Ultron": 1354,
@@ -263,7 +263,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T03:54:21Z",
+ "last_activity": "2026-12-08T04:29:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
