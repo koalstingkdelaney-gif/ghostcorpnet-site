@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T00:17:46.894576Z",
+ "generated_at": "2026-12-08T00:33:02.547017Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-08T00:24:39Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 11 Technical D\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous Agent Budget Circuit\u2026",
    "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
    "at": "2026-12-07T21:39:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Agent-Loggi\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Agent-Logging Forensic Kit ($199)",
-   "at": "2026-12-07T20:30:36Z"
   },
   {
    "bot": "Cut",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-08T00:24:39Z"
+   },
+   {
     "title": "EU AI Act Article 12 Agent-Logging Forensic Kit ($199)",
     "at": "2026-12-07T20:30:36Z"
    },
    {
     "title": "Production-Ready AI Agent Rate Limiting & Cost Circuit-Brea\u2026",
     "at": "2026-12-07T18:31:22Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log & Audit Kit ($149)",
-    "at": "2026-12-07T17:37:39Z"
    }
   ],
   "Cut": [
@@ -260,7 +260,7 @@
   "Vesper": 1671,
   "Lexicon": 1659,
   "Ultron": 1353,
-  "Reel": 1770,
+  "Reel": 1771,
   "Cut": 1610,
   "Stage": 1626,
   "Sieve": 1759,
@@ -269,7 +269,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T00:15:13Z",
+ "last_activity": "2026-12-08T00:24:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
