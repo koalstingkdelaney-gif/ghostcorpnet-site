@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T02:40:10.331746Z",
+ "generated_at": "2026-12-08T02:55:19.401949Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -76,12 +76,6 @@
    "label": "Filed lead: A&H Roofing & Contracting,\u2026",
    "text": "Filed lead: A&H Roofing & Contracting, LLC",
    "at": "2026-12-07T17:26:35Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to kyladuffy.com",
-   "text": "Sent pitch to kyladuffy.com",
-   "at": "2026-12-07T14:41:36.866537Z"
   }
  ],
  "outputs": {
