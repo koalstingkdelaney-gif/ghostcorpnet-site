@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T15:24:46.339913Z",
+ "generated_at": "2026-12-08T15:39:55.090077Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Mid-Market SaaS AI Agent SOC 2 A\u2026",
+   "text": "Filed invention: Mid-Market SaaS AI Agent SOC 2 Audit Readiness Kit",
+   "at": "2026-12-08T15:36:47Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent System Security Arch\u2026",
+   "text": "Filed invention: Multi-Agent System Security Architecture Playbook",
+   "at": "2026-12-08T15:36:17Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Permission Governance Kit",
+   "at": "2026-12-08T15:36:12Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Mitigation Framework",
+   "at": "2026-12-08T15:36:06Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Production AI Agent Circuit Breaker & Cost Governor",
+   "at": "2026-12-08T15:35:28Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
@@ -24,12 +54,6 @@
    "at": "2026-12-08T15:04:46Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-08T14:31:20Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Production AI Agent Audit Trail\u2026",
    "text": "Filed invention: Production AI Agent Audit Trail Exporter & Compliance Pack",
@@ -40,30 +64,6 @@
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Firewall SDK",
    "at": "2026-12-08T13:55:11Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook for Agent-Deploying Teams",
-   "at": "2026-12-08T13:28:34Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production Agent JSON Log Saniti\u2026",
-   "text": "Filed invention: Production Agent JSON Log Sanitizer & Audit Vault Middleware",
-   "at": "2026-12-08T13:28:03Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Output PII R\u2026",
-   "text": "Filed invention: Autonomous AI Agent Output PII Redaction & Secret-Leak Circuit Breaker SDK",
-   "at": "2026-12-08T13:27:54Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production Agent JSON Log Saniti\u2026",
-   "text": "Filed invention: Production Agent JSON Log Sanitizer & Audit Vault Middleware",
-   "at": "2026-12-08T13:27:47Z"
   },
   {
    "bot": "Ultron",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Production AI Agent Circuit Breaker & Cost Governor",
+    "at": "2026-12-08T15:35:28Z"
+   },
+   {
     "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
     "at": "2026-12-08T13:27:47Z"
    },
    {
     "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
     "at": "2026-12-08T12:24:54Z"
-   },
-   {
-    "title": "Multi-Agent API Cost & Token Guardrails Engine",
-    "at": "2026-12-08T11:19:08Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production AI Agent Prompt Injection & Jailbreak Mitigation\u2026",
+    "at": "2026-12-08T15:36:06Z"
+   },
    {
     "title": "Autonomous AI Agent Output PII Redaction & Secret-Leak Circ\u2026",
     "at": "2026-12-08T13:27:54Z"
@@ -109,10 +113,6 @@
    {
     "title": "Multi-Agent Production Kill-Switch and Permission Policy En\u2026",
     "at": "2026-12-08T11:19:12Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Log Exporter",
-    "at": "2026-12-08T10:17:55Z"
    }
   ],
   "Lexicon": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Spend & Permission Governance Kit",
+    "at": "2026-12-08T15:36:12Z"
+   },
+   {
     "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
     "at": "2026-12-08T13:28:03Z"
    },
    {
     "title": "Multi-Agent Token Spend & Rate-Limit Middleware Kit",
     "at": "2026-12-08T12:25:08Z"
-   },
-   {
-    "title": "Multi-Agent Token Spend & Rate-Limit Middleware Kit",
-    "at": "2026-12-08T11:19:16Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent System Security Architecture Playbook",
+    "at": "2026-12-08T15:36:17Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-08T14:31:20Z"
    },
    {
     "title": "Autonomous AI Agent Secret-Leak & PII Exposure Risk Calcula\u2026",
     "at": "2026-12-08T13:28:15Z"
-   },
-   {
-    "title": "Multi-Agent Governance & Incident Response \"Black Box\" Reco\u2026",
-    "at": "2026-12-08T11:19:22Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Mid-Market SaaS AI Agent SOC 2 Audit Readiness Kit",
+    "at": "2026-12-08T15:36:47Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
     "at": "2026-12-08T13:28:34Z"
    },
    {
     "title": "EU AI Act Article 12: Production Incident Response & Forens\u2026",
     "at": "2026-12-08T12:25:33Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Production Incident Response & Forens\u2026",
-    "at": "2026-12-08T11:19:29Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1706,
-  "Forge": 1994,
-  "Vesper": 1677,
+  "Forge": 1995,
+  "Vesper": 1678,
   "Lexicon": 1667,
   "Ultron": 1358,
-  "Reel": 1776,
+  "Reel": 1777,
   "Cut": 1617,
-  "Stage": 1631,
+  "Stage": 1632,
   "Sieve": 1767,
-  "Angle": 1249,
+  "Angle": 1250,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T15:04:56Z",
+ "last_activity": "2026-12-08T15:36:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
