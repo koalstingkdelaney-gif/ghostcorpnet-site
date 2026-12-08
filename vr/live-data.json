@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T19:53:44.719165Z",
+ "generated_at": "2026-12-08T20:07:04.357813Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent SOC 2 CC.6.1/6.2 Evidence\u2026",
+   "text": "Filed invention: Agent SOC 2 CC.6.1/6.2 Evidence Collector & Normalizer",
+   "at": "2026-12-08T20:03:41Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
+   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
+   "at": "2026-12-08T20:03:32Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent EU\u2011AI\u2011Act Incident\u2011Resp\u2026",
+   "text": "Filed invention: AI Agent EU\u2011AI\u2011Act Incident\u2011Response Kit",
+   "at": "2026-12-08T20:02:27Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-to-Audit SOC 2 Evidence Pi\u2026",
@@ -42,12 +60,6 @@
    "at": "2026-12-08T19:30:54Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Underwriter Loss-Preven\u2026",
-   "text": "Filed invention: AI Agent Underwriter Loss-Prevention & Incident Playbook",
-   "at": "2026-12-08T18:56:24Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Cost Governance Engine",
    "text": "Filed invention: AI Agent Cost Governance Engine",
@@ -58,22 +70,14 @@
    "label": "Filed: Agent-to-Audit Mapping Kit",
    "text": "Filed invention: Agent-to-Audit Mapping Kit",
    "at": "2026-12-08T18:23:22Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Cost Overflow Calculator",
-   "text": "Filed invention: AI Agent Cost Overflow Calculator",
-   "at": "2026-12-08T17:50:40Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Builder",
-   "at": "2026-12-08T17:50:10Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent EU\u2011AI\u2011Act Incident\u2011Response Kit",
+    "at": "2026-12-08T20:02:27Z"
+   },
    {
     "title": "AI Agent Underwriter Loss-Prevention & Incident Playbook",
     "at": "2026-12-08T18:56:24Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Agent Token Spend Circuit-Breaker Kit",
     "at": "2026-12-08T17:48:51Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch & Forensic Log Extractor",
-    "at": "2026-12-08T15:53:54Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent SOC 2 Evidence-as-Code Pipeline",
+    "at": "2026-12-08T20:03:32Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Builder",
     "at": "2026-12-08T17:50:10Z"
    },
    {
     "title": "AI Agent SOC 2 Audit Trail Exporter",
     "at": "2026-12-08T17:01:17Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
-    "at": "2026-12-08T15:04:46Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent SOC 2 CC.6.1/6.2 Evidence Collector & Normalizer",
+    "at": "2026-12-08T20:03:41Z"
+   },
+   {
     "title": "AI Agent Cost Overflow Calculator",
     "at": "2026-12-08T17:50:40Z"
    },
    {
     "title": "AI Agent SOC 2 Log Standardization Kit",
     "at": "2026-12-08T17:01:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-08T15:04:56Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1709,
+  "Puck": 1710,
   "Forge": 1998,
   "Vesper": 1681,
   "Lexicon": 1669,
   "Ultron": 1362,
   "Reel": 1781,
-  "Cut": 1619,
+  "Cut": 1620,
   "Stage": 1633,
-  "Sieve": 1769,
+  "Sieve": 1770,
   "Angle": 1252,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T19:31:31Z",
+ "last_activity": "2026-12-08T20:03:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
