@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T05:23:27.100079Z",
+ "generated_at": "2026-12-08T05:38:36.631660Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Forensics Workbench (Air-G\u2026",
+   "text": "Filed invention: Agent Forensics Workbench (Air-Gapped Edition)",
+   "at": "2026-12-08T05:37:48Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Log Parser & Evidence Mapp\u2026",
@@ -42,12 +48,6 @@
    "at": "2026-12-08T01:30:21Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Audit Evidence Pack",
-   "text": "Filed invention: AI Agent Audit Evidence Pack",
-   "at": "2026-12-08T01:02:32Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
@@ -70,12 +70,6 @@
    "label": "Filed: Agent-Audit Log Sanitizer & Reda\u2026",
    "text": "Filed invention: Agent-Audit Log Sanitizer & Redactor ($149)",
    "at": "2026-12-07T19:54:27Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: A&H Roofing & Contracting,\u2026",
-   "text": "Filed lead: A&H Roofing & Contracting, LLC",
-   "at": "2026-12-07T17:26:35Z"
   }
  ],
  "outputs": {
@@ -137,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Forensics Workbench (Air-Gapped Edition)",
+    "at": "2026-12-08T05:37:48Z"
+   },
+   {
     "title": "AI Agent Audit Evidence Pack",
     "at": "2026-12-08T01:02:32Z"
    },
    {
     "title": "EU AI Act Article 11 Technical Documentation Kit",
     "at": "2026-12-08T00:15:13Z"
-   },
-   {
-    "title": "Autonomous Agent Cost Governor & Real-Time Compliance Dashb\u2026",
-    "at": "2026-12-07T21:53:41Z"
    }
   ],
   "Reel": [
@@ -253,7 +247,7 @@
   "Forge": 1989,
   "Vesper": 1672,
   "Lexicon": 1660,
-  "Ultron": 1354,
+  "Ultron": 1355,
   "Reel": 1771,
   "Cut": 1610,
   "Stage": 1626,
@@ -263,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T05:07:27Z",
+ "last_activity": "2026-12-08T05:37:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
