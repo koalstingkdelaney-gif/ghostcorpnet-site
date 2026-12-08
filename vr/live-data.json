@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T10:46:27.872290Z",
+ "generated_at": "2026-12-08T11:01:37.867202Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Agent Audit\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Agent Audit Trail Kit",
+   "at": "2026-12-08T10:48:43Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
    "text": "Filed invention: EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
    "at": "2026-12-08T09:47:29Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Kit",
-   "at": "2026-12-08T09:47:19Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Agent Audit Trail Kit",
+    "at": "2026-12-08T10:48:43Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Readiness Kit",
     "at": "2026-12-08T09:47:19Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Log Archiver",
     "at": "2026-12-08T08:56:12Z"
-   },
-   {
-    "title": "Agent Incident Response Kit: Log-to-Evidence Bundle",
-    "at": "2026-12-08T05:51:25Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1664,
   "Ultron": 1357,
   "Reel": 1773,
-  "Cut": 1613,
+  "Cut": 1614,
   "Stage": 1628,
   "Sieve": 1763,
   "Angle": 1246,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T10:18:14Z",
+ "last_activity": "2026-12-08T10:48:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
