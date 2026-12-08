@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T17:23:42.412073Z",
+ "generated_at": "2026-12-08T17:38:50.973168Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Budget Halt Trigger Kit",
+   "text": "Filed invention: AI Agent Budget Halt Trigger Kit",
+   "at": "2026-12-08T17:33:47Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent SOC 2 Audit Exporter",
+   "text": "Filed invention: AI Agent SOC\u202f2 Audit Exporter",
+   "at": "2026-12-08T17:33:42Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Log Validator & Complia\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: AI Agent SOC 2 Audit Trail Expor\u2026",
    "text": "Filed invention: AI Agent SOC 2 Audit Trail Exporter",
    "at": "2026-12-08T17:01:17Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Severity Triag\u2026",
-   "text": "Filed invention: AI Agent Incident Severity Triage Calculator",
-   "at": "2026-12-08T16:27:31Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Mid-Market SaaS AI Agent SOC 2 A\u2026",
-   "text": "Filed invention: Mid-Market SaaS AI Agent SOC 2 Audit Trail Generator",
-   "at": "2026-12-08T16:27:15Z"
   },
   {
    "bot": "Forge",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent SOC 2 Audit Exporter",
+    "at": "2026-12-08T17:33:42Z"
+   },
+   {
     "title": "Mid-Market SaaS AI Agent SOC 2 Audit Trail Generator",
     "at": "2026-12-08T16:27:15Z"
    },
    {
     "title": "Production AI Agent Prompt Injection & Jailbreak Mitigation\u2026",
     "at": "2026-12-08T15:36:06Z"
-   },
-   {
-    "title": "Autonomous AI Agent Output PII Redaction & Secret-Leak Circ\u2026",
-    "at": "2026-12-08T13:27:54Z"
    }
   ],
   "Lexicon": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Budget Halt Trigger Kit",
+    "at": "2026-12-08T17:33:47Z"
+   },
+   {
     "title": "AI Agent Incident Severity Triage Calculator",
     "at": "2026-12-08T16:27:31Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-08T15:36:12Z"
-   },
-   {
-    "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
-    "at": "2026-12-08T13:28:03Z"
    }
   ],
   "Cut": [
@@ -245,10 +245,10 @@
  "totals": {
   "Puck": 1707,
   "Forge": 1996,
-  "Vesper": 1679,
+  "Vesper": 1680,
   "Lexicon": 1668,
   "Ultron": 1360,
-  "Reel": 1778,
+  "Reel": 1779,
   "Cut": 1618,
   "Stage": 1632,
   "Sieve": 1768,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T17:18:11Z",
+ "last_activity": "2026-12-08T17:33:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
