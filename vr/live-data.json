@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T14:24:10.072570Z",
+ "generated_at": "2026-12-08T14:39:19.072377Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-08T14:31:20Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Production AI Agent Audit Trail\u2026",
+   "text": "Filed invention: Production AI Agent Audit Trail Exporter & Compliance Pack",
+   "at": "2026-12-08T14:26:44Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production Agent API Latency & F\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-08T13:28:34Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Secret-Leak\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret-Leak & PII Exposure Risk Calculator",
-   "at": "2026-12-08T13:28:15Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Production Agent JSON Log Saniti\u2026",
    "text": "Filed invention: Production Agent JSON Log Sanitizer & Audit Vault Middleware",
@@ -58,12 +64,6 @@
    "label": "Filed: Production Agent JSON Log Saniti\u2026",
    "text": "Filed invention: Production Agent JSON Log Sanitizer & Audit Vault Middleware",
    "at": "2026-12-08T13:27:47Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Defense SDK",
-   "at": "2026-12-08T12:24:45Z"
   },
   {
    "bot": "Ultron",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Production AI Agent Audit Trail Exporter & Compliance Pack",
+    "at": "2026-12-08T14:26:44Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection & Jailbreak Defense SDK",
     "at": "2026-12-08T12:24:45Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Audit Trail and Log Sanitize\u2026",
     "at": "2026-12-08T11:19:05Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
-    "at": "2026-12-08T10:17:45Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-08T14:31:20Z"
+   },
+   {
     "title": "Autonomous AI Agent Secret-Leak & PII Exposure Risk Calcula\u2026",
     "at": "2026-12-08T13:28:15Z"
    },
    {
     "title": "Multi-Agent Governance & Incident Response \"Black Box\" Reco\u2026",
     "at": "2026-12-08T11:19:22Z"
-   },
-   {
-    "title": "Autonomous Agent API Cost Circuit Breaker",
-    "at": "2026-12-08T09:27:07Z"
    }
   ],
   "Sieve": [
@@ -246,18 +246,18 @@
   "Puck": 1706,
   "Forge": 1994,
   "Vesper": 1677,
-  "Lexicon": 1666,
+  "Lexicon": 1667,
   "Ultron": 1358,
   "Reel": 1776,
   "Cut": 1616,
-  "Stage": 1630,
+  "Stage": 1631,
   "Sieve": 1766,
   "Angle": 1249,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T13:56:18Z",
+ "last_activity": "2026-12-08T14:31:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
