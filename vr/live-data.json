@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T12:54:10.557412Z",
+ "generated_at": "2026-12-08T13:09:22.973917Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production LLM Rate-Limit & Toke\u2026",
+   "text": "Filed invention: Production LLM Rate-Limit & Token Spend Governor SDK",
+   "at": "2026-12-08T12:57:07Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Production\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Defense SDK",
    "at": "2026-12-08T12:24:45Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Compliance Readiness Auditor",
-   "at": "2026-12-08T11:50:11Z"
   },
   {
    "bot": "Cut",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Production LLM Rate-Limit & Token Spend Governor SDK",
+    "at": "2026-12-08T12:57:07Z"
+   },
+   {
     "title": "EU AI Act Article 12 Compliance Readiness Auditor",
     "at": "2026-12-08T11:50:11Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
     "at": "2026-12-08T09:47:29Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Readiness Pack",
-    "at": "2026-12-08T08:56:20Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1775,
   "Cut": 1615,
   "Stage": 1629,
-  "Sieve": 1764,
+  "Sieve": 1765,
   "Angle": 1248,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T12:25:33Z",
+ "last_activity": "2026-12-08T12:57:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
