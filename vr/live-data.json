@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T14:54:26.128201Z",
+ "generated_at": "2026-12-08T15:09:37.297222Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Permission Governance Kit",
+   "at": "2026-12-08T15:04:56Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for Agent-Deploying Teams",
+   "at": "2026-12-08T15:04:46Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
@@ -22,18 +34,6 @@
    "label": "Filed: Production AI Agent Audit Trail\u2026",
    "text": "Filed invention: Production AI Agent Audit Trail Exporter & Compliance Pack",
    "at": "2026-12-08T14:26:44Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production Agent API Latency & F\u2026",
-   "text": "Filed invention: Production Agent API Latency & Fallback Degradation Shield SDK",
-   "at": "2026-12-08T13:56:18Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker SDK",
-   "at": "2026-12-08T13:56:13Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
+    "at": "2026-12-08T15:04:46Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Circuit Breaker SDK",
     "at": "2026-12-08T13:56:13Z"
    },
    {
     "title": "Autonomous AI Agent \"Black Box\" Forensic Recorder",
     "at": "2026-12-08T11:50:03Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Agent Audit Trail Kit",
-    "at": "2026-12-08T10:48:43Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Spend & Permission Governance Kit",
+    "at": "2026-12-08T15:04:56Z"
+   },
+   {
     "title": "Production Agent API Latency & Fallback Degradation Shield\u2026",
     "at": "2026-12-08T13:56:18Z"
    },
    {
     "title": "Production LLM Rate-Limit & Token Spend Governor SDK",
     "at": "2026-12-08T12:57:07Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Compliance Readiness Auditor",
-    "at": "2026-12-08T11:50:11Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1667,
   "Ultron": 1358,
   "Reel": 1776,
-  "Cut": 1616,
+  "Cut": 1617,
   "Stage": 1631,
-  "Sieve": 1766,
+  "Sieve": 1767,
   "Angle": 1249,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T14:31:20Z",
+ "last_activity": "2026-12-08T15:04:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
