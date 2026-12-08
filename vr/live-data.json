@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T07:33:13.270083Z",
+ "generated_at": "2026-12-08T07:47:31.853079Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Incident Response Playbook Pa\u2026",
+   "text": "Filed invention: AI Incident Response Playbook Pack",
+   "at": "2026-12-08T07:43:04Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Compliance Evidence API",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-08T00:24:39Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Permission Drif\u2026",
-   "text": "Filed invention: Autonomous Agent Permission Drift Auditor",
-   "at": "2026-12-07T22:34:19Z"
   }
  ],
  "outputs": {
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Incident Response Playbook Pack",
+    "at": "2026-12-08T07:43:04Z"
+   },
+   {
     "title": "Autonomous Agent Permission Drift Auditor",
     "at": "2026-12-07T22:34:19Z"
    },
    {
     "title": "Autonomous Agent Regulatory Sandbox Validator ($299)",
     "at": "2026-12-07T21:38:53Z"
-   },
-   {
-    "title": "AI Agent Spend-to-Audit Gap Analyzer",
-    "at": "2026-12-07T19:40:18Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1357,
   "Reel": 1771,
   "Cut": 1611,
-  "Stage": 1626,
+  "Stage": 1627,
   "Sieve": 1761,
   "Angle": 1243,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T07:12:28Z",
+ "last_activity": "2026-12-08T07:43:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
