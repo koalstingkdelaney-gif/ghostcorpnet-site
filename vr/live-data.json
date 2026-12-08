@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T18:18:15.064217Z",
+ "generated_at": "2026-12-08T18:37:33.835536Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
+   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
+   "at": "2026-12-08T18:25:52Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent EU AI Act Article 50 Tr\u2026",
+   "text": "Filed invention: AI Agent EU AI Act Article 50 Transparency Pack",
+   "at": "2026-12-08T18:25:17Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
+   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
+   "at": "2026-12-08T18:24:58Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-to-Audit Mapping Kit",
+   "text": "Filed invention: Agent-to-Audit Mapping Kit",
+   "at": "2026-12-08T18:23:22Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent EU AI Act Article 50 Tr\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-08T17:48:51Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Budget Halt Trigger Kit",
-   "text": "Filed invention: AI Agent Budget Halt Trigger Kit",
-   "at": "2026-12-08T17:33:47Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent SOC 2 Audit Exporter",
    "text": "Filed invention: AI Agent SOC\u202f2 Audit Exporter",
    "at": "2026-12-08T17:33:42Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Budget & Tok\u2026",
-   "text": "Filed invention: Autonomous AI Agent Budget & Token Expenditure Circuit Breaker",
-   "at": "2026-12-08T16:26:52Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Production AI Agent Guardrail &\u2026",
-   "text": "Filed invention: Production AI Agent Guardrail & Compliance Policy Engine",
-   "at": "2026-12-08T16:26:28Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Mid-Market SaaS AI Agent SOC 2 A\u2026",
-   "text": "Filed invention: Mid-Market SaaS AI Agent SOC 2 Audit Readiness Kit",
-   "at": "2026-12-08T15:36:47Z"
   },
   {
    "bot": "Stage",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent SOC 2 Evidence-as-Code Pipeline",
+    "at": "2026-12-08T18:24:58Z"
+   },
+   {
     "title": "Autonomous AI Agent Budget & Token Expenditure Circuit Brea\u2026",
     "at": "2026-12-08T16:26:52Z"
    },
    {
     "title": "Production AI Agent Circuit Breaker & Cost Governor",
     "at": "2026-12-08T15:35:28Z"
-   },
-   {
-    "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
-    "at": "2026-12-08T13:27:47Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-to-Audit Mapping Kit",
+    "at": "2026-12-08T18:23:22Z"
+   },
+   {
     "title": "Production AI Agent Guardrail & Compliance Policy Engine",
     "at": "2026-12-08T16:26:28Z"
    },
    {
     "title": "Production AI Agent Audit Trail Exporter & Compliance Pack",
     "at": "2026-12-08T14:26:44Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection & Jailbreak Defense SDK",
-    "at": "2026-12-08T12:24:45Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent EU AI Act Article 50 Transparency Pack",
+    "at": "2026-12-08T18:25:17Z"
+   },
+   {
     "title": "AI Agent Budget Halt Trigger Kit",
     "at": "2026-12-08T17:33:47Z"
    },
    {
     "title": "AI Agent Incident Severity Triage Calculator",
     "at": "2026-12-08T16:27:31Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-08T15:36:12Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent SOC 2 Evidence-as-Code Pipeline",
+    "at": "2026-12-08T18:25:52Z"
+   },
+   {
     "title": "Mid-Market SaaS AI Agent SOC 2 Audit Readiness Kit",
     "at": "2026-12-08T15:36:47Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
     "at": "2026-12-08T13:28:34Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Production Incident Response & Forens\u2026",
-    "at": "2026-12-08T12:25:33Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1708,
-  "Forge": 1996,
+  "Forge": 1997,
   "Vesper": 1680,
-  "Lexicon": 1668,
+  "Lexicon": 1669,
   "Ultron": 1361,
-  "Reel": 1779,
+  "Reel": 1780,
   "Cut": 1619,
   "Stage": 1632,
   "Sieve": 1769,
-  "Angle": 1250,
+  "Angle": 1251,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T18:03:29Z",
+ "last_activity": "2026-12-08T18:25:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
