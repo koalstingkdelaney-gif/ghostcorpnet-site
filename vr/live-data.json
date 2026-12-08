@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T00:02:35.450569Z",
+ "generated_at": "2026-12-08T00:17:46.894576Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Kit",
+   "at": "2026-12-08T00:15:13Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 12 Log Retenti\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Leakage & API Cost Circuit Breaker ($149)",
    "at": "2026-12-07T21:57:58Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Cost Governor &\u2026",
-   "text": "Filed invention: Autonomous Agent Cost Governor & Real-Time Compliance Dashboard",
-   "at": "2026-12-07T21:53:41Z"
   },
   {
    "bot": "Puck",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 11 Technical Documentation Kit",
+    "at": "2026-12-08T00:15:13Z"
+   },
+   {
     "title": "Autonomous Agent Cost Governor & Real-Time Compliance Dashb\u2026",
     "at": "2026-12-07T21:53:41Z"
    },
    {
     "title": "AI Agent Kill-Switch Dashboard ($299)",
     "at": "2026-12-07T19:40:28Z"
-   },
-   {
-    "title": "Autonomous EU AI Act Article 12 Cryptographic Log Notary",
-    "at": "2026-12-07T13:07:40Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 1987,
   "Vesper": 1671,
   "Lexicon": 1659,
-  "Ultron": 1352,
+  "Ultron": 1353,
   "Reel": 1770,
   "Cut": 1610,
   "Stage": 1626,
@@ -269,7 +269,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-07T23:39:32Z",
+ "last_activity": "2026-12-08T00:15:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
