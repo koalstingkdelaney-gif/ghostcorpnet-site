@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T18:03:04.493160Z",
+ "generated_at": "2026-12-08T18:18:15.064217Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent EU AI Act Article 50 Tr\u2026",
+   "text": "Filed invention: AI Agent EU AI Act Article 50 Transparency Pack",
+   "at": "2026-12-08T18:03:29Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Cost Overflow Calculator",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent SOC 2 Audit Exporter",
    "text": "Filed invention: AI Agent SOC\u202f2 Audit Exporter",
    "at": "2026-12-08T17:33:42Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Log Validator & Complia\u2026",
-   "text": "Filed invention: AI Agent Log Validator & Compliance Gate",
-   "at": "2026-12-08T17:18:11Z"
   },
   {
    "bot": "Forge",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent EU AI Act Article 50 Transparency Pack",
+    "at": "2026-12-08T18:03:29Z"
+   },
+   {
     "title": "AI Agent Log Validator & Compliance Gate",
     "at": "2026-12-08T17:18:11Z"
    },
    {
     "title": "AI Agent Vendor Risk Scorecard",
     "at": "2026-12-08T16:35:29Z"
-   },
-   {
-    "title": "EU AI Act Article 61 Post-Market Monitoring Evidence Engine",
-    "at": "2026-12-08T11:32:02Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1996,
   "Vesper": 1680,
   "Lexicon": 1668,
-  "Ultron": 1360,
+  "Ultron": 1361,
   "Reel": 1779,
   "Cut": 1619,
   "Stage": 1632,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T17:50:40Z",
+ "last_activity": "2026-12-08T18:03:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
