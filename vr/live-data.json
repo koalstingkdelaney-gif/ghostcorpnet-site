@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T06:17:18.620398Z",
+ "generated_at": "2026-12-08T06:32:27.543129Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook & Evidence Collector",
+   "at": "2026-12-08T06:30:54Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Session Replay & Determini\u2026",
+   "text": "Filed invention: Agent Session Replay & Deterministic Replay Engine",
+   "at": "2026-12-08T06:29:48Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Log Redaction Middleware:\u2026",
+   "text": "Filed invention: Agent Log Redaction Middleware: CI/CD Drop-In",
+   "at": "2026-12-08T06:26:32Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: SOC2 AI-Agent Scope & Evidence K\u2026",
+   "text": "Filed invention: SOC2 AI-Agent Scope & Evidence Kit",
+   "at": "2026-12-08T06:25:24Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Compliance Evide\u2026",
    "text": "Filed invention: EU AI Act Agent Compliance Evidence Pack",
@@ -22,18 +46,6 @@
    "label": "Filed: Agent Incident Response Kit: Log\u2026",
    "text": "Filed invention: Agent Incident Response Kit: Log-to-Evidence Bundle",
    "at": "2026-12-08T05:51:25Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Forensics Workbench (Air-G\u2026",
-   "text": "Filed invention: Agent Forensics Workbench (Air-Gapped Edition)",
-   "at": "2026-12-08T05:37:48Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Incident Forensics Playbook",
-   "text": "Filed invention: Agent Incident Forensics Playbook",
-   "at": "2026-12-08T04:29:03Z"
   },
   {
    "bot": "Puck",
@@ -48,12 +60,6 @@
    "at": "2026-12-08T01:31:26Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook for Compliance Officers",
-   "at": "2026-12-08T01:30:21Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous Agent Permission Drif\u2026",
    "text": "Filed invention: Autonomous Agent Permission Drift Auditor",
    "at": "2026-12-07T22:34:19Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Budget Circuit\u2026",
-   "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
-   "at": "2026-12-07T21:39:08Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent Log Redaction Middleware: CI/CD Drop-In",
+    "at": "2026-12-08T06:26:32Z"
+   },
+   {
     "title": "Agent Incident Forensics Playbook",
     "at": "2026-12-08T04:29:03Z"
    },
    {
     "title": "AI Agent Incident Response Playbook for Enterprise Teams",
     "at": "2026-12-08T01:30:35Z"
-   },
-   {
-    "title": "Agent Spend & Permission Enforcement Toolkit",
-    "at": "2026-12-07T23:39:29Z"
    }
   ],
   "Vesper": [
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "SOC2 AI-Agent Scope & Evidence Kit",
+    "at": "2026-12-08T06:25:24Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook for Compliance Officers",
     "at": "2026-12-08T01:30:21Z"
    },
    {
     "title": "Agent Permission Drift Auditor ($249)",
     "at": "2026-12-07T22:30:34Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Sanitizer & Evidence Pack",
-    "at": "2026-12-07T21:37:24Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Agent Session Replay & Deterministic Replay Engine",
+    "at": "2026-12-08T06:29:48Z"
+   },
    {
     "title": "Agent Forensics Workbench (Air-Gapped Edition)",
     "at": "2026-12-08T05:37:48Z"
@@ -137,10 +141,6 @@
    {
     "title": "AI Agent Audit Evidence Pack",
     "at": "2026-12-08T01:02:32Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Technical Documentation Kit",
-    "at": "2026-12-08T00:15:13Z"
    }
   ],
   "Reel": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Incident Response Runbook & Evidence Collector",
+    "at": "2026-12-08T06:30:54Z"
+   },
+   {
     "title": "Autonomous Agent Budget Circuit Breaker & Incident Log",
     "at": "2026-12-07T21:39:08Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Evidence-Pack Generator ($2\u2026",
     "at": "2026-12-07T20:31:40Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Compliance: Agent-Logging Forensic Kit",
-    "at": "2026-12-07T19:40:32Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1702,
-  "Forge": 1989,
+  "Forge": 1990,
   "Vesper": 1672,
-  "Lexicon": 1660,
-  "Ultron": 1355,
+  "Lexicon": 1661,
+  "Ultron": 1356,
   "Reel": 1771,
   "Cut": 1611,
   "Stage": 1626,
   "Sieve": 1761,
-  "Angle": 1242,
+  "Angle": 1243,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T05:53:04Z",
+ "last_activity": "2026-12-08T06:30:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
