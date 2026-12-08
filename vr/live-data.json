@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T01:18:31.095400Z",
+ "generated_at": "2026-12-08T01:33:39.180703Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Compliance Evidence Pa\u2026",
+   "text": "Filed invention: EU AI Act Compliance Evidence Pack for Agent-Deploying Teams",
+   "at": "2026-12-08T01:31:26Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook for Enterprise Teams",
+   "at": "2026-12-08T01:30:35Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook for Compliance Officers",
+   "at": "2026-12-08T01:30:21Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Audit Evidence Pack",
@@ -30,28 +48,10 @@
    "at": "2026-12-08T00:24:39Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 12 Log Retenti\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Retention Calculator",
-   "at": "2026-12-07T23:39:32Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Spend & Permission Enforce\u2026",
-   "text": "Filed invention: Agent Spend & Permission Enforcement Toolkit",
-   "at": "2026-12-07T23:39:29Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Permission Drif\u2026",
    "text": "Filed invention: Autonomous Agent Permission Drift Auditor",
    "at": "2026-12-07T22:34:19Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent Permission Drift Auditor (\u2026",
-   "text": "Filed invention: Agent Permission Drift Auditor ($249)",
-   "at": "2026-12-07T22:30:34Z"
   },
   {
    "bot": "Sieve",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Playbook for Enterprise Teams",
+    "at": "2026-12-08T01:30:35Z"
+   },
+   {
     "title": "Agent Spend & Permission Enforcement Toolkit",
     "at": "2026-12-07T23:39:29Z"
    },
    {
     "title": "Autonomous Agent Budget Circuit Breaker & Incident Log",
     "at": "2026-12-07T22:31:20Z"
-   },
-   {
-    "title": "EU AI Act Continuous Compliance Gateway ($299)",
-    "at": "2026-12-07T21:37:32Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Compliance Evidence Pack for Agent-Deploying Teams",
+    "at": "2026-12-08T01:31:26Z"
+   },
    {
     "title": "EU AI Act Article 12 Log Retention Calculator",
     "at": "2026-12-07T23:39:32Z"
@@ -121,13 +125,13 @@
    {
     "title": "Multi-Agent Spending Governor & Circuit Breaker ($199)",
     "at": "2026-12-07T21:37:38Z"
-   },
-   {
-    "title": "Agent Spend Forensics Kit: Reconstruct the Kill Chain from\u2026",
-    "at": "2026-12-07T19:39:51Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Incident Response Playbook for Compliance Officers",
+    "at": "2026-12-08T01:30:21Z"
+   },
    {
     "title": "Agent Permission Drift Auditor ($249)",
     "at": "2026-12-07T22:30:34Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Article 12 Log Sanitizer & Evidence Pack",
     "at": "2026-12-07T21:37:24Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Trail Reconstruction Kit\u2026",
-    "at": "2026-12-07T18:30:46Z"
    }
   ],
   "Ultron": [
@@ -256,9 +256,9 @@
  },
  "totals": {
   "Puck": 1701,
-  "Forge": 1987,
-  "Vesper": 1671,
-  "Lexicon": 1659,
+  "Forge": 1988,
+  "Vesper": 1672,
+  "Lexicon": 1660,
   "Ultron": 1354,
   "Reel": 1771,
   "Cut": 1610,
@@ -269,7 +269,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T01:02:32Z",
+ "last_activity": "2026-12-08T01:31:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
