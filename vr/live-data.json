@@ -1,13 +1,13 @@
 {
  "ok": true,
- "generated_at": "2026-12-07T23:47:25.543877Z",
+ "generated_at": "2026-12-08T00:02:35.450569Z",
  "metrics": {
   "leads_total": 24929,
-  "leads_today": 101,
+  "leads_today": 0,
   "ideas_built": 431,
   "ideas_total": 613,
   "outreach_sent_total": 1224,
-  "outreach_sent_today": 34,
+  "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
@@ -82,12 +82,6 @@
    "label": "Sent pitch to kyladuffy.com",
    "text": "Sent pitch to kyladuffy.com",
    "at": "2026-12-07T14:41:36.866537Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261207-027",
-   "text": "Filed lead brief LD-20261207-027",
-   "at": "2026-12-07T14:19:51.036207Z"
   }
  ],
  "outputs": {
@@ -257,20 +251,6 @@
    {
     "title": "Pitch to gmail.com",
     "at": "2026-12-07T14:41:30.702044Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261207-027",
-    "at": "2026-12-07T14:19:51.036207Z"
-   },
-   {
-    "title": "Brief LD-20261207-026",
-    "at": "2026-12-07T14:19:51.036207Z"
-   },
-   {
-    "title": "Brief LD-20261207-025",
-    "at": "2026-12-07T14:19:51.036207Z"
    }
   ]
  },
