@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T20:37:28.007078Z",
+ "generated_at": "2026-12-08T20:52:36.606848Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
+   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code Middleware",
+   "at": "2026-12-08T20:41:49Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: SOC 2 AI Agent Audit-Ready Log C\u2026",
+   "text": "Filed invention: SOC 2 AI Agent Audit-Ready Log Connector",
+   "at": "2026-12-08T20:41:35Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: SOC 2 Evidence Pipeline \u2014 Hosted\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: Agent-to-Schema SOC 2 Connector\u2026",
    "text": "Filed invention: Agent-to-Schema SOC 2 Connector Bundle",
    "at": "2026-12-08T20:08:07Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent SOC 2 CC.6.1/6.2 Evidence\u2026",
-   "text": "Filed invention: Agent SOC 2 CC.6.1/6.2 Evidence Collector & Normalizer",
-   "at": "2026-12-08T20:03:41Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent SOC 2 Evidence-as-Code Pip\u2026",
-   "text": "Filed invention: Agent SOC 2 Evidence-as-Code Pipeline",
-   "at": "2026-12-08T20:03:32Z"
   },
   {
    "bot": "Puck",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "SOC 2 AI Agent Audit-Ready Log Connector",
+    "at": "2026-12-08T20:41:35Z"
+   },
+   {
     "title": "Agent SOC 2 Evidence-as-Code Pipeline",
     "at": "2026-12-08T20:03:32Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Builder",
     "at": "2026-12-08T17:50:10Z"
-   },
-   {
-    "title": "AI Agent SOC 2 Audit Trail Exporter",
-    "at": "2026-12-08T17:01:17Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "SOC 2 AI Agent Evidence-as-Code Middleware",
+    "at": "2026-12-08T20:41:49Z"
+   },
+   {
     "title": "Agent SOC 2 CC.6.1/6.2 Evidence Collector & Normalizer",
     "at": "2026-12-08T20:03:41Z"
    },
    {
     "title": "AI Agent Cost Overflow Calculator",
     "at": "2026-12-08T17:50:40Z"
-   },
-   {
-    "title": "AI Agent SOC 2 Log Standardization Kit",
-    "at": "2026-12-08T17:01:27Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1670,
   "Ultron": 1363,
   "Reel": 1782,
-  "Cut": 1620,
+  "Cut": 1621,
   "Stage": 1634,
-  "Sieve": 1770,
+  "Sieve": 1771,
   "Angle": 1253,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T20:34:13Z",
+ "last_activity": "2026-12-08T20:41:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
