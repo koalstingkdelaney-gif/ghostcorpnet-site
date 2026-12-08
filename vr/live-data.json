@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T10:16:07.862540Z",
+ "generated_at": "2026-12-08T10:31:17.852051Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Log-to-Audit CLI",
+   "at": "2026-12-08T10:18:14Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12: Log-to-Evi\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Log-to-Evidence Pipeline",
+   "at": "2026-12-08T10:17:59Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Log Exporter",
+   "at": "2026-12-08T10:17:55Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
+   "at": "2026-12-08T10:17:45Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -30,40 +54,16 @@
    "at": "2026-12-08T09:46:55Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
-   "at": "2026-12-08T09:27:17Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent API Cost Circui\u2026",
    "text": "Filed invention: Autonomous Agent API Cost Circuit Breaker",
    "at": "2026-12-08T09:27:07Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Log Archiver",
-   "at": "2026-12-08T09:26:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-to-Audit Traceability CLI",
-   "text": "Filed invention: Agent-to-Audit Traceability CLI",
-   "at": "2026-12-08T09:26:49Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: EU AI Act Article 12 Production\u2026",
    "text": "Filed invention: EU AI Act Article 12 Production Log Sanitizer",
    "at": "2026-12-08T09:26:45Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Audit-Trail Validator",
-   "at": "2026-12-08T09:26:40Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Article 12 Production Log Exporter",
+    "at": "2026-12-08T10:17:55Z"
+   },
+   {
     "title": "Agent-to-Audit Traceability CLI",
     "at": "2026-12-08T09:26:49Z"
    },
    {
     "title": "Agent-to-Audit Compliance Mapping Kit",
     "at": "2026-12-08T08:25:04Z"
-   },
-   {
-    "title": "EU AI Act Compliance Evidence Pack for Agent-Deploying Teams",
-    "at": "2026-12-08T01:31:26Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
+    "at": "2026-12-08T10:17:45Z"
+   },
    {
     "title": "EU AI Act Article 12 Automated Audit-Trail Validator",
     "at": "2026-12-08T09:26:40Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 23 Incident Report Generator",
     "at": "2026-12-08T08:24:52Z"
-   },
-   {
-    "title": "SOC2 AI-Agent Scope & Evidence Kit",
-    "at": "2026-12-08T06:25:24Z"
    }
   ],
   "Ultron": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12: Log-to-Evidence Pipeline",
+    "at": "2026-12-08T10:17:59Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Log Archiver",
     "at": "2026-12-08T09:26:57Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-08T00:24:39Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Agent-Logging Forensic Kit ($199)",
-    "at": "2026-12-07T20:30:36Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12: Automated Log-to-Audit CLI",
+    "at": "2026-12-08T10:18:14Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
     "at": "2026-12-08T09:27:17Z"
    },
    {
     "title": "EU AI Act Article 12 Log Retention Kit",
     "at": "2026-12-08T08:25:31Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook & Evidence Collector",
-    "at": "2026-12-08T06:30:54Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1704,
   "Forge": 1991,
-  "Vesper": 1674,
-  "Lexicon": 1663,
+  "Vesper": 1675,
+  "Lexicon": 1664,
   "Ultron": 1357,
-  "Reel": 1772,
+  "Reel": 1773,
   "Cut": 1613,
   "Stage": 1628,
   "Sieve": 1763,
-  "Angle": 1245,
+  "Angle": 1246,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T09:47:29Z",
+ "last_activity": "2026-12-08T10:18:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
