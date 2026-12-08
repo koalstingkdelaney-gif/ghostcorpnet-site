@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T05:38:36.631660Z",
+ "generated_at": "2026-12-08T06:02:09.787111Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Compliance Evide\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Evidence Pack",
+   "at": "2026-12-08T05:53:04Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Incident Response Kit: Log\u2026",
+   "text": "Filed invention: Agent Incident Response Kit: Log-to-Evidence Bundle",
+   "at": "2026-12-08T05:51:25Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Agent Forensics Workbench (Air-G\u2026",
    "text": "Filed invention: Agent Forensics Workbench (Air-Gapped Edition)",
    "at": "2026-12-08T05:37:48Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent Log Parser & Evidence Mapp\u2026",
-   "text": "Filed invention: Agent Log Parser & Evidence Mapper (Local-First)",
-   "at": "2026-12-08T05:07:27Z"
   },
   {
    "bot": "Forge",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous Agent Budget Circuit\u2026",
    "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
    "at": "2026-12-07T21:39:08Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Audit Log Sanitizer & Reda\u2026",
-   "text": "Filed invention: Agent-Audit Log Sanitizer & Redactor ($149)",
-   "at": "2026-12-07T19:54:27Z"
   }
  ],
  "outputs": {
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Incident Response Kit: Log-to-Evidence Bundle",
+    "at": "2026-12-08T05:51:25Z"
+   },
+   {
     "title": "Agent-Audit Log Sanitizer & Redactor ($149)",
     "at": "2026-12-07T19:54:27Z"
    },
    {
     "title": "Production-Ready AI Agent Rate Limiting & Cost Circuit-Brea\u2026",
     "at": "2026-12-07T17:57:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Guard & Runtime Saniti\u2026",
-    "at": "2026-12-07T17:04:50Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent Compliance Evidence Pack",
+    "at": "2026-12-08T05:53:04Z"
+   },
+   {
     "title": "Agent Log Parser & Evidence Mapper (Local-First)",
     "at": "2026-12-08T05:07:27Z"
    },
    {
     "title": "Multi-Agent LLM Token Leakage & API Cost Circuit Breaker ($\u2026",
     "at": "2026-12-07T21:57:58Z"
-   },
-   {
-    "title": "LLM Cost Governance & Incident Log Kit ($149)",
-    "at": "2026-12-07T19:07:05Z"
    }
   ],
   "Angle": [
@@ -249,15 +249,15 @@
   "Lexicon": 1660,
   "Ultron": 1355,
   "Reel": 1771,
-  "Cut": 1610,
+  "Cut": 1611,
   "Stage": 1626,
-  "Sieve": 1760,
+  "Sieve": 1761,
   "Angle": 1242,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T05:37:48Z",
+ "last_activity": "2026-12-08T05:53:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
