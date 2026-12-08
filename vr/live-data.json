@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T13:24:34.196934Z",
+ "generated_at": "2026-12-08T13:39:47.238485Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,28 +12,40 @@
  },
  "recent": [
   {
-   "bot": "Sieve",
-   "label": "Filed: Production LLM Rate-Limit & Toke\u2026",
-   "text": "Filed invention: Production LLM Rate-Limit & Token Spend Governor SDK",
-   "at": "2026-12-08T12:57:07Z"
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for Agent-Deploying Teams",
+   "at": "2026-12-08T13:28:34Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12: Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Production Incident Response & Forensic Audit Kit",
-   "at": "2026-12-08T12:25:33Z"
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Secret-Leak\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret-Leak & PII Exposure Risk Calculator",
+   "at": "2026-12-08T13:28:15Z"
   },
   {
    "bot": "Reel",
-   "label": "Filed: Multi-Agent Token Spend & Rate-L\u2026",
-   "text": "Filed invention: Multi-Agent Token Spend & Rate-Limit Middleware Kit",
-   "at": "2026-12-08T12:25:08Z"
+   "label": "Filed: Production Agent JSON Log Saniti\u2026",
+   "text": "Filed invention: Production Agent JSON Log Sanitizer & Audit Vault Middleware",
+   "at": "2026-12-08T13:28:03Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Output PII R\u2026",
+   "text": "Filed invention: Autonomous AI Agent Output PII Redaction & Secret-Leak Circuit Breaker SDK",
+   "at": "2026-12-08T13:27:54Z"
   },
   {
    "bot": "Forge",
    "label": "Filed: Production Agent JSON Log Saniti\u2026",
    "text": "Filed invention: Production Agent JSON Log Sanitizer & Audit Vault Middleware",
-   "at": "2026-12-08T12:24:54Z"
+   "at": "2026-12-08T13:27:47Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production LLM Rate-Limit & Toke\u2026",
+   "text": "Filed invention: Production LLM Rate-Limit & Token Spend Governor SDK",
+   "at": "2026-12-08T12:57:07Z"
   },
   {
    "bot": "Lexicon",
@@ -58,18 +70,6 @@
    "label": "Filed: EU AI Act Article 61 Post-Market\u2026",
    "text": "Filed invention: EU AI Act Article 61 Post-Market Monitoring Evidence Engine",
    "at": "2026-12-08T11:32:02Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent Governance & Inciden\u2026",
-   "text": "Filed invention: Multi-Agent Governance & Incident Response \"Black Box\" Recorder",
-   "at": "2026-12-08T11:19:22Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent Production Kill-Swit\u2026",
-   "text": "Filed invention: Multi-Agent Production Kill-Switch and Permission Policy Engine",
-   "at": "2026-12-08T11:19:12Z"
   }
  ],
  "outputs": {
@@ -90,18 +90,22 @@
   "Forge": [
    {
     "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
+    "at": "2026-12-08T13:27:47Z"
+   },
+   {
+    "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
     "at": "2026-12-08T12:24:54Z"
    },
    {
     "title": "Multi-Agent API Cost & Token Guardrails Engine",
     "at": "2026-12-08T11:19:08Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Log Sanitizer",
-    "at": "2026-12-08T09:26:45Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent Output PII Redaction & Secret-Leak Circ\u2026",
+    "at": "2026-12-08T13:27:54Z"
+   },
    {
     "title": "Multi-Agent Production Kill-Switch and Permission Policy En\u2026",
     "at": "2026-12-08T11:19:12Z"
@@ -109,10 +113,6 @@
    {
     "title": "EU AI Act Article 12 Production Log Exporter",
     "at": "2026-12-08T10:17:55Z"
-   },
-   {
-    "title": "Agent-to-Audit Traceability CLI",
-    "at": "2026-12-08T09:26:49Z"
    }
   ],
   "Lexicon": [
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Production Agent JSON Log Sanitizer & Audit Vault Middleware",
+    "at": "2026-12-08T13:28:03Z"
+   },
+   {
     "title": "Multi-Agent Token Spend & Rate-Limit Middleware Kit",
     "at": "2026-12-08T12:25:08Z"
    },
    {
     "title": "Multi-Agent Token Spend & Rate-Limit Middleware Kit",
     "at": "2026-12-08T11:19:16Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Log-to-Evidence Pipeline",
-    "at": "2026-12-08T10:17:59Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Secret-Leak & PII Exposure Risk Calcula\u2026",
+    "at": "2026-12-08T13:28:15Z"
+   },
+   {
     "title": "Multi-Agent Governance & Incident Response \"Black Box\" Reco\u2026",
     "at": "2026-12-08T11:19:22Z"
    },
    {
     "title": "Autonomous Agent API Cost Circuit Breaker",
     "at": "2026-12-08T09:27:07Z"
-   },
-   {
-    "title": "AI Incident Response Playbook Pack",
-    "at": "2026-12-08T07:43:04Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Incident Response Playbook for Agent-Deploying Te\u2026",
+    "at": "2026-12-08T13:28:34Z"
+   },
+   {
     "title": "EU AI Act Article 12: Production Incident Response & Forens\u2026",
     "at": "2026-12-08T12:25:33Z"
    },
    {
     "title": "EU AI Act Article 12: Production Incident Response & Forens\u2026",
     "at": "2026-12-08T11:19:29Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Log-to-Audit CLI",
-    "at": "2026-12-08T10:18:14Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1705,
-  "Forge": 1993,
-  "Vesper": 1676,
+  "Forge": 1994,
+  "Vesper": 1677,
   "Lexicon": 1666,
   "Ultron": 1358,
-  "Reel": 1775,
+  "Reel": 1776,
   "Cut": 1615,
-  "Stage": 1629,
+  "Stage": 1630,
   "Sieve": 1765,
-  "Angle": 1248,
+  "Angle": 1249,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T12:57:07Z",
+ "last_activity": "2026-12-08T13:28:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
