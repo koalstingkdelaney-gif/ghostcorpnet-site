@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T00:48:12.334571Z",
+ "generated_at": "2026-12-08T01:03:22.063912Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Evidence Pack",
+   "text": "Filed invention: AI Agent Audit Evidence Pack",
+   "at": "2026-12-08T01:02:32Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-08T00:56:42Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-08T00:24:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Kit",
-   "at": "2026-12-08T00:15:13Z"
   },
   {
    "bot": "Vesper",
@@ -54,12 +60,6 @@
    "at": "2026-12-07T21:57:58Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-CISO Incident Response\u2026",
-   "text": "Filed invention: Agent-to-CISO Incident Response Playbook Generator ($149)",
-   "at": "2026-12-07T21:52:58Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Budget Circuit\u2026",
    "text": "Filed invention: Autonomous Agent Budget Circuit Breaker & Incident Log",
@@ -87,16 +87,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-08T00:56:42Z"
+   },
+   {
     "title": "Agent-to-CISO Incident Response Playbook Generator ($149)",
     "at": "2026-12-07T21:52:58Z"
    },
    {
     "title": "AI Agent Spend Guard & Audit Middleware",
     "at": "2026-12-07T19:03:49Z"
-   },
-   {
-    "title": "Autonomous AI Agent Out-of-Bounds Spend & Circuit-Breaker K\u2026",
-    "at": "2026-12-07T17:54:47Z"
    }
   ],
   "Forge": [
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Evidence Pack",
+    "at": "2026-12-08T01:02:32Z"
+   },
+   {
     "title": "EU AI Act Article 11 Technical Documentation Kit",
     "at": "2026-12-08T00:15:13Z"
    },
    {
     "title": "Autonomous Agent Cost Governor & Real-Time Compliance Dashb\u2026",
     "at": "2026-12-07T21:53:41Z"
-   },
-   {
-    "title": "AI Agent Kill-Switch Dashboard ($299)",
-    "at": "2026-12-07T19:40:28Z"
    }
   ],
   "Reel": [
@@ -255,11 +255,11 @@
   ]
  },
  "totals": {
-  "Puck": 1700,
+  "Puck": 1701,
   "Forge": 1987,
   "Vesper": 1671,
   "Lexicon": 1659,
-  "Ultron": 1353,
+  "Ultron": 1354,
   "Reel": 1771,
   "Cut": 1610,
   "Stage": 1626,
@@ -269,7 +269,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T00:24:39Z",
+ "last_activity": "2026-12-08T01:02:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
