@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T07:02:47.409531Z",
+ "generated_at": "2026-12-08T07:18:05.097272Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Compliance Evidence API",
+   "text": "Filed invention: Compliance Evidence API",
+   "at": "2026-12-08T07:12:28Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook & Evidence Collector",
    "at": "2026-12-08T06:30:54Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Session Replay & Determini\u2026",
-   "text": "Filed invention: Agent Session Replay & Deterministic Replay Engine",
-   "at": "2026-12-08T06:29:48Z"
   },
   {
    "bot": "Forge",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Compliance Evidence API",
+    "at": "2026-12-08T07:12:28Z"
+   },
+   {
     "title": "Agent Session Replay & Deterministic Replay Engine",
     "at": "2026-12-08T06:29:48Z"
    },
    {
     "title": "Agent Forensics Workbench (Air-Gapped Edition)",
     "at": "2026-12-08T05:37:48Z"
-   },
-   {
-    "title": "AI Agent Audit Evidence Pack",
-    "at": "2026-12-08T01:02:32Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 1990,
   "Vesper": 1672,
   "Lexicon": 1661,
-  "Ultron": 1356,
+  "Ultron": 1357,
   "Reel": 1771,
   "Cut": 1611,
   "Stage": 1626,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T06:30:54Z",
+ "last_activity": "2026-12-08T07:12:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
