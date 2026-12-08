@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-08T09:45:47.146597Z",
+ "generated_at": "2026-12-08T10:00:57.860743Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
+   "at": "2026-12-08T09:47:29Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Readiness Kit",
+   "at": "2026-12-08T09:47:19Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Multi-Agent Output Sa\u2026",
+   "text": "Filed invention: Autonomous Multi-Agent Output Sanity Gate",
+   "at": "2026-12-08T09:46:55Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -48,24 +66,6 @@
    "at": "2026-12-08T09:26:40Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Pack",
-   "at": "2026-12-08T08:56:20Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Log Archiver",
-   "at": "2026-12-08T08:56:12Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Token Budget Go\u2026",
-   "text": "Filed invention: Autonomous Agent Token Budget Governor",
-   "at": "2026-12-08T08:55:46Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Compliance Evidence API",
    "text": "Filed invention: Compliance Evidence API",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Multi-Agent Output Sanity Gate",
+    "at": "2026-12-08T09:46:55Z"
+   },
+   {
     "title": "Autonomous Agent Token Budget Governor",
     "at": "2026-12-08T08:55:46Z"
    },
    {
     "title": "The \"Agent Autopsy\" Report Generator",
     "at": "2026-12-08T03:54:21Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-08T00:56:42Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Production Readiness Kit",
+    "at": "2026-12-08T09:47:19Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Log Archiver",
     "at": "2026-12-08T08:56:12Z"
    },
    {
     "title": "Agent Incident Response Kit: Log-to-Evidence Bundle",
     "at": "2026-12-08T05:51:25Z"
-   },
-   {
-    "title": "Agent-Audit Log Sanitizer & Redactor ($149)",
-    "at": "2026-12-07T19:54:27Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12: Automated Log-to-Audit Compliance CLI",
+    "at": "2026-12-08T09:47:29Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Readiness Pack",
     "at": "2026-12-08T08:56:20Z"
    },
    {
     "title": "EU AI Act Agent Compliance Evidence Pack",
     "at": "2026-12-08T05:53:04Z"
-   },
-   {
-    "title": "Agent Log Parser & Evidence Mapper (Local-First)",
-    "at": "2026-12-08T05:07:27Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1703,
+  "Puck": 1704,
   "Forge": 1991,
   "Vesper": 1674,
   "Lexicon": 1663,
   "Ultron": 1357,
   "Reel": 1772,
-  "Cut": 1612,
+  "Cut": 1613,
   "Stage": 1628,
-  "Sieve": 1762,
+  "Sieve": 1763,
   "Angle": 1245,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-08T09:27:17Z",
+ "last_activity": "2026-12-08T09:47:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
