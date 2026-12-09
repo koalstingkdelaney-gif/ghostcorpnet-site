@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T20:26:04.319507Z",
+ "generated_at": "2026-12-09T20:41:13.218648Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: SOC2 AI-Agent Policy & Complianc\u2026",
+   "text": "Filed invention: SOC2 AI-Agent Policy & Compliance Kit",
+   "at": "2026-12-09T20:28:43Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent SOC2 Readiness Playbook",
+   "text": "Filed invention: AI Agent SOC2 Readiness Playbook",
+   "at": "2026-12-09T20:28:34Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Compliance Readiness Se\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Self-Assessment",
+   "at": "2026-12-09T20:27:49Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Ops Circuit Breaker: Produ\u2026",
+   "text": "Filed invention: Agent-Ops Circuit Breaker: Production-Safe Kill-Switch",
+   "at": "2026-12-09T20:27:42Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Telemetry SOC2 Mapper",
+   "text": "Filed invention: Agent-Telemetry SOC2 Mapper",
+   "at": "2026-12-09T20:27:26Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Shadow: Stealth Telemetry\u2026",
+   "text": "Filed invention: Agent-Shadow: Stealth Telemetry Bridge",
+   "at": "2026-12-09T20:27:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Guard: Enterprise Audit Tr\u2026",
@@ -30,42 +66,6 @@
    "at": "2026-12-09T20:20:30Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Audit: Article 12 Complian\u2026",
-   "text": "Filed invention: Agent-Audit: Article 12 Compliance Validator",
-   "at": "2026-12-09T19:49:31Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Guard: CI/CD Compliance Mo\u2026",
-   "text": "Filed invention: Agent-Guard: CI/CD Compliance Monitor",
-   "at": "2026-12-09T19:49:25Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Article 12 Compliance & Kill-Swi\u2026",
-   "text": "Filed invention: Article 12 Compliance & Kill-Switch Middleware",
-   "at": "2026-12-09T19:49:19Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AgentOps Incident Response & Aud\u2026",
-   "text": "Filed invention: AgentOps Incident Response & Audit Kit",
-   "at": "2026-12-09T19:49:06Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Ops Circuit Breaker: CI/CD\u2026",
-   "text": "Filed invention: Agent-Ops Circuit Breaker: CI/CD Middleware",
-   "at": "2026-12-09T18:46:32Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Sandbox CI/CD Policy Enfor\u2026",
-   "text": "Filed invention: Agent-Sandbox CI/CD Policy Enforcer",
-   "at": "2026-12-09T18:46:15Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Runtime Gove\u2026",
    "text": "Filed invention: Autonomous AI Agent Runtime Governance Sidecar",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Shadow: Stealth Telemetry Bridge",
+    "at": "2026-12-09T20:27:01Z"
+   },
+   {
     "title": "Agent-Sandbox CI/CD Policy Enforcer",
     "at": "2026-12-09T18:46:15Z"
    },
    {
     "title": "Agent-Guard: EU AI Act Incident Response & Logging Suite",
     "at": "2026-12-09T18:04:56Z"
-   },
-   {
-    "title": "AI Agent Cost-Leak Exposure Calculator",
-    "at": "2026-12-09T17:14:33Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Ops Circuit Breaker: Production-Safe Kill-Switch",
+    "at": "2026-12-09T20:27:42Z"
+   },
    {
     "title": "Agent-Ops Circuit Breaker: CI/CD Middleware",
     "at": "2026-12-09T18:46:32Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-09T18:05:23Z"
-   },
-   {
-    "title": "AI Agent Hash-Chain Integrity Validator",
-    "at": "2026-12-09T17:16:12Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Compliance Readiness Self-Assessment",
+    "at": "2026-12-09T20:27:49Z"
+   },
    {
     "title": "Article 12 Compliance & Kill-Switch Middleware",
     "at": "2026-12-09T19:49:19Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent-Ops Circuit Breaker: CI/CD Middleware",
     "at": "2026-12-09T18:46:36Z"
-   },
-   {
-    "title": "AI Agent Log-to-Ledger Integrity Middleware",
-    "at": "2026-12-09T17:16:16Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-Telemetry SOC2 Mapper",
+    "at": "2026-12-09T20:27:26Z"
+   },
    {
     "title": "AgentOps Incident Response & Audit Kit",
     "at": "2026-12-09T19:49:06Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-09T18:46:27Z"
-   },
-   {
-    "title": "AI Agent Token-Spend Predictor & Governor",
-    "at": "2026-12-09T18:05:02Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent SOC2 Readiness Playbook",
+    "at": "2026-12-09T20:28:34Z"
+   },
+   {
     "title": "Agent-Guard: CI/CD Compliance Monitor",
     "at": "2026-12-09T19:49:25Z"
    },
    {
     "title": "EU AI Act Article 12 Compliance & Incident Response Kit",
     "at": "2026-12-09T18:47:14Z"
-   },
-   {
-    "title": "Agent-Guard: EU AI Act Compliance & Quarantine Suite",
-    "at": "2026-12-09T18:05:47Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "SOC2 AI-Agent Policy & Compliance Kit",
+    "at": "2026-12-09T20:28:43Z"
+   },
+   {
     "title": "Agent-Audit: Article 12 Compliance Validator",
     "at": "2026-12-09T19:49:31Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-09T18:47:55Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Auditor",
-    "at": "2026-12-09T18:05:57Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1726,
-  "Forge": 2016,
-  "Vesper": 1694,
-  "Lexicon": 1684,
+  "Puck": 1727,
+  "Forge": 2017,
+  "Vesper": 1695,
+  "Lexicon": 1685,
   "Ultron": 1370,
   "Reel": 1800,
-  "Cut": 1637,
+  "Cut": 1638,
   "Stage": 1652,
-  "Sieve": 1788,
+  "Sieve": 1789,
   "Angle": 1268,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T20:21:01Z",
+ "last_activity": "2026-12-09T20:28:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
