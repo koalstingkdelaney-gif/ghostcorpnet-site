@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T21:26:48.515108Z",
+ "generated_at": "2026-12-09T21:41:58.674274Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Remediation & Complianc\u2026",
+   "text": "Filed invention: AI Agent Remediation & Compliance Framework",
+   "at": "2026-12-09T21:36:07Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook (SOC2 & EU AI Act)",
+   "at": "2026-12-09T21:35:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Audit Trail & Mapping K\u2026",
+   "text": "Filed invention: AI Agent Audit Trail & Mapping Kit",
+   "at": "2026-12-09T21:34:50Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-09T21:34:34Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent SOC2 Continuous Evidenc\u2026",
@@ -30,18 +54,6 @@
    "at": "2026-12-09T21:02:11Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: SOC2 AI-Agent Policy & Complianc\u2026",
-   "text": "Filed invention: SOC2 AI-Agent Policy & Compliance Kit",
-   "at": "2026-12-09T20:28:43Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent SOC2 Readiness Playbook",
-   "text": "Filed invention: AI Agent SOC2 Readiness Playbook",
-   "at": "2026-12-09T20:28:34Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Compliance Readiness Se\u2026",
    "text": "Filed invention: AI Agent Compliance Readiness Self-Assessment",
@@ -54,18 +66,6 @@
    "at": "2026-12-09T20:27:42Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Telemetry SOC2 Mapper",
-   "text": "Filed invention: Agent-Telemetry SOC2 Mapper",
-   "at": "2026-12-09T20:27:26Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Shadow: Stealth Telemetry\u2026",
-   "text": "Filed invention: Agent-Shadow: Stealth Telemetry Bridge",
-   "at": "2026-12-09T20:27:01Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent-Guard: CI/CD Compliance Mi\u2026",
    "text": "Filed invention: Agent-Guard: CI/CD Compliance Middleware",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-09T21:34:34Z"
+   },
+   {
     "title": "Agent-Shadow: Stealth Telemetry Bridge",
     "at": "2026-12-09T20:27:01Z"
    },
    {
     "title": "Agent-Sandbox CI/CD Policy Enforcer",
     "at": "2026-12-09T18:46:15Z"
-   },
-   {
-    "title": "Agent-Guard: EU AI Act Incident Response & Logging Suite",
-    "at": "2026-12-09T18:04:56Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Audit Trail & Mapping Kit",
+    "at": "2026-12-09T21:34:50Z"
+   },
+   {
     "title": "Agent-Telemetry SOC2 Mapper",
     "at": "2026-12-09T20:27:26Z"
    },
    {
     "title": "AgentOps Incident Response & Audit Kit",
     "at": "2026-12-09T19:49:06Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
-    "at": "2026-12-09T18:46:27Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Playbook (SOC2 & EU AI Act)",
+    "at": "2026-12-09T21:35:59Z"
+   },
+   {
     "title": "AI Agent SOC2 Readiness Playbook",
     "at": "2026-12-09T20:28:34Z"
    },
    {
     "title": "Agent-Guard: CI/CD Compliance Monitor",
     "at": "2026-12-09T19:49:25Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Compliance & Incident Response Kit",
-    "at": "2026-12-09T18:47:14Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Remediation & Compliance Framework",
+    "at": "2026-12-09T21:36:07Z"
+   },
+   {
     "title": "SOC2 AI-Agent Policy & Compliance Kit",
     "at": "2026-12-09T20:28:43Z"
    },
    {
     "title": "Agent-Audit: Article 12 Compliance Validator",
     "at": "2026-12-09T19:49:31Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
-    "at": "2026-12-09T18:47:55Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1727,
+  "Puck": 1728,
   "Forge": 2017,
   "Vesper": 1695,
-  "Lexicon": 1685,
+  "Lexicon": 1686,
   "Ultron": 1371,
   "Reel": 1801,
-  "Cut": 1638,
+  "Cut": 1639,
   "Stage": 1652,
-  "Sieve": 1789,
+  "Sieve": 1790,
   "Angle": 1269,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T21:20:36Z",
+ "last_activity": "2026-12-09T21:36:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
