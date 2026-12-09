@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T10:35:00.874494Z",
+ "generated_at": "2026-12-09T10:50:09.890678Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent EU AI Act Hi\u2026",
+   "text": "Filed invention: Autonomous AI Agent EU AI Act High-Risk System Technical Documentation and Conformity Kit",
+   "at": "2026-12-09T10:37:35Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Shield and Verification Suite",
+   "at": "2026-12-09T10:37:28Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Budget and E\u2026",
+   "text": "Filed invention: Autonomous AI Agent Budget and Egress Spend-Cap Middleware Kit",
+   "at": "2026-12-09T10:37:22Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Egress Spend\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress Spend-Cap and Rate-Limit Middleware",
+   "at": "2026-12-09T10:37:17Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Incident Post-Mortem and Remediation Playbook",
+   "at": "2026-12-09T10:37:12Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent EU AI Act Hi\u2026",
@@ -24,30 +54,6 @@
    "at": "2026-12-09T10:06:19Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Egress Spend\u2026",
-   "text": "Filed invention: Autonomous AI Agent Egress Spend-Cap Proxy",
-   "at": "2026-12-09T09:41:51Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent API Rate-Lim\u2026",
-   "text": "Filed invention: Autonomous AI Agent API Rate-Limit and Spend-Cap Gateway Proxy",
-   "at": "2026-12-09T09:41:38Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Secret and C\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret and Credential Leak Shield",
-   "at": "2026-12-09T09:41:28Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production AI Agent Dead-Letter\u2026",
-   "text": "Filed invention: Production AI Agent Dead-Letter Queue and Crash Recovery Middleware",
-   "at": "2026-12-09T09:41:25Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt Injection Sanitizer and Output Shield",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous AI Agent Egress and T\u2026",
    "text": "Filed invention: Autonomous AI Agent Egress and Token-Spend Hard-Cap Middleware",
    "at": "2026-12-09T09:10:59Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Audit Trail\u2026",
-   "text": "Filed invention: Autonomous AI Agent Audit Trail Verifier and Cryptographic Signer",
-   "at": "2026-12-09T08:39:47Z"
   },
   {
    "bot": "Ultron",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent Egress Spend-Cap and Rate-Limit Middlew\u2026",
+    "at": "2026-12-09T10:37:17Z"
+   },
+   {
     "title": "Production AI Agent Dead-Letter Queue and Crash Recovery Mi\u2026",
     "at": "2026-12-09T09:41:25Z"
    },
    {
     "title": "Production AI Agent Audit Log Verifier and Cryptographic Si\u2026",
     "at": "2026-12-09T08:39:54Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Audit Toolkit",
-    "at": "2026-12-09T06:12:36Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent Budget and Egress Spend-Cap Middleware\u2026",
+    "at": "2026-12-09T10:37:22Z"
+   },
    {
     "title": "Autonomous AI Agent Secret and Credential Leak Shield",
     "at": "2026-12-09T09:41:28Z"
@@ -109,13 +113,13 @@
    {
     "title": "Autonomous AI Agent Incident Response Playbook and Log-Tria\u2026",
     "at": "2026-12-09T08:40:01Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence Gap Analyzer",
-    "at": "2026-12-08T23:02:03Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Prompt Injection Incident Post-Mortem a\u2026",
+    "at": "2026-12-09T10:37:12Z"
+   },
    {
     "title": "Autonomous AI Agent Audit Trail Verifier and Cryptographic\u2026",
     "at": "2026-12-09T08:39:47Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Incident Response Playbook for AI Agent Deploymen\u2026",
     "at": "2026-12-09T07:27:55Z"
-   },
-   {
-    "title": "Agent Cost Anomaly Detector",
-    "at": "2026-12-09T03:38:48Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Prompt-Injection Shield and Verificatio\u2026",
+    "at": "2026-12-09T10:37:28Z"
+   },
+   {
     "title": "Autonomous AI Agent API Rate-Limit and Spend-Cap Gateway Pr\u2026",
     "at": "2026-12-09T09:41:38Z"
    },
    {
     "title": "Autonomous AI Agent Permission Boundary Configurator",
     "at": "2026-12-09T08:40:07Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook: The \"Blameless Autopsy\u2026",
-    "at": "2026-12-09T01:10:28Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent EU AI Act High-Risk System Technical Do\u2026",
+    "at": "2026-12-09T10:37:35Z"
+   },
+   {
     "title": "Autonomous AI Agent Egress Spend-Cap Proxy",
     "at": "2026-12-09T09:41:51Z"
    },
    {
     "title": "Autonomous AI Agent Fail-Safe Guardrail Kit",
     "at": "2026-12-09T08:40:14Z"
-   },
-   {
-    "title": "EU AI Act Article 73 Incident Response Runbook for AI Agent\u2026",
-    "at": "2026-12-09T07:34:05Z"
    }
   ],
   "Angle": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1719,
-  "Forge": 2006,
-  "Vesper": 1685,
-  "Lexicon": 1677,
+  "Forge": 2007,
+  "Vesper": 1686,
+  "Lexicon": 1678,
   "Ultron": 1367,
   "Reel": 1789,
-  "Cut": 1627,
+  "Cut": 1628,
   "Stage": 1641,
-  "Sieve": 1777,
+  "Sieve": 1778,
   "Angle": 1257,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T10:06:27Z",
+ "last_activity": "2026-12-09T10:37:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
