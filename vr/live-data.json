@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T06:05:18.940472Z",
+ "generated_at": "2026-12-09T06:22:46.118160Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Audit Toolkit",
+   "at": "2026-12-09T06:12:36Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Audit Pricing Transpar\u2026",
+   "text": "Filed invention: EU AI Act Audit Pricing Transparency Playbook for Mid-Market SaaS",
+   "at": "2026-12-09T06:10:41Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Vendor Liability Shield",
    "text": "Filed invention: AI Vendor Liability Shield",
    "at": "2026-12-09T05:33:26Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Permission Drift Detector",
-   "text": "Filed invention: Agent Permission Drift Detector",
-   "at": "2026-12-09T04:56:06Z"
   },
   {
    "bot": "Lexicon",
@@ -54,12 +60,6 @@
    "at": "2026-12-09T01:10:28Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Agent-to-Ledger SOC 2 Mapping SDK",
-   "text": "Filed invention: Agent-to-Ledger SOC 2 Mapping SDK",
-   "at": "2026-12-09T00:35:36Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: SOC 2 AI Agent Evidence Gap Anal\u2026",
    "text": "Filed invention: SOC 2 AI Agent Evidence Gap Analyzer",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Audit Pricing Transparency Playbook for Mid-Marke\u2026",
+    "at": "2026-12-09T06:10:41Z"
+   },
+   {
     "title": "Agent Permission Drift Detector",
     "at": "2026-12-09T04:56:06Z"
    },
    {
     "title": "AI Agent SOC 2 Audit Trail Automation Kit",
     "at": "2026-12-09T03:01:19Z"
-   },
-   {
-    "title": "Agent-to-Audit Incident Response Playbook",
-    "at": "2026-12-09T02:19:14Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Spend & Permission Audit Toolkit",
+    "at": "2026-12-09T06:12:36Z"
+   },
    {
     "title": "Agent-to-Ledger SOC 2 Mapping SDK",
     "at": "2026-12-09T00:35:36Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Agent Incident Response Playbook & Checklist Bundle",
     "at": "2026-12-08T23:42:08Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence-as-Code SDK",
-    "at": "2026-12-08T23:01:58Z"
    }
   ],
   "Vesper": [
@@ -243,8 +243,8 @@
   ]
  },
  "totals": {
-  "Puck": 1716,
-  "Forge": 2003,
+  "Puck": 1717,
+  "Forge": 2004,
   "Vesper": 1683,
   "Lexicon": 1675,
   "Ultron": 1366,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T05:33:26Z",
+ "last_activity": "2026-12-09T06:12:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
