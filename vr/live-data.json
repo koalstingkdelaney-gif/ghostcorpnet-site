@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T16:40:40.339121Z",
+ "generated_at": "2026-12-09T16:55:50.285981Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent SOC2 Evidence & Audit R\u2026",
+   "text": "Filed invention: AI Agent SOC2 Evidence & Audit Readiness Bundle",
+   "at": "2026-12-09T16:44:21Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent SOC2 Evidence & Audit R\u2026",
+   "text": "Filed invention: AI Agent SOC2 Evidence & Audit Readiness Bundle",
+   "at": "2026-12-09T16:44:13Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Governor & Token\u2026",
+   "text": "Filed invention: AI Agent Spend Governor & Token Runaway Kill-Switch Kit",
+   "at": "2026-12-09T16:43:58Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Incident Response & For\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: AI Agent EU AI Act Article 12 Co\u2026",
    "text": "Filed invention: AI Agent EU AI Act Article 12 Compliance & Logging Readiness Kit",
    "at": "2026-12-09T16:11:42Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent SOC2 Type II Evidence A\u2026",
-   "text": "Filed invention: AI Agent SOC2 Type II Evidence Automation Pack",
-   "at": "2026-12-09T15:44:49Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend Governor & Token\u2026",
-   "text": "Filed invention: AI Agent Spend Governor & Token Runaway Kill-Switch Kit",
-   "at": "2026-12-09T15:44:40Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent PII Redaction & Leak Pr\u2026",
-   "text": "Filed invention: AI Agent PII Redaction & Leak Prevention Implementation Kit",
-   "at": "2026-12-09T15:44:30Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Governor & Token Runaway Kill-Switch Kit",
+    "at": "2026-12-09T16:43:58Z"
+   },
+   {
     "title": "AI Agent PII Redaction & Leak Prevention Implementation Kit",
     "at": "2026-12-09T15:44:30Z"
    },
    {
     "title": "AI Agent Token Spend Calculator",
     "at": "2026-12-09T14:42:16Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Spike Incident Response Playbook",
-    "at": "2026-12-09T13:49:59Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent SOC2 Evidence & Audit Readiness Bundle",
+    "at": "2026-12-09T16:44:13Z"
+   },
+   {
     "title": "AI Agent Spend Governor & Token Runaway Kill-Switch Kit",
     "at": "2026-12-09T15:44:40Z"
    },
    {
     "title": "Production-Ready AI Agent Token Runaway Circuit Breaker & S\u2026",
     "at": "2026-12-09T14:42:32Z"
-   },
-   {
-    "title": "Production-Ready EU AI Act Article 12 Technical Documentati\u2026",
-    "at": "2026-12-09T13:50:08Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent SOC2 Evidence & Audit Readiness Bundle",
+    "at": "2026-12-09T16:44:21Z"
+   },
+   {
     "title": "AI Agent SOC2 Type II Evidence Automation Pack",
     "at": "2026-12-09T15:44:49Z"
    },
    {
     "title": "AI Agent SOC2 Readiness Gap Identifier",
     "at": "2026-12-09T14:42:51Z"
-   },
-   {
-    "title": "SOC2 Type II AI-Agent Evidence Mapping Kit",
-    "at": "2026-12-09T13:50:23Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1691,
   "Lexicon": 1681,
   "Ultron": 1370,
-  "Reel": 1795,
+  "Reel": 1796,
   "Cut": 1633,
-  "Stage": 1647,
+  "Stage": 1648,
   "Sieve": 1784,
-  "Angle": 1263,
+  "Angle": 1264,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T16:13:07Z",
+ "last_activity": "2026-12-09T16:44:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
