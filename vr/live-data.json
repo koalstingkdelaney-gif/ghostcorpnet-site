@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T14:01:06.998126Z",
+ "generated_at": "2026-12-09T14:24:40.165835Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production-Ready AI Agent Tool-C\u2026",
+   "text": "Filed invention: Production-Ready AI Agent Tool-Call Access Control & Least-Privilege Policy Kit",
+   "at": "2026-12-09T14:11:42Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production-Ready EU AI Act Artic\u2026",
+   "text": "Filed invention: Production-Ready EU AI Act Article 12 Automated Logging & Audit Pack for Python Agents",
+   "at": "2026-12-09T14:11:33Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Logging & Audit Pack for Python Agents",
+   "at": "2026-12-09T14:10:57Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production-Ready Async Python Ag\u2026",
+   "text": "Filed invention: Production-Ready Async Python Agent Token Runaway Circuit Breaker",
+   "at": "2026-12-09T14:10:49Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Token Runaway In\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Runaway Incident Response & Containment Kit",
+   "at": "2026-12-09T14:10:31Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC2 Type II AI-Agent Evidence M\u2026",
@@ -36,36 +66,6 @@
    "at": "2026-12-09T13:30:23Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Production-Ready Async AI Agent\u2026",
-   "text": "Filed invention: Production-Ready Async AI Agent Circuit Breaker Middleware Kit",
-   "at": "2026-12-09T13:19:17Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Cost-Spike I\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Spike Incident Response Playbook",
-   "at": "2026-12-09T13:19:06Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production-Ready SOC2 AI-Agent A\u2026",
-   "text": "Filed invention: Production-Ready SOC2 AI-Agent Access Control Policy Pack",
-   "at": "2026-12-09T13:18:40Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Fail-Safe Ci\u2026",
-   "text": "Filed invention: Autonomous AI Agent Fail-Safe Circuit-Breaker Middleware Kit",
-   "at": "2026-12-09T13:18:35Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Cyber-Insurance Proof Pack",
-   "at": "2026-12-09T13:18:15Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Cyber Insurance Claim Evidence Pack",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Multi-Agent LLM Token Runaway Incident Response & Containme\u2026",
+    "at": "2026-12-09T14:10:31Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt-Injection Cyber-Insurance Proof\u2026",
     "at": "2026-12-09T13:18:15Z"
    },
    {
     "title": "Autonomous AI Agent Prompt-Injection Forensic & Insurance C\u2026",
     "at": "2026-12-09T11:38:25Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Sanitizer and Output S\u2026",
-    "at": "2026-12-09T09:41:11Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production-Ready Async Python Agent Token Runaway Circuit B\u2026",
+    "at": "2026-12-09T14:10:49Z"
+   },
    {
     "title": "Autonomous AI Agent Fail-Safe Circuit-Breaker Middleware Kit",
     "at": "2026-12-09T13:18:35Z"
@@ -95,13 +99,13 @@
    {
     "title": "Autonomous AI Agent Production Readiness & Fail-Safe Integr\u2026",
     "at": "2026-12-09T12:16:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent Egress Token-Bucket and Spend-Cap Middl\u2026",
-    "at": "2026-12-09T11:38:33Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 12 Automated Logging & Audit Pack for Pyt\u2026",
+    "at": "2026-12-09T14:10:57Z"
+   },
    {
     "title": "Production-Ready SOC2 AI-Agent Access Control Policy Pack",
     "at": "2026-12-09T13:18:40Z"
@@ -109,10 +113,6 @@
    {
     "title": "EU AI Act Technical Readiness and Incident-Response Playboo\u2026",
     "at": "2026-12-09T12:16:23Z"
-   },
-   {
-    "title": "Multi-Tenant LLM Cost Allocation and Token Accounting Engine",
-    "at": "2026-12-09T11:38:36Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Production-Ready EU AI Act Article 12 Automated Logging & A\u2026",
+    "at": "2026-12-09T14:11:33Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Spike Incident Response Playbook",
     "at": "2026-12-09T13:19:06Z"
    },
    {
     "title": "Autonomous AI Agent Model-Drift & Cost-Overrun Incident Res\u2026",
     "at": "2026-12-09T12:16:36Z"
-   },
-   {
-    "title": "EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
-    "at": "2026-12-09T11:38:45Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Production-Ready AI Agent Tool-Call Access Control & Least-\u2026",
+    "at": "2026-12-09T14:11:42Z"
+   },
+   {
     "title": "Production-Ready Async AI Agent Circuit Breaker Middleware\u2026",
     "at": "2026-12-09T13:19:17Z"
    },
    {
     "title": "Autonomous AI Agent Prompt-Injection Forensic & Cyber Insur\u2026",
     "at": "2026-12-09T12:16:49Z"
-   },
-   {
-    "title": "Production-Ready LLM Gateway Token-Bucket Rate Limiter & Sp\u2026",
-    "at": "2026-12-09T11:38:52Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1721,
-  "Forge": 2010,
-  "Vesper": 1689,
+  "Puck": 1722,
+  "Forge": 2011,
+  "Vesper": 1690,
   "Lexicon": 1679,
   "Ultron": 1370,
   "Reel": 1793,
-  "Cut": 1631,
+  "Cut": 1632,
   "Stage": 1645,
-  "Sieve": 1781,
+  "Sieve": 1782,
   "Angle": 1261,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T13:50:23Z",
+ "last_activity": "2026-12-09T14:11:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
