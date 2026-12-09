@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T20:56:28.697786Z",
+ "generated_at": "2026-12-09T21:11:38.671462Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent SOC2 Audit-Ready Eviden\u2026",
+   "text": "Filed invention: AI Agent SOC2 Audit-Ready Evidence Pack",
+   "at": "2026-12-09T21:03:20Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent SOC2 Evidence Bridge",
+   "text": "Filed invention: AI Agent SOC2 Evidence Bridge",
+   "at": "2026-12-09T21:02:11Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: SOC2 AI-Agent Policy & Complianc\u2026",
@@ -48,22 +60,10 @@
    "at": "2026-12-09T20:27:01Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Guard: Enterprise Audit Tr\u2026",
-   "text": "Filed invention: Agent-Guard: Enterprise Audit Trail Kit",
-   "at": "2026-12-09T20:21:01Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent-Guard: CI/CD Compliance Mi\u2026",
    "text": "Filed invention: Agent-Guard: CI/CD Compliance Middleware",
    "at": "2026-12-09T20:20:56Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-Guard: CI/CD Compliance Mi\u2026",
-   "text": "Filed invention: Agent-Guard: CI/CD Compliance Middleware",
-   "at": "2026-12-09T20:20:30Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent SOC2 Evidence Bridge",
+    "at": "2026-12-09T21:02:11Z"
+   },
+   {
     "title": "Agent-Guard: CI/CD Compliance Middleware",
     "at": "2026-12-09T20:20:30Z"
    },
    {
     "title": "Agent-Ops: CI/CD Circuit Breaker & Compliance Kit",
     "at": "2026-12-09T19:18:35Z"
-   },
-   {
-    "title": "AI Agent Kill-Switch & Quarantine CLI",
-    "at": "2026-12-09T18:36:37Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent SOC2 Audit-Ready Evidence Pack",
+    "at": "2026-12-09T21:03:20Z"
+   },
+   {
     "title": "Agent-Guard: Enterprise Audit Trail Kit",
     "at": "2026-12-09T20:21:01Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Incident Logging & Reportin\u2026",
     "at": "2026-12-09T19:18:54Z"
-   },
-   {
-    "title": "Agent\u2011Guard: EU AI Act Incident Response & Quarantine Suite",
-    "at": "2026-12-09T18:38:55Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1695,
   "Lexicon": 1685,
   "Ultron": 1370,
-  "Reel": 1800,
+  "Reel": 1801,
   "Cut": 1638,
   "Stage": 1652,
   "Sieve": 1789,
-  "Angle": 1268,
+  "Angle": 1269,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T20:28:43Z",
+ "last_activity": "2026-12-09T21:03:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
