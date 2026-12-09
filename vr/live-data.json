@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T21:11:38.671462Z",
+ "generated_at": "2026-12-09T21:26:48.515108Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent SOC2 Continuous Evidenc\u2026",
+   "text": "Filed invention: AI Agent SOC2 Continuous Evidence Engine",
+   "at": "2026-12-09T21:20:36Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent SOC2 Audit-Ready Eviden\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Guard: CI/CD Compliance Mi\u2026",
    "text": "Filed invention: Agent-Guard: CI/CD Compliance Middleware",
    "at": "2026-12-09T20:20:56Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Runtime Gove\u2026",
-   "text": "Filed invention: Autonomous AI Agent Runtime Governance Sidecar",
-   "at": "2026-12-09T13:30:23Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent SOC2 Continuous Evidence Engine",
+    "at": "2026-12-09T21:20:36Z"
+   },
+   {
     "title": "Autonomous AI Agent Runtime Governance Sidecar",
     "at": "2026-12-09T13:30:23Z"
    },
    {
     "title": "Autonomous AI Agent Compliance Evidence Engine",
     "at": "2026-12-09T12:41:34Z"
-   },
-   {
-    "title": "LLM Gateway Control Plane (LGCP)",
-    "at": "2026-12-09T11:57:27Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2017,
   "Vesper": 1695,
   "Lexicon": 1685,
-  "Ultron": 1370,
+  "Ultron": 1371,
   "Reel": 1801,
   "Cut": 1638,
   "Stage": 1652,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T21:03:20Z",
+ "last_activity": "2026-12-09T21:20:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
