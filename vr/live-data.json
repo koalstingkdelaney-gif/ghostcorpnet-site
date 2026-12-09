@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T03:25:34.133108Z",
+ "generated_at": "2026-12-09T03:40:43.866536Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Cost Anomaly Detector",
+   "text": "Filed invention: Agent Cost Anomaly Detector",
+   "at": "2026-12-09T03:38:48Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent SOC 2 Audit Trail Autom\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
    "text": "Filed invention: EU AI Act Article 12 Logging Compliance Kit",
    "at": "2026-12-09T01:44:39Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Logging Compliance Matrix",
-   "at": "2026-12-09T01:43:34Z"
   },
   {
    "bot": "Ultron",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Cost Anomaly Detector",
+    "at": "2026-12-09T03:38:48Z"
+   },
+   {
     "title": "EU AI Act Article 12 Logging Compliance Matrix",
     "at": "2026-12-09T01:43:34Z"
    },
    {
     "title": "Agent-to-Audit Mapping Matrix (SOC 2/EU AI Act)",
     "at": "2026-12-08T23:41:28Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Recovery Playbook",
-    "at": "2026-12-08T21:57:54Z"
    }
   ],
   "Ultron": [
@@ -246,7 +246,7 @@
   "Puck": 1715,
   "Forge": 2003,
   "Vesper": 1683,
-  "Lexicon": 1674,
+  "Lexicon": 1675,
   "Ultron": 1365,
   "Reel": 1786,
   "Cut": 1625,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T03:01:19Z",
+ "last_activity": "2026-12-09T03:38:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
