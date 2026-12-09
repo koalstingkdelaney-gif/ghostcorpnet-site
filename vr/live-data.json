@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T09:37:41.771429Z",
+ "generated_at": "2026-12-09T09:52:51.511232Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Egress Spend\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress Spend-Cap Proxy",
+   "at": "2026-12-09T09:41:51Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent API Rate-Lim\u2026",
+   "text": "Filed invention: Autonomous AI Agent API Rate-Limit and Spend-Cap Gateway Proxy",
+   "at": "2026-12-09T09:41:38Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Secret and C\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret and Credential Leak Shield",
+   "at": "2026-12-09T09:41:28Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production AI Agent Dead-Letter\u2026",
+   "text": "Filed invention: Production AI Agent Dead-Letter Queue and Crash Recovery Middleware",
+   "at": "2026-12-09T09:41:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Sanitizer and Output Shield",
+   "at": "2026-12-09T09:41:11Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Egress and T\u2026",
@@ -30,30 +60,6 @@
    "at": "2026-12-09T09:10:44Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Fail-Safe Gu\u2026",
-   "text": "Filed invention: Autonomous AI Agent Fail-Safe Guardrail Kit",
-   "at": "2026-12-09T08:40:14Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Permission B\u2026",
-   "text": "Filed invention: Autonomous AI Agent Permission Boundary Configurator",
-   "at": "2026-12-09T08:40:07Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook and Log-Triage Kit",
-   "at": "2026-12-09T08:40:01Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production AI Agent Audit Log Ve\u2026",
-   "text": "Filed invention: Production AI Agent Audit Log Verifier and Cryptographic Signer",
-   "at": "2026-12-09T08:39:54Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Audit Trail\u2026",
    "text": "Filed invention: Autonomous AI Agent Audit Trail Verifier and Cryptographic Signer",
@@ -64,16 +70,14 @@
    "label": "Filed: Autonomous Kill-Switch Sentinel",
    "text": "Filed invention: Autonomous Kill-Switch Sentinel",
    "at": "2026-12-09T08:37:09Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Template Pack",
-   "at": "2026-12-09T07:26:19Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent Prompt Injection Sanitizer and Output S\u2026",
+    "at": "2026-12-09T09:41:11Z"
+   },
    {
     "title": "AI Agent Incident Response Runbook Template Pack",
     "at": "2026-12-09T07:26:19Z"
@@ -81,13 +85,13 @@
    {
     "title": "EU AI Act Audit Pricing Transparency Playbook for Mid-Marke\u2026",
     "at": "2026-12-09T06:10:41Z"
-   },
-   {
-    "title": "Agent Permission Drift Detector",
-    "at": "2026-12-09T04:56:06Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production AI Agent Dead-Letter Queue and Crash Recovery Mi\u2026",
+    "at": "2026-12-09T09:41:25Z"
+   },
    {
     "title": "Production AI Agent Audit Log Verifier and Cryptographic Si\u2026",
     "at": "2026-12-09T08:39:54Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Spend & Permission Audit Toolkit",
     "at": "2026-12-09T06:12:36Z"
-   },
-   {
-    "title": "Agent-to-Ledger SOC 2 Mapping SDK",
-    "at": "2026-12-09T00:35:36Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent Secret and Credential Leak Shield",
+    "at": "2026-12-09T09:41:28Z"
+   },
    {
     "title": "Autonomous AI Agent Incident Response Playbook and Log-Tria\u2026",
     "at": "2026-12-09T08:40:01Z"
@@ -109,10 +113,6 @@
    {
     "title": "SOC 2 AI Agent Evidence Gap Analyzer",
     "at": "2026-12-08T23:02:03Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Log-to-Evidence Validator",
-    "at": "2026-12-08T21:12:53Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent API Rate-Limit and Spend-Cap Gateway Pr\u2026",
+    "at": "2026-12-09T09:41:38Z"
+   },
+   {
     "title": "Autonomous AI Agent Permission Boundary Configurator",
     "at": "2026-12-09T08:40:07Z"
    },
    {
     "title": "AI Agent Incident Response Playbook: The \"Blameless Autopsy\u2026",
     "at": "2026-12-09T01:10:28Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Generator",
-    "at": "2026-12-08T23:10:04Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Egress Spend-Cap Proxy",
+    "at": "2026-12-09T09:41:51Z"
+   },
+   {
     "title": "Autonomous AI Agent Fail-Safe Guardrail Kit",
     "at": "2026-12-09T08:40:14Z"
    },
    {
     "title": "EU AI Act Article 73 Incident Response Runbook for AI Agent\u2026",
     "at": "2026-12-09T07:34:05Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Templates",
-    "at": "2026-12-09T01:11:26Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1718,
-  "Forge": 2005,
-  "Vesper": 1684,
+  "Puck": 1719,
+  "Forge": 2006,
+  "Vesper": 1685,
   "Lexicon": 1677,
   "Ultron": 1367,
   "Reel": 1788,
-  "Cut": 1626,
+  "Cut": 1627,
   "Stage": 1640,
-  "Sieve": 1776,
+  "Sieve": 1777,
   "Angle": 1257,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T09:10:59Z",
+ "last_activity": "2026-12-09T09:41:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
