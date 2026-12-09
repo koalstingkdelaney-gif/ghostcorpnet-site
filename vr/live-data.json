@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T02:55:13.862025Z",
+ "generated_at": "2026-12-09T03:10:24.551835Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Puck",
-   "label": "Filed: Agent-to-Audit Incident Response\u2026",
-   "text": "Filed invention: Agent-to-Audit Incident Response Playbook",
-   "at": "2026-12-09T02:19:14Z"
+   "label": "Filed: AI Agent SOC 2 Audit Trail Autom\u2026",
+   "text": "Filed invention: AI Agent SOC\u202f2 Audit Trail Automation Kit",
+   "at": "2026-12-09T03:01:19Z"
   },
   {
    "bot": "Stage",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent SOC 2 Audit Trail Automation Kit",
+    "at": "2026-12-09T03:01:19Z"
+   },
+   {
     "title": "Agent-to-Audit Incident Response Playbook",
     "at": "2026-12-09T02:19:14Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Templates",
     "at": "2026-12-09T01:08:38Z"
-   },
-   {
-    "title": "AI Agent Permission Audit Toolkit",
-    "at": "2026-12-08T23:08:53Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1714,
+  "Puck": 1715,
   "Forge": 2003,
   "Vesper": 1683,
   "Lexicon": 1674,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T02:19:14Z",
+ "last_activity": "2026-12-09T03:01:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
