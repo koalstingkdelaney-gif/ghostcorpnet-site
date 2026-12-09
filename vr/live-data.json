@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T11:05:18.670269Z",
+ "generated_at": "2026-12-09T11:20:26.036999Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Egress Contr\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress Control Plane",
+   "at": "2026-12-09T11:08:16Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Egress Contr\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress Control Plane",
+   "at": "2026-12-09T11:08:09Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Egress Contr\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress Control Plane",
+   "at": "2026-12-09T11:07:59Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent EU AI Act Hi\u2026",
@@ -42,28 +60,10 @@
    "at": "2026-12-09T10:37:12Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent EU AI Act Hi\u2026",
-   "text": "Filed invention: Autonomous AI Agent EU AI Act High-Risk System Technical Documentation and Conformity Kit",
-   "at": "2026-12-09T10:06:27Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Egress Spend\u2026",
-   "text": "Filed invention: Autonomous AI Agent Egress Spend-Cap and Rate-Limit Proxy Kit",
-   "at": "2026-12-09T10:06:19Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt Injection Sanitizer and Output Shield",
    "at": "2026-12-09T09:41:11Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Egress and T\u2026",
-   "text": "Filed invention: Autonomous AI Agent Egress and Token-Spend Hard-Cap Middleware",
-   "at": "2026-12-09T09:10:59Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Egress Control Plane",
+    "at": "2026-12-09T11:07:59Z"
+   },
+   {
     "title": "Autonomous AI Agent Egress Spend-Cap and Rate-Limit Proxy K\u2026",
     "at": "2026-12-09T10:06:19Z"
    },
    {
     "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
     "at": "2026-12-09T09:10:44Z"
-   },
-   {
-    "title": "Autonomous AI Agent Sandbox Egress Firewall Kit",
-    "at": "2026-12-09T08:09:15Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Egress Control Plane",
+    "at": "2026-12-09T11:08:09Z"
+   },
+   {
     "title": "Autonomous AI Agent EU AI Act High-Risk System Technical Do\u2026",
     "at": "2026-12-09T10:06:27Z"
    },
    {
     "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
     "at": "2026-12-09T09:10:53Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budget Governor and Spend-Cap Middleware",
-    "at": "2026-12-09T08:09:22Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Egress Control Plane",
+    "at": "2026-12-09T11:08:16Z"
+   },
+   {
     "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
     "at": "2026-12-09T09:10:59Z"
    },
    {
     "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
     "at": "2026-12-09T08:09:31Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence-as-Code Middleware",
-    "at": "2026-12-08T21:59:18Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1686,
   "Lexicon": 1678,
   "Ultron": 1367,
-  "Reel": 1789,
+  "Reel": 1790,
   "Cut": 1628,
-  "Stage": 1641,
+  "Stage": 1642,
   "Sieve": 1778,
-  "Angle": 1257,
+  "Angle": 1258,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T10:37:35Z",
+ "last_activity": "2026-12-09T11:08:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
