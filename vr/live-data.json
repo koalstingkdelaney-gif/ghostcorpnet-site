@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T17:56:47.076623Z",
+ "generated_at": "2026-12-09T18:18:55.170700Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Compliance Readiness Au\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Auditor",
+   "at": "2026-12-09T18:05:57Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Guard: EU AI Act Complianc\u2026",
+   "text": "Filed invention: Agent-Guard: EU AI Act Compliance & Quarantine Suite",
+   "at": "2026-12-09T18:05:47Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-09T18:05:23Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Token-Spend Predictor &\u2026",
+   "text": "Filed invention: AI Agent Token-Spend Predictor & Governor",
+   "at": "2026-12-09T18:05:02Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Guard: EU AI Act Incident\u2026",
+   "text": "Filed invention: Agent-Guard: EU AI Act Incident Response & Logging Suite",
+   "at": "2026-12-09T18:04:56Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent SOC2 Evidence Auto\u2011Coll\u2026",
@@ -30,40 +60,10 @@
    "at": "2026-12-09T17:47:59Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent SOC2 Evidence Auto-Coll\u2026",
-   "text": "Filed invention: AI Agent SOC2 Evidence Auto-Collector",
-   "at": "2026-12-09T17:16:36Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response & Rec\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Recovery Playbook",
-   "at": "2026-12-09T17:16:26Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Log-to-Ledger Integrity\u2026",
    "text": "Filed invention: AI Agent Log-to-Ledger Integrity Middleware",
    "at": "2026-12-09T17:16:16Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Hash-Chain Integrity Va\u2026",
-   "text": "Filed invention: AI Agent Hash-Chain Integrity Validator",
-   "at": "2026-12-09T17:16:12Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Cost-Leak Exposure Calc\u2026",
-   "text": "Filed invention: AI Agent Cost-Leak Exposure Calculator",
-   "at": "2026-12-09T17:14:33Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent EU AI Act Article 12 Co\u2026",
-   "text": "Filed invention: AI Agent EU AI Act Article 12 Compliance & Logging Readiness Kit",
-   "at": "2026-12-09T16:11:42Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Guard: EU AI Act Incident Response & Logging Suite",
+    "at": "2026-12-09T18:04:56Z"
+   },
+   {
     "title": "AI Agent Cost-Leak Exposure Calculator",
     "at": "2026-12-09T17:14:33Z"
    },
    {
     "title": "Multi-Agent System \"SOC2 Evidence-Ready\" Documentation Boil\u2026",
     "at": "2026-12-09T15:13:09Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Runaway Incident Response & Containme\u2026",
-    "at": "2026-12-09T14:10:31Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-09T18:05:23Z"
+   },
    {
     "title": "AI Agent Hash-Chain Integrity Validator",
     "at": "2026-12-09T17:16:12Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Agent Audit Log Tamper-Proof Vault & Integrity Kit",
     "at": "2026-12-09T16:12:02Z"
-   },
-   {
-    "title": "Production-Ready AI Agent Output PII Redaction & Leak Preve\u2026",
-    "at": "2026-12-09T15:13:21Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Token-Spend Predictor & Governor",
+    "at": "2026-12-09T18:05:02Z"
+   },
+   {
     "title": "AI Agent EU AI Act Article 12 Compliance & Logging Readines\u2026",
     "at": "2026-12-09T16:11:42Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Logging & Audit Trail Pack f\u2026",
     "at": "2026-12-09T15:13:17Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt-Injection Forensic & Cyber Insur\u2026",
-    "at": "2026-12-09T12:16:04Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Guard: EU AI Act Compliance & Quarantine Suite",
+    "at": "2026-12-09T18:05:47Z"
+   },
+   {
     "title": "AI Agent Incident Response & Recovery Playbook",
     "at": "2026-12-09T17:16:26Z"
    },
    {
     "title": "AI Agent SOC2 Evidence & Audit Readiness Bundle",
     "at": "2026-12-09T16:12:59Z"
-   },
-   {
-    "title": "Production-Ready EU AI Act Article 12 Automated Logging & A\u2026",
-    "at": "2026-12-09T14:11:33Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Compliance Readiness Auditor",
+    "at": "2026-12-09T18:05:57Z"
+   },
+   {
     "title": "AI Agent SOC2 Evidence Auto-Collector",
     "at": "2026-12-09T17:16:36Z"
    },
    {
     "title": "AI Agent Incident Response & Forensic Playbook Kit",
     "at": "2026-12-09T16:13:07Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Forensic Audit Playbook for SO\u2026",
-    "at": "2026-12-09T15:13:45Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1724,
-  "Forge": 2014,
+  "Puck": 1725,
+  "Forge": 2015,
   "Vesper": 1692,
-  "Lexicon": 1681,
+  "Lexicon": 1682,
   "Ultron": 1370,
   "Reel": 1797,
-  "Cut": 1634,
+  "Cut": 1635,
   "Stage": 1649,
-  "Sieve": 1785,
+  "Sieve": 1786,
   "Angle": 1265,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T17:48:54Z",
+ "last_activity": "2026-12-09T18:05:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
