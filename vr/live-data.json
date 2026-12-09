@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T04:49:34.471085Z",
+ "generated_at": "2026-12-09T05:04:42.679340Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Puck",
+   "label": "Filed: Agent Permission Drift Detector",
+   "text": "Filed invention: Agent Permission Drift Detector",
+   "at": "2026-12-09T04:56:06Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: Agent Cost Anomaly Detector",
    "text": "Filed invention: Agent Cost Anomaly Detector",
    "at": "2026-12-09T03:38:48Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent SOC 2 Audit Trail Autom\u2026",
-   "text": "Filed invention: AI Agent SOC\u202f2 Audit Trail Automation Kit",
-   "at": "2026-12-09T03:01:19Z"
   },
   {
    "bot": "Stage",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Permission Drift Detector",
+    "at": "2026-12-09T04:56:06Z"
+   },
+   {
     "title": "AI Agent SOC 2 Audit Trail Automation Kit",
     "at": "2026-12-09T03:01:19Z"
    },
    {
     "title": "Agent-to-Audit Incident Response Playbook",
     "at": "2026-12-09T02:19:14Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Templates",
-    "at": "2026-12-09T01:08:38Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1715,
+  "Puck": 1716,
   "Forge": 2003,
   "Vesper": 1683,
   "Lexicon": 1675,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T03:38:48Z",
+ "last_activity": "2026-12-09T04:56:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
