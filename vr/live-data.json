@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T13:15:38.561892Z",
+ "generated_at": "2026-12-09T13:30:48.098677Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Runtime Gove\u2026",
+   "text": "Filed invention: Autonomous AI Agent Runtime Governance Sidecar",
+   "at": "2026-12-09T13:30:23Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production-Ready Async AI Agent\u2026",
+   "text": "Filed invention: Production-Ready Async AI Agent Circuit Breaker Middleware Kit",
+   "at": "2026-12-09T13:19:17Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Cost-Spike I\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Spike Incident Response Playbook",
+   "at": "2026-12-09T13:19:06Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production-Ready SOC2 AI-Agent A\u2026",
+   "text": "Filed invention: Production-Ready SOC2 AI-Agent Access Control Policy Pack",
+   "at": "2026-12-09T13:18:40Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Fail-Safe Ci\u2026",
+   "text": "Filed invention: Autonomous AI Agent Fail-Safe Circuit-Breaker Middleware Kit",
+   "at": "2026-12-09T13:18:35Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Cyber-Insurance Proof Pack",
+   "at": "2026-12-09T13:18:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Compliance Audit-Readin\u2026",
@@ -30,50 +66,18 @@
    "at": "2026-12-09T12:47:23Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Compliance E\u2026",
-   "text": "Filed invention: Autonomous AI Agent Compliance Evidence Engine",
-   "at": "2026-12-09T12:41:34Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Cyber Insurance Claim Evidence Pack",
-   "at": "2026-12-09T12:16:49Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Model-Drift\u2026",
-   "text": "Filed invention: Autonomous AI Agent Model-Drift & Cost-Overrun Incident Response Playbook",
-   "at": "2026-12-09T12:16:36Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Technical Readiness an\u2026",
-   "text": "Filed invention: EU AI Act Technical Readiness and Incident-Response Playbook for Mid-Market SaaS CTOs",
-   "at": "2026-12-09T12:16:23Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Production R\u2026",
-   "text": "Filed invention: Autonomous AI Agent Production Readiness & Fail-Safe Integration Kit",
-   "at": "2026-12-09T12:16:15Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Cyber Insurance Claim Evidence Pack",
    "at": "2026-12-09T12:16:04Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Insurance Claim Evidence Pack",
-   "at": "2026-12-09T11:38:25Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent Prompt-Injection Cyber-Insurance Proof\u2026",
+    "at": "2026-12-09T13:18:15Z"
+   },
    {
     "title": "Autonomous AI Agent Prompt-Injection Forensic & Insurance C\u2026",
     "at": "2026-12-09T11:38:25Z"
@@ -81,13 +85,13 @@
    {
     "title": "Autonomous AI Agent Prompt Injection Sanitizer and Output S\u2026",
     "at": "2026-12-09T09:41:11Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook Template Pack",
-    "at": "2026-12-09T07:26:19Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Fail-Safe Circuit-Breaker Middleware Kit",
+    "at": "2026-12-09T13:18:35Z"
+   },
    {
     "title": "Autonomous AI Agent Production Readiness & Fail-Safe Integr\u2026",
     "at": "2026-12-09T12:16:15Z"
@@ -95,13 +99,13 @@
    {
     "title": "Autonomous AI Agent Egress Token-Bucket and Spend-Cap Middl\u2026",
     "at": "2026-12-09T11:38:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Egress Spend-Cap and Rate-Limit Middlew\u2026",
-    "at": "2026-12-09T10:37:17Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production-Ready SOC2 AI-Agent Access Control Policy Pack",
+    "at": "2026-12-09T13:18:40Z"
+   },
    {
     "title": "EU AI Act Technical Readiness and Incident-Response Playboo\u2026",
     "at": "2026-12-09T12:16:23Z"
@@ -109,10 +113,6 @@
    {
     "title": "Multi-Tenant LLM Cost Allocation and Token Accounting Engine",
     "at": "2026-12-09T11:38:36Z"
-   },
-   {
-    "title": "Autonomous AI Agent Budget and Egress Spend-Cap Middleware\u2026",
-    "at": "2026-12-09T10:37:22Z"
    }
   ],
   "Lexicon": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Runtime Governance Sidecar",
+    "at": "2026-12-09T13:30:23Z"
+   },
+   {
     "title": "Autonomous AI Agent Compliance Evidence Engine",
     "at": "2026-12-09T12:41:34Z"
    },
    {
     "title": "LLM Gateway Control Plane (LGCP)",
     "at": "2026-12-09T11:57:27Z"
-   },
-   {
-    "title": "Autonomous Kill-Switch Sentinel",
-    "at": "2026-12-09T08:37:09Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Cost-Spike Incident Response Playbook",
+    "at": "2026-12-09T13:19:06Z"
+   },
+   {
     "title": "Autonomous AI Agent Model-Drift & Cost-Overrun Incident Res\u2026",
     "at": "2026-12-09T12:16:36Z"
    },
    {
     "title": "EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
     "at": "2026-12-09T11:38:45Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt-Injection Shield and Verificatio\u2026",
-    "at": "2026-12-09T10:37:28Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Production-Ready Async AI Agent Circuit Breaker Middleware\u2026",
+    "at": "2026-12-09T13:19:17Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt-Injection Forensic & Cyber Insur\u2026",
     "at": "2026-12-09T12:16:49Z"
    },
    {
     "title": "Production-Ready LLM Gateway Token-Bucket Rate Limiter & Sp\u2026",
     "at": "2026-12-09T11:38:52Z"
-   },
-   {
-    "title": "Autonomous AI Agent EU AI Act High-Risk System Technical Do\u2026",
-    "at": "2026-12-09T10:37:35Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1720,
-  "Forge": 2009,
-  "Vesper": 1688,
+  "Puck": 1721,
+  "Forge": 2010,
+  "Vesper": 1689,
   "Lexicon": 1679,
-  "Ultron": 1369,
+  "Ultron": 1370,
   "Reel": 1792,
-  "Cut": 1630,
+  "Cut": 1631,
   "Stage": 1644,
-  "Sieve": 1780,
+  "Sieve": 1781,
   "Angle": 1260,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T12:47:59Z",
+ "last_activity": "2026-12-09T13:30:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
