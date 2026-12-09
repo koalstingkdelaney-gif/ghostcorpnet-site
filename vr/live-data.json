@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T08:06:25.122285Z",
+ "generated_at": "2026-12-09T08:21:37.143977Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Egress and T\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress and Token-Spend Hard-Cap Middleware",
+   "at": "2026-12-09T08:09:31Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
+   "text": "Filed invention: Multi-Agent LLM Budget Governor and Spend-Cap Middleware",
+   "at": "2026-12-09T08:09:22Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Sandbox Egre\u2026",
+   "text": "Filed invention: Autonomous AI Agent Sandbox Egress Firewall Kit",
+   "at": "2026-12-09T08:09:15Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 73 Incident Re\u2026",
@@ -42,18 +60,6 @@
    "at": "2026-12-09T05:33:26Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: The Blameless Autopsy: AI Agent\u2026",
-   "text": "Filed invention: The Blameless Autopsy: AI Agent Incident Response Kit",
-   "at": "2026-12-09T01:46:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Logging Compliance Kit",
-   "at": "2026-12-09T01:44:39Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook: The \"Blameless Autopsy\" Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: SOC 2 AI Agent Evidence Gap Anal\u2026",
    "text": "Filed invention: SOC 2 AI Agent Evidence Gap Analyzer",
    "at": "2026-12-08T23:02:03Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
-   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code Middleware",
-   "at": "2026-12-08T21:59:18Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Sandbox Egress Firewall Kit",
+    "at": "2026-12-09T08:09:15Z"
+   },
+   {
     "title": "EU AI Act Article 12 Logging Compliance Kit",
     "at": "2026-12-09T01:44:39Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook & Checklist Bundle",
     "at": "2026-12-08T23:42:17Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence-as-Code SDK",
-    "at": "2026-12-08T21:58:44Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent LLM Budget Governor and Spend-Cap Middleware",
+    "at": "2026-12-09T08:09:22Z"
+   },
+   {
     "title": "The Blameless Autopsy: AI Agent Incident Response Kit",
     "at": "2026-12-09T01:46:39Z"
    },
    {
     "title": "SOC 2 CC6.1 AI Agent Evidence Locker",
     "at": "2026-12-09T00:37:47Z"
-   },
-   {
-    "title": "Agent Runtime Evidence Locker",
-    "at": "2026-12-08T23:43:41Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
+    "at": "2026-12-09T08:09:31Z"
+   },
+   {
     "title": "SOC 2 AI Agent Evidence-as-Code Middleware",
     "at": "2026-12-08T21:59:18Z"
    },
    {
     "title": "SOC 2 AI Agent Evidence-as-Code SDK",
     "at": "2026-12-08T21:13:27Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence-as-Code Pipeline Bundle",
-    "at": "2026-12-08T20:10:08Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1683,
   "Lexicon": 1676,
   "Ultron": 1366,
-  "Reel": 1786,
+  "Reel": 1787,
   "Cut": 1625,
-  "Stage": 1638,
+  "Stage": 1639,
   "Sieve": 1775,
-  "Angle": 1255,
+  "Angle": 1256,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T07:34:05Z",
+ "last_activity": "2026-12-09T08:09:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
