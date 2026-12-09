@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T01:29:05.844939Z",
+ "generated_at": "2026-12-09T01:44:13.760692Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Logging Compliance Matrix",
+   "at": "2026-12-09T01:43:34Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Fleet Registry & Policy En\u2026",
+   "text": "Filed invention: Agent Fleet Registry & Policy Engine",
+   "at": "2026-12-09T01:31:05Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
@@ -48,12 +60,6 @@
    "at": "2026-12-08T23:42:17Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-to-Audit Mapping Matrix (S\u2026",
-   "text": "Filed invention: Agent-to-Audit Mapping Matrix (SOC 2/EU AI Act)",
-   "at": "2026-12-08T23:41:28Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: SOC 2 AI Agent Evidence Gap Anal\u2026",
    "text": "Filed invention: SOC 2 AI Agent Evidence Gap Analyzer",
@@ -64,12 +70,6 @@
    "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
    "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code Middleware",
    "at": "2026-12-08T21:59:18Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Evidence Fab\u2026",
-   "text": "Filed invention: AI Agent Compliance Evidence Fabric",
-   "at": "2026-12-08T21:22:21Z"
   }
  ],
  "outputs": {
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 12 Logging Compliance Matrix",
+    "at": "2026-12-09T01:43:34Z"
+   },
+   {
     "title": "Agent-to-Audit Mapping Matrix (SOC 2/EU AI Act)",
     "at": "2026-12-08T23:41:28Z"
    },
    {
     "title": "AI Agent Incident Response & Recovery Playbook",
     "at": "2026-12-08T21:57:54Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Audit Readiness Kit",
-    "at": "2026-12-08T21:12:29Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Agent Fleet Registry & Policy Engine",
+    "at": "2026-12-09T01:31:05Z"
+   },
    {
     "title": "AI Agent Compliance Evidence Fabric",
     "at": "2026-12-08T21:22:21Z"
@@ -137,10 +141,6 @@
    {
     "title": "SOC 2 Evidence Pipeline \u2014 Hosted Runtime & Adapter Marketpl\u2026",
     "at": "2026-12-08T20:34:13Z"
-   },
-   {
-    "title": "AI Agent Cost Governance Engine",
-    "at": "2026-12-08T18:49:20Z"
    }
   ],
   "Reel": [
@@ -246,8 +246,8 @@
   "Puck": 1713,
   "Forge": 2003,
   "Vesper": 1683,
-  "Lexicon": 1673,
-  "Ultron": 1364,
+  "Lexicon": 1674,
+  "Ultron": 1365,
   "Reel": 1785,
   "Cut": 1625,
   "Stage": 1637,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T01:11:26Z",
+ "last_activity": "2026-12-09T01:43:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
