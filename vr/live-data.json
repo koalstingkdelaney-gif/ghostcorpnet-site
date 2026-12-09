@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T00:58:45.837358Z",
+ "generated_at": "2026-12-09T01:13:55.732295Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Templates",
+   "at": "2026-12-09T01:11:26Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook: The \"Blameless Autopsy\" Kit",
+   "at": "2026-12-09T01:10:28Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Templates",
+   "at": "2026-12-09T01:08:38Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: SOC 2 CC6.1 AI Agent Evidence Lo\u2026",
@@ -36,28 +54,10 @@
    "at": "2026-12-08T23:41:28Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Audit Trail Generator",
-   "text": "Filed invention: AI Agent Audit Trail Generator",
-   "at": "2026-12-08T23:10:04Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Permission Audit Toolkit",
-   "text": "Filed invention: AI Agent Permission Audit Toolkit",
-   "at": "2026-12-08T23:08:53Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: SOC 2 AI Agent Evidence Gap Anal\u2026",
    "text": "Filed invention: SOC 2 AI Agent Evidence Gap Analyzer",
    "at": "2026-12-08T23:02:03Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: SOC 2 AI Agent Evidence-as-Code\u2026",
-   "text": "Filed invention: SOC 2 AI Agent Evidence-as-Code SDK",
-   "at": "2026-12-08T22:31:20Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-to-Human Handoff Protocol Templates",
+    "at": "2026-12-09T01:08:38Z"
+   },
+   {
     "title": "AI Agent Permission Audit Toolkit",
     "at": "2026-12-08T23:08:53Z"
    },
    {
     "title": "EU AI Act Risk-Level Classifier",
     "at": "2026-12-08T21:43:41Z"
-   },
-   {
-    "title": "AI Agent EU\u2011AI\u2011Act Incident\u2011Response Kit",
-    "at": "2026-12-08T20:02:27Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Playbook: The \"Blameless Autopsy\u2026",
+    "at": "2026-12-09T01:10:28Z"
+   },
+   {
     "title": "AI Agent Audit Trail Generator",
     "at": "2026-12-08T23:10:04Z"
    },
    {
     "title": "SOC 2 AI Agent Evidence-as-Code SDK",
     "at": "2026-12-08T22:30:40Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence-as-Code SDK",
-    "at": "2026-12-08T21:44:05Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-to-Human Handoff Protocol Templates",
+    "at": "2026-12-09T01:11:26Z"
+   },
+   {
     "title": "SOC 2 AI Agent Evidence-as-Code SDK",
     "at": "2026-12-08T22:31:20Z"
    },
    {
     "title": "AI Agent SOC 2 Remediation & Evidence SDK",
     "at": "2026-12-08T21:44:11Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence-as-Code Middleware",
-    "at": "2026-12-08T20:41:49Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1712,
+  "Puck": 1713,
   "Forge": 2003,
   "Vesper": 1683,
   "Lexicon": 1673,
   "Ultron": 1364,
   "Reel": 1785,
-  "Cut": 1624,
+  "Cut": 1625,
   "Stage": 1637,
-  "Sieve": 1773,
+  "Sieve": 1774,
   "Angle": 1255,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T00:37:47Z",
+ "last_activity": "2026-12-09T01:11:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
