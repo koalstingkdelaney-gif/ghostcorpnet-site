@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T21:57:08.214064Z",
+ "generated_at": "2026-12-09T22:12:18.471559Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Audit Failure Remediati\u2026",
+   "text": "Filed invention: AI Agent Audit Failure Remediation Playbook",
+   "at": "2026-12-09T22:08:00Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook (SOC2 & EU AI Act)",
+   "at": "2026-12-09T22:06:56Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Remediation & Complianc\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: AI Agent SOC2 Continuous Evidenc\u2026",
    "text": "Filed invention: AI Agent SOC2 Continuous Evidence Engine",
    "at": "2026-12-09T21:20:36Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent SOC2 Audit-Ready Eviden\u2026",
-   "text": "Filed invention: AI Agent SOC2 Audit-Ready Evidence Pack",
-   "at": "2026-12-09T21:03:20Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent SOC2 Evidence Bridge",
-   "text": "Filed invention: AI Agent SOC2 Evidence Bridge",
-   "at": "2026-12-09T21:02:11Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Playbook (SOC2 & EU AI Act)",
+    "at": "2026-12-09T22:06:56Z"
+   },
+   {
     "title": "AI Agent SOC2 Evidence Bridge",
     "at": "2026-12-09T21:02:11Z"
    },
    {
     "title": "Agent-Guard: CI/CD Compliance Middleware",
     "at": "2026-12-09T20:20:30Z"
-   },
-   {
-    "title": "Agent-Ops: CI/CD Circuit Breaker & Compliance Kit",
-    "at": "2026-12-09T19:18:35Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Audit Failure Remediation Playbook",
+    "at": "2026-12-09T22:08:00Z"
+   },
+   {
     "title": "AI Agent SOC2 Audit-Ready Evidence Pack",
     "at": "2026-12-09T21:03:20Z"
    },
    {
     "title": "Agent-Guard: Enterprise Audit Trail Kit",
     "at": "2026-12-09T20:21:01Z"
-   },
-   {
-    "title": "EU AI Act Article 12: Automated Incident Logging & Reportin\u2026",
-    "at": "2026-12-09T19:18:54Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1695,
   "Lexicon": 1686,
   "Ultron": 1371,
-  "Reel": 1801,
+  "Reel": 1802,
   "Cut": 1639,
   "Stage": 1652,
   "Sieve": 1790,
-  "Angle": 1269,
+  "Angle": 1270,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T21:36:07Z",
+ "last_activity": "2026-12-09T22:08:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
