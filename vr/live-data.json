@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T12:30:02.787175Z",
+ "generated_at": "2026-12-09T12:45:11.544045Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Compliance E\u2026",
+   "text": "Filed invention: Autonomous AI Agent Compliance Evidence Engine",
+   "at": "2026-12-09T12:41:34Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Incident-Response and\u2026",
    "text": "Filed invention: EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
    "at": "2026-12-09T12:09:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Gateway Control Plane (LGCP)",
-   "text": "Filed invention: LLM Gateway Control Plane (LGCP)",
-   "at": "2026-12-09T11:57:27Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Compliance Evidence Engine",
+    "at": "2026-12-09T12:41:34Z"
+   },
+   {
     "title": "LLM Gateway Control Plane (LGCP)",
     "at": "2026-12-09T11:57:27Z"
    },
    {
     "title": "Autonomous Kill-Switch Sentinel",
     "at": "2026-12-09T08:37:09Z"
-   },
-   {
-    "title": "AI Vendor Liability Shield",
-    "at": "2026-12-09T05:33:26Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2009,
   "Vesper": 1688,
   "Lexicon": 1679,
-  "Ultron": 1368,
+  "Ultron": 1369,
   "Reel": 1791,
   "Cut": 1630,
   "Stage": 1643,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T12:16:49Z",
+ "last_activity": "2026-12-09T12:41:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
