@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T11:50:45.079964Z",
+ "generated_at": "2026-12-09T12:05:55.088932Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Gateway Control Plane (LGCP)",
+   "text": "Filed invention: LLM Gateway Control Plane (LGCP)",
+   "at": "2026-12-09T11:57:27Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production-Ready LLM Gateway Tok\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt Injection Incident Post-Mortem and Remediation Playbook",
    "at": "2026-12-09T10:37:12Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Kill-Switch Sentinel",
-   "text": "Filed invention: Autonomous Kill-Switch Sentinel",
-   "at": "2026-12-09T08:37:09Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Gateway Control Plane (LGCP)",
+    "at": "2026-12-09T11:57:27Z"
+   },
+   {
     "title": "Autonomous Kill-Switch Sentinel",
     "at": "2026-12-09T08:37:09Z"
    },
    {
     "title": "AI Vendor Liability Shield",
     "at": "2026-12-09T05:33:26Z"
-   },
-   {
-    "title": "Agent Fleet Registry & Policy Engine",
-    "at": "2026-12-09T01:31:05Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2008,
   "Vesper": 1687,
   "Lexicon": 1678,
-  "Ultron": 1367,
+  "Ultron": 1368,
   "Reel": 1790,
   "Cut": 1629,
   "Stage": 1642,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T11:38:52Z",
+ "last_activity": "2026-12-09T11:57:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
