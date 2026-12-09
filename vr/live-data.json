@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T02:14:31.727116Z",
+ "generated_at": "2026-12-09T02:24:48.675478Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Audit Incident Response\u2026",
+   "text": "Filed invention: Agent-to-Audit Incident Response Playbook",
+   "at": "2026-12-09T02:19:14Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: The Blameless Autopsy: AI Agent\u2026",
@@ -48,12 +54,6 @@
    "at": "2026-12-09T01:10:28Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Templates",
-   "at": "2026-12-09T01:08:38Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-to-Ledger SOC 2 Mapping SDK",
    "text": "Filed invention: Agent-to-Ledger SOC 2 Mapping SDK",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-to-Audit Incident Response Playbook",
+    "at": "2026-12-09T02:19:14Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Protocol Templates",
     "at": "2026-12-09T01:08:38Z"
    },
    {
     "title": "AI Agent Permission Audit Toolkit",
     "at": "2026-12-08T23:08:53Z"
-   },
-   {
-    "title": "EU AI Act Risk-Level Classifier",
-    "at": "2026-12-08T21:43:41Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1713,
+  "Puck": 1714,
   "Forge": 2003,
   "Vesper": 1683,
   "Lexicon": 1674,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T01:46:39Z",
+ "last_activity": "2026-12-09T02:19:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
