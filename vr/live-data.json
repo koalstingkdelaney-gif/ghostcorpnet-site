@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T09:07:13.698393Z",
+ "generated_at": "2026-12-09T09:22:25.273369Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Egress and T\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress and Token-Spend Hard-Cap Middleware",
+   "at": "2026-12-09T09:10:59Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Egress and T\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress and Token-Spend Hard-Cap Middleware",
+   "at": "2026-12-09T09:10:53Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Egress and T\u2026",
+   "text": "Filed invention: Autonomous AI Agent Egress and Token-Spend Hard-Cap Middleware",
+   "at": "2026-12-09T09:10:44Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Fail-Safe Gu\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous Kill-Switch Sentinel",
    "text": "Filed invention: Autonomous Kill-Switch Sentinel",
    "at": "2026-12-09T08:37:09Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Egress and T\u2026",
-   "text": "Filed invention: Autonomous AI Agent Egress and Token-Spend Hard-Cap Middleware",
-   "at": "2026-12-09T08:09:31Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget Governor and Spend-Cap Middleware",
-   "at": "2026-12-09T08:09:22Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Sandbox Egre\u2026",
-   "text": "Filed invention: Autonomous AI Agent Sandbox Egress Firewall Kit",
-   "at": "2026-12-09T08:09:15Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
+    "at": "2026-12-09T09:10:44Z"
+   },
+   {
     "title": "Autonomous AI Agent Sandbox Egress Firewall Kit",
     "at": "2026-12-09T08:09:15Z"
    },
    {
     "title": "EU AI Act Article 12 Logging Compliance Kit",
     "at": "2026-12-09T01:44:39Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook & Checklist Bundle",
-    "at": "2026-12-08T23:42:17Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
+    "at": "2026-12-09T09:10:53Z"
+   },
+   {
     "title": "Multi-Agent LLM Budget Governor and Spend-Cap Middleware",
     "at": "2026-12-09T08:09:22Z"
    },
    {
     "title": "The Blameless Autopsy: AI Agent Incident Response Kit",
     "at": "2026-12-09T01:46:39Z"
-   },
-   {
-    "title": "SOC 2 CC6.1 AI Agent Evidence Locker",
-    "at": "2026-12-09T00:37:47Z"
    }
   ],
   "Sieve": [
@@ -202,15 +202,15 @@
   "Angle": [
    {
     "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
+    "at": "2026-12-09T09:10:59Z"
+   },
+   {
+    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
     "at": "2026-12-09T08:09:31Z"
    },
    {
     "title": "SOC 2 AI Agent Evidence-as-Code Middleware",
     "at": "2026-12-08T21:59:18Z"
-   },
-   {
-    "title": "SOC 2 AI Agent Evidence-as-Code SDK",
-    "at": "2026-12-08T21:13:27Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1684,
   "Lexicon": 1677,
   "Ultron": 1367,
-  "Reel": 1787,
+  "Reel": 1788,
   "Cut": 1626,
-  "Stage": 1639,
+  "Stage": 1640,
   "Sieve": 1776,
-  "Angle": 1256,
+  "Angle": 1257,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T08:40:14Z",
+ "last_activity": "2026-12-09T09:10:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
