@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T19:15:17.163378Z",
+ "generated_at": "2026-12-09T19:30:25.731414Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Incident Logging & Reporting Suite",
+   "at": "2026-12-09T19:18:54Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Kill: CI/CD Pipeline Circu\u2026",
+   "text": "Filed invention: Agent-Kill: CI/CD Pipeline Circuit Breaker",
+   "at": "2026-12-09T19:18:46Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Ops: CI/CD Circuit Breaker\u2026",
+   "text": "Filed invention: Agent-Ops: CI/CD Circuit Breaker & Compliance Kit",
+   "at": "2026-12-09T19:18:35Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: Agent-Sandbox CI/CD Policy Enfor\u2026",
    "text": "Filed invention: Agent-Sandbox CI/CD Policy Enforcer",
    "at": "2026-12-09T18:46:15Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent\u2011Guard: EU AI Act Incident\u2026",
-   "text": "Filed invention: Agent\u2011Guard: EU AI Act Incident Response & Quarantine Suite",
-   "at": "2026-12-09T18:38:55Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12 Automated I\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Incident Response Kit",
-   "at": "2026-12-09T18:36:49Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Kill-Switch & Quarantin\u2026",
-   "text": "Filed invention: AI Agent Kill-Switch & Quarantine CLI",
-   "at": "2026-12-09T18:36:37Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Ops: CI/CD Circuit Breaker & Compliance Kit",
+    "at": "2026-12-09T19:18:35Z"
+   },
+   {
     "title": "AI Agent Kill-Switch & Quarantine CLI",
     "at": "2026-12-09T18:36:37Z"
    },
    {
     "title": "AI Agent SOC2 Evidence Auto-Collector",
     "at": "2026-12-09T17:47:59Z"
-   },
-   {
-    "title": "AI Agent Spend Governor & Token Runaway Kill-Switch Kit",
-    "at": "2026-12-09T16:43:58Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Kill: CI/CD Pipeline Circuit Breaker",
+    "at": "2026-12-09T19:18:46Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Incident Response Kit",
     "at": "2026-12-09T18:36:49Z"
    },
    {
     "title": "AI Agent Incident Response Automation Kit",
     "at": "2026-12-09T17:48:18Z"
-   },
-   {
-    "title": "AI Agent SOC2 Evidence & Audit Readiness Bundle",
-    "at": "2026-12-09T16:44:13Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12: Automated Incident Logging & Reportin\u2026",
+    "at": "2026-12-09T19:18:54Z"
+   },
+   {
     "title": "Agent\u2011Guard: EU AI Act Incident Response & Quarantine Suite",
     "at": "2026-12-09T18:38:55Z"
    },
    {
     "title": "AI Agent SOC2 Evidence Auto\u2011Collector",
     "at": "2026-12-09T17:48:54Z"
-   },
-   {
-    "title": "AI Agent SOC2 Evidence & Audit Readiness Bundle",
-    "at": "2026-12-09T16:44:21Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1693,
   "Lexicon": 1683,
   "Ultron": 1370,
-  "Reel": 1798,
+  "Reel": 1799,
   "Cut": 1636,
-  "Stage": 1650,
+  "Stage": 1651,
   "Sieve": 1787,
-  "Angle": 1266,
+  "Angle": 1267,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T18:47:55Z",
+ "last_activity": "2026-12-09T19:18:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
