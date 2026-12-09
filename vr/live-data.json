@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T12:05:55.088932Z",
+ "generated_at": "2026-12-09T12:14:52.917194Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident-Response & Compliance Audit Kit",
+   "at": "2026-12-09T12:09:37Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Cyber Insurance Claim Evidence Pack",
+   "at": "2026-12-09T12:09:29Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Incident-Response and\u2026",
+   "text": "Filed invention: EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
+   "at": "2026-12-09T12:09:24Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: LLM Gateway Control Plane (LGCP)",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Insurance Claim Evidence Pack",
    "at": "2026-12-09T11:38:25Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Egress Contr\u2026",
-   "text": "Filed invention: Autonomous AI Agent Egress Control Plane",
-   "at": "2026-12-09T11:08:16Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Egress Contr\u2026",
-   "text": "Filed invention: Autonomous AI Agent Egress Control Plane",
-   "at": "2026-12-09T11:08:09Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Egress Contr\u2026",
-   "text": "Filed invention: Autonomous AI Agent Egress Control Plane",
-   "at": "2026-12-09T11:07:59Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
+    "at": "2026-12-09T12:09:24Z"
+   },
+   {
     "title": "Autonomous AI Agent Egress Control Plane",
     "at": "2026-12-09T11:07:59Z"
    },
    {
     "title": "Autonomous AI Agent Egress Spend-Cap and Rate-Limit Proxy K\u2026",
     "at": "2026-12-09T10:06:19Z"
-   },
-   {
-    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
-    "at": "2026-12-09T09:10:44Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Prompt-Injection Forensic & Cyber Insur\u2026",
+    "at": "2026-12-09T12:09:29Z"
+   },
+   {
     "title": "Autonomous AI Agent Egress Control Plane",
     "at": "2026-12-09T11:08:09Z"
    },
    {
     "title": "Autonomous AI Agent EU AI Act High-Risk System Technical Do\u2026",
     "at": "2026-12-09T10:06:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
-    "at": "2026-12-09T09:10:53Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Incident-Response & Compliance Audit Kit",
+    "at": "2026-12-09T12:09:37Z"
+   },
+   {
     "title": "Autonomous AI Agent Egress Control Plane",
     "at": "2026-12-09T11:08:16Z"
    },
    {
     "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
     "at": "2026-12-09T09:10:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
-    "at": "2026-12-09T08:09:31Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1687,
   "Lexicon": 1678,
   "Ultron": 1368,
-  "Reel": 1790,
+  "Reel": 1791,
   "Cut": 1629,
-  "Stage": 1642,
+  "Stage": 1643,
   "Sieve": 1779,
-  "Angle": 1258,
+  "Angle": 1259,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T11:57:27Z",
+ "last_activity": "2026-12-09T12:09:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
