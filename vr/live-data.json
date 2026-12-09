@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T05:19:51.958224Z",
+ "generated_at": "2026-12-09T05:35:00.450056Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Vendor Liability Shield",
+   "text": "Filed invention: AI Vendor Liability Shield",
+   "at": "2026-12-09T05:33:26Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: Agent Permission Drift Detector",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
    "text": "Filed invention: EU AI Act Article 12 Logging Compliance Kit",
    "at": "2026-12-09T01:44:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Fleet Registry & Policy En\u2026",
-   "text": "Filed invention: Agent Fleet Registry & Policy Engine",
-   "at": "2026-12-09T01:31:05Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Vendor Liability Shield",
+    "at": "2026-12-09T05:33:26Z"
+   },
+   {
     "title": "Agent Fleet Registry & Policy Engine",
     "at": "2026-12-09T01:31:05Z"
    },
    {
     "title": "AI Agent Compliance Evidence Fabric",
     "at": "2026-12-08T21:22:21Z"
-   },
-   {
-    "title": "SOC 2 Evidence Pipeline \u2014 Hosted Runtime & Adapter Marketpl\u2026",
-    "at": "2026-12-08T20:34:13Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2003,
   "Vesper": 1683,
   "Lexicon": 1675,
-  "Ultron": 1365,
+  "Ultron": 1366,
   "Reel": 1786,
   "Cut": 1625,
   "Stage": 1638,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T04:56:06Z",
+ "last_activity": "2026-12-09T05:33:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
