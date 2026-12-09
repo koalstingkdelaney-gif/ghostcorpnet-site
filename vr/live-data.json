@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T14:39:50.556902Z",
+ "generated_at": "2026-12-09T14:54:59.546248Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent SOC2 Readiness Gap Iden\u2026",
+   "text": "Filed invention: AI Agent SOC2 Readiness Gap Identifier",
+   "at": "2026-12-09T14:42:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Production-Ready AI Agent Token\u2026",
+   "text": "Filed invention: Production-Ready AI Agent Token Runaway Circuit Breaker & Spend Governor Kit",
+   "at": "2026-12-09T14:42:32Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Token Spend Calculator",
+   "text": "Filed invention: AI Agent Token Spend Calculator",
+   "at": "2026-12-09T14:42:16Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production-Ready AI Agent Tool-C\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: Multi-Agent LLM Token Runaway In\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Runaway Incident Response & Containment Kit",
    "at": "2026-12-09T14:10:31Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: SOC2 Type II AI-Agent Evidence M\u2026",
-   "text": "Filed invention: SOC2 Type II AI-Agent Evidence Mapping Kit",
-   "at": "2026-12-09T13:50:23Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Production-Ready EU AI Act Artic\u2026",
-   "text": "Filed invention: Production-Ready EU AI Act Article 12 Technical Documentation & Automated Logging Kit",
-   "at": "2026-12-09T13:50:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Cost-Spike I\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Spike Incident Response Playbook",
-   "at": "2026-12-09T13:49:59Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Token Spend Calculator",
+    "at": "2026-12-09T14:42:16Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Spike Incident Response Playbook",
     "at": "2026-12-09T13:49:59Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Cap & Rate-Limit Circuit Breaker P\u2026",
     "at": "2026-12-09T12:47:23Z"
-   },
-   {
-    "title": "EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
-    "at": "2026-12-09T12:09:24Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Production-Ready AI Agent Token Runaway Circuit Breaker & S\u2026",
+    "at": "2026-12-09T14:42:32Z"
+   },
+   {
     "title": "Production-Ready EU AI Act Article 12 Technical Documentati\u2026",
     "at": "2026-12-09T13:50:08Z"
    },
    {
     "title": "EU AI Act Article 14 Human-Oversight & Emergency-Kill-Switc\u2026",
     "at": "2026-12-09T12:47:32Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt-Injection Forensic & Cyber Insur\u2026",
-    "at": "2026-12-09T12:09:29Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent SOC2 Readiness Gap Identifier",
+    "at": "2026-12-09T14:42:51Z"
+   },
+   {
     "title": "SOC2 Type II AI-Agent Evidence Mapping Kit",
     "at": "2026-12-09T13:50:23Z"
    },
    {
     "title": "AI Agent Compliance Audit-Readiness Gap Calculator",
     "at": "2026-12-09T12:47:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident-Response & Compliance Audit Kit",
-    "at": "2026-12-09T12:09:37Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1690,
   "Lexicon": 1679,
   "Ultron": 1370,
-  "Reel": 1793,
+  "Reel": 1794,
   "Cut": 1632,
-  "Stage": 1645,
+  "Stage": 1646,
   "Sieve": 1782,
-  "Angle": 1261,
+  "Angle": 1262,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T14:11:42Z",
+ "last_activity": "2026-12-09T14:42:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
