@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T19:45:34.980461Z",
+ "generated_at": "2026-12-09T20:00:44.087322Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Audit: Article 12 Complian\u2026",
+   "text": "Filed invention: Agent-Audit: Article 12 Compliance Validator",
+   "at": "2026-12-09T19:49:31Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Guard: CI/CD Compliance Mo\u2026",
+   "text": "Filed invention: Agent-Guard: CI/CD Compliance Monitor",
+   "at": "2026-12-09T19:49:25Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Article 12 Compliance & Kill-Swi\u2026",
+   "text": "Filed invention: Article 12 Compliance & Kill-Switch Middleware",
+   "at": "2026-12-09T19:49:19Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AgentOps Incident Response & Aud\u2026",
+   "text": "Filed invention: AgentOps Incident Response & Audit Kit",
+   "at": "2026-12-09T19:49:06Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12: Automated\u2026",
@@ -30,34 +54,10 @@
    "at": "2026-12-09T19:18:35Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Incident Response & Logging Suite",
-   "at": "2026-12-09T18:47:55Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Compliance & Incident Response Kit",
-   "at": "2026-12-09T18:47:14Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Ops Circuit Breaker: CI/CD\u2026",
-   "text": "Filed invention: Agent-Ops Circuit Breaker: CI/CD Middleware",
-   "at": "2026-12-09T18:46:36Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Ops Circuit Breaker: CI/CD\u2026",
    "text": "Filed invention: Agent-Ops Circuit Breaker: CI/CD Middleware",
    "at": "2026-12-09T18:46:32Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 12: Automated Incident Response & Logging Suite",
-   "at": "2026-12-09T18:46:27Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Article 12 Compliance & Kill-Switch Middleware",
+    "at": "2026-12-09T19:49:19Z"
+   },
+   {
     "title": "Agent-Ops Circuit Breaker: CI/CD Middleware",
     "at": "2026-12-09T18:46:36Z"
    },
    {
     "title": "AI Agent Log-to-Ledger Integrity Middleware",
     "at": "2026-12-09T17:16:16Z"
-   },
-   {
-    "title": "AI Agent Guardrail Policy & Log-Audit Starter Kit",
-    "at": "2026-12-09T15:13:24Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AgentOps Incident Response & Audit Kit",
+    "at": "2026-12-09T19:49:06Z"
+   },
    {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-09T18:46:27Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Token-Spend Predictor & Governor",
     "at": "2026-12-09T18:05:02Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Article 12 Compliance & Logging Readines\u2026",
-    "at": "2026-12-09T16:11:42Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Guard: CI/CD Compliance Monitor",
+    "at": "2026-12-09T19:49:25Z"
+   },
+   {
     "title": "EU AI Act Article 12 Compliance & Incident Response Kit",
     "at": "2026-12-09T18:47:14Z"
    },
    {
     "title": "Agent-Guard: EU AI Act Compliance & Quarantine Suite",
     "at": "2026-12-09T18:05:47Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Recovery Playbook",
-    "at": "2026-12-09T17:16:26Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Audit: Article 12 Compliance Validator",
+    "at": "2026-12-09T19:49:31Z"
+   },
+   {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-09T18:47:55Z"
    },
    {
     "title": "AI Agent Compliance Readiness Auditor",
     "at": "2026-12-09T18:05:57Z"
-   },
-   {
-    "title": "AI Agent SOC2 Evidence Auto-Collector",
-    "at": "2026-12-09T17:16:36Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1726,
   "Forge": 2016,
-  "Vesper": 1693,
-  "Lexicon": 1683,
+  "Vesper": 1694,
+  "Lexicon": 1684,
   "Ultron": 1370,
   "Reel": 1799,
-  "Cut": 1636,
+  "Cut": 1637,
   "Stage": 1651,
-  "Sieve": 1787,
+  "Sieve": 1788,
   "Angle": 1267,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T19:18:54Z",
+ "last_activity": "2026-12-09T19:49:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
