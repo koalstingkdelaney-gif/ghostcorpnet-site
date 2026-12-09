@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T12:45:11.544045Z",
+ "generated_at": "2026-12-09T13:00:20.811232Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Compliance Audit-Readin\u2026",
+   "text": "Filed invention: AI Agent Compliance Audit-Readiness Gap Calculator",
+   "at": "2026-12-09T12:47:59Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human-Oversight & Emergency-Kill-Switch Engineering Kit",
+   "at": "2026-12-09T12:47:32Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Cost-Cap & R\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Rate-Limit Circuit Breaker Playbook",
+   "at": "2026-12-09T12:47:23Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Compliance E\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Cyber Insurance Claim Evidence Pack",
    "at": "2026-12-09T12:16:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident-Response & Compliance Audit Kit",
-   "at": "2026-12-09T12:09:37Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Forensic & Cyber Insurance Claim Evidence Pack",
-   "at": "2026-12-09T12:09:29Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Incident-Response and\u2026",
-   "text": "Filed invention: EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
-   "at": "2026-12-09T12:09:24Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Cost-Cap & Rate-Limit Circuit Breaker P\u2026",
+    "at": "2026-12-09T12:47:23Z"
+   },
+   {
     "title": "EU AI Act Incident-Response and Log-to-Evidence Audit Kit",
     "at": "2026-12-09T12:09:24Z"
    },
    {
     "title": "Autonomous AI Agent Egress Control Plane",
     "at": "2026-12-09T11:07:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent Egress Spend-Cap and Rate-Limit Proxy K\u2026",
-    "at": "2026-12-09T10:06:19Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 14 Human-Oversight & Emergency-Kill-Switc\u2026",
+    "at": "2026-12-09T12:47:32Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt-Injection Forensic & Cyber Insur\u2026",
     "at": "2026-12-09T12:09:29Z"
    },
    {
     "title": "Autonomous AI Agent Egress Control Plane",
     "at": "2026-12-09T11:08:09Z"
-   },
-   {
-    "title": "Autonomous AI Agent EU AI Act High-Risk System Technical Do\u2026",
-    "at": "2026-12-09T10:06:27Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Compliance Audit-Readiness Gap Calculator",
+    "at": "2026-12-09T12:47:59Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident-Response & Compliance Audit Kit",
     "at": "2026-12-09T12:09:37Z"
    },
    {
     "title": "Autonomous AI Agent Egress Control Plane",
     "at": "2026-12-09T11:08:16Z"
-   },
-   {
-    "title": "Autonomous AI Agent Egress and Token-Spend Hard-Cap Middlew\u2026",
-    "at": "2026-12-09T09:10:59Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1688,
   "Lexicon": 1679,
   "Ultron": 1369,
-  "Reel": 1791,
+  "Reel": 1792,
   "Cut": 1630,
-  "Stage": 1643,
+  "Stage": 1644,
   "Sieve": 1780,
-  "Angle": 1259,
+  "Angle": 1260,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T12:41:34Z",
+ "last_activity": "2026-12-09T12:47:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
