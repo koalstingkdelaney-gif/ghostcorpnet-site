@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-09T23:43:18.953019Z",
+ "generated_at": "2026-12-09T23:59:21.092507Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Risk Self-Assess\u2026",
+   "text": "Filed invention: EU AI Act Agent Risk Self-Assessment Kit",
+   "at": "2026-12-09T23:45:49Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent SOC2 Evidence Mapping S\u2026",
+   "text": "Filed invention: AI Agent SOC2 Evidence Mapping Spreadsheet",
+   "at": "2026-12-09T23:45:27Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Log-to-Evidence Parser",
+   "text": "Filed invention: Agent Log-to-Evidence Parser",
+   "at": "2026-12-09T23:45:01Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Audit Evidence Pack \u2014 S\u2026",
+   "text": "Filed invention: AI Agent Audit Evidence Pack \u2014 Self-Serve Kit",
+   "at": "2026-12-09T23:43:35Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend Control & Permiss\u2026",
@@ -30,34 +54,10 @@
    "at": "2026-12-09T22:50:13Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Access Control & Permis\u2026",
-   "text": "Filed invention: AI Agent Access Control & Permission Scoping Template",
-   "at": "2026-12-09T22:39:57Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent EU AI Act Compliance Re\u2026",
-   "text": "Filed invention: AI Agent EU AI Act Compliance Readiness Kit",
-   "at": "2026-12-09T22:39:30Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Audit Readiness Gap Scanner",
    "text": "Filed invention: AI Audit Readiness Gap Scanner",
    "at": "2026-12-09T22:39:20Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Human-in-the-Loop (HITL\u2026",
-   "text": "Filed invention: AI Agent Human-in-the-Loop (HITL) Evidence Ledger",
-   "at": "2026-12-09T22:39:17Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent \"Human-in-the-Loop\" Evi\u2026",
-   "text": "Filed invention: AI Agent \"Human-in-the-Loop\" Evidence Ledger",
-   "at": "2026-12-09T22:39:07Z"
   },
   {
    "bot": "Angle",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Audit Evidence Pack \u2014 Self-Serve Kit",
+    "at": "2026-12-09T23:43:35Z"
+   },
+   {
     "title": "AI Agent \"Human-in-the-Loop\" Evidence Ledger",
     "at": "2026-12-09T22:39:07Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-09T21:34:34Z"
-   },
-   {
-    "title": "Agent-Shadow: Stealth Telemetry Bridge",
-    "at": "2026-12-09T20:27:01Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent Log-to-Evidence Parser",
+    "at": "2026-12-09T23:45:01Z"
+   },
    {
     "title": "AI Agent Human-in-the-Loop (HITL) Evidence Ledger",
     "at": "2026-12-09T22:39:17Z"
@@ -95,10 +99,6 @@
    {
     "title": "Agent-Ops Circuit Breaker: Production-Safe Kill-Switch",
     "at": "2026-12-09T20:27:42Z"
-   },
-   {
-    "title": "Agent-Ops Circuit Breaker: CI/CD Middleware",
-    "at": "2026-12-09T18:46:32Z"
    }
   ],
   "Vesper": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent SOC2 Evidence Mapping Spreadsheet",
+    "at": "2026-12-09T23:45:27Z"
+   },
+   {
     "title": "AI Agent EU AI Act Compliance Readiness Kit",
     "at": "2026-12-09T22:39:30Z"
    },
    {
     "title": "AI Agent Incident Response Playbook (SOC2 & EU AI Act)",
     "at": "2026-12-09T21:35:59Z"
-   },
-   {
-    "title": "AI Agent SOC2 Readiness Playbook",
-    "at": "2026-12-09T20:28:34Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent Risk Self-Assessment Kit",
+    "at": "2026-12-09T23:45:49Z"
+   },
+   {
     "title": "AI Agent Access Control & Permission Scoping Template",
     "at": "2026-12-09T22:39:57Z"
    },
    {
     "title": "AI Agent Remediation & Compliance Framework",
     "at": "2026-12-09T21:36:07Z"
-   },
-   {
-    "title": "SOC2 AI-Agent Policy & Compliance Kit",
-    "at": "2026-12-09T20:28:43Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1729,
-  "Forge": 2018,
+  "Puck": 1730,
+  "Forge": 2019,
   "Vesper": 1696,
   "Lexicon": 1686,
   "Ultron": 1372,
   "Reel": 1803,
-  "Cut": 1640,
+  "Cut": 1641,
   "Stage": 1653,
-  "Sieve": 1791,
+  "Sieve": 1792,
   "Angle": 1270,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-09T23:12:08Z",
+ "last_activity": "2026-12-09T23:45:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
