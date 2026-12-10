@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T23:02:23.498387Z",
+ "generated_at": "2026-12-10T23:23:08.885251Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 28 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article\u202f28 Incident Response Kit",
+   "at": "2026-12-10T23:10:10Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 28: Agent Gap-\u2026",
+   "text": "Filed invention: EU AI Act Article 28: Agent Gap-to-Remediation CLI Diagnostic",
+   "at": "2026-12-10T23:09:44Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act: Article 28 Agent Risk\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-10T22:21:52Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act: Automated Article 28\u2026",
-   "text": "Filed invention: EU AI Act: Automated Article 28 Risk-to-Remediation Workflow",
-   "at": "2026-12-10T22:21:40Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 28: Automated\u2026",
    "text": "Filed invention: EU AI Act Article 28: Automated Compliance Gap & Liability Heatmap",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Article 28: Agent Audi\u2026",
    "text": "Filed invention: EU AI Act Article 28: Agent Audit-Trail Forensic Kit",
    "at": "2026-12-10T21:19:31Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act: Automated Article 28\u2026",
-   "text": "Filed invention: EU AI Act: Automated Article 28 Log Integrity Validator",
-   "at": "2026-12-10T21:18:14Z"
   },
   {
    "bot": "Puck",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 28: Agent Gap-to-Remediation CLI Diagnost\u2026",
+    "at": "2026-12-10T23:09:44Z"
+   },
+   {
     "title": "EU AI Act: Automated Article 28 Risk-to-Remediation Workflow",
     "at": "2026-12-10T22:21:40Z"
    },
    {
     "title": "EU AI Act Article 28: Agent-to-Audit Integrity Manifest Gen\u2026",
     "at": "2026-12-10T21:18:05Z"
-   },
-   {
-    "title": "Article 28 Agent-to-Audit Validator",
-    "at": "2026-12-10T20:14:31Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 28 Incident Response Kit",
+    "at": "2026-12-10T23:10:10Z"
+   },
    {
     "title": "EU AI Act: Automated Article 28 Log Integrity Validator",
     "at": "2026-12-10T21:18:14Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Agent Log-to-Audit Readiness Auditor",
     "at": "2026-12-10T19:11:43Z"
-   },
-   {
-    "title": "AI Agent Role\u2011Based Access Control (RBAC) Toolkit",
-    "at": "2026-12-10T17:21:37Z"
    }
   ],
   "Lexicon": [
@@ -244,8 +244,8 @@
  },
  "totals": {
   "Puck": 1745,
-  "Forge": 2034,
-  "Vesper": 1709,
+  "Forge": 2035,
+  "Vesper": 1710,
   "Lexicon": 1696,
   "Ultron": 1379,
   "Reel": 1819,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T22:53:22Z",
+ "last_activity": "2026-12-10T23:10:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
