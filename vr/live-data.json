@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T10:36:00.786234Z",
+ "generated_at": "2026-12-10T10:51:12.099323Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Cost Overrun Kill Switc\u2026",
+   "text": "Filed invention: AI Agent Cost Overrun Kill Switch & Budget Circuit Breaker Kit",
+   "at": "2026-12-10T10:37:24Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Production\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Article 12 Production\u2026",
    "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
    "at": "2026-12-10T09:43:49Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
-   "at": "2026-12-10T09:43:39Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Cost Overrun Kill Switch & Budget Circuit Breaker\u2026",
+    "at": "2026-12-10T10:37:24Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
     "at": "2026-12-10T09:43:39Z"
    },
    {
     "title": "EU AI Act Article 12 Production Audit Readiness Suite",
     "at": "2026-12-10T08:40:32Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Evidence Pack Generator",
-    "at": "2026-12-10T00:59:48Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1701,
   "Lexicon": 1689,
   "Ultron": 1377,
-  "Reel": 1807,
+  "Reel": 1808,
   "Cut": 1647,
   "Stage": 1656,
   "Sieve": 1795,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T10:16:04Z",
+ "last_activity": "2026-12-10T10:37:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
