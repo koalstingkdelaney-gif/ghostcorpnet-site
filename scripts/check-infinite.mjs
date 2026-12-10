@@ -18,7 +18,7 @@ assert.match(page, /COPY MY DRAFT/);
 assert.match(page, /data\.accepted!==true/);
 assert.match(page, /Your draft has not been submitted/);
 assert.match(home, /href="\/infinite\/">GHOSTCORP INFINITE/);
-assert.match(home, /href="\/infinite\/">OPEN INFINITE/);
+assert.match(home, /href="\/infinite\/"[^>]*>OPEN INFINITE/);
 assert.match(sitemap, /https:\/\/ghostcorpnet\.com\/infinite\//);
 
 for (const forbidden of ["FEDERATION_ADMIN_TOKEN", "PUBLIC_FEEDBACK_RATE_SECRET", "GITHUB_TOKEN", "Authorization: Bearer"]) {
