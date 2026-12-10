@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T13:42:56.065663Z",
+ "generated_at": "2026-12-10T13:58:07.288736Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Data Exfiltration and P\u2026",
+   "text": "Filed invention: AI Agent Data Exfiltration and Prompt Injection Incident Response Playbook",
+   "at": "2026-12-10T13:46:19Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Token Cost & Runaway AP\u2026",
+   "text": "Filed invention: AI Agent Token Cost & Runaway API Spend Circuit Breaker Kit",
+   "at": "2026-12-10T13:46:11Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Vendor Security Review\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent Data-Exfiltration Kill-\u2026",
    "text": "Filed invention: AI Agent Data-Exfiltration Kill-Switch Script",
    "at": "2026-12-10T13:14:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Token Exfiltration & Pr\u2026",
-   "text": "Filed invention: AI Agent Token Exfiltration & Prompt Injection Guardrail Kit",
-   "at": "2026-12-10T12:44:01Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Prompt Injection Incide\u2026",
-   "text": "Filed invention: AI Agent Prompt Injection Incident Playbook & Remediation Scripts",
-   "at": "2026-12-10T12:43:46Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Token Cost & Runaway API Spend Circuit Breaker Kit",
+    "at": "2026-12-10T13:46:11Z"
+   },
+   {
     "title": "AI Agent Prompt Injection Incident Playbook & Remediation S\u2026",
     "at": "2026-12-10T12:43:46Z"
    },
    {
     "title": "AI Agent Production Incident Response & Post-Mortem Playbook",
     "at": "2026-12-10T11:39:25Z"
-   },
-   {
-    "title": "AI Agent Cost Overrun Kill Switch & Budget Circuit Breaker\u2026",
-    "at": "2026-12-10T10:37:24Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Data Exfiltration and Prompt Injection Incident Re\u2026",
+    "at": "2026-12-10T13:46:19Z"
+   },
+   {
     "title": "AI Agent Token Exfiltration & Prompt Injection Guardrail Kit",
     "at": "2026-12-10T12:44:01Z"
    },
    {
     "title": "AI Agent Token Cost Attribution & Departmental Metering Scr\u2026",
     "at": "2026-12-10T11:39:33Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
-    "at": "2026-12-10T09:43:49Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1704,
   "Lexicon": 1690,
   "Ultron": 1377,
-  "Reel": 1810,
+  "Reel": 1811,
   "Cut": 1650,
-  "Stage": 1658,
+  "Stage": 1659,
   "Sieve": 1798,
   "Angle": 1277,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T13:15:33Z",
+ "last_activity": "2026-12-10T13:46:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
