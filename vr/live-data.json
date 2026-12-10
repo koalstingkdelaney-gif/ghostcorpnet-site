@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T08:33:15.019135Z",
+ "generated_at": "2026-12-10T08:54:16.425471Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Audit Readiness Suite",
+   "at": "2026-12-10T08:40:32Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Audit Evide\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Generator",
    "at": "2026-12-10T03:08:27Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 11 Evidence Pa\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Evidence Pack Generator",
-   "at": "2026-12-10T00:59:48Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Production Audit Readiness Suite",
+    "at": "2026-12-10T08:40:32Z"
+   },
+   {
     "title": "EU AI Act Article 11 Evidence Pack Generator",
     "at": "2026-12-10T00:59:48Z"
    },
    {
     "title": "AI Agent Permission Boundary Audit Kit",
     "at": "2026-12-10T00:03:44Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-09T23:11:36Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1699,
   "Lexicon": 1688,
   "Ultron": 1377,
-  "Reel": 1805,
+  "Reel": 1806,
   "Cut": 1645,
   "Stage": 1655,
   "Sieve": 1794,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T08:19:10Z",
+ "last_activity": "2026-12-10T08:40:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
