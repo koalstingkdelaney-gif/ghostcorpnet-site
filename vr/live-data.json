@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T22:47:13.541301Z",
+ "generated_at": "2026-12-10T23:02:23.498387Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act: Article 28 Agent Risk\u2026",
+   "text": "Filed invention: EU AI Act: Article 28 Agent Risk Auditor",
+   "at": "2026-12-10T22:53:22Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act: Automated Incident Re\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act: High-Risk Agent Gover\u2026",
    "text": "Filed invention: EU AI Act: High-Risk Agent Governance & Remediation Framework",
    "at": "2026-12-10T21:51:03Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act: Agent-to-Audit Integr\u2026",
-   "text": "Filed invention: EU AI Act: Agent-to-Audit Integrity Manifest Generator",
-   "at": "2026-12-10T21:50:19Z"
   },
   {
    "bot": "Angle",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act: Article 28 Agent Risk Auditor",
+    "at": "2026-12-10T22:53:22Z"
+   },
+   {
     "title": "EU AI Act: Agent-to-Audit Integrity Manifest Generator",
     "at": "2026-12-10T21:50:19Z"
    },
    {
     "title": "EU AI Act Article 28 Compliance Readiness CLI",
     "at": "2026-12-10T20:46:07Z"
-   },
-   {
-    "title": "EU AI Act Article 28: Agent Audit Evidence Pack",
-    "at": "2026-12-10T19:43:42Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1709,
   "Lexicon": 1696,
   "Ultron": 1379,
-  "Reel": 1818,
+  "Reel": 1819,
   "Cut": 1658,
   "Stage": 1666,
   "Sieve": 1805,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T22:22:00Z",
+ "last_activity": "2026-12-10T22:53:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
