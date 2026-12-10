@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T08:02:55.296012Z",
+ "generated_at": "2026-12-10T08:18:04.314886Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous EU AI Act High-Risk S\u2026",
+   "text": "Filed invention: Autonomous EU AI Act High-Risk System Registry & Drift Auditor",
+   "at": "2026-12-10T08:04:09Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 12 Agent Runti\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Audit Evidence Compiler",
    "text": "Filed invention: AI Agent Audit Evidence Compiler",
    "at": "2026-12-10T07:01:12Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Continuous Compliance Audit SaaS",
-   "text": "Filed invention: Continuous Compliance Audit SaaS",
-   "at": "2026-12-10T06:33:55Z"
   },
   {
    "bot": "Cut",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous EU AI Act High-Risk System Registry & Drift Audi\u2026",
+    "at": "2026-12-10T08:04:09Z"
+   },
+   {
     "title": "Continuous Compliance Audit SaaS",
     "at": "2026-12-10T06:33:55Z"
    },
    {
     "title": "AdversaryMesh \u2014 Continuous AI Red-Teaming Mesh",
     "at": "2026-12-10T04:17:11Z"
-   },
-   {
-    "title": "AuditLog Alchemist",
-    "at": "2026-12-10T03:29:01Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2021,
   "Vesper": 1698,
   "Lexicon": 1687,
-  "Ultron": 1376,
+  "Ultron": 1377,
   "Reel": 1805,
   "Cut": 1644,
   "Stage": 1655,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T07:02:59Z",
+ "last_activity": "2026-12-10T08:04:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
