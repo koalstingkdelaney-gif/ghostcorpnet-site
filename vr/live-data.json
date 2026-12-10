@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T16:36:56.533640Z",
+ "generated_at": "2026-12-10T17:01:31.328388Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Governance Toolkit",
+   "at": "2026-12-10T16:48:28Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook for Mid\u2011Market SaaS",
+   "at": "2026-12-10T16:48:15Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 28 Agent Audit\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: Autonomous AI Agent Budget Circu\u2026",
    "text": "Filed invention: Autonomous AI Agent Budget Circuit-Breaker",
    "at": "2026-12-10T15:51:25Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Outbound Per\u2026",
-   "text": "Filed invention: Autonomous AI Agent Outbound Permission & Budget Governor",
-   "at": "2026-12-10T15:40:50Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Outbound Per\u2026",
-   "text": "Filed invention: Autonomous AI Agent Outbound Permission & Budget Governor",
-   "at": "2026-12-10T15:40:40Z"
   },
   {
    "bot": "Angle",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Playbook for Mid\u2011Market SaaS",
+    "at": "2026-12-10T16:48:15Z"
+   },
+   {
     "title": "Autonomous AI Agent Outbound Permission & Budget Governor",
     "at": "2026-12-10T15:40:40Z"
    },
    {
     "title": "Production AI Agent Guardrail & Output Verification Kit",
     "at": "2026-12-10T14:37:57Z"
-   },
-   {
-    "title": "AI Agent Token Cost & Runaway API Spend Circuit Breaker Kit",
-    "at": "2026-12-10T13:46:11Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Permission Governance Toolkit",
+    "at": "2026-12-10T16:48:28Z"
+   },
+   {
     "title": "Autonomous AI Agent Outbound Permission & Budget Governor",
     "at": "2026-12-10T15:40:50Z"
    },
    {
     "title": "AI Agent Data Exfiltration and Prompt Injection Incident Re\u2026",
     "at": "2026-12-10T13:46:19Z"
-   },
-   {
-    "title": "AI Agent Token Exfiltration & Prompt Injection Guardrail Kit",
-    "at": "2026-12-10T12:44:01Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1706,
   "Lexicon": 1692,
   "Ultron": 1378,
-  "Reel": 1813,
+  "Reel": 1814,
   "Cut": 1653,
-  "Stage": 1660,
+  "Stage": 1661,
   "Sieve": 1800,
   "Angle": 1279,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T16:13:34Z",
+ "last_activity": "2026-12-10T16:48:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
