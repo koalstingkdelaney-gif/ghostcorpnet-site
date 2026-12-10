@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T03:32:34.278709Z",
+ "generated_at": "2026-12-10T03:47:43.145499Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: SOC2 AI-Agent Evidence-Gap Analy\u2026",
+   "text": "Filed invention: SOC2 AI-Agent Evidence-Gap Analyzer",
+   "at": "2026-12-10T03:43:03Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook \u2014 30-Minute Tabletop Kit",
+   "at": "2026-12-10T03:41:00Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AuditLog Alchemist",
@@ -28,12 +40,6 @@
    "label": "Filed: AI Agent Permission & Control Ma\u2026",
    "text": "Filed invention: AI Agent Permission & Control Matrix Builder",
    "at": "2026-12-10T02:42:35Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent SOC2 Readiness Vault",
-   "text": "Filed invention: AI Agent SOC2 Readiness Vault",
-   "at": "2026-12-10T01:36:52Z"
   },
   {
    "bot": "Angle",
@@ -60,12 +66,6 @@
    "at": "2026-12-10T00:23:21Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend Anomaly Detector\u2026",
-   "text": "Filed invention: AI Agent Spend Anomaly Detector for Finance Teams",
-   "at": "2026-12-10T00:23:06Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Audit Trail & Mapping K\u2026",
    "text": "Filed invention: AI Agent Audit Trail & Mapping Kit",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Runbook \u2014 30-Minute Tabletop Kit",
+    "at": "2026-12-10T03:41:00Z"
+   },
+   {
     "title": "AI Agent Spend Anomaly Detector for Finance Teams",
     "at": "2026-12-10T00:23:06Z"
    },
    {
     "title": "Agent Log-to-Evidence Parser",
     "at": "2026-12-09T23:45:01Z"
-   },
-   {
-    "title": "AI Agent Human-in-the-Loop (HITL) Evidence Ledger",
-    "at": "2026-12-09T22:39:17Z"
    }
   ],
   "Vesper": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "SOC2 AI-Agent Evidence-Gap Analyzer",
+    "at": "2026-12-10T03:43:03Z"
+   },
+   {
     "title": "AI Agent SOC2 Readiness Vault",
     "at": "2026-12-10T01:36:52Z"
    },
    {
     "title": "AI Agent Permission Boundary Audit Kit",
     "at": "2026-12-10T00:23:47Z"
-   },
-   {
-    "title": "AI Agent SOC2 Evidence Mapping Spreadsheet",
-    "at": "2026-12-09T23:45:27Z"
    }
   ],
   "Stage": [
@@ -244,12 +244,12 @@
  },
  "totals": {
   "Puck": 1732,
-  "Forge": 2020,
+  "Forge": 2021,
   "Vesper": 1697,
   "Lexicon": 1686,
   "Ultron": 1374,
   "Reel": 1805,
-  "Cut": 1643,
+  "Cut": 1644,
   "Stage": 1655,
   "Sieve": 1793,
   "Angle": 1271,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T03:29:01Z",
+ "last_activity": "2026-12-10T03:43:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
