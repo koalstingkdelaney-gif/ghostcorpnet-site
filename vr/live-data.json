@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T18:02:18.168437Z",
+ "generated_at": "2026-12-10T18:17:27.295227Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Policy Enforcement Gate\u2026",
+   "text": "Filed invention: AI Agent Policy Enforcement Gateway",
+   "at": "2026-12-10T18:13:25Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Anomaly Detection & Aut\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 28 Agent Audit\u2026",
    "text": "Filed invention: EU AI Act Article 28 Agent Audit Trail Generator",
    "at": "2026-12-10T16:13:34Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Budget Circu\u2026",
-   "text": "Filed invention: Autonomous AI Agent Budget Circuit-Breaker",
-   "at": "2026-12-10T15:51:25Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Policy Enforcement Gateway",
+    "at": "2026-12-10T18:13:25Z"
+   },
+   {
     "title": "Autonomous AI Agent Budget Circuit-Breaker",
     "at": "2026-12-10T15:51:25Z"
    },
    {
     "title": "Autonomous EU AI Act High-Risk System Registry & Drift Audi\u2026",
     "at": "2026-12-10T08:04:09Z"
-   },
-   {
-    "title": "Continuous Compliance Audit SaaS",
-    "at": "2026-12-10T06:33:55Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2029,
   "Vesper": 1707,
   "Lexicon": 1693,
-  "Ultron": 1378,
+  "Ultron": 1379,
   "Reel": 1814,
   "Cut": 1653,
   "Stage": 1662,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T17:55:54Z",
+ "last_activity": "2026-12-10T18:13:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
