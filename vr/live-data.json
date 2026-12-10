@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T04:02:52.713066Z",
+ "generated_at": "2026-12-10T04:18:03.666737Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AdversaryMesh \u2014 Continuous AI Re\u2026",
+   "text": "Filed invention: AdversaryMesh \u2014 Continuous AI Red-Teaming Mesh",
+   "at": "2026-12-10T04:17:11Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: SOC2 AI-Agent Evidence-Gap Analy\u2026",
    "text": "Filed invention: SOC2 AI-Agent Evidence-Gap Analyzer",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook \u2014 30-Minute Tabletop Kit",
    "at": "2026-12-10T03:41:00Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AuditLog Alchemist",
-   "text": "Filed invention: AuditLog Alchemist",
-   "at": "2026-12-10T03:29:01Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AdversaryMesh \u2014 Continuous AI Red-Teaming Mesh",
+    "at": "2026-12-10T04:17:11Z"
+   },
+   {
     "title": "AuditLog Alchemist",
     "at": "2026-12-10T03:29:01Z"
    },
    {
     "title": "AI Agent Conformity Assessment Engine",
     "at": "2026-12-10T00:15:31Z"
-   },
-   {
-    "title": "AI Agent Evidence Attestation Engine",
-    "at": "2026-12-09T22:50:13Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2021,
   "Vesper": 1697,
   "Lexicon": 1686,
-  "Ultron": 1374,
+  "Ultron": 1375,
   "Reel": 1805,
   "Cut": 1644,
   "Stage": 1655,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T03:43:03Z",
+ "last_activity": "2026-12-10T04:17:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
