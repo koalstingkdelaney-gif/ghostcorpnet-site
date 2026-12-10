@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T04:48:28.706047Z",
+ "generated_at": "2026-12-10T05:00:34.665389Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: The \"Sandbox Escape\" Red-Teaming\u2026",
+   "text": "Filed invention: The \"Sandbox Escape\" Red-Teaming Playbook",
+   "at": "2026-12-10T04:55:15Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AdversaryMesh \u2014 Continuous AI Re\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Generator",
    "at": "2026-12-10T03:08:27Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Permission & Control Ma\u2026",
-   "text": "Filed invention: AI Agent Permission & Control Matrix Builder",
-   "at": "2026-12-10T02:42:35Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "The \"Sandbox Escape\" Red-Teaming Playbook",
+    "at": "2026-12-10T04:55:15Z"
+   },
+   {
     "title": "AI Agent Permission & Control Matrix Builder",
     "at": "2026-12-10T02:42:35Z"
    },
    {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-10T00:20:47Z"
-   },
-   {
-    "title": "AI Agent Audit Evidence Pack \u2014 Self-Serve Kit",
-    "at": "2026-12-09T23:43:35Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1732,
+  "Puck": 1733,
   "Forge": 2021,
   "Vesper": 1697,
   "Lexicon": 1686,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T04:17:11Z",
+ "last_activity": "2026-12-10T04:55:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
