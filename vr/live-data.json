@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T00:14:30.357184Z",
+ "generated_at": "2026-12-10T00:19:02.413765Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Conformity Assessment E\u2026",
+   "text": "Filed invention: AI Agent Conformity Assessment Engine",
+   "at": "2026-12-10T00:15:31Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Permission Boundary Aud\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Spend Control & Permiss\u2026",
    "text": "Filed invention: AI Agent Spend Control & Permission Audit Kit",
    "at": "2026-12-09T23:12:08Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Evidence Attestation En\u2026",
-   "text": "Filed invention: AI Agent Evidence Attestation Engine",
-   "at": "2026-12-09T22:50:13Z"
   },
   {
    "bot": "Vesper",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Conformity Assessment Engine",
+    "at": "2026-12-10T00:15:31Z"
+   },
+   {
     "title": "AI Agent Evidence Attestation Engine",
     "at": "2026-12-09T22:50:13Z"
    },
    {
     "title": "AI Agent SOC2 Continuous Evidence Engine",
     "at": "2026-12-09T21:20:36Z"
-   },
-   {
-    "title": "Autonomous AI Agent Runtime Governance Sidecar",
-    "at": "2026-12-09T13:30:23Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2019,
   "Vesper": 1696,
   "Lexicon": 1686,
-  "Ultron": 1372,
+  "Ultron": 1373,
   "Reel": 1804,
   "Cut": 1641,
   "Stage": 1653,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T00:03:44Z",
+ "last_activity": "2026-12-10T00:15:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
