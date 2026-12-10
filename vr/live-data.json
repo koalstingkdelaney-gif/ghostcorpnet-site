@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T02:28:02.743267Z",
+ "generated_at": "2026-12-10T02:43:14.012344Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Permission & Control Ma\u2026",
+   "text": "Filed invention: AI Agent Permission & Control Matrix Builder",
+   "at": "2026-12-10T02:42:35Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent SOC2 Readiness Vault",
@@ -54,12 +60,6 @@
    "at": "2026-12-10T00:23:06Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Kit",
-   "text": "Filed invention: AI Agent Incident Response Kit",
-   "at": "2026-12-10T00:20:47Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Conformity Assessment E\u2026",
    "text": "Filed invention: AI Agent Conformity Assessment Engine",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Permission & Control Matrix Builder",
+    "at": "2026-12-10T02:42:35Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-10T00:20:47Z"
    },
    {
     "title": "AI Agent Audit Evidence Pack \u2014 Self-Serve Kit",
     "at": "2026-12-09T23:43:35Z"
-   },
-   {
-    "title": "AI Agent \"Human-in-the-Loop\" Evidence Ledger",
-    "at": "2026-12-09T22:39:07Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1731,
+  "Puck": 1732,
   "Forge": 2020,
   "Vesper": 1697,
   "Lexicon": 1686,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T01:36:52Z",
+ "last_activity": "2026-12-10T02:42:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
