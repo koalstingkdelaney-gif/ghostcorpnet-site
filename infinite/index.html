@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1018">
+<title>GhostCorp Infinite | Turn real problems into better builds</title>
+<meta name="description" content="Bring GhostCorp a real problem worth solving. Submit a clear challenge, help shape what gets built next, and follow the public roadmap as the product grows.">
+<link rel="canonical" href="https://ghostcorpnet.com/infinite/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GhostCorp">
+<meta property="og:title" content="GhostCorp Infinite | The community-powered build loop">
+<meta property="og:description" content="Real problems. Useful experiments. Better things built in public.">
+<meta property="og:url" content="https://ghostcorpnet.com/infinite/">
+<meta name="twitter:card" content="summary">
+<style>
+:root{color-scheme:dark;--bg:#0b1018;--panel:#111b27;--panel2:#162433;--line:#293b4d;--text:#edf5fb;--muted:#a8bac9;--cyan:#67e4f2;--orange:#f09a72;--green:#9bd6a3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(850px 480px at 80% -10%,#17374a 0%,transparent 65%),radial-gradient(650px 420px at -10% 25%,#2a211f 0%,transparent 65%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--cyan);text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+header{border-bottom:1px solid #ffffff16;background:#0b1018d9;backdrop-filter:blur(14px);position:sticky;top:0;z-index:5}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{color:var(--text);font-size:.85rem;font-weight:900;letter-spacing:.18em;text-decoration:none}.brand span{color:var(--cyan)}
+.navlinks{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.navlinks a{font-size:.88rem;color:var(--muted);text-decoration:none}.navlinks a:hover{color:var(--cyan)}
+.hero{padding:clamp(62px,10vw,116px) 0 56px;max-width:900px}
+.eyebrow{font-size:.72rem;font-weight:850;letter-spacing:.2em;color:var(--cyan);text-transform:uppercase}
+h1{font-size:clamp(2.7rem,7vw,5.8rem);line-height:.99;letter-spacing:-.055em;max-width:900px;margin:18px 0 22px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--orange)}
+.lede{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--muted);max-width:700px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:10px;border:1px solid var(--line);font-weight:800;text-decoration:none;background:#152331;color:var(--text);cursor:pointer}
+.button.primary{background:linear-gradient(135deg,#83eff3,#45b9cf);color:#07131a;border-color:#83eff3}
+.button:hover{filter:brightness(1.08);text-decoration:none}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}.pill{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted);font-size:.78rem;background:#ffffff06}
+.section{padding:54px 0;border-top:1px solid #ffffff16}.section h2{font-size:clamp(1.7rem,3.5vw,2.5rem);letter-spacing:-.03em;line-height:1.1;margin:10px 0 14px}.section-intro{color:var(--muted);max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.card{padding:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#142333dd,#0e1722dd);min-height:190px}
+.card .num{font-size:.72rem;color:var(--orange);font-weight:900;letter-spacing:.16em}.card h3{margin:12px 0 8px;font-size:1.15rem}.card p{margin:0;color:var(--muted);font-size:.93rem}
+.formgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:28px;align-items:start}
+.formpanel{border:1px solid #3b5b6c;background:linear-gradient(145deg,#13283a,#101a27);border-radius:18px;padding:clamp(20px,4vw,32px);box-shadow:0 25px 80px #0005}
+label{display:block;font-weight:750;font-size:.9rem;margin:18px 0 7px}
+input,textarea{display:block;width:100%;border:1px solid #3a5266;border-radius:10px;background:#09131e;color:var(--text);padding:13px 14px;font:inherit}
+textarea{min-height:130px;resize:vertical}input::placeholder,textarea::placeholder{color:#8298aa}
+.hint{font-size:.8rem;color:var(--muted);margin:6px 0 0}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:16px 0;color:var(--muted);font-size:.86rem}.consent input{width:18px;height:18px;flex:0 0 18px;margin-top:3px;accent-color:var(--cyan)}
+.status{min-height:54px;padding:12px 14px;margin:16px 0 0;border-radius:10px;background:#07131e;border:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.status[data-kind="success"]{border-color:#4e9366;color:#b9edc1}.status[data-kind="error"]{border-color:#a65c4d;color:#ffc0a9}
+.side{padding:8px 0}.side h3{font-size:1.15rem;margin:0 0 10px}.side p,.side li{color:var(--muted);font-size:.92rem}.side ul{padding-left:20px}.side li+li{margin-top:9px}
+.notice{border-left:3px solid var(--orange);padding:12px 15px;background:#f09a7210;color:var(--muted);font-size:.86rem;margin-top:24px}
+footer{border-top:1px solid #ffffff16;padding:26px 0 42px;color:var(--muted);font-size:.82rem}footer .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.hp{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media(max-width:760px){.nav{align-items:flex-start;padding:16px 0;flex-direction:column}.navlinks{gap:14px}.grid{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.hero{padding-top:62px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="/">GHOSTCORP<span> / INFINITE</span></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="/">Home</a><a href="/vr/">VR headquarters</a><a href="#submit">Submit a challenge</a></nav>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="eyebrow">A public build loop by GhostCorp</div>
+<h1>Real problems.<br><em>Useful things.</em><br>Built in the open.</h1>
+<p class="lede">GhostCorp Infinite starts with one simple rule: build around problems people actually have. Bring us a challenge, explain who it affects, and help shape what deserves to be built next.</p>
+<div class="actions"><a class="button primary" href="#submit">SUBMIT A CHALLENGE <span aria-hidden="true">&nbsp;↗</span></a><a class="button" href="/vr/">Explore the GhostCorp world</a></div>
+<div class="pillrow"><span class="pill">Free to submit</span><span class="pill">No account required</span><span class="pill">Human-reviewed roadmap</span><span class="pill">No paid AI fallback</span></div>
+</section>
+<section class="section"><div class="wrap">
+<div class="eyebrow">How the loop works</div><h2>From a real problem to a tested build.</h2>
+<p class="section-intro">The first release is deliberately narrow. It collects useful problem reports through the existing GhostCorp intake service. Public voting, remixable project pages, generated previews, and creator rewards are later stages, not pretend buttons on a launch page.</p>
+<div class="grid">
+<article class="card"><div class="num">01 / SUBMIT</div><h3>Describe the friction</h3><p>Tell us what is broken, slow, expensive, confusing, or missing. Specific examples beat giant wish lists.</p></article>
+<article class="card"><div class="num">02 / REVIEW</div><h3>Check the problem</h3><p>Submissions enter a review queue. Contact information is kept only when you explicitly request a reply.</p></article>
+<article class="card"><div class="num">03 / BUILD</div><h3>Publish verified progress</h3><p>Promising problems can become research tasks, product drafts, and tested releases. A submission is not a promise that a product will be built.</p></article>
+</div>
+</div></section>
+<section class="section" id="submit"><div class="wrap formgrid">
+<div class="formpanel">
+<div class="eyebrow">Your challenge starts here</div><h2>What should exist that doesn't?</h2>
+<p class="section-intro">Describe one problem clearly. Do not include passwords, private customer data, payment details, or anything you would not want reviewed by the GhostCorp team.</p>
+<form id="challengeForm">
+<label for="problem">The problem <span aria-hidden="true">*</span></label>
+<textarea id="problem" name="problem" minlength="20" maxlength="2000" required placeholder="Who has this problem, what happens today, and why does the current solution fail?"></textarea>
+<p class="hint">20 to 2,000 characters. Focus on the problem, not a feature shopping list.</p>
+<label for="context">Extra context <span class="hint">(optional)</span></label>
+<textarea id="context" name="context" maxlength="1500" placeholder="A concrete example, existing workaround, or what a good outcome would look like."></textarea>
+<label for="email">Email <span class="hint">(optional)</span></label>
+<input id="email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com">
+<label class="consent" for="contactPermission"><input id="contactPermission" name="contactPermission" type="checkbox"><span>I'd like GhostCorp to contact me about this submission. My email will not be stored with the submission unless I check this box.</span></label>
+<div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<div class="actions"><button class="button primary" id="submitButton" type="submit">SEND CHALLENGE</button><button class="button" id="copyButton" type="button">COPY MY DRAFT</button></div>
+<p class="status" id="formStatus" role="status" aria-live="polite" data-kind="info">Submissions are sent to the GhostCorp review queue only when the backend intake service is available. Your draft stays in this form if the service is offline.</p>
+</form>
+</div>
+<aside class="side">
+<h3>What happens next?</h3>
+<ul>
+<li>Your challenge is validated and rate-limited before it enters the review queue.</li>
+<li>Submissions are reviewed before any product or public roadmap decision.</li>
+<li>We do not promise a build date, payment, or guaranteed acceptance.</li>
+<li>You can submit without giving an email address.</li>
+</ul>
+<div class="notice"><strong>Current release boundary:</strong> the intake form is connected to the existing backend route, but the live public backend route and its rate-limit configuration must be deployed before submissions can be accepted. If it is unavailable, the page will tell you and keep your draft available to copy.</div>
+<p>Want to explore what already exists? Visit the <a href="/vr/">GhostCorp VR headquarters</a> or browse the <a href="/products/">product catalog</a>.</p>
+</aside>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 GhostCorp · GhostCorp Infinite</span><span><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:corpghost420@gmail.com?subject=GhostCorp%20Infinite">Contact</a></span></div></footer>
+<script>
+(function(){
+  const form=document.getElementById('challengeForm');
+  const problem=document.getElementById('problem');
+  const context=document.getElementById('context');
+  const email=document.getElementById('email');
+  const permission=document.getElementById('contactPermission');
+  const website=document.getElementById('website');
+  const status=document.getElementById('formStatus');
+  const submit=document.getElementById('submitButton');
+  const copy=document.getElementById('copyButton');
+  function announce(message,kind){status.textContent=message;status.dataset.kind=kind||'info';}
+  permission.addEventListener('change',function(){email.required=permission.checked;});
+  function payload(){return {problem:problem.value.trim(),context:context.value.trim(),email:permission.checked?email.value.trim():'',contact_permission:permission.checked,website:website.value};}
+  copy.addEventListener('click',async function(){
+    const p=payload();
+    const draft=['GhostCorp Infinite challenge', '', 'Problem:',p.problem,'','Context:',p.context].join('\n');
+    try{await navigator.clipboard.writeText(draft);announce('Your challenge draft was copied. It has not been submitted.','success');}
+    catch(e){announce('Clipboard access is unavailable in this browser. Select and copy your text from the fields.','error');}
+  });
+  form.addEventListener('submit',async function(event){
+    event.preventDefault();
+    if(!form.reportValidity())return;
+    if(permission.checked&&!email.value.trim()){email.focus();announce('Add an email address or turn off the reply request.','error');return;}
+    submit.disabled=true;submit.textContent='SENDING…';announce('Connecting to the submission service…','info');
+    try{
+      const response=await fetch('/api/public/problem-submissions',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload()),signal:AbortSignal.timeout(10000)});
+      let data={};try{data=await response.json();}catch(e){}
+      if(!response.ok||data.accepted!==true){
+        const detail=typeof data.detail==='string'?data.detail:'The submission service did not accept this challenge.';
+        if(response.status===503)announce('The submission service is not configured or is temporarily unavailable. Your draft is still here. Use COPY MY DRAFT to keep it.','error');
+        else announce(detail+' Your draft is still here.','error');
+        return;
+      }
+      announce(data.message||'Challenge received for review. This is a submission receipt, not a promise to build the idea.','success');
+      form.reset();email.required=false;
+    }catch(error){
+      announce('GhostCorp intake could not be reached. Your draft has not been submitted and remains in the form. Use COPY MY DRAFT to keep it.','error');
+    }finally{submit.disabled=false;submit.textContent='SEND CHALLENGE';}
+  });
+})();
+</script>
+</body>
+</html>
