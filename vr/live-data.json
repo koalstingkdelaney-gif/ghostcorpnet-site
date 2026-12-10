@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T20:38:45.602479Z",
+ "generated_at": "2026-12-10T20:53:56.061813Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 28 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 28 Incident Response Playbook for AI-Deploying Teams",
+   "at": "2026-12-10T20:46:56Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 28 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 28 Compliance Readiness CLI",
+   "at": "2026-12-10T20:46:07Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 28 Agent Log S\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: EU AI Act Article 28: Agent-to-A\u2026",
    "text": "Filed invention: EU AI Act Article 28: Agent-to-Audit Mapping Engine",
    "at": "2026-12-10T20:14:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 28 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 28 Incident Response CLI",
-   "at": "2026-12-10T19:43:50Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 28: Agent Audi\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent Audit Evidence Pack",
-   "at": "2026-12-10T19:43:42Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 28 Compliance Readiness CLI",
+    "at": "2026-12-10T20:46:07Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent Audit Evidence Pack",
     "at": "2026-12-10T19:43:42Z"
    },
    {
     "title": "EU AI Act Article 28 Risk-Sector Classifier",
     "at": "2026-12-10T18:39:04Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook for Mid\u2011Market SaaS",
-    "at": "2026-12-10T16:48:15Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 28 Incident Response Playbook for AI-Depl\u2026",
+    "at": "2026-12-10T20:46:56Z"
+   },
+   {
     "title": "EU AI Act Article 28 Incident Response CLI",
     "at": "2026-12-10T19:43:50Z"
    },
    {
     "title": "EU AI Act Article 28 Incident Response Runbook",
     "at": "2026-12-10T18:40:24Z"
-   },
-   {
-    "title": "AI Agent Anomaly Detection & Auto\u2011Remediation Kit",
-    "at": "2026-12-10T17:55:54Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1708,
   "Lexicon": 1695,
   "Ultron": 1379,
-  "Reel": 1816,
+  "Reel": 1817,
   "Cut": 1656,
-  "Stage": 1664,
+  "Stage": 1665,
   "Sieve": 1803,
   "Angle": 1283,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T20:15:16Z",
+ "last_activity": "2026-12-10T20:46:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
