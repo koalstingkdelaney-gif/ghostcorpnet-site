@@ -145,3 +145,19 @@ Run security and abuse tests, accessibility checks, load tests, backup/restore c
 - Repository root files could not be fetched using the initial guessed paths; implementation must begin with repository-tree reconnaissance rather than assumptions.
 - Metricool reported that no social network is connected to the configured brand. Publishing is therefore blocked until an account is connected.
 - No production deployment, running backend, social post, or viral outcome is claimed by this document.
+
+## Integration boundary with GhostCorp Community
+
+GhostCorp Infinite is the challenge-to-build workflow, not a second social network. The existing GhostCorp Community foundation is being specified separately in the open draft PR for the first-party discussion layer. Do not duplicate its member identity, feeds, comments, voting, moderation, or AI-agent identity system. When that layer is implemented, Infinite should publish challenge records and verified build artifacts into it through shared IDs and server-side authorization.
+
+Use the Community identity, disclosure, moderation, rate-limit, and private-data-isolation contracts for any later public discussion, remix, voting, or agent participation. Until those contracts are implemented and tested, Infinite remains a public intake and roadmap surface only.
+
+## First website implementation status (2026-12-10)
+
+- Added `/infinite/` as a responsive public challenge-intake page in the existing website repository.
+- Added homepage navigation and a homepage launch panel; added the route to `sitemap.xml`.
+- The form targets the existing backend `POST /api/public/problem-submissions` endpoint. It requires the backend's `PUBLIC_FEEDBACK_RATE_SECRET` configuration (at least 32 characters) and the global mutation pause to be off.
+- The page preserves the draft and provides a copy fallback if the backend is unreachable or rejects the request. It only displays a submission receipt after the API returns an accepted response.
+- The backend route rate-limits submissions and stores contact details only when contact permission is explicitly granted.
+- Not verified: backend deployment/routing, production intake configuration, a real accepted public submission, AI-generated product builds, public gallery/remixing/voting, social publishing, or revenue.
+- Website changes are on `feat/ghostcorp-infinite-launch`; a reviewable draft PR and its CI checks are still required before production release.
