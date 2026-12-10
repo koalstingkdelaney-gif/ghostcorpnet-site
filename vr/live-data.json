@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T09:39:58.165791Z",
+ "generated_at": "2026-12-10T09:55:08.199874Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
+   "at": "2026-12-10T09:43:49Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
+   "at": "2026-12-10T09:43:39Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Production\u2026",
@@ -48,12 +60,6 @@
    "at": "2026-12-10T09:11:22Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Audit Readiness Suite",
-   "at": "2026-12-10T08:40:32Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12 Automated L\u2026",
    "text": "Filed invention: EU AI Act Article 12 Automated Log Retention & Verification Pack",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous EU AI Act High-Risk S\u2026",
    "text": "Filed invention: Autonomous EU AI Act High-Risk System Registry & Drift Auditor",
    "at": "2026-12-10T08:04:09Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Generator",
-   "at": "2026-12-10T03:08:27Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
+    "at": "2026-12-10T09:43:39Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Audit Readiness Suite",
     "at": "2026-12-10T08:40:32Z"
    },
    {
     "title": "EU AI Act Article 11 Evidence Pack Generator",
     "at": "2026-12-10T00:59:48Z"
-   },
-   {
-    "title": "AI Agent Permission Boundary Audit Kit",
-    "at": "2026-12-10T00:03:44Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
+    "at": "2026-12-10T09:43:49Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Generator",
     "at": "2026-12-10T03:08:27Z"
    },
    {
     "title": "AI Agent Audit Trail Forensic Kit",
     "at": "2026-12-10T01:01:06Z"
-   },
-   {
-    "title": "AI Agent Spend Control & Permission Audit Kit",
-    "at": "2026-12-09T23:12:08Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1700,
   "Lexicon": 1689,
   "Ultron": 1377,
-  "Reel": 1806,
+  "Reel": 1807,
   "Cut": 1646,
-  "Stage": 1655,
+  "Stage": 1656,
   "Sieve": 1794,
   "Angle": 1273,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T09:12:56Z",
+ "last_activity": "2026-12-10T09:43:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
