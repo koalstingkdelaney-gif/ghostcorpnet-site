@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T18:17:27.295227Z",
+ "generated_at": "2026-12-10T18:32:36.433689Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 28 Audit-Readi\u2026",
+   "text": "Filed invention: EU AI Act Article 28 Audit-Readiness Evidence Pack",
+   "at": "2026-12-10T18:31:17Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 28 High-Risk E\u2026",
+   "text": "Filed invention: EU AI Act Article 28 High-Risk Evidence Generator",
+   "at": "2026-12-10T18:30:55Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 28 High-Risk E\u2026",
+   "text": "Filed invention: EU AI Act Article 28 High-Risk Evidence Generator",
+   "at": "2026-12-10T18:30:07Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Article 28 High-Risk Log-to-Evid\u2026",
+   "text": "Filed invention: Article 28 High-Risk Log-to-Evidence CLI",
+   "at": "2026-12-10T18:28:48Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Article 28 High-Risk Sector Evid\u2026",
+   "text": "Filed invention: Article 28 High-Risk Sector Evidence Generator",
+   "at": "2026-12-10T18:27:59Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Article 28 High\u2011Risk AI Log & Ev\u2026",
+   "text": "Filed invention: Article\u202f28 High\u2011Risk AI Log & Evidence Generator",
+   "at": "2026-12-10T18:27:41Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Policy Enforcement Gate\u2026",
@@ -24,56 +60,24 @@
    "at": "2026-12-10T17:55:54Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 28 High-Risk S\u2026",
-   "text": "Filed invention: EU AI Act Article 28 High-Risk Sector Audit Pack",
-   "at": "2026-12-10T17:24:03Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Role\u2011Based Access Contr\u2026",
    "text": "Filed invention: AI Agent Role\u2011Based Access Control (RBAC) Toolkit",
    "at": "2026-12-10T17:21:37Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 28 Audit Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 28 Audit Trail Validator",
-   "at": "2026-12-10T17:21:20Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Logging Compliance Kit",
-   "at": "2026-12-10T17:21:17Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Decision Path Replay &\u2026",
-   "text": "Filed invention: AI Agent Decision Path Replay & Audit Pack",
-   "at": "2026-12-10T17:21:11Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook for Mid\u2011Market SaaS",
    "at": "2026-12-10T16:48:15Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 28 Agent Audit\u2026",
-   "text": "Filed invention: EU AI Act Article 28 Agent Audit Trail Generator",
-   "at": "2026-12-10T16:13:34Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Token Cost Spill Incide\u2026",
-   "text": "Filed invention: AI Agent Token Cost Spill Incident Post-Mortem & CFO Explanation Kit",
-   "at": "2026-12-10T15:09:39Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Article 28 High\u2011Risk AI Log & Evidence Generator",
+    "at": "2026-12-10T18:27:41Z"
+   },
    {
     "title": "AI Agent Decision Path Replay & Audit Pack",
     "at": "2026-12-10T17:21:11Z"
@@ -81,13 +85,13 @@
    {
     "title": "Multi-Agent LLM Token Leakage & API Credential Exfiltration\u2026",
     "at": "2026-12-10T16:11:58Z"
-   },
-   {
-    "title": "AI Agent Token Cost Spill Incident Post-Mortem & CFO Explan\u2026",
-    "at": "2026-12-10T15:08:43Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Article 28 High-Risk Log-to-Evidence CLI",
+    "at": "2026-12-10T18:28:48Z"
+   },
    {
     "title": "EU AI Act Article 28 Audit Trail Validator",
     "at": "2026-12-10T17:21:20Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous AI Agent Outbound Permission & Budget Governor",
     "at": "2026-12-10T15:09:04Z"
-   },
-   {
-    "title": "AI Agent Production Rate-Limit & Cost Circuit Breaker Script",
-    "at": "2026-12-10T13:14:45Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Article 28 High-Risk Sector Evidence Generator",
+    "at": "2026-12-10T18:27:59Z"
+   },
+   {
     "title": "EU AI Act Article 12 Logging Compliance Kit",
     "at": "2026-12-10T17:21:17Z"
    },
    {
     "title": "Autonomous AI Agent Outbound Permission & Budget Governor w\u2026",
     "at": "2026-12-10T16:12:38Z"
-   },
-   {
-    "title": "Production AI Agent Prompt Injection & Jailbreak Firewall B\u2026",
-    "at": "2026-12-10T14:16:48Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 28 High-Risk Evidence Generator",
+    "at": "2026-12-10T18:30:07Z"
+   },
+   {
     "title": "EU AI Act Article 28 Agent Audit Trail Generator",
     "at": "2026-12-10T16:13:34Z"
    },
    {
     "title": "Production AI Agent PII Redaction & Leak Prevention Gateway",
     "at": "2026-12-10T15:09:17Z"
-   },
-   {
-    "title": "AI Agent GDPR Right-to-Explanation Audit Package",
-    "at": "2026-12-10T14:17:13Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 28 High-Risk Evidence Generator",
+    "at": "2026-12-10T18:30:55Z"
+   },
+   {
     "title": "AI Agent Token Cost Spill Incident Post-Mortem & CFO Explan\u2026",
     "at": "2026-12-10T15:09:39Z"
    },
    {
     "title": "AI Agent Prompt Injection Automated Test Runner & CI Gate",
     "at": "2026-12-10T14:17:20Z"
-   },
-   {
-    "title": "AI Agent Vendor Security Questionnaire Auto-Response & Evid\u2026",
-    "at": "2026-12-10T13:15:24Z"
    }
   ],
   "Angle": [
+   {
+    "title": "EU AI Act Article 28 Audit-Readiness Evidence Pack",
+    "at": "2026-12-10T18:31:17Z"
+   },
    {
     "title": "EU AI Act Article 28 High-Risk Sector Audit Pack",
     "at": "2026-12-10T17:24:03Z"
@@ -207,10 +211,6 @@
    {
     "title": "Autonomous Agent Incident Root-Cause & Audit Trail Pack",
     "at": "2026-12-10T15:10:03Z"
-   },
-   {
-    "title": "AI Agent Vendor Security Review Evidence Pack",
-    "at": "2026-12-10T14:17:26Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1742,
-  "Forge": 2029,
+  "Puck": 1743,
+  "Forge": 2030,
   "Vesper": 1707,
-  "Lexicon": 1693,
+  "Lexicon": 1694,
   "Ultron": 1379,
   "Reel": 1814,
-  "Cut": 1653,
+  "Cut": 1654,
   "Stage": 1662,
-  "Sieve": 1800,
-  "Angle": 1280,
+  "Sieve": 1801,
+  "Angle": 1281,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T18:13:25Z",
+ "last_activity": "2026-12-10T18:31:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
