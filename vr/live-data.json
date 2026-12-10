@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T21:46:37.489214Z",
+ "generated_at": "2026-12-10T22:01:45.973130Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act: High-Risk Agent Gover\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Governance & Remediation Framework",
+   "at": "2026-12-10T21:51:03Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act: Agent-to-Audit Integr\u2026",
+   "text": "Filed invention: EU AI Act: Agent-to-Audit Integrity Manifest Generator",
+   "at": "2026-12-10T21:50:19Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 28: Agent Audi\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: EU AI Act: High-Risk Agent Thres\u2026",
    "text": "Filed invention: EU AI Act: High-Risk Agent Threshold Calculator",
    "at": "2026-12-10T21:17:25Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 28 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 28 Incident Response Playbook for AI-Deploying Teams",
-   "at": "2026-12-10T20:46:56Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 28 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 28 Compliance Readiness CLI",
-   "at": "2026-12-10T20:46:07Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act: Agent-to-Audit Integrity Manifest Generator",
+    "at": "2026-12-10T21:50:19Z"
+   },
+   {
     "title": "EU AI Act Article 28 Compliance Readiness CLI",
     "at": "2026-12-10T20:46:07Z"
    },
    {
     "title": "EU AI Act Article 28: Agent Audit Evidence Pack",
     "at": "2026-12-10T19:43:42Z"
-   },
-   {
-    "title": "EU AI Act Article 28 Risk-Sector Classifier",
-    "at": "2026-12-10T18:39:04Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act: High-Risk Agent Governance & Remediation Framewo\u2026",
+    "at": "2026-12-10T21:51:03Z"
+   },
+   {
     "title": "EU AI Act Article 28 Incident Response Playbook for AI-Depl\u2026",
     "at": "2026-12-10T20:46:56Z"
    },
    {
     "title": "EU AI Act Article 28 Incident Response CLI",
     "at": "2026-12-10T19:43:50Z"
-   },
-   {
-    "title": "EU AI Act Article 28 Incident Response Runbook",
-    "at": "2026-12-10T18:40:24Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1709,
   "Lexicon": 1695,
   "Ultron": 1379,
-  "Reel": 1817,
+  "Reel": 1818,
   "Cut": 1657,
-  "Stage": 1665,
+  "Stage": 1666,
   "Sieve": 1804,
   "Angle": 1284,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T21:19:31Z",
+ "last_activity": "2026-12-10T21:51:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
