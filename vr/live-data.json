@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T15:05:59.821633Z",
+ "generated_at": "2026-12-10T15:21:08.550900Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,34 +12,46 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Incident Root-C\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Root-Cause & Audit Trail Pack",
+   "at": "2026-12-10T15:10:03Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Token Cost Spill Incide\u2026",
+   "text": "Filed invention: AI Agent Token Cost Spill Incident Post-Mortem & CFO Explanation Kit",
+   "at": "2026-12-10T15:09:39Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production AI Agent PII Redactio\u2026",
+   "text": "Filed invention: Production AI Agent PII Redaction & Leak Prevention Gateway",
+   "at": "2026-12-10T15:09:17Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production AI Agent PII Redactio\u2026",
+   "text": "Filed invention: Production AI Agent PII Redaction & Leak Prevention Gateway",
+   "at": "2026-12-10T15:09:08Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Outbound Per\u2026",
+   "text": "Filed invention: Autonomous AI Agent Outbound Permission & Budget Governor",
+   "at": "2026-12-10T15:09:04Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Token Cost Spill Incide\u2026",
+   "text": "Filed invention: AI Agent Token Cost Spill Incident Post-Mortem & CFO Explanation Kit",
+   "at": "2026-12-10T15:08:43Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: Production AI Agent Guardrail &\u2026",
    "text": "Filed invention: Production AI Agent Guardrail & Output Verification Kit",
    "at": "2026-12-10T14:37:57Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Vendor Security Review\u2026",
-   "text": "Filed invention: AI Agent Vendor Security Review Evidence Pack",
-   "at": "2026-12-10T14:17:26Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Prompt Injection Automa\u2026",
-   "text": "Filed invention: AI Agent Prompt Injection Automated Test Runner & CI Gate",
-   "at": "2026-12-10T14:17:20Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent GDPR Right-to-Explanati\u2026",
-   "text": "Filed invention: AI Agent GDPR Right-to-Explanation Audit Package",
-   "at": "2026-12-10T14:17:13Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Logging & Audit Trail Pack",
-   "at": "2026-12-10T14:17:06Z"
   },
   {
    "bot": "Lexicon",
@@ -54,18 +66,6 @@
    "at": "2026-12-10T13:46:19Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Production Rate-Limit &\u2026",
-   "text": "Filed invention: AI Agent Production Rate-Limit & Cost Circuit Breaker Script",
-   "at": "2026-12-10T13:14:45Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Data-Exfiltration Kill-\u2026",
-   "text": "Filed invention: AI Agent Data-Exfiltration Kill-Switch Script",
-   "at": "2026-12-10T13:14:19Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous EU AI Act High-Risk S\u2026",
    "text": "Filed invention: Autonomous EU AI Act High-Risk System Registry & Drift Auditor",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Token Cost Spill Incident Post-Mortem & CFO Explan\u2026",
+    "at": "2026-12-10T15:08:43Z"
+   },
+   {
     "title": "AI Agent Data-Exfiltration Kill-Switch Script",
     "at": "2026-12-10T13:14:19Z"
    },
    {
     "title": "AI Agent Prompt Injection Sanitizer & Input Firewall Gateway",
     "at": "2026-12-10T11:08:09Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Agent Log-Sampling & Retenti\u2026",
-    "at": "2026-12-10T09:11:22Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Outbound Permission & Budget Governor",
+    "at": "2026-12-10T15:09:04Z"
+   },
    {
     "title": "AI Agent Production Rate-Limit & Cost Circuit Breaker Script",
     "at": "2026-12-10T13:14:45Z"
@@ -95,13 +99,13 @@
    {
     "title": "Token Burn Rate Guard for Multi-Tenant LLM Endpoints",
     "at": "2026-12-10T12:10:13Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Spend Ceiling Middlew\u2026",
-    "at": "2026-12-10T11:08:26Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production AI Agent PII Redaction & Leak Prevention Gateway",
+    "at": "2026-12-10T15:09:08Z"
+   },
    {
     "title": "EU AI Act Article 12 Automated Logging & Audit Trail Pack",
     "at": "2026-12-10T14:17:06Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Agent Vendor Security Review Evidence Pack & Checklist",
     "at": "2026-12-10T13:14:48Z"
-   },
-   {
-    "title": "AI Agent GDPR Right-to-Erasure Automated Verification Pack",
-    "at": "2026-12-10T12:10:19Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Production AI Agent PII Redaction & Leak Prevention Gateway",
+    "at": "2026-12-10T15:09:17Z"
+   },
+   {
     "title": "AI Agent GDPR Right-to-Explanation Audit Package",
     "at": "2026-12-10T14:17:13Z"
    },
    {
     "title": "AI Agent Production Cost & Token Circuit Breaker Kit",
     "at": "2026-12-10T13:14:57Z"
-   },
-   {
-    "title": "AI Agent Token Exfiltration & Prompt Injection Guardrail Mi\u2026",
-    "at": "2026-12-10T12:10:26Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Token Cost Spill Incident Post-Mortem & CFO Explan\u2026",
+    "at": "2026-12-10T15:09:39Z"
+   },
+   {
     "title": "AI Agent Prompt Injection Automated Test Runner & CI Gate",
     "at": "2026-12-10T14:17:20Z"
    },
    {
     "title": "AI Agent Vendor Security Questionnaire Auto-Response & Evid\u2026",
     "at": "2026-12-10T13:15:24Z"
-   },
-   {
-    "title": "AI Agent Prompt Injection Sanitizer & Input Guardrail Middl\u2026",
-    "at": "2026-12-10T12:10:36Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Autonomous Agent Incident Root-Cause & Audit Trail Pack",
+    "at": "2026-12-10T15:10:03Z"
+   },
    {
     "title": "AI Agent Vendor Security Review Evidence Pack",
     "at": "2026-12-10T14:17:26Z"
@@ -207,10 +211,6 @@
    {
     "title": "AI Agent Vendor Security Review Evidence Pack & Checklist",
     "at": "2026-12-10T13:15:33Z"
-   },
-   {
-    "title": "AI\u2011Driven Compliance Audit\u2011as\u2011a\u2011Service for Mid\u2011Market SaaS",
-    "at": "2026-12-10T12:12:11Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1739,
-  "Forge": 2027,
-  "Vesper": 1705,
+  "Puck": 1740,
+  "Forge": 2028,
+  "Vesper": 1706,
   "Lexicon": 1691,
   "Ultron": 1377,
   "Reel": 1812,
-  "Cut": 1651,
+  "Cut": 1652,
   "Stage": 1659,
-  "Sieve": 1799,
-  "Angle": 1278,
+  "Sieve": 1800,
+  "Angle": 1279,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T14:37:57Z",
+ "last_activity": "2026-12-10T15:10:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
