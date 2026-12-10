@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T09:09:32.495886Z",
+ "generated_at": "2026-12-10T09:24:45.413951Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,52 +12,52 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
+   "at": "2026-12-10T09:12:56Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Immutable L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Immutable Log & Audit Bundle",
+   "at": "2026-12-10T09:12:21Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Circuit Breaker Kit",
+   "at": "2026-12-10T09:11:45Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Budget & Tok\u2026",
+   "text": "Filed invention: Autonomous AI Agent Budget & Token Consumption Circuit Breaker",
+   "at": "2026-12-10T09:11:41Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
+   "at": "2026-12-10T09:11:29Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Agent Log-Sampling & Retention Policy Generator",
+   "at": "2026-12-10T09:11:22Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Article 12 Production\u2026",
    "text": "Filed invention: EU AI Act Article 12 Production Audit Readiness Suite",
    "at": "2026-12-10T08:40:32Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Audit Evide\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Audit Evidence Validator",
-   "at": "2026-12-10T08:19:10Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 12 Automated L\u2026",
    "text": "Filed invention: EU AI Act Article 12 Automated Log Retention & Verification Pack",
    "at": "2026-12-10T08:18:42Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 15 Cybersecuri\u2026",
-   "text": "Filed invention: EU AI Act Article 15 Cybersecurity & Robustness Assessment Toolkit",
-   "at": "2026-12-10T08:18:35Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Log Retention & Audit Pack",
-   "at": "2026-12-10T08:18:28Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Kill-Switch & Audit Logger",
-   "at": "2026-12-10T08:18:22Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 14 Human-Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human-Oversight Interface Specification & Log Kit",
-   "at": "2026-12-10T08:18:14Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Incident Runbook & Evidence Vault",
-   "at": "2026-12-10T08:18:09Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 12 Automated Agent Log-Sampling & Retenti\u2026",
+    "at": "2026-12-10T09:11:22Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Incident Runbook & Evidence\u2026",
     "at": "2026-12-10T08:18:09Z"
    },
    {
     "title": "AI Agent Audit Evidence Compiler",
     "at": "2026-12-10T07:01:12Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook & Log Exporter",
-    "at": "2026-12-10T05:40:18Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Budget & Token Consumption Circuit Brea\u2026",
+    "at": "2026-12-10T09:11:41Z"
+   },
    {
     "title": "EU AI Act Article 14 Human-Oversight Kill-Switch & Audit Lo\u2026",
     "at": "2026-12-10T08:18:22Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Incident Response Runbook \u2014 30-Minute Tabletop Kit",
     "at": "2026-12-10T03:41:00Z"
-   },
-   {
-    "title": "AI Agent Spend Anomaly Detector for Finance Teams",
-    "at": "2026-12-10T00:23:06Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 14 Human-Oversight Circuit Breaker Kit",
+    "at": "2026-12-10T09:11:45Z"
+   },
    {
     "title": "EU AI Act Article 12 Automated Log Retention & Audit Pack",
     "at": "2026-12-10T08:18:28Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Article 12 Agent Runtime Logger",
     "at": "2026-12-10T07:02:59Z"
-   },
-   {
-    "title": "SOC2 Control-to-Log Field Mapper",
-    "at": "2026-12-10T00:23:21Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
+    "at": "2026-12-10T09:11:29Z"
+   },
    {
     "title": "EU AI Act Article 14 Human-Oversight Interface Specificatio\u2026",
     "at": "2026-12-10T08:18:14Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 12 Agent Logging Template Pack",
     "at": "2026-12-10T07:02:23Z"
-   },
-   {
-    "title": "AI Agent Audit Trail & Mapping Kit",
-    "at": "2026-12-09T21:34:50Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Immutable Log & Audit Bundle",
+    "at": "2026-12-10T09:12:21Z"
+   },
+   {
     "title": "EU AI Act Article 15 Cybersecurity & Robustness Assessment\u2026",
     "at": "2026-12-10T08:18:35Z"
    },
    {
     "title": "SOC2 AI-Agent Evidence-Gap Analyzer",
     "at": "2026-12-10T03:43:03Z"
-   },
-   {
-    "title": "AI Agent SOC2 Readiness Vault",
-    "at": "2026-12-10T01:36:52Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
+    "at": "2026-12-10T09:12:56Z"
+   },
+   {
     "title": "EU AI Act Article 12 Audit Evidence Validator",
     "at": "2026-12-10T08:19:10Z"
    },
    {
     "title": "AI Agent SOC2 Audit Evidence Mapping Kit",
     "at": "2026-12-10T01:01:54Z"
-   },
-   {
-    "title": "AI Agent Audit Failure Remediation Playbook",
-    "at": "2026-12-09T22:08:00Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1736,
-  "Forge": 2022,
-  "Vesper": 1699,
-  "Lexicon": 1688,
+  "Puck": 1737,
+  "Forge": 2023,
+  "Vesper": 1700,
+  "Lexicon": 1689,
   "Ultron": 1377,
   "Reel": 1806,
-  "Cut": 1645,
+  "Cut": 1646,
   "Stage": 1655,
   "Sieve": 1794,
-  "Angle": 1272,
+  "Angle": 1273,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T08:40:32Z",
+ "last_activity": "2026-12-10T09:12:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
