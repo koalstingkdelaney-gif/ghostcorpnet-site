@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T01:27:20.328848Z",
+ "generated_at": "2026-12-10T01:42:31.111625Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent SOC2 Readiness Vault",
+   "text": "Filed invention: AI Agent SOC2 Readiness Vault",
+   "at": "2026-12-10T01:36:52Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent SOC2 Audit Evidence Map\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 11 Technical D\u2026",
    "text": "Filed invention: EU AI Act Article 11 Technical Documentation Kit",
    "at": "2026-12-10T00:25:40Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Permission Boundary Aud\u2026",
-   "text": "Filed invention: AI Agent Permission Boundary Audit Kit",
-   "at": "2026-12-10T00:23:47Z"
   },
   {
    "bot": "Vesper",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent SOC2 Readiness Vault",
+    "at": "2026-12-10T01:36:52Z"
+   },
+   {
     "title": "AI Agent Permission Boundary Audit Kit",
     "at": "2026-12-10T00:23:47Z"
    },
    {
     "title": "AI Agent SOC2 Evidence Mapping Spreadsheet",
     "at": "2026-12-09T23:45:27Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Compliance Readiness Kit",
-    "at": "2026-12-09T22:39:30Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1686,
   "Ultron": 1373,
   "Reel": 1805,
-  "Cut": 1642,
+  "Cut": 1643,
   "Stage": 1654,
   "Sieve": 1793,
   "Angle": 1271,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T01:01:54Z",
+ "last_activity": "2026-12-10T01:36:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
