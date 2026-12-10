@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T17:47:09.038812Z",
+ "generated_at": "2026-12-10T18:02:18.168437Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Anomaly Detection & Aut\u2026",
+   "text": "Filed invention: AI Agent Anomaly Detection & Auto\u2011Remediation Kit",
+   "at": "2026-12-10T17:55:54Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 28 High-Risk S\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Decision Path Replay &\u2026",
    "text": "Filed invention: AI Agent Decision Path Replay & Audit Pack",
    "at": "2026-12-10T17:21:11Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Governance Toolkit",
-   "at": "2026-12-10T16:48:28Z"
   },
   {
    "bot": "Reel",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Anomaly Detection & Auto\u2011Remediation Kit",
+    "at": "2026-12-10T17:55:54Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Governance Toolkit",
     "at": "2026-12-10T16:48:28Z"
    },
    {
     "title": "Autonomous AI Agent Outbound Permission & Budget Governor",
     "at": "2026-12-10T15:40:50Z"
-   },
-   {
-    "title": "AI Agent Data Exfiltration and Prompt Injection Incident Re\u2026",
-    "at": "2026-12-10T13:46:19Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1378,
   "Reel": 1814,
   "Cut": 1653,
-  "Stage": 1661,
+  "Stage": 1662,
   "Sieve": 1800,
   "Angle": 1280,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T17:24:03Z",
+ "last_activity": "2026-12-10T17:55:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
