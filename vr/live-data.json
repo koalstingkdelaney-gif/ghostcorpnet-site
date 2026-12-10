@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T05:31:07.403828Z",
+ "generated_at": "2026-12-10T05:46:19.291040Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Puck",
-   "label": "Filed: The \"Sandbox Escape\" Red-Teaming\u2026",
-   "text": "Filed invention: The \"Sandbox Escape\" Red-Teaming Playbook",
-   "at": "2026-12-10T04:55:15Z"
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook & Log Exporter",
+   "at": "2026-12-10T05:40:18Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Runbook & Log Exporter",
+    "at": "2026-12-10T05:40:18Z"
+   },
+   {
     "title": "The \"Sandbox Escape\" Red-Teaming Playbook",
     "at": "2026-12-10T04:55:15Z"
    },
    {
     "title": "AI Agent Permission & Control Matrix Builder",
     "at": "2026-12-10T02:42:35Z"
-   },
-   {
-    "title": "AI Agent Incident Response Kit",
-    "at": "2026-12-10T00:20:47Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1733,
+  "Puck": 1734,
   "Forge": 2021,
   "Vesper": 1697,
   "Lexicon": 1686,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T04:55:15Z",
+ "last_activity": "2026-12-10T05:40:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
