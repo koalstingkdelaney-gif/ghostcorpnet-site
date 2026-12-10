@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T14:13:19.943664Z",
+ "generated_at": "2026-12-10T14:28:28.259675Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Vendor Security Review\u2026",
+   "text": "Filed invention: AI Agent Vendor Security Review Evidence Pack",
+   "at": "2026-12-10T14:17:26Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Prompt Injection Automa\u2026",
+   "text": "Filed invention: AI Agent Prompt Injection Automated Test Runner & CI Gate",
+   "at": "2026-12-10T14:17:20Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent GDPR Right-to-Explanati\u2026",
+   "text": "Filed invention: AI Agent GDPR Right-to-Explanation Audit Package",
+   "at": "2026-12-10T14:17:13Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Logging & Audit Trail Pack",
+   "at": "2026-12-10T14:17:06Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Production AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Firewall Bundle",
+   "at": "2026-12-10T14:16:48Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Data Exfiltration and P\u2026",
@@ -24,30 +54,6 @@
    "at": "2026-12-10T13:46:11Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Vendor Security Review\u2026",
-   "text": "Filed invention: AI Agent Vendor Security Review Evidence Pack & Checklist",
-   "at": "2026-12-10T13:15:33Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Vendor Security Questio\u2026",
-   "text": "Filed invention: AI Agent Vendor Security Questionnaire Auto-Response & Evidence Toolkit",
-   "at": "2026-12-10T13:15:24Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Production Cost & Token\u2026",
-   "text": "Filed invention: AI Agent Production Cost & Token Circuit Breaker Kit",
-   "at": "2026-12-10T13:14:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Vendor Security Review\u2026",
-   "text": "Filed invention: AI Agent Vendor Security Review Evidence Pack & Checklist",
-   "at": "2026-12-10T13:14:48Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Production Rate-Limit &\u2026",
    "text": "Filed invention: AI Agent Production Rate-Limit & Cost Circuit Breaker Script",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Data-Exfiltration Kill-\u2026",
    "text": "Filed invention: AI Agent Data-Exfiltration Kill-Switch Script",
    "at": "2026-12-10T13:14:19Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent GDPR Right-to-Erasure V\u2026",
-   "text": "Filed invention: AI Agent GDPR Right-to-Erasure Verification Script",
-   "at": "2026-12-10T12:09:59Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Article 12 Automated Logging & Audit Trail Pack",
+    "at": "2026-12-10T14:17:06Z"
+   },
+   {
     "title": "AI Agent Vendor Security Review Evidence Pack & Checklist",
     "at": "2026-12-10T13:14:48Z"
    },
    {
     "title": "AI Agent GDPR Right-to-Erasure Automated Verification Pack",
     "at": "2026-12-10T12:10:19Z"
-   },
-   {
-    "title": "AI Agent GDPR Right-to-Erasure Audit & Deletion Proof Kit",
-    "at": "2026-12-10T11:08:30Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Production AI Agent Prompt Injection & Jailbreak Firewall B\u2026",
+    "at": "2026-12-10T14:16:48Z"
+   },
    {
     "title": "AI Agent GDPR Right-to-Erasure Verification Script",
     "at": "2026-12-10T12:09:59Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
     "at": "2026-12-10T09:11:29Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human-Oversight Interface Specificatio\u2026",
-    "at": "2026-12-10T08:18:14Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent GDPR Right-to-Explanation Audit Package",
+    "at": "2026-12-10T14:17:13Z"
+   },
+   {
     "title": "AI Agent Production Cost & Token Circuit Breaker Kit",
     "at": "2026-12-10T13:14:57Z"
    },
    {
     "title": "AI Agent Token Exfiltration & Prompt Injection Guardrail Mi\u2026",
     "at": "2026-12-10T12:10:26Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Logging & Incident Trail Gen\u2026",
-    "at": "2026-12-10T11:08:40Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Prompt Injection Automated Test Runner & CI Gate",
+    "at": "2026-12-10T14:17:20Z"
+   },
+   {
     "title": "AI Agent Vendor Security Questionnaire Auto-Response & Evid\u2026",
     "at": "2026-12-10T13:15:24Z"
    },
    {
     "title": "AI Agent Prompt Injection Sanitizer & Input Guardrail Middl\u2026",
     "at": "2026-12-10T12:10:36Z"
-   },
-   {
-    "title": "AI Agent Spend Ceiling & Per-Call Token Rate Limiter Middle\u2026",
-    "at": "2026-12-10T11:08:51Z"
    }
   ],
   "Angle": [
+   {
+    "title": "AI Agent Vendor Security Review Evidence Pack",
+    "at": "2026-12-10T14:17:26Z"
+   },
    {
     "title": "AI Agent Vendor Security Review Evidence Pack & Checklist",
     "at": "2026-12-10T13:15:33Z"
@@ -207,10 +211,6 @@
    {
     "title": "AI\u2011Driven Compliance Audit\u2011as\u2011a\u2011Service for Mid\u2011Market SaaS",
     "at": "2026-12-10T12:12:11Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Inference Audit Log & State\u2026",
-    "at": "2026-12-10T11:08:56Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1739,
   "Forge": 2027,
-  "Vesper": 1704,
-  "Lexicon": 1690,
+  "Vesper": 1705,
+  "Lexicon": 1691,
   "Ultron": 1377,
   "Reel": 1811,
-  "Cut": 1650,
+  "Cut": 1651,
   "Stage": 1659,
-  "Sieve": 1798,
-  "Angle": 1277,
+  "Sieve": 1799,
+  "Angle": 1278,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T13:46:19Z",
+ "last_activity": "2026-12-10T14:17:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
