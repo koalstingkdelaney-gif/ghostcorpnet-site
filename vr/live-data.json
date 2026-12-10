@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T12:07:04.717916Z",
+ "generated_at": "2026-12-10T12:22:15.514839Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI\u2011Driven Compliance Audit\u2011as\u2011a\u2011\u2026",
+   "text": "Filed invention: AI\u2011Driven Compliance Audit\u2011as\u2011a\u2011Service for Mid\u2011Market SaaS",
+   "at": "2026-12-10T12:12:11Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Prompt Injection Saniti\u2026",
+   "text": "Filed invention: AI Agent Prompt Injection Sanitizer & Input Guardrail Middleware",
+   "at": "2026-12-10T12:10:36Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Token Exfiltration & Pr\u2026",
+   "text": "Filed invention: AI Agent Token Exfiltration & Prompt Injection Guardrail Middleware",
+   "at": "2026-12-10T12:10:26Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent GDPR Right-to-Erasure A\u2026",
+   "text": "Filed invention: AI Agent GDPR Right-to-Erasure Automated Verification Pack",
+   "at": "2026-12-10T12:10:19Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Token Burn Rate Guard for Multi-\u2026",
+   "text": "Filed invention: Token Burn Rate Guard for Multi-Tenant LLM Endpoints",
+   "at": "2026-12-10T12:10:13Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent GDPR Right-to-Erasure V\u2026",
+   "text": "Filed invention: AI Agent GDPR Right-to-Erasure Verification Script",
+   "at": "2026-12-10T12:09:59Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Token Cost Attribution\u2026",
@@ -24,46 +60,10 @@
    "at": "2026-12-10T11:39:25Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Automated I\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Inference Audit Log & State Verifier",
-   "at": "2026-12-10T11:08:56Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend Ceiling & Per-Cal\u2026",
-   "text": "Filed invention: AI Agent Spend Ceiling & Per-Call Token Rate Limiter Middleware",
-   "at": "2026-12-10T11:08:51Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Logging & Incident Trail Generator",
-   "at": "2026-12-10T11:08:40Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent GDPR Right-to-Erasure A\u2026",
-   "text": "Filed invention: AI Agent GDPR Right-to-Erasure Audit & Deletion Proof Kit",
-   "at": "2026-12-10T11:08:30Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Ceiling Middleware",
-   "at": "2026-12-10T11:08:26Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Prompt Injection Saniti\u2026",
    "text": "Filed invention: AI Agent Prompt Injection Sanitizer & Input Firewall Gateway",
    "at": "2026-12-10T11:08:09Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
-   "at": "2026-12-10T09:11:29Z"
   },
   {
    "bot": "Ultron",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Token Burn Rate Guard for Multi-Tenant LLM Endpoints",
+    "at": "2026-12-10T12:10:13Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Ceiling Middlew\u2026",
     "at": "2026-12-10T11:08:26Z"
    },
    {
     "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
     "at": "2026-12-10T10:14:44Z"
-   },
-   {
-    "title": "Autonomous AI Agent Budget & Token Consumption Circuit Brea\u2026",
-    "at": "2026-12-10T09:11:41Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent GDPR Right-to-Erasure Automated Verification Pack",
+    "at": "2026-12-10T12:10:19Z"
+   },
    {
     "title": "AI Agent GDPR Right-to-Erasure Audit & Deletion Proof Kit",
     "at": "2026-12-10T11:08:30Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Article 12 Log Retention & SQLite WAL Verificatio\u2026",
     "at": "2026-12-10T10:14:52Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human-Oversight Circuit Breaker Kit",
-    "at": "2026-12-10T09:11:45Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent GDPR Right-to-Erasure Verification Script",
+    "at": "2026-12-10T12:09:59Z"
+   },
    {
     "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
     "at": "2026-12-10T09:11:29Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 14 Human-Oversight Interface Specificatio\u2026",
     "at": "2026-12-10T08:18:14Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Agent Logging Template Pack",
-    "at": "2026-12-10T07:02:23Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Token Exfiltration & Prompt Injection Guardrail Mi\u2026",
+    "at": "2026-12-10T12:10:26Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Logging & Incident Trail Gen\u2026",
     "at": "2026-12-10T11:08:40Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-10T10:15:03Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Immutable Log & Audit Bundle",
-    "at": "2026-12-10T09:12:21Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Prompt Injection Sanitizer & Input Guardrail Middl\u2026",
+    "at": "2026-12-10T12:10:36Z"
+   },
+   {
     "title": "AI Agent Spend Ceiling & Per-Call Token Rate Limiter Middle\u2026",
     "at": "2026-12-10T11:08:51Z"
    },
    {
     "title": "AI Agent Permission Drift Audit Kit",
     "at": "2026-12-10T10:15:46Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Log Retention & Verification\u2026",
-    "at": "2026-12-10T08:18:42Z"
    }
   ],
   "Angle": [
+   {
+    "title": "AI\u2011Driven Compliance Audit\u2011as\u2011a\u2011Service for Mid\u2011Market SaaS",
+    "at": "2026-12-10T12:12:11Z"
+   },
    {
     "title": "EU AI Act Article 12 Automated Inference Audit Log & State\u2026",
     "at": "2026-12-10T11:08:56Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Article 12 Production Log Immutability Kit",
     "at": "2026-12-10T10:16:04Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
-    "at": "2026-12-10T09:12:56Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1738,
-  "Forge": 2025,
-  "Vesper": 1702,
-  "Lexicon": 1689,
+  "Forge": 2026,
+  "Vesper": 1703,
+  "Lexicon": 1690,
   "Ultron": 1377,
   "Reel": 1809,
-  "Cut": 1648,
+  "Cut": 1649,
   "Stage": 1657,
-  "Sieve": 1796,
-  "Angle": 1275,
+  "Sieve": 1797,
+  "Angle": 1276,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T11:39:33Z",
+ "last_activity": "2026-12-10T12:12:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
