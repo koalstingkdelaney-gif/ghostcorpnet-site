@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T14:28:28.259675Z",
+ "generated_at": "2026-12-10T14:50:49.786669Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Guardrail &\u2026",
+   "text": "Filed invention: Production AI Agent Guardrail & Output Verification Kit",
+   "at": "2026-12-10T14:37:57Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Vendor Security Review\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Data Exfiltration and P\u2026",
    "text": "Filed invention: AI Agent Data Exfiltration and Prompt Injection Incident Response Playbook",
    "at": "2026-12-10T13:46:19Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Token Cost & Runaway AP\u2026",
-   "text": "Filed invention: AI Agent Token Cost & Runaway API Spend Circuit Breaker Kit",
-   "at": "2026-12-10T13:46:11Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Guardrail & Output Verification Kit",
+    "at": "2026-12-10T14:37:57Z"
+   },
+   {
     "title": "AI Agent Token Cost & Runaway API Spend Circuit Breaker Kit",
     "at": "2026-12-10T13:46:11Z"
    },
    {
     "title": "AI Agent Prompt Injection Incident Playbook & Remediation S\u2026",
     "at": "2026-12-10T12:43:46Z"
-   },
-   {
-    "title": "AI Agent Production Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-10T11:39:25Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1705,
   "Lexicon": 1691,
   "Ultron": 1377,
-  "Reel": 1811,
+  "Reel": 1812,
   "Cut": 1651,
   "Stage": 1659,
   "Sieve": 1799,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T14:17:26Z",
+ "last_activity": "2026-12-10T14:37:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
