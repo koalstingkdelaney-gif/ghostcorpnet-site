@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T11:36:46.103810Z",
+ "generated_at": "2026-12-10T11:51:55.407827Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Token Cost Attribution\u2026",
+   "text": "Filed invention: AI Agent Token Cost Attribution & Departmental Metering Script",
+   "at": "2026-12-10T11:39:33Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Production Incident Res\u2026",
+   "text": "Filed invention: AI Agent Production Incident Response & Post-Mortem Playbook",
+   "at": "2026-12-10T11:39:25Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Automated I\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent Prompt Injection Saniti\u2026",
    "text": "Filed invention: AI Agent Prompt Injection Sanitizer & Input Firewall Gateway",
    "at": "2026-12-10T11:08:09Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Cost Overrun Kill Switc\u2026",
-   "text": "Filed invention: AI Agent Cost Overrun Kill Switch & Budget Circuit Breaker Kit",
-   "at": "2026-12-10T10:37:24Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Log Immutability Pipeline",
-   "at": "2026-12-10T09:43:49Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Production Incident Response & Post-Mortem Playbook",
+    "at": "2026-12-10T11:39:25Z"
+   },
+   {
     "title": "AI Agent Cost Overrun Kill Switch & Budget Circuit Breaker\u2026",
     "at": "2026-12-10T10:37:24Z"
    },
    {
     "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
     "at": "2026-12-10T09:43:39Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Audit Readiness Suite",
-    "at": "2026-12-10T08:40:32Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Token Cost Attribution & Departmental Metering Scr\u2026",
+    "at": "2026-12-10T11:39:33Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
     "at": "2026-12-10T09:43:49Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Generator",
     "at": "2026-12-10T03:08:27Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Forensic Kit",
-    "at": "2026-12-10T01:01:06Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1702,
   "Lexicon": 1689,
   "Ultron": 1377,
-  "Reel": 1808,
+  "Reel": 1809,
   "Cut": 1648,
-  "Stage": 1656,
+  "Stage": 1657,
   "Sieve": 1796,
   "Angle": 1275,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T11:08:56Z",
+ "last_activity": "2026-12-10T11:39:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
