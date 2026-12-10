@@ -1,16 +1,46 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T00:19:02.413765Z",
+ "generated_at": "2026-12-10T00:34:11.833702Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
-  "ideas_built": 432,
+  "ideas_built": 433,
   "ideas_total": 613,
   "outreach_sent_total": 1224,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Kit",
+   "at": "2026-12-10T00:25:40Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Permission Boundary Aud\u2026",
+   "text": "Filed invention: AI Agent Permission Boundary Audit Kit",
+   "at": "2026-12-10T00:23:47Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: SOC2 Control-to-Log Field Mapper",
+   "text": "Filed invention: SOC2 Control-to-Log Field Mapper",
+   "at": "2026-12-10T00:23:21Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend Anomaly Detector\u2026",
+   "text": "Filed invention: AI Agent Spend Anomaly Detector for Finance Teams",
+   "at": "2026-12-10T00:23:06Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Kit",
+   "text": "Filed invention: AI Agent Incident Response Kit",
+   "at": "2026-12-10T00:20:47Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Conformity Assessment E\u2026",
@@ -24,40 +54,10 @@
    "at": "2026-12-10T00:03:44Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent Risk Self-Assess\u2026",
-   "text": "Filed invention: EU AI Act Agent Risk Self-Assessment Kit",
-   "at": "2026-12-09T23:45:49Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent SOC2 Evidence Mapping S\u2026",
-   "text": "Filed invention: AI Agent SOC2 Evidence Mapping Spreadsheet",
-   "at": "2026-12-09T23:45:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Log-to-Evidence Parser",
-   "text": "Filed invention: Agent Log-to-Evidence Parser",
-   "at": "2026-12-09T23:45:01Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Audit Evidence Pack \u2014 S\u2026",
-   "text": "Filed invention: AI Agent Audit Evidence Pack \u2014 Self-Serve Kit",
-   "at": "2026-12-09T23:43:35Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend Control & Permiss\u2026",
    "text": "Filed invention: AI Agent Spend Control & Permission Audit Kit",
    "at": "2026-12-09T23:12:08Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Audit Readiness Gap Scanner",
-   "text": "Filed invention: AI Audit Readiness Gap Scanner",
-   "at": "2026-12-09T22:39:20Z"
   },
   {
    "bot": "Angle",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Kit",
+    "at": "2026-12-10T00:20:47Z"
+   },
+   {
     "title": "AI Agent Audit Evidence Pack \u2014 Self-Serve Kit",
     "at": "2026-12-09T23:43:35Z"
    },
    {
     "title": "AI Agent \"Human-in-the-Loop\" Evidence Ledger",
     "at": "2026-12-09T22:39:07Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-09T21:34:34Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Spend Anomaly Detector for Finance Teams",
+    "at": "2026-12-10T00:23:06Z"
+   },
    {
     "title": "Agent Log-to-Evidence Parser",
     "at": "2026-12-09T23:45:01Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Human-in-the-Loop (HITL) Evidence Ledger",
     "at": "2026-12-09T22:39:17Z"
-   },
-   {
-    "title": "Agent-Ops Circuit Breaker: Production-Safe Kill-Switch",
-    "at": "2026-12-09T20:27:42Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "SOC2 Control-to-Log Field Mapper",
+    "at": "2026-12-10T00:23:21Z"
+   },
    {
     "title": "AI Audit Readiness Gap Scanner",
     "at": "2026-12-09T22:39:20Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Agent Compliance Readiness Self-Assessment",
     "at": "2026-12-09T20:27:49Z"
-   },
-   {
-    "title": "Article 12 Compliance & Kill-Switch Middleware",
-    "at": "2026-12-09T19:49:19Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Permission Boundary Audit Kit",
+    "at": "2026-12-10T00:23:47Z"
+   },
+   {
     "title": "AI Agent SOC2 Evidence Mapping Spreadsheet",
     "at": "2026-12-09T23:45:27Z"
    },
    {
     "title": "AI Agent EU AI Act Compliance Readiness Kit",
     "at": "2026-12-09T22:39:30Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook (SOC2 & EU AI Act)",
-    "at": "2026-12-09T21:35:59Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 11 Technical Documentation Kit",
+    "at": "2026-12-10T00:25:40Z"
+   },
+   {
     "title": "EU AI Act Agent Risk Self-Assessment Kit",
     "at": "2026-12-09T23:45:49Z"
    },
    {
     "title": "AI Agent Access Control & Permission Scoping Template",
     "at": "2026-12-09T22:39:57Z"
-   },
-   {
-    "title": "AI Agent Remediation & Compliance Framework",
-    "at": "2026-12-09T21:36:07Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1730,
-  "Forge": 2019,
-  "Vesper": 1696,
+  "Puck": 1731,
+  "Forge": 2020,
+  "Vesper": 1697,
   "Lexicon": 1686,
   "Ultron": 1373,
   "Reel": 1804,
-  "Cut": 1641,
+  "Cut": 1642,
   "Stage": 1653,
-  "Sieve": 1792,
+  "Sieve": 1793,
   "Angle": 1270,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T00:15:31Z",
+ "last_activity": "2026-12-10T00:25:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
