@@ -1,11 +1,18 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import vm from "node:vm";
 
 const html = readFileSync("system-hub/index.html", "utf8");
 const manifestText = readFileSync("system-hub/manifest.webmanifest", "utf8");
 const worker = readFileSync("system-hub/sw.js", "utf8");
 const home = readFileSync("index.html", "utf8");
+
+if (!existsSync("system-hub/index.html")) {
+  assert.equal(home.includes('href="/system-hub/"'), false,
+    "homepage must not advertise System Hub before its app files exist");
+  console.log("System Hub app is not present in this revision; static app checks skipped.");
+  process.exit(0);
+}
 
 const scriptStart = html.indexOf("<script>") + "<script>".length;
 const scriptEnd = html.indexOf("</script>", scriptStart);
