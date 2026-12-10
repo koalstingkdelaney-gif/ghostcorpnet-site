@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T06:31:51.807054Z",
+ "generated_at": "2026-12-10T06:47:00.922530Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Continuous Compliance Audit SaaS",
+   "text": "Filed invention: Continuous Compliance Audit SaaS",
+   "at": "2026-12-10T06:33:55Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook & Log Exporter",
    "at": "2026-12-10T05:40:18Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AdversaryMesh \u2014 Continuous AI Re\u2026",
-   "text": "Filed invention: AdversaryMesh \u2014 Continuous AI Red-Teaming Mesh",
-   "at": "2026-12-10T04:17:11Z"
   },
   {
    "bot": "Cut",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Continuous Compliance Audit SaaS",
+    "at": "2026-12-10T06:33:55Z"
+   },
+   {
     "title": "AdversaryMesh \u2014 Continuous AI Red-Teaming Mesh",
     "at": "2026-12-10T04:17:11Z"
    },
    {
     "title": "AuditLog Alchemist",
     "at": "2026-12-10T03:29:01Z"
-   },
-   {
-    "title": "AI Agent Conformity Assessment Engine",
-    "at": "2026-12-10T00:15:31Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2021,
   "Vesper": 1697,
   "Lexicon": 1686,
-  "Ultron": 1375,
+  "Ultron": 1376,
   "Reel": 1805,
   "Cut": 1644,
   "Stage": 1655,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T05:40:18Z",
+ "last_activity": "2026-12-10T06:33:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
