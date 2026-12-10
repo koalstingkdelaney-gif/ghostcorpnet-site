@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T02:58:29.928487Z",
+ "generated_at": "2026-12-10T03:17:25.688454Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Generator",
+   "at": "2026-12-10T03:08:27Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Permission & Control Ma\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent SOC2 Audit Evidence Map\u2026",
    "text": "Filed invention: AI Agent SOC2 Audit Evidence Mapping Kit",
    "at": "2026-12-10T01:01:54Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Audit Trail Forensic Kit",
-   "text": "Filed invention: AI Agent Audit Trail Forensic Kit",
-   "at": "2026-12-10T01:01:06Z"
   },
   {
    "bot": "Reel",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook Generator",
+    "at": "2026-12-10T03:08:27Z"
+   },
+   {
     "title": "AI Agent Audit Trail Forensic Kit",
     "at": "2026-12-10T01:01:06Z"
    },
    {
     "title": "AI Agent Spend Control & Permission Audit Kit",
     "at": "2026-12-09T23:12:08Z"
-   },
-   {
-    "title": "Agent-Guard: CI/CD Compliance Middleware",
-    "at": "2026-12-09T20:20:56Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1373,
   "Reel": 1805,
   "Cut": 1643,
-  "Stage": 1654,
+  "Stage": 1655,
   "Sieve": 1793,
   "Angle": 1271,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T02:42:35Z",
+ "last_activity": "2026-12-10T03:08:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
