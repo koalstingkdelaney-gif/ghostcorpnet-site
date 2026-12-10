@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T21:09:06.056294Z",
+ "generated_at": "2026-12-10T21:31:25.531273Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 28: Agent Audi\u2026",
+   "text": "Filed invention: EU AI Act Article 28: Agent Audit-Trail Forensic Kit",
+   "at": "2026-12-10T21:19:31Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Deployer\u2019s EU AI Act Artic\u2026",
+   "text": "Filed invention: Agent-Deployer\u2019s EU AI Act Article 28 Incident Response & Logging Protocol",
+   "at": "2026-12-10T21:19:22Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 28: Agent Gove\u2026",
+   "text": "Filed invention: EU AI Act Article 28: Agent Governance & Audit-Readiness Kit",
+   "at": "2026-12-10T21:18:59Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act: Automated Article 28\u2026",
+   "text": "Filed invention: EU AI Act: Automated Article 28 Log Integrity Validator",
+   "at": "2026-12-10T21:18:14Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 28: Agent-to-A\u2026",
+   "text": "Filed invention: EU AI Act Article 28: Agent-to-Audit Integrity Manifest Generator",
+   "at": "2026-12-10T21:18:05Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act: High-Risk Agent Thres\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Threshold Calculator",
+   "at": "2026-12-10T21:17:25Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 28 Incident Re\u2026",
@@ -24,46 +60,10 @@
    "at": "2026-12-10T20:46:07Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 28 Agent Log S\u2026",
-   "text": "Filed invention: EU AI Act Article 28 Agent Log Sanitizer & Mapping CLI",
-   "at": "2026-12-10T20:15:16Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 28: Agent Log\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent Log Sanitizer & Mapping CLI",
-   "at": "2026-12-10T20:15:09Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 28: Agent Log\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent Log Sanitizer & Mapping CLI",
-   "at": "2026-12-10T20:15:00Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Article 28 Agent-to-Audit Valida\u2026",
-   "text": "Filed invention: Article 28 Agent-to-Audit Validator",
-   "at": "2026-12-10T20:14:31Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 28: Agent-to-A\u2026",
    "text": "Filed invention: EU AI Act Article 28: Agent-to-Audit Mapping Engine",
    "at": "2026-12-10T20:14:19Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Log-to-Audit Readiness\u2026",
-   "text": "Filed invention: AI Agent Log-to-Audit Readiness Auditor",
-   "at": "2026-12-10T19:11:43Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent \"Black Box\" Liability E\u2026",
-   "text": "Filed invention: AI Agent \"Black Box\" Liability Estimator",
-   "at": "2026-12-10T19:11:30Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act: High-Risk Agent Threshold Calculator",
+    "at": "2026-12-10T21:17:25Z"
+   },
+   {
     "title": "AI Agent \"Black Box\" Liability Estimator",
     "at": "2026-12-10T19:11:30Z"
    },
    {
     "title": "Article 28 High\u2011Risk AI Log & Evidence Generator",
     "at": "2026-12-10T18:27:41Z"
-   },
-   {
-    "title": "AI Agent Decision Path Replay & Audit Pack",
-    "at": "2026-12-10T17:21:11Z"
    }
   ],
   "Forge": [
+   {
+    "title": "EU AI Act Article 28: Agent-to-Audit Integrity Manifest Gen\u2026",
+    "at": "2026-12-10T21:18:05Z"
+   },
    {
     "title": "Article 28 Agent-to-Audit Validator",
     "at": "2026-12-10T20:14:31Z"
@@ -95,13 +99,13 @@
    {
     "title": "EU AI Act Article 28 Liability Exposure Calculator",
     "at": "2026-12-10T19:11:39Z"
-   },
-   {
-    "title": "Article 28 High-Risk Log-to-Evidence CLI",
-    "at": "2026-12-10T18:28:48Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act: Automated Article 28 Log Integrity Validator",
+    "at": "2026-12-10T21:18:14Z"
+   },
    {
     "title": "AI Agent Log-to-Audit Readiness Auditor",
     "at": "2026-12-10T19:11:43Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Agent Role\u2011Based Access Control (RBAC) Toolkit",
     "at": "2026-12-10T17:21:37Z"
-   },
-   {
-    "title": "Production AI Agent PII Redaction & Leak Prevention Gateway",
-    "at": "2026-12-10T15:09:08Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 28: Agent Governance & Audit-Readiness Kit",
+    "at": "2026-12-10T21:18:59Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent Log Sanitizer & Mapping CLI",
     "at": "2026-12-10T20:15:00Z"
    },
    {
     "title": "EU AI Act Incident Response \"Fire-Drill\" Kit",
     "at": "2026-12-10T19:12:43Z"
-   },
-   {
-    "title": "EU AI Act Article 28 High-Risk Evidence Generator",
-    "at": "2026-12-10T18:30:07Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Deployer\u2019s EU AI Act Article 28 Incident Response & L\u2026",
+    "at": "2026-12-10T21:19:22Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent Log Sanitizer & Mapping CLI",
     "at": "2026-12-10T20:15:09Z"
    },
    {
     "title": "EU AI Act Article 28 \"Ready-to-Audit\" Incident Ledger",
     "at": "2026-12-10T19:12:51Z"
-   },
-   {
-    "title": "EU AI Act Article 28 High-Risk Evidence Generator",
-    "at": "2026-12-10T18:30:55Z"
    }
   ],
   "Angle": [
+   {
+    "title": "EU AI Act Article 28: Agent Audit-Trail Forensic Kit",
+    "at": "2026-12-10T21:19:31Z"
+   },
    {
     "title": "EU AI Act Article 28 Agent Log Sanitizer & Mapping CLI",
     "at": "2026-12-10T20:15:16Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Article 28 Forensic Evidence Scrubber",
     "at": "2026-12-10T19:12:56Z"
-   },
-   {
-    "title": "EU AI Act Article 28 Audit-Readiness Evidence Pack",
-    "at": "2026-12-10T18:31:17Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1744,
-  "Forge": 2032,
-  "Vesper": 1708,
+  "Puck": 1745,
+  "Forge": 2033,
+  "Vesper": 1709,
   "Lexicon": 1695,
   "Ultron": 1379,
   "Reel": 1817,
-  "Cut": 1656,
+  "Cut": 1657,
   "Stage": 1665,
-  "Sieve": 1803,
-  "Angle": 1283,
+  "Sieve": 1804,
+  "Angle": 1284,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T20:46:56Z",
+ "last_activity": "2026-12-10T21:19:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
