@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T22:16:56.495801Z",
+ "generated_at": "2026-12-10T22:32:04.975795Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act: Automated Incident Re\u2026",
+   "text": "Filed invention: EU AI Act: Automated Incident Response & Disclosure Playbook",
+   "at": "2026-12-10T22:22:00Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 28: Agent-to-R\u2026",
+   "text": "Filed invention: EU AI Act Article 28: Agent-to-Remediation Compliance Engine",
+   "at": "2026-12-10T22:21:52Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act: Automated Article 28\u2026",
+   "text": "Filed invention: EU AI Act: Automated Article 28 Risk-to-Remediation Workflow",
+   "at": "2026-12-10T22:21:40Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 28: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 28: Automated Compliance Gap & Liability Heatmap",
+   "at": "2026-12-10T22:21:29Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act: High-Risk Agent Gover\u2026",
@@ -30,40 +54,16 @@
    "at": "2026-12-10T21:19:31Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Deployer\u2019s EU AI Act Artic\u2026",
-   "text": "Filed invention: Agent-Deployer\u2019s EU AI Act Article 28 Incident Response & Logging Protocol",
-   "at": "2026-12-10T21:19:22Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 28: Agent Gove\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent Governance & Audit-Readiness Kit",
-   "at": "2026-12-10T21:18:59Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act: Automated Article 28\u2026",
    "text": "Filed invention: EU AI Act: Automated Article 28 Log Integrity Validator",
    "at": "2026-12-10T21:18:14Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 28: Agent-to-A\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent-to-Audit Integrity Manifest Generator",
-   "at": "2026-12-10T21:18:05Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act: High-Risk Agent Thres\u2026",
    "text": "Filed invention: EU AI Act: High-Risk Agent Threshold Calculator",
    "at": "2026-12-10T21:17:25Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 28: Agent-to-A\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent-to-Audit Mapping Engine",
-   "at": "2026-12-10T20:14:19Z"
   },
   {
    "bot": "Ultron",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act: Automated Article 28 Risk-to-Remediation Workflow",
+    "at": "2026-12-10T22:21:40Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent-to-Audit Integrity Manifest Gen\u2026",
     "at": "2026-12-10T21:18:05Z"
    },
    {
     "title": "Article 28 Agent-to-Audit Validator",
     "at": "2026-12-10T20:14:31Z"
-   },
-   {
-    "title": "EU AI Act Article 28 Liability Exposure Calculator",
-    "at": "2026-12-10T19:11:39Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 28: Automated Compliance Gap & Liability\u2026",
+    "at": "2026-12-10T22:21:29Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent-to-Audit Mapping Engine",
     "at": "2026-12-10T20:14:19Z"
    },
    {
     "title": "Article 28 High-Risk Sector Evidence Generator",
     "at": "2026-12-10T18:27:59Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Logging Compliance Kit",
-    "at": "2026-12-10T17:21:17Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 28: Agent-to-Remediation Compliance Engine",
+    "at": "2026-12-10T22:21:52Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent Governance & Audit-Readiness Kit",
     "at": "2026-12-10T21:18:59Z"
    },
    {
     "title": "EU AI Act Article 28: Agent Log Sanitizer & Mapping CLI",
     "at": "2026-12-10T20:15:00Z"
-   },
-   {
-    "title": "EU AI Act Incident Response \"Fire-Drill\" Kit",
-    "at": "2026-12-10T19:12:43Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act: Automated Incident Response & Disclosure Playbook",
+    "at": "2026-12-10T22:22:00Z"
+   },
+   {
     "title": "Agent-Deployer\u2019s EU AI Act Article 28 Incident Response & L\u2026",
     "at": "2026-12-10T21:19:22Z"
    },
    {
     "title": "EU AI Act Article 28: Agent Log Sanitizer & Mapping CLI",
     "at": "2026-12-10T20:15:09Z"
-   },
-   {
-    "title": "EU AI Act Article 28 \"Ready-to-Audit\" Incident Ledger",
-    "at": "2026-12-10T19:12:51Z"
    }
   ],
   "Angle": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1745,
-  "Forge": 2033,
+  "Forge": 2034,
   "Vesper": 1709,
-  "Lexicon": 1695,
+  "Lexicon": 1696,
   "Ultron": 1379,
   "Reel": 1818,
-  "Cut": 1657,
+  "Cut": 1658,
   "Stage": 1666,
-  "Sieve": 1804,
+  "Sieve": 1805,
   "Angle": 1284,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T21:51:03Z",
+ "last_activity": "2026-12-10T22:22:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
