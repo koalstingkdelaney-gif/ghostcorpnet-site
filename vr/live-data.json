@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T16:06:38.834721Z",
+ "generated_at": "2026-12-10T16:21:47.807568Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 28 Agent Audit\u2026",
+   "text": "Filed invention: EU AI Act Article 28 Agent Audit Trail Generator",
+   "at": "2026-12-10T16:13:34Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Outbound Per\u2026",
+   "text": "Filed invention: Autonomous AI Agent Outbound Permission & Budget Governor with Real\u2011Time Dashboard",
+   "at": "2026-12-10T16:12:38Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leakage & API Credential Exfiltration Defense Playbook",
+   "at": "2026-12-10T16:11:58Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Budget Circu\u2026",
@@ -42,12 +60,6 @@
    "at": "2026-12-10T15:09:39Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Production AI Agent PII Redactio\u2026",
-   "text": "Filed invention: Production AI Agent PII Redaction & Leak Prevention Gateway",
-   "at": "2026-12-10T15:09:17Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Production AI Agent PII Redactio\u2026",
    "text": "Filed invention: Production AI Agent PII Redaction & Leak Prevention Gateway",
@@ -58,22 +70,14 @@
    "label": "Filed: Autonomous AI Agent Outbound Per\u2026",
    "text": "Filed invention: Autonomous AI Agent Outbound Permission & Budget Governor",
    "at": "2026-12-10T15:09:04Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Token Cost Spill Incide\u2026",
-   "text": "Filed invention: AI Agent Token Cost Spill Incident Post-Mortem & CFO Explanation Kit",
-   "at": "2026-12-10T15:08:43Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Production AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Firewall Bundle",
-   "at": "2026-12-10T14:16:48Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Multi-Agent LLM Token Leakage & API Credential Exfiltration\u2026",
+    "at": "2026-12-10T16:11:58Z"
+   },
    {
     "title": "AI Agent Token Cost Spill Incident Post-Mortem & CFO Explan\u2026",
     "at": "2026-12-10T15:08:43Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Agent Data-Exfiltration Kill-Switch Script",
     "at": "2026-12-10T13:14:19Z"
-   },
-   {
-    "title": "AI Agent Prompt Injection Sanitizer & Input Firewall Gateway",
-    "at": "2026-12-10T11:08:09Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous AI Agent Outbound Permission & Budget Governor w\u2026",
+    "at": "2026-12-10T16:12:38Z"
+   },
+   {
     "title": "Production AI Agent Prompt Injection & Jailbreak Firewall B\u2026",
     "at": "2026-12-10T14:16:48Z"
    },
    {
     "title": "AI Agent GDPR Right-to-Erasure Verification Script",
     "at": "2026-12-10T12:09:59Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Log Immutability Pipeline",
-    "at": "2026-12-10T09:11:29Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 28 Agent Audit Trail Generator",
+    "at": "2026-12-10T16:13:34Z"
+   },
+   {
     "title": "Production AI Agent PII Redaction & Leak Prevention Gateway",
     "at": "2026-12-10T15:09:17Z"
    },
    {
     "title": "AI Agent GDPR Right-to-Explanation Audit Package",
     "at": "2026-12-10T14:17:13Z"
-   },
-   {
-    "title": "AI Agent Production Cost & Token Circuit Breaker Kit",
-    "at": "2026-12-10T13:14:57Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1740,
+  "Puck": 1741,
   "Forge": 2028,
   "Vesper": 1706,
-  "Lexicon": 1691,
+  "Lexicon": 1692,
   "Ultron": 1378,
   "Reel": 1813,
-  "Cut": 1652,
+  "Cut": 1653,
   "Stage": 1660,
   "Sieve": 1800,
   "Angle": 1279,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T15:51:25Z",
+ "last_activity": "2026-12-10T16:13:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
