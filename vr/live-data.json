@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T15:36:19.785741Z",
+ "generated_at": "2026-12-10T15:51:29.826182Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Budget Circu\u2026",
+   "text": "Filed invention: Autonomous AI Agent Budget Circuit-Breaker",
+   "at": "2026-12-10T15:51:25Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Outbound Per\u2026",
+   "text": "Filed invention: Autonomous AI Agent Outbound Permission & Budget Governor",
+   "at": "2026-12-10T15:40:50Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Outbound Per\u2026",
+   "text": "Filed invention: Autonomous AI Agent Outbound Permission & Budget Governor",
+   "at": "2026-12-10T15:40:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Incident Root-C\u2026",
@@ -48,28 +66,10 @@
    "at": "2026-12-10T15:08:43Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Guardrail &\u2026",
-   "text": "Filed invention: Production AI Agent Guardrail & Output Verification Kit",
-   "at": "2026-12-10T14:37:57Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Production AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Firewall Bundle",
    "at": "2026-12-10T14:16:48Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Data Exfiltration and P\u2026",
-   "text": "Filed invention: AI Agent Data Exfiltration and Prompt Injection Incident Response Playbook",
-   "at": "2026-12-10T13:46:19Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous EU AI Act High-Risk S\u2026",
-   "text": "Filed invention: Autonomous EU AI Act High-Risk System Registry & Drift Auditor",
-   "at": "2026-12-10T08:04:09Z"
   }
  ],
  "outputs": {
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Budget Circuit-Breaker",
+    "at": "2026-12-10T15:51:25Z"
+   },
+   {
     "title": "Autonomous EU AI Act High-Risk System Registry & Drift Audi\u2026",
     "at": "2026-12-10T08:04:09Z"
    },
    {
     "title": "Continuous Compliance Audit SaaS",
     "at": "2026-12-10T06:33:55Z"
-   },
-   {
-    "title": "AdversaryMesh \u2014 Continuous AI Red-Teaming Mesh",
-    "at": "2026-12-10T04:17:11Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Autonomous AI Agent Outbound Permission & Budget Governor",
+    "at": "2026-12-10T15:40:40Z"
+   },
    {
     "title": "Production AI Agent Guardrail & Output Verification Kit",
     "at": "2026-12-10T14:37:57Z"
@@ -151,10 +155,6 @@
    {
     "title": "AI Agent Token Cost & Runaway API Spend Circuit Breaker Kit",
     "at": "2026-12-10T13:46:11Z"
-   },
-   {
-    "title": "AI Agent Prompt Injection Incident Playbook & Remediation S\u2026",
-    "at": "2026-12-10T12:43:46Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Outbound Permission & Budget Governor",
+    "at": "2026-12-10T15:40:50Z"
+   },
+   {
     "title": "AI Agent Data Exfiltration and Prompt Injection Incident Re\u2026",
     "at": "2026-12-10T13:46:19Z"
    },
    {
     "title": "AI Agent Token Exfiltration & Prompt Injection Guardrail Kit",
     "at": "2026-12-10T12:44:01Z"
-   },
-   {
-    "title": "AI Agent Token Cost Attribution & Departmental Metering Scr\u2026",
-    "at": "2026-12-10T11:39:33Z"
    }
   ],
   "Sieve": [
@@ -247,17 +247,17 @@
   "Forge": 2028,
   "Vesper": 1706,
   "Lexicon": 1691,
-  "Ultron": 1377,
-  "Reel": 1812,
+  "Ultron": 1378,
+  "Reel": 1813,
   "Cut": 1652,
-  "Stage": 1659,
+  "Stage": 1660,
   "Sieve": 1800,
   "Angle": 1279,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T15:10:03Z",
+ "last_activity": "2026-12-10T15:51:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
