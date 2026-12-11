@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T16:23:50.759756Z",
+ "generated_at": "2026-12-11T16:38:59.775305Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend Control & Audit L\u2026",
+   "text": "Filed invention: AI Agent Spend Control & Audit Log Sidecar",
+   "at": "2026-12-11T16:28:38Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Pack",
+   "at": "2026-12-11T16:28:34Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend & Permission Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Guard Kit",
+   "at": "2026-12-11T16:28:12Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend & Permission Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Guard Kit",
+   "at": "2026-12-11T16:28:05Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Production Incident Pos\u2026",
+   "text": "Filed invention: AI Agent Production Incident Post-Mortem and RCA Playbook",
+   "at": "2026-12-11T16:27:41Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Data Minimization & PII\u2026",
+   "text": "Filed invention: AI Agent Data Minimization & PII Sanitization Playbook",
+   "at": "2026-12-11T16:27:31Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Compliance Risk-Score C\u2026",
@@ -24,56 +60,24 @@
    "at": "2026-12-11T15:56:08Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Autonomous Spend Circui\u2026",
-   "text": "Filed invention: AI Agent Autonomous Spend Circuit Breaker Kit",
-   "at": "2026-12-11T15:25:23Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent GDPR Data-Mapping & Ret\u2026",
-   "text": "Filed invention: AI Agent GDPR Data-Mapping & Retention Playbook",
-   "at": "2026-12-11T15:25:19Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent GDPR Right-to-Erasure &\u2026",
-   "text": "Filed invention: AI Agent GDPR Right-to-Erasure & Data-Mapping Kit",
-   "at": "2026-12-11T15:24:38Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Token-Bucket Rate-Limit\u2026",
    "text": "Filed invention: AI Agent Token-Bucket Rate-Limit Sidecar",
    "at": "2026-12-11T15:24:25Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Dependency-Poisoning Vu\u2026",
-   "text": "Filed invention: AI Agent Dependency-Poisoning Vulnerability Scanner",
-   "at": "2026-12-11T15:24:06Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Policy Enforcer",
    "text": "Filed invention: AI Agent Runtime Policy Enforcer",
    "at": "2026-12-11T14:48:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Token-Leak & Secret-Red\u2026",
-   "text": "Filed invention: AI Agent Token-Leak & Secret-Redaction Firewall Kit",
-   "at": "2026-12-11T14:25:19Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent GDPR Right-to-Erasure A\u2026",
-   "text": "Filed invention: AI Agent GDPR Right-to-Erasure Audit Suite",
-   "at": "2026-12-11T14:24:41Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Data Minimization & PII Sanitization Playbook",
+    "at": "2026-12-11T16:27:31Z"
+   },
    {
     "title": "AI Agent Dependency-Poisoning Vulnerability Scanner",
     "at": "2026-12-11T15:24:06Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Agent Shadow-Audit & Data-Exfiltration Log Kit",
     "at": "2026-12-11T13:21:53Z"
-   },
-   {
-    "title": "Production AI Agent Dead-Letter Queue & Poison-Message Quar\u2026",
-    "at": "2026-12-11T11:15:11Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend & Permission Guard Kit",
+    "at": "2026-12-11T16:28:05Z"
+   },
+   {
     "title": "AI Agent GDPR Right-to-Erasure & Data-Mapping Kit",
     "at": "2026-12-11T15:24:38Z"
    },
    {
     "title": "AI Agent Audit-Trail & Evidence-Export API",
     "at": "2026-12-11T14:25:01Z"
-   },
-   {
-    "title": "AI Agent Vendor Risk Assessment & Due Diligence Pack",
-    "at": "2026-12-11T13:22:30Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Production Incident Post-Mortem and RCA Playbook",
+    "at": "2026-12-11T16:27:41Z"
+   },
    {
     "title": "AI Agent GDPR Right-to-Erasure Audit Suite",
     "at": "2026-12-11T14:24:41Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 12 Automated Record-Keeping & Log Retenti\u2026",
     "at": "2026-12-11T13:22:04Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human-in-the-Loop Implementation & Sig\u2026",
-    "at": "2026-12-11T12:17:48Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend & Permission Guard Kit",
+    "at": "2026-12-11T16:28:12Z"
+   },
+   {
     "title": "AI Agent Token-Leak & Secret-Redaction Firewall Kit",
     "at": "2026-12-11T14:25:19Z"
    },
    {
     "title": "Production AI Agent API Rate-Limit & Fallback Circuit Break\u2026",
     "at": "2026-12-11T12:18:06Z"
-   },
-   {
-    "title": "Production AI Agent Prompt Injection Guard & Test Suite",
-    "at": "2026-12-11T11:15:53Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 50 Compliance Evidence Pack",
+    "at": "2026-12-11T16:28:34Z"
+   },
+   {
     "title": "AI Agent GDPR Data-Mapping & Retention Playbook",
     "at": "2026-12-11T15:25:19Z"
    },
    {
     "title": "AI Agent Prompt-Injection & Jailbreak Testing Harness",
     "at": "2026-12-11T14:25:32Z"
-   },
-   {
-    "title": "AI Agent Autonomous Spending Hardening Kit",
-    "at": "2026-12-11T13:23:01Z"
    }
   ],
   "Angle": [
+   {
+    "title": "AI Agent Spend Control & Audit Log Sidecar",
+    "at": "2026-12-11T16:28:38Z"
+   },
    {
     "title": "AI Agent Autonomous Spend Circuit Breaker Kit",
     "at": "2026-12-11T15:25:23Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Article 12 Production Readiness Kit",
     "at": "2026-12-11T14:25:42Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Compliance Evidence Vault",
-    "at": "2026-12-11T13:23:07Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1751,
+  "Puck": 1752,
   "Forge": 2046,
-  "Vesper": 1723,
-  "Lexicon": 1704,
+  "Vesper": 1724,
+  "Lexicon": 1705,
   "Ultron": 1389,
   "Reel": 1831,
-  "Cut": 1667,
+  "Cut": 1668,
   "Stage": 1674,
-  "Sieve": 1816,
-  "Angle": 1293,
+  "Sieve": 1817,
+  "Angle": 1294,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T15:56:16Z",
+ "last_activity": "2026-12-11T16:28:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
