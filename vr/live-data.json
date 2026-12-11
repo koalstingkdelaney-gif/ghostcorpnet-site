@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T18:38:48.203920Z",
+ "generated_at": "2026-12-11T18:53:58.184920Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Continuous Compliance E\u2026",
+   "text": "Filed invention: AI Agent Continuous Compliance Engine",
+   "at": "2026-12-11T18:48:52Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Audit Trail Builder Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: LLM Shadow-IT Audit & Discovery\u2026",
    "text": "Filed invention: LLM Shadow-IT Audit & Discovery Kit",
    "at": "2026-12-11T17:24:04Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Policy Enforcer",
-   "text": "Filed invention: AI Agent Runtime Policy Enforcer",
-   "at": "2026-12-11T14:48:23Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Continuous Compliance Engine",
+    "at": "2026-12-11T18:48:52Z"
+   },
+   {
     "title": "AI Agent Runtime Policy Enforcer",
     "at": "2026-12-11T14:48:23Z"
    },
    {
     "title": "AI Agent Fleet Observability & Cost Control Plane",
     "at": "2026-12-11T11:41:29Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch & Circuit Breaker API",
-    "at": "2026-12-11T09:13:52Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2048,
   "Vesper": 1725,
   "Lexicon": 1707,
-  "Ultron": 1389,
+  "Ultron": 1390,
   "Reel": 1833,
   "Cut": 1670,
   "Stage": 1675,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T18:28:27Z",
+ "last_activity": "2026-12-11T18:48:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
