@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T10:13:38.202904Z",
+ "generated_at": "2026-12-11T10:28:58.748777Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: The First-Client SOC2 AI Agent A\u2026",
+   "text": "Filed invention: The First-Client SOC2 AI Agent Audit",
+   "at": "2026-12-11T10:17:22Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent PII & Data L\u2026",
+   "text": "Filed invention: Production AI Agent PII & Data Leakage Shield Kit",
+   "at": "2026-12-11T10:16:39Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production AI Agent Cost Spikes\u2026",
+   "text": "Filed invention: Production AI Agent Cost Spikes & Runaway Loop Circuit Breaker Kit",
+   "at": "2026-12-11T10:16:29Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Logging & Technical Documentation Kit",
+   "at": "2026-12-11T10:16:20Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Production AI Agent Credential E\u2026",
+   "text": "Filed invention: Production AI Agent Credential Exfiltration & Secret Scrubbing Pipeline",
+   "at": "2026-12-11T10:16:07Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Production AI Agent Failover & D\u2026",
@@ -24,40 +54,10 @@
    "at": "2026-12-11T09:45:35Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Transparency & Technic\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Technical Documentation Compliance Kit",
-   "at": "2026-12-11T09:14:55Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Defense Playbook",
-   "at": "2026-12-11T09:14:51Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Playbook",
-   "at": "2026-12-11T09:14:43Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production AI Agent PII & Creden\u2026",
-   "text": "Filed invention: Production AI Agent PII & Credential Leakage Scanner",
-   "at": "2026-12-11T09:14:21Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Production AI Agent Cost & Token\u2026",
    "text": "Filed invention: Production AI Agent Cost & Token Guardrail Kit",
    "at": "2026-12-11T09:14:13Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Logging Deployment Playbook",
-   "at": "2026-12-11T09:14:08Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Article 12 Automated Logging & Technical Document\u2026",
+    "at": "2026-12-11T10:16:20Z"
+   },
+   {
     "title": "Production AI Agent PII & Credential Leakage Scanner",
     "at": "2026-12-11T09:14:21Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook for Mid-Market CTOs",
     "at": "2026-12-11T08:25:38Z"
-   },
-   {
-    "title": "AI Agent Permission Drift Detector",
-    "at": "2026-12-11T07:15:13Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Production AI Agent Credential Exfiltration & Secret Scrubb\u2026",
+    "at": "2026-12-11T10:16:07Z"
+   },
    {
     "title": "EU AI Act Article 12 Automated Logging Deployment Playbook",
     "at": "2026-12-11T09:14:08Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 12 Logging Gap Analysis Tool",
     "at": "2026-12-11T08:25:28Z"
-   },
-   {
-    "title": "EU AI Act Agent Inventory & Risk Register Kit",
-    "at": "2026-12-11T07:14:35Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Production AI Agent Cost Spikes & Runaway Loop Circuit Brea\u2026",
+    "at": "2026-12-11T10:16:29Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response & Runaway Token Playbook",
     "at": "2026-12-11T09:14:43Z"
    },
    {
     "title": "Autonomous AI Agent Drift Alert Kit",
     "at": "2026-12-11T08:25:44Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-11T06:29:41Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Production AI Agent PII & Data Leakage Shield Kit",
+    "at": "2026-12-11T10:16:39Z"
+   },
+   {
     "title": "Production AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
     "at": "2026-12-11T09:14:51Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection Guardrails Kit",
     "at": "2026-12-11T08:25:50Z"
-   },
-   {
-    "title": "EU AI Act Agent Incident Response Playbook",
-    "at": "2026-12-11T07:19:15Z"
    }
   ],
   "Angle": [
+   {
+    "title": "The First-Client SOC2 AI Agent Audit",
+    "at": "2026-12-11T10:17:22Z"
+   },
    {
     "title": "EU AI Act Transparency & Technical Documentation Compliance\u2026",
     "at": "2026-12-11T09:14:55Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Incident Response Playbook for Mid-Market CTOs",
     "at": "2026-12-11T08:25:55Z"
-   },
-   {
-    "title": "EU AI Act High-Risk Agent Conformity Evidence Pack",
-    "at": "2026-12-11T07:19:25Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1748,
   "Forge": 2041,
-  "Vesper": 1717,
-  "Lexicon": 1700,
+  "Vesper": 1718,
+  "Lexicon": 1701,
   "Ultron": 1387,
   "Reel": 1825,
-  "Cut": 1663,
+  "Cut": 1664,
   "Stage": 1668,
-  "Sieve": 1810,
-  "Angle": 1287,
+  "Sieve": 1811,
+  "Angle": 1288,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T09:45:43Z",
+ "last_activity": "2026-12-11T10:17:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
