@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T09:12:52.985406Z",
+ "generated_at": "2026-12-11T09:28:02.733690Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,58 +12,58 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Transparency & Technic\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Technical Documentation Compliance Kit",
+   "at": "2026-12-11T09:14:55Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Defense Playbook",
+   "at": "2026-12-11T09:14:51Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Playbook",
+   "at": "2026-12-11T09:14:43Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production AI Agent PII & Creden\u2026",
+   "text": "Filed invention: Production AI Agent PII & Credential Leakage Scanner",
+   "at": "2026-12-11T09:14:21Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production AI Agent Cost & Token\u2026",
+   "text": "Filed invention: Production AI Agent Cost & Token Guardrail Kit",
+   "at": "2026-12-11T09:14:13Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Logging Deployment Playbook",
+   "at": "2026-12-11T09:14:08Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leakage & API Credential Sanitizer Kit",
+   "at": "2026-12-11T09:13:53Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit Breaker API",
+   "at": "2026-12-11T09:13:52Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: Production AI Agent Guardrails D\u2026",
    "text": "Filed invention: Production AI Agent Guardrails Deployment Pack",
    "at": "2026-12-11T08:56:21Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Audit Log Immutable Led\u2026",
-   "text": "Filed invention: AI Agent Audit Log Immutable Ledger",
-   "at": "2026-12-11T08:35:56Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook for Mid-Market CTOs",
-   "at": "2026-12-11T08:25:55Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guardrails Kit",
-   "at": "2026-12-11T08:25:50Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Drift Alert\u2026",
-   "text": "Filed invention: Autonomous AI Agent Drift Alert Kit",
-   "at": "2026-12-11T08:25:44Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook for Mid-Market CTOs",
-   "at": "2026-12-11T08:25:38Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Generator",
-   "at": "2026-12-11T08:25:33Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Logging Gap\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Logging Gap Analysis Tool",
-   "at": "2026-12-11T08:25:28Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Auditor Evidence Mapper",
-   "text": "Filed invention: Agent-to-Auditor Evidence Mapper",
-   "at": "2026-12-11T03:17:52Z"
   },
   {
    "bot": "Stage",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Multi-Agent LLM Token Leakage & API Credential Sanitizer Kit",
+    "at": "2026-12-11T09:13:53Z"
+   },
+   {
     "title": "Agent-to-Auditor Evidence Mapper",
     "at": "2026-12-11T03:17:52Z"
    },
    {
     "title": "Agent-to-Audit Log-Sanitization CLI",
     "at": "2026-12-11T01:10:09Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Threshold Calculator",
-    "at": "2026-12-10T21:17:25Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production AI Agent Cost & Token Guardrail Kit",
+    "at": "2026-12-11T09:14:13Z"
+   },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Ge\u2026",
     "at": "2026-12-11T08:25:33Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Audit Evidence Exporter",
     "at": "2026-12-11T07:14:48Z"
-   },
-   {
-    "title": "Agent Spend & Permission Dashboard",
-    "at": "2026-12-11T03:18:33Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production AI Agent PII & Credential Leakage Scanner",
+    "at": "2026-12-11T09:14:21Z"
+   },
    {
     "title": "EU AI Act Incident Response Playbook for Mid-Market CTOs",
     "at": "2026-12-11T08:25:38Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Permission Drift Detector",
     "at": "2026-12-11T07:15:13Z"
-   },
-   {
-    "title": "AI Agent Merge Guard",
-    "at": "2026-12-11T06:28:23Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 12 Automated Logging Deployment Playbook",
+    "at": "2026-12-11T09:14:08Z"
+   },
    {
     "title": "EU AI Act Article 12 Logging Gap Analysis Tool",
     "at": "2026-12-11T08:25:28Z"
@@ -123,13 +127,13 @@
    {
     "title": "EU AI Act Agent Inventory & Risk Register Kit",
     "at": "2026-12-11T07:14:35Z"
-   },
-   {
-    "title": "Article 28 Compliance Risk-Exposure Calculator",
-    "at": "2026-12-11T00:15:34Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Autonomous Agent Kill-Switch & Circuit Breaker API",
+    "at": "2026-12-11T09:13:52Z"
+   },
    {
     "title": "AI Agent Audit Log Immutable Ledger",
     "at": "2026-12-11T08:35:56Z"
@@ -137,10 +141,6 @@
    {
     "title": "AI Agent Compliance Telemetry Pack",
     "at": "2026-12-11T07:54:17Z"
-   },
-   {
-    "title": "AI Agent Runtime Attestation Sidecar",
-    "at": "2026-12-11T06:11:20Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous Agent Incident-Response & Runaway Token Playbook",
+    "at": "2026-12-11T09:14:43Z"
+   },
+   {
     "title": "Autonomous AI Agent Drift Alert Kit",
     "at": "2026-12-11T08:25:44Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-11T06:29:41Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Playbook",
-    "at": "2026-12-11T01:12:48Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Production AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
+    "at": "2026-12-11T09:14:51Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Guardrails Kit",
     "at": "2026-12-11T08:25:50Z"
    },
    {
     "title": "EU AI Act Agent Incident Response Playbook",
     "at": "2026-12-11T07:19:15Z"
-   },
-   {
-    "title": "EU AI Act Incident Log Template Pack",
-    "at": "2026-12-11T02:21:59Z"
    }
   ],
   "Angle": [
+   {
+    "title": "EU AI Act Transparency & Technical Documentation Compliance\u2026",
+    "at": "2026-12-11T09:14:55Z"
+   },
    {
     "title": "EU AI Act Incident Response Playbook for Mid-Market CTOs",
     "at": "2026-12-11T08:25:55Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act High-Risk Agent Conformity Evidence Pack",
     "at": "2026-12-11T07:19:25Z"
-   },
-   {
-    "title": "EU AI Act Article 28: Agent Audit-Trail Forensic Kit",
-    "at": "2026-12-10T21:19:31Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1747,
-  "Forge": 2040,
-  "Vesper": 1716,
-  "Lexicon": 1699,
-  "Ultron": 1386,
+  "Puck": 1748,
+  "Forge": 2041,
+  "Vesper": 1717,
+  "Lexicon": 1700,
+  "Ultron": 1387,
   "Reel": 1824,
-  "Cut": 1662,
+  "Cut": 1663,
   "Stage": 1667,
-  "Sieve": 1809,
-  "Angle": 1286,
+  "Sieve": 1810,
+  "Angle": 1287,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T08:56:21Z",
+ "last_activity": "2026-12-11T09:14:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
