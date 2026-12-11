@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T14:51:49.933306Z",
+ "generated_at": "2026-12-11T15:07:01.768340Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Audit-Trail Integrity G\u2026",
+   "text": "Filed invention: AI Agent Audit-Trail Integrity Guard",
+   "at": "2026-12-11T14:56:43Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Token-Leak & Secret-Red\u2026",
+   "text": "Filed invention: AI Agent Token-Leak & Secret-Redaction Firewall Kit",
+   "at": "2026-12-11T14:56:30Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Policy Enforcer",
@@ -52,18 +64,6 @@
    "label": "Filed: AI Agent GDPR Right-to-Erasure A\u2026",
    "text": "Filed invention: AI Agent GDPR Right-to-Erasure Audit Suite",
    "at": "2026-12-11T14:24:41Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Unauthorized Access & D\u2026",
-   "text": "Filed invention: AI Agent Unauthorized Access & Drift Detection Playbook",
-   "at": "2026-12-11T13:54:05Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Compliance Evidence Vault",
-   "at": "2026-12-11T13:53:53Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Token-Leak & Secret-Redaction Firewall Kit",
+    "at": "2026-12-11T14:56:30Z"
+   },
+   {
     "title": "EU AI Act Article 12 Compliance Evidence Vault",
     "at": "2026-12-11T13:53:53Z"
    },
    {
     "title": "Production AI Agent Token Budget & Cost Limiter Middleware",
     "at": "2026-12-11T12:49:21Z"
-   },
-   {
-    "title": "Production AI Agent Dead-Letter Queue & Poison-Message Quar\u2026",
-    "at": "2026-12-11T11:47:15Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Audit-Trail Integrity Guard",
+    "at": "2026-12-11T14:56:43Z"
+   },
+   {
     "title": "AI Agent Unauthorized Access & Drift Detection Playbook",
     "at": "2026-12-11T13:54:05Z"
    },
    {
     "title": "AI Agent Production Audit & Incident Response Playbook",
     "at": "2026-12-11T12:49:32Z"
-   },
-   {
-    "title": "Production AI Agent Guardrail Latency & Cost Benchmark Suite",
-    "at": "2026-12-11T11:47:23Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1722,
   "Lexicon": 1704,
   "Ultron": 1389,
-  "Reel": 1829,
+  "Reel": 1830,
   "Cut": 1667,
-  "Stage": 1672,
+  "Stage": 1673,
   "Sieve": 1815,
   "Angle": 1292,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T14:48:23Z",
+ "last_activity": "2026-12-11T14:56:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
