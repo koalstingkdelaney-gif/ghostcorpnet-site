@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T19:24:16.180292Z",
+ "generated_at": "2026-12-11T19:39:25.459469Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,48 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Ops EU AI Act \"High-Risk\"\u2026",
+   "text": "Filed invention: Agent-Ops EU AI Act \"High-Risk\" Log-Evidence Mapper",
+   "at": "2026-12-11T19:30:40Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Ops SOC2 Evidence Automati\u2026",
+   "text": "Filed invention: Agent-Ops SOC2 Evidence Automation Suite",
+   "at": "2026-12-11T19:30:27Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response \"Fire\u2026",
+   "text": "Filed invention: AI Agent Incident Response \"Fire-Drill\" Simulator",
+   "at": "2026-12-11T19:30:19Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Audit-Log Integrity Che\u2026",
+   "text": "Filed invention: AI Agent Audit-Log Integrity Checker",
+   "at": "2026-12-11T19:30:10Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Ops Incident Response Simu\u2026",
+   "text": "Filed invention: Agent-Ops Incident Response Simulation Engine",
+   "at": "2026-12-11T19:30:05Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Audit Log-to-Evidence Vali\u2026",
+   "text": "Filed invention: Agent-Audit Log-to-Evidence Validator",
+   "at": "2026-12-11T19:29:41Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Safety \"Kill-Switch\" Circu\u2026",
+   "text": "Filed invention: Agent-Safety \"Kill-Switch\" Circuit Breaker Kit",
+   "at": "2026-12-11T19:29:33Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent EU AI Act Compliance Re\u2026",
@@ -28,52 +70,14 @@
    "label": "Filed: AI Agent Continuous Compliance E\u2026",
    "text": "Filed invention: AI Agent Continuous Compliance Engine",
    "at": "2026-12-11T18:48:52Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Audit Trail Builder Kit",
-   "text": "Filed invention: AI Agent Audit Trail Builder Kit",
-   "at": "2026-12-11T18:28:27Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent EU AI Act Risk Profiler",
-   "text": "Filed invention: AI Agent EU AI Act Risk Profiler",
-   "at": "2026-12-11T18:27:19Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook for CTOs",
-   "at": "2026-12-11T18:27:13Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Telemetry SOC2 Mapping API",
-   "text": "Filed invention: Agent-Telemetry SOC2 Mapping API",
-   "at": "2026-12-11T18:27:00Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Mesh Access Control Policy\u2026",
-   "text": "Filed invention: Agent-Mesh Access Control Policy Pack",
-   "at": "2026-12-11T18:26:51Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-to-Evidence Automated Sync\u2026",
-   "text": "Filed invention: Agent-to-Evidence Automated Sync Engine",
-   "at": "2026-12-11T17:24:31Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Shadow-IT Audit & Discovery\u2026",
-   "text": "Filed invention: LLM Shadow-IT Audit & Discovery Kit",
-   "at": "2026-12-11T17:24:04Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-Safety \"Kill-Switch\" Circuit Breaker Kit",
+    "at": "2026-12-11T19:29:33Z"
+   },
    {
     "title": "LLM Shadow-IT Audit & Discovery Kit",
     "at": "2026-12-11T17:24:04Z"
@@ -81,13 +85,13 @@
    {
     "title": "AI Agent Data Minimization & PII Sanitization Playbook",
     "at": "2026-12-11T16:27:31Z"
-   },
-   {
-    "title": "AI Agent Dependency-Poisoning Vulnerability Scanner",
-    "at": "2026-12-11T15:24:06Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Ops Incident Response Simulation Engine",
+    "at": "2026-12-11T19:30:05Z"
+   },
    {
     "title": "Agent-Telemetry SOC2 Mapping API",
     "at": "2026-12-11T18:27:00Z"
@@ -95,13 +99,13 @@
    {
     "title": "Agent-to-Evidence Automated Sync Engine",
     "at": "2026-12-11T17:24:26Z"
-   },
-   {
-    "title": "AI Agent Token-Bucket Rate-Limit Sidecar",
-    "at": "2026-12-11T15:24:25Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Audit-Log Integrity Checker",
+    "at": "2026-12-11T19:30:10Z"
+   },
    {
     "title": "Agent-to-Evidence Automated Sync Engine",
     "at": "2026-12-11T17:24:31Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Spend & Permission Guard Kit",
     "at": "2026-12-11T16:28:05Z"
-   },
-   {
-    "title": "AI Agent GDPR Right-to-Erasure & Data-Mapping Kit",
-    "at": "2026-12-11T15:24:38Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-Audit Log-to-Evidence Validator",
+    "at": "2026-12-11T19:29:41Z"
+   },
    {
     "title": "Agent-Mesh Access Control Policy Pack",
     "at": "2026-12-11T18:26:51Z"
@@ -123,10 +127,6 @@
    {
     "title": "LLM Gateway Token-Cap & Audit Sidecar",
     "at": "2026-12-11T17:24:19Z"
-   },
-   {
-    "title": "AI Agent Production Incident Post-Mortem and RCA Playbook",
-    "at": "2026-12-11T16:27:41Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response \"Fire-Drill\" Simulator",
+    "at": "2026-12-11T19:30:19Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook for CTOs",
     "at": "2026-12-11T18:27:13Z"
    },
    {
     "title": "Agent-Mesh Governance & Incident Response Playbook",
     "at": "2026-12-11T17:24:41Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Guard Kit",
-    "at": "2026-12-11T16:28:12Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Ops SOC2 Evidence Automation Suite",
+    "at": "2026-12-11T19:30:27Z"
+   },
+   {
     "title": "AI Agent EU AI Act Risk Profiler",
     "at": "2026-12-11T18:27:19Z"
    },
    {
     "title": "EU AI Act Compliance Documentation Generator for LLM Gatewa\u2026",
     "at": "2026-12-11T17:25:04Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Evidence Pack",
-    "at": "2026-12-11T16:28:34Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Agent-Ops EU AI Act \"High-Risk\" Log-Evidence Mapper",
+    "at": "2026-12-11T19:30:40Z"
+   },
    {
     "title": "AI Agent Audit Trail Builder Kit",
     "at": "2026-12-11T18:28:27Z"
@@ -207,10 +211,6 @@
    {
     "title": "SOC2 AI-Agent Evidence-Collector Script Pack",
     "at": "2026-12-11T17:25:08Z"
-   },
-   {
-    "title": "AI Agent Spend Control & Audit Log Sidecar",
-    "at": "2026-12-11T16:28:38Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1753,
-  "Forge": 2048,
-  "Vesper": 1725,
-  "Lexicon": 1707,
+  "Puck": 1754,
+  "Forge": 2049,
+  "Vesper": 1726,
+  "Lexicon": 1708,
   "Ultron": 1390,
   "Reel": 1834,
-  "Cut": 1670,
+  "Cut": 1671,
   "Stage": 1676,
-  "Sieve": 1819,
-  "Angle": 1296,
+  "Sieve": 1820,
+  "Angle": 1297,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T18:59:21Z",
+ "last_activity": "2026-12-11T19:30:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
