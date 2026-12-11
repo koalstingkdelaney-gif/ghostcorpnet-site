@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T02:10:02.342584Z",
+ "generated_at": "2026-12-11T02:25:13.320739Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Incident Log Template\u2026",
+   "text": "Filed invention: EU AI Act Incident Log Template Pack",
+   "at": "2026-12-11T02:21:59Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Agent Compliance Playb\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: Article 28 Agent Compliance Suite",
    "text": "Filed invention: Article 28 Agent Compliance Suite",
    "at": "2026-12-11T00:49:09Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 28: Agent Tran\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent Transparency Disclosure Generator",
-   "at": "2026-12-11T00:16:33Z"
   },
   {
    "bot": "Vesper",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Incident Log Template Pack",
+    "at": "2026-12-11T02:21:59Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent Transparency Disclosure Generat\u2026",
     "at": "2026-12-11T00:16:33Z"
    },
    {
     "title": "EU AI Act: Automated Incident Response & Disclosure Playbook",
     "at": "2026-12-10T22:22:00Z"
-   },
-   {
-    "title": "Agent-Deployer\u2019s EU AI Act Article 28 Incident Response & L\u2026",
-    "at": "2026-12-10T21:19:22Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1821,
   "Cut": 1660,
   "Stage": 1667,
-  "Sieve": 1806,
+  "Sieve": 1807,
   "Angle": 1284,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T01:12:48Z",
+ "last_activity": "2026-12-11T02:21:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
