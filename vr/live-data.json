@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T10:44:08.795012Z",
+ "generated_at": "2026-12-11T10:59:19.712429Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Production AI Agent Runaway Cost\u2026",
+   "text": "Filed invention: Production AI Agent Runaway Cost Spikes & Circuit Breaker Kit",
+   "at": "2026-12-11T10:48:06Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Cost Spikes\u2026",
+   "text": "Filed invention: Production AI Agent Cost Spikes & Runaway Loop Circuit Breaker Kit",
+   "at": "2026-12-11T10:47:51Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: The First-Client SOC2 AI Agent A\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: Production AI Agent Credential E\u2026",
    "text": "Filed invention: Production AI Agent Credential Exfiltration & Secret Scrubbing Pipeline",
    "at": "2026-12-11T10:16:07Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Production AI Agent Failover & D\u2026",
-   "text": "Filed invention: Production AI Agent Failover & Disaster Recovery Playbook",
-   "at": "2026-12-11T09:45:43Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Automated Au\u2026",
-   "text": "Filed invention: Production AI Agent Automated Audit-Trail Ledger & Evidence Pack",
-   "at": "2026-12-11T09:45:35Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Cost Spikes & Runaway Loop Circuit Brea\u2026",
+    "at": "2026-12-11T10:47:51Z"
+   },
+   {
     "title": "Production AI Agent Automated Audit-Trail Ledger & Evidence\u2026",
     "at": "2026-12-11T09:45:35Z"
    },
    {
     "title": "Production AI Agent Guardrails Deployment Pack",
     "at": "2026-12-11T08:56:21Z"
-   },
-   {
-    "title": "EU AI Act Agent Inventory Audit Kit",
-    "at": "2026-12-11T07:05:04Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Production AI Agent Runaway Cost Spikes & Circuit Breaker K\u2026",
+    "at": "2026-12-11T10:48:06Z"
+   },
+   {
     "title": "Production AI Agent Failover & Disaster Recovery Playbook",
     "at": "2026-12-11T09:45:43Z"
    },
    {
     "title": "EU AI Act Article 28: Automated Evidence Vault & Log-Scrubb\u2026",
     "at": "2026-12-10T23:44:35Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Governance & Remediation Framewo\u2026",
-    "at": "2026-12-10T21:51:03Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1718,
   "Lexicon": 1701,
   "Ultron": 1387,
-  "Reel": 1825,
+  "Reel": 1826,
   "Cut": 1664,
-  "Stage": 1668,
+  "Stage": 1669,
   "Sieve": 1811,
   "Angle": 1288,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T10:17:22Z",
+ "last_activity": "2026-12-11T10:48:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
