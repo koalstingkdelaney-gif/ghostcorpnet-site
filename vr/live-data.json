@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-10T23:53:26.363841Z",
+ "generated_at": "2026-12-11T00:08:36.907735Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Governance Autopilot",
+   "text": "Filed invention: AI Governance Autopilot",
+   "at": "2026-12-11T00:02:14Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 28: Automated\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act: High-Risk Agent Thres\u2026",
    "text": "Filed invention: EU AI Act: High-Risk Agent Threshold Calculator",
    "at": "2026-12-10T21:17:25Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Policy Enforcement Gate\u2026",
-   "text": "Filed invention: AI Agent Policy Enforcement Gateway",
-   "at": "2026-12-10T18:13:25Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Governance Autopilot",
+    "at": "2026-12-11T00:02:14Z"
+   },
+   {
     "title": "AI Agent Policy Enforcement Gateway",
     "at": "2026-12-10T18:13:25Z"
    },
    {
     "title": "Autonomous AI Agent Budget Circuit-Breaker",
     "at": "2026-12-10T15:51:25Z"
-   },
-   {
-    "title": "Autonomous EU AI Act High-Risk System Registry & Drift Audi\u2026",
-    "at": "2026-12-10T08:04:09Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2035,
   "Vesper": 1710,
   "Lexicon": 1696,
-  "Ultron": 1379,
+  "Ultron": 1380,
   "Reel": 1820,
   "Cut": 1658,
   "Stage": 1667,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-10T23:44:35Z",
+ "last_activity": "2026-12-11T00:02:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
