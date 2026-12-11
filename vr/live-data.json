@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T22:38:23.204217Z",
+ "generated_at": "2026-12-11T22:53:32.714271Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Evidence Packager",
+   "text": "Filed invention: AI Agent Audit Evidence Packager",
+   "at": "2026-12-11T22:47:16Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent PII-Redaction Middlewar\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Ops \"Auditor-in-a-Box\" SOC\u2026",
    "text": "Filed invention: Agent-Ops \"Auditor-in-a-Box\" SOC2 Readiness Checklist",
    "at": "2026-12-11T21:34:41Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Ops SOC2 Immutable Audit-T\u2026",
-   "text": "Filed invention: Agent-Ops SOC2 Immutable Audit-Trail API",
-   "at": "2026-12-11T21:02:02Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Evidence Packager",
+    "at": "2026-12-11T22:47:16Z"
+   },
+   {
     "title": "Agent-Ops SOC2 Immutable Audit-Trail API",
     "at": "2026-12-11T21:02:02Z"
    },
    {
     "title": "AI Agent Continuous Compliance Engine",
     "at": "2026-12-11T18:48:52Z"
-   },
-   {
-    "title": "AI Agent Runtime Policy Enforcer",
-    "at": "2026-12-11T14:48:23Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2052,
   "Vesper": 1727,
   "Lexicon": 1710,
-  "Ultron": 1391,
+  "Ultron": 1392,
   "Reel": 1837,
   "Cut": 1673,
   "Stage": 1679,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T22:26:54Z",
+ "last_activity": "2026-12-11T22:47:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
