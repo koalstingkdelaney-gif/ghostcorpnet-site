@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T00:38:55.904919Z",
+ "generated_at": "2026-12-11T00:54:04.125961Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Article 28 Agent Compliance Suite",
+   "text": "Filed invention: Article 28 Agent Compliance Suite",
+   "at": "2026-12-11T00:49:09Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 28: Agent Tran\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Article 28: Automated\u2026",
    "text": "Filed invention: EU AI Act Article 28: Automated Evidence Vault & Log-Scrubber",
    "at": "2026-12-10T23:44:35Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 28: Agent Audi\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Agent Audit Readiness Kit",
-   "at": "2026-12-10T23:44:21Z"
   },
   {
    "bot": "Angle",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Article 28 Agent Compliance Suite",
+    "at": "2026-12-11T00:49:09Z"
+   },
+   {
     "title": "EU AI Act Article 28: Agent Audit Readiness Kit",
     "at": "2026-12-10T23:44:21Z"
    },
    {
     "title": "EU AI Act: Article 28 Agent Risk Auditor",
     "at": "2026-12-10T22:53:22Z"
-   },
-   {
-    "title": "EU AI Act: Agent-to-Audit Integrity Manifest Generator",
-    "at": "2026-12-10T21:50:19Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1711,
   "Lexicon": 1697,
   "Ultron": 1380,
-  "Reel": 1820,
+  "Reel": 1821,
   "Cut": 1659,
   "Stage": 1667,
   "Sieve": 1806,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T00:16:33Z",
+ "last_activity": "2026-12-11T00:49:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
