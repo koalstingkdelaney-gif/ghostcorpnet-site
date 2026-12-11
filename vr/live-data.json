@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T09:43:18.718524Z",
+ "generated_at": "2026-12-11T09:58:28.725266Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Production AI Agent Failover & D\u2026",
+   "text": "Filed invention: Production AI Agent Failover & Disaster Recovery Playbook",
+   "at": "2026-12-11T09:45:43Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Automated Au\u2026",
+   "text": "Filed invention: Production AI Agent Automated Audit-Trail Ledger & Evidence Pack",
+   "at": "2026-12-11T09:45:35Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Transparency & Technic\u2026",
@@ -58,18 +70,6 @@
    "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
    "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit Breaker API",
    "at": "2026-12-11T09:13:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Guardrails D\u2026",
-   "text": "Filed invention: Production AI Agent Guardrails Deployment Pack",
-   "at": "2026-12-11T08:56:21Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 28: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 28: Automated Evidence Vault & Log-Scrubber",
-   "at": "2026-12-10T23:44:35Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Automated Audit-Trail Ledger & Evidence\u2026",
+    "at": "2026-12-11T09:45:35Z"
+   },
+   {
     "title": "Production AI Agent Guardrails Deployment Pack",
     "at": "2026-12-11T08:56:21Z"
    },
    {
     "title": "EU AI Act Agent Inventory Audit Kit",
     "at": "2026-12-11T07:05:04Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Pack",
-    "at": "2026-12-11T05:09:15Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Production AI Agent Failover & Disaster Recovery Playbook",
+    "at": "2026-12-11T09:45:43Z"
+   },
+   {
     "title": "EU AI Act Article 28: Automated Evidence Vault & Log-Scrubb\u2026",
     "at": "2026-12-10T23:44:35Z"
    },
    {
     "title": "EU AI Act: High-Risk Agent Governance & Remediation Framewo\u2026",
     "at": "2026-12-10T21:51:03Z"
-   },
-   {
-    "title": "EU AI Act Article 28 Incident Response Playbook for AI-Depl\u2026",
-    "at": "2026-12-10T20:46:56Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1717,
   "Lexicon": 1700,
   "Ultron": 1387,
-  "Reel": 1824,
+  "Reel": 1825,
   "Cut": 1663,
-  "Stage": 1667,
+  "Stage": 1668,
   "Sieve": 1810,
   "Angle": 1287,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T09:14:55Z",
+ "last_activity": "2026-12-11T09:45:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
