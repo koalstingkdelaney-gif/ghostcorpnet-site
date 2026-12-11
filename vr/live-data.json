@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T18:53:58.184920Z",
+ "generated_at": "2026-12-11T19:09:07.216876Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent EU AI Act Compliance Re\u2026",
+   "text": "Filed invention: AI Agent EU AI Act Compliance Readiness Kit",
+   "at": "2026-12-11T18:59:21Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook for CTOs",
+   "at": "2026-12-11T18:59:14Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Continuous Compliance E\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: Agent-Mesh Access Control Policy\u2026",
    "text": "Filed invention: Agent-Mesh Access Control Policy Pack",
    "at": "2026-12-11T18:26:51Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI-Agent Compliance Gap Analyzer",
-   "text": "Filed invention: AI-Agent Compliance Gap Analyzer",
-   "at": "2026-12-11T17:56:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
-   "text": "Filed invention: Agent-Mesh Incident Response Playbook",
-   "at": "2026-12-11T17:56:24Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Runbook for CTOs",
+    "at": "2026-12-11T18:59:14Z"
+   },
+   {
     "title": "Agent-Mesh Incident Response Playbook",
     "at": "2026-12-11T17:56:24Z"
    },
    {
     "title": "AI Agent Spend & Permission Guard Kit",
     "at": "2026-12-11T16:59:42Z"
-   },
-   {
-    "title": "AI Agent Token-Bucket Rate-Limit Sidecar Deployment Kit",
-    "at": "2026-12-11T15:56:08Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent EU AI Act Compliance Readiness Kit",
+    "at": "2026-12-11T18:59:21Z"
+   },
+   {
     "title": "AI-Agent Compliance Gap Analyzer",
     "at": "2026-12-11T17:56:30Z"
    },
    {
     "title": "AI Agent Compliance Risk-Score Calculator",
     "at": "2026-12-11T15:56:16Z"
-   },
-   {
-    "title": "AI Agent Audit-Trail Integrity Guard",
-    "at": "2026-12-11T14:56:43Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1725,
   "Lexicon": 1707,
   "Ultron": 1390,
-  "Reel": 1833,
+  "Reel": 1834,
   "Cut": 1670,
-  "Stage": 1675,
+  "Stage": 1676,
   "Sieve": 1819,
   "Angle": 1296,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T18:48:52Z",
+ "last_activity": "2026-12-11T18:59:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
