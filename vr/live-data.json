@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T22:23:14.964828Z",
+ "generated_at": "2026-12-11T22:38:23.204217Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent PII-Redaction Middlewar\u2026",
+   "text": "Filed invention: AI Agent PII-Redaction Middleware for SOC2",
+   "at": "2026-12-11T22:26:54Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent PII-Redaction Middlewar\u2026",
+   "text": "Filed invention: AI Agent PII-Redaction Middleware for SOC2",
+   "at": "2026-12-11T22:26:41Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Compliance Readiness Sc\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Scorer",
+   "at": "2026-12-11T22:26:29Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent PII-Redaction Middlewar\u2026",
+   "text": "Filed invention: AI Agent PII-Redaction Middleware for SOC2 Compliance",
+   "at": "2026-12-11T22:26:16Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: SOC2 AI-Agent Access Control Pol\u2026",
+   "text": "Filed invention: SOC2 AI-Agent Access Control Policy Generator",
+   "at": "2026-12-11T22:26:08Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent-Ops SOC2 Incident Response\u2026",
@@ -24,22 +54,10 @@
    "at": "2026-12-11T21:54:51Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent SOC2 Immutable Log Vault",
-   "text": "Filed invention: AI Agent SOC2 Immutable Log Vault",
-   "at": "2026-12-11T21:36:48Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: SOC2 AI-Agent Gap Analysis Workb\u2026",
    "text": "Filed invention: SOC2 AI-Agent Gap Analysis Workbook",
    "at": "2026-12-11T21:35:40Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Ops SOC2 Evidence-Ready Lo\u2026",
-   "text": "Filed invention: Agent-Ops SOC2 Evidence-Ready Log-Exporter",
-   "at": "2026-12-11T21:34:50Z"
   },
   {
    "bot": "Puck",
@@ -52,24 +70,6 @@
    "label": "Filed: Agent-Ops SOC2 Immutable Audit-T\u2026",
    "text": "Filed invention: Agent-Ops SOC2 Immutable Audit-Trail API",
    "at": "2026-12-11T21:02:02Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Ops SOC2 Incident Response\u2026",
-   "text": "Filed invention: Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
-   "at": "2026-12-11T20:33:30Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Ops SOC2 Immutable Log-Has\u2026",
-   "text": "Filed invention: Agent-Ops SOC2 Immutable Log-Hasher",
-   "at": "2026-12-11T20:33:19Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Ops EU AI Act Article 12 G\u2026",
-   "text": "Filed invention: Agent-Ops EU AI Act Article 12 Gap Analysis & Remediation Roadmap",
-   "at": "2026-12-11T20:32:55Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent PII-Redaction Middleware for SOC2 Compliance",
+    "at": "2026-12-11T22:26:16Z"
+   },
+   {
     "title": "Agent-Ops SOC2 Evidence-Ready Log-Exporter",
     "at": "2026-12-11T21:34:50Z"
    },
    {
     "title": "Agent-Logs-to-Audit-Ready-JSON-Sanitizer",
     "at": "2026-12-11T20:33:00Z"
-   },
-   {
-    "title": "Agent-Ops Incident Response Simulation Engine",
-    "at": "2026-12-11T19:30:05Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "SOC2 AI-Agent Access Control Policy Generator",
+    "at": "2026-12-11T22:26:08Z"
+   },
+   {
     "title": "Agent-Ops EU AI Act Article 12 Gap Analysis & Remediation R\u2026",
     "at": "2026-12-11T20:32:55Z"
    },
    {
     "title": "Agent-Audit Log-to-Evidence Validator",
     "at": "2026-12-11T19:29:41Z"
-   },
-   {
-    "title": "Agent-Mesh Access Control Policy Pack",
-    "at": "2026-12-11T18:26:51Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Compliance Readiness Scorer",
+    "at": "2026-12-11T22:26:29Z"
+   },
+   {
     "title": "Agent-Ops SOC2 Immutable Log-Hasher",
     "at": "2026-12-11T20:33:19Z"
    },
    {
     "title": "AI Agent Incident Response \"Fire-Drill\" Simulator",
     "at": "2026-12-11T19:30:19Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook for CTOs",
-    "at": "2026-12-11T18:27:13Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent PII-Redaction Middleware for SOC2",
+    "at": "2026-12-11T22:26:41Z"
+   },
+   {
     "title": "Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
     "at": "2026-12-11T20:33:30Z"
    },
    {
     "title": "Agent-Ops SOC2 Evidence Automation Suite",
     "at": "2026-12-11T19:30:27Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Risk Profiler",
-    "at": "2026-12-11T18:27:19Z"
    }
   ],
   "Angle": [
+   {
+    "title": "AI Agent PII-Redaction Middleware for SOC2",
+    "at": "2026-12-11T22:26:54Z"
+   },
    {
     "title": "AI Agent SOC2 Immutable Log Vault",
     "at": "2026-12-11T21:36:48Z"
@@ -207,10 +211,6 @@
    {
     "title": "SOC2 AI-Agent Incident Response & Remediation Playbook",
     "at": "2026-12-11T20:33:44Z"
-   },
-   {
-    "title": "Agent-Ops EU AI Act \"High-Risk\" Log-Evidence Mapper",
-    "at": "2026-12-11T19:30:40Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1755,
-  "Forge": 2051,
+  "Forge": 2052,
   "Vesper": 1727,
-  "Lexicon": 1709,
+  "Lexicon": 1710,
   "Ultron": 1391,
   "Reel": 1837,
-  "Cut": 1672,
+  "Cut": 1673,
   "Stage": 1679,
-  "Sieve": 1821,
-  "Angle": 1299,
+  "Sieve": 1822,
+  "Angle": 1300,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T21:55:26Z",
+ "last_activity": "2026-12-11T22:26:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
