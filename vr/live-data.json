@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T11:44:35.304188Z",
+ "generated_at": "2026-12-11T11:59:43.657054Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Production AI Agent Guardrail La\u2026",
+   "text": "Filed invention: Production AI Agent Guardrail Latency & Cost Benchmark Suite",
+   "at": "2026-12-11T11:47:23Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Dead-Letter\u2026",
+   "text": "Filed invention: Production AI Agent Dead-Letter Queue & Poison-Message Quarantine Kit",
+   "at": "2026-12-11T11:47:15Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Fleet Observability & C\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: Production AI Agent Dead-Letter\u2026",
    "text": "Filed invention: Production AI Agent Dead-Letter Queue & Poison-Message Quarantine Kit",
    "at": "2026-12-11T11:15:11Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Production AI Agent Runaway Cost\u2026",
-   "text": "Filed invention: Production AI Agent Runaway Cost Spikes & Circuit Breaker Kit",
-   "at": "2026-12-11T10:48:06Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Cost Spikes\u2026",
-   "text": "Filed invention: Production AI Agent Cost Spikes & Runaway Loop Circuit Breaker Kit",
-   "at": "2026-12-11T10:47:51Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Dead-Letter Queue & Poison-Message Quar\u2026",
+    "at": "2026-12-11T11:47:15Z"
+   },
+   {
     "title": "Production AI Agent Cost Spikes & Runaway Loop Circuit Brea\u2026",
     "at": "2026-12-11T10:47:51Z"
    },
    {
     "title": "Production AI Agent Automated Audit-Trail Ledger & Evidence\u2026",
     "at": "2026-12-11T09:45:35Z"
-   },
-   {
-    "title": "Production AI Agent Guardrails Deployment Pack",
-    "at": "2026-12-11T08:56:21Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Production AI Agent Guardrail Latency & Cost Benchmark Suite",
+    "at": "2026-12-11T11:47:23Z"
+   },
+   {
     "title": "Production AI Agent Runaway Cost Spikes & Circuit Breaker K\u2026",
     "at": "2026-12-11T10:48:06Z"
    },
    {
     "title": "Production AI Agent Failover & Disaster Recovery Playbook",
     "at": "2026-12-11T09:45:43Z"
-   },
-   {
-    "title": "EU AI Act Article 28: Automated Evidence Vault & Log-Scrubb\u2026",
-    "at": "2026-12-10T23:44:35Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1719,
   "Lexicon": 1701,
   "Ultron": 1388,
-  "Reel": 1826,
+  "Reel": 1827,
   "Cut": 1665,
-  "Stage": 1669,
+  "Stage": 1670,
   "Sieve": 1812,
   "Angle": 1289,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T11:41:29Z",
+ "last_activity": "2026-12-11T11:47:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
