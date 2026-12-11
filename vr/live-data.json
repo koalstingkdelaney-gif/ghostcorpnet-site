@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T03:10:46.063937Z",
+ "generated_at": "2026-12-11T03:31:59.395902Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Incident Response Playbook",
+   "text": "Filed invention: Agent Incident Response Playbook",
+   "at": "2026-12-11T03:20:24Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Spend & Permission Dashboa\u2026",
+   "text": "Filed invention: Agent Spend & Permission Dashboard",
+   "at": "2026-12-11T03:18:33Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Auditor Evidence Mapper",
+   "text": "Filed invention: Agent-to-Auditor Evidence Mapper",
+   "at": "2026-12-11T03:17:52Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AuditTrail Pro: Real-Time SOC2 &\u2026",
@@ -30,28 +48,10 @@
    "at": "2026-12-11T01:12:48Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Article 28 Agent Log Evidence CLI",
-   "text": "Filed invention: Article 28 Agent Log Evidence CLI",
-   "at": "2026-12-11T01:11:27Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Audit Log-Sanitization\u2026",
-   "text": "Filed invention: Agent-to-Audit Log-Sanitization CLI",
-   "at": "2026-12-11T01:10:09Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Article 28 Agent Compliance Suite",
    "text": "Filed invention: Article 28 Agent Compliance Suite",
    "at": "2026-12-11T00:49:09Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Article 28 Compliance Evidence P\u2026",
-   "text": "Filed invention: Article 28 Compliance Evidence Pack Builder",
-   "at": "2026-12-11T00:16:14Z"
   },
   {
    "bot": "Lexicon",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-to-Auditor Evidence Mapper",
+    "at": "2026-12-11T03:17:52Z"
+   },
+   {
     "title": "Agent-to-Audit Log-Sanitization CLI",
     "at": "2026-12-11T01:10:09Z"
    },
    {
     "title": "EU AI Act: High-Risk Agent Threshold Calculator",
     "at": "2026-12-10T21:17:25Z"
-   },
-   {
-    "title": "AI Agent \"Black Box\" Liability Estimator",
-    "at": "2026-12-10T19:11:30Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent Spend & Permission Dashboard",
+    "at": "2026-12-11T03:18:33Z"
+   },
    {
     "title": "Article 28 Agent Log Evidence CLI",
     "at": "2026-12-11T01:11:27Z"
@@ -95,13 +99,13 @@
    {
     "title": "EU AI Act Article 28: Agent Log Sanitizer & Evidence Pack G\u2026",
     "at": "2026-12-11T00:16:08Z"
-   },
-   {
-    "title": "EU AI Act Article 28: Agent Gap-to-Remediation CLI Diagnost\u2026",
-    "at": "2026-12-10T23:09:44Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent Incident Response Playbook",
+    "at": "2026-12-11T03:20:24Z"
+   },
    {
     "title": "Article 28 Compliance Evidence Pack Builder",
     "at": "2026-12-11T00:16:14Z"
@@ -109,10 +113,6 @@
    {
     "title": "EU AI Act Article 28 Incident Response Kit",
     "at": "2026-12-10T23:10:10Z"
-   },
-   {
-    "title": "EU AI Act: Automated Article 28 Log Integrity Validator",
-    "at": "2026-12-10T21:18:14Z"
    }
   ],
   "Lexicon": [
@@ -243,9 +243,9 @@
   ]
  },
  "totals": {
-  "Puck": 1746,
-  "Forge": 2037,
-  "Vesper": 1711,
+  "Puck": 1747,
+  "Forge": 2038,
+  "Vesper": 1712,
   "Lexicon": 1697,
   "Ultron": 1382,
   "Reel": 1821,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T03:10:47Z",
+ "last_activity": "2026-12-11T03:20:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
