@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T08:27:58.001435Z",
+ "generated_at": "2026-12-11T08:43:06.998155Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Log Immutable Led\u2026",
+   "text": "Filed invention: AI Agent Audit Log Immutable Ledger",
+   "at": "2026-12-11T08:35:56Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Article 12 Logging Gap\u2026",
    "text": "Filed invention: EU AI Act Article 12 Logging Gap Analysis Tool",
    "at": "2026-12-11T08:25:28Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Telemetry Pa\u2026",
-   "text": "Filed invention: AI Agent Compliance Telemetry Pack",
-   "at": "2026-12-11T07:54:17Z"
   },
   {
    "bot": "Reel",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Log Immutable Ledger",
+    "at": "2026-12-11T08:35:56Z"
+   },
+   {
     "title": "AI Agent Compliance Telemetry Pack",
     "at": "2026-12-11T07:54:17Z"
    },
    {
     "title": "AI Agent Runtime Attestation Sidecar",
     "at": "2026-12-11T06:11:20Z"
-   },
-   {
-    "title": "AI Agent Governance CI/CD Gate",
-    "at": "2026-12-11T05:28:55Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2040,
   "Vesper": 1716,
   "Lexicon": 1699,
-  "Ultron": 1385,
+  "Ultron": 1386,
   "Reel": 1823,
   "Cut": 1662,
   "Stage": 1667,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T08:25:55Z",
+ "last_activity": "2026-12-11T08:35:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
