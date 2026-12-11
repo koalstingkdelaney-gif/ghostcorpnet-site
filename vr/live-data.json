@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T16:54:09.219307Z",
+ "generated_at": "2026-12-11T17:09:18.796942Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend & Permission Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Guard Kit",
+   "at": "2026-12-11T16:59:42Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend Control & Audit L\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Compliance Risk-Score C\u2026",
    "text": "Filed invention: AI Agent Compliance Risk-Score Calculator",
    "at": "2026-12-11T15:56:16Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Token-Bucket Rate-Limit\u2026",
-   "text": "Filed invention: AI Agent Token-Bucket Rate-Limit Sidecar Deployment Kit",
-   "at": "2026-12-11T15:56:08Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend & Permission Guard Kit",
+    "at": "2026-12-11T16:59:42Z"
+   },
+   {
     "title": "AI Agent Token-Bucket Rate-Limit Sidecar Deployment Kit",
     "at": "2026-12-11T15:56:08Z"
    },
    {
     "title": "AI Agent Token-Leak & Secret-Redaction Firewall Kit",
     "at": "2026-12-11T14:56:30Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Compliance Evidence Vault",
-    "at": "2026-12-11T13:53:53Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1724,
   "Lexicon": 1705,
   "Ultron": 1389,
-  "Reel": 1831,
+  "Reel": 1832,
   "Cut": 1668,
   "Stage": 1674,
   "Sieve": 1817,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T16:28:38Z",
+ "last_activity": "2026-12-11T16:59:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
