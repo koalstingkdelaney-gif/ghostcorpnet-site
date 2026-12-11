@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T14:36:38.828969Z",
+ "generated_at": "2026-12-11T14:51:49.933306Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Runtime Policy Enforcer",
+   "text": "Filed invention: AI Agent Runtime Policy Enforcer",
+   "at": "2026-12-11T14:48:23Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Production\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Shadow-Audit & Data-Exf\u2026",
    "text": "Filed invention: AI Agent Shadow-Audit & Data-Exfiltration Log Kit",
    "at": "2026-12-11T13:21:53Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Fleet Observability & C\u2026",
-   "text": "Filed invention: AI Agent Fleet Observability & Cost Control Plane",
-   "at": "2026-12-11T11:41:29Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Runtime Policy Enforcer",
+    "at": "2026-12-11T14:48:23Z"
+   },
+   {
     "title": "AI Agent Fleet Observability & Cost Control Plane",
     "at": "2026-12-11T11:41:29Z"
    },
    {
     "title": "Autonomous Agent Kill-Switch & Circuit Breaker API",
     "at": "2026-12-11T09:13:52Z"
-   },
-   {
-    "title": "AI Agent Audit Log Immutable Ledger",
-    "at": "2026-12-11T08:35:56Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2045,
   "Vesper": 1722,
   "Lexicon": 1704,
-  "Ultron": 1388,
+  "Ultron": 1389,
   "Reel": 1829,
   "Cut": 1667,
   "Stage": 1672,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T14:25:42Z",
+ "last_activity": "2026-12-11T14:48:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
