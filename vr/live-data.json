@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T05:58:52.779318Z",
+ "generated_at": "2026-12-11T06:14:03.110729Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Ultron",
-   "label": "Filed: AI Agent Governance CI/CD Gate",
-   "text": "Filed invention: AI Agent Governance CI/CD Gate",
-   "at": "2026-12-11T05:28:55Z"
+   "label": "Filed: AI Agent Runtime Attestation Sid\u2026",
+   "text": "Filed invention: AI Agent Runtime Attestation Sidecar",
+   "at": "2026-12-11T06:11:20Z"
   },
   {
    "bot": "Vesper",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Runtime Attestation Sidecar",
+    "at": "2026-12-11T06:11:20Z"
+   },
+   {
     "title": "AI Agent Governance CI/CD Gate",
     "at": "2026-12-11T05:28:55Z"
    },
    {
     "title": "AuditTrail Pro: Real-Time SOC2 & EU AI Act Compliance Engine",
     "at": "2026-12-11T03:10:47Z"
-   },
-   {
-    "title": "EU AI Act Annex IV Automation Kit",
-    "at": "2026-12-11T02:25:23Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2038,
   "Vesper": 1713,
   "Lexicon": 1697,
-  "Ultron": 1383,
+  "Ultron": 1384,
   "Reel": 1822,
   "Cut": 1660,
   "Stage": 1667,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T05:28:55Z",
+ "last_activity": "2026-12-11T06:11:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
