@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T17:53:18.206971Z",
+ "generated_at": "2026-12-11T18:08:28.194765Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI-Agent Compliance Gap Analyzer",
+   "text": "Filed invention: AI-Agent Compliance Gap Analyzer",
+   "at": "2026-12-11T17:56:30Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
+   "text": "Filed invention: Agent-Mesh Incident Response Playbook",
+   "at": "2026-12-11T17:56:24Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC2 AI-Agent Evidence-Collector\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: LLM Shadow-IT Audit & Discovery\u2026",
    "text": "Filed invention: LLM Shadow-IT Audit & Discovery Kit",
    "at": "2026-12-11T17:24:04Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend & Permission Guar\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Guard Kit",
-   "at": "2026-12-11T16:59:42Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Compliance Risk-Score C\u2026",
-   "text": "Filed invention: AI Agent Compliance Risk-Score Calculator",
-   "at": "2026-12-11T15:56:16Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Mesh Incident Response Playbook",
+    "at": "2026-12-11T17:56:24Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Guard Kit",
     "at": "2026-12-11T16:59:42Z"
    },
    {
     "title": "AI Agent Token-Bucket Rate-Limit Sidecar Deployment Kit",
     "at": "2026-12-11T15:56:08Z"
-   },
-   {
-    "title": "AI Agent Token-Leak & Secret-Redaction Firewall Kit",
-    "at": "2026-12-11T14:56:30Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI-Agent Compliance Gap Analyzer",
+    "at": "2026-12-11T17:56:30Z"
+   },
+   {
     "title": "AI Agent Compliance Risk-Score Calculator",
     "at": "2026-12-11T15:56:16Z"
    },
    {
     "title": "AI Agent Audit-Trail Integrity Guard",
     "at": "2026-12-11T14:56:43Z"
-   },
-   {
-    "title": "AI Agent Unauthorized Access & Drift Detection Playbook",
-    "at": "2026-12-11T13:54:05Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1725,
   "Lexicon": 1706,
   "Ultron": 1389,
-  "Reel": 1832,
+  "Reel": 1833,
   "Cut": 1669,
-  "Stage": 1674,
+  "Stage": 1675,
   "Sieve": 1818,
   "Angle": 1295,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T17:25:08Z",
+ "last_activity": "2026-12-11T17:56:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
