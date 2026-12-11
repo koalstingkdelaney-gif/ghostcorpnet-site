@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T17:22:58.207658Z",
+ "generated_at": "2026-12-11T17:38:08.170531Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,58 +12,58 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: SOC2 AI-Agent Evidence-Collector\u2026",
+   "text": "Filed invention: SOC2 AI-Agent Evidence-Collector Script Pack",
+   "at": "2026-12-11T17:25:08Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Compliance Documentati\u2026",
+   "text": "Filed invention: EU AI Act Compliance Documentation Generator for LLM Gateways",
+   "at": "2026-12-11T17:25:04Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Mesh Governance & Incident\u2026",
+   "text": "Filed invention: Agent-Mesh Governance & Incident Response Playbook",
+   "at": "2026-12-11T17:24:41Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-to-Evidence Automated Sync\u2026",
+   "text": "Filed invention: Agent-to-Evidence Automated Sync Engine",
+   "at": "2026-12-11T17:24:31Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Evidence Automated Sync\u2026",
+   "text": "Filed invention: Agent-to-Evidence Automated Sync Engine",
+   "at": "2026-12-11T17:24:26Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Gateway Token-Cap & Audit Si\u2026",
+   "text": "Filed invention: LLM Gateway Token-Cap & Audit Sidecar",
+   "at": "2026-12-11T17:24:19Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Shadow-IT Audit & Discovery\u2026",
+   "text": "Filed invention: LLM Shadow-IT Audit & Discovery Kit",
+   "at": "2026-12-11T17:24:04Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend & Permission Guar\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Guard Kit",
    "at": "2026-12-11T16:59:42Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Control & Audit L\u2026",
-   "text": "Filed invention: AI Agent Spend Control & Audit Log Sidecar",
-   "at": "2026-12-11T16:28:38Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Pack",
-   "at": "2026-12-11T16:28:34Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend & Permission Guar\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Guard Kit",
-   "at": "2026-12-11T16:28:12Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend & Permission Guar\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Guard Kit",
-   "at": "2026-12-11T16:28:05Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Production Incident Pos\u2026",
-   "text": "Filed invention: AI Agent Production Incident Post-Mortem and RCA Playbook",
-   "at": "2026-12-11T16:27:41Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Data Minimization & PII\u2026",
-   "text": "Filed invention: AI Agent Data Minimization & PII Sanitization Playbook",
-   "at": "2026-12-11T16:27:31Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Compliance Risk-Score C\u2026",
    "text": "Filed invention: AI Agent Compliance Risk-Score Calculator",
    "at": "2026-12-11T15:56:16Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Token-Bucket Rate-Limit\u2026",
-   "text": "Filed invention: AI Agent Token-Bucket Rate-Limit Sidecar",
-   "at": "2026-12-11T15:24:25Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Shadow-IT Audit & Discovery Kit",
+    "at": "2026-12-11T17:24:04Z"
+   },
+   {
     "title": "AI Agent Data Minimization & PII Sanitization Playbook",
     "at": "2026-12-11T16:27:31Z"
    },
    {
     "title": "AI Agent Dependency-Poisoning Vulnerability Scanner",
     "at": "2026-12-11T15:24:06Z"
-   },
-   {
-    "title": "AI Agent Shadow-Audit & Data-Exfiltration Log Kit",
-    "at": "2026-12-11T13:21:53Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-to-Evidence Automated Sync Engine",
+    "at": "2026-12-11T17:24:26Z"
+   },
    {
     "title": "AI Agent Token-Bucket Rate-Limit Sidecar",
     "at": "2026-12-11T15:24:25Z"
@@ -95,13 +99,13 @@
    {
     "title": "EU AI Act Article 12 Production Readiness Kit",
     "at": "2026-12-11T14:24:51Z"
-   },
-   {
-    "title": "AI Agent Post-Mortem & Incident Reporting Generator",
-    "at": "2026-12-11T13:22:20Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-to-Evidence Automated Sync Engine",
+    "at": "2026-12-11T17:24:31Z"
+   },
    {
     "title": "AI Agent Spend & Permission Guard Kit",
     "at": "2026-12-11T16:28:05Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent GDPR Right-to-Erasure & Data-Mapping Kit",
     "at": "2026-12-11T15:24:38Z"
-   },
-   {
-    "title": "AI Agent Audit-Trail & Evidence-Export API",
-    "at": "2026-12-11T14:25:01Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Gateway Token-Cap & Audit Sidecar",
+    "at": "2026-12-11T17:24:19Z"
+   },
    {
     "title": "AI Agent Production Incident Post-Mortem and RCA Playbook",
     "at": "2026-12-11T16:27:41Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent GDPR Right-to-Erasure Audit Suite",
     "at": "2026-12-11T14:24:41Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Record-Keeping & Log Retenti\u2026",
-    "at": "2026-12-11T13:22:04Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Mesh Governance & Incident Response Playbook",
+    "at": "2026-12-11T17:24:41Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Guard Kit",
     "at": "2026-12-11T16:28:12Z"
    },
    {
     "title": "AI Agent Token-Leak & Secret-Redaction Firewall Kit",
     "at": "2026-12-11T14:25:19Z"
-   },
-   {
-    "title": "Production AI Agent API Rate-Limit & Fallback Circuit Break\u2026",
-    "at": "2026-12-11T12:18:06Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Compliance Documentation Generator for LLM Gatewa\u2026",
+    "at": "2026-12-11T17:25:04Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Evidence Pack",
     "at": "2026-12-11T16:28:34Z"
    },
    {
     "title": "AI Agent GDPR Data-Mapping & Retention Playbook",
     "at": "2026-12-11T15:25:19Z"
-   },
-   {
-    "title": "AI Agent Prompt-Injection & Jailbreak Testing Harness",
-    "at": "2026-12-11T14:25:32Z"
    }
   ],
   "Angle": [
+   {
+    "title": "SOC2 AI-Agent Evidence-Collector Script Pack",
+    "at": "2026-12-11T17:25:08Z"
+   },
    {
     "title": "AI Agent Spend Control & Audit Log Sidecar",
     "at": "2026-12-11T16:28:38Z"
@@ -207,10 +211,6 @@
    {
     "title": "AI Agent Autonomous Spend Circuit Breaker Kit",
     "at": "2026-12-11T15:25:23Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Readiness Kit",
-    "at": "2026-12-11T14:25:42Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1752,
-  "Forge": 2046,
-  "Vesper": 1724,
-  "Lexicon": 1705,
+  "Puck": 1753,
+  "Forge": 2047,
+  "Vesper": 1725,
+  "Lexicon": 1706,
   "Ultron": 1389,
   "Reel": 1832,
-  "Cut": 1668,
+  "Cut": 1669,
   "Stage": 1674,
-  "Sieve": 1817,
-  "Angle": 1294,
+  "Sieve": 1818,
+  "Angle": 1295,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T16:59:42Z",
+ "last_activity": "2026-12-11T17:25:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
