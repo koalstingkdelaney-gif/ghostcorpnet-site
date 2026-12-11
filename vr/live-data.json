@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T05:28:20.383713Z",
+ "generated_at": "2026-12-11T05:43:35.040205Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Governance CI/CD Gate",
+   "text": "Filed invention: AI Agent Governance CI/CD Gate",
+   "at": "2026-12-11T05:28:55Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: Agent Permission Audit Trail Kit",
@@ -34,12 +40,6 @@
    "label": "Filed: Agent-to-Auditor Evidence Mapper",
    "text": "Filed invention: Agent-to-Auditor Evidence Mapper",
    "at": "2026-12-11T03:17:52Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AuditTrail Pro: Real-Time SOC2 &\u2026",
-   "text": "Filed invention: AuditTrail Pro: Real-Time SOC2 & EU AI Act Compliance Engine",
-   "at": "2026-12-11T03:10:47Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Governance CI/CD Gate",
+    "at": "2026-12-11T05:28:55Z"
+   },
+   {
     "title": "AuditTrail Pro: Real-Time SOC2 & EU AI Act Compliance Engine",
     "at": "2026-12-11T03:10:47Z"
    },
    {
     "title": "EU AI Act Annex IV Automation Kit",
     "at": "2026-12-11T02:25:23Z"
-   },
-   {
-    "title": "AI Governance Autopilot",
-    "at": "2026-12-11T00:02:14Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2038,
   "Vesper": 1713,
   "Lexicon": 1697,
-  "Ultron": 1382,
+  "Ultron": 1383,
   "Reel": 1822,
   "Cut": 1660,
   "Stage": 1667,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T05:19:06Z",
+ "last_activity": "2026-12-11T05:28:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
