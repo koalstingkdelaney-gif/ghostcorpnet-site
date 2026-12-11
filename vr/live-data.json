@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T08:12:48.532347Z",
+ "generated_at": "2026-12-11T08:27:58.001435Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,52 +12,52 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for Mid-Market CTOs",
+   "at": "2026-12-11T08:25:55Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guardrails Kit",
+   "at": "2026-12-11T08:25:50Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Drift Alert\u2026",
+   "text": "Filed invention: Autonomous AI Agent Drift Alert Kit",
+   "at": "2026-12-11T08:25:44Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook for Mid-Market CTOs",
+   "at": "2026-12-11T08:25:38Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Generator",
+   "at": "2026-12-11T08:25:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Logging Gap\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Logging Gap Analysis Tool",
+   "at": "2026-12-11T08:25:28Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Compliance Telemetry Pa\u2026",
    "text": "Filed invention: AI Agent Compliance Telemetry Pack",
    "at": "2026-12-11T07:54:17Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act High-Risk Agent Confor\u2026",
-   "text": "Filed invention: EU AI Act High-Risk Agent Conformity Evidence Pack",
-   "at": "2026-12-11T07:19:25Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Playbook",
-   "at": "2026-12-11T07:19:15Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Permission Drift Detect\u2026",
-   "text": "Filed invention: AI Agent Permission Drift Detector",
-   "at": "2026-12-11T07:15:13Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Audit Evidence Exporter",
-   "text": "Filed invention: AI Agent Audit Evidence Exporter",
-   "at": "2026-12-11T07:14:48Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Inventory & Risk\u2026",
-   "text": "Filed invention: EU AI Act Agent Inventory & Risk Register Kit",
-   "at": "2026-12-11T07:14:35Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Agent Inventory Audit\u2026",
    "text": "Filed invention: EU AI Act Agent Inventory Audit Kit",
    "at": "2026-12-11T07:05:04Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-11T06:29:41Z"
   },
   {
    "bot": "Puck",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook & Runbook Ge\u2026",
+    "at": "2026-12-11T08:25:33Z"
+   },
+   {
     "title": "AI Agent Audit Evidence Exporter",
     "at": "2026-12-11T07:14:48Z"
    },
    {
     "title": "Agent Spend & Permission Dashboard",
     "at": "2026-12-11T03:18:33Z"
-   },
-   {
-    "title": "Article 28 Agent Log Evidence CLI",
-    "at": "2026-12-11T01:11:27Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Incident Response Playbook for Mid-Market CTOs",
+    "at": "2026-12-11T08:25:38Z"
+   },
    {
     "title": "AI Agent Permission Drift Detector",
     "at": "2026-12-11T07:15:13Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Merge Guard",
     "at": "2026-12-11T06:28:23Z"
-   },
-   {
-    "title": "Agent Permission Audit Trail Kit",
-    "at": "2026-12-11T05:19:06Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 12 Logging Gap Analysis Tool",
+    "at": "2026-12-11T08:25:28Z"
+   },
    {
     "title": "EU AI Act Agent Inventory & Risk Register Kit",
     "at": "2026-12-11T07:14:35Z"
@@ -123,10 +127,6 @@
    {
     "title": "Article 28 Compliance Risk-Exposure Calculator",
     "at": "2026-12-11T00:15:34Z"
-   },
-   {
-    "title": "EU AI Act Article 28: Automated Compliance Gap & Liability\u2026",
-    "at": "2026-12-10T22:21:29Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Drift Alert Kit",
+    "at": "2026-12-11T08:25:44Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-11T06:29:41Z"
    },
    {
     "title": "EU AI Act Agent Compliance Playbook",
     "at": "2026-12-11T01:12:48Z"
-   },
-   {
-    "title": "Agent Spend & Permissions Audit Kit",
-    "at": "2026-12-11T00:16:20Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Prompt Injection Guardrails Kit",
+    "at": "2026-12-11T08:25:50Z"
+   },
+   {
     "title": "EU AI Act Agent Incident Response Playbook",
     "at": "2026-12-11T07:19:15Z"
    },
    {
     "title": "EU AI Act Incident Log Template Pack",
     "at": "2026-12-11T02:21:59Z"
-   },
-   {
-    "title": "EU AI Act Article 28: Agent Transparency Disclosure Generat\u2026",
-    "at": "2026-12-11T00:16:33Z"
    }
   ],
   "Angle": [
+   {
+    "title": "EU AI Act Incident Response Playbook for Mid-Market CTOs",
+    "at": "2026-12-11T08:25:55Z"
+   },
    {
     "title": "EU AI Act High-Risk Agent Conformity Evidence Pack",
     "at": "2026-12-11T07:19:25Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Article 28: Agent Audit-Trail Forensic Kit",
     "at": "2026-12-10T21:19:31Z"
-   },
-   {
-    "title": "EU AI Act Article 28 Agent Log Sanitizer & Mapping CLI",
-    "at": "2026-12-10T20:15:16Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1747,
-  "Forge": 2039,
-  "Vesper": 1715,
-  "Lexicon": 1698,
+  "Forge": 2040,
+  "Vesper": 1716,
+  "Lexicon": 1699,
   "Ultron": 1385,
   "Reel": 1823,
-  "Cut": 1661,
+  "Cut": 1662,
   "Stage": 1667,
-  "Sieve": 1808,
-  "Angle": 1285,
+  "Sieve": 1809,
+  "Angle": 1286,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T07:54:17Z",
+ "last_activity": "2026-12-11T08:25:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
