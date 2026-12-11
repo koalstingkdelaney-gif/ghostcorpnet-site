@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T05:13:09.083531Z",
+ "generated_at": "2026-12-11T05:28:20.383713Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: Agent Permission Audit Trail Kit",
+   "text": "Filed invention: Agent Permission Audit Trail Kit",
+   "at": "2026-12-11T05:19:06Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Incident Response Pack",
    "text": "Filed invention: EU AI Act Incident Response Pack",
    "at": "2026-12-11T05:09:15Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Incident Response Playbook",
-   "text": "Filed invention: Agent Incident Response Playbook",
-   "at": "2026-12-11T03:20:24Z"
   },
   {
    "bot": "Forge",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Permission Audit Trail Kit",
+    "at": "2026-12-11T05:19:06Z"
+   },
+   {
     "title": "Agent Incident Response Playbook",
     "at": "2026-12-11T03:20:24Z"
    },
    {
     "title": "Article 28 Compliance Evidence Pack Builder",
     "at": "2026-12-11T00:16:14Z"
-   },
-   {
-    "title": "EU AI Act Article 28 Incident Response Kit",
-    "at": "2026-12-10T23:10:10Z"
    }
   ],
   "Lexicon": [
@@ -245,7 +245,7 @@
  "totals": {
   "Puck": 1747,
   "Forge": 2038,
-  "Vesper": 1712,
+  "Vesper": 1713,
   "Lexicon": 1697,
   "Ultron": 1382,
   "Reel": 1822,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T05:09:15Z",
+ "last_activity": "2026-12-11T05:19:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
