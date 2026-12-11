@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T21:01:22.518381Z",
+ "generated_at": "2026-12-11T21:16:33.082636Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent SOC2 Audit-Ready Log-Ha\u2026",
+   "text": "Filed invention: AI Agent SOC2 Audit-Ready Log-Hasher Kit",
+   "at": "2026-12-11T21:04:22Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Ops SOC2 Incident Response\u2026",
+   "text": "Filed invention: Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
+   "at": "2026-12-11T21:04:11Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Ops SOC2 Immutable Audit-T\u2026",
+   "text": "Filed invention: Agent-Ops SOC2 Immutable Audit-Trail API",
+   "at": "2026-12-11T21:02:02Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC2 AI-Agent Incident Response\u2026",
@@ -42,18 +60,6 @@
    "at": "2026-12-11T20:32:55Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Agent-Ops SOC2 Evidence-as-Code\u2026",
-   "text": "Filed invention: Agent-Ops SOC2 Evidence-as-Code Library",
-   "at": "2026-12-11T20:02:31Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-Ops SOC2 Evidence Mapping\u2026",
-   "text": "Filed invention: Agent-Ops SOC2 Evidence Mapping Engine",
-   "at": "2026-12-11T20:02:22Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Audit-Log Integrity Che\u2026",
    "text": "Filed invention: AI Agent Audit-Log Integrity Checker",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Safety \"Kill-Switch\" Circu\u2026",
    "text": "Filed invention: Agent-Safety \"Kill-Switch\" Circuit Breaker Kit",
    "at": "2026-12-11T19:29:33Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Continuous Compliance E\u2026",
-   "text": "Filed invention: AI Agent Continuous Compliance Engine",
-   "at": "2026-12-11T18:48:52Z"
   }
  ],
  "outputs": {
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Ops SOC2 Immutable Audit-Trail API",
+    "at": "2026-12-11T21:02:02Z"
+   },
+   {
     "title": "AI Agent Continuous Compliance Engine",
     "at": "2026-12-11T18:48:52Z"
    },
    {
     "title": "AI Agent Runtime Policy Enforcer",
     "at": "2026-12-11T14:48:23Z"
-   },
-   {
-    "title": "AI Agent Fleet Observability & Cost Control Plane",
-    "at": "2026-12-11T11:41:29Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
+    "at": "2026-12-11T21:04:11Z"
+   },
    {
     "title": "Agent-Ops SOC2 Evidence Mapping Engine",
     "at": "2026-12-11T20:02:22Z"
@@ -151,10 +155,6 @@
    {
     "title": "AI Agent Incident Response Runbook for CTOs",
     "at": "2026-12-11T18:59:14Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response Playbook",
-    "at": "2026-12-11T17:56:24Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent SOC2 Audit-Ready Log-Hasher Kit",
+    "at": "2026-12-11T21:04:22Z"
+   },
+   {
     "title": "Agent-Ops SOC2 Evidence-as-Code Library",
     "at": "2026-12-11T20:02:31Z"
    },
    {
     "title": "AI Agent EU AI Act Compliance Readiness Kit",
     "at": "2026-12-11T18:59:21Z"
-   },
-   {
-    "title": "AI-Agent Compliance Gap Analyzer",
-    "at": "2026-12-11T17:56:30Z"
    }
   ],
   "Sieve": [
@@ -247,17 +247,17 @@
   "Forge": 2050,
   "Vesper": 1726,
   "Lexicon": 1709,
-  "Ultron": 1390,
-  "Reel": 1835,
+  "Ultron": 1391,
+  "Reel": 1836,
   "Cut": 1672,
-  "Stage": 1677,
+  "Stage": 1678,
   "Sieve": 1821,
   "Angle": 1298,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T20:33:44Z",
+ "last_activity": "2026-12-11T21:04:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
