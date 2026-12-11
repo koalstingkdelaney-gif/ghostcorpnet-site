@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T15:23:06.592177Z",
+ "generated_at": "2026-12-11T15:38:15.399846Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Autonomous Spend Circui\u2026",
+   "text": "Filed invention: AI Agent Autonomous Spend Circuit Breaker Kit",
+   "at": "2026-12-11T15:25:23Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent GDPR Data-Mapping & Ret\u2026",
+   "text": "Filed invention: AI Agent GDPR Data-Mapping & Retention Playbook",
+   "at": "2026-12-11T15:25:19Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent GDPR Right-to-Erasure &\u2026",
+   "text": "Filed invention: AI Agent GDPR Right-to-Erasure & Data-Mapping Kit",
+   "at": "2026-12-11T15:24:38Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Token-Bucket Rate-Limit\u2026",
+   "text": "Filed invention: AI Agent Token-Bucket Rate-Limit Sidecar",
+   "at": "2026-12-11T15:24:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Dependency-Poisoning Vu\u2026",
+   "text": "Filed invention: AI Agent Dependency-Poisoning Vulnerability Scanner",
+   "at": "2026-12-11T15:24:06Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Audit-Trail Integrity G\u2026",
@@ -30,50 +60,24 @@
    "at": "2026-12-11T14:48:23Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Kit",
-   "at": "2026-12-11T14:25:42Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Prompt-Injection & Jail\u2026",
-   "text": "Filed invention: AI Agent Prompt-Injection & Jailbreak Testing Harness",
-   "at": "2026-12-11T14:25:32Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Token-Leak & Secret-Red\u2026",
    "text": "Filed invention: AI Agent Token-Leak & Secret-Redaction Firewall Kit",
    "at": "2026-12-11T14:25:19Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Audit-Trail & Evidence-\u2026",
-   "text": "Filed invention: AI Agent Audit-Trail & Evidence-Export API",
-   "at": "2026-12-11T14:25:01Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Kit",
-   "at": "2026-12-11T14:24:51Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent GDPR Right-to-Erasure A\u2026",
    "text": "Filed invention: AI Agent GDPR Right-to-Erasure Audit Suite",
    "at": "2026-12-11T14:24:41Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Shadow-Audit & Data-Exf\u2026",
-   "text": "Filed invention: AI Agent Shadow-Audit & Data-Exfiltration Log Kit",
-   "at": "2026-12-11T13:21:53Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Dependency-Poisoning Vulnerability Scanner",
+    "at": "2026-12-11T15:24:06Z"
+   },
    {
     "title": "AI Agent Shadow-Audit & Data-Exfiltration Log Kit",
     "at": "2026-12-11T13:21:53Z"
@@ -81,13 +85,13 @@
    {
     "title": "Production AI Agent Dead-Letter Queue & Poison-Message Quar\u2026",
     "at": "2026-12-11T11:15:11Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leakage & API Credential Sanitizer Kit",
-    "at": "2026-12-11T09:13:53Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Token-Bucket Rate-Limit Sidecar",
+    "at": "2026-12-11T15:24:25Z"
+   },
    {
     "title": "EU AI Act Article 12 Production Readiness Kit",
     "at": "2026-12-11T14:24:51Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Post-Mortem & Incident Reporting Generator",
     "at": "2026-12-11T13:22:20Z"
-   },
-   {
-    "title": "Production AI Agent Token Budget & Cost Limiter Middleware",
-    "at": "2026-12-11T12:17:54Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent GDPR Right-to-Erasure & Data-Mapping Kit",
+    "at": "2026-12-11T15:24:38Z"
+   },
    {
     "title": "AI Agent Audit-Trail & Evidence-Export API",
     "at": "2026-12-11T14:25:01Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Agent Vendor Risk Assessment & Due Diligence Pack",
     "at": "2026-12-11T13:22:30Z"
-   },
-   {
-    "title": "Production AI Agent EU AI Act Article 14 Human Oversight Lo\u2026",
-    "at": "2026-12-11T12:17:59Z"
    }
   ],
   "Lexicon": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent GDPR Data-Mapping & Retention Playbook",
+    "at": "2026-12-11T15:25:19Z"
+   },
+   {
     "title": "AI Agent Prompt-Injection & Jailbreak Testing Harness",
     "at": "2026-12-11T14:25:32Z"
    },
    {
     "title": "AI Agent Autonomous Spending Hardening Kit",
     "at": "2026-12-11T13:23:01Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Gap Analyzer",
-    "at": "2026-12-11T12:18:51Z"
    }
   ],
   "Angle": [
+   {
+    "title": "AI Agent Autonomous Spend Circuit Breaker Kit",
+    "at": "2026-12-11T15:25:23Z"
+   },
    {
     "title": "EU AI Act Article 12 Production Readiness Kit",
     "at": "2026-12-11T14:25:42Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Article 12 Compliance Evidence Vault",
     "at": "2026-12-11T13:23:07Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Log & Sign-Off Toolkit",
-    "at": "2026-12-11T12:18:57Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1750,
-  "Forge": 2045,
-  "Vesper": 1722,
+  "Puck": 1751,
+  "Forge": 2046,
+  "Vesper": 1723,
   "Lexicon": 1704,
   "Ultron": 1389,
   "Reel": 1830,
   "Cut": 1667,
   "Stage": 1673,
-  "Sieve": 1815,
-  "Angle": 1292,
+  "Sieve": 1816,
+  "Angle": 1293,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T14:56:43Z",
+ "last_activity": "2026-12-11T15:25:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
