@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T21:47:01.694226Z",
+ "generated_at": "2026-12-11T22:08:05.853527Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Ops SOC2 Incident Response\u2026",
+   "text": "Filed invention: Agent-Ops SOC2 Incident Response Playbook Generator",
+   "at": "2026-12-11T21:55:26Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent SOC2 Integrity CLI",
+   "text": "Filed invention: AI Agent SOC2 Integrity CLI",
+   "at": "2026-12-11T21:54:51Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent SOC2 Immutable Log Vault",
@@ -34,18 +46,6 @@
    "label": "Filed: Agent-Ops \"Auditor-in-a-Box\" SOC\u2026",
    "text": "Filed invention: Agent-Ops \"Auditor-in-a-Box\" SOC2 Readiness Checklist",
    "at": "2026-12-11T21:34:41Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent SOC2 Audit-Ready Log-Ha\u2026",
-   "text": "Filed invention: AI Agent SOC2 Audit-Ready Log-Hasher Kit",
-   "at": "2026-12-11T21:04:22Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-Ops SOC2 Incident Response\u2026",
-   "text": "Filed invention: Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
-   "at": "2026-12-11T21:04:11Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent SOC2 Integrity CLI",
+    "at": "2026-12-11T21:54:51Z"
+   },
+   {
     "title": "Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
     "at": "2026-12-11T21:04:11Z"
    },
    {
     "title": "Agent-Ops SOC2 Evidence Mapping Engine",
     "at": "2026-12-11T20:02:22Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook for CTOs",
-    "at": "2026-12-11T18:59:14Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Ops SOC2 Incident Response Playbook Generator",
+    "at": "2026-12-11T21:55:26Z"
+   },
+   {
     "title": "AI Agent SOC2 Audit-Ready Log-Hasher Kit",
     "at": "2026-12-11T21:04:22Z"
    },
    {
     "title": "Agent-Ops SOC2 Evidence-as-Code Library",
     "at": "2026-12-11T20:02:31Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Compliance Readiness Kit",
-    "at": "2026-12-11T18:59:21Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1727,
   "Lexicon": 1709,
   "Ultron": 1391,
-  "Reel": 1836,
+  "Reel": 1837,
   "Cut": 1672,
-  "Stage": 1678,
+  "Stage": 1679,
   "Sieve": 1821,
   "Angle": 1299,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T21:36:48Z",
+ "last_activity": "2026-12-11T21:55:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
