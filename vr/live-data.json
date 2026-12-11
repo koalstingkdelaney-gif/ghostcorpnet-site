@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T06:14:03.110729Z",
+ "generated_at": "2026-12-11T06:29:12.012806Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Merge Guard",
+   "text": "Filed invention: AI Agent Merge Guard",
+   "at": "2026-12-11T06:28:23Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Attestation Sid\u2026",
    "text": "Filed invention: AI Agent Runtime Attestation Sidecar",
    "at": "2026-12-11T06:11:20Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Permission Audit Trail Kit",
-   "text": "Filed invention: Agent Permission Audit Trail Kit",
-   "at": "2026-12-11T05:19:06Z"
   },
   {
    "bot": "Reel",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Merge Guard",
+    "at": "2026-12-11T06:28:23Z"
+   },
+   {
     "title": "Agent Permission Audit Trail Kit",
     "at": "2026-12-11T05:19:06Z"
    },
    {
     "title": "Agent Incident Response Playbook",
     "at": "2026-12-11T03:20:24Z"
-   },
-   {
-    "title": "Article 28 Compliance Evidence Pack Builder",
-    "at": "2026-12-11T00:16:14Z"
    }
   ],
   "Lexicon": [
@@ -245,7 +245,7 @@
  "totals": {
   "Puck": 1747,
   "Forge": 2038,
-  "Vesper": 1713,
+  "Vesper": 1714,
   "Lexicon": 1697,
   "Ultron": 1384,
   "Reel": 1822,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T06:11:20Z",
+ "last_activity": "2026-12-11T06:28:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
