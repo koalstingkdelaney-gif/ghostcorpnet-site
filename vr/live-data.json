@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T07:42:23.736524Z",
+ "generated_at": "2026-12-11T07:57:32.824450Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Telemetry Pa\u2026",
+   "text": "Filed invention: AI Agent Compliance Telemetry Pack",
+   "at": "2026-12-11T07:54:17Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act High-Risk Agent Confor\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-11T06:29:41Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Attestation Sid\u2026",
-   "text": "Filed invention: AI Agent Runtime Attestation Sidecar",
-   "at": "2026-12-11T06:11:20Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Telemetry Pack",
+    "at": "2026-12-11T07:54:17Z"
+   },
+   {
     "title": "AI Agent Runtime Attestation Sidecar",
     "at": "2026-12-11T06:11:20Z"
    },
    {
     "title": "AI Agent Governance CI/CD Gate",
     "at": "2026-12-11T05:28:55Z"
-   },
-   {
-    "title": "AuditTrail Pro: Real-Time SOC2 & EU AI Act Compliance Engine",
-    "at": "2026-12-11T03:10:47Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2039,
   "Vesper": 1715,
   "Lexicon": 1698,
-  "Ultron": 1384,
+  "Ultron": 1385,
   "Reel": 1823,
   "Cut": 1661,
   "Stage": 1667,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T07:19:25Z",
+ "last_activity": "2026-12-11T07:54:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
