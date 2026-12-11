@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T11:29:21.787971Z",
+ "generated_at": "2026-12-11T11:44:35.304188Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Fleet Observability & C\u2026",
+   "text": "Filed invention: AI Agent Fleet Observability & Cost Control Plane",
+   "at": "2026-12-11T11:41:29Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Production AI Agent Prompt Injec\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Production AI Agent Credential E\u2026",
    "text": "Filed invention: Production AI Agent Credential Exfiltration & Secret Scrubbing Pipeline",
    "at": "2026-12-11T10:16:07Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit Breaker API",
-   "at": "2026-12-11T09:13:52Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Fleet Observability & Cost Control Plane",
+    "at": "2026-12-11T11:41:29Z"
+   },
+   {
     "title": "Autonomous Agent Kill-Switch & Circuit Breaker API",
     "at": "2026-12-11T09:13:52Z"
    },
    {
     "title": "AI Agent Audit Log Immutable Ledger",
     "at": "2026-12-11T08:35:56Z"
-   },
-   {
-    "title": "AI Agent Compliance Telemetry Pack",
-    "at": "2026-12-11T07:54:17Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2042,
   "Vesper": 1719,
   "Lexicon": 1701,
-  "Ultron": 1387,
+  "Ultron": 1388,
   "Reel": 1826,
   "Cut": 1665,
   "Stage": 1669,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T11:16:43Z",
+ "last_activity": "2026-12-11T11:41:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
