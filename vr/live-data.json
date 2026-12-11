@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T08:43:06.998155Z",
+ "generated_at": "2026-12-11T08:58:15.942340Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Guardrails D\u2026",
+   "text": "Filed invention: Production AI Agent Guardrails Deployment Pack",
+   "at": "2026-12-11T08:56:21Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Audit Log Immutable Led\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Article 12 Logging Gap\u2026",
    "text": "Filed invention: EU AI Act Article 12 Logging Gap Analysis Tool",
    "at": "2026-12-11T08:25:28Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent Inventory Audit\u2026",
-   "text": "Filed invention: EU AI Act Agent Inventory Audit Kit",
-   "at": "2026-12-11T07:05:04Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Guardrails Deployment Pack",
+    "at": "2026-12-11T08:56:21Z"
+   },
+   {
     "title": "EU AI Act Agent Inventory Audit Kit",
     "at": "2026-12-11T07:05:04Z"
    },
    {
     "title": "EU AI Act Incident Response Pack",
     "at": "2026-12-11T05:09:15Z"
-   },
-   {
-    "title": "Article 28 Agent Compliance Suite",
-    "at": "2026-12-11T00:49:09Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1716,
   "Lexicon": 1699,
   "Ultron": 1386,
-  "Reel": 1823,
+  "Reel": 1824,
   "Cut": 1662,
   "Stage": 1667,
   "Sieve": 1809,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T08:35:56Z",
+ "last_activity": "2026-12-11T08:56:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
