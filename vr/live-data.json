@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T19:54:34.208965Z",
+ "generated_at": "2026-12-11T20:15:43.800022Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Ops SOC2 Evidence-as-Code\u2026",
+   "text": "Filed invention: Agent-Ops SOC2 Evidence-as-Code Library",
+   "at": "2026-12-11T20:02:31Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Ops SOC2 Evidence Mapping\u2026",
+   "text": "Filed invention: Agent-Ops SOC2 Evidence Mapping Engine",
+   "at": "2026-12-11T20:02:22Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Ops EU AI Act \"High-Risk\"\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: Agent-Safety \"Kill-Switch\" Circu\u2026",
    "text": "Filed invention: Agent-Safety \"Kill-Switch\" Circuit Breaker Kit",
    "at": "2026-12-11T19:29:33Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent EU AI Act Compliance Re\u2026",
-   "text": "Filed invention: AI Agent EU AI Act Compliance Readiness Kit",
-   "at": "2026-12-11T18:59:21Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook for CTOs",
-   "at": "2026-12-11T18:59:14Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Ops SOC2 Evidence Mapping Engine",
+    "at": "2026-12-11T20:02:22Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook for CTOs",
     "at": "2026-12-11T18:59:14Z"
    },
    {
     "title": "Agent-Mesh Incident Response Playbook",
     "at": "2026-12-11T17:56:24Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Guard Kit",
-    "at": "2026-12-11T16:59:42Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Ops SOC2 Evidence-as-Code Library",
+    "at": "2026-12-11T20:02:31Z"
+   },
+   {
     "title": "AI Agent EU AI Act Compliance Readiness Kit",
     "at": "2026-12-11T18:59:21Z"
    },
    {
     "title": "AI-Agent Compliance Gap Analyzer",
     "at": "2026-12-11T17:56:30Z"
-   },
-   {
-    "title": "AI Agent Compliance Risk-Score Calculator",
-    "at": "2026-12-11T15:56:16Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1726,
   "Lexicon": 1708,
   "Ultron": 1390,
-  "Reel": 1834,
+  "Reel": 1835,
   "Cut": 1671,
-  "Stage": 1676,
+  "Stage": 1677,
   "Sieve": 1820,
   "Angle": 1297,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T19:30:40Z",
+ "last_activity": "2026-12-11T20:02:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
