@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T06:29:12.012806Z",
+ "generated_at": "2026-12-11T06:44:23.012899Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-11T06:29:41Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Merge Guard",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Incident Log Template\u2026",
    "text": "Filed invention: EU AI Act Incident Log Template Pack",
    "at": "2026-12-11T02:21:59Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Compliance Playb\u2026",
-   "text": "Filed invention: EU AI Act Agent Compliance Playbook",
-   "at": "2026-12-11T01:12:48Z"
   },
   {
    "bot": "Lexicon",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-11T06:29:41Z"
+   },
+   {
     "title": "EU AI Act Agent Compliance Playbook",
     "at": "2026-12-11T01:12:48Z"
    },
    {
     "title": "Agent Spend & Permissions Audit Kit",
     "at": "2026-12-11T00:16:20Z"
-   },
-   {
-    "title": "EU AI Act Article 28: Agent-to-Remediation Compliance Engine",
-    "at": "2026-12-10T22:21:52Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1697,
   "Ultron": 1384,
   "Reel": 1822,
-  "Cut": 1660,
+  "Cut": 1661,
   "Stage": 1667,
   "Sieve": 1807,
   "Angle": 1284,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T06:28:23Z",
+ "last_activity": "2026-12-11T06:29:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
