@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T05:02:54.647092Z",
+ "generated_at": "2026-12-11T05:13:09.083531Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Incident Response Pack",
+   "text": "Filed invention: EU AI Act Incident Response Pack",
+   "at": "2026-12-11T05:09:15Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: Agent Incident Response Playbook",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Agent Compliance Playb\u2026",
    "text": "Filed invention: EU AI Act Agent Compliance Playbook",
    "at": "2026-12-11T01:12:48Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Article 28 Agent Compliance Suite",
-   "text": "Filed invention: Article 28 Agent Compliance Suite",
-   "at": "2026-12-11T00:49:09Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Incident Response Pack",
+    "at": "2026-12-11T05:09:15Z"
+   },
+   {
     "title": "Article 28 Agent Compliance Suite",
     "at": "2026-12-11T00:49:09Z"
    },
    {
     "title": "EU AI Act Article 28: Agent Audit Readiness Kit",
     "at": "2026-12-10T23:44:21Z"
-   },
-   {
-    "title": "EU AI Act: Article 28 Agent Risk Auditor",
-    "at": "2026-12-10T22:53:22Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1712,
   "Lexicon": 1697,
   "Ultron": 1382,
-  "Reel": 1821,
+  "Reel": 1822,
   "Cut": 1660,
   "Stage": 1667,
   "Sieve": 1807,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T03:20:24Z",
+ "last_activity": "2026-12-11T05:09:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
