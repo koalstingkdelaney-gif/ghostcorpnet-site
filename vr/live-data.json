@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T12:26:00.785749Z",
+ "generated_at": "2026-12-12T12:41:09.043837Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Tenant AI Token Usage & Co\u2026",
+   "text": "Filed invention: Multi-Tenant AI Token Usage & Cost Attribution Module",
+   "at": "2026-12-12T12:28:29Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Log Audit K\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Audit Kit",
+   "at": "2026-12-12T12:28:21Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production LLM API Token Usage &\u2026",
+   "text": "Filed invention: Production LLM API Token Usage & Cost Allocation Engine",
+   "at": "2026-12-12T12:28:12Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 12 Log Scrubbi\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Scrubbing Binary",
+   "at": "2026-12-12T12:28:07Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Utility",
+   "at": "2026-12-12T12:27:59Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: LLM Compliance Gateway \u2014 Runtime\u2026",
@@ -30,24 +60,6 @@
    "at": "2026-12-12T11:27:07Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Token Spend Gove\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Spend Governor",
-   "at": "2026-12-12T11:26:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Log Scrubbi\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Scrubbing Script",
-   "at": "2026-12-12T11:26:50Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook Kit",
-   "at": "2026-12-12T11:24:24Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent-Audit Log Normalizer Kit",
    "text": "Filed invention: Agent-Audit Log Normalizer Kit",
@@ -58,22 +70,14 @@
    "label": "Filed: Agent-to-Audit Automated Mapping\u2026",
    "text": "Filed invention: Agent-to-Audit Automated Mapping Kit",
    "at": "2026-12-12T10:53:52Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Package",
-   "at": "2026-12-12T10:22:52Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Article 12 Compliance G\u2026",
-   "text": "Filed invention: AI Agent Article 12 Compliance Gap-Filler",
-   "at": "2026-12-12T10:22:29Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent Failover & Circuit Breaker Utility",
+    "at": "2026-12-12T12:27:59Z"
+   },
    {
     "title": "AI Agent Article 12 Compliance Gap-Filler",
     "at": "2026-12-12T10:22:29Z"
@@ -81,13 +85,13 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker Policy Pack",
     "at": "2026-12-12T08:31:16Z"
-   },
-   {
-    "title": "Agent Spend Drift Auditor",
-    "at": "2026-12-12T05:14:45Z"
    }
   ],
   "Forge": [
+   {
+    "title": "EU AI Act Article 12 Log Scrubbing Binary",
+    "at": "2026-12-12T12:28:07Z"
+   },
    {
     "title": "EU AI Act Incident Response Playbook Kit",
     "at": "2026-12-12T11:24:24Z"
@@ -95,13 +99,13 @@
    {
     "title": "Autonomous AI Agent Token-Budget Circuit Breaker",
     "at": "2026-12-12T10:22:48Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII Redaction & Token Governor Bundle",
-    "at": "2026-12-12T09:21:00Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production LLM API Token Usage & Cost Allocation Engine",
+    "at": "2026-12-12T12:28:12Z"
+   },
    {
     "title": "EU AI Act Article 12 Production Readiness Package",
     "at": "2026-12-12T10:22:52Z"
@@ -109,10 +113,6 @@
    {
     "title": "Autonomous AI Agent Spend Governor & Audit Kit",
     "at": "2026-12-12T09:21:07Z"
-   },
-   {
-    "title": "Production AI Agent PII Redaction Middleware",
-    "at": "2026-12-12T08:31:30Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Log Audit Kit",
+    "at": "2026-12-12T12:28:21Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log Scrubbing Script",
     "at": "2026-12-12T11:26:50Z"
    },
    {
     "title": "EU AI Act Article 12 Production Readiness Package",
     "at": "2026-12-12T10:23:01Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Compliance Validator",
-    "at": "2026-12-12T09:21:23Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Multi-Tenant AI Token Usage & Cost Attribution Module",
+    "at": "2026-12-12T12:28:29Z"
+   },
+   {
     "title": "Multi-Agent LLM Token Spend Governor",
     "at": "2026-12-12T11:26:58Z"
    },
    {
     "title": "EU AI Act Article 12 Production Readiness Package",
     "at": "2026-12-12T10:23:12Z"
-   },
-   {
-    "title": "Autonomous AI Agent Latency & Cost Guardrail Suite",
-    "at": "2026-12-12T09:21:31Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1761,
-  "Forge": 2060,
-  "Vesper": 1732,
+  "Puck": 1762,
+  "Forge": 2061,
+  "Vesper": 1733,
   "Lexicon": 1718,
   "Ultron": 1398,
   "Reel": 1847,
-  "Cut": 1680,
+  "Cut": 1681,
   "Stage": 1688,
-  "Sieve": 1829,
+  "Sieve": 1830,
   "Angle": 1310,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T12:07:48Z",
+ "last_activity": "2026-12-12T12:28:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
