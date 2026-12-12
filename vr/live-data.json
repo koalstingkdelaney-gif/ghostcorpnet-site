@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T10:35:15.737913Z",
+ "generated_at": "2026-12-12T10:50:23.245569Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12 Continuous\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Continuous Compliance Engine",
+   "at": "2026-12-12T10:36:11Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Log Schema Auditor",
    "text": "Filed invention: AI Agent Log Schema Auditor",
    "at": "2026-12-12T09:52:05Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Drift Detect\u2026",
-   "text": "Filed invention: Autonomous AI Agent Drift Detection & Remediation Engine",
-   "at": "2026-12-12T09:46:15Z"
   },
   {
    "bot": "Lexicon",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 12 Continuous Compliance Engine",
+    "at": "2026-12-12T10:36:11Z"
+   },
+   {
     "title": "Autonomous AI Agent Drift Detection & Remediation Engine",
     "at": "2026-12-12T09:46:15Z"
    },
    {
     "title": "Agent Policy Runtime (APR)",
     "at": "2026-12-12T02:28:49Z"
-   },
-   {
-    "title": "AI Agent Cryptographic Audit Trail Runtime",
-    "at": "2026-12-12T00:20:02Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2059,
   "Vesper": 1732,
   "Lexicon": 1717,
-  "Ultron": 1396,
+  "Ultron": 1397,
   "Reel": 1845,
   "Cut": 1679,
   "Stage": 1687,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T10:23:17Z",
+ "last_activity": "2026-12-12T10:36:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
