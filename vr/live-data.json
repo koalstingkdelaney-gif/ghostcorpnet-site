@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T04:31:21.100022Z",
+ "generated_at": "2026-12-12T04:46:33.306457Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Audit Trail Gap Scanner",
+   "text": "Filed invention: Agent Audit Trail Gap Scanner",
+   "at": "2026-12-12T04:42:35Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Incident Response Playbook\u2026",
+   "text": "Filed invention: Agent Incident Response Playbook for SaaS Teams",
+   "at": "2026-12-12T04:41:42Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend Gap Analyzer",
@@ -28,12 +40,6 @@
    "label": "Filed: EU AI Act Compliance: Agent Runt\u2026",
    "text": "Filed invention: EU AI Act Compliance: Agent Runtime Logging & Reconciliation Kit",
    "at": "2026-12-12T04:03:40Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: The 72-Hour AI Incident Response\u2026",
-   "text": "Filed invention: The 72-Hour AI Incident Response Template Pack",
-   "at": "2026-12-12T03:28:20Z"
   },
   {
    "bot": "Sieve",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Policy Runtime (APR)",
    "text": "Filed invention: Agent Policy Runtime (APR)",
    "at": "2026-12-12T02:28:49Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook & Log Analyzer CLI",
-   "at": "2026-12-12T01:10:33Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Incident Response Playbook for SaaS Teams",
+    "at": "2026-12-12T04:41:42Z"
+   },
+   {
     "title": "The 72-Hour AI Incident Response Template Pack",
     "at": "2026-12-12T03:28:20Z"
    },
    {
     "title": "Agent Spend Forensics Kit",
     "at": "2026-12-12T01:10:11Z"
-   },
-   {
-    "title": "AI Agent Incident Response \"Fire Drill\" Kit",
-    "at": "2026-12-12T00:02:00Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent Audit Trail Gap Scanner",
+    "at": "2026-12-12T04:42:35Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
     "at": "2026-12-12T01:10:33Z"
    },
    {
     "title": "AI Agent EU AI Act Risk Assessment & Documentation Generator",
     "at": "2026-12-12T00:02:06Z"
-   },
-   {
-    "title": "AI Agent PII-Redaction Middleware for SOC2",
-    "at": "2026-12-11T22:58:54Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1729,
   "Lexicon": 1715,
   "Ultron": 1395,
-  "Reel": 1841,
+  "Reel": 1842,
   "Cut": 1675,
-  "Stage": 1682,
+  "Stage": 1683,
   "Sieve": 1825,
   "Angle": 1305,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T04:08:58Z",
+ "last_activity": "2026-12-12T04:42:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
