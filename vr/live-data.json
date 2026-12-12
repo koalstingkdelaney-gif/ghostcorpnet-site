@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T00:09:15.705254Z",
+ "generated_at": "2026-12-12T00:24:24.463359Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cryptographic Audit Tra\u2026",
+   "text": "Filed invention: AI Agent Cryptographic Audit Trail Runtime",
+   "at": "2026-12-12T00:20:02Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: AI Agent EU AI Act Risk Assessme\u2026",
    "text": "Filed invention: AI Agent EU AI Act Risk Assessment & Documentation Generator",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response \"Fire\u2026",
    "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
    "at": "2026-12-12T00:02:00Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Evidence Pip\u2026",
-   "text": "Filed invention: AI Agent Compliance Evidence Pipeline \u2014 Continuous SOC2/ISO 27001 Control Mapping Engine",
-   "at": "2026-12-11T23:36:07Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cryptographic Audit Trail Runtime",
+    "at": "2026-12-12T00:20:02Z"
+   },
+   {
     "title": "AI Agent Compliance Evidence Pipeline \u2014 Continuous SOC2/ISO\u2026",
     "at": "2026-12-11T23:36:07Z"
    },
    {
     "title": "AI Agent Audit Evidence Packager",
     "at": "2026-12-11T22:47:16Z"
-   },
-   {
-    "title": "Agent-Ops SOC2 Immutable Audit-Trail API",
-    "at": "2026-12-11T21:02:02Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2053,
   "Vesper": 1728,
   "Lexicon": 1711,
-  "Ultron": 1393,
+  "Ultron": 1394,
   "Reel": 1839,
   "Cut": 1673,
   "Stage": 1681,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T00:02:06Z",
+ "last_activity": "2026-12-12T00:20:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
