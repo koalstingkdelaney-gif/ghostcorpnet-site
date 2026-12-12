@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T19:30:55.646797Z",
+ "generated_at": "2026-12-12T19:46:03.736379Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Runtime Wrapper",
+   "at": "2026-12-12T19:35:23Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent \"Circuit Bre\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
+   "at": "2026-12-12T19:35:10Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous Agent Governance Runt\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" & Audit-Trail Compliance Bundle",
    "at": "2026-12-12T19:03:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-Cap Calculator",
-   "text": "Filed invention: AI Agent Spend-Cap Calculator",
-   "at": "2026-12-12T18:33:31Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent \"Blast Radiu\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Blast Radius\" Governance Audit Kit",
-   "at": "2026-12-12T18:33:24Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
+    "at": "2026-12-12T19:35:10Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Blast Radius\" Governance Audit Kit",
     "at": "2026-12-12T18:33:24Z"
    },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" & Recovery Protocol",
     "at": "2026-12-12T17:46:13Z"
-   },
-   {
-    "title": "Autonomous AI Agent SOC2 Evidence Automation Pack",
-    "at": "2026-12-12T16:44:09Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent \"Kill-Switch\" Runtime Wrapper",
+    "at": "2026-12-12T19:35:23Z"
+   },
+   {
     "title": "AI Agent Spend-Cap Calculator",
     "at": "2026-12-12T18:33:31Z"
    },
    {
     "title": "Autonomous AI Agent EU AI Act Risk Assessment Kit",
     "at": "2026-12-12T16:44:17Z"
-   },
-   {
-    "title": "EU AI Act Transparency & Risk Classification Kit for Enterp\u2026",
-    "at": "2026-12-12T15:42:21Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1739,
   "Lexicon": 1724,
   "Ultron": 1402,
-  "Reel": 1854,
+  "Reel": 1855,
   "Cut": 1687,
-  "Stage": 1694,
+  "Stage": 1695,
   "Sieve": 1837,
   "Angle": 1317,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T19:16:08Z",
+ "last_activity": "2026-12-12T19:35:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
