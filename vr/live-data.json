@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T05:59:01.906716Z",
+ "generated_at": "2026-12-12T06:14:11.663750Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent Incident Forensics Kit: Th\u2026",
+   "text": "Filed invention: Agent Incident Forensics Kit: The $149 Post-Mortem Template",
+   "at": "2026-12-12T06:14:07Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-12T06:08:59Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 50 Compliance\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-12T04:41:42Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Gap Analyzer",
-   "text": "Filed invention: AI Agent Spend Gap Analyzer",
-   "at": "2026-12-12T04:08:58Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent Incident Response Readines\u2026",
    "text": "Filed invention: Agent Incident Response Readiness Kit",
    "at": "2026-12-12T02:53:58Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Spend Ledger: The $149 Sel\u2026",
-   "text": "Filed invention: Agent Spend Ledger: The $149 Self-Serve Log Auditor",
-   "at": "2026-12-12T02:51:43Z"
   },
   {
    "bot": "Ultron",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-12T06:08:59Z"
+   },
+   {
     "title": "Agent Spend Ledger: The $149 Self-Serve Log Auditor",
     "at": "2026-12-12T02:51:43Z"
    },
    {
     "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
     "at": "2026-12-12T00:33:22Z"
-   },
-   {
-    "title": "AI Agent Audit-Trail Integrity Verifier",
-    "at": "2026-12-11T23:30:01Z"
    }
   ],
   "Vesper": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent Incident Forensics Kit: The $149 Post-Mortem Template",
+    "at": "2026-12-12T06:14:07Z"
+   },
+   {
     "title": "AI Agent Spend Gap Analyzer",
     "at": "2026-12-12T04:08:58Z"
    },
    {
     "title": "SOC 2 Agent Spend Evidence Pack",
     "at": "2026-12-12T02:55:16Z"
-   },
-   {
-    "title": "SOC 2-Ready Budget Guard Middleware",
-    "at": "2026-12-12T01:43:52Z"
    }
   ],
   "Dork Scouts": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1759,
-  "Forge": 2055,
+  "Forge": 2056,
   "Vesper": 1729,
   "Lexicon": 1716,
   "Ultron": 1395,
@@ -252,12 +252,12 @@
   "Cut": 1676,
   "Stage": 1684,
   "Sieve": 1825,
-  "Angle": 1305,
+  "Angle": 1306,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T05:33:41Z",
+ "last_activity": "2026-12-12T06:14:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
