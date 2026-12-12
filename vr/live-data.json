@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T08:49:57.127335Z",
+ "generated_at": "2026-12-12T09:05:04.982203Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Compliance Readiness Sc\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Scorer",
+   "at": "2026-12-12T09:02:38Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Cost and Tok\u2026",
+   "text": "Filed invention: Production AI Agent Cost and Token Budget Governor Kit",
+   "at": "2026-12-12T09:02:32Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Production-\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Policy Pack",
    "at": "2026-12-12T08:31:16Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Audit Trail Generator",
-   "at": "2026-12-12T08:01:00Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Audit Log T\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Audit Log Template Kit",
-   "at": "2026-12-12T08:00:52Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Cost and Token Budget Governor Kit",
+    "at": "2026-12-12T09:02:32Z"
+   },
+   {
     "title": "EU AI Act Article 12 Audit Log Template Kit",
     "at": "2026-12-12T08:00:52Z"
    },
    {
     "title": "Agent Incident Response Playbook for SaaS Teams",
     "at": "2026-12-12T04:41:42Z"
-   },
-   {
-    "title": "The 72-Hour AI Incident Response Template Pack",
-    "at": "2026-12-12T03:28:20Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Compliance Readiness Scorer",
+    "at": "2026-12-12T09:02:38Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Audit Trail Generator",
     "at": "2026-12-12T08:01:00Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Kit for Agent Deployers",
     "at": "2026-12-12T05:33:41Z"
-   },
-   {
-    "title": "Agent Audit Trail Gap Scanner",
-    "at": "2026-12-12T04:42:35Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1730,
   "Lexicon": 1716,
   "Ultron": 1395,
-  "Reel": 1843,
+  "Reel": 1844,
   "Cut": 1677,
-  "Stage": 1685,
+  "Stage": 1686,
   "Sieve": 1826,
   "Angle": 1307,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T08:31:53Z",
+ "last_activity": "2026-12-12T09:02:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
