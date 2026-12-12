@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T17:25:57.964133Z",
+ "generated_at": "2026-12-12T17:41:05.942719Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Execution Replay Vault",
+   "text": "Filed invention: Agent Execution Replay Vault",
+   "at": "2026-12-12T17:36:34Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent SOC2 Runtime\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous AI Agent Dead-Letter\u2026",
    "text": "Filed invention: Autonomous AI Agent Dead-Letter Queue & Poison-Message Purge Toolkit",
    "at": "2026-12-12T16:12:42Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Sidecar: Production Gov\u2026",
-   "text": "Filed invention: AI Agent Sidecar: Production Governance Runtime",
-   "at": "2026-12-12T13:40:03Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Execution Replay Vault",
+    "at": "2026-12-12T17:36:34Z"
+   },
+   {
     "title": "AI Agent Sidecar: Production Governance Runtime",
     "at": "2026-12-12T13:40:03Z"
    },
    {
     "title": "AI Governance Runtime \u2014 Policy-as-Code Engine with Drift De\u2026",
     "at": "2026-12-12T12:51:05Z"
-   },
-   {
-    "title": "LLM Compliance Gateway \u2014 Runtime Policy Middleware",
-    "at": "2026-12-12T12:07:48Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2065,
   "Vesper": 1737,
   "Lexicon": 1722,
-  "Ultron": 1400,
+  "Ultron": 1401,
   "Reel": 1852,
   "Cut": 1685,
   "Stage": 1693,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T17:15:46Z",
+ "last_activity": "2026-12-12T17:36:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
