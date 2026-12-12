@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T16:40:33.009557Z",
+ "generated_at": "2026-12-12T16:55:40.956722Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent EU AI Act Ri\u2026",
+   "text": "Filed invention: Autonomous AI Agent EU AI Act Risk Assessment Kit",
+   "at": "2026-12-12T16:44:17Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent SOC2 Evidenc\u2026",
+   "text": "Filed invention: Autonomous AI Agent SOC2 Evidence Automation Pack",
+   "at": "2026-12-12T16:44:09Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent SOC2 Evidenc\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: Autonomous AI Agent Dead-Letter\u2026",
    "text": "Filed invention: Autonomous AI Agent Dead-Letter Queue & Poison-Message Purge Toolkit",
    "at": "2026-12-12T16:12:42Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Transparency & Risk Cl\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Risk Classification Kit for Enterprise CTOs",
-   "at": "2026-12-12T15:42:21Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guardrail & Sanitization Kit",
-   "at": "2026-12-12T15:42:11Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent SOC2 Evidence Automation Pack",
+    "at": "2026-12-12T16:44:09Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Guardrail & Sanitizati\u2026",
     "at": "2026-12-12T15:42:11Z"
    },
    {
     "title": "Autonomous AI Agent SOC2 Compliance Gap Auditor",
     "at": "2026-12-12T14:44:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Firewall Kit",
-    "at": "2026-12-12T14:01:03Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent EU AI Act Risk Assessment Kit",
+    "at": "2026-12-12T16:44:17Z"
+   },
+   {
     "title": "EU AI Act Transparency & Risk Classification Kit for Enterp\u2026",
     "at": "2026-12-12T15:42:21Z"
    },
    {
     "title": "Autonomous AI Agent Cost Governance & Budget Cap Kit",
     "at": "2026-12-12T14:44:14Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret & Credential Leak Interceptor",
-    "at": "2026-12-12T14:01:14Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1736,
   "Lexicon": 1721,
   "Ultron": 1400,
-  "Reel": 1851,
+  "Reel": 1852,
   "Cut": 1684,
-  "Stage": 1692,
+  "Stage": 1693,
   "Sieve": 1834,
   "Angle": 1314,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T16:13:31Z",
+ "last_activity": "2026-12-12T16:44:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
