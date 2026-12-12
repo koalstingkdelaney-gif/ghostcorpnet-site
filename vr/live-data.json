@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T21:38:15.557624Z",
+ "generated_at": "2026-12-12T21:53:27.940471Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Audit Integrity Suite: SOC\u2026",
+   "text": "Filed invention: Agent-Audit Integrity Suite: SOC2 Evidence Collector",
+   "at": "2026-12-12T21:42:41Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Audit Log Integrity Verifi\u2026",
+   "text": "Filed invention: Agent-Audit Log Integrity Verifier",
+   "at": "2026-12-12T21:42:24Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Runtime Attestation Gateway",
@@ -52,18 +64,6 @@
    "label": "Filed: EU AI Act \"High-Risk\" Compliance\u2026",
    "text": "Filed invention: EU AI Act \"High-Risk\" Compliance Gap Assessment Kit",
    "at": "2026-12-12T21:10:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent \"Immutable A\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Immutable Audit Sink\" Connector",
-   "at": "2026-12-12T20:40:23Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-   "at": "2026-12-12T20:40:12Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Audit Log Integrity Verifier",
+    "at": "2026-12-12T21:42:24Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
     "at": "2026-12-12T20:40:12Z"
    },
    {
     "title": "Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
     "at": "2026-12-12T19:35:10Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Blast Radius\" Governance Audit Kit",
-    "at": "2026-12-12T18:33:24Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Audit Integrity Suite: SOC2 Evidence Collector",
+    "at": "2026-12-12T21:42:41Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Immutable Audit Sink\" Connector",
     "at": "2026-12-12T20:40:23Z"
    },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Runtime Wrapper",
     "at": "2026-12-12T19:35:23Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap Calculator",
-    "at": "2026-12-12T18:33:31Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1741,
   "Lexicon": 1726,
   "Ultron": 1404,
-  "Reel": 1856,
+  "Reel": 1857,
   "Cut": 1689,
-  "Stage": 1696,
+  "Stage": 1697,
   "Sieve": 1839,
   "Angle": 1319,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T21:35:43Z",
+ "last_activity": "2026-12-12T21:42:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
