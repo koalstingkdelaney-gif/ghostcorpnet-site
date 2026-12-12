@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T10:50:23.245569Z",
+ "generated_at": "2026-12-12T11:05:31.127820Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-to-Audit Automated Mapping\u2026",
+   "text": "Filed invention: Agent-to-Audit Automated Mapping Kit",
+   "at": "2026-12-12T10:53:52Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Readiness Package",
+   "at": "2026-12-12T10:53:45Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 12 Continuous\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: AI Agent Article 12 Compliance G\u2026",
    "text": "Filed invention: AI Agent Article 12 Compliance Gap-Filler",
    "at": "2026-12-12T10:22:29Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Audit Readiness Kit",
-   "at": "2026-12-12T09:52:13Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Log Schema Auditor",
-   "text": "Filed invention: AI Agent Log Schema Auditor",
-   "at": "2026-12-12T09:52:05Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Production Readiness Package",
+    "at": "2026-12-12T10:53:45Z"
+   },
+   {
     "title": "AI Agent Log Schema Auditor",
     "at": "2026-12-12T09:52:05Z"
    },
    {
     "title": "Production AI Agent Cost and Token Budget Governor Kit",
     "at": "2026-12-12T09:02:32Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Audit Log Template Kit",
-    "at": "2026-12-12T08:00:52Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent-to-Audit Automated Mapping Kit",
+    "at": "2026-12-12T10:53:52Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Audit Readiness Kit",
     "at": "2026-12-12T09:52:13Z"
    },
    {
     "title": "AI Agent Compliance Readiness Scorer",
     "at": "2026-12-12T09:02:38Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Audit Trail Generator",
-    "at": "2026-12-12T08:01:00Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1732,
   "Lexicon": 1717,
   "Ultron": 1397,
-  "Reel": 1845,
+  "Reel": 1846,
   "Cut": 1679,
-  "Stage": 1687,
+  "Stage": 1688,
   "Sieve": 1828,
   "Angle": 1309,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T10:36:11Z",
+ "last_activity": "2026-12-12T10:53:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
