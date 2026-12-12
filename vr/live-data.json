@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T01:01:28.093340Z",
+ "generated_at": "2026-12-12T01:16:35.774642Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook & Log Analyzer CLI",
+   "at": "2026-12-12T01:10:33Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Forensics Kit",
+   "text": "Filed invention: Agent Spend Forensics Kit",
+   "at": "2026-12-12T01:10:11Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent Cryptographic Audit Tra\u2026",
    "text": "Filed invention: AI Agent Cryptographic Audit Trail Runtime",
    "at": "2026-12-12T00:20:02Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent EU AI Act Risk Assessme\u2026",
-   "text": "Filed invention: AI Agent EU AI Act Risk Assessment & Documentation Generator",
-   "at": "2026-12-12T00:02:06Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response \"Fire\u2026",
-   "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
-   "at": "2026-12-12T00:02:00Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Forensics Kit",
+    "at": "2026-12-12T01:10:11Z"
+   },
+   {
     "title": "AI Agent Incident Response \"Fire Drill\" Kit",
     "at": "2026-12-12T00:02:00Z"
    },
    {
     "title": "AI Agent SOC2 Evidence Pack Builder",
     "at": "2026-12-11T22:58:11Z"
-   },
-   {
-    "title": "AI Agent SOC2 Integrity CLI",
-    "at": "2026-12-11T21:54:51Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
+    "at": "2026-12-12T01:10:33Z"
+   },
+   {
     "title": "AI Agent EU AI Act Risk Assessment & Documentation Generator",
     "at": "2026-12-12T00:02:06Z"
    },
    {
     "title": "AI Agent PII-Redaction Middleware for SOC2",
     "at": "2026-12-11T22:58:54Z"
-   },
-   {
-    "title": "Agent-Ops SOC2 Incident Response Playbook Generator",
-    "at": "2026-12-11T21:55:26Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1728,
   "Lexicon": 1712,
   "Ultron": 1394,
-  "Reel": 1839,
+  "Reel": 1840,
   "Cut": 1674,
-  "Stage": 1681,
+  "Stage": 1682,
   "Sieve": 1823,
   "Angle": 1302,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T00:37:07Z",
+ "last_activity": "2026-12-12T01:10:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
