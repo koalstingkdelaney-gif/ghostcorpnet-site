@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T12:56:19.263151Z",
+ "generated_at": "2026-12-12T13:11:27.826421Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker Kit",
+   "at": "2026-12-12T12:59:49Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Log Audit K\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Audit Kit",
+   "at": "2026-12-12T12:59:42Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Governance Runtime \u2014 Policy-a\u2026",
@@ -48,12 +60,6 @@
    "at": "2026-12-12T12:27:59Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Log Scrubbing Script",
-   "at": "2026-12-12T11:57:31Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Automated L\u2026",
    "text": "Filed invention: EU AI Act Article 12 Automated Log Scrubbing Script",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Audit Log Normalizer Kit",
    "text": "Filed invention: Agent-Audit Log Normalizer Kit",
    "at": "2026-12-12T11:24:18Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-to-Audit Automated Mapping\u2026",
-   "text": "Filed invention: Agent-to-Audit Automated Mapping Kit",
-   "at": "2026-12-12T10:53:52Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Log Audit Kit",
+    "at": "2026-12-12T12:59:42Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Log Scrubbing Script",
     "at": "2026-12-12T11:57:31Z"
    },
    {
     "title": "EU AI Act Article 12 Production Readiness Package",
     "at": "2026-12-12T10:53:45Z"
-   },
-   {
-    "title": "AI Agent Log Schema Auditor",
-    "at": "2026-12-12T09:52:05Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Circuit Breaker Kit",
+    "at": "2026-12-12T12:59:49Z"
+   },
+   {
     "title": "Agent-to-Audit Automated Mapping Kit",
     "at": "2026-12-12T10:53:52Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Audit Readiness Kit",
     "at": "2026-12-12T09:52:13Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Scorer",
-    "at": "2026-12-12T09:02:38Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1733,
   "Lexicon": 1718,
   "Ultron": 1399,
-  "Reel": 1847,
+  "Reel": 1848,
   "Cut": 1681,
-  "Stage": 1688,
+  "Stage": 1689,
   "Sieve": 1830,
   "Angle": 1310,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T12:51:05Z",
+ "last_activity": "2026-12-12T12:59:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
