@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T14:41:19.126127Z",
+ "generated_at": "2026-12-12T14:56:26.542170Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Cost Governa\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Governance & Budget Cap Kit",
+   "at": "2026-12-12T14:44:14Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent SOC2 Complia\u2026",
+   "text": "Filed invention: Autonomous AI Agent SOC2 Compliance Gap Auditor",
+   "at": "2026-12-12T14:44:07Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent SOC2 Complia\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent Audit Evidence Pack Gen\u2026",
    "text": "Filed invention: AI Agent Audit Evidence Pack Generator",
    "at": "2026-12-12T14:12:44Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Secret & Cre\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret & Credential Leak Interceptor",
-   "at": "2026-12-12T14:01:14Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Firewall Kit",
-   "at": "2026-12-12T14:01:03Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent SOC2 Compliance Gap Auditor",
+    "at": "2026-12-12T14:44:07Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Firewall Kit",
     "at": "2026-12-12T14:01:03Z"
    },
    {
     "title": "EU AI Act Article 12 Log Audit Kit",
     "at": "2026-12-12T12:59:42Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Log Scrubbing Script",
-    "at": "2026-12-12T11:57:31Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Cost Governance & Budget Cap Kit",
+    "at": "2026-12-12T14:44:14Z"
+   },
+   {
     "title": "Autonomous AI Agent Secret & Credential Leak Interceptor",
     "at": "2026-12-12T14:01:14Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker Kit",
     "at": "2026-12-12T12:59:49Z"
-   },
-   {
-    "title": "Agent-to-Audit Automated Mapping Kit",
-    "at": "2026-12-12T10:53:52Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1735,
   "Lexicon": 1720,
   "Ultron": 1400,
-  "Reel": 1849,
+  "Reel": 1850,
   "Cut": 1682,
-  "Stage": 1690,
+  "Stage": 1691,
   "Sieve": 1832,
   "Angle": 1312,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T14:13:33Z",
+ "last_activity": "2026-12-12T14:44:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
