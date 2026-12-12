@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T22:58:54.583279Z",
+ "generated_at": "2026-12-12T23:14:01.906743Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent EU AI Act Compliance Re\u2026",
+   "text": "Filed invention: AI Agent EU AI Act Compliance Readiness Kit",
+   "at": "2026-12-12T23:09:27Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Audit Trail Packager",
+   "text": "Filed invention: AI Agent Audit Trail Packager",
+   "at": "2026-12-12T23:09:16Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Governance Blueprint Kit",
+   "text": "Filed invention: AI Agent Governance Blueprint Kit",
+   "at": "2026-12-12T23:08:58Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent Incident Triage Playbook",
@@ -28,18 +46,6 @@
    "label": "Filed: Agent IAM Broker",
    "text": "Filed invention: Agent IAM Broker",
    "at": "2026-12-12T22:25:25Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent-Audit SOC2 Evidence Packag\u2026",
-   "text": "Filed invention: Agent-Audit SOC2 Evidence Packager",
-   "at": "2026-12-12T22:00:53Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent-Transparency Com\u2026",
-   "text": "Filed invention: EU AI Act Agent-Transparency Compliance Kit",
-   "at": "2026-12-12T22:00:49Z"
   },
   {
    "bot": "Vesper",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-to-Human \"Kill Switch\" Aut\u2026",
    "text": "Filed invention: Agent-to-Human \"Kill Switch\" Automation Kit",
    "at": "2026-12-12T21:59:32Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Audit Log Integrity Verifi\u2026",
-   "text": "Filed invention: Agent-Audit Log Integrity Verifier",
-   "at": "2026-12-12T21:11:20Z"
   }
  ],
  "outputs": {
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Governance Blueprint Kit",
+    "at": "2026-12-12T23:08:58Z"
+   },
+   {
     "title": "Agent-Audit Log Integrity Verifier",
     "at": "2026-12-12T21:11:20Z"
    },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Compliance Kit",
     "at": "2026-12-12T20:08:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
-    "at": "2026-12-12T19:04:24Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Audit Trail Packager",
+    "at": "2026-12-12T23:09:16Z"
+   },
+   {
     "title": "EU AI Act Agent-Transparency Compliance Kit",
     "at": "2026-12-12T22:00:49Z"
    },
    {
     "title": "AI Agent SOC2 Readiness Scoping Calculator",
     "at": "2026-12-12T21:11:31Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-    "at": "2026-12-12T20:09:12Z"
    }
   ],
   "Angle": [
+   {
+    "title": "AI Agent EU AI Act Compliance Readiness Kit",
+    "at": "2026-12-12T23:09:27Z"
+   },
    {
     "title": "Agent-Audit SOC2 Evidence Packager",
     "at": "2026-12-12T22:00:53Z"
@@ -207,10 +211,6 @@
    {
     "title": "AI Agent Incident Response \"Fire Drill\" Playbook",
     "at": "2026-12-12T21:11:40Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-    "at": "2026-12-12T20:09:18Z"
    }
   ],
   "Dork Scouts": [
@@ -249,15 +249,15 @@
   "Lexicon": 1727,
   "Ultron": 1405,
   "Reel": 1858,
-  "Cut": 1689,
+  "Cut": 1690,
   "Stage": 1698,
-  "Sieve": 1840,
-  "Angle": 1320,
+  "Sieve": 1841,
+  "Angle": 1321,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T22:34:34Z",
+ "last_activity": "2026-12-12T23:09:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
