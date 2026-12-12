@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T11:55:44.059802Z",
+ "generated_at": "2026-12-12T12:10:52.621971Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Compliance Gateway \u2014 Runtime\u2026",
+   "text": "Filed invention: LLM Compliance Gateway \u2014 Runtime Policy Middleware",
+   "at": "2026-12-12T12:07:48Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Log Scrubbing Script",
+   "at": "2026-12-12T11:57:31Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Automated L\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: Agent-to-Audit Automated Mapping\u2026",
    "text": "Filed invention: Agent-to-Audit Automated Mapping Kit",
    "at": "2026-12-12T10:53:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Readiness Package",
-   "at": "2026-12-12T10:53:45Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 12 Continuous\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Continuous Compliance Engine",
-   "at": "2026-12-12T10:36:11Z"
   },
   {
    "bot": "Vesper",
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Compliance Gateway \u2014 Runtime Policy Middleware",
+    "at": "2026-12-12T12:07:48Z"
+   },
+   {
     "title": "EU AI Act Article 12 Continuous Compliance Engine",
     "at": "2026-12-12T10:36:11Z"
    },
    {
     "title": "Autonomous AI Agent Drift Detection & Remediation Engine",
     "at": "2026-12-12T09:46:15Z"
-   },
-   {
-    "title": "Agent Policy Runtime (APR)",
-    "at": "2026-12-12T02:28:49Z"
    }
   ],
   "Reel": [
+   {
+    "title": "EU AI Act Article 12 Automated Log Scrubbing Script",
+    "at": "2026-12-12T11:57:31Z"
+   },
    {
     "title": "EU AI Act Article 12 Production Readiness Package",
     "at": "2026-12-12T10:53:45Z"
@@ -151,10 +155,6 @@
    {
     "title": "AI Agent Log Schema Auditor",
     "at": "2026-12-12T09:52:05Z"
-   },
-   {
-    "title": "Production AI Agent Cost and Token Budget Governor Kit",
-    "at": "2026-12-12T09:02:32Z"
    }
   ],
   "Cut": [
@@ -247,8 +247,8 @@
   "Forge": 2060,
   "Vesper": 1732,
   "Lexicon": 1718,
-  "Ultron": 1397,
-  "Reel": 1846,
+  "Ultron": 1398,
+  "Reel": 1847,
   "Cut": 1680,
   "Stage": 1688,
   "Sieve": 1829,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T11:27:07Z",
+ "last_activity": "2026-12-12T12:07:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
