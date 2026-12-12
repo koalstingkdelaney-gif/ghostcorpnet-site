@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T02:47:30.408246Z",
+ "generated_at": "2026-12-12T03:02:41.544604Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,34 +12,46 @@
  },
  "recent": [
   {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Runtime (APR)",
-   "text": "Filed invention: Agent Policy Runtime (APR)",
-   "at": "2026-12-12T02:28:49Z"
-  },
-  {
    "bot": "Angle",
-   "label": "Filed: SOC 2-Ready Budget Guard Middlew\u2026",
-   "text": "Filed invention: SOC 2-Ready Budget Guard Middleware",
-   "at": "2026-12-12T01:43:52Z"
+   "label": "Filed: SOC 2 Agent Spend Evidence Pack",
+   "text": "Filed invention: SOC 2 Agent Spend Evidence Pack",
+   "at": "2026-12-12T02:55:16Z"
   },
   {
    "bot": "Sieve",
-   "label": "Filed: SOC 2-Ready Budget Guard Middlew\u2026",
-   "text": "Filed invention: SOC 2-Ready Budget Guard Middleware",
-   "at": "2026-12-12T01:43:36Z"
+   "label": "Filed: Agent Incident Response Readines\u2026",
+   "text": "Filed invention: Agent Incident Response Readiness Kit",
+   "at": "2026-12-12T02:53:58Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
+   "text": "Filed invention: EU AI Act Agent Incident Response Playbook",
+   "at": "2026-12-12T02:52:33Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Spend Ledger: The $149 Sel\u2026",
+   "text": "Filed invention: Agent Spend Ledger: The $149 Self-Serve Log Auditor",
+   "at": "2026-12-12T02:51:43Z"
   },
   {
    "bot": "Lexicon",
    "label": "Filed: Agent Spend Forensics & Budget E\u2026",
-   "text": "Filed invention: Agent Spend Forensics & Budget Enforcement Audit Pack",
-   "at": "2026-12-12T01:41:24Z"
+   "text": "Filed invention: Agent Spend Forensics & Budget Enforcement Kit",
+   "at": "2026-12-12T02:51:36Z"
   },
   {
    "bot": "Puck",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
-   "at": "2026-12-12T01:41:08Z"
+   "label": "Filed: AgentGuard Budget & Audit Suite",
+   "text": "Filed invention: AgentGuard Budget & Audit Suite",
+   "at": "2026-12-12T02:51:30Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Runtime (APR)",
+   "text": "Filed invention: Agent Policy Runtime (APR)",
+   "at": "2026-12-12T02:28:49Z"
   },
   {
    "bot": "Stage",
@@ -54,18 +66,6 @@
    "at": "2026-12-12T01:10:11Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Log-to-Evidence Pack Ge\u2026",
-   "text": "Filed invention: AI Agent Log-to-Evidence Pack Generator",
-   "at": "2026-12-12T00:33:54Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook & Log Analyzer CLI",
-   "at": "2026-12-12T00:33:22Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent SOC2 Evidence Pack Buil\u2026",
    "text": "Filed invention: AI Agent SOC2 Evidence Pack Builder",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AgentGuard Budget & Audit Suite",
+    "at": "2026-12-12T02:51:30Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-12T01:41:08Z"
    },
    {
     "title": "AI Agent \"Kill-Switch\" Protocol Pack",
     "at": "2026-12-11T23:29:19Z"
-   },
-   {
-    "title": "Agent-Ops \"Auditor-in-a-Box\" SOC2 Readiness Checklist",
-    "at": "2026-12-11T21:34:41Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent Spend Ledger: The $149 Self-Serve Log Auditor",
+    "at": "2026-12-12T02:51:43Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
     "at": "2026-12-12T00:33:22Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Agent Audit-Trail Integrity Verifier",
     "at": "2026-12-11T23:30:01Z"
-   },
-   {
-    "title": "AI Agent PII-Redaction Middleware for SOC2 Compliance",
-    "at": "2026-12-11T22:26:16Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Spend Forensics & Budget Enforcement Kit",
+    "at": "2026-12-12T02:51:36Z"
+   },
+   {
     "title": "Agent Spend Forensics & Budget Enforcement Audit Pack",
     "at": "2026-12-12T01:41:24Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Generator with Log Anal\u2026",
     "at": "2026-12-12T00:32:42Z"
-   },
-   {
-    "title": "AI Agent Audit-Ready Log Sanitizer Kit",
-    "at": "2026-12-11T23:29:49Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Incident Response Playbook",
+    "at": "2026-12-12T02:52:33Z"
+   },
+   {
     "title": "AI Agent Log-to-Evidence Pack Generator",
     "at": "2026-12-12T00:33:54Z"
    },
    {
     "title": "AI Agent Compliance Readiness Scorer",
     "at": "2026-12-11T22:26:29Z"
-   },
-   {
-    "title": "Agent-Ops SOC2 Immutable Log-Hasher",
-    "at": "2026-12-11T20:33:19Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Incident Response Readiness Kit",
+    "at": "2026-12-12T02:53:58Z"
+   },
+   {
     "title": "SOC 2-Ready Budget Guard Middleware",
     "at": "2026-12-12T01:43:36Z"
    },
    {
     "title": "AI Agent Compliance Readiness Scorer",
     "at": "2026-12-12T00:34:50Z"
-   },
-   {
-    "title": "AI Agent PII-Redaction Middleware for SOC2",
-    "at": "2026-12-11T22:26:41Z"
    }
   ],
   "Angle": [
+   {
+    "title": "SOC 2 Agent Spend Evidence Pack",
+    "at": "2026-12-12T02:55:16Z"
+   },
    {
     "title": "SOC 2-Ready Budget Guard Middleware",
     "at": "2026-12-12T01:43:52Z"
@@ -207,10 +211,6 @@
    {
     "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
     "at": "2026-12-12T00:37:07Z"
-   },
-   {
-    "title": "AI Agent Incident Response \"Fire Drill\" Kit",
-    "at": "2026-12-11T23:31:10Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1757,
-  "Forge": 2054,
+  "Puck": 1758,
+  "Forge": 2055,
   "Vesper": 1728,
-  "Lexicon": 1713,
+  "Lexicon": 1714,
   "Ultron": 1395,
   "Reel": 1840,
-  "Cut": 1674,
+  "Cut": 1675,
   "Stage": 1682,
-  "Sieve": 1824,
-  "Angle": 1303,
+  "Sieve": 1825,
+  "Angle": 1304,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T02:28:49Z",
+ "last_activity": "2026-12-12T02:55:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
