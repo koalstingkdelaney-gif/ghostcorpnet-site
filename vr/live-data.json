@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T07:49:19.738570Z",
+ "generated_at": "2026-12-12T08:04:29.653314Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Audit Trail Generator",
+   "at": "2026-12-12T08:01:00Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Audit Log T\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Audit Log Template Kit",
+   "at": "2026-12-12T08:00:52Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Agent Incident Forensics Kit: Th\u2026",
    "text": "Filed invention: Agent Incident Forensics Kit: The $149 Post-Mortem Template",
@@ -22,12 +34,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-12T06:08:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Kit for Agent Deployers",
-   "at": "2026-12-12T05:33:41Z"
   },
   {
    "bot": "Cut",
@@ -46,12 +52,6 @@
    "label": "Filed: Agent Spend Drift Auditor",
    "text": "Filed invention: Agent Spend Drift Auditor",
    "at": "2026-12-12T05:14:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Incident Response Playbook\u2026",
-   "text": "Filed invention: Agent Incident Response Playbook for SaaS Teams",
-   "at": "2026-12-12T04:41:42Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Audit Log Template Kit",
+    "at": "2026-12-12T08:00:52Z"
+   },
+   {
     "title": "Agent Incident Response Playbook for SaaS Teams",
     "at": "2026-12-12T04:41:42Z"
    },
    {
     "title": "The 72-Hour AI Incident Response Template Pack",
     "at": "2026-12-12T03:28:20Z"
-   },
-   {
-    "title": "Agent Spend Forensics Kit",
-    "at": "2026-12-12T01:10:11Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 12 Automated Audit Trail Generator",
+    "at": "2026-12-12T08:01:00Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Kit for Agent Deployers",
     "at": "2026-12-12T05:33:41Z"
    },
    {
     "title": "Agent Audit Trail Gap Scanner",
     "at": "2026-12-12T04:42:35Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
-    "at": "2026-12-12T01:10:33Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1729,
   "Lexicon": 1716,
   "Ultron": 1395,
-  "Reel": 1842,
+  "Reel": 1843,
   "Cut": 1676,
-  "Stage": 1684,
+  "Stage": 1685,
   "Sieve": 1825,
   "Angle": 1306,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T06:14:07Z",
+ "last_activity": "2026-12-12T08:01:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
