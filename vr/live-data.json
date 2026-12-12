@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T19:15:46.645250Z",
+ "generated_at": "2026-12-12T19:30:55.646797Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Governance Runt\u2026",
+   "text": "Filed invention: Autonomous Agent Governance Runtime",
+   "at": "2026-12-12T19:16:08Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent \"Incident Re\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Liability Risk-Calculat\u2026",
    "text": "Filed invention: AI Agent Liability Risk-Calculator",
    "at": "2026-12-12T18:01:05Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Execution Replay Vault",
-   "text": "Filed invention: Agent Execution Replay Vault",
-   "at": "2026-12-12T17:36:34Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Agent Governance Runtime",
+    "at": "2026-12-12T19:16:08Z"
+   },
+   {
     "title": "Agent Execution Replay Vault",
     "at": "2026-12-12T17:36:34Z"
    },
    {
     "title": "AI Agent Sidecar: Production Governance Runtime",
     "at": "2026-12-12T13:40:03Z"
-   },
-   {
-    "title": "AI Governance Runtime \u2014 Policy-as-Code Engine with Drift De\u2026",
-    "at": "2026-12-12T12:51:05Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2066,
   "Vesper": 1739,
   "Lexicon": 1724,
-  "Ultron": 1401,
+  "Ultron": 1402,
   "Reel": 1854,
   "Cut": 1687,
   "Stage": 1694,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T19:04:38Z",
+ "last_activity": "2026-12-12T19:16:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
