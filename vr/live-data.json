@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T09:34:35.538912Z",
+ "generated_at": "2026-12-12T09:49:47.468308Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Drift Detect\u2026",
+   "text": "Filed invention: Autonomous AI Agent Drift Detection & Remediation Engine",
+   "at": "2026-12-12T09:46:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Mid-Market SaaS EU AI Act Articl\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Policy Pack",
    "at": "2026-12-12T08:31:16Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Policy Runtime (APR)",
-   "text": "Filed invention: Agent Policy Runtime (APR)",
-   "at": "2026-12-12T02:28:49Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Drift Detection & Remediation Engine",
+    "at": "2026-12-12T09:46:15Z"
+   },
+   {
     "title": "Agent Policy Runtime (APR)",
     "at": "2026-12-12T02:28:49Z"
    },
    {
     "title": "AI Agent Cryptographic Audit Trail Runtime",
     "at": "2026-12-12T00:20:02Z"
-   },
-   {
-    "title": "AI Agent Compliance Evidence Pipeline \u2014 Continuous SOC2/ISO\u2026",
-    "at": "2026-12-11T23:36:07Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2058,
   "Vesper": 1731,
   "Lexicon": 1717,
-  "Ultron": 1395,
+  "Ultron": 1396,
   "Reel": 1844,
   "Cut": 1678,
   "Stage": 1686,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T09:21:38Z",
+ "last_activity": "2026-12-12T09:46:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
