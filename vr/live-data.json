@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T15:09:31.852104Z",
+ "generated_at": "2026-12-12T15:24:43.701183Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Production AI Agent SOC2 Complia\u2026",
+   "text": "Filed invention: Production AI Agent SOC2 Compliance Readiness Kit",
+   "at": "2026-12-12T15:11:41Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Production AI Agent Prompt Injection Incident Response Playbook",
+   "at": "2026-12-12T15:11:34Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production AI Agent Runaway Cost\u2026",
+   "text": "Filed invention: Production AI Agent Runaway Cost Limiter",
+   "at": "2026-12-12T15:11:27Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent SOC2 Evidence Exporter",
+   "text": "Filed invention: AI Agent SOC2 Evidence Exporter",
+   "at": "2026-12-12T15:11:06Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Secret Leaka\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret Leakage Prevention & Redaction Bundle",
+   "at": "2026-12-12T15:10:56Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent EU AI Act Ar\u2026",
+   "text": "Filed invention: Autonomous AI Agent EU AI Act Article 12 Logging Bridge",
+   "at": "2026-12-12T15:10:49Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent Cost Governa\u2026",
@@ -24,56 +60,24 @@
    "at": "2026-12-12T14:44:07Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent SOC2 Complia\u2026",
-   "text": "Filed invention: Autonomous AI Agent SOC2 Compliance Gap Auditor",
-   "at": "2026-12-12T14:13:33Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Guardrail Im\u2026",
-   "text": "Filed invention: Production AI Agent Guardrail Implementation Playbook",
-   "at": "2026-12-12T14:13:27Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt Injection Incident Response Kit",
    "at": "2026-12-12T14:13:00Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Regression Test Harness",
-   "at": "2026-12-12T14:12:56Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Logging Toolkit",
-   "at": "2026-12-12T14:12:49Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Audit Evidence Pack Gen\u2026",
-   "text": "Filed invention: AI Agent Audit Evidence Pack Generator",
-   "at": "2026-12-12T14:12:44Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Sidecar: Production Gov\u2026",
    "text": "Filed invention: AI Agent Sidecar: Production Governance Runtime",
    "at": "2026-12-12T13:40:03Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Firewall Kit",
-   "at": "2026-12-12T13:30:27Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent EU AI Act Article 12 Logging Bridge",
+    "at": "2026-12-12T15:10:49Z"
+   },
    {
     "title": "AI Agent Audit Evidence Pack Generator",
     "at": "2026-12-12T14:12:44Z"
@@ -81,13 +85,13 @@
    {
     "title": "Autonomous AI Agent Failover & Circuit Breaker Utility",
     "at": "2026-12-12T12:27:59Z"
-   },
-   {
-    "title": "AI Agent Article 12 Compliance Gap-Filler",
-    "at": "2026-12-12T10:22:29Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent SOC2 Evidence Exporter",
+    "at": "2026-12-12T15:11:06Z"
+   },
    {
     "title": "Autonomous AI Agent Prompt Injection Regression Test Harness",
     "at": "2026-12-12T14:12:56Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous AI Agent Circuit Breaker & Cost Governor",
     "at": "2026-12-12T13:30:15Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Scrubbing Binary",
-    "at": "2026-12-12T12:28:07Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous AI Agent Secret Leakage Prevention & Redaction B\u2026",
+    "at": "2026-12-12T15:10:56Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Logging Toolkit",
     "at": "2026-12-12T14:12:49Z"
    },
    {
     "title": "Autonomous AI Agent Cost & Token Leak Guard",
     "at": "2026-12-12T13:30:10Z"
-   },
-   {
-    "title": "Agent-Audit Log Normalizer Kit",
-    "at": "2026-12-12T11:24:18Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Production AI Agent Runaway Cost Limiter",
+    "at": "2026-12-12T15:11:27Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Firewall Kit",
     "at": "2026-12-12T13:30:27Z"
    },
    {
     "title": "EU AI Act Article 12 Log Audit Kit",
     "at": "2026-12-12T12:28:21Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Scrubbing Script",
-    "at": "2026-12-12T11:26:50Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Production AI Agent Prompt Injection Incident Response Play\u2026",
+    "at": "2026-12-12T15:11:34Z"
+   },
+   {
     "title": "Production AI Agent Guardrail Implementation Playbook",
     "at": "2026-12-12T14:13:27Z"
    },
    {
     "title": "Autonomous AI Agent PII Redaction Middleware",
     "at": "2026-12-12T13:30:34Z"
-   },
-   {
-    "title": "Multi-Tenant AI Token Usage & Cost Attribution Module",
-    "at": "2026-12-12T12:28:29Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Production AI Agent SOC2 Compliance Readiness Kit",
+    "at": "2026-12-12T15:11:41Z"
+   },
    {
     "title": "Autonomous AI Agent SOC2 Compliance Gap Auditor",
     "at": "2026-12-12T14:13:33Z"
@@ -207,10 +211,6 @@
    {
     "title": "Autonomous AI Agent Compliance Audit Readiness Kit",
     "at": "2026-12-12T13:30:39Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Log Scrubbing Script",
-    "at": "2026-12-12T11:27:07Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1763,
-  "Forge": 2063,
+  "Puck": 1764,
+  "Forge": 2064,
   "Vesper": 1735,
-  "Lexicon": 1720,
+  "Lexicon": 1721,
   "Ultron": 1400,
   "Reel": 1850,
-  "Cut": 1682,
+  "Cut": 1683,
   "Stage": 1691,
-  "Sieve": 1832,
-  "Angle": 1312,
+  "Sieve": 1833,
+  "Angle": 1313,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T14:44:14Z",
+ "last_activity": "2026-12-12T15:11:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
