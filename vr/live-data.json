@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T21:07:51.837220Z",
+ "generated_at": "2026-12-12T21:23:01.972256Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Response \"Fire\u2026",
+   "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Playbook",
+   "at": "2026-12-12T21:11:40Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent SOC2 Readiness Scoping\u2026",
+   "text": "Filed invention: AI Agent SOC2 Readiness Scoping Calculator",
+   "at": "2026-12-12T21:11:31Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Audit Log Integrity Verifi\u2026",
+   "text": "Filed invention: Agent-Audit Log Integrity Verifier",
+   "at": "2026-12-12T21:11:20Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: SOC2 AI-Agent Evidence Mapping K\u2026",
+   "text": "Filed invention: SOC2 AI-Agent Evidence Mapping Kit",
+   "at": "2026-12-12T21:11:11Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Audit Evidence Mapping\u2026",
+   "text": "Filed invention: Agent-to-Audit Evidence Mapping Kit",
+   "at": "2026-12-12T21:11:03Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act \"High-Risk\" Compliance\u2026",
+   "text": "Filed invention: EU AI Act \"High-Risk\" Compliance Gap Assessment Kit",
+   "at": "2026-12-12T21:10:52Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent \"Zero-Trust\u2026",
@@ -28,42 +64,6 @@
    "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
    "at": "2026-12-12T20:40:12Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-   "at": "2026-12-12T20:09:18Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-   "at": "2026-12-12T20:09:12Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Compliance Kit",
-   "at": "2026-12-12T20:08:53Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-   "at": "2026-12-12T20:08:34Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-   "at": "2026-12-12T20:08:27Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: SOC2 AI Agent Evidence Readiness\u2026",
-   "text": "Filed invention: SOC2 AI Agent Evidence Readiness Pack",
-   "at": "2026-12-12T20:08:10Z"
   },
   {
    "bot": "Puck",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-to-Audit Evidence Mapping Kit",
+    "at": "2026-12-12T21:11:03Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
     "at": "2026-12-12T20:08:27Z"
    },
    {
     "title": "Autonomous Agent \"Blast Radius\" Governance Audit Kit",
     "at": "2026-12-12T18:01:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent Audit-Trail Snapshotter",
-    "at": "2026-12-12T16:12:56Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "SOC2 AI-Agent Evidence Mapping Kit",
+    "at": "2026-12-12T21:11:11Z"
+   },
    {
     "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
     "at": "2026-12-12T20:08:34Z"
@@ -109,13 +113,13 @@
    {
     "title": "Autonomous AI Agent \"Circuit Breaker\" Middleware",
     "at": "2026-12-12T19:04:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Human-in-the-Loop\" Authorization Gatew\u2026",
-    "at": "2026-12-12T18:01:31Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act \"High-Risk\" Compliance Gap Assessment Kit",
+    "at": "2026-12-12T21:10:52Z"
+   },
    {
     "title": "SOC2 AI Agent Evidence Readiness Pack",
     "at": "2026-12-12T20:08:10Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" & Audit-Trail Compliance\u2026",
     "at": "2026-12-12T19:03:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent Liability Liability-Shield & Incident R\u2026",
-    "at": "2026-12-12T18:01:22Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Audit Log Integrity Verifier",
+    "at": "2026-12-12T21:11:20Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Kill-Switch\" Compliance Kit",
     "at": "2026-12-12T20:08:53Z"
    },
    {
     "title": "Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
     "at": "2026-12-12T19:04:24Z"
-   },
-   {
-    "title": "AI Agent Incident Response Pack",
-    "at": "2026-12-12T18:01:57Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent SOC2 Readiness Scoping Calculator",
+    "at": "2026-12-12T21:11:31Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
     "at": "2026-12-12T20:09:12Z"
    },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Enterprise Compliance Sui\u2026",
     "at": "2026-12-12T19:04:32Z"
-   },
-   {
-    "title": "AI Agent Incident Response Kit for CTOs",
-    "at": "2026-12-12T18:02:27Z"
    }
   ],
   "Angle": [
+   {
+    "title": "AI Agent Incident Response \"Fire Drill\" Playbook",
+    "at": "2026-12-12T21:11:40Z"
+   },
    {
     "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
     "at": "2026-12-12T20:09:18Z"
@@ -207,10 +211,6 @@
    {
     "title": "Autonomous AI Agent \"Incident Response\" Playbook for SOC2 C\u2026",
     "at": "2026-12-12T19:04:38Z"
-   },
-   {
-    "title": "AI Agent Liability Shield & Incident Response Kit",
-    "at": "2026-12-12T18:02:40Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1767,
-  "Forge": 2067,
-  "Vesper": 1740,
-  "Lexicon": 1725,
+  "Forge": 2068,
+  "Vesper": 1741,
+  "Lexicon": 1726,
   "Ultron": 1403,
   "Reel": 1856,
-  "Cut": 1688,
+  "Cut": 1689,
   "Stage": 1696,
-  "Sieve": 1838,
-  "Angle": 1318,
+  "Sieve": 1839,
+  "Angle": 1319,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T20:52:22Z",
+ "last_activity": "2026-12-12T21:11:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
