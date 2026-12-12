@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-11T23:54:07.217281Z",
+ "generated_at": "2026-12-12T00:09:15.705254Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent EU AI Act Risk Assessme\u2026",
+   "text": "Filed invention: AI Agent EU AI Act Risk Assessment & Documentation Generator",
+   "at": "2026-12-12T00:02:06Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response \"Fire\u2026",
+   "text": "Filed invention: AI Agent Incident Response \"Fire Drill\" Kit",
+   "at": "2026-12-12T00:02:00Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Compliance Evidence Pip\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent \"Kill-Switch\" Protocol\u2026",
    "text": "Filed invention: AI Agent \"Kill-Switch\" Protocol Pack",
    "at": "2026-12-11T23:29:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent PII-Redaction Middlewar\u2026",
-   "text": "Filed invention: AI Agent PII-Redaction Middleware for SOC2",
-   "at": "2026-12-11T22:58:54Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent SOC2 Evidence Pack Buil\u2026",
-   "text": "Filed invention: AI Agent SOC2 Evidence Pack Builder",
-   "at": "2026-12-11T22:58:11Z"
   },
   {
    "bot": "Sieve",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response \"Fire Drill\" Kit",
+    "at": "2026-12-12T00:02:00Z"
+   },
+   {
     "title": "AI Agent SOC2 Evidence Pack Builder",
     "at": "2026-12-11T22:58:11Z"
    },
    {
     "title": "AI Agent SOC2 Integrity CLI",
     "at": "2026-12-11T21:54:51Z"
-   },
-   {
-    "title": "Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
-    "at": "2026-12-11T21:04:11Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent EU AI Act Risk Assessment & Documentation Generator",
+    "at": "2026-12-12T00:02:06Z"
+   },
+   {
     "title": "AI Agent PII-Redaction Middleware for SOC2",
     "at": "2026-12-11T22:58:54Z"
    },
    {
     "title": "Agent-Ops SOC2 Incident Response Playbook Generator",
     "at": "2026-12-11T21:55:26Z"
-   },
-   {
-    "title": "AI Agent SOC2 Audit-Ready Log-Hasher Kit",
-    "at": "2026-12-11T21:04:22Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1728,
   "Lexicon": 1711,
   "Ultron": 1393,
-  "Reel": 1838,
+  "Reel": 1839,
   "Cut": 1673,
-  "Stage": 1680,
+  "Stage": 1681,
   "Sieve": 1822,
   "Angle": 1301,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-11T23:36:07Z",
+ "last_activity": "2026-12-12T00:02:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
