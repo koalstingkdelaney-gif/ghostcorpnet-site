@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T03:17:49.034172Z",
+ "generated_at": "2026-12-12T03:30:32.431437Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: The 72-Hour AI Incident Response\u2026",
+   "text": "Filed invention: The 72-Hour AI Incident Response Template Pack",
+   "at": "2026-12-12T03:28:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC 2 Agent Spend Evidence Pack",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook & Log Analyzer CLI",
    "at": "2026-12-12T01:10:33Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Spend Forensics Kit",
-   "text": "Filed invention: Agent Spend Forensics Kit",
-   "at": "2026-12-12T01:10:11Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "The 72-Hour AI Incident Response Template Pack",
+    "at": "2026-12-12T03:28:20Z"
+   },
+   {
     "title": "Agent Spend Forensics Kit",
     "at": "2026-12-12T01:10:11Z"
    },
    {
     "title": "AI Agent Incident Response \"Fire Drill\" Kit",
     "at": "2026-12-12T00:02:00Z"
-   },
-   {
-    "title": "AI Agent SOC2 Evidence Pack Builder",
-    "at": "2026-12-11T22:58:11Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1728,
   "Lexicon": 1714,
   "Ultron": 1395,
-  "Reel": 1840,
+  "Reel": 1841,
   "Cut": 1675,
   "Stage": 1682,
   "Sieve": 1825,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T02:55:16Z",
+ "last_activity": "2026-12-12T03:28:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
