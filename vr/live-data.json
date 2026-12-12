@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T12:41:09.043837Z",
+ "generated_at": "2026-12-12T12:56:19.263151Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Governance Runtime \u2014 Policy-a\u2026",
+   "text": "Filed invention: AI Governance Runtime \u2014 Policy-as-Code Engine with Drift Detection",
+   "at": "2026-12-12T12:51:05Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Tenant AI Token Usage & Co\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Autonomous AI Agent Failover & C\u2026",
    "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Utility",
    "at": "2026-12-12T12:27:59Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Compliance Gateway \u2014 Runtime\u2026",
-   "text": "Filed invention: LLM Compliance Gateway \u2014 Runtime Policy Middleware",
-   "at": "2026-12-12T12:07:48Z"
   },
   {
    "bot": "Reel",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Governance Runtime \u2014 Policy-as-Code Engine with Drift De\u2026",
+    "at": "2026-12-12T12:51:05Z"
+   },
+   {
     "title": "LLM Compliance Gateway \u2014 Runtime Policy Middleware",
     "at": "2026-12-12T12:07:48Z"
    },
    {
     "title": "EU AI Act Article 12 Continuous Compliance Engine",
     "at": "2026-12-12T10:36:11Z"
-   },
-   {
-    "title": "Autonomous AI Agent Drift Detection & Remediation Engine",
-    "at": "2026-12-12T09:46:15Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2061,
   "Vesper": 1733,
   "Lexicon": 1718,
-  "Ultron": 1398,
+  "Ultron": 1399,
   "Reel": 1847,
   "Cut": 1681,
   "Stage": 1688,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T12:28:29Z",
+ "last_activity": "2026-12-12T12:51:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
