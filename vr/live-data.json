@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T20:07:08.280741Z",
+ "generated_at": "2026-12-12T20:22:19.476211Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+   "at": "2026-12-12T20:09:18Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+   "at": "2026-12-12T20:09:12Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Compliance Kit",
+   "at": "2026-12-12T20:08:53Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+   "at": "2026-12-12T20:08:34Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent \"Audit-Ready\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+   "at": "2026-12-12T20:08:27Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: SOC2 AI Agent Evidence Readiness\u2026",
+   "text": "Filed invention: SOC2 AI Agent Evidence Readiness Pack",
+   "at": "2026-12-12T20:08:10Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act \"High-Risk\" Compliance\u2026",
@@ -34,42 +70,6 @@
    "label": "Filed: Autonomous Agent Governance Runt\u2026",
    "text": "Filed invention: Autonomous Agent Governance Runtime",
    "at": "2026-12-12T19:16:08Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent \"Incident Re\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Incident Response\" Playbook for SOC2 Compliance",
-   "at": "2026-12-12T19:04:38Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Enterprise Compliance Suite",
-   "at": "2026-12-12T19:04:32Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent \"Circuit Bre\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
-   "at": "2026-12-12T19:04:24Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent \"Circuit Bre\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Circuit Breaker\" Middleware",
-   "at": "2026-12-12T19:04:15Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" & Audit-Trail Compliance Bundle",
-   "at": "2026-12-12T19:03:59Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent \"Blast Radius\"\u2026",
-   "text": "Filed invention: Autonomous Agent \"Blast Radius\" Governance Audit Kit",
-   "at": "2026-12-12T18:01:27Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+    "at": "2026-12-12T20:08:27Z"
+   },
+   {
     "title": "Autonomous Agent \"Blast Radius\" Governance Audit Kit",
     "at": "2026-12-12T18:01:27Z"
    },
    {
     "title": "Autonomous AI Agent Audit-Trail Snapshotter",
     "at": "2026-12-12T16:12:56Z"
-   },
-   {
-    "title": "AI Agent SOC2 Evidence Exporter",
-    "at": "2026-12-12T15:11:06Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+    "at": "2026-12-12T20:08:34Z"
+   },
    {
     "title": "Autonomous AI Agent \"Circuit Breaker\" Middleware",
     "at": "2026-12-12T19:04:15Z"
@@ -109,13 +113,13 @@
    {
     "title": "Autonomous AI Agent \"Human-in-the-Loop\" Authorization Gatew\u2026",
     "at": "2026-12-12T18:01:31Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response and SOC2 Evidence Pack",
-    "at": "2026-12-12T17:15:10Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "SOC2 AI Agent Evidence Readiness Pack",
+    "at": "2026-12-12T20:08:10Z"
+   },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" & Audit-Trail Compliance\u2026",
     "at": "2026-12-12T19:03:59Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent Liability Liability-Shield & Incident R\u2026",
     "at": "2026-12-12T18:01:22Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Post-Morte\u2026",
-    "at": "2026-12-12T17:14:51Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent \"Kill-Switch\" Compliance Kit",
+    "at": "2026-12-12T20:08:53Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
     "at": "2026-12-12T19:04:24Z"
    },
    {
     "title": "AI Agent Incident Response Pack",
     "at": "2026-12-12T18:01:57Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
-    "at": "2026-12-12T17:15:21Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+    "at": "2026-12-12T20:09:12Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Kill-Switch\" Enterprise Compliance Sui\u2026",
     "at": "2026-12-12T19:04:32Z"
    },
    {
     "title": "AI Agent Incident Response Kit for CTOs",
     "at": "2026-12-12T18:02:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
-    "at": "2026-12-12T17:15:33Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
+    "at": "2026-12-12T20:09:18Z"
+   },
    {
     "title": "Autonomous AI Agent \"Incident Response\" Playbook for SOC2 C\u2026",
     "at": "2026-12-12T19:04:38Z"
@@ -207,10 +211,6 @@
    {
     "title": "AI Agent Liability Shield & Incident Response Kit",
     "at": "2026-12-12T18:02:40Z"
-   },
-   {
-    "title": "Autonomous AI Agent SOC2 Runtime Evidence Collector",
-    "at": "2026-12-12T17:15:46Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1767,
-  "Forge": 2066,
-  "Vesper": 1739,
-  "Lexicon": 1724,
+  "Forge": 2067,
+  "Vesper": 1740,
+  "Lexicon": 1725,
   "Ultron": 1402,
   "Reel": 1855,
-  "Cut": 1687,
+  "Cut": 1688,
   "Stage": 1695,
-  "Sieve": 1837,
-  "Angle": 1317,
+  "Sieve": 1838,
+  "Angle": 1318,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T20:05:51Z",
+ "last_activity": "2026-12-12T20:09:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
