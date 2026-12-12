@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T16:10:14.154946Z",
+ "generated_at": "2026-12-12T16:25:22.962794Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent SOC2 Evidenc\u2026",
+   "text": "Filed invention: Autonomous AI Agent SOC2 Evidence Automation Pack",
+   "at": "2026-12-12T16:13:31Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Latency & To\u2026",
+   "text": "Filed invention: Autonomous AI Agent Latency & Token-Budget Guardrail",
+   "at": "2026-12-12T16:13:24Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Audit-Trail\u2026",
+   "text": "Filed invention: Autonomous AI Agent Audit-Trail & Compliance Log Exporter",
+   "at": "2026-12-12T16:13:09Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend-to-Latency Correl\u2026",
+   "text": "Filed invention: AI Agent Spend-to-Latency Correlation Calculator",
+   "at": "2026-12-12T16:13:00Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Audit-Trail\u2026",
+   "text": "Filed invention: Autonomous AI Agent Audit-Trail Snapshotter",
+   "at": "2026-12-12T16:12:56Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Dead-Letter\u2026",
+   "text": "Filed invention: Autonomous AI Agent Dead-Letter Queue & Poison-Message Purge Toolkit",
+   "at": "2026-12-12T16:12:42Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Transparency & Risk Cl\u2026",
@@ -24,46 +60,10 @@
    "at": "2026-12-12T15:42:11Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Production AI Agent SOC2 Complia\u2026",
-   "text": "Filed invention: Production AI Agent SOC2 Compliance Readiness Kit",
-   "at": "2026-12-12T15:11:41Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Production AI Agent Prompt Injection Incident Response Playbook",
-   "at": "2026-12-12T15:11:34Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Production AI Agent Runaway Cost\u2026",
-   "text": "Filed invention: Production AI Agent Runaway Cost Limiter",
-   "at": "2026-12-12T15:11:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent SOC2 Evidence Exporter",
-   "text": "Filed invention: AI Agent SOC2 Evidence Exporter",
-   "at": "2026-12-12T15:11:06Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Secret Leaka\u2026",
    "text": "Filed invention: Autonomous AI Agent Secret Leakage Prevention & Redaction Bundle",
    "at": "2026-12-12T15:10:56Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent EU AI Act Ar\u2026",
-   "text": "Filed invention: Autonomous AI Agent EU AI Act Article 12 Logging Bridge",
-   "at": "2026-12-12T15:10:49Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Incident Response Kit",
-   "at": "2026-12-12T14:13:00Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Dead-Letter Queue & Poison-Message Purg\u2026",
+    "at": "2026-12-12T16:12:42Z"
+   },
+   {
     "title": "Autonomous AI Agent EU AI Act Article 12 Logging Bridge",
     "at": "2026-12-12T15:10:49Z"
    },
    {
     "title": "AI Agent Audit Evidence Pack Generator",
     "at": "2026-12-12T14:12:44Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Circuit Breaker Utility",
-    "at": "2026-12-12T12:27:59Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Audit-Trail Snapshotter",
+    "at": "2026-12-12T16:12:56Z"
+   },
    {
     "title": "AI Agent SOC2 Evidence Exporter",
     "at": "2026-12-12T15:11:06Z"
@@ -95,13 +99,13 @@
    {
     "title": "Autonomous AI Agent Prompt Injection Regression Test Harness",
     "at": "2026-12-12T14:12:56Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Cost Governor",
-    "at": "2026-12-12T13:30:15Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Spend-to-Latency Correlation Calculator",
+    "at": "2026-12-12T16:13:00Z"
+   },
    {
     "title": "Autonomous AI Agent Prompt Injection Incident Response Kit",
     "at": "2026-12-12T14:13:00Z"
@@ -109,10 +113,6 @@
    {
     "title": "Autonomous AI Agent Prompt Injection Incident Response Kit",
     "at": "2026-12-12T13:30:20Z"
-   },
-   {
-    "title": "Production LLM API Token Usage & Cost Allocation Engine",
-    "at": "2026-12-12T12:28:12Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Audit-Trail & Compliance Log Exporter",
+    "at": "2026-12-12T16:13:09Z"
+   },
+   {
     "title": "Production AI Agent Runaway Cost Limiter",
     "at": "2026-12-12T15:11:27Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection Firewall Kit",
     "at": "2026-12-12T13:30:27Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Audit Kit",
-    "at": "2026-12-12T12:28:21Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Latency & Token-Budget Guardrail",
+    "at": "2026-12-12T16:13:24Z"
+   },
+   {
     "title": "Production AI Agent Prompt Injection Incident Response Play\u2026",
     "at": "2026-12-12T15:11:34Z"
    },
    {
     "title": "Production AI Agent Guardrail Implementation Playbook",
     "at": "2026-12-12T14:13:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII Redaction Middleware",
-    "at": "2026-12-12T13:30:34Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Autonomous AI Agent SOC2 Evidence Automation Pack",
+    "at": "2026-12-12T16:13:31Z"
+   },
    {
     "title": "Production AI Agent SOC2 Compliance Readiness Kit",
     "at": "2026-12-12T15:11:41Z"
@@ -207,10 +211,6 @@
    {
     "title": "Autonomous AI Agent SOC2 Compliance Gap Auditor",
     "at": "2026-12-12T14:13:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Compliance Audit Readiness Kit",
-    "at": "2026-12-12T13:30:39Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1764,
-  "Forge": 2064,
-  "Vesper": 1735,
+  "Puck": 1765,
+  "Forge": 2065,
+  "Vesper": 1736,
   "Lexicon": 1721,
   "Ultron": 1400,
   "Reel": 1851,
-  "Cut": 1683,
+  "Cut": 1684,
   "Stage": 1692,
-  "Sieve": 1833,
-  "Angle": 1313,
+  "Sieve": 1834,
+  "Angle": 1314,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T15:42:21Z",
+ "last_activity": "2026-12-12T16:13:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
