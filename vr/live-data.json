@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T05:16:56.650846Z",
+ "generated_at": "2026-12-12T05:28:42.051384Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Permission Scope Audit Kit",
+   "text": "Filed invention: Agent Permission Scope Audit Kit",
+   "at": "2026-12-12T05:19:21Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 12 Log Complia\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Agent Incident Response Readines\u2026",
    "text": "Filed invention: Agent Incident Response Readiness Kit",
    "at": "2026-12-12T02:53:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Playbook",
-   "at": "2026-12-12T02:52:33Z"
   },
   {
    "bot": "Forge",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Permission Scope Audit Kit",
+    "at": "2026-12-12T05:19:21Z"
+   },
+   {
     "title": "EU AI Act Agent Incident Response Playbook",
     "at": "2026-12-12T02:52:33Z"
    },
    {
     "title": "AI Agent Log-to-Evidence Pack Generator",
     "at": "2026-12-12T00:33:54Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Scorer",
-    "at": "2026-12-11T22:26:29Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1716,
   "Ultron": 1395,
   "Reel": 1842,
-  "Cut": 1675,
+  "Cut": 1676,
   "Stage": 1683,
   "Sieve": 1825,
   "Angle": 1305,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T05:14:52Z",
+ "last_activity": "2026-12-12T05:19:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
