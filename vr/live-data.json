@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T22:13:25.370298Z",
+ "generated_at": "2026-12-12T22:28:35.618154Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent IAM Broker",
+   "text": "Filed invention: Agent IAM Broker",
+   "at": "2026-12-12T22:25:25Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Audit SOC2 Evidence Packag\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent-Audit Log Integrity Verifi\u2026",
    "text": "Filed invention: Agent-Audit Log Integrity Verifier",
    "at": "2026-12-12T21:42:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Runtime Attestation Gateway",
-   "text": "Filed invention: Agent Runtime Attestation Gateway",
-   "at": "2026-12-12T21:35:43Z"
   },
   {
    "bot": "Cut",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent IAM Broker",
+    "at": "2026-12-12T22:25:25Z"
+   },
+   {
     "title": "Agent Runtime Attestation Gateway",
     "at": "2026-12-12T21:35:43Z"
    },
    {
     "title": "Autonomous AI Agent \"Zero-Trust Attestation Sidecar\"",
     "at": "2026-12-12T20:52:22Z"
-   },
-   {
-    "title": "Autonomous Agent Governance Runtime",
-    "at": "2026-12-12T19:16:08Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2069,
   "Vesper": 1742,
   "Lexicon": 1727,
-  "Ultron": 1404,
+  "Ultron": 1405,
   "Reel": 1857,
   "Cut": 1689,
   "Stage": 1697,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T22:00:53Z",
+ "last_activity": "2026-12-12T22:25:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
