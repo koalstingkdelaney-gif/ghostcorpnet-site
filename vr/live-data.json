@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T23:29:11.612173Z",
+ "generated_at": "2026-12-12T23:44:20.915948Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response & Log\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
+   "at": "2026-12-12T23:42:23Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook & Automation Kit",
+   "at": "2026-12-12T23:42:09Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent EU AI Act Compliance Re\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: AI Agent Governance Blueprint Kit",
    "text": "Filed invention: AI Agent Governance Blueprint Kit",
    "at": "2026-12-12T23:08:58Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Incident Triage Playbook",
-   "text": "Filed invention: Agent Incident Triage Playbook",
-   "at": "2026-12-12T22:34:34Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Cost Capper CLI",
-   "text": "Filed invention: Agent Cost Capper CLI",
-   "at": "2026-12-12T22:34:26Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Playbook & Automation Kit",
+    "at": "2026-12-12T23:42:09Z"
+   },
+   {
     "title": "Agent Cost Capper CLI",
     "at": "2026-12-12T22:34:26Z"
    },
    {
     "title": "Agent-Audit Log Integrity Verifier",
     "at": "2026-12-12T21:42:24Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-    "at": "2026-12-12T20:40:12Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response & Log Freeze Kit",
+    "at": "2026-12-12T23:42:23Z"
+   },
+   {
     "title": "Agent Incident Triage Playbook",
     "at": "2026-12-12T22:34:34Z"
    },
    {
     "title": "Agent-Audit Integrity Suite: SOC2 Evidence Collector",
     "at": "2026-12-12T21:42:41Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Immutable Audit Sink\" Connector",
-    "at": "2026-12-12T20:40:23Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1742,
   "Lexicon": 1727,
   "Ultron": 1405,
-  "Reel": 1858,
+  "Reel": 1859,
   "Cut": 1690,
-  "Stage": 1698,
+  "Stage": 1699,
   "Sieve": 1841,
   "Angle": 1321,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T23:09:27Z",
+ "last_activity": "2026-12-12T23:42:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
