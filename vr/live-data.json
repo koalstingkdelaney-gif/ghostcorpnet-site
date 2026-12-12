@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T19:00:38.648820Z",
+ "generated_at": "2026-12-12T19:15:46.645250Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent \"Incident Re\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Incident Response\" Playbook for SOC2 Compliance",
+   "at": "2026-12-12T19:04:38Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Enterprise Compliance Suite",
+   "at": "2026-12-12T19:04:32Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent \"Circuit Bre\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
+   "at": "2026-12-12T19:04:24Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent \"Circuit Bre\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Circuit Breaker\" Middleware",
+   "at": "2026-12-12T19:04:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" & Audit-Trail Compliance Bundle",
+   "at": "2026-12-12T19:03:59Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend-Cap Calculator",
@@ -24,40 +54,10 @@
    "at": "2026-12-12T18:33:24Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Liability Shield & Inci\u2026",
-   "text": "Filed invention: AI Agent Liability Shield & Incident Response Kit",
-   "at": "2026-12-12T18:02:40Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Incident Response Kit f\u2026",
-   "text": "Filed invention: AI Agent Incident Response Kit for CTOs",
-   "at": "2026-12-12T18:02:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Pack",
-   "text": "Filed invention: AI Agent Incident Response Pack",
-   "at": "2026-12-12T18:01:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Human-in-the-Loop\" Authorization Gateway",
-   "at": "2026-12-12T18:01:31Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous Agent \"Blast Radius\"\u2026",
    "text": "Filed invention: Autonomous Agent \"Blast Radius\" Governance Audit Kit",
    "at": "2026-12-12T18:01:27Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Liability Li\u2026",
-   "text": "Filed invention: Autonomous AI Agent Liability Liability-Shield & Incident Response Kit",
-   "at": "2026-12-12T18:01:22Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous AI Agent \"Circuit Breaker\" Middleware",
+    "at": "2026-12-12T19:04:15Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Human-in-the-Loop\" Authorization Gatew\u2026",
     "at": "2026-12-12T18:01:31Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response and SOC2 Evidence Pack",
     "at": "2026-12-12T17:15:10Z"
-   },
-   {
-    "title": "AI Agent Spend-to-Latency Correlation Calculator",
-    "at": "2026-12-12T16:13:00Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent \"Kill-Switch\" & Audit-Trail Compliance\u2026",
+    "at": "2026-12-12T19:03:59Z"
+   },
    {
     "title": "Autonomous AI Agent Liability Liability-Shield & Incident R\u2026",
     "at": "2026-12-12T18:01:22Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Post-Morte\u2026",
     "at": "2026-12-12T17:14:51Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret Leakage Prevention & Redaction B\u2026",
-    "at": "2026-12-12T15:10:56Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent \"Circuit Breaker\" Enterprise Suite",
+    "at": "2026-12-12T19:04:24Z"
+   },
+   {
     "title": "AI Agent Incident Response Pack",
     "at": "2026-12-12T18:01:57Z"
    },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
     "at": "2026-12-12T17:15:21Z"
-   },
-   {
-    "title": "Autonomous AI Agent Audit-Trail & Compliance Log Exporter",
-    "at": "2026-12-12T16:13:09Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent \"Kill-Switch\" Enterprise Compliance Sui\u2026",
+    "at": "2026-12-12T19:04:32Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit for CTOs",
     "at": "2026-12-12T18:02:27Z"
    },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
     "at": "2026-12-12T17:15:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Latency & Token-Budget Guardrail",
-    "at": "2026-12-12T16:13:24Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Autonomous AI Agent \"Incident Response\" Playbook for SOC2 C\u2026",
+    "at": "2026-12-12T19:04:38Z"
+   },
    {
     "title": "AI Agent Liability Shield & Incident Response Kit",
     "at": "2026-12-12T18:02:40Z"
@@ -207,10 +211,6 @@
    {
     "title": "Autonomous AI Agent SOC2 Runtime Evidence Collector",
     "at": "2026-12-12T17:15:46Z"
-   },
-   {
-    "title": "Autonomous AI Agent SOC2 Evidence Automation Pack",
-    "at": "2026-12-12T16:13:31Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1766,
   "Forge": 2066,
-  "Vesper": 1738,
-  "Lexicon": 1723,
+  "Vesper": 1739,
+  "Lexicon": 1724,
   "Ultron": 1401,
   "Reel": 1854,
-  "Cut": 1686,
+  "Cut": 1687,
   "Stage": 1694,
-  "Sieve": 1836,
-  "Angle": 1316,
+  "Sieve": 1837,
+  "Angle": 1317,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T18:33:31Z",
+ "last_activity": "2026-12-12T19:04:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
