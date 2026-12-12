@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T11:20:39.256083Z",
+ "generated_at": "2026-12-12T11:25:27.272535Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook Kit",
+   "at": "2026-12-12T11:24:24Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Audit Log Normalizer Kit",
+   "text": "Filed invention: Agent-Audit Log Normalizer Kit",
+   "at": "2026-12-12T11:24:18Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent-to-Audit Automated Mapping\u2026",
@@ -54,22 +66,10 @@
    "at": "2026-12-12T10:22:52Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Token-Budget\u2026",
-   "text": "Filed invention: Autonomous AI Agent Token-Budget Circuit Breaker",
-   "at": "2026-12-12T10:22:48Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Article 12 Compliance G\u2026",
    "text": "Filed invention: AI Agent Article 12 Compliance Gap-Filler",
    "at": "2026-12-12T10:22:29Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Incident Playbook & Remediation Kit",
-   "at": "2026-12-12T09:20:46Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Incident Response Playbook Kit",
+    "at": "2026-12-12T11:24:24Z"
+   },
+   {
     "title": "Autonomous AI Agent Token-Budget Circuit Breaker",
     "at": "2026-12-12T10:22:48Z"
    },
    {
     "title": "Autonomous AI Agent PII Redaction & Token Governor Bundle",
     "at": "2026-12-12T09:21:00Z"
-   },
-   {
-    "title": "Production AI Agent Cost and Token Budget Governor Kit",
-    "at": "2026-12-12T08:31:25Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-Audit Log Normalizer Kit",
+    "at": "2026-12-12T11:24:18Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Incident Playbook & Re\u2026",
     "at": "2026-12-12T09:20:46Z"
    },
    {
     "title": "EU AI Act Article 12 Log Compliance Validator",
     "at": "2026-12-12T05:14:52Z"
-   },
-   {
-    "title": "EU AI Act Compliance: Agent Runtime Logging & Reconciliatio\u2026",
-    "at": "2026-12-12T04:03:40Z"
    }
   ],
   "Ultron": [
@@ -244,9 +244,9 @@
  },
  "totals": {
   "Puck": 1761,
-  "Forge": 2059,
+  "Forge": 2060,
   "Vesper": 1732,
-  "Lexicon": 1717,
+  "Lexicon": 1718,
   "Ultron": 1397,
   "Reel": 1846,
   "Cut": 1679,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T10:53:52Z",
+ "last_activity": "2026-12-12T11:24:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
