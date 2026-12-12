@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T05:01:44.310202Z",
+ "generated_at": "2026-12-12T05:16:56.650846Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Log Complia\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Compliance Validator",
+   "at": "2026-12-12T05:14:52Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Drift Auditor",
+   "text": "Filed invention: Agent Spend Drift Auditor",
+   "at": "2026-12-12T05:14:45Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent Audit Trail Gap Scanner",
@@ -36,12 +48,6 @@
    "at": "2026-12-12T04:05:38Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Compliance: Agent Runt\u2026",
-   "text": "Filed invention: EU AI Act Compliance: Agent Runtime Logging & Reconciliation Kit",
-   "at": "2026-12-12T04:03:40Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: Agent Incident Response Readines\u2026",
    "text": "Filed invention: Agent Incident Response Readiness Kit",
@@ -60,12 +66,6 @@
    "at": "2026-12-12T02:51:43Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AgentGuard Budget & Audit Suite",
-   "text": "Filed invention: AgentGuard Budget & Audit Suite",
-   "at": "2026-12-12T02:51:30Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent Policy Runtime (APR)",
    "text": "Filed invention: Agent Policy Runtime (APR)",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend Drift Auditor",
+    "at": "2026-12-12T05:14:45Z"
+   },
+   {
     "title": "AgentGuard Budget & Audit Suite",
     "at": "2026-12-12T02:51:30Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-12T01:41:08Z"
-   },
-   {
-    "title": "AI Agent \"Kill-Switch\" Protocol Pack",
-    "at": "2026-12-11T23:29:19Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 12 Log Compliance Validator",
+    "at": "2026-12-12T05:14:52Z"
+   },
+   {
     "title": "EU AI Act Compliance: Agent Runtime Logging & Reconciliatio\u2026",
     "at": "2026-12-12T04:03:40Z"
    },
    {
     "title": "Agent Spend Forensics & Budget Enforcement Kit",
     "at": "2026-12-12T02:51:36Z"
-   },
-   {
-    "title": "Agent Spend Forensics & Budget Enforcement Audit Pack",
-    "at": "2026-12-12T01:41:24Z"
    }
   ],
   "Ultron": [
@@ -243,10 +243,10 @@
   ]
  },
  "totals": {
-  "Puck": 1758,
+  "Puck": 1759,
   "Forge": 2055,
   "Vesper": 1729,
-  "Lexicon": 1715,
+  "Lexicon": 1716,
   "Ultron": 1395,
   "Reel": 1842,
   "Cut": 1675,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T04:42:35Z",
+ "last_activity": "2026-12-12T05:14:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
