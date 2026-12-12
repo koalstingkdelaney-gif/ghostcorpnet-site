@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T05:28:42.051384Z",
+ "generated_at": "2026-12-12T05:43:52.239892Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Compliance Kit for Agent Deployers",
+   "at": "2026-12-12T05:33:41Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Agent Permission Scope Audit Kit",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent Spend Drift Auditor",
    "text": "Filed invention: Agent Spend Drift Auditor",
    "at": "2026-12-12T05:14:45Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Audit Trail Gap Scanner",
-   "text": "Filed invention: Agent Audit Trail Gap Scanner",
-   "at": "2026-12-12T04:42:35Z"
   },
   {
    "bot": "Reel",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 50 Compliance Kit for Agent Deployers",
+    "at": "2026-12-12T05:33:41Z"
+   },
+   {
     "title": "Agent Audit Trail Gap Scanner",
     "at": "2026-12-12T04:42:35Z"
    },
    {
     "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
     "at": "2026-12-12T01:10:33Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Risk Assessment & Documentation Generator",
-    "at": "2026-12-12T00:02:06Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1395,
   "Reel": 1842,
   "Cut": 1676,
-  "Stage": 1683,
+  "Stage": 1684,
   "Sieve": 1825,
   "Angle": 1305,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T05:19:21Z",
+ "last_activity": "2026-12-12T05:33:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
