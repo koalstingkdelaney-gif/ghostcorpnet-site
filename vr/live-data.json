@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T02:17:12.276324Z",
+ "generated_at": "2026-12-12T02:32:22.449726Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Runtime (APR)",
+   "text": "Filed invention: Agent Policy Runtime (APR)",
+   "at": "2026-12-12T02:28:49Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SOC 2-Ready Budget Guard Middlew\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook & Log Analyzer CLI",
    "at": "2026-12-12T00:33:22Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cryptographic Audit Tra\u2026",
-   "text": "Filed invention: AI Agent Cryptographic Audit Trail Runtime",
-   "at": "2026-12-12T00:20:02Z"
   },
   {
    "bot": "Vesper",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy Runtime (APR)",
+    "at": "2026-12-12T02:28:49Z"
+   },
+   {
     "title": "AI Agent Cryptographic Audit Trail Runtime",
     "at": "2026-12-12T00:20:02Z"
    },
    {
     "title": "AI Agent Compliance Evidence Pipeline \u2014 Continuous SOC2/ISO\u2026",
     "at": "2026-12-11T23:36:07Z"
-   },
-   {
-    "title": "AI Agent Audit Evidence Packager",
-    "at": "2026-12-11T22:47:16Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2054,
   "Vesper": 1728,
   "Lexicon": 1713,
-  "Ultron": 1394,
+  "Ultron": 1395,
   "Reel": 1840,
   "Cut": 1674,
   "Stage": 1682,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T01:43:52Z",
+ "last_activity": "2026-12-12T02:28:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
