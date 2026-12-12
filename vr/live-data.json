@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T01:31:46.141934Z",
+ "generated_at": "2026-12-12T01:46:53.801750Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
-  "ideas_built": 435,
+  "ideas_built": 436,
   "ideas_total": 613,
   "outreach_sent_total": 1224,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: SOC 2-Ready Budget Guard Middlew\u2026",
+   "text": "Filed invention: SOC 2-Ready Budget Guard Middleware",
+   "at": "2026-12-12T01:43:52Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: SOC 2-Ready Budget Guard Middlew\u2026",
+   "text": "Filed invention: SOC 2-Ready Budget Guard Middleware",
+   "at": "2026-12-12T01:43:36Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Spend Forensics & Budget E\u2026",
+   "text": "Filed invention: Agent Spend Forensics & Budget Enforcement Audit Pack",
+   "at": "2026-12-12T01:41:24Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
+   "at": "2026-12-12T01:41:08Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -22,18 +46,6 @@
    "label": "Filed: Agent Spend Forensics Kit",
    "text": "Filed invention: Agent Spend Forensics Kit",
    "at": "2026-12-12T01:10:11Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook & Log Analyzer CLI",
-   "at": "2026-12-12T00:37:07Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Compliance Readiness Sc\u2026",
-   "text": "Filed invention: AI Agent Compliance Readiness Scorer",
-   "at": "2026-12-12T00:34:50Z"
   },
   {
    "bot": "Cut",
@@ -48,12 +60,6 @@
    "at": "2026-12-12T00:33:22Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Generator with Log Analyzer",
-   "at": "2026-12-12T00:32:42Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Cryptographic Audit Tra\u2026",
    "text": "Filed invention: AI Agent Cryptographic Audit Trail Runtime",
@@ -64,16 +70,14 @@
    "label": "Filed: AI Agent SOC2 Evidence Pack Buil\u2026",
    "text": "Filed invention: AI Agent SOC2 Evidence Pack Builder",
    "at": "2026-12-11T23:30:48Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent \"Kill-Switch\" Protocol\u2026",
-   "text": "Filed invention: AI Agent \"Kill-Switch\" Protocol Pack",
-   "at": "2026-12-11T23:29:19Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-to-Human Handoff Protocol Kit",
+    "at": "2026-12-12T01:41:08Z"
+   },
    {
     "title": "AI Agent \"Kill-Switch\" Protocol Pack",
     "at": "2026-12-11T23:29:19Z"
@@ -81,10 +85,6 @@
    {
     "title": "Agent-Ops \"Auditor-in-a-Box\" SOC2 Readiness Checklist",
     "at": "2026-12-11T21:34:41Z"
-   },
-   {
-    "title": "Agent-Safety \"Kill-Switch\" Circuit Breaker Kit",
-    "at": "2026-12-11T19:29:33Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Spend Forensics & Budget Enforcement Audit Pack",
+    "at": "2026-12-12T01:41:24Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Generator with Log Anal\u2026",
     "at": "2026-12-12T00:32:42Z"
    },
    {
     "title": "AI Agent Audit-Ready Log Sanitizer Kit",
     "at": "2026-12-11T23:29:49Z"
-   },
-   {
-    "title": "SOC2 AI-Agent Access Control Policy Generator",
-    "at": "2026-12-11T22:26:08Z"
    }
   ],
   "Ultron": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "SOC 2-Ready Budget Guard Middleware",
+    "at": "2026-12-12T01:43:36Z"
+   },
+   {
     "title": "AI Agent Compliance Readiness Scorer",
     "at": "2026-12-12T00:34:50Z"
    },
    {
     "title": "AI Agent PII-Redaction Middleware for SOC2",
     "at": "2026-12-11T22:26:41Z"
-   },
-   {
-    "title": "Agent-Ops SOC2 Incident Response \"Evidence-Vault\" Playbook",
-    "at": "2026-12-11T20:33:30Z"
    }
   ],
   "Angle": [
+   {
+    "title": "SOC 2-Ready Budget Guard Middleware",
+    "at": "2026-12-12T01:43:52Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook & Log Analyzer CLI",
     "at": "2026-12-12T00:37:07Z"
@@ -207,10 +211,6 @@
    {
     "title": "AI Agent Incident Response \"Fire Drill\" Kit",
     "at": "2026-12-11T23:31:10Z"
-   },
-   {
-    "title": "AI Agent PII-Redaction Middleware for SOC2",
-    "at": "2026-12-11T22:26:54Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1756,
+  "Puck": 1757,
   "Forge": 2054,
   "Vesper": 1728,
-  "Lexicon": 1712,
+  "Lexicon": 1713,
   "Ultron": 1394,
   "Reel": 1840,
   "Cut": 1674,
   "Stage": 1682,
-  "Sieve": 1823,
-  "Angle": 1302,
+  "Sieve": 1824,
+  "Angle": 1303,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T01:10:33Z",
+ "last_activity": "2026-12-12T01:43:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
