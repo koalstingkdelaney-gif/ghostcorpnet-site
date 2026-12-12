@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T20:01:12.093441Z",
+ "generated_at": "2026-12-12T20:07:08.280741Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act \"High-Risk\" Compliance\u2026",
+   "text": "Filed invention: EU AI Act \"High-Risk\" Compliance Gap Scanner",
+   "at": "2026-12-12T20:05:51Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
@@ -64,16 +70,14 @@
    "label": "Filed: Autonomous Agent \"Blast Radius\"\u2026",
    "text": "Filed invention: Autonomous Agent \"Blast Radius\" Governance Audit Kit",
    "at": "2026-12-12T18:01:27Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Liability Risk-Calculat\u2026",
-   "text": "Filed invention: AI Agent Liability Risk-Calculator",
-   "at": "2026-12-12T18:01:05Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act \"High-Risk\" Compliance Gap Scanner",
+    "at": "2026-12-12T20:05:51Z"
+   },
    {
     "title": "AI Agent Liability Risk-Calculator",
     "at": "2026-12-12T18:01:05Z"
@@ -81,10 +85,6 @@
    {
     "title": "Autonomous AI Agent Dead-Letter Queue & Poison-Message Purg\u2026",
     "at": "2026-12-12T16:12:42Z"
-   },
-   {
-    "title": "Autonomous AI Agent EU AI Act Article 12 Logging Bridge",
-    "at": "2026-12-12T15:10:49Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1766,
+  "Puck": 1767,
   "Forge": 2066,
   "Vesper": 1739,
   "Lexicon": 1724,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T19:35:23Z",
+ "last_activity": "2026-12-12T20:05:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
