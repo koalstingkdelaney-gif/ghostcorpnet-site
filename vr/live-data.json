@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-12T21:23:01.972256Z",
+ "generated_at": "2026-12-12T21:38:15.557624Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Runtime Attestation Gateway",
+   "text": "Filed invention: Agent Runtime Attestation Gateway",
+   "at": "2026-12-12T21:35:43Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response \"Fire\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act \"High-Risk\" Compliance\u2026",
    "text": "Filed invention: EU AI Act \"High-Risk\" Compliance Gap Assessment Kit",
    "at": "2026-12-12T21:10:52Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent \"Zero-Trust\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Zero-Trust Attestation Sidecar\"",
-   "at": "2026-12-12T20:52:22Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Runtime Attestation Gateway",
+    "at": "2026-12-12T21:35:43Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Zero-Trust Attestation Sidecar\"",
     "at": "2026-12-12T20:52:22Z"
    },
    {
     "title": "Autonomous Agent Governance Runtime",
     "at": "2026-12-12T19:16:08Z"
-   },
-   {
-    "title": "Agent Execution Replay Vault",
-    "at": "2026-12-12T17:36:34Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2068,
   "Vesper": 1741,
   "Lexicon": 1726,
-  "Ultron": 1403,
+  "Ultron": 1404,
   "Reel": 1856,
   "Cut": 1689,
   "Stage": 1696,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-12T21:11:40Z",
+ "last_activity": "2026-12-12T21:35:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
