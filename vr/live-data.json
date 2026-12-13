@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T21:38:45.789108Z",
+ "generated_at": "2026-12-13T21:53:54.801125Z",
  "metrics": {
   "leads_total": 24941,
   "leads_today": 12,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Guardrail Audit Kit",
+   "text": "Filed invention: Agent Guardrail Audit Kit",
+   "at": "2026-12-13T21:38:55Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent EU AI Act Audit Trail\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Agent-Ops Compliance Audit Frame\u2026",
    "text": "Filed invention: Agent-Ops Compliance Audit Framework",
    "at": "2026-12-13T20:24:39Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Toolk\u2026",
-   "text": "Filed invention: AI Agent Incident Response Toolkit",
-   "at": "2026-12-13T20:24:09Z"
   },
   {
    "bot": "Reel",
@@ -99,16 +99,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Guardrail Audit Kit",
+    "at": "2026-12-13T21:38:55Z"
+   },
+   {
     "title": "AI Agent Incident Response Toolkit",
     "at": "2026-12-13T20:24:09Z"
    },
    {
     "title": "AI Agent Data-Leak Post-Mortem Generator",
     "at": "2026-12-13T18:48:50Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Telemetry & Alert Kit",
-    "at": "2026-12-13T16:48:20Z"
    }
   ],
   "Forge": [
@@ -281,7 +281,7 @@
   ]
  },
  "totals": {
-  "Puck": 1778,
+  "Puck": 1779,
   "Forge": 2085,
   "Vesper": 1754,
   "Lexicon": 1739,
@@ -295,7 +295,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T20:27:03Z",
+ "last_activity": "2026-12-13T21:38:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
