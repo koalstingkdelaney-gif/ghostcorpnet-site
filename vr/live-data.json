@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T01:41:57.637954Z",
+ "generated_at": "2026-12-13T01:57:06.714749Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent SOC\u20112 & EU AI Act Evide\u2026",
+   "text": "Filed invention: AI Agent SOC\u20112 & EU AI Act Evidence Pack",
+   "at": "2026-12-13T01:50:48Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Transparency Record Ge\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response & Log\u2026",
    "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
    "at": "2026-12-13T01:17:18Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response & Log\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
-   "at": "2026-12-13T00:46:57Z"
   },
   {
    "bot": "Angle",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent SOC\u20112 & EU AI Act Evidence Pack",
+    "at": "2026-12-13T01:50:48Z"
+   },
+   {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T00:46:57Z"
    },
    {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-12T23:42:23Z"
-   },
-   {
-    "title": "Agent Incident Triage Playbook",
-    "at": "2026-12-12T22:34:34Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1406,
   "Reel": 1859,
   "Cut": 1692,
-  "Stage": 1700,
+  "Stage": 1701,
   "Sieve": 1842,
   "Angle": 1322,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T01:18:41Z",
+ "last_activity": "2026-12-13T01:50:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
