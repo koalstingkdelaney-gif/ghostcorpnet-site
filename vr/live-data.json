@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T14:19:03.270307Z",
+ "generated_at": "2026-12-13T14:34:12.178214Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Runtime Attestation & D\u2026",
+   "text": "Filed invention: AI Agent Runtime Attestation & Drift Enforcement Gateway",
+   "at": "2026-12-13T14:26:07Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Mid-Market SaaS SOC2 AI-Agent Ev\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Leakage & Data Exfiltration Preventer",
    "at": "2026-12-13T13:10:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Evidence Pac\u2026",
-   "text": "Filed invention: AI Agent Compliance Evidence Pack Generator",
-   "at": "2026-12-13T11:25:44Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Runtime Attestation & Drift Enforcement Gateway",
+    "at": "2026-12-13T14:26:07Z"
+   },
+   {
     "title": "AI Agent Compliance Evidence Pack Generator",
     "at": "2026-12-13T11:25:44Z"
    },
    {
     "title": "Agent Runtime Compliance Fabric",
     "at": "2026-12-13T10:37:40Z"
-   },
-   {
-    "title": "CI-Native Audit Evidence Generator",
-    "at": "2026-12-13T07:38:28Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2078,
   "Vesper": 1749,
   "Lexicon": 1734,
-  "Ultron": 1411,
+  "Ultron": 1412,
   "Reel": 1865,
   "Cut": 1698,
   "Stage": 1707,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T14:06:28Z",
+ "last_activity": "2026-12-13T14:26:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
