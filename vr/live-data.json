@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T19:47:26.578931Z",
+ "generated_at": "2026-12-13T20:02:43.268405Z",
  "metrics": {
   "leads_total": 24941,
   "leads_today": 12,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Ops Immutable Decision Led\u2026",
+   "text": "Filed invention: Agent-Ops Immutable Decision Ledger",
+   "at": "2026-12-13T20:02:07Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent-Log Sanitizer &\u2026",
+   "text": "Filed invention: EU AI Act Agent-Log Sanitizer & Compliance Ledger",
+   "at": "2026-12-13T19:52:07Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Ops Shadow-Dependency Reme\u2026",
+   "text": "Filed invention: Agent-Ops Shadow-Dependency Remediation Suite",
+   "at": "2026-12-13T19:51:59Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Ops PII-Blocker & Complian\u2026",
+   "text": "Filed invention: Agent-Ops PII-Blocker & Compliance Ledger",
+   "at": "2026-12-13T19:51:52Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent\u2011Ops Compliance Bundle: Rea\u2026",
+   "text": "Filed invention: Agent\u2011Ops Compliance Bundle: Real\u2011time PII Scrubber & EU AI Act Audit Trail Generator",
+   "at": "2026-12-13T19:51:31Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Ops Shadow-Dependency Scan\u2026",
+   "text": "Filed invention: Agent-Ops Shadow-Dependency Scanner",
+   "at": "2026-12-13T19:51:17Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent-Ops Runtime PII-Scrubber &\u2026",
@@ -24,34 +60,10 @@
    "at": "2026-12-13T19:20:16Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Ops CI/CD Secret-Kill Swit\u2026",
-   "text": "Filed invention: Agent-Ops CI/CD Secret-Kill Switch",
-   "at": "2026-12-13T18:49:39Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent PII-Gate CI/\u2026",
-   "text": "Filed invention: Autonomous AI Agent PII-Gate CI/CD Integration",
-   "at": "2026-12-13T18:49:32Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent PII-Gate CI/CD Integrat\u2026",
-   "text": "Filed invention: AI Agent PII-Gate CI/CD Integration",
-   "at": "2026-12-13T18:49:20Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Ops Automated SOC2 Evidenc\u2026",
    "text": "Filed invention: Agent-Ops Automated SOC2 Evidence Collector",
    "at": "2026-12-13T18:49:07Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Ops Incident Response Play\u2026",
-   "text": "Filed invention: Agent-Ops Incident Response Playbook Bundle",
-   "at": "2026-12-13T18:49:03Z"
   },
   {
    "bot": "Puck",
@@ -64,12 +76,6 @@
    "label": "Sent pitch to legaltype.com",
    "text": "Sent pitch to legaltype.com",
    "at": "2026-12-13T18:16:46.168267Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent CI/CD Compli\u2026",
-   "text": "Filed invention: Autonomous AI Agent CI/CD Compliance Gatekeeper",
-   "at": "2026-12-13T17:50:52Z"
   },
   {
    "bot": "Dork Scouts",
@@ -88,12 +94,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-13T16:38:38.315Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Attestation & D\u2026",
-   "text": "Filed invention: AI Agent Runtime Attestation & Drift Enforcement Gateway",
-   "at": "2026-12-13T14:26:07Z"
   }
  ],
  "outputs": {
@@ -113,16 +113,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent\u2011Ops Compliance Bundle: Real\u2011time PII Scrubber & EU AI\u2026",
+    "at": "2026-12-13T19:51:31Z"
+   },
+   {
     "title": "Agent-Ops Incident Response Playbook Bundle",
     "at": "2026-12-13T18:49:03Z"
    },
    {
     "title": "EU AI Act Agent-Transparency Compliance Kit",
     "at": "2026-12-13T17:51:01Z"
-   },
-   {
-    "title": "Autonomous AI Agent Memory Leak & State Bloat Inspector",
-    "at": "2026-12-13T16:48:40Z"
    }
   ],
   "Vesper": [
@@ -141,19 +141,23 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-Ops Shadow-Dependency Scanner",
+    "at": "2026-12-13T19:51:17Z"
+   },
+   {
     "title": "Autonomous AI Agent CI/CD Compliance Gatekeeper",
     "at": "2026-12-13T17:50:52Z"
    },
    {
     "title": "Autonomous AI Agent Multi-Tenant Data Isolation Verifier",
     "at": "2026-12-13T16:09:00Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Logging & Audit Trail Pack",
-    "at": "2026-12-13T15:07:24Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Agent-Ops Immutable Decision Ledger",
+    "at": "2026-12-13T20:02:07Z"
+   },
    {
     "title": "AI Agent Runtime Attestation & Drift Enforcement Gateway",
     "at": "2026-12-13T14:26:07Z"
@@ -161,10 +165,6 @@
    {
     "title": "AI Agent Compliance Evidence Pack Generator",
     "at": "2026-12-13T11:25:44Z"
-   },
-   {
-    "title": "Agent Runtime Compliance Fabric",
-    "at": "2026-12-13T10:37:40Z"
    }
   ],
   "Reel": [
@@ -183,16 +183,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Ops PII-Blocker & Compliance Ledger",
+    "at": "2026-12-13T19:51:52Z"
+   },
+   {
     "title": "AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T18:49:20Z"
    },
    {
     "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T17:51:20Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII Redaction Validator",
-    "at": "2026-12-13T16:48:55Z"
    }
   ],
   "Stage": [
@@ -211,19 +211,23 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-Ops Shadow-Dependency Remediation Suite",
+    "at": "2026-12-13T19:51:59Z"
+   },
+   {
     "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T18:49:32Z"
    },
    {
     "title": "Agent-to-SIEM Compliance Bridge",
     "at": "2026-12-13T17:51:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII Redaction Validator & Audit Trail S\u2026",
-    "at": "2026-12-13T16:49:08Z"
    }
   ],
   "Angle": [
+   {
+    "title": "EU AI Act Agent-Log Sanitizer & Compliance Ledger",
+    "at": "2026-12-13T19:52:07Z"
+   },
    {
     "title": "Agent-Ops CI/CD Secret-Kill Switch",
     "at": "2026-12-13T18:49:39Z"
@@ -231,10 +235,6 @@
    {
     "title": "AI-Agent Audit-Ready Log Exporter for Splunk/Datadog",
     "at": "2026-12-13T17:51:38Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Log Retention Kit",
-    "at": "2026-12-13T16:49:12Z"
    }
   ],
   "Dork Scouts": [
@@ -282,20 +282,20 @@
  },
  "totals": {
   "Puck": 1777,
-  "Forge": 2083,
+  "Forge": 2084,
   "Vesper": 1753,
-  "Lexicon": 1737,
-  "Ultron": 1412,
+  "Lexicon": 1738,
+  "Ultron": 1413,
   "Reel": 1871,
-  "Cut": 1703,
+  "Cut": 1704,
   "Stage": 1712,
-  "Sieve": 1853,
-  "Angle": 1336,
+  "Sieve": 1854,
+  "Angle": 1337,
   "Dork Scouts": 23060,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T19:20:28Z",
+ "last_activity": "2026-12-13T20:02:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
