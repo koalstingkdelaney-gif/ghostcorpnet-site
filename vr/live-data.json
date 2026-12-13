@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T15:34:47.313872Z",
+ "generated_at": "2026-12-13T15:49:57.284468Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-13T15:38:34Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Token Circui\u2026",
+   "text": "Filed invention: Autonomous AI Agent Token Circuit Breaker: Production-Ready Go Middleware",
+   "at": "2026-12-13T15:38:28Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Token Circui\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: Autonomous AI Agent Vulnerabilit\u2026",
    "text": "Filed invention: Autonomous AI Agent Vulnerability Disclosure Policy & Bug Bounty Scope Template",
    "at": "2026-12-13T15:07:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook for EU AI Act Compliance",
-   "at": "2026-12-13T14:37:05Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guard Middleware",
-   "at": "2026-12-13T14:36:57Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Token Circuit Breaker: Production-Ready\u2026",
+    "at": "2026-12-13T15:38:28Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
     "at": "2026-12-13T14:36:57Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
     "at": "2026-12-13T13:35:23Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Local-Execution Audit Transformer Kit",
-    "at": "2026-12-13T12:40:00Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-13T15:38:34Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook for EU AI Ac\u2026",
     "at": "2026-12-13T14:37:05Z"
    },
    {
     "title": "Multi-Agent LLM Egress & Data Leakage Sentinel",
     "at": "2026-12-13T13:35:30Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Incident Response Playbook for Agent-D\u2026",
-    "at": "2026-12-13T12:40:08Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1750,
   "Lexicon": 1735,
   "Ultron": 1412,
-  "Reel": 1866,
+  "Reel": 1867,
   "Cut": 1699,
-  "Stage": 1708,
+  "Stage": 1709,
   "Sieve": 1849,
   "Angle": 1332,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T15:07:54Z",
+ "last_activity": "2026-12-13T15:38:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
