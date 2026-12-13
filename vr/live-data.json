@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T11:12:08.174452Z",
+ "generated_at": "2026-12-13T11:27:16.237889Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Evidence Pac\u2026",
+   "text": "Filed invention: AI Agent Compliance Evidence Pack Generator",
+   "at": "2026-12-13T11:25:44Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12 Production\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Production Log Formatter & Audit Trail Kit",
+   "at": "2026-12-13T11:15:10Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Log-to-Audi\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log-to-Audit Transformer",
+   "at": "2026-12-13T11:15:02Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 10 Data Govern\u2026",
+   "text": "Filed invention: EU AI Act Article 10 Data Governance Dataset Sanitizer Kit",
+   "at": "2026-12-13T11:14:54Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Access Contr\u2026",
+   "text": "Filed invention: Autonomous AI Agent Access Control & Scope Minimization Kit",
+   "at": "2026-12-13T11:14:51Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Sandbox Escape &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Sandbox Escape & Privilege Escalation Detection Kit",
+   "at": "2026-12-13T11:14:37Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 12 Automated A\u2026",
@@ -24,56 +60,24 @@
    "at": "2026-12-13T10:44:07Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: Agent Runtime Compliance Fabric",
-   "text": "Filed invention: Agent Runtime Compliance Fabric",
-   "at": "2026-12-13T10:37:40Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Automated A\u2026",
    "text": "Filed invention: EU AI Act Article 12 Automated Audit-Ready Log Transformer",
    "at": "2026-12-13T10:13:44Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Log Exporter Kit",
-   "at": "2026-12-13T10:13:11Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production-Ready Agent Cost Circ\u2026",
-   "text": "Filed invention: Production-Ready Agent Cost Circuit Breaker Middleware",
-   "at": "2026-12-13T10:13:03Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Cost & Token\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost & Token Circuit Breaker Kit",
    "at": "2026-12-13T10:12:58Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Budget & Rate-Li\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget & Rate-Limit Circuit Breaker Kit",
-   "at": "2026-12-13T08:12:59Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook & Runbook Kit for AI Team Leads",
-   "at": "2026-12-13T08:12:52Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Permission Drift Analyzer",
-   "text": "Filed invention: Agent Permission Drift Analyzer",
-   "at": "2026-12-13T07:02:36Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Multi-Agent LLM Sandbox Escape & Privilege Escalation Detec\u2026",
+    "at": "2026-12-13T11:14:37Z"
+   },
    {
     "title": "Agent Permission Drift Analyzer",
     "at": "2026-12-13T07:02:36Z"
@@ -81,13 +85,13 @@
    {
     "title": "EU AI Act Article 12 Incident-Response Runbook for Agent-De\u2026",
     "at": "2026-12-13T05:45:30Z"
-   },
-   {
-    "title": "Agent Spend & Permissions Audit Pack",
-    "at": "2026-12-13T04:32:41Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Access Control & Scope Minimization Kit",
+    "at": "2026-12-13T11:14:51Z"
+   },
    {
     "title": "Production-Ready Agent Cost Circuit Breaker Middleware",
     "at": "2026-12-13T10:13:03Z"
@@ -95,13 +99,13 @@
    {
     "title": "Autonomous AI Agent Cost & Token Circuit Breaker Kit",
     "at": "2026-12-13T09:14:14Z"
-   },
-   {
-    "title": "Agent-to-Audit Evidence Mapping Kit",
-    "at": "2026-12-13T07:03:14Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 10 Data Governance Dataset Sanitizer Kit",
+    "at": "2026-12-13T11:14:54Z"
+   },
    {
     "title": "EU AI Act Article 12 Production Log Exporter Kit",
     "at": "2026-12-13T10:13:11Z"
@@ -109,10 +113,6 @@
    {
     "title": "Production AI Agent Prompt Injection Incident Response Play\u2026",
     "at": "2026-12-13T09:14:17Z"
-   },
-   {
-    "title": "EU AI Act Transparency Record Generator",
-    "at": "2026-12-13T05:47:55Z"
    }
   ],
   "Lexicon": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Evidence Pack Generator",
+    "at": "2026-12-13T11:25:44Z"
+   },
+   {
     "title": "Agent Runtime Compliance Fabric",
     "at": "2026-12-13T10:37:40Z"
    },
    {
     "title": "CI-Native Audit Evidence Generator",
     "at": "2026-12-13T07:38:28Z"
-   },
-   {
-    "title": "Agent Compliance Evidence Stream",
-    "at": "2026-12-13T05:59:29Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Log-to-Audit Transformer",
+    "at": "2026-12-13T11:15:02Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook & Runbook Kit for AI T\u2026",
     "at": "2026-12-13T08:12:52Z"
    },
    {
     "title": "EU AI Act Article 12 Log Gap Scanner",
     "at": "2026-12-13T03:28:02Z"
-   },
-   {
-    "title": "AI Agent SOC\u20112 Evidence CLI",
-    "at": "2026-12-13T01:18:24Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12 Production Log Formatter & Audit Trail\u2026",
+    "at": "2026-12-13T11:15:10Z"
+   },
+   {
     "title": "Multi-Agent LLM Budget & Rate-Limit Circuit Breaker Kit",
     "at": "2026-12-13T08:12:59Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-13T05:51:28Z"
-   },
-   {
-    "title": "EU AI Act Transparency Record Generator",
-    "at": "2026-12-13T01:18:41Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1772,
-  "Forge": 2074,
-  "Vesper": 1747,
+  "Puck": 1773,
+  "Forge": 2075,
+  "Vesper": 1748,
   "Lexicon": 1732,
-  "Ultron": 1410,
+  "Ultron": 1411,
   "Reel": 1862,
-  "Cut": 1694,
+  "Cut": 1695,
   "Stage": 1704,
-  "Sieve": 1844,
+  "Sieve": 1845,
   "Angle": 1328,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T10:44:18Z",
+ "last_activity": "2026-12-13T11:25:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
