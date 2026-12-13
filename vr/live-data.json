@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T17:16:46.261850Z",
+ "generated_at": "2026-12-13T17:31:56.269903Z",
  "metrics": {
-  "leads_total": 24929,
-  "leads_today": 0,
+  "leads_total": 24941,
+  "leads_today": 12,
   "ideas_built": 438,
   "ideas_total": 613,
   "outreach_sent_total": 1229,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Solace Medical Aesthetics",
+   "text": "Filed lead: Solace Medical Aesthetics",
+   "at": "2026-12-13T17:26:17Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
+   "text": "Filed invention: Autonomous AI Agent PII Redaction Validator & Audit Suite",
+   "at": "2026-12-13T17:20:12Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent PII Redaction Validator Kit",
+   "text": "Filed invention: Agent PII Redaction Validator Kit",
+   "at": "2026-12-13T17:20:03Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
@@ -66,22 +84,10 @@
    "at": "2026-12-13T16:36:20.759548Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Testing Script",
-   "at": "2026-12-13T16:17:45Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Multi-Tenant\u2026",
    "text": "Filed invention: Autonomous AI Agent Multi-Tenant Data Isolation Verifier",
    "at": "2026-12-13T16:09:00Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-13T15:38:34Z"
   },
   {
    "bot": "Ultron",
@@ -163,16 +169,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent PII Redaction Validator Kit",
+    "at": "2026-12-13T17:20:03Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Testing Script",
     "at": "2026-12-13T16:17:45Z"
    },
    {
     "title": "Autonomous AI Agent Token Circuit Breaker: Production-Ready\u2026",
     "at": "2026-12-13T15:38:28Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
-    "at": "2026-12-13T14:36:57Z"
    }
   ],
   "Cut": [
@@ -191,16 +197,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent PII Redaction Validator & Audit Suite",
+    "at": "2026-12-13T17:20:12Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook Kit",
     "at": "2026-12-13T15:38:34Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook for EU AI Ac\u2026",
     "at": "2026-12-13T14:37:05Z"
-   },
-   {
-    "title": "Multi-Agent LLM Egress & Data Leakage Sentinel",
-    "at": "2026-12-13T13:35:30Z"
    }
   ],
   "Sieve": [
@@ -233,16 +239,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Cold Zone Refrigeration",
-    "at": "2026-12-07T17:26:35Z"
+    "title": "Lead: Tipton Davis",
+    "at": "2026-12-13T17:26:17Z"
    },
    {
-    "title": "Lead: DELTA T Heating and Cooling, LLC",
-    "at": "2026-12-07T17:26:35Z"
+    "title": "Lead: Elite Roofing & Construction",
+    "at": "2026-12-13T17:26:17Z"
    },
    {
-    "title": "Lead: Texas Summer Air & Heat",
-    "at": "2026-12-07T17:26:35Z"
+    "title": "Lead: Dependable Construction & Roofing",
+    "at": "2026-12-13T17:26:17Z"
    }
   ],
   "Jarvis": [
@@ -280,16 +286,16 @@
   "Vesper": 1752,
   "Lexicon": 1736,
   "Ultron": 1412,
-  "Reel": 1868,
+  "Reel": 1869,
   "Cut": 1701,
-  "Stage": 1709,
+  "Stage": 1710,
   "Sieve": 1851,
   "Angle": 1334,
-  "Dork Scouts": 23048,
+  "Dork Scouts": 23060,
   "Jarvis": 1229,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T16:49:12Z",
+ "last_activity": "2026-12-13T17:26:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
