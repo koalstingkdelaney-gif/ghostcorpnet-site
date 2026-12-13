@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T09:41:59.263373Z",
+ "generated_at": "2026-12-13T09:57:08.291637Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Audit-Ready Log Transformer",
+   "at": "2026-12-13T09:46:12Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Automated A\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: GhostCorpnet Gumroad Tracker",
    "text": "Filed invention: GhostCorpnet Gumroad Tracker",
    "at": "2026-12-13T05:11:48Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Snapshot CLI",
-   "text": "Filed invention: AI Agent Incident Snapshot CLI",
-   "at": "2026-12-13T02:54:10Z"
   }
  ],
  "outputs": {
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
+    "at": "2026-12-13T09:46:12Z"
+   },
+   {
     "title": "AI Agent Incident Snapshot CLI",
     "at": "2026-12-13T02:54:10Z"
    },
    {
     "title": "AI Agent SOC\u20112 & EU AI Act Evidence Pack",
     "at": "2026-12-13T01:50:48Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Log Freeze Kit",
-    "at": "2026-12-13T00:46:57Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1409,
   "Reel": 1861,
   "Cut": 1694,
-  "Stage": 1702,
+  "Stage": 1703,
   "Sieve": 1844,
   "Angle": 1327,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T09:14:44Z",
+ "last_activity": "2026-12-13T09:46:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
