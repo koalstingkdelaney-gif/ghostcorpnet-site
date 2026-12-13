@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T04:25:43.844795Z",
+ "generated_at": "2026-12-13T04:40:52.084548Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12 Log Retenti\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Retention Gap Analyzer",
+   "at": "2026-12-13T04:38:06Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend & Permissions Audit\u2026",
+   "text": "Filed invention: Agent Spend & Permissions Audit Pack",
+   "at": "2026-12-13T04:32:41Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 12 Log Gap Sca\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-13T02:53:43Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Incident Forensics Pack",
-   "text": "Filed invention: AI Agent Incident Forensics Pack",
-   "at": "2026-12-13T02:20:57Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Incident Log Freeze CLI",
    "text": "Filed invention: AI Incident Log Freeze CLI",
    "at": "2026-12-13T02:19:09Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Permission Drift Detect\u2026",
-   "text": "Filed invention: AI Agent Permission Drift Detector",
-   "at": "2026-12-13T02:17:52Z"
   },
   {
    "bot": "Sieve",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend & Permissions Audit Pack",
+    "at": "2026-12-13T04:32:41Z"
+   },
+   {
     "title": "AI Agent Permission Drift Detector",
     "at": "2026-12-13T02:17:52Z"
    },
    {
     "title": "Agent-to-Human \"Kill Switch\" Automation Kit",
     "at": "2026-12-12T21:59:32Z"
-   },
-   {
-    "title": "EU AI Act \"High-Risk\" Compliance Gap Scanner",
-    "at": "2026-12-12T20:05:51Z"
    }
   ],
   "Forge": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12 Log Retention Gap Analyzer",
+    "at": "2026-12-13T04:38:06Z"
+   },
+   {
     "title": "AI Agent Incident Forensics Pack",
     "at": "2026-12-13T02:20:57Z"
    },
    {
     "title": "EU AI Act Article 12 Log Validator",
     "at": "2026-12-13T00:15:20Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Compliance Readiness Kit",
-    "at": "2026-12-12T23:09:27Z"
    }
   ],
   "Dork Scouts": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1769,
+  "Puck": 1770,
   "Forge": 2071,
   "Vesper": 1744,
   "Lexicon": 1729,
@@ -252,12 +252,12 @@
   "Cut": 1693,
   "Stage": 1702,
   "Sieve": 1842,
-  "Angle": 1323,
+  "Angle": 1324,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T03:28:02Z",
+ "last_activity": "2026-12-13T04:38:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
