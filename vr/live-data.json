@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T18:16:20.941408Z",
+ "generated_at": "2026-12-13T18:31:31.034100Z",
  "metrics": {
   "leads_total": 24941,
   "leads_today": 12,
   "ideas_built": 438,
   "ideas_total": 613,
-  "outreach_sent_total": 1229,
-  "outreach_sent_today": 5,
+  "outreach_sent_total": 1230,
+  "outreach_sent_today": 6,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Agent Compliance Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Audit-Ready Kit",
+   "at": "2026-12-13T18:18:34Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent PII-Gate CI/\u2026",
+   "text": "Filed invention: Autonomous AI Agent PII-Gate CI/CD Integration",
+   "at": "2026-12-13T18:18:13Z"
+  },
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to legaltype.com",
+   "text": "Sent pitch to legaltype.com",
+   "at": "2026-12-13T18:16:46.168267Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI-Agent Audit-Ready Log Exporte\u2026",
@@ -48,18 +66,6 @@
    "at": "2026-12-13T17:26:17Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
-   "text": "Filed invention: Autonomous AI Agent PII Redaction Validator & Audit Suite",
-   "at": "2026-12-13T17:20:12Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent PII Redaction Validator Kit",
-   "text": "Filed invention: Agent PII Redaction Validator Kit",
-   "at": "2026-12-13T17:20:03Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
    "text": "Filed invention: Autonomous AI Agent PII Redaction Validator",
@@ -82,12 +88,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-13T16:38:38.315Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to fermi.ai",
-   "text": "Sent pitch to fermi.ai",
-   "at": "2026-12-13T16:36:20.759548Z"
   },
   {
    "bot": "Ultron",
@@ -169,16 +169,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
+    "at": "2026-12-13T18:18:13Z"
+   },
+   {
     "title": "Agent PII Redaction Validator Kit",
     "at": "2026-12-13T17:20:03Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection Testing Script",
     "at": "2026-12-13T16:17:45Z"
-   },
-   {
-    "title": "Autonomous AI Agent Token Circuit Breaker: Production-Ready\u2026",
-    "at": "2026-12-13T15:38:28Z"
    }
   ],
   "Cut": [
@@ -197,16 +197,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Agent Compliance Audit-Ready Kit",
+    "at": "2026-12-13T18:18:34Z"
+   },
+   {
     "title": "Autonomous AI Agent PII Redaction Validator & Audit Suite",
     "at": "2026-12-13T17:20:12Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook Kit",
     "at": "2026-12-13T15:38:34Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook for EU AI Ac\u2026",
-    "at": "2026-12-13T14:37:05Z"
    }
   ],
   "Sieve": [
@@ -253,16 +253,16 @@
   ],
   "Jarvis": [
    {
+    "title": "Pitch to legaltype.com",
+    "at": "2026-12-13T18:16:46.168267Z"
+   },
+   {
     "title": "Pitch to fermi.ai",
     "at": "2026-12-13T16:36:20.759548Z"
    },
    {
     "title": "Pitch to praetorian.com",
     "at": "2026-12-13T16:36:15.638422Z"
-   },
-   {
-    "title": "Pitch to trailofbits.com",
-    "at": "2026-12-13T16:36:10.315799Z"
    }
   ],
   "Google Geek Crew": [
@@ -286,16 +286,16 @@
   "Vesper": 1752,
   "Lexicon": 1737,
   "Ultron": 1412,
-  "Reel": 1869,
+  "Reel": 1870,
   "Cut": 1702,
-  "Stage": 1710,
+  "Stage": 1711,
   "Sieve": 1852,
   "Angle": 1335,
   "Dork Scouts": 23060,
-  "Jarvis": 1229,
+  "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T17:51:38Z",
+ "last_activity": "2026-12-13T18:18:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
