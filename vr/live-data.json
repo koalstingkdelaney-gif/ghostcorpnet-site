@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T14:34:12.178214Z",
+ "generated_at": "2026-12-13T14:49:20.274840Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook for EU AI Act Compliance",
+   "at": "2026-12-13T14:37:05Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guard Middleware",
+   "at": "2026-12-13T14:36:57Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Attestation & D\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: Multi-Agent Token Leakage & API\u2026",
    "text": "Filed invention: Multi-Agent Token Leakage & API Cost Circuit Breaker Blueprint",
    "at": "2026-12-13T14:05:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Egress & Data Le\u2026",
-   "text": "Filed invention: Multi-Agent LLM Egress & Data Leakage Sentinel",
-   "at": "2026-12-13T13:35:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
-   "at": "2026-12-13T13:35:23Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
+    "at": "2026-12-13T14:36:57Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
     "at": "2026-12-13T13:35:23Z"
    },
    {
     "title": "EU AI Act Article 12 Local-Execution Audit Transformer Kit",
     "at": "2026-12-13T12:40:00Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log-to-Audit Transformer Kit",
-    "at": "2026-12-13T11:45:46Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook for EU AI Ac\u2026",
+    "at": "2026-12-13T14:37:05Z"
+   },
+   {
     "title": "Multi-Agent LLM Egress & Data Leakage Sentinel",
     "at": "2026-12-13T13:35:30Z"
    },
    {
     "title": "EU AI Act Article 12 Incident Response Playbook for Agent-D\u2026",
     "at": "2026-12-13T12:40:08Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
-    "at": "2026-12-13T11:45:52Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1749,
   "Lexicon": 1734,
   "Ultron": 1412,
-  "Reel": 1865,
+  "Reel": 1866,
   "Cut": 1698,
-  "Stage": 1707,
+  "Stage": 1708,
   "Sieve": 1848,
   "Angle": 1331,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T14:26:07Z",
+ "last_activity": "2026-12-13T14:37:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
