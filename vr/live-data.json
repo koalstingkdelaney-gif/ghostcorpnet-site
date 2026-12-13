@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T02:12:15.391035Z",
+ "generated_at": "2026-12-13T02:31:42.972583Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Forensics Pack",
+   "text": "Filed invention: AI Agent Incident Forensics Pack",
+   "at": "2026-12-13T02:20:57Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Incident Log Freeze CLI",
+   "text": "Filed invention: AI Incident Log Freeze CLI",
+   "at": "2026-12-13T02:19:09Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Permission Drift Detect\u2026",
+   "text": "Filed invention: AI Agent Permission Drift Detector",
+   "at": "2026-12-13T02:17:52Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent SOC\u20112 & EU AI Act Evide\u2026",
@@ -42,18 +60,6 @@
    "at": "2026-12-13T01:17:18Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Validator",
-   "at": "2026-12-13T00:15:20Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response & Log\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
-   "at": "2026-12-13T00:14:27Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Continuous Compliance M\u2026",
    "text": "Filed invention: AI Agent Continuous Compliance Monitoring Platform",
@@ -64,16 +70,14 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook & Automation Kit",
    "at": "2026-12-12T23:42:09Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Human \"Kill Switch\" Aut\u2026",
-   "text": "Filed invention: Agent-to-Human \"Kill Switch\" Automation Kit",
-   "at": "2026-12-12T21:59:32Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Permission Drift Detector",
+    "at": "2026-12-13T02:17:52Z"
+   },
    {
     "title": "Agent-to-Human \"Kill Switch\" Automation Kit",
     "at": "2026-12-12T21:59:32Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act \"High-Risk\" Compliance Gap Scanner",
     "at": "2026-12-12T20:05:51Z"
-   },
-   {
-    "title": "AI Agent Liability Risk-Calculator",
-    "at": "2026-12-12T18:01:05Z"
    }
   ],
   "Forge": [
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Incident Log Freeze CLI",
+    "at": "2026-12-13T02:19:09Z"
+   },
+   {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T00:14:27Z"
    },
    {
     "title": "Agent Cost Capper CLI",
     "at": "2026-12-12T22:00:30Z"
-   },
-   {
-    "title": "SOC2 AI-Agent Evidence Mapping Kit",
-    "at": "2026-12-12T21:11:11Z"
    }
   ],
   "Lexicon": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Incident Forensics Pack",
+    "at": "2026-12-13T02:20:57Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log Validator",
     "at": "2026-12-13T00:15:20Z"
    },
    {
     "title": "AI Agent EU AI Act Compliance Readiness Kit",
     "at": "2026-12-12T23:09:27Z"
-   },
-   {
-    "title": "Agent-Audit SOC2 Evidence Packager",
-    "at": "2026-12-12T22:00:53Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1768,
+  "Puck": 1769,
   "Forge": 2071,
-  "Vesper": 1743,
+  "Vesper": 1744,
   "Lexicon": 1728,
   "Ultron": 1406,
   "Reel": 1859,
   "Cut": 1692,
   "Stage": 1701,
   "Sieve": 1842,
-  "Angle": 1322,
+  "Angle": 1323,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T01:50:48Z",
+ "last_activity": "2026-12-13T02:20:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
