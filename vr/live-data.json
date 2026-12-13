@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T03:17:35.395324Z",
+ "generated_at": "2026-12-13T03:32:46.966413Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Log Gap Sca\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Gap Scanner",
+   "at": "2026-12-13T03:28:02Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Logging Gap\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Logging Gap Audit (Self-Serve)",
+   "at": "2026-12-13T03:26:02Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Snapshot CLI",
@@ -48,22 +60,10 @@
    "at": "2026-12-13T01:18:41Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Agent SOC\u20112 Evidence CLI",
-   "text": "Filed invention: AI Agent SOC\u20112 Evidence CLI",
-   "at": "2026-12-13T01:18:24Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident Response & Log\u2026",
    "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
    "at": "2026-12-13T01:17:38Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response & Log\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
-   "at": "2026-12-13T01:17:18Z"
   },
   {
    "bot": "Ultron",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 12 Logging Gap Audit (Self-Serve)",
+    "at": "2026-12-13T03:26:02Z"
+   },
+   {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T01:17:18Z"
    },
    {
     "title": "Agent-Audit Log Integrity Verifier",
     "at": "2026-12-12T21:59:50Z"
-   },
-   {
-    "title": "EU AI Act \"High-Risk\" Compliance Gap Assessment Kit",
-    "at": "2026-12-12T21:10:52Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Log Gap Scanner",
+    "at": "2026-12-13T03:28:02Z"
+   },
+   {
     "title": "AI Agent SOC\u20112 Evidence CLI",
     "at": "2026-12-13T01:18:24Z"
    },
    {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T00:14:47Z"
-   },
-   {
-    "title": "AI Agent Governance Blueprint Kit",
-    "at": "2026-12-12T23:08:58Z"
    }
   ],
   "Stage": [
@@ -246,10 +246,10 @@
   "Puck": 1769,
   "Forge": 2071,
   "Vesper": 1744,
-  "Lexicon": 1728,
+  "Lexicon": 1729,
   "Ultron": 1406,
   "Reel": 1860,
-  "Cut": 1692,
+  "Cut": 1693,
   "Stage": 1702,
   "Sieve": 1842,
   "Angle": 1323,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T02:54:10Z",
+ "last_activity": "2026-12-13T03:28:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
