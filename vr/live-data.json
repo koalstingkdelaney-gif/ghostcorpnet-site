@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T20:22:59.439639Z",
+ "generated_at": "2026-12-13T20:38:09.548101Z",
  "metrics": {
   "leads_total": 24941,
   "leads_today": 12,
@@ -8,9 +8,45 @@
   "ideas_total": 613,
   "outreach_sent_total": 1230,
   "outreach_sent_today": 6,
-  "micro_drafts_total": 1442
+  "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent EU AI Act Audit Trail\u2026",
+   "text": "Filed invention: LLM Agent EU AI Act Audit Trail Generator",
+   "at": "2026-12-13T20:27:03Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Kit",
+   "text": "Filed invention: AI Agent Incident Response Kit",
+   "at": "2026-12-13T20:26:55Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend-Limit Calculator",
+   "text": "Filed invention: AI Agent Spend-Limit Calculator",
+   "at": "2026-12-13T20:25:33Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Failure Forensics Kit",
+   "text": "Filed invention: Agent Failure Forensics Kit",
+   "at": "2026-12-13T20:25:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Ops Compliance Audit Frame\u2026",
+   "text": "Filed invention: Agent-Ops Compliance Audit Framework",
+   "at": "2026-12-13T20:24:39Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Toolk\u2026",
+   "text": "Filed invention: AI Agent Incident Response Toolkit",
+   "at": "2026-12-13T20:24:09Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: Agent\u2011Ops Incident Response Kit",
@@ -30,46 +66,10 @@
    "at": "2026-12-13T19:52:07Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Ops Shadow-Dependency Reme\u2026",
-   "text": "Filed invention: Agent-Ops Shadow-Dependency Remediation Suite",
-   "at": "2026-12-13T19:51:59Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Ops PII-Blocker & Complian\u2026",
-   "text": "Filed invention: Agent-Ops PII-Blocker & Compliance Ledger",
-   "at": "2026-12-13T19:51:52Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent\u2011Ops Compliance Bundle: Rea\u2026",
-   "text": "Filed invention: Agent\u2011Ops Compliance Bundle: Real\u2011time PII Scrubber & EU AI Act Audit Trail Generator",
-   "at": "2026-12-13T19:51:31Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Ops Shadow-Dependency Scan\u2026",
-   "text": "Filed invention: Agent-Ops Shadow-Dependency Scanner",
-   "at": "2026-12-13T19:51:17Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent-Ops Runtime PII-Scrubber &\u2026",
    "text": "Filed invention: Agent-Ops Runtime PII-Scrubber & CI/CD Gate",
    "at": "2026-12-13T19:20:28Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Ops Automated SOC2 Evidenc\u2026",
-   "text": "Filed invention: Agent-Ops Automated SOC2 Evidence Collector",
-   "at": "2026-12-13T18:49:07Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Data-Leak Post-Mortem G\u2026",
-   "text": "Filed invention: AI Agent Data-Leak Post-Mortem Generator",
-   "at": "2026-12-13T18:48:50Z"
   },
   {
    "bot": "Jarvis",
@@ -99,19 +99,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Toolkit",
+    "at": "2026-12-13T20:24:09Z"
+   },
+   {
     "title": "AI Agent Data-Leak Post-Mortem Generator",
     "at": "2026-12-13T18:48:50Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection Telemetry & Alert Kit",
     "at": "2026-12-13T16:48:20Z"
-   },
-   {
-    "title": "Autonomous AI Agent Vulnerability Disclosure Policy & Bug B\u2026",
-    "at": "2026-12-13T15:07:19Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent Failure Forensics Kit",
+    "at": "2026-12-13T20:25:15Z"
+   },
    {
     "title": "Agent\u2011Ops Compliance Bundle: Real\u2011time PII Scrubber & EU AI\u2026",
     "at": "2026-12-13T19:51:31Z"
@@ -119,13 +123,13 @@
    {
     "title": "Agent-Ops Incident Response Playbook Bundle",
     "at": "2026-12-13T18:49:03Z"
-   },
-   {
-    "title": "EU AI Act Agent-Transparency Compliance Kit",
-    "at": "2026-12-13T17:51:01Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Spend-Limit Calculator",
+    "at": "2026-12-13T20:25:33Z"
+   },
    {
     "title": "Agent-Ops Automated SOC2 Evidence Collector",
     "at": "2026-12-13T18:49:07Z"
@@ -133,13 +137,13 @@
    {
     "title": "Autonomous AI Agent PII Redaction Validator",
     "at": "2026-12-13T16:48:44Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII Redaction Middleware for Go",
-    "at": "2026-12-13T16:09:12Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-Ops Compliance Audit Framework",
+    "at": "2026-12-13T20:24:39Z"
+   },
    {
     "title": "Agent-Ops Shadow-Dependency Scanner",
     "at": "2026-12-13T19:51:17Z"
@@ -147,10 +151,6 @@
    {
     "title": "Autonomous AI Agent CI/CD Compliance Gatekeeper",
     "at": "2026-12-13T17:50:52Z"
-   },
-   {
-    "title": "Autonomous AI Agent Multi-Tenant Data Isolation Verifier",
-    "at": "2026-12-13T16:09:00Z"
    }
   ],
   "Ultron": [
@@ -183,16 +183,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Kit",
+    "at": "2026-12-13T20:26:55Z"
+   },
+   {
     "title": "Agent-Ops PII-Blocker & Compliance Ledger",
     "at": "2026-12-13T19:51:52Z"
    },
    {
     "title": "AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T18:49:20Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
-    "at": "2026-12-13T17:51:20Z"
    }
   ],
   "Stage": [
@@ -211,16 +211,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Agent EU AI Act Audit Trail Generator",
+    "at": "2026-12-13T20:27:03Z"
+   },
+   {
     "title": "Agent-Ops Shadow-Dependency Remediation Suite",
     "at": "2026-12-13T19:51:59Z"
    },
    {
     "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T18:49:32Z"
-   },
-   {
-    "title": "Agent-to-SIEM Compliance Bridge",
-    "at": "2026-12-13T17:51:27Z"
    }
   ],
   "Angle": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1777,
-  "Forge": 2084,
-  "Vesper": 1753,
-  "Lexicon": 1738,
+  "Puck": 1778,
+  "Forge": 2085,
+  "Vesper": 1754,
+  "Lexicon": 1739,
   "Ultron": 1413,
   "Reel": 1872,
-  "Cut": 1704,
+  "Cut": 1705,
   "Stage": 1712,
-  "Sieve": 1854,
+  "Sieve": 1855,
   "Angle": 1337,
   "Dork Scouts": 23060,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T20:19:00Z",
+ "last_activity": "2026-12-13T20:27:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
