@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T04:56:01.834990Z",
+ "generated_at": "2026-12-13T05:11:09.096508Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Vendor Risk Dossier Generator",
+   "text": "Filed invention: AI Vendor Risk Dossier Generator",
+   "at": "2026-12-13T05:08:38Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Log Retenti\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Incident Response & Log\u2026",
    "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
    "at": "2026-12-13T01:17:38Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Continuous Compliance M\u2026",
-   "text": "Filed invention: AI Agent Continuous Compliance Monitoring Platform",
-   "at": "2026-12-13T00:00:23Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Vendor Risk Dossier Generator",
+    "at": "2026-12-13T05:08:38Z"
+   },
+   {
     "title": "AI Agent Continuous Compliance Monitoring Platform",
     "at": "2026-12-13T00:00:23Z"
    },
    {
     "title": "Agent IAM Broker",
     "at": "2026-12-12T22:25:25Z"
-   },
-   {
-    "title": "Agent Runtime Attestation Gateway",
-    "at": "2026-12-12T21:35:43Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2071,
   "Vesper": 1744,
   "Lexicon": 1729,
-  "Ultron": 1406,
+  "Ultron": 1407,
   "Reel": 1860,
   "Cut": 1693,
   "Stage": 1702,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T04:38:06Z",
+ "last_activity": "2026-12-13T05:08:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
