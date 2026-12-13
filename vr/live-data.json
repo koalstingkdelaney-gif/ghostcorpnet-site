@@ -1,16 +1,34 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T16:31:10.642525Z",
+ "generated_at": "2026-12-13T16:46:26.273646Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
   "ideas_built": 438,
   "ideas_total": 613,
-  "outreach_sent_total": 1224,
-  "outreach_sent_today": 0,
+  "outreach_sent_total": 1229,
+  "outreach_sent_today": 5,
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261213-019",
+   "text": "Filed lead brief LD-20261213-019",
+   "at": "2026-12-13T16:44:31.894820Z"
+  },
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-13T16:38:38.315Z"
+  },
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to fermi.ai",
+   "text": "Sent pitch to fermi.ai",
+   "at": "2026-12-13T16:36:20.759548Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
@@ -229,16 +247,30 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to kyladuffy.com",
-    "at": "2026-12-07T14:41:36.866537Z"
+    "title": "Pitch to fermi.ai",
+    "at": "2026-12-13T16:36:20.759548Z"
    },
    {
-    "title": "Pitch to busybudgeter.com",
-    "at": "2026-12-07T14:41:33.886605Z"
+    "title": "Pitch to praetorian.com",
+    "at": "2026-12-13T16:36:15.638422Z"
    },
    {
-    "title": "Pitch to gmail.com",
-    "at": "2026-12-07T14:41:30.702044Z"
+    "title": "Pitch to trailofbits.com",
+    "at": "2026-12-13T16:36:10.315799Z"
+   }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261213-019",
+    "at": "2026-12-13T16:44:31.894820Z"
+   },
+   {
+    "title": "Brief LD-20261213-018",
+    "at": "2026-12-13T16:44:31.894820Z"
+   },
+   {
+    "title": "Brief LD-20261213-017",
+    "at": "2026-12-13T16:44:31.894820Z"
    }
   ]
  },
@@ -254,10 +286,10 @@
   "Sieve": 1850,
   "Angle": 1333,
   "Dork Scouts": 23048,
-  "Jarvis": 1224,
-  "Google Geek Crew": 1395
+  "Jarvis": 1229,
+  "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T16:17:45Z",
+ "last_activity": "2026-12-13T16:44:31.894820Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
