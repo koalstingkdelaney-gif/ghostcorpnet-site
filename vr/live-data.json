@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T11:57:35.539753Z",
+ "generated_at": "2026-12-13T12:22:31.357841Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12 Log-to-Audi\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log-to-Audit Transformer Kit",
+   "at": "2026-12-13T12:09:33Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12 Local-Execu\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Local-Execution Audit Transformer",
+   "at": "2026-12-13T12:09:28Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 12 Local-Execu\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Local-Execution Audit Transformer",
+   "at": "2026-12-13T12:09:22Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 12 Local-Execu\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Local-Execution Audit Transformer",
+   "at": "2026-12-13T12:09:02Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 12 Automated A\u2026",
@@ -30,40 +54,16 @@
    "at": "2026-12-13T11:25:44Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12 Production\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Production Log Formatter & Audit Trail Kit",
-   "at": "2026-12-13T11:15:10Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 12 Log-to-Audi\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log-to-Audit Transformer",
-   "at": "2026-12-13T11:15:02Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 10 Data Govern\u2026",
    "text": "Filed invention: EU AI Act Article 10 Data Governance Dataset Sanitizer Kit",
    "at": "2026-12-13T11:14:54Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Access Contr\u2026",
-   "text": "Filed invention: Autonomous AI Agent Access Control & Scope Minimization Kit",
-   "at": "2026-12-13T11:14:51Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Multi-Agent LLM Sandbox Escape &\u2026",
    "text": "Filed invention: Multi-Agent LLM Sandbox Escape & Privilege Escalation Detection Kit",
    "at": "2026-12-13T11:14:37Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Audit-Ready Log Transformer",
-   "at": "2026-12-13T10:13:44Z"
   },
   {
    "bot": "Lexicon",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 12 Local-Execution Audit Transformer",
+    "at": "2026-12-13T12:09:02Z"
+   },
+   {
     "title": "Autonomous AI Agent Access Control & Scope Minimization Kit",
     "at": "2026-12-13T11:14:51Z"
    },
    {
     "title": "Production-Ready Agent Cost Circuit Breaker Middleware",
     "at": "2026-12-13T10:13:03Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Token Circuit Breaker Kit",
-    "at": "2026-12-13T09:14:14Z"
    }
   ],
   "Vesper": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 12 Local-Execution Audit Transformer",
+    "at": "2026-12-13T12:09:22Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log-to-Audit Transformer",
     "at": "2026-12-13T11:15:02Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook & Runbook Kit for AI T\u2026",
     "at": "2026-12-13T08:12:52Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Gap Scanner",
-    "at": "2026-12-13T03:28:02Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12 Local-Execution Audit Transformer",
+    "at": "2026-12-13T12:09:28Z"
+   },
+   {
     "title": "EU AI Act Article 12 Production Log Formatter & Audit Trail\u2026",
     "at": "2026-12-13T11:15:10Z"
    },
    {
     "title": "Multi-Agent LLM Budget & Rate-Limit Circuit Breaker Kit",
     "at": "2026-12-13T08:12:59Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-13T05:51:28Z"
    }
   ],
   "Angle": [
+   {
+    "title": "EU AI Act Article 12 Log-to-Audit Transformer Kit",
+    "at": "2026-12-13T12:09:33Z"
+   },
    {
     "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
     "at": "2026-12-13T10:13:44Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
     "at": "2026-12-13T09:14:44Z"
-   },
-   {
-    "title": "EU AI Act Article 12 LlamaIndex Audit Prep Kit",
-    "at": "2026-12-13T08:13:06Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1773,
-  "Forge": 2075,
+  "Forge": 2076,
   "Vesper": 1748,
   "Lexicon": 1732,
   "Ultron": 1411,
   "Reel": 1863,
-  "Cut": 1695,
+  "Cut": 1696,
   "Stage": 1705,
-  "Sieve": 1845,
-  "Angle": 1328,
+  "Sieve": 1846,
+  "Angle": 1329,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T11:45:52Z",
+ "last_activity": "2026-12-13T12:09:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
