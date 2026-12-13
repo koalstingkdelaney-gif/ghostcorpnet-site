@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T10:26:40.728585Z",
+ "generated_at": "2026-12-13T10:41:48.538919Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Runtime Compliance Fabric",
+   "text": "Filed invention: Agent Runtime Compliance Fabric",
+   "at": "2026-12-13T10:37:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Automated A\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook & Runbook Kit for AI Team Leads",
    "at": "2026-12-13T08:12:52Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: CI-Native Audit Evidence Generat\u2026",
-   "text": "Filed invention: CI-Native Audit Evidence Generator",
-   "at": "2026-12-13T07:38:28Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Runtime Compliance Fabric",
+    "at": "2026-12-13T10:37:40Z"
+   },
+   {
     "title": "CI-Native Audit Evidence Generator",
     "at": "2026-12-13T07:38:28Z"
    },
    {
     "title": "Agent Compliance Evidence Stream",
     "at": "2026-12-13T05:59:29Z"
-   },
-   {
-    "title": "AI Vendor Risk Dossier Generator",
-    "at": "2026-12-13T05:08:38Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2074,
   "Vesper": 1747,
   "Lexicon": 1732,
-  "Ultron": 1409,
+  "Ultron": 1410,
   "Reel": 1861,
   "Cut": 1694,
   "Stage": 1703,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T10:13:44Z",
+ "last_activity": "2026-12-13T10:37:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
