@@ -1,0 +1,18 @@
+{
+  "name": "ghostcorpnet",
+  "short_name": "ghostcorpnet",
+  "description": "Governed Agent Mesh Playbook — Free + $29",
+  "start_url": "/",
+  "scope": "/",
+  "display": "minimal-ui",
+  "background_color": "#0f0e0d",
+  "theme_color": "#0f0e0d",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
