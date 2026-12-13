@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T05:11:09.096508Z",
+ "generated_at": "2026-12-13T05:26:19.846757Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: GhostCorpnet Gumroad Tracker",
+   "text": "Filed invention: GhostCorpnet Gumroad Tracker",
+   "at": "2026-12-13T05:11:48Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Vendor Risk Dossier Generator",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Incident Snapshot CLI",
    "text": "Filed invention: AI Agent Incident Snapshot CLI",
    "at": "2026-12-13T02:54:10Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Cut EU AI Act Incident Response\u2026",
-   "text": "Filed invention: Cut EU AI Act Incident Response Playbook for Agent-Deploying Teams",
-   "at": "2026-12-13T02:53:43Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "GhostCorpnet Gumroad Tracker",
+    "at": "2026-12-13T05:11:48Z"
+   },
+   {
     "title": "Cut EU AI Act Incident Response Playbook for Agent-Deployin\u2026",
     "at": "2026-12-13T02:53:43Z"
    },
    {
     "title": "AI Agent Incident Response Playbook & Automation Kit",
     "at": "2026-12-12T23:42:09Z"
-   },
-   {
-    "title": "Agent Cost Capper CLI",
-    "at": "2026-12-12T22:34:26Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1744,
   "Lexicon": 1729,
   "Ultron": 1407,
-  "Reel": 1860,
+  "Reel": 1861,
   "Cut": 1693,
   "Stage": 1702,
   "Sieve": 1842,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T05:08:38Z",
+ "last_activity": "2026-12-13T05:11:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
