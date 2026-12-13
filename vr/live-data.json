@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T22:09:02.059519Z",
+ "generated_at": "2026-12-13T22:23:20.340453Z",
  "metrics": {
-  "leads_total": 24941,
-  "leads_today": 12,
+  "leads_total": 24946,
+  "leads_today": 17,
   "ideas_built": 438,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Agent Evidence Pack",
+   "text": "Filed invention: EU AI Act Agent Evidence Pack",
+   "at": "2026-12-13T22:21:47Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: Agent Guardrail Audit Kit",
@@ -46,12 +52,6 @@
    "label": "Filed: Agent-Ops Compliance Audit Frame\u2026",
    "text": "Filed invention: Agent-Ops Compliance Audit Framework",
    "at": "2026-12-13T20:24:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent\u2011Ops Incident Response Kit",
-   "text": "Filed invention: Agent\u2011Ops Incident Response Kit",
-   "at": "2026-12-13T20:19:00Z"
   },
   {
    "bot": "Ultron",
@@ -169,16 +169,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Agent Evidence Pack",
+    "at": "2026-12-13T22:21:47Z"
+   },
+   {
     "title": "Agent\u2011Ops Incident Response Kit",
     "at": "2026-12-13T20:19:00Z"
    },
    {
     "title": "AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T19:20:16Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
-    "at": "2026-12-13T18:18:13Z"
    }
   ],
   "Cut": [
@@ -286,7 +286,7 @@
   "Vesper": 1754,
   "Lexicon": 1739,
   "Ultron": 1413,
-  "Reel": 1872,
+  "Reel": 1873,
   "Cut": 1705,
   "Stage": 1712,
   "Sieve": 1855,
@@ -295,7 +295,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T21:38:55Z",
+ "last_activity": "2026-12-13T22:21:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
