@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T00:10:54.007101Z",
+ "generated_at": "2026-12-13T00:26:12.666154Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Validator",
+   "at": "2026-12-13T00:15:20Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response & Log\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
+   "at": "2026-12-13T00:14:47Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Incident Response & Log\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
+   "at": "2026-12-13T00:14:27Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Permission & Spend Trac\u2026",
+   "text": "Filed invention: AI Agent Permission & Spend Tracker Kit",
+   "at": "2026-12-13T00:13:55Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Continuous Compliance M\u2026",
@@ -30,34 +54,10 @@
    "at": "2026-12-12T23:42:09Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent EU AI Act Compliance Re\u2026",
-   "text": "Filed invention: AI Agent EU AI Act Compliance Readiness Kit",
-   "at": "2026-12-12T23:09:27Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Audit Trail Packager",
    "text": "Filed invention: AI Agent Audit Trail Packager",
    "at": "2026-12-12T23:09:16Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Governance Blueprint Kit",
-   "text": "Filed invention: AI Agent Governance Blueprint Kit",
-   "at": "2026-12-12T23:08:58Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Cost Capper CLI",
-   "text": "Filed invention: Agent Cost Capper CLI",
-   "at": "2026-12-12T22:00:30Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Spend Circuit Breaker",
-   "text": "Filed invention: Agent-Spend Circuit Breaker",
-   "at": "2026-12-12T22:00:25Z"
   },
   {
    "bot": "Lexicon",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Permission & Spend Tracker Kit",
+    "at": "2026-12-13T00:13:55Z"
+   },
+   {
     "title": "Agent-Spend Circuit Breaker",
     "at": "2026-12-12T22:00:25Z"
    },
    {
     "title": "Agent-to-Audit Evidence Mapping Kit",
     "at": "2026-12-12T21:11:03Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-    "at": "2026-12-12T20:08:27Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Incident Response & Log Freeze Kit",
+    "at": "2026-12-13T00:14:27Z"
+   },
    {
     "title": "Agent Cost Capper CLI",
     "at": "2026-12-12T22:00:30Z"
@@ -109,10 +113,6 @@
    {
     "title": "SOC2 AI-Agent Evidence Mapping Kit",
     "at": "2026-12-12T21:11:11Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Audit-Ready\" Runtime Wrapper",
-    "at": "2026-12-12T20:08:34Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response & Log Freeze Kit",
+    "at": "2026-12-13T00:14:47Z"
+   },
+   {
     "title": "AI Agent Governance Blueprint Kit",
     "at": "2026-12-12T23:08:58Z"
    },
    {
     "title": "Agent-Audit Log Integrity Verifier",
     "at": "2026-12-12T21:11:20Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Kill-Switch\" Compliance Kit",
-    "at": "2026-12-12T20:08:53Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12 Log Validator",
+    "at": "2026-12-13T00:15:20Z"
+   },
+   {
     "title": "AI Agent EU AI Act Compliance Readiness Kit",
     "at": "2026-12-12T23:09:27Z"
    },
    {
     "title": "Agent-Audit SOC2 Evidence Packager",
     "at": "2026-12-12T22:00:53Z"
-   },
-   {
-    "title": "AI Agent Incident Response \"Fire Drill\" Playbook",
-    "at": "2026-12-12T21:11:40Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1768,
-  "Forge": 2069,
-  "Vesper": 1742,
+  "Forge": 2070,
+  "Vesper": 1743,
   "Lexicon": 1727,
   "Ultron": 1406,
   "Reel": 1859,
-  "Cut": 1690,
+  "Cut": 1691,
   "Stage": 1699,
   "Sieve": 1841,
-  "Angle": 1321,
+  "Angle": 1322,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T00:00:23Z",
+ "last_activity": "2026-12-13T00:15:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
