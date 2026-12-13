@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T16:15:54.008331Z",
+ "generated_at": "2026-12-13T16:31:10.642525Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Testing Script",
+   "at": "2026-12-13T16:17:45Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent SOC2 Type II\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook Kit",
    "at": "2026-12-13T15:38:34Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Token Circui\u2026",
-   "text": "Filed invention: Autonomous AI Agent Token Circuit Breaker: Production-Ready Go Middleware",
-   "at": "2026-12-13T15:38:28Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Prompt Injection Testing Script",
+    "at": "2026-12-13T16:17:45Z"
+   },
+   {
     "title": "Autonomous AI Agent Token Circuit Breaker: Production-Ready\u2026",
     "at": "2026-12-13T15:38:28Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
     "at": "2026-12-13T14:36:57Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
-    "at": "2026-12-13T13:35:23Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1751,
   "Lexicon": 1736,
   "Ultron": 1412,
-  "Reel": 1867,
+  "Reel": 1868,
   "Cut": 1700,
   "Stage": 1709,
   "Sieve": 1850,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T16:09:30Z",
+ "last_activity": "2026-12-13T16:17:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
