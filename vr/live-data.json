@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T01:11:39.785848Z",
+ "generated_at": "2026-12-13T01:26:47.624182Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Transparency Record Ge\u2026",
+   "text": "Filed invention: EU AI Act Transparency Record Generator",
+   "at": "2026-12-13T01:18:41Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent SOC\u20112 Evidence CLI",
+   "text": "Filed invention: AI Agent SOC\u20112 Evidence CLI",
+   "at": "2026-12-13T01:18:24Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response & Log\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
+   "at": "2026-12-13T01:17:38Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response & Log\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
+   "at": "2026-12-13T01:17:18Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response & Log\u2026",
@@ -24,22 +48,10 @@
    "at": "2026-12-13T00:15:20Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response & Log\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
-   "at": "2026-12-13T00:14:47Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response & Log\u2026",
    "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
    "at": "2026-12-13T00:14:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Permission & Spend Trac\u2026",
-   "text": "Filed invention: AI Agent Permission & Spend Tracker Kit",
-   "at": "2026-12-13T00:13:55Z"
   },
   {
    "bot": "Ultron",
@@ -52,18 +64,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook & Automation Kit",
    "at": "2026-12-12T23:42:09Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Audit Trail Packager",
-   "text": "Filed invention: AI Agent Audit Trail Packager",
-   "at": "2026-12-12T23:09:16Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Audit Log Integrity Verifi\u2026",
-   "text": "Filed invention: Agent-Audit Log Integrity Verifier",
-   "at": "2026-12-12T21:59:50Z"
   },
   {
    "bot": "Puck",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response & Log Freeze Kit",
+    "at": "2026-12-13T01:17:38Z"
+   },
+   {
     "title": "AI Agent Permission & Spend Tracker Kit",
     "at": "2026-12-13T00:13:55Z"
    },
    {
     "title": "Agent-Spend Circuit Breaker",
     "at": "2026-12-12T22:00:25Z"
-   },
-   {
-    "title": "Agent-to-Audit Evidence Mapping Kit",
-    "at": "2026-12-12T21:11:03Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Incident Response & Log Freeze Kit",
+    "at": "2026-12-13T01:17:18Z"
+   },
+   {
     "title": "Agent-Audit Log Integrity Verifier",
     "at": "2026-12-12T21:59:50Z"
    },
    {
     "title": "EU AI Act \"High-Risk\" Compliance Gap Assessment Kit",
     "at": "2026-12-12T21:10:52Z"
-   },
-   {
-    "title": "SOC2 AI Agent Evidence Readiness Pack",
-    "at": "2026-12-12T20:08:10Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent SOC\u20112 Evidence CLI",
+    "at": "2026-12-13T01:18:24Z"
+   },
+   {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T00:14:47Z"
    },
    {
     "title": "AI Agent Governance Blueprint Kit",
     "at": "2026-12-12T23:08:58Z"
-   },
-   {
-    "title": "Agent-Audit Log Integrity Verifier",
-    "at": "2026-12-12T21:11:20Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Transparency Record Generator",
+    "at": "2026-12-13T01:18:41Z"
+   },
+   {
     "title": "AI Agent Audit Trail Packager",
     "at": "2026-12-12T23:09:16Z"
    },
    {
     "title": "EU AI Act Agent-Transparency Compliance Kit",
     "at": "2026-12-12T22:00:49Z"
-   },
-   {
-    "title": "AI Agent SOC2 Readiness Scoping Calculator",
-    "at": "2026-12-12T21:11:31Z"
    }
   ],
   "Angle": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1768,
-  "Forge": 2070,
+  "Forge": 2071,
   "Vesper": 1743,
-  "Lexicon": 1727,
+  "Lexicon": 1728,
   "Ultron": 1406,
   "Reel": 1859,
-  "Cut": 1691,
+  "Cut": 1692,
   "Stage": 1700,
-  "Sieve": 1841,
+  "Sieve": 1842,
   "Angle": 1322,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T00:46:57Z",
+ "last_activity": "2026-12-13T01:18:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
