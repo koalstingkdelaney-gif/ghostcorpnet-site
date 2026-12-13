@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T15:04:30.203791Z",
+ "generated_at": "2026-12-13T15:19:39.206704Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,48 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Token Circui\u2026",
+   "text": "Filed invention: Autonomous AI Agent Token Circuit Breaker: Production-Ready Go Middleware",
+   "at": "2026-12-13T15:07:54Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 12: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 12: Automated Incident Response & Logging Logbook for AI Agents",
+   "at": "2026-12-13T15:07:51Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guard Middleware",
+   "at": "2026-12-13T15:07:43Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guard Middleware",
+   "at": "2026-12-13T15:07:36Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Cost & Token\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost & Token Guardrail Middleware",
+   "at": "2026-12-13T15:07:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Automated L\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Automated Logging & Audit Trail Pack",
+   "at": "2026-12-13T15:07:24Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Vulnerabilit\u2026",
+   "text": "Filed invention: Autonomous AI Agent Vulnerability Disclosure Policy & Bug Bounty Scope Template",
+   "at": "2026-12-13T15:07:19Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
@@ -28,52 +70,14 @@
    "label": "Filed: AI Agent Runtime Attestation & D\u2026",
    "text": "Filed invention: AI Agent Runtime Attestation & Drift Enforcement Gateway",
    "at": "2026-12-13T14:26:07Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Mid-Market SaaS SOC2 AI-Agent Ev\u2026",
-   "text": "Filed invention: Mid-Market SaaS SOC2 AI-Agent Evidence Collection Kit",
-   "at": "2026-12-13T14:06:28Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guard Middleware",
-   "at": "2026-12-13T14:06:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Defense Kit",
-   "at": "2026-12-13T14:06:16Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production-Ready Agent Token & C\u2026",
-   "text": "Filed invention: Production-Ready Agent Token & Cost Circuit Breaker Middleware",
-   "at": "2026-12-13T14:06:02Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Multi-Agent Token Leakage & API\u2026",
-   "text": "Filed invention: Multi-Agent Token Leakage & API Cost Circuit Breaker Blueprint",
-   "at": "2026-12-13T14:05:52Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent Circuit Breaker & Fa\u2026",
-   "text": "Filed invention: Multi-Agent Circuit Breaker & Fallback Architecture Blueprint",
-   "at": "2026-12-13T13:10:41Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leakage & Data Exfiltration Preventer",
-   "at": "2026-12-13T13:10:24Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent Vulnerability Disclosure Policy & Bug B\u2026",
+    "at": "2026-12-13T15:07:19Z"
+   },
    {
     "title": "Multi-Agent LLM Token Leakage & Data Exfiltration Preventer",
     "at": "2026-12-13T13:10:24Z"
@@ -81,13 +85,13 @@
    {
     "title": "Multi-Agent LLM Sandbox Escape & Privilege Escalation Detec\u2026",
     "at": "2026-12-13T11:14:37Z"
-   },
-   {
-    "title": "Agent Permission Drift Analyzer",
-    "at": "2026-12-13T07:02:36Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Cost & Token Guardrail Middleware",
+    "at": "2026-12-13T15:07:33Z"
+   },
    {
     "title": "Production-Ready Agent Token & Cost Circuit Breaker Middlew\u2026",
     "at": "2026-12-13T14:06:02Z"
@@ -95,13 +99,13 @@
    {
     "title": "Autonomous AI Agent Cost & Token Budget Enforcement Middlew\u2026",
     "at": "2026-12-13T13:10:38Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Local-Execution Audit Transformer",
-    "at": "2026-12-13T12:09:02Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
+    "at": "2026-12-13T15:07:36Z"
+   },
    {
     "title": "Multi-Agent Circuit Breaker & Fallback Architecture Bluepri\u2026",
     "at": "2026-12-13T13:10:41Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Article 10 Data Governance Dataset Sanitizer Kit",
     "at": "2026-12-13T11:14:54Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Production Log Exporter Kit",
-    "at": "2026-12-13T10:13:11Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 12 Automated Logging & Audit Trail Pack",
+    "at": "2026-12-13T15:07:24Z"
+   },
    {
     "title": "Multi-Agent Token Leakage & API Cost Circuit Breaker Bluepr\u2026",
     "at": "2026-12-13T14:05:52Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 12 Automated Audit Trail Generator",
     "at": "2026-12-13T13:10:30Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Token Circuit Breaker Kit",
-    "at": "2026-12-13T10:12:58Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
+    "at": "2026-12-13T15:07:43Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Defense Kit",
     "at": "2026-12-13T14:06:16Z"
    },
    {
     "title": "EU AI Act Article 12 Local-Execution Audit Trail Pack",
     "at": "2026-12-13T13:10:49Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Local-Execution Audit Transformer",
-    "at": "2026-12-13T12:09:22Z"
    }
   ],
   "Stage": [
@@ -187,19 +187,23 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
+    "at": "2026-12-13T15:07:51Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
     "at": "2026-12-13T14:06:23Z"
    },
    {
     "title": "Autonomous AI Agent Cost & Token Budget Enforcement Middlew\u2026",
     "at": "2026-12-13T13:10:59Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Local-Execution Audit Transformer",
-    "at": "2026-12-13T12:09:28Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Autonomous AI Agent Token Circuit Breaker: Production-Ready\u2026",
+    "at": "2026-12-13T15:07:54Z"
+   },
    {
     "title": "Mid-Market SaaS SOC2 AI-Agent Evidence Collection Kit",
     "at": "2026-12-13T14:06:28Z"
@@ -207,10 +211,6 @@
    {
     "title": "EU AI Act Article 12 Compliance Validator & Evidence Genera\u2026",
     "at": "2026-12-13T13:11:05Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log-to-Audit Transformer Kit",
-    "at": "2026-12-13T12:09:33Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1774,
-  "Forge": 2078,
-  "Vesper": 1749,
-  "Lexicon": 1734,
+  "Puck": 1775,
+  "Forge": 2079,
+  "Vesper": 1750,
+  "Lexicon": 1735,
   "Ultron": 1412,
   "Reel": 1866,
-  "Cut": 1698,
+  "Cut": 1699,
   "Stage": 1708,
-  "Sieve": 1848,
-  "Angle": 1331,
+  "Sieve": 1849,
+  "Angle": 1332,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T14:37:05Z",
+ "last_activity": "2026-12-13T15:07:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
