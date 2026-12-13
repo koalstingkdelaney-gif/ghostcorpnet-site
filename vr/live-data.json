@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T16:46:26.273646Z",
+ "generated_at": "2026-12-13T17:01:36.318014Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response & Log Retention Kit",
+   "at": "2026-12-13T16:49:12Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
+   "text": "Filed invention: Autonomous AI Agent PII Redaction Validator & Audit Trail Suite",
+   "at": "2026-12-13T16:49:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
+   "text": "Filed invention: Autonomous AI Agent PII Redaction Validator",
+   "at": "2026-12-13T16:48:55Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
+   "text": "Filed invention: Autonomous AI Agent PII Redaction Validator",
+   "at": "2026-12-13T16:48:44Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Memory Leak\u2026",
+   "text": "Filed invention: Autonomous AI Agent Memory Leak & State Bloat Inspector",
+   "at": "2026-12-13T16:48:40Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection Telemetry & Alert Kit",
+   "at": "2026-12-13T16:48:20Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261213-019",
@@ -36,36 +72,6 @@
    "at": "2026-12-13T16:17:45Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent SOC2 Type II\u2026",
-   "text": "Filed invention: Autonomous AI Agent SOC2 Type II Audit Evidence Pack",
-   "at": "2026-12-13T16:09:30Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Guardrail Toolkit",
-   "at": "2026-12-13T16:09:25Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Cost-Per-Que\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Per-Query Benchmarking Suite",
-   "at": "2026-12-13T16:09:19Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
-   "text": "Filed invention: Autonomous AI Agent PII Redaction Middleware for Go",
-   "at": "2026-12-13T16:09:12Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Audit Log Sanitizer: PI\u2026",
-   "text": "Filed invention: AI Agent Audit Log Sanitizer: PII/PHI Redaction Middleware for Go",
-   "at": "2026-12-13T16:09:07Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent Multi-Tenant\u2026",
    "text": "Filed invention: Autonomous AI Agent Multi-Tenant Data Isolation Verifier",
@@ -78,12 +84,6 @@
    "at": "2026-12-13T15:38:34Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Vulnerabilit\u2026",
-   "text": "Filed invention: Autonomous AI Agent Vulnerability Disclosure Policy & Bug Bounty Scope Template",
-   "at": "2026-12-13T15:07:19Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Attestation & D\u2026",
    "text": "Filed invention: AI Agent Runtime Attestation & Drift Enforcement Gateway",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Prompt Injection Telemetry & Alert Kit",
+    "at": "2026-12-13T16:48:20Z"
+   },
+   {
     "title": "Autonomous AI Agent Vulnerability Disclosure Policy & Bug B\u2026",
     "at": "2026-12-13T15:07:19Z"
    },
    {
     "title": "Multi-Agent LLM Token Leakage & Data Exfiltration Preventer",
     "at": "2026-12-13T13:10:24Z"
-   },
-   {
-    "title": "Multi-Agent LLM Sandbox Escape & Privilege Escalation Detec\u2026",
-    "at": "2026-12-13T11:14:37Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Memory Leak & State Bloat Inspector",
+    "at": "2026-12-13T16:48:40Z"
+   },
    {
     "title": "AI Agent Audit Log Sanitizer: PII/PHI Redaction Middleware\u2026",
     "at": "2026-12-13T16:09:07Z"
@@ -113,13 +117,13 @@
    {
     "title": "Autonomous AI Agent Cost & Token Guardrail Middleware",
     "at": "2026-12-13T15:07:33Z"
-   },
-   {
-    "title": "Production-Ready Agent Token & Cost Circuit Breaker Middlew\u2026",
-    "at": "2026-12-13T14:06:02Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent PII Redaction Validator",
+    "at": "2026-12-13T16:48:44Z"
+   },
    {
     "title": "Autonomous AI Agent PII Redaction Middleware for Go",
     "at": "2026-12-13T16:09:12Z"
@@ -127,10 +131,6 @@
    {
     "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
     "at": "2026-12-13T15:07:36Z"
-   },
-   {
-    "title": "Multi-Agent Circuit Breaker & Fallback Architecture Bluepri\u2026",
-    "at": "2026-12-13T13:10:41Z"
    }
   ],
   "Lexicon": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent PII Redaction Validator",
+    "at": "2026-12-13T16:48:55Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Per-Query Benchmarking Suite",
     "at": "2026-12-13T16:09:19Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
     "at": "2026-12-13T15:07:43Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Defense Kit",
-    "at": "2026-12-13T14:06:16Z"
    }
   ],
   "Stage": [
@@ -205,19 +205,23 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent PII Redaction Validator & Audit Trail S\u2026",
+    "at": "2026-12-13T16:49:08Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Guardrail Toolkit",
     "at": "2026-12-13T16:09:25Z"
    },
    {
     "title": "EU AI Act Article 12: Automated Incident Response & Logging\u2026",
     "at": "2026-12-13T15:07:51Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
-    "at": "2026-12-13T14:06:23Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Autonomous AI Agent Incident Response & Log Retention Kit",
+    "at": "2026-12-13T16:49:12Z"
+   },
    {
     "title": "Autonomous AI Agent SOC2 Type II Audit Evidence Pack",
     "at": "2026-12-13T16:09:30Z"
@@ -225,10 +229,6 @@
    {
     "title": "Autonomous AI Agent Token Circuit Breaker: Production-Ready\u2026",
     "at": "2026-12-13T15:07:54Z"
-   },
-   {
-    "title": "Mid-Market SaaS SOC2 AI-Agent Evidence Collection Kit",
-    "at": "2026-12-13T14:06:28Z"
    }
   ],
   "Dork Scouts": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1775,
-  "Forge": 2080,
-  "Vesper": 1751,
+  "Puck": 1776,
+  "Forge": 2081,
+  "Vesper": 1752,
   "Lexicon": 1736,
   "Ultron": 1412,
   "Reel": 1868,
-  "Cut": 1700,
+  "Cut": 1701,
   "Stage": 1709,
-  "Sieve": 1850,
-  "Angle": 1333,
+  "Sieve": 1851,
+  "Angle": 1334,
   "Dork Scouts": 23048,
   "Jarvis": 1229,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T16:44:31.894820Z",
+ "last_activity": "2026-12-13T16:49:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
