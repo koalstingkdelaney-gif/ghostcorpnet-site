@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T23:24:05.161942Z",
+ "generated_at": "2026-12-13T23:39:14.963408Z",
  "metrics": {
-  "leads_total": 24946,
-  "leads_today": 17,
+  "leads_total": 24958,
+  "leads_today": 29,
   "ideas_built": 438,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: KFR Plumbing",
+   "text": "Filed lead: KFR Plumbing",
+   "at": "2026-12-13T23:27:45Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Agent Evidence Pack",
@@ -76,12 +82,6 @@
    "label": "Sent pitch to legaltype.com",
    "text": "Sent pitch to legaltype.com",
    "at": "2026-12-13T18:16:46.168267Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Solace Medical Aesthetics",
-   "text": "Filed lead: Solace Medical Aesthetics",
-   "at": "2026-12-13T17:26:17Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -239,16 +239,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Tipton Davis",
-    "at": "2026-12-13T17:26:17Z"
+    "title": "Lead: River City Plumbing",
+    "at": "2026-12-13T23:27:45Z"
    },
    {
-    "title": "Lead: Elite Roofing & Construction",
-    "at": "2026-12-13T17:26:17Z"
+    "title": "Lead: Cornerstone Dental Arts",
+    "at": "2026-12-13T23:27:45Z"
    },
    {
-    "title": "Lead: Dependable Construction & Roofing",
-    "at": "2026-12-13T17:26:17Z"
+    "title": "Lead: Air Comfort ID",
+    "at": "2026-12-13T23:27:45Z"
    }
   ],
   "Jarvis": [
@@ -291,11 +291,11 @@
   "Stage": 1712,
   "Sieve": 1855,
   "Angle": 1337,
-  "Dork Scouts": 23060,
+  "Dork Scouts": 23072,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T22:21:47Z",
+ "last_activity": "2026-12-13T23:27:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
