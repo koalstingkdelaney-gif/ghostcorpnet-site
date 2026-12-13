@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T18:46:41.068500Z",
+ "generated_at": "2026-12-13T19:01:51.032308Z",
  "metrics": {
   "leads_total": 24941,
   "leads_today": 12,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Ops CI/CD Secret-Kill Swit\u2026",
+   "text": "Filed invention: Agent-Ops CI/CD Secret-Kill Switch",
+   "at": "2026-12-13T18:49:39Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent PII-Gate CI/\u2026",
+   "text": "Filed invention: Autonomous AI Agent PII-Gate CI/CD Integration",
+   "at": "2026-12-13T18:49:32Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent PII-Gate CI/CD Integrat\u2026",
+   "text": "Filed invention: AI Agent PII-Gate CI/CD Integration",
+   "at": "2026-12-13T18:49:20Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Ops Automated SOC2 Evidenc\u2026",
+   "text": "Filed invention: Agent-Ops Automated SOC2 Evidence Collector",
+   "at": "2026-12-13T18:49:07Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Ops Incident Response Play\u2026",
+   "text": "Filed invention: Agent-Ops Incident Response Playbook Bundle",
+   "at": "2026-12-13T18:49:03Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Data-Leak Post-Mortem G\u2026",
+   "text": "Filed invention: AI Agent Data-Leak Post-Mortem Generator",
+   "at": "2026-12-13T18:48:50Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Agent Compliance Audit\u2026",
@@ -30,30 +66,6 @@
    "at": "2026-12-13T18:16:46.168267Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI-Agent Audit-Ready Log Exporte\u2026",
-   "text": "Filed invention: AI-Agent Audit-Ready Log Exporter for Splunk/Datadog",
-   "at": "2026-12-13T17:51:38Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-to-SIEM Compliance Bridge",
-   "text": "Filed invention: Agent-to-SIEM Compliance Bridge",
-   "at": "2026-12-13T17:51:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent PII-Gate CI/\u2026",
-   "text": "Filed invention: Autonomous AI Agent PII-Gate CI/CD Integration",
-   "at": "2026-12-13T17:51:20Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Agent-Transparency Com\u2026",
-   "text": "Filed invention: EU AI Act Agent-Transparency Compliance Kit",
-   "at": "2026-12-13T17:51:01Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Autonomous AI Agent CI/CD Compli\u2026",
    "text": "Filed invention: Autonomous AI Agent CI/CD Compliance Gatekeeper",
@@ -64,18 +76,6 @@
    "label": "Filed lead: Solace Medical Aesthetics",
    "text": "Filed lead: Solace Medical Aesthetics",
    "at": "2026-12-13T17:26:17Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent PII Redactio\u2026",
-   "text": "Filed invention: Autonomous AI Agent PII Redaction Validator",
-   "at": "2026-12-13T16:48:44Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection Telemetry & Alert Kit",
-   "at": "2026-12-13T16:48:20Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -99,19 +99,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Data-Leak Post-Mortem Generator",
+    "at": "2026-12-13T18:48:50Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt Injection Telemetry & Alert Kit",
     "at": "2026-12-13T16:48:20Z"
    },
    {
     "title": "Autonomous AI Agent Vulnerability Disclosure Policy & Bug B\u2026",
     "at": "2026-12-13T15:07:19Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leakage & Data Exfiltration Preventer",
-    "at": "2026-12-13T13:10:24Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Ops Incident Response Playbook Bundle",
+    "at": "2026-12-13T18:49:03Z"
+   },
    {
     "title": "EU AI Act Agent-Transparency Compliance Kit",
     "at": "2026-12-13T17:51:01Z"
@@ -119,13 +123,13 @@
    {
     "title": "Autonomous AI Agent Memory Leak & State Bloat Inspector",
     "at": "2026-12-13T16:48:40Z"
-   },
-   {
-    "title": "AI Agent Audit Log Sanitizer: PII/PHI Redaction Middleware\u2026",
-    "at": "2026-12-13T16:09:07Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-Ops Automated SOC2 Evidence Collector",
+    "at": "2026-12-13T18:49:07Z"
+   },
    {
     "title": "Autonomous AI Agent PII Redaction Validator",
     "at": "2026-12-13T16:48:44Z"
@@ -133,10 +137,6 @@
    {
     "title": "Autonomous AI Agent PII Redaction Middleware for Go",
     "at": "2026-12-13T16:09:12Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Guard Middleware",
-    "at": "2026-12-13T15:07:36Z"
    }
   ],
   "Lexicon": [
@@ -183,16 +183,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent PII-Gate CI/CD Integration",
+    "at": "2026-12-13T18:49:20Z"
+   },
+   {
     "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T17:51:20Z"
    },
    {
     "title": "Autonomous AI Agent PII Redaction Validator",
     "at": "2026-12-13T16:48:55Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Per-Query Benchmarking Suite",
-    "at": "2026-12-13T16:09:19Z"
    }
   ],
   "Stage": [
@@ -211,19 +211,23 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
+    "at": "2026-12-13T18:49:32Z"
+   },
+   {
     "title": "Agent-to-SIEM Compliance Bridge",
     "at": "2026-12-13T17:51:27Z"
    },
    {
     "title": "Autonomous AI Agent PII Redaction Validator & Audit Trail S\u2026",
     "at": "2026-12-13T16:49:08Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection Guardrail Toolkit",
-    "at": "2026-12-13T16:09:25Z"
    }
   ],
   "Angle": [
+   {
+    "title": "Agent-Ops CI/CD Secret-Kill Switch",
+    "at": "2026-12-13T18:49:39Z"
+   },
    {
     "title": "AI-Agent Audit-Ready Log Exporter for Splunk/Datadog",
     "at": "2026-12-13T17:51:38Z"
@@ -231,10 +235,6 @@
    {
     "title": "Autonomous AI Agent Incident Response & Log Retention Kit",
     "at": "2026-12-13T16:49:12Z"
-   },
-   {
-    "title": "Autonomous AI Agent SOC2 Type II Audit Evidence Pack",
-    "at": "2026-12-13T16:09:30Z"
    }
   ],
   "Dork Scouts": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1776,
-  "Forge": 2082,
-  "Vesper": 1752,
+  "Puck": 1777,
+  "Forge": 2083,
+  "Vesper": 1753,
   "Lexicon": 1737,
   "Ultron": 1412,
   "Reel": 1870,
-  "Cut": 1702,
+  "Cut": 1703,
   "Stage": 1711,
-  "Sieve": 1852,
-  "Angle": 1335,
+  "Sieve": 1853,
+  "Angle": 1336,
   "Dork Scouts": 23060,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T18:18:34Z",
+ "last_activity": "2026-12-13T18:49:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
