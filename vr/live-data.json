@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T02:47:02.298086Z",
+ "generated_at": "2026-12-13T03:02:12.240216Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Snapshot CLI",
+   "text": "Filed invention: AI Agent Incident Snapshot CLI",
+   "at": "2026-12-13T02:54:10Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Cut EU AI Act Incident Response\u2026",
+   "text": "Filed invention: Cut EU AI Act Incident Response Playbook for Agent-Deploying Teams",
+   "at": "2026-12-13T02:53:43Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Forensics Pack",
@@ -28,12 +40,6 @@
    "label": "Filed: AI Agent Permission Drift Detect\u2026",
    "text": "Filed invention: AI Agent Permission Drift Detector",
    "at": "2026-12-13T02:17:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent SOC\u20112 & EU AI Act Evide\u2026",
-   "text": "Filed invention: AI Agent SOC\u20112 & EU AI Act Evidence Pack",
-   "at": "2026-12-13T01:50:48Z"
   },
   {
    "bot": "Sieve",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Continuous Compliance M\u2026",
    "text": "Filed invention: AI Agent Continuous Compliance Monitoring Platform",
    "at": "2026-12-13T00:00:23Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook & Automation Kit",
-   "at": "2026-12-12T23:42:09Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Cut EU AI Act Incident Response Playbook for Agent-Deployin\u2026",
+    "at": "2026-12-13T02:53:43Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook & Automation Kit",
     "at": "2026-12-12T23:42:09Z"
    },
    {
     "title": "Agent Cost Capper CLI",
     "at": "2026-12-12T22:34:26Z"
-   },
-   {
-    "title": "Agent-Audit Log Integrity Verifier",
-    "at": "2026-12-12T21:42:24Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Snapshot CLI",
+    "at": "2026-12-13T02:54:10Z"
+   },
+   {
     "title": "AI Agent SOC\u20112 & EU AI Act Evidence Pack",
     "at": "2026-12-13T01:50:48Z"
    },
    {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T00:46:57Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Log Freeze Kit",
-    "at": "2026-12-12T23:42:23Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1744,
   "Lexicon": 1728,
   "Ultron": 1406,
-  "Reel": 1859,
+  "Reel": 1860,
   "Cut": 1692,
-  "Stage": 1701,
+  "Stage": 1702,
   "Sieve": 1842,
   "Angle": 1323,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T02:20:57Z",
+ "last_activity": "2026-12-13T02:54:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
