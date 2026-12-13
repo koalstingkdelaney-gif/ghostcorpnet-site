@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T07:30:13.209549Z",
+ "generated_at": "2026-12-13T07:45:21.762428Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: CI-Native Audit Evidence Generat\u2026",
+   "text": "Filed invention: CI-Native Audit Evidence Generator",
+   "at": "2026-12-13T07:38:28Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12/13 Evidence\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent Permission Drift Analyzer",
    "text": "Filed invention: Agent Permission Drift Analyzer",
    "at": "2026-12-13T07:02:36Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Compliance Evidence Stream",
-   "text": "Filed invention: Agent Compliance Evidence Stream",
-   "at": "2026-12-13T05:59:29Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "CI-Native Audit Evidence Generator",
+    "at": "2026-12-13T07:38:28Z"
+   },
+   {
     "title": "Agent Compliance Evidence Stream",
     "at": "2026-12-13T05:59:29Z"
    },
    {
     "title": "AI Vendor Risk Dossier Generator",
     "at": "2026-12-13T05:08:38Z"
-   },
-   {
-    "title": "AI Agent Continuous Compliance Monitoring Platform",
-    "at": "2026-12-13T00:00:23Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2072,
   "Vesper": 1745,
   "Lexicon": 1730,
-  "Ultron": 1408,
+  "Ultron": 1409,
   "Reel": 1861,
   "Cut": 1693,
   "Stage": 1702,
@@ -257,7 +257,7 @@
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T07:08:14Z",
+ "last_activity": "2026-12-13T07:38:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
