@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T12:37:40.336888Z",
+ "generated_at": "2026-12-13T12:52:48.066680Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 12 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Incident Response Playbook for Agent-Deploying Teams",
+   "at": "2026-12-13T12:40:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 12 Local-Execu\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Local-Execution Audit Transformer Kit",
+   "at": "2026-12-13T12:40:00Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Log-to-Audi\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: EU AI Act Article 12 Local-Execu\u2026",
    "text": "Filed invention: EU AI Act Article 12 Local-Execution Audit Transformer",
    "at": "2026-12-13T12:09:02Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 12 Automated A\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Automated Audit-Ready Log Transformer",
-   "at": "2026-12-13T11:45:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 12 Log-to-Audi\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log-to-Audit Transformer Kit",
-   "at": "2026-12-13T11:45:46Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 12 Local-Execution Audit Transformer Kit",
+    "at": "2026-12-13T12:40:00Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log-to-Audit Transformer Kit",
     "at": "2026-12-13T11:45:46Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
     "at": "2026-12-13T10:44:07Z"
-   },
-   {
-    "title": "GhostCorpnet Gumroad Tracker",
-    "at": "2026-12-13T05:11:48Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 12 Incident Response Playbook for Agent-D\u2026",
+    "at": "2026-12-13T12:40:08Z"
+   },
+   {
     "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
     "at": "2026-12-13T11:45:52Z"
    },
    {
     "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
     "at": "2026-12-13T10:44:18Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Automated Audit-Ready Log Transformer",
-    "at": "2026-12-13T09:46:12Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1748,
   "Lexicon": 1732,
   "Ultron": 1411,
-  "Reel": 1863,
+  "Reel": 1864,
   "Cut": 1696,
-  "Stage": 1705,
+  "Stage": 1706,
   "Sieve": 1846,
   "Angle": 1329,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T12:09:33Z",
+ "last_activity": "2026-12-13T12:40:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
