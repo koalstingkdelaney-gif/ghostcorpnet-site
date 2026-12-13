@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T20:17:02.131061Z",
+ "generated_at": "2026-12-13T20:22:59.439639Z",
  "metrics": {
   "leads_total": 24941,
   "leads_today": 12,
@@ -8,9 +8,15 @@
   "ideas_total": 613,
   "outreach_sent_total": 1230,
   "outreach_sent_today": 6,
-  "micro_drafts_total": 1422
+  "micro_drafts_total": 1442
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent\u2011Ops Incident Response Kit",
+   "text": "Filed invention: Agent\u2011Ops Incident Response Kit",
+   "at": "2026-12-13T20:19:00Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent-Ops Immutable Decision Led\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Agent-Ops Runtime PII-Scrubber &\u2026",
    "text": "Filed invention: Agent-Ops Runtime PII-Scrubber & CI/CD Gate",
    "at": "2026-12-13T19:20:28Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent PII-Gate CI/CD Integrat\u2026",
-   "text": "Filed invention: AI Agent PII-Gate CI/CD Integration",
-   "at": "2026-12-13T19:20:16Z"
   },
   {
    "bot": "Vesper",
@@ -169,16 +169,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent\u2011Ops Incident Response Kit",
+    "at": "2026-12-13T20:19:00Z"
+   },
+   {
     "title": "AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T19:20:16Z"
    },
    {
     "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
     "at": "2026-12-13T18:18:13Z"
-   },
-   {
-    "title": "Agent PII Redaction Validator Kit",
-    "at": "2026-12-13T17:20:03Z"
    }
   ],
   "Cut": [
@@ -286,7 +286,7 @@
   "Vesper": 1753,
   "Lexicon": 1738,
   "Ultron": 1413,
-  "Reel": 1871,
+  "Reel": 1872,
   "Cut": 1704,
   "Stage": 1712,
   "Sieve": 1854,
@@ -295,7 +295,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T20:02:07Z",
+ "last_activity": "2026-12-13T20:19:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
