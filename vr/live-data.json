@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T05:41:29.867159Z",
+ "generated_at": "2026-12-13T05:59:12.262758Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-13T05:51:28Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Transparency Record Ge\u2026",
+   "text": "Filed invention: EU AI Act Transparency Record Generator",
+   "at": "2026-12-13T05:47:55Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Incident Evidence Pack Bui\u2026",
+   "text": "Filed invention: Agent Incident Evidence Pack Builder",
+   "at": "2026-12-13T05:45:51Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 12 Incident-Re\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Incident-Response Runbook for Agent-Deploying SaaS Teams",
+   "at": "2026-12-13T05:45:30Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: GhostCorpnet Gumroad Tracker",
@@ -30,40 +54,16 @@
    "at": "2026-12-13T04:38:06Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend & Permissions Audit\u2026",
-   "text": "Filed invention: Agent Spend & Permissions Audit Pack",
-   "at": "2026-12-13T04:32:41Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 12 Log Gap Sca\u2026",
    "text": "Filed invention: EU AI Act Article 12 Log Gap Scanner",
    "at": "2026-12-13T03:28:02Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Logging Gap\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Logging Gap Audit (Self-Serve)",
-   "at": "2026-12-13T03:26:02Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Snapshot CLI",
    "text": "Filed invention: AI Agent Incident Snapshot CLI",
    "at": "2026-12-13T02:54:10Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Incident Log Freeze CLI",
-   "text": "Filed invention: AI Incident Log Freeze CLI",
-   "at": "2026-12-13T02:19:09Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Transparency Record Ge\u2026",
-   "text": "Filed invention: EU AI Act Transparency Record Generator",
-   "at": "2026-12-13T01:18:41Z"
   },
   {
    "bot": "Forge",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 12 Incident-Response Runbook for Agent-De\u2026",
+    "at": "2026-12-13T05:45:30Z"
+   },
+   {
     "title": "Agent Spend & Permissions Audit Pack",
     "at": "2026-12-13T04:32:41Z"
    },
    {
     "title": "AI Agent Permission Drift Detector",
     "at": "2026-12-13T02:17:52Z"
-   },
-   {
-    "title": "Agent-to-Human \"Kill Switch\" Automation Kit",
-    "at": "2026-12-12T21:59:32Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Transparency Record Generator",
+    "at": "2026-12-13T05:47:55Z"
+   },
+   {
     "title": "AI Incident Log Freeze CLI",
     "at": "2026-12-13T02:19:09Z"
    },
    {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T00:14:27Z"
-   },
-   {
-    "title": "Agent Cost Capper CLI",
-    "at": "2026-12-12T22:00:30Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent Incident Evidence Pack Builder",
+    "at": "2026-12-13T05:45:51Z"
+   },
    {
     "title": "EU AI Act Article 12 Logging Gap Audit (Self-Serve)",
     "at": "2026-12-13T03:26:02Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T01:17:18Z"
-   },
-   {
-    "title": "Agent-Audit Log Integrity Verifier",
-    "at": "2026-12-12T21:59:50Z"
    }
   ],
   "Ultron": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-13T05:51:28Z"
+   },
+   {
     "title": "EU AI Act Transparency Record Generator",
     "at": "2026-12-13T01:18:41Z"
    },
    {
     "title": "AI Agent Audit Trail Packager",
     "at": "2026-12-12T23:09:16Z"
-   },
-   {
-    "title": "EU AI Act Agent-Transparency Compliance Kit",
-    "at": "2026-12-12T22:00:49Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1770,
+  "Puck": 1771,
   "Forge": 2071,
-  "Vesper": 1744,
-  "Lexicon": 1729,
+  "Vesper": 1745,
+  "Lexicon": 1730,
   "Ultron": 1407,
   "Reel": 1861,
   "Cut": 1693,
   "Stage": 1702,
-  "Sieve": 1842,
+  "Sieve": 1843,
   "Angle": 1324,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T05:11:48Z",
+ "last_activity": "2026-12-13T05:51:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
