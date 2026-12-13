@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-13T06:59:53.274486Z",
+ "generated_at": "2026-12-13T07:15:03.199582Z",
  "metrics": {
   "leads_total": 24929,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1422
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12/13 Evidence\u2026",
+   "text": "Filed invention: EU AI Act Article 12/13 Evidence Pack for LangChain Agents",
+   "at": "2026-12-13T07:08:14Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Audit Evidence Mapping\u2026",
+   "text": "Filed invention: Agent-to-Audit Evidence Mapping Kit",
+   "at": "2026-12-13T07:03:14Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Permission Drift Analyzer",
+   "text": "Filed invention: Agent Permission Drift Analyzer",
+   "at": "2026-12-13T07:02:36Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Compliance Evidence Stream",
@@ -36,22 +54,10 @@
    "at": "2026-12-13T05:45:51Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12 Incident-Re\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Incident-Response Runbook for Agent-Deploying SaaS Teams",
-   "at": "2026-12-13T05:45:30Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: GhostCorpnet Gumroad Tracker",
    "text": "Filed invention: GhostCorpnet Gumroad Tracker",
    "at": "2026-12-13T05:11:48Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Log Retenti\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Retention Gap Analyzer",
-   "at": "2026-12-13T04:38:06Z"
   },
   {
    "bot": "Cut",
@@ -64,16 +70,14 @@
    "label": "Filed: AI Agent Incident Snapshot CLI",
    "text": "Filed invention: AI Agent Incident Snapshot CLI",
    "at": "2026-12-13T02:54:10Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response & Log\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Log Freeze Kit",
-   "at": "2026-12-13T01:17:38Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent Permission Drift Analyzer",
+    "at": "2026-12-13T07:02:36Z"
+   },
    {
     "title": "EU AI Act Article 12 Incident-Response Runbook for Agent-De\u2026",
     "at": "2026-12-13T05:45:30Z"
@@ -81,13 +85,13 @@
    {
     "title": "Agent Spend & Permissions Audit Pack",
     "at": "2026-12-13T04:32:41Z"
-   },
-   {
-    "title": "AI Agent Permission Drift Detector",
-    "at": "2026-12-13T02:17:52Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-to-Audit Evidence Mapping Kit",
+    "at": "2026-12-13T07:03:14Z"
+   },
    {
     "title": "AI Agent Incident Response & Log Freeze Kit",
     "at": "2026-12-13T01:17:38Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Agent Permission & Spend Tracker Kit",
     "at": "2026-12-13T00:13:55Z"
-   },
-   {
-    "title": "Agent-Spend Circuit Breaker",
-    "at": "2026-12-12T22:00:25Z"
    }
   ],
   "Vesper": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12/13 Evidence Pack for LangChain Agents",
+    "at": "2026-12-13T07:08:14Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log Retention Gap Analyzer",
     "at": "2026-12-13T04:38:06Z"
    },
    {
     "title": "AI Agent Incident Forensics Pack",
     "at": "2026-12-13T02:20:57Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Validator",
-    "at": "2026-12-13T00:15:20Z"
    }
   ],
   "Dork Scouts": [
@@ -243,8 +243,8 @@
   ]
  },
  "totals": {
-  "Puck": 1771,
-  "Forge": 2071,
+  "Puck": 1772,
+  "Forge": 2072,
   "Vesper": 1745,
   "Lexicon": 1730,
   "Ultron": 1408,
@@ -252,12 +252,12 @@
   "Cut": 1693,
   "Stage": 1702,
   "Sieve": 1843,
-  "Angle": 1324,
+  "Angle": 1325,
   "Dork Scouts": 23048,
   "Jarvis": 1224,
   "Google Geek Crew": 1395
  },
- "last_activity": "2026-12-13T05:59:29Z",
+ "last_activity": "2026-12-13T07:08:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
