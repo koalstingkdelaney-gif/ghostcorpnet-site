@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T17:21:15.482855Z",
+ "generated_at": "2026-12-14T17:36:28.728162Z",
  "metrics": {
-  "leads_total": 25013,
-  "leads_today": 49,
+  "leads_total": 25025,
+  "leads_today": 61,
   "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: J & S Service Center",
+   "text": "Filed lead: J & S Service Center",
+   "at": "2026-12-14T17:26:33Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Spend Hard-Halt SDK: Immut\u2026",
@@ -76,12 +82,6 @@
    "label": "Filed brief LD-20261214-032",
    "text": "Filed lead brief LD-20261214-032",
    "at": "2026-12-14T14:18:34.611318Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Quality Lawn, Landscape & F\u2026",
-   "text": "Filed lead: Quality Lawn, Landscape & Fence",
-   "at": "2026-12-14T11:27:45Z"
   },
   {
    "bot": "ChatGPT",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Kens Heating & Air",
-    "at": "2026-12-14T11:27:45Z"
+    "title": "Lead: Brewers Heating and Cooling",
+    "at": "2026-12-14T17:26:33Z"
    },
    {
-    "title": "Lead: Arian Auto Club Repair",
-    "at": "2026-12-14T11:27:45Z"
+    "title": "Lead: Valdy Perez, REALTOR\u00ae (Key Realty)",
+    "at": "2026-12-14T17:26:33Z"
    },
    {
-    "title": "Lead: Bluegrass Fleet Care & Auto Repair",
-    "at": "2026-12-14T11:27:45Z"
+    "title": "Lead: Pipe Monster Plumbing",
+    "at": "2026-12-14T17:26:33Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1720,
   "Sieve": 1865,
   "Angle": 1348,
-  "Dork Scouts": 23094,
+  "Dork Scouts": 23106,
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T17:07:44Z",
+ "last_activity": "2026-12-14T17:26:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
