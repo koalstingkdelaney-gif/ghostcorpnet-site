@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T06:40:24.093341Z",
+ "generated_at": "2026-12-14T06:55:44.116062Z",
  "metrics": {
-  "leads_total": 24963,
-  "leads_today": 5,
+  "leads_total": 24975,
+  "leads_today": 17,
   "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -12,22 +12,40 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Generator",
+   "at": "2026-12-14T06:53:39Z"
+  },
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: The Car Masters",
+   "text": "Filed lead: The Car Masters",
+   "at": "2026-12-14T06:45:01Z"
+  },
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-14T06:44:48.282Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Compliance Incident Response\u2026",
+   "text": "Filed invention: AI Compliance Incident Response Kit for Capital One",
+   "at": "2026-12-14T06:42:51Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
+   "at": "2026-12-14T06:42:08Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: AI Compliance Incident Response\u2026",
    "text": "Filed invention: AI Compliance Incident Response Kit for FinEdge Ltd.",
    "at": "2026-12-14T04:28:34Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Annex IV Evidence Pack\u2026",
-   "text": "Filed invention: EU AI Act Annex IV Evidence Pack Generator",
-   "at": "2026-12-14T04:04:28Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Deal-Closing Sprint: One Named B\u2026",
-   "text": "Filed invention: Deal-Closing Sprint: One Named Buyer in 14 Days",
-   "at": "2026-12-14T03:20:52Z"
   },
   {
    "bot": "Puck",
@@ -52,18 +70,6 @@
    "label": "Filed: Agent Spend Guardrail Template",
    "text": "Filed invention: Agent Spend Guardrail Template",
    "at": "2026-12-14T00:28:40Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Spend Guardrail Template",
-   "text": "Filed invention: Agent Spend Guardrail Template",
-   "at": "2026-12-14T00:27:58Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: KFR Plumbing",
-   "text": "Filed lead: KFR Plumbing",
-   "at": "2026-12-13T23:27:45Z"
   },
   {
    "bot": "Forge",
@@ -137,19 +143,23 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 11 Technical Documentation Generator",
+    "at": "2026-12-14T06:53:39Z"
+   },
+   {
     "title": "EU AI Act Annex IV Evidence Pack Generator",
     "at": "2026-12-14T04:04:28Z"
    },
    {
     "title": "AgentSpend Ledger",
     "at": "2026-12-14T03:25:26Z"
-   },
-   {
-    "title": "Agent Control Plane",
-    "at": "2026-12-14T02:33:33Z"
    }
   ],
   "Reel": [
+   {
+    "title": "EU AI Act Agent Audit Trail Generator",
+    "at": "2026-12-14T06:42:08Z"
+   },
    {
     "title": "Agent Spend Guardrail Template",
     "at": "2026-12-14T00:27:58Z"
@@ -157,10 +167,6 @@
    {
     "title": "EU AI Act Agent Evidence Pack",
     "at": "2026-12-13T22:21:47Z"
-   },
-   {
-    "title": "Agent\u2011Ops Incident Response Kit",
-    "at": "2026-12-13T20:19:00Z"
    }
   ],
   "Cut": [
@@ -207,30 +213,30 @@
   ],
   "Angle": [
    {
+    "title": "AI Compliance Incident Response Kit for Capital One",
+    "at": "2026-12-14T06:42:51Z"
+   },
+   {
     "title": "Deal-Closing Sprint: One Named Buyer in 14 Days",
     "at": "2026-12-14T03:20:52Z"
    },
    {
     "title": "EU AI Act Transparency Record Kit",
     "at": "2026-12-14T00:28:50Z"
-   },
-   {
-    "title": "EU AI Act Agent-Log Sanitizer & Compliance Ledger",
-    "at": "2026-12-13T19:52:07Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: River City Plumbing",
-    "at": "2026-12-13T23:27:45Z"
+    "title": "Lead: No Big Deal Home Solutions",
+    "at": "2026-12-14T06:45:01Z"
    },
    {
-    "title": "Lead: Cornerstone Dental Arts",
-    "at": "2026-12-13T23:27:45Z"
+    "title": "Lead: Commercial Roofing Pros",
+    "at": "2026-12-14T06:45:01Z"
    },
    {
-    "title": "Lead: Air Comfort ID",
-    "at": "2026-12-13T23:27:45Z"
+    "title": "Lead: Persevere Complete Lawn Care",
+    "at": "2026-12-14T06:45:01Z"
    }
   ],
   "Jarvis": [
@@ -253,17 +259,17 @@
   "Forge": 2085,
   "Vesper": 1755,
   "Lexicon": 1740,
-  "Ultron": 1416,
-  "Reel": 1874,
+  "Ultron": 1417,
+  "Reel": 1875,
   "Cut": 1706,
   "Stage": 1712,
   "Sieve": 1856,
-  "Angle": 1339,
-  "Dork Scouts": 23072,
+  "Angle": 1340,
+  "Dork Scouts": 23084,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T04:28:34Z",
+ "last_activity": "2026-12-14T06:53:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
