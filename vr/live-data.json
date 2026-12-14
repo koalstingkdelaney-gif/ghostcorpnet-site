@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T14:54:38.738517Z",
+ "generated_at": "2026-12-14T15:09:49.725358Z",
  "metrics": {
   "leads_total": 25007,
   "leads_today": 43,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Audit-Log Pack",
+   "at": "2026-12-14T14:58:39Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Cost-Circuit Break\u2026",
+   "text": "Filed invention: Autonomous AI Cost-Circuit Breaker",
+   "at": "2026-12-14T14:58:13Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Cost-Circuit Break\u2026",
@@ -28,12 +40,6 @@
    "label": "Filed: Autonomous AI Cost-Circuit Break\u2026",
    "text": "Filed invention: Autonomous AI Cost-Circuit Breaker",
    "at": "2026-12-14T14:26:47Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Audit-Trail Template",
-   "text": "Filed invention: AI Agent Audit-Trail Template",
-   "at": "2026-12-14T14:26:28Z"
   },
   {
    "bot": "Vesper",
@@ -64,12 +70,6 @@
    "label": "Filed brief LD-20261214-032",
    "text": "Filed lead brief LD-20261214-032",
    "at": "2026-12-14T14:18:34.611318Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-14T13:59:11Z"
   },
   {
    "bot": "Lexicon",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Cost-Circuit Breaker",
+    "at": "2026-12-14T14:58:13Z"
+   },
+   {
     "title": "AI Agent Audit-Trail Template",
     "at": "2026-12-14T14:26:28Z"
    },
    {
     "title": "Autonomous AI Agent Fail-Safe & Circuit Breaker Kit",
     "at": "2026-12-14T13:58:42Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response Playbook",
-    "at": "2026-12-14T12:56:15Z"
    }
   ],
   "Cut": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Audit-Log Pack",
+    "at": "2026-12-14T14:58:39Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-14T13:59:11Z"
    },
    {
     "title": "The Autonomous Agent Incident Containment Playbook",
     "at": "2026-12-14T12:56:45Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Incident Response Logbook",
-    "at": "2026-12-14T11:58:56Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1762,
   "Lexicon": 1746,
   "Ultron": 1420,
-  "Reel": 1882,
+  "Reel": 1883,
   "Cut": 1712,
   "Stage": 1718,
   "Sieve": 1863,
-  "Angle": 1345,
+  "Angle": 1346,
   "Dork Scouts": 23094,
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T14:27:10Z",
+ "last_activity": "2026-12-14T14:58:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
