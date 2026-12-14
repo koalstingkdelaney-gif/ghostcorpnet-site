@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T18:22:03.988969Z",
+ "generated_at": "2026-12-14T18:37:21.496050Z",
  "metrics": {
   "leads_total": 25025,
   "leads_today": 61,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Sub-Millisecond Cost-Cap Proxy f\u2026",
+   "text": "Filed invention: Sub-Millisecond Cost-Cap Proxy for Multi-Agent Fleets",
+   "at": "2026-12-14T18:36:43Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Agent-Spend Hard-Halt SDK: Immut\u2026",
    "text": "Filed invention: Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
@@ -22,12 +28,6 @@
    "label": "Filed: Agent-Governance Runtime: Unifie\u2026",
    "text": "Filed invention: Agent-Governance Runtime: Unified Compliance Edition",
    "at": "2026-12-14T18:10:22Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Governance Runtime: Unifie\u2026",
-   "text": "Filed invention: Agent-Governance Runtime: Unified Compliance Edition",
-   "at": "2026-12-14T17:57:32Z"
   },
   {
    "bot": "Sieve",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Sub-Millisecond Cost-Cap Proxy for Multi-Agent Fleets",
+    "at": "2026-12-14T18:36:43Z"
+   },
+   {
     "title": "Agent-Governance Runtime: Unified Compliance Edition",
     "at": "2026-12-14T17:57:32Z"
    },
    {
     "title": "Autonomous AI Cost-Circuit Breaker",
     "at": "2026-12-14T14:25:15Z"
-   },
-   {
-    "title": "Agent Shadow Validator \u2014 Zero-Latency Compliance Twin",
-    "at": "2026-12-14T12:49:46Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2095,
   "Vesper": 1764,
   "Lexicon": 1749,
-  "Ultron": 1421,
+  "Ultron": 1422,
   "Reel": 1886,
   "Cut": 1714,
   "Stage": 1720,
@@ -289,7 +289,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T18:10:56Z",
+ "last_activity": "2026-12-14T18:36:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
