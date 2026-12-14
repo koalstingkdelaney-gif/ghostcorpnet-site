@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T08:11:21.505670Z",
+ "generated_at": "2026-12-14T08:26:29.973658Z",
  "metrics": {
   "leads_total": 24975,
   "leads_today": 17,
@@ -70,12 +70,6 @@
    "label": "Filed: Agent Spend Guardrail Template",
    "text": "Filed invention: Agent Spend Guardrail Template",
    "at": "2026-12-14T00:28:40Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Failure Forensics Kit",
-   "text": "Filed invention: Agent Failure Forensics Kit",
-   "at": "2026-12-13T20:25:15Z"
   }
  ],
  "outputs": {
