@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T18:37:21.496050Z",
+ "generated_at": "2026-12-14T18:44:45.739004Z",
  "metrics": {
   "leads_total": 25025,
   "leads_today": 61,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Cost-Spike Post-Mortem & Run\u2026",
+   "text": "Filed invention: LLM Cost-Spike Post-Mortem & Runaway Token Incident Kit ($79)",
+   "at": "2026-12-14T18:42:21Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident-Response Kit ($49)",
+   "at": "2026-12-14T18:42:02Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Root-Cause Playbook",
+   "at": "2026-12-14T18:41:46Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act: High-Risk Agent Self-\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Self-Assessment Tool",
+   "at": "2026-12-14T18:41:14Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Sub-Millisecond Cost-Cap Proxy f\u2026",
@@ -36,18 +60,6 @@
    "at": "2026-12-14T17:39:08Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 12 Audit-Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Audit-Trail Pack",
-   "at": "2026-12-14T17:38:36Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Transparency-Log Gener\u2026",
-   "text": "Filed invention: EU AI Act Transparency-Log Generator Kit",
-   "at": "2026-12-14T17:38:30Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent-Spend Hard-Halt SDK: Immut\u2026",
    "text": "Filed invention: Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
@@ -66,18 +78,6 @@
    "at": "2026-12-14T16:33:01Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Agent-Spend Hard-Halt SDK",
-   "text": "Filed invention: Agent-Spend Hard-Halt SDK",
-   "at": "2026-12-14T16:32:56Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Transparency-Log Gener\u2026",
-   "text": "Filed invention: EU AI Act Transparency-Log Generator",
-   "at": "2026-12-14T16:32:16Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261214-032",
    "text": "Filed lead brief LD-20261214-032",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act: High-Risk Agent Self-Assessment Tool",
+    "at": "2026-12-14T18:41:14Z"
+   },
+   {
     "title": "EU AI Act Transparency-Log Generator",
     "at": "2026-12-14T16:32:16Z"
    },
    {
     "title": "Autonomous AI Agent Prompt-Injection Tripwire Kit",
     "at": "2026-12-14T14:25:23Z"
-   },
-   {
-    "title": "The Autonomous Agent Kill-Switch Runbook",
-    "at": "2026-12-14T12:29:08Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Incident-Response & Root-Cause Playbook",
+    "at": "2026-12-14T18:41:46Z"
+   },
    {
     "title": "EU AI Act Transparency-Log Generator Kit",
     "at": "2026-12-14T17:38:30Z"
@@ -113,13 +117,13 @@
    {
     "title": "Production-Ready Agent Safety Gateway & PII Redaction Proxy",
     "at": "2026-12-14T16:32:35Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Audit-Log Middleware",
-    "at": "2026-12-14T15:29:21Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent Incident-Response Kit ($49)",
+    "at": "2026-12-14T18:42:02Z"
+   },
    {
     "title": "EU AI Act Article 12 Audit-Trail Pack",
     "at": "2026-12-14T17:38:36Z"
@@ -127,10 +131,6 @@
    {
     "title": "AI Agent Spend-to-Compliance Auditor",
     "at": "2026-12-14T15:29:26Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Middleware",
-    "at": "2026-12-14T14:26:21Z"
    }
   ],
   "Lexicon": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Cost-Spike Post-Mortem & Runaway Token Incident Kit ($7\u2026",
+    "at": "2026-12-14T18:42:21Z"
+   },
+   {
     "title": "Agent-Spend Hard-Halt SDK",
     "at": "2026-12-14T16:32:56Z"
    },
    {
     "title": "Multi-Agent API Spend Circuit-Breaker Kit",
     "at": "2026-12-14T15:29:46Z"
-   },
-   {
-    "title": "Autonomous AI Cost-Circuit Breaker",
-    "at": "2026-12-14T14:26:47Z"
    }
   ],
   "Stage": [
@@ -275,13 +275,13 @@
   ]
  },
  "totals": {
-  "Puck": 1787,
-  "Forge": 2095,
-  "Vesper": 1764,
+  "Puck": 1788,
+  "Forge": 2096,
+  "Vesper": 1765,
   "Lexicon": 1749,
   "Ultron": 1422,
   "Reel": 1886,
-  "Cut": 1714,
+  "Cut": 1715,
   "Stage": 1720,
   "Sieve": 1866,
   "Angle": 1349,
@@ -289,7 +289,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T18:36:43Z",
+ "last_activity": "2026-12-14T18:42:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
