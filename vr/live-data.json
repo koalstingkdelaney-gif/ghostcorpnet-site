@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T11:24:57.472507Z",
+ "generated_at": "2026-12-14T11:40:06.419864Z",
  "metrics": {
-  "leads_total": 24991,
-  "leads_today": 33,
+  "leads_total": 25001,
+  "leads_today": 43,
   "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Quality Lawn, Landscape & F\u2026",
+   "text": "Filed lead: Quality Lawn, Landscape & Fence",
+   "at": "2026-12-14T11:27:45Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent-Mesh Quarterly C\u2026",
+   "text": "Filed invention: EU AI Act Agent-Mesh Quarterly Compliance Subscription",
+   "at": "2026-12-14T11:27:44Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
+   "text": "Filed invention: EU AI Act Agent Incident Response Playbook: FinTech Edition",
+   "at": "2026-12-14T11:27:40Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Mesh Audit Readiness Subsc\u2026",
+   "text": "Filed invention: Agent-Mesh Audit Readiness Subscription: EU AI Act Quarterly Updates",
+   "at": "2026-12-14T11:27:15Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent-Permission Risk\u2026",
+   "text": "Filed invention: EU AI Act Agent-Permission Risk Calculator",
+   "at": "2026-12-14T11:27:07Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook: FinTech Edition",
+   "at": "2026-12-14T11:26:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent-Permission Risk\u2026",
@@ -24,40 +60,10 @@
    "at": "2026-12-14T10:56:22Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent-Mesh Governance\u2026",
-   "text": "Filed invention: EU AI Act Agent-Mesh Governance & Audit Kit",
-   "at": "2026-12-14T10:32:51Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent-Permission Risk\u2026",
-   "text": "Filed invention: EU AI Act Agent-Permission Risk Calculator",
-   "at": "2026-12-14T10:32:43Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent EU AI Act Compliance Ga\u2026",
    "text": "Filed invention: AI Agent EU AI Act Compliance Gap Analyzer",
    "at": "2026-12-14T10:32:38Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
-   "text": "Filed invention: Agent-Mesh Incident Response Playbook: EU AI Act Edition",
-   "at": "2026-12-14T10:32:22Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Mesh Log-Normalization Eng\u2026",
-   "text": "Filed invention: Agent-Mesh Log-Normalization Engine",
-   "at": "2026-12-14T10:32:10Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent-Mesh Risk Audit\u2026",
-   "text": "Filed invention: EU AI Act Agent-Mesh Risk Audit Kit",
-   "at": "2026-12-14T10:32:06Z"
   },
   {
    "bot": "Puck",
@@ -70,12 +76,6 @@
    "label": "Filed: Compliance Close-Rate Accelerator",
    "text": "Filed invention: Compliance Close-Rate Accelerator",
    "at": "2026-12-14T10:25:39Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: The Car Masters",
-   "text": "Filed lead: The Car Masters",
-   "at": "2026-12-14T06:45:01Z"
   },
   {
    "bot": "ChatGPT",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Agent-Permission Risk Calculator",
+    "at": "2026-12-14T11:27:07Z"
+   },
+   {
     "title": "Agent-Mesh Log-Normalization Engine",
     "at": "2026-12-14T10:32:10Z"
    },
    {
     "title": "Agent-Mesh Audit Trail & Compliance Kit",
     "at": "2026-12-14T09:29:59Z"
-   },
-   {
-    "title": "Agent-Mesh Cost-Spillover Guard",
-    "at": "2026-12-14T08:27:50Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-Mesh Audit Readiness Subscription: EU AI Act Quarterl\u2026",
+    "at": "2026-12-14T11:27:15Z"
+   },
    {
     "title": "Agent-Mesh Incident Response Playbook: EU AI Act Edition",
     "at": "2026-12-14T10:32:22Z"
@@ -121,13 +125,13 @@
    {
     "title": "AI Agent Incident Response Readiness Scorecard",
     "at": "2026-12-14T09:30:05Z"
-   },
-   {
-    "title": "CFO-Visibility Audit Report",
-    "at": "2026-12-14T08:28:01Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Incident Response Playbook: FinTech Edition",
+    "at": "2026-12-14T11:26:59Z"
+   },
    {
     "title": "EU AI Act Agent-Mesh Risk Audit Kit",
     "at": "2026-12-14T10:32:06Z"
@@ -135,10 +139,6 @@
    {
     "title": "Agent-Mesh Latency-to-Cost Impact Calculator",
     "at": "2026-12-14T09:29:47Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Technical Documentation Framework",
-    "at": "2026-12-14T08:27:05Z"
    }
   ],
   "Ultron": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Agent Incident Response Playbook: FinTech Edition",
+    "at": "2026-12-14T11:27:40Z"
+   },
+   {
     "title": "EU AI Act Agent-Permission Risk Calculator",
     "at": "2026-12-14T10:32:43Z"
    },
    {
     "title": "Agent-Mesh EU AI Act Readiness & Governance Kit",
     "at": "2026-12-14T09:30:21Z"
-   },
-   {
-    "title": "Agent-Mesh Policy-as-Code Starter Kit",
-    "at": "2026-12-14T08:28:12Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Agent-Mesh Quarterly Compliance Subscription",
+    "at": "2026-12-14T11:27:44Z"
+   },
    {
     "title": "EU AI Act Agent-Mesh Governance & Audit Kit",
     "at": "2026-12-14T10:32:51Z"
@@ -205,10 +209,6 @@
    {
     "title": "Agent-Mesh Automated SOC 2 Evidence Collector",
     "at": "2026-12-14T09:30:25Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Compliance Documentation Kit",
-    "at": "2026-12-14T08:28:22Z"
    }
   ],
   "Angle": [
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: No Big Deal Home Solutions",
-    "at": "2026-12-14T06:45:01Z"
+    "title": "Lead: Kens Heating & Air",
+    "at": "2026-12-14T11:27:45Z"
    },
    {
-    "title": "Lead: Commercial Roofing Pros",
-    "at": "2026-12-14T06:45:01Z"
+    "title": "Lead: Arian Auto Club Repair",
+    "at": "2026-12-14T11:27:45Z"
    },
    {
-    "title": "Lead: Persevere Complete Lawn Care",
-    "at": "2026-12-14T06:45:01Z"
+    "title": "Lead: Bluegrass Fleet Care & Auto Repair",
+    "at": "2026-12-14T11:27:45Z"
    }
   ],
   "Jarvis": [
@@ -256,20 +256,20 @@
  },
  "totals": {
   "Puck": 1784,
-  "Forge": 2088,
-  "Vesper": 1758,
-  "Lexicon": 1743,
+  "Forge": 2089,
+  "Vesper": 1759,
+  "Lexicon": 1744,
   "Ultron": 1418,
   "Reel": 1878,
   "Cut": 1709,
-  "Stage": 1715,
-  "Sieve": 1859,
+  "Stage": 1716,
+  "Sieve": 1860,
   "Angle": 1342,
-  "Dork Scouts": 23084,
+  "Dork Scouts": 23094,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T10:56:37Z",
+ "last_activity": "2026-12-14T11:27:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
