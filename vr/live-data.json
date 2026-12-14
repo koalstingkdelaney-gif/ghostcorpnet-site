@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T02:23:44.440404Z",
+ "generated_at": "2026-12-14T02:47:16.098181Z",
  "metrics": {
   "leads_total": 24958,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Control Plane",
+   "text": "Filed invention: Agent Control Plane",
+   "at": "2026-12-14T02:33:33Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: Agent Kill-Switch Runbook with S\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Ops Compliance Audit Frame\u2026",
    "text": "Filed invention: Agent-Ops Compliance Audit Framework",
    "at": "2026-12-13T20:24:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Ops Immutable Decision Led\u2026",
-   "text": "Filed invention: Agent-Ops Immutable Decision Ledger",
-   "at": "2026-12-13T20:02:07Z"
   },
   {
    "bot": "Stage",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Control Plane",
+    "at": "2026-12-14T02:33:33Z"
+   },
+   {
     "title": "Agent-Ops Immutable Decision Ledger",
     "at": "2026-12-13T20:02:07Z"
    },
    {
     "title": "AI Agent Runtime Attestation & Drift Enforcement Gateway",
     "at": "2026-12-13T14:26:07Z"
-   },
-   {
-    "title": "AI Agent Compliance Evidence Pack Generator",
-    "at": "2026-12-13T11:25:44Z"
    }
   ],
   "Reel": [
@@ -265,7 +265,7 @@
   "Forge": 2085,
   "Vesper": 1755,
   "Lexicon": 1739,
-  "Ultron": 1413,
+  "Ultron": 1414,
   "Reel": 1874,
   "Cut": 1706,
   "Stage": 1712,
@@ -275,7 +275,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T02:02:36Z",
+ "last_activity": "2026-12-14T02:33:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
