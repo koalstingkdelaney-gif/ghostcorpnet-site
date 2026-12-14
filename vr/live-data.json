@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T00:26:40.077846Z",
+ "generated_at": "2026-12-14T00:29:52.148058Z",
  "metrics": {
   "leads_total": 24958,
   "leads_today": 0,
@@ -12,28 +12,34 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Transparency Record Kit",
+   "text": "Filed invention: EU AI Act Transparency Record Kit",
+   "at": "2026-12-14T00:28:50Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Spend Guardrail Template",
+   "text": "Filed invention: Agent Spend Guardrail Template",
+   "at": "2026-12-14T00:28:40Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Guardrail Template",
+   "text": "Filed invention: Agent Spend Guardrail Template",
+   "at": "2026-12-14T00:27:58Z"
+  },
+  {
    "bot": "Dork Scouts",
    "label": "Filed lead: KFR Plumbing",
    "text": "Filed lead: KFR Plumbing",
    "at": "2026-12-13T23:27:45Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent Evidence Pack",
-   "text": "Filed invention: EU AI Act Agent Evidence Pack",
-   "at": "2026-12-13T22:21:47Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent Guardrail Audit Kit",
    "text": "Filed invention: Agent Guardrail Audit Kit",
    "at": "2026-12-13T21:38:55Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent EU AI Act Audit Trail\u2026",
-   "text": "Filed invention: LLM Agent EU AI Act Audit Trail Generator",
-   "at": "2026-12-13T20:27:03Z"
   },
   {
    "bot": "Cut",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Ops Immutable Decision Led\u2026",
    "text": "Filed invention: Agent-Ops Immutable Decision Ledger",
    "at": "2026-12-13T20:02:07Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent-Log Sanitizer &\u2026",
-   "text": "Filed invention: EU AI Act Agent-Log Sanitizer & Compliance Ledger",
-   "at": "2026-12-13T19:52:07Z"
   },
   {
    "bot": "Stage",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Guardrail Template",
+    "at": "2026-12-14T00:27:58Z"
+   },
+   {
     "title": "EU AI Act Agent Evidence Pack",
     "at": "2026-12-13T22:21:47Z"
    },
    {
     "title": "Agent\u2011Ops Incident Response Kit",
     "at": "2026-12-13T20:19:00Z"
-   },
-   {
-    "title": "AI Agent PII-Gate CI/CD Integration",
-    "at": "2026-12-13T19:20:16Z"
    }
   ],
   "Cut": [
@@ -205,19 +205,23 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Spend Guardrail Template",
+    "at": "2026-12-14T00:28:40Z"
+   },
+   {
     "title": "LLM Agent EU AI Act Audit Trail Generator",
     "at": "2026-12-13T20:27:03Z"
    },
    {
     "title": "Agent-Ops Shadow-Dependency Remediation Suite",
     "at": "2026-12-13T19:51:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII-Gate CI/CD Integration",
-    "at": "2026-12-13T18:49:32Z"
    }
   ],
   "Angle": [
+   {
+    "title": "EU AI Act Transparency Record Kit",
+    "at": "2026-12-14T00:28:50Z"
+   },
    {
     "title": "EU AI Act Agent-Log Sanitizer & Compliance Ledger",
     "at": "2026-12-13T19:52:07Z"
@@ -225,10 +229,6 @@
    {
     "title": "Agent-Ops CI/CD Secret-Kill Switch",
     "at": "2026-12-13T18:49:39Z"
-   },
-   {
-    "title": "AI-Agent Audit-Ready Log Exporter for Splunk/Datadog",
-    "at": "2026-12-13T17:51:38Z"
    }
   ],
   "Dork Scouts": [
@@ -266,16 +266,16 @@
   "Vesper": 1754,
   "Lexicon": 1739,
   "Ultron": 1413,
-  "Reel": 1873,
+  "Reel": 1874,
   "Cut": 1705,
   "Stage": 1712,
-  "Sieve": 1855,
-  "Angle": 1337,
+  "Sieve": 1856,
+  "Angle": 1338,
   "Dork Scouts": 23072,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-13T23:27:45Z",
+ "last_activity": "2026-12-14T00:28:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
