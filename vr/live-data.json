@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T10:27:40.756167Z",
+ "generated_at": "2026-12-14T10:42:48.270923Z",
  "metrics": {
   "leads_total": 24981,
   "leads_today": 23,
@@ -11,6 +11,48 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent-Mesh Governance\u2026",
+   "text": "Filed invention: EU AI Act Agent-Mesh Governance & Audit Kit",
+   "at": "2026-12-14T10:32:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Agent-Permission Risk\u2026",
+   "text": "Filed invention: EU AI Act Agent-Permission Risk Calculator",
+   "at": "2026-12-14T10:32:43Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent EU AI Act Compliance Ga\u2026",
+   "text": "Filed invention: AI Agent EU AI Act Compliance Gap Analyzer",
+   "at": "2026-12-14T10:32:38Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
+   "text": "Filed invention: Agent-Mesh Incident Response Playbook: EU AI Act Edition",
+   "at": "2026-12-14T10:32:22Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Mesh Log-Normalization Eng\u2026",
+   "text": "Filed invention: Agent-Mesh Log-Normalization Engine",
+   "at": "2026-12-14T10:32:10Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent-Mesh Risk Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent-Mesh Risk Audit Kit",
+   "at": "2026-12-14T10:32:06Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Mesh \"Blast Radius\" Risk A\u2026",
+   "text": "Filed invention: Agent-Mesh \"Blast Radius\" Risk Assessment Kit",
+   "at": "2026-12-14T10:31:58Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Compliance Close-Rate Accelerator",
@@ -24,52 +66,10 @@
    "at": "2026-12-14T10:01:18Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Mesh Automated SOC 2 Evide\u2026",
-   "text": "Filed invention: Agent-Mesh Automated SOC 2 Evidence Collector",
-   "at": "2026-12-14T09:30:25Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Mesh EU AI Act Readiness &\u2026",
-   "text": "Filed invention: Agent-Mesh EU AI Act Readiness & Governance Kit",
-   "at": "2026-12-14T09:30:21Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Mesh SOC 2 Compliance Mapp\u2026",
-   "text": "Filed invention: Agent-Mesh SOC 2 Compliance Mapping Kit",
-   "at": "2026-12-14T09:30:14Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Readi\u2026",
-   "text": "Filed invention: AI Agent Incident Response Readiness Scorecard",
-   "at": "2026-12-14T09:30:05Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Mesh Audit Trail & Complia\u2026",
-   "text": "Filed invention: Agent-Mesh Audit Trail & Compliance Kit",
-   "at": "2026-12-14T09:29:59Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Mesh Latency-to-Cost Impac\u2026",
-   "text": "Filed invention: Agent-Mesh Latency-to-Cost Impact Calculator",
-   "at": "2026-12-14T09:29:47Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-to-Revenue Auditor",
    "text": "Filed invention: AI Agent Spend-to-Revenue Auditor",
    "at": "2026-12-14T08:59:13Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Mesh Latency & Cost Spillo\u2026",
-   "text": "Filed invention: Agent-Mesh Latency & Cost Spillover Monitor",
-   "at": "2026-12-14T08:26:56Z"
   },
   {
    "bot": "Dork Scouts",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Mesh \"Blast Radius\" Risk Assessment Kit",
+    "at": "2026-12-14T10:31:58Z"
+   },
+   {
     "title": "Agent-Mesh Latency & Cost Spillover Monitor",
     "at": "2026-12-14T08:26:56Z"
    },
    {
     "title": "AI Agent Spend Guardrails Playbook",
     "at": "2026-12-14T03:12:27Z"
-   },
-   {
-    "title": "Agent Kill-Switch Runbook with Synthetic Incident Demo ($49)",
-    "at": "2026-12-14T02:02:36Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Mesh Log-Normalization Engine",
+    "at": "2026-12-14T10:32:10Z"
+   },
    {
     "title": "Agent-Mesh Audit Trail & Compliance Kit",
     "at": "2026-12-14T09:29:59Z"
@@ -107,13 +111,13 @@
    {
     "title": "Agent-Mesh Cost-Spillover Guard",
     "at": "2026-12-14T08:27:50Z"
-   },
-   {
-    "title": "Agent Failure Forensics Kit",
-    "at": "2026-12-13T20:25:15Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-Mesh Incident Response Playbook: EU AI Act Edition",
+    "at": "2026-12-14T10:32:22Z"
+   },
    {
     "title": "AI Agent Incident Response Readiness Scorecard",
     "at": "2026-12-14T09:30:05Z"
@@ -121,13 +125,13 @@
    {
     "title": "CFO-Visibility Audit Report",
     "at": "2026-12-14T08:28:01Z"
-   },
-   {
-    "title": "AI Agent Token Budget Enforcer \u2014 Runtime Gateway ($49 Gumro\u2026",
-    "at": "2026-12-14T01:27:04Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Agent-Mesh Risk Audit Kit",
+    "at": "2026-12-14T10:32:06Z"
+   },
    {
     "title": "Agent-Mesh Latency-to-Cost Impact Calculator",
     "at": "2026-12-14T09:29:47Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Article 11 Technical Documentation Framework",
     "at": "2026-12-14T08:27:05Z"
-   },
-   {
-    "title": "AI Compliance Incident Response Kit for FinEdge Ltd.",
-    "at": "2026-12-14T04:28:34Z"
    }
   ],
   "Ultron": [
@@ -171,19 +171,23 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent EU AI Act Compliance Gap Analyzer",
+    "at": "2026-12-14T10:32:38Z"
+   },
+   {
     "title": "Agent-Mesh SOC 2 Compliance Mapping Kit",
     "at": "2026-12-14T09:30:14Z"
    },
    {
     "title": "Agent-Mesh Budget Guard Rails",
     "at": "2026-12-14T08:28:08Z"
-   },
-   {
-    "title": "AI Agent Token Budget Enforcer \u2014 Runtime Gateway",
-    "at": "2026-12-14T01:28:45Z"
    }
   ],
   "Stage": [
+   {
+    "title": "EU AI Act Agent-Permission Risk Calculator",
+    "at": "2026-12-14T10:32:43Z"
+   },
    {
     "title": "Agent-Mesh EU AI Act Readiness & Governance Kit",
     "at": "2026-12-14T09:30:21Z"
@@ -191,13 +195,13 @@
    {
     "title": "Agent-Mesh Policy-as-Code Starter Kit",
     "at": "2026-12-14T08:28:12Z"
-   },
-   {
-    "title": "Agent-Ops Runtime PII-Scrubber & CI/CD Gate",
-    "at": "2026-12-13T19:20:28Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Agent-Mesh Governance & Audit Kit",
+    "at": "2026-12-14T10:32:51Z"
+   },
    {
     "title": "Agent-Mesh Automated SOC 2 Evidence Collector",
     "at": "2026-12-14T09:30:25Z"
@@ -205,10 +209,6 @@
    {
     "title": "EU AI Act Article 11 Compliance Documentation Kit",
     "at": "2026-12-14T08:28:22Z"
-   },
-   {
-    "title": "Agent Spend Guardrail Template",
-    "at": "2026-12-14T00:28:40Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1783,
-  "Forge": 2087,
-  "Vesper": 1757,
-  "Lexicon": 1742,
+  "Puck": 1784,
+  "Forge": 2088,
+  "Vesper": 1758,
+  "Lexicon": 1743,
   "Ultron": 1418,
   "Reel": 1877,
-  "Cut": 1708,
-  "Stage": 1714,
-  "Sieve": 1858,
+  "Cut": 1709,
+  "Stage": 1715,
+  "Sieve": 1859,
   "Angle": 1341,
   "Dork Scouts": 23084,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T10:25:39Z",
+ "last_activity": "2026-12-14T10:32:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
