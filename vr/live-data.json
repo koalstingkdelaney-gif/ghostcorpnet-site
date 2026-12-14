@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T07:10:51.274609Z",
+ "generated_at": "2026-12-14T07:25:58.780887Z",
  "metrics": {
   "leads_total": 24975,
   "leads_today": 17,
@@ -76,12 +76,6 @@
    "label": "Filed: Agent Failure Forensics Kit",
    "text": "Filed invention: Agent Failure Forensics Kit",
    "at": "2026-12-13T20:25:15Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Ops Runtime PII-Scrubber &\u2026",
-   "text": "Filed invention: Agent-Ops Runtime PII-Scrubber & CI/CD Gate",
-   "at": "2026-12-13T19:20:28Z"
   }
  ],
  "outputs": {
