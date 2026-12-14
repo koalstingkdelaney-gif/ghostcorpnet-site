@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T03:02:27.237464Z",
+ "generated_at": "2026-12-14T03:17:34.876166Z",
  "metrics": {
   "leads_total": 24958,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend Guardrails Playbo\u2026",
+   "text": "Filed invention: AI Agent Spend Guardrails Playbook",
+   "at": "2026-12-14T03:12:27Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Agent Control Plane",
    "text": "Filed invention: Agent Control Plane",
    "at": "2026-12-14T02:33:33Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Kill-Switch Runbook with S\u2026",
-   "text": "Filed invention: Agent Kill-Switch Runbook with Synthetic Incident Demo ($49)",
-   "at": "2026-12-14T02:02:36Z"
   },
   {
    "bot": "Cut",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend Guardrails Playbook",
+    "at": "2026-12-14T03:12:27Z"
+   },
+   {
     "title": "Agent Kill-Switch Runbook with Synthetic Incident Demo ($49)",
     "at": "2026-12-14T02:02:36Z"
    },
    {
     "title": "LLM Cost-Anomaly Detection Proxy",
     "at": "2026-12-14T00:31:05Z"
-   },
-   {
-    "title": "Agent Guardrail Audit Kit",
-    "at": "2026-12-13T21:38:55Z"
    }
   ],
   "Forge": [
@@ -261,7 +261,7 @@
   ]
  },
  "totals": {
-  "Puck": 1781,
+  "Puck": 1782,
   "Forge": 2085,
   "Vesper": 1755,
   "Lexicon": 1739,
@@ -275,7 +275,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T02:33:33Z",
+ "last_activity": "2026-12-14T03:12:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
