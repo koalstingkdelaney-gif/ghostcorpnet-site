@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T03:17:34.876166Z",
+ "generated_at": "2026-12-14T03:32:44.065121Z",
  "metrics": {
   "leads_total": 24958,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AgentSpend Ledger",
+   "text": "Filed invention: AgentSpend Ledger",
+   "at": "2026-12-14T03:25:26Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: Deal-Closing Sprint: One Named B\u2026",
+   "text": "Filed invention: Deal-Closing Sprint: One Named Buyer in 14 Days",
+   "at": "2026-12-14T03:20:52Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: AI Agent Spend Guardrails Playbo\u2026",
    "text": "Filed invention: AI Agent Spend Guardrails Playbook",
    "at": "2026-12-14T03:12:27Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Control Plane",
-   "text": "Filed invention: Agent Control Plane",
-   "at": "2026-12-14T02:33:33Z"
   },
   {
    "bot": "Cut",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Token Budget Enforcer \u2014\u2026",
    "text": "Filed invention: AI Agent Token Budget Enforcer \u2014 Runtime Gateway ($49 Gumroad)",
    "at": "2026-12-14T01:27:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Transparency Record Kit",
-   "text": "Filed invention: EU AI Act Transparency Record Kit",
-   "at": "2026-12-14T00:28:50Z"
   },
   {
    "bot": "Sieve",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AgentSpend Ledger",
+    "at": "2026-12-14T03:25:26Z"
+   },
+   {
     "title": "Agent Control Plane",
     "at": "2026-12-14T02:33:33Z"
    },
    {
     "title": "Agent-Ops Immutable Decision Ledger",
     "at": "2026-12-13T20:02:07Z"
-   },
-   {
-    "title": "AI Agent Runtime Attestation & Drift Enforcement Gateway",
-    "at": "2026-12-13T14:26:07Z"
    }
   ],
   "Reel": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Deal-Closing Sprint: One Named Buyer in 14 Days",
+    "at": "2026-12-14T03:20:52Z"
+   },
+   {
     "title": "EU AI Act Transparency Record Kit",
     "at": "2026-12-14T00:28:50Z"
    },
    {
     "title": "EU AI Act Agent-Log Sanitizer & Compliance Ledger",
     "at": "2026-12-13T19:52:07Z"
-   },
-   {
-    "title": "Agent-Ops CI/CD Secret-Kill Switch",
-    "at": "2026-12-13T18:49:39Z"
    }
   ],
   "Dork Scouts": [
@@ -265,17 +265,17 @@
   "Forge": 2085,
   "Vesper": 1755,
   "Lexicon": 1739,
-  "Ultron": 1414,
+  "Ultron": 1415,
   "Reel": 1874,
   "Cut": 1706,
   "Stage": 1712,
   "Sieve": 1856,
-  "Angle": 1338,
+  "Angle": 1339,
   "Dork Scouts": 23072,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T03:12:27Z",
+ "last_activity": "2026-12-14T03:25:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
