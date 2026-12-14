@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T23:33:13.328391Z",
+ "generated_at": "2026-12-14T23:48:23.117083Z",
  "metrics": {
   "leads_total": 25041,
   "leads_today": 77,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12 Evidence Co\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Evidence Compiler \u2014 CI/CD-Native Compliance Artifact Generator",
+   "at": "2026-12-14T23:40:59Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Wichita Home Works LLC",
@@ -64,12 +70,6 @@
    "label": "Filed: Gumroad Link Validator",
    "text": "Filed invention: Gumroad Link Validator",
    "at": "2026-12-14T22:25:15Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Compliance Evid\u2026",
-   "text": "Filed invention: Autonomous Agent Compliance Evidence Pipeline ($799)",
-   "at": "2026-12-14T22:12:45Z"
   },
   {
    "bot": "Stage",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 12 Evidence Compiler \u2014 CI/CD-Native Compl\u2026",
+    "at": "2026-12-14T23:40:59Z"
+   },
+   {
     "title": "Autonomous Agent Compliance Evidence Pipeline ($799)",
     "at": "2026-12-14T22:12:45Z"
    },
    {
     "title": "LLM Fleet Firewall: Unified Spend, Leak & Compliance Contro\u2026",
     "at": "2026-12-14T20:08:15Z"
-   },
-   {
-    "title": "Sub-Millisecond Cost-Cap Proxy for Multi-Agent Fleets",
-    "at": "2026-12-14T18:36:43Z"
    }
   ],
   "Reel": [
@@ -273,7 +273,7 @@
   "Forge": 2098,
   "Vesper": 1768,
   "Lexicon": 1752,
-  "Ultron": 1424,
+  "Ultron": 1425,
   "Reel": 1889,
   "Cut": 1718,
   "Stage": 1722,
@@ -283,7 +283,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T23:27:01Z",
+ "last_activity": "2026-12-14T23:40:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
