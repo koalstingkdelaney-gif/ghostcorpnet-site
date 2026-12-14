@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T00:29:52.148058Z",
+ "generated_at": "2026-12-14T00:44:59.648183Z",
  "metrics": {
   "leads_total": 24958,
   "leads_today": 0,
-  "ideas_built": 438,
+  "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Cost-Anomaly Detection Proxy",
+   "text": "Filed invention: LLM Cost-Anomaly Detection Proxy",
+   "at": "2026-12-14T00:31:05Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Transparency Record Kit",
@@ -34,12 +40,6 @@
    "label": "Filed lead: KFR Plumbing",
    "text": "Filed lead: KFR Plumbing",
    "at": "2026-12-13T23:27:45Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Guardrail Audit Kit",
-   "text": "Filed invention: Agent Guardrail Audit Kit",
-   "at": "2026-12-13T21:38:55Z"
   },
   {
    "bot": "Cut",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Cost-Anomaly Detection Proxy",
+    "at": "2026-12-14T00:31:05Z"
+   },
+   {
     "title": "Agent Guardrail Audit Kit",
     "at": "2026-12-13T21:38:55Z"
    },
    {
     "title": "AI Agent Incident Response Toolkit",
     "at": "2026-12-13T20:24:09Z"
-   },
-   {
-    "title": "AI Agent Data-Leak Post-Mortem Generator",
-    "at": "2026-12-13T18:48:50Z"
    }
   ],
   "Forge": [
@@ -261,7 +261,7 @@
   ]
  },
  "totals": {
-  "Puck": 1779,
+  "Puck": 1780,
   "Forge": 2085,
   "Vesper": 1754,
   "Lexicon": 1739,
@@ -275,7 +275,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T00:28:50Z",
+ "last_activity": "2026-12-14T00:31:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
