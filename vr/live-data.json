@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T12:54:53.409504Z",
+ "generated_at": "2026-12-14T13:10:05.563128Z",
  "metrics": {
   "leads_total": 25001,
   "leads_today": 43,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261214-020",
+   "text": "Filed lead brief LD-20261214-020",
+   "at": "2026-12-14T13:08:20.445886Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: The Autonomous Agent Incident Co\u2026",
+   "text": "Filed invention: The Autonomous Agent Incident Containment Playbook",
+   "at": "2026-12-14T12:56:45Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response Playbook",
+   "at": "2026-12-14T12:56:15Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Shadow Validator \u2014 Zero-La\u2026",
@@ -58,18 +76,6 @@
    "label": "Filed: The Autonomous Agent Kill-Switch\u2026",
    "text": "Filed invention: The Autonomous Agent Kill-Switch Runbook",
    "at": "2026-12-14T12:29:08Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act: High-Risk Agent Incid\u2026",
-   "text": "Filed invention: EU AI Act: High-Risk Agent Incident Response Logbook",
-   "at": "2026-12-14T11:58:56Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent-Mesh Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Agent-Mesh Incident Response Kit",
-   "at": "2026-12-14T11:58:33Z"
   },
   {
    "bot": "Dork Scouts",
@@ -157,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Incident-Response Playbook",
+    "at": "2026-12-14T12:56:15Z"
+   },
+   {
     "title": "EU AI Act Agent-Mesh Incident Response Kit",
     "at": "2026-12-14T11:58:33Z"
    },
    {
     "title": "Agent-Mesh EU AI Act Incident Response Playbook",
     "at": "2026-12-14T10:56:22Z"
-   },
-   {
-    "title": "Agent-Mesh Automated SOC 2 Evidence Collector",
-    "at": "2026-12-14T10:01:18Z"
    }
   ],
   "Cut": [
@@ -213,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "The Autonomous Agent Incident Containment Playbook",
+    "at": "2026-12-14T12:56:45Z"
+   },
+   {
     "title": "EU AI Act: High-Risk Agent Incident Response Logbook",
     "at": "2026-12-14T11:58:56Z"
    },
    {
     "title": "EU AI Act Agent-Permission Risk Calculator",
     "at": "2026-12-14T10:56:37Z"
-   },
-   {
-    "title": "AI Agent Spend-to-Revenue Auditor",
-    "at": "2026-12-14T08:59:13Z"
    }
   ],
   "Dork Scouts": [
@@ -252,6 +258,20 @@
     "title": "Pitch to praetorian.com",
     "at": "2026-12-13T16:36:15.638422Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261214-020",
+    "at": "2026-12-14T13:08:20.445886Z"
+   },
+   {
+    "title": "Brief LD-20261214-019",
+    "at": "2026-12-14T13:08:20.445886Z"
+   },
+   {
+    "title": "Brief LD-20261214-018",
+    "at": "2026-12-14T13:08:20.445886Z"
+   }
   ]
  },
  "totals": {
@@ -260,16 +280,16 @@
   "Vesper": 1760,
   "Lexicon": 1745,
   "Ultron": 1419,
-  "Reel": 1879,
+  "Reel": 1880,
   "Cut": 1710,
   "Stage": 1717,
   "Sieve": 1861,
-  "Angle": 1343,
+  "Angle": 1344,
   "Dork Scouts": 23094,
   "Jarvis": 1230,
-  "Google Geek Crew": 1415
+  "Google Geek Crew": 1436
  },
- "last_activity": "2026-12-14T12:49:46Z",
+ "last_activity": "2026-12-14T13:08:20.445886Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
