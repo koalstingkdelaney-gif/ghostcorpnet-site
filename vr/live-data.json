@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T09:57:20.875089Z",
+ "generated_at": "2026-12-14T10:12:29.035140Z",
  "metrics": {
   "leads_total": 24975,
   "leads_today": 17,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Mesh Automated SOC 2 Evide\u2026",
+   "text": "Filed invention: Agent-Mesh Automated SOC 2 Evidence Collector",
+   "at": "2026-12-14T10:01:18Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-Mesh Automated SOC 2 Evide\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Spend-to-Revenue Auditor",
    "text": "Filed invention: AI Agent Spend-to-Revenue Auditor",
    "at": "2026-12-14T08:59:13Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-Mesh API Budget Guard Rails",
-   "text": "Filed invention: Agent-Mesh API Budget Guard Rails",
-   "at": "2026-12-14T08:59:00Z"
   },
   {
    "bot": "Puck",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Mesh Automated SOC 2 Evidence Collector",
+    "at": "2026-12-14T10:01:18Z"
+   },
+   {
     "title": "Agent-Mesh API Budget Guard Rails",
     "at": "2026-12-14T08:59:00Z"
    },
    {
     "title": "EU AI Act Agent Audit Trail Generator",
     "at": "2026-12-14T06:42:08Z"
-   },
-   {
-    "title": "Agent Spend Guardrail Template",
-    "at": "2026-12-14T00:27:58Z"
    }
   ],
   "Cut": [
@@ -260,7 +260,7 @@
   "Vesper": 1757,
   "Lexicon": 1742,
   "Ultron": 1417,
-  "Reel": 1876,
+  "Reel": 1877,
   "Cut": 1708,
   "Stage": 1714,
   "Sieve": 1858,
@@ -269,7 +269,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T09:30:25Z",
+ "last_activity": "2026-12-14T10:01:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
