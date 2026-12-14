@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T12:40:46.262079Z",
+ "generated_at": "2026-12-14T12:54:53.409504Z",
  "metrics": {
   "leads_total": 25001,
   "leads_today": 43,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Shadow Validator \u2014 Zero-La\u2026",
+   "text": "Filed invention: Agent Shadow Validator \u2014 Zero-Latency Compliance Twin",
+   "at": "2026-12-14T12:49:46Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed lead: Quality Lawn, Landscape & F\u2026",
    "text": "Filed lead: Quality Lawn, Landscape & Fence",
    "at": "2026-12-14T11:27:45Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Compliance Close-Rate Accelerator",
-   "text": "Filed invention: Compliance Close-Rate Accelerator",
-   "at": "2026-12-14T10:25:39Z"
   },
   {
    "bot": "ChatGPT",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Shadow Validator \u2014 Zero-Latency Compliance Twin",
+    "at": "2026-12-14T12:49:46Z"
+   },
+   {
     "title": "Compliance Close-Rate Accelerator",
     "at": "2026-12-14T10:25:39Z"
    },
    {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-14T06:53:39Z"
-   },
-   {
-    "title": "EU AI Act Annex IV Evidence Pack Generator",
-    "at": "2026-12-14T04:04:28Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 2090,
   "Vesper": 1760,
   "Lexicon": 1745,
-  "Ultron": 1418,
+  "Ultron": 1419,
   "Reel": 1879,
   "Cut": 1710,
   "Stage": 1717,
@@ -269,7 +269,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T12:29:51Z",
+ "last_activity": "2026-12-14T12:49:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
