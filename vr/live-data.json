@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T18:44:45.739004Z",
+ "generated_at": "2026-12-14T18:59:54.567620Z",
  "metrics": {
   "leads_total": 25025,
   "leads_today": 61,
@@ -82,12 +82,6 @@
    "label": "Filed brief LD-20261214-032",
    "text": "Filed lead brief LD-20261214-032",
    "at": "2026-12-14T14:18:34.611318Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-14T06:44:48.282Z"
   }
  ],
  "outputs": {
