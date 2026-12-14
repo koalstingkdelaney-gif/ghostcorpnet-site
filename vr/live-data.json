@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T13:55:37.495804Z",
+ "generated_at": "2026-12-14T14:10:48.118142Z",
  "metrics": {
   "leads_total": 25001,
   "leads_today": 43,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Playbook",
+   "at": "2026-12-14T13:59:11Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Fail-Safe &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Fail-Safe & Circuit Breaker Kit",
+   "at": "2026-12-14T13:58:42Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Spend & Rate-Li\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed brief LD-20261214-020",
    "text": "Filed lead brief LD-20261214-020",
    "at": "2026-12-14T13:08:20.445886Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: The Autonomous Agent Incident Co\u2026",
-   "text": "Filed invention: The Autonomous Agent Incident Containment Playbook",
-   "at": "2026-12-14T12:56:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response Playbook",
-   "at": "2026-12-14T12:56:15Z"
   },
   {
    "bot": "Ultron",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Fail-Safe & Circuit Breaker Kit",
+    "at": "2026-12-14T13:58:42Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response Playbook",
     "at": "2026-12-14T12:56:15Z"
    },
    {
     "title": "EU AI Act Agent-Mesh Incident Response Kit",
     "at": "2026-12-14T11:58:33Z"
-   },
-   {
-    "title": "Agent-Mesh EU AI Act Incident Response Playbook",
-    "at": "2026-12-14T10:56:22Z"
    }
   ],
   "Cut": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
+    "at": "2026-12-14T13:59:11Z"
+   },
+   {
     "title": "The Autonomous Agent Incident Containment Playbook",
     "at": "2026-12-14T12:56:45Z"
    },
    {
     "title": "EU AI Act: High-Risk Agent Incident Response Logbook",
     "at": "2026-12-14T11:58:56Z"
-   },
-   {
-    "title": "EU AI Act Agent-Permission Risk Calculator",
-    "at": "2026-12-14T10:56:37Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1761,
   "Lexicon": 1746,
   "Ultron": 1419,
-  "Reel": 1880,
+  "Reel": 1881,
   "Cut": 1711,
   "Stage": 1717,
   "Sieve": 1862,
-  "Angle": 1344,
+  "Angle": 1345,
   "Dork Scouts": 23094,
   "Jarvis": 1230,
   "Google Geek Crew": 1436
  },
- "last_activity": "2026-12-14T13:27:55Z",
+ "last_activity": "2026-12-14T13:59:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
