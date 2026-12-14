@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T11:55:18.594335Z",
+ "generated_at": "2026-12-14T12:10:28.696261Z",
  "metrics": {
   "leads_total": 25001,
   "leads_today": 43,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act: High-Risk Agent Incid\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Incident Response Logbook",
+   "at": "2026-12-14T11:58:56Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Agent-Mesh Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Agent-Mesh Incident Response Kit",
+   "at": "2026-12-14T11:58:33Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Quality Lawn, Landscape & F\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook: FinTech Edition",
    "at": "2026-12-14T11:26:59Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent-Permission Risk\u2026",
-   "text": "Filed invention: EU AI Act Agent-Permission Risk Calculator",
-   "at": "2026-12-14T10:56:37Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent-Mesh EU AI Act Incident Re\u2026",
-   "text": "Filed invention: Agent-Mesh EU AI Act Incident Response Playbook",
-   "at": "2026-12-14T10:56:22Z"
   },
   {
    "bot": "Cut",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Agent-Mesh Incident Response Kit",
+    "at": "2026-12-14T11:58:33Z"
+   },
+   {
     "title": "Agent-Mesh EU AI Act Incident Response Playbook",
     "at": "2026-12-14T10:56:22Z"
    },
    {
     "title": "Agent-Mesh Automated SOC 2 Evidence Collector",
     "at": "2026-12-14T10:01:18Z"
-   },
-   {
-    "title": "Agent-Mesh API Budget Guard Rails",
-    "at": "2026-12-14T08:59:00Z"
    }
   ],
   "Cut": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act: High-Risk Agent Incident Response Logbook",
+    "at": "2026-12-14T11:58:56Z"
+   },
+   {
     "title": "EU AI Act Agent-Permission Risk Calculator",
     "at": "2026-12-14T10:56:37Z"
    },
    {
     "title": "AI Agent Spend-to-Revenue Auditor",
     "at": "2026-12-14T08:59:13Z"
-   },
-   {
-    "title": "AI Compliance Incident Response Kit for Capital One",
-    "at": "2026-12-14T06:42:51Z"
    }
   ],
   "Dork Scouts": [
@@ -260,16 +260,16 @@
   "Vesper": 1759,
   "Lexicon": 1744,
   "Ultron": 1418,
-  "Reel": 1878,
+  "Reel": 1879,
   "Cut": 1709,
   "Stage": 1716,
   "Sieve": 1860,
-  "Angle": 1342,
+  "Angle": 1343,
   "Dork Scouts": 23094,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T11:27:45Z",
+ "last_activity": "2026-12-14T11:58:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
