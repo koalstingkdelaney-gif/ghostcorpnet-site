@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T04:18:12.084523Z",
+ "generated_at": "2026-12-14T06:40:24.093341Z",
  "metrics": {
   "leads_total": 24963,
   "leads_today": 5,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Compliance Incident Response\u2026",
+   "text": "Filed invention: AI Compliance Incident Response Kit for FinEdge Ltd.",
+   "at": "2026-12-14T04:28:34Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Annex IV Evidence Pack\u2026",
@@ -66,28 +72,10 @@
    "at": "2026-12-13T20:25:15Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Ops Compliance Audit Frame\u2026",
-   "text": "Filed invention: Agent-Ops Compliance Audit Framework",
-   "at": "2026-12-13T20:24:39Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent-Ops Runtime PII-Scrubber &\u2026",
    "text": "Filed invention: Agent-Ops Runtime PII-Scrubber & CI/CD Gate",
    "at": "2026-12-13T19:20:28Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to legaltype.com",
-   "text": "Sent pitch to legaltype.com",
-   "at": "2026-12-13T18:16:46.168267Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-13T16:38:38.315Z"
   }
  ],
  "outputs": {
@@ -135,16 +123,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Compliance Incident Response Kit for FinEdge Ltd.",
+    "at": "2026-12-14T04:28:34Z"
+   },
+   {
     "title": "Agent-Ops Compliance Audit Framework",
     "at": "2026-12-13T20:24:39Z"
    },
    {
     "title": "Agent-Ops Shadow-Dependency Scanner",
     "at": "2026-12-13T19:51:17Z"
-   },
-   {
-    "title": "Autonomous AI Agent CI/CD Compliance Gatekeeper",
-    "at": "2026-12-13T17:50:52Z"
    }
   ],
   "Ultron": [
@@ -264,7 +252,7 @@
   "Puck": 1782,
   "Forge": 2085,
   "Vesper": 1755,
-  "Lexicon": 1739,
+  "Lexicon": 1740,
   "Ultron": 1416,
   "Reel": 1874,
   "Cut": 1706,
@@ -275,7 +263,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T04:04:28Z",
+ "last_activity": "2026-12-14T04:28:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
