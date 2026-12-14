@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T21:46:55.426073Z",
+ "generated_at": "2026-12-14T22:02:05.600361Z",
  "metrics": {
   "leads_total": 25025,
   "leads_today": 61,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Permission Audi\u2026",
+   "text": "Filed invention: Autonomous Agent Permission Audit Kit ($199)",
+   "at": "2026-12-14T21:50:31Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Spend Control M\u2026",
+   "text": "Filed invention: Autonomous Agent Spend Control Middleware ($99)",
+   "at": "2026-12-14T21:50:18Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Kill-Switch Run\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch Runbook ($149)",
+   "at": "2026-12-14T21:49:42Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Incident Post-M\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Post-Mortem Template ($149)",
+   "at": "2026-12-14T21:48:43Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Agent Budget Hard-Cap Middleware\u2026",
    "text": "Filed invention: Agent Budget Hard-Cap Middleware ($99)",
@@ -22,12 +46,6 @@
    "label": "Filed: EU AI Act Article 14 Logging Blu\u2026",
    "text": "Filed invention: EU AI Act Article 14 Logging Blueprint",
    "at": "2026-12-14T21:27:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Budget Guard & EU AI Act A\u2026",
-   "text": "Filed invention: Agent Budget Guard & EU AI Act Audit Log Bundle",
-   "at": "2026-12-14T20:54:44Z"
   },
   {
    "bot": "Cut",
@@ -52,24 +70,6 @@
    "label": "Filed: LLM Fleet Firewall: Unified Spen\u2026",
    "text": "Filed invention: LLM Fleet Firewall: Unified Spend, Leak & Compliance Control Plane ($299)",
    "at": "2026-12-14T20:08:15Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Compliance & Log Readiness Kit ($149)",
-   "at": "2026-12-14T19:48:31Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent LLM Jailbreak & Prom\u2026",
-   "text": "Filed invention: Multi-Agent LLM Jailbreak & Prompt Injection Log Analyzer ($129)",
-   "at": "2026-12-14T19:48:00Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Spend-Guard\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend-Guard & Hard-Halt SDK ($149)",
-   "at": "2026-12-14T19:47:43Z"
   },
   {
    "bot": "Dork Scouts",
@@ -115,19 +115,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Kill-Switch Runbook ($149)",
+    "at": "2026-12-14T21:49:42Z"
+   },
+   {
     "title": "Multi-Agent LLM Jailbreak & Prompt Injection Log Analyzer (\u2026",
     "at": "2026-12-14T19:48:00Z"
    },
    {
     "title": "Autonomous AI Agent Incident-Response Kit ($49)",
     "at": "2026-12-14T18:42:02Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Audit-Trail Pack",
-    "at": "2026-12-14T17:38:36Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous Agent Incident Post-Mortem Template ($149)",
+    "at": "2026-12-14T21:48:43Z"
+   },
    {
     "title": "Autonomous AI Agent Spend-Guard & Hard-Halt SDK ($149)",
     "at": "2026-12-14T19:47:43Z"
@@ -135,10 +139,6 @@
    {
     "title": "Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
     "at": "2026-12-14T17:38:14Z"
-   },
-   {
-    "title": "Agent-Mesh API Guardrail & Audit-Log Middleware",
-    "at": "2026-12-14T16:32:24Z"
    }
   ],
   "Ultron": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Spend Control Middleware ($99)",
+    "at": "2026-12-14T21:50:18Z"
+   },
+   {
     "title": "Agent Budget Guard & EU AI Act Audit Log Bundle",
     "at": "2026-12-14T20:54:44Z"
    },
    {
     "title": "Agent-Spend Hard-Halt SDK",
     "at": "2026-12-14T16:33:01Z"
-   },
-   {
-    "title": "EU AI Act Agent-Compliance Forensic-Audit Middleware",
-    "at": "2026-12-14T15:29:53Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous Agent Permission Audit Kit ($199)",
+    "at": "2026-12-14T21:50:31Z"
+   },
    {
     "title": "EU AI Act Article 12 Compliance & Log Readiness Kit ($149)",
     "at": "2026-12-14T19:48:31Z"
@@ -205,10 +209,6 @@
    {
     "title": "Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
     "at": "2026-12-14T17:39:08Z"
-   },
-   {
-    "title": "Autonomous AI Agent Guardrail & Spending Cap Toolkit",
-    "at": "2026-12-14T16:33:09Z"
    }
   ],
   "Angle": [
@@ -271,19 +271,19 @@
  "totals": {
   "Puck": 1789,
   "Forge": 2097,
-  "Vesper": 1766,
-  "Lexicon": 1750,
+  "Vesper": 1767,
+  "Lexicon": 1751,
   "Ultron": 1423,
   "Reel": 1888,
   "Cut": 1717,
-  "Stage": 1721,
-  "Sieve": 1867,
+  "Stage": 1722,
+  "Sieve": 1868,
   "Angle": 1351,
   "Dork Scouts": 23106,
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T21:28:36Z",
+ "last_activity": "2026-12-14T21:50:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
