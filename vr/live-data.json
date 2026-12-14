@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T18:06:54.302790Z",
+ "generated_at": "2026-12-14T18:22:03.988969Z",
  "metrics": {
   "leads_total": 25025,
   "leads_today": 61,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Spend Hard-Halt SDK: Immut\u2026",
+   "text": "Filed invention: Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
+   "at": "2026-12-14T18:10:56Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Governance Runtime: Unifie\u2026",
+   "text": "Filed invention: Agent-Governance Runtime: Unified Compliance Edition",
+   "at": "2026-12-14T18:10:22Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent-Governance Runtime: Unifie\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed lead: J & S Service Center",
    "text": "Filed lead: J & S Service Center",
    "at": "2026-12-14T17:26:33Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent-Spend Hard-Halt SDK: Immut\u2026",
-   "text": "Filed invention: Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
-   "at": "2026-12-14T17:07:44Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Transparency-Log Gener\u2026",
-   "text": "Filed invention: EU AI Act Transparency-Log Generator Kit",
-   "at": "2026-12-14T17:07:16Z"
   },
   {
    "bot": "Stage",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Governance Runtime: Unified Compliance Edition",
+    "at": "2026-12-14T18:10:22Z"
+   },
+   {
     "title": "EU AI Act Transparency-Log Generator Kit",
     "at": "2026-12-14T17:07:16Z"
    },
    {
     "title": "Autonomous AI Agent Budget-Cap & Circuit-Breaker Middleware",
     "at": "2026-12-14T16:01:26Z"
-   },
-   {
-    "title": "Autonomous AI Cost-Circuit Breaker",
-    "at": "2026-12-14T14:58:13Z"
    }
   ],
   "Cut": [
@@ -220,15 +220,15 @@
   "Angle": [
    {
     "title": "Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
+    "at": "2026-12-14T18:10:56Z"
+   },
+   {
+    "title": "Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
     "at": "2026-12-14T17:07:44Z"
    },
    {
     "title": "Agent-Mesh API Budget Circuit-Breaker Middleware",
     "at": "2026-12-14T16:02:00Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Audit-Log Pack",
-    "at": "2026-12-14T14:58:39Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1764,
   "Lexicon": 1749,
   "Ultron": 1421,
-  "Reel": 1885,
+  "Reel": 1886,
   "Cut": 1714,
   "Stage": 1720,
   "Sieve": 1866,
-  "Angle": 1348,
+  "Angle": 1349,
   "Dork Scouts": 23106,
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T17:57:32Z",
+ "last_activity": "2026-12-14T18:10:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
