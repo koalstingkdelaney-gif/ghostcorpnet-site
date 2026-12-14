@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T12:25:37.039770Z",
+ "generated_at": "2026-12-14T12:40:46.262079Z",
  "metrics": {
   "leads_total": 25001,
   "leads_today": 43,
@@ -11,6 +11,48 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit & Remediation Proxy",
+   "at": "2026-12-14T12:29:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Latency & Compl\u2026",
+   "text": "Filed invention: Autonomous Agent Latency & Compliance Proxy",
+   "at": "2026-12-14T12:29:44Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Permission Enfor\u2026",
+   "text": "Filed invention: EU AI Act Agent Permission Enforcement Kit",
+   "at": "2026-12-14T12:29:39Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Guardrail & Aud\u2026",
+   "text": "Filed invention: Autonomous Agent Guardrail & Audit Proxy",
+   "at": "2026-12-14T12:29:30Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Permission Gate\u2026",
+   "text": "Filed invention: Autonomous Agent Permission Gate & Audit Logger",
+   "at": "2026-12-14T12:29:22Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agentic Loop Audit & C\u2026",
+   "text": "Filed invention: EU AI Act Agentic Loop Audit & Containment Playbook",
+   "at": "2026-12-14T12:29:13Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: The Autonomous Agent Kill-Switch\u2026",
+   "text": "Filed invention: The Autonomous Agent Kill-Switch Runbook",
+   "at": "2026-12-14T12:29:08Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act: High-Risk Agent Incid\u2026",
@@ -30,48 +72,6 @@
    "at": "2026-12-14T11:27:45Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent-Mesh Quarterly C\u2026",
-   "text": "Filed invention: EU AI Act Agent-Mesh Quarterly Compliance Subscription",
-   "at": "2026-12-14T11:27:44Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Playbook: FinTech Edition",
-   "at": "2026-12-14T11:27:40Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Mesh Audit Readiness Subsc\u2026",
-   "text": "Filed invention: Agent-Mesh Audit Readiness Subscription: EU AI Act Quarterly Updates",
-   "at": "2026-12-14T11:27:15Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Agent-Permission Risk\u2026",
-   "text": "Filed invention: EU AI Act Agent-Permission Risk Calculator",
-   "at": "2026-12-14T11:27:07Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook: FinTech Edition",
-   "at": "2026-12-14T11:26:59Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent EU AI Act Compliance Ga\u2026",
-   "text": "Filed invention: AI Agent EU AI Act Compliance Gap Analyzer",
-   "at": "2026-12-14T10:32:38Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Mesh \"Blast Radius\" Risk A\u2026",
-   "text": "Filed invention: Agent-Mesh \"Blast Radius\" Risk Assessment Kit",
-   "at": "2026-12-14T10:31:58Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Compliance Close-Rate Accelerator",
    "text": "Filed invention: Compliance Close-Rate Accelerator",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "The Autonomous Agent Kill-Switch Runbook",
+    "at": "2026-12-14T12:29:08Z"
+   },
+   {
     "title": "Agent-Mesh \"Blast Radius\" Risk Assessment Kit",
     "at": "2026-12-14T10:31:58Z"
    },
    {
     "title": "Agent-Mesh Latency & Cost Spillover Monitor",
     "at": "2026-12-14T08:26:56Z"
-   },
-   {
-    "title": "AI Agent Spend Guardrails Playbook",
-    "at": "2026-12-14T03:12:27Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Permission Gate & Audit Logger",
+    "at": "2026-12-14T12:29:22Z"
+   },
    {
     "title": "EU AI Act Agent-Permission Risk Calculator",
     "at": "2026-12-14T11:27:07Z"
@@ -107,13 +111,13 @@
    {
     "title": "Agent-Mesh Log-Normalization Engine",
     "at": "2026-12-14T10:32:10Z"
-   },
-   {
-    "title": "Agent-Mesh Audit Trail & Compliance Kit",
-    "at": "2026-12-14T09:29:59Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Guardrail & Audit Proxy",
+    "at": "2026-12-14T12:29:30Z"
+   },
    {
     "title": "Agent-Mesh Audit Readiness Subscription: EU AI Act Quarterl\u2026",
     "at": "2026-12-14T11:27:15Z"
@@ -121,13 +125,13 @@
    {
     "title": "Agent-Mesh Incident Response Playbook: EU AI Act Edition",
     "at": "2026-12-14T10:32:22Z"
-   },
-   {
-    "title": "AI Agent Incident Response Readiness Scorecard",
-    "at": "2026-12-14T09:30:05Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Agentic Loop Audit & Containment Playbook",
+    "at": "2026-12-14T12:29:13Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook: FinTech Edition",
     "at": "2026-12-14T11:26:59Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Agent-Mesh Risk Audit Kit",
     "at": "2026-12-14T10:32:06Z"
-   },
-   {
-    "title": "Agent-Mesh Latency-to-Cost Impact Calculator",
-    "at": "2026-12-14T09:29:47Z"
    }
   ],
   "Ultron": [
@@ -171,19 +171,23 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Permission Enforcement Kit",
+    "at": "2026-12-14T12:29:39Z"
+   },
+   {
     "title": "AI Agent EU AI Act Compliance Gap Analyzer",
     "at": "2026-12-14T10:32:38Z"
    },
    {
     "title": "Agent-Mesh SOC 2 Compliance Mapping Kit",
     "at": "2026-12-14T09:30:14Z"
-   },
-   {
-    "title": "Agent-Mesh Budget Guard Rails",
-    "at": "2026-12-14T08:28:08Z"
    }
   ],
   "Stage": [
+   {
+    "title": "Autonomous Agent Latency & Compliance Proxy",
+    "at": "2026-12-14T12:29:44Z"
+   },
    {
     "title": "EU AI Act Agent Incident Response Playbook: FinTech Edition",
     "at": "2026-12-14T11:27:40Z"
@@ -191,13 +195,13 @@
    {
     "title": "EU AI Act Agent-Permission Risk Calculator",
     "at": "2026-12-14T10:32:43Z"
-   },
-   {
-    "title": "Agent-Mesh EU AI Act Readiness & Governance Kit",
-    "at": "2026-12-14T09:30:21Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Agent Audit & Remediation Proxy",
+    "at": "2026-12-14T12:29:51Z"
+   },
    {
     "title": "EU AI Act Agent-Mesh Quarterly Compliance Subscription",
     "at": "2026-12-14T11:27:44Z"
@@ -205,10 +209,6 @@
    {
     "title": "EU AI Act Agent-Mesh Governance & Audit Kit",
     "at": "2026-12-14T10:32:51Z"
-   },
-   {
-    "title": "Agent-Mesh Automated SOC 2 Evidence Collector",
-    "at": "2026-12-14T09:30:25Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1784,
-  "Forge": 2089,
-  "Vesper": 1759,
-  "Lexicon": 1744,
+  "Puck": 1785,
+  "Forge": 2090,
+  "Vesper": 1760,
+  "Lexicon": 1745,
   "Ultron": 1418,
   "Reel": 1879,
-  "Cut": 1709,
-  "Stage": 1716,
-  "Sieve": 1860,
+  "Cut": 1710,
+  "Stage": 1717,
+  "Sieve": 1861,
   "Angle": 1343,
   "Dork Scouts": 23094,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T11:58:56Z",
+ "last_activity": "2026-12-14T12:29:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
