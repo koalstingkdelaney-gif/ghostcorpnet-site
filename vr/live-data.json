@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T01:23:04.110150Z",
+ "generated_at": "2026-12-14T01:38:16.048139Z",
  "metrics": {
   "leads_total": 24958,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Token Budget Enforcer \u2014\u2026",
+   "text": "Filed invention: AI Agent Token Budget Enforcer \u2014 Runtime Gateway",
+   "at": "2026-12-14T01:28:45Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Token Budget Enforcer \u2014\u2026",
+   "text": "Filed invention: AI Agent Token Budget Enforcer \u2014 Runtime Gateway ($49 Gumroad)",
+   "at": "2026-12-14T01:27:04Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: LLM Cost-Anomaly Detection Proxy",
@@ -40,18 +52,6 @@
    "label": "Filed lead: KFR Plumbing",
    "text": "Filed lead: KFR Plumbing",
    "at": "2026-12-13T23:27:45Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Kit",
-   "text": "Filed invention: AI Agent Incident Response Kit",
-   "at": "2026-12-13T20:26:55Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend-Limit Calculator",
-   "text": "Filed invention: AI Agent Spend-Limit Calculator",
-   "at": "2026-12-13T20:25:33Z"
   },
   {
    "bot": "Forge",
@@ -121,16 +121,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Token Budget Enforcer \u2014 Runtime Gateway ($49 Gumro\u2026",
+    "at": "2026-12-14T01:27:04Z"
+   },
+   {
     "title": "AI Agent Spend-Limit Calculator",
     "at": "2026-12-13T20:25:33Z"
    },
    {
     "title": "Agent-Ops Automated SOC2 Evidence Collector",
     "at": "2026-12-13T18:49:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent PII Redaction Validator",
-    "at": "2026-12-13T16:48:44Z"
    }
   ],
   "Lexicon": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Token Budget Enforcer \u2014 Runtime Gateway",
+    "at": "2026-12-14T01:28:45Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-13T20:26:55Z"
    },
    {
     "title": "Agent-Ops PII-Blocker & Compliance Ledger",
     "at": "2026-12-13T19:51:52Z"
-   },
-   {
-    "title": "AI Agent PII-Gate CI/CD Integration",
-    "at": "2026-12-13T18:49:20Z"
    }
   ],
   "Stage": [
@@ -263,11 +263,11 @@
  "totals": {
   "Puck": 1780,
   "Forge": 2085,
-  "Vesper": 1754,
+  "Vesper": 1755,
   "Lexicon": 1739,
   "Ultron": 1413,
   "Reel": 1874,
-  "Cut": 1705,
+  "Cut": 1706,
   "Stage": 1712,
   "Sieve": 1856,
   "Angle": 1338,
@@ -275,7 +275,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T00:31:05Z",
+ "last_activity": "2026-12-14T01:28:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
