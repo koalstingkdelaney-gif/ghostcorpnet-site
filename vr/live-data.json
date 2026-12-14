@@ -1,8 +1,8 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T14:10:48.118142Z",
+ "generated_at": "2026-12-14T14:24:13.236700Z",
  "metrics": {
-  "leads_total": 25001,
+  "leads_total": 25007,
   "leads_today": 43,
   "ideas_built": 439,
   "ideas_total": 613,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261214-032",
+   "text": "Filed lead brief LD-20261214-032",
+   "at": "2026-12-14T14:18:34.611318Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Agent Latency Impact & Complianc\u2026",
    "text": "Filed invention: Agent Latency Impact & Compliance Benchmark Suite",
    "at": "2026-12-14T13:27:07Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261214-020",
-   "text": "Filed lead brief LD-20261214-020",
-   "at": "2026-12-14T13:08:20.445886Z"
   },
   {
    "bot": "Ultron",
@@ -261,16 +261,16 @@
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261214-020",
-    "at": "2026-12-14T13:08:20.445886Z"
+    "title": "Brief LD-20261214-032",
+    "at": "2026-12-14T14:18:34.611318Z"
    },
    {
-    "title": "Brief LD-20261214-019",
-    "at": "2026-12-14T13:08:20.445886Z"
+    "title": "Brief LD-20261214-031",
+    "at": "2026-12-14T14:18:34.611318Z"
    },
    {
-    "title": "Brief LD-20261214-018",
-    "at": "2026-12-14T13:08:20.445886Z"
+    "title": "Brief LD-20261214-030",
+    "at": "2026-12-14T14:18:34.611318Z"
    }
   ]
  },
@@ -287,9 +287,9 @@
   "Angle": 1345,
   "Dork Scouts": 23094,
   "Jarvis": 1230,
-  "Google Geek Crew": 1436
+  "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T13:59:11Z",
+ "last_activity": "2026-12-14T14:18:34.611318Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
