@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T17:51:43.203342Z",
+ "generated_at": "2026-12-14T18:06:54.302790Z",
  "metrics": {
   "leads_total": 25025,
   "leads_today": 61,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Governance Runtime: Unifie\u2026",
+   "text": "Filed invention: Agent-Governance Runtime: Unified Compliance Edition",
+   "at": "2026-12-14T17:57:32Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-Spend Hard-Halt SDK: Immut\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: EU AI Act Transparency-Log Gener\u2026",
    "text": "Filed invention: EU AI Act Transparency-Log Generator",
    "at": "2026-12-14T16:32:16Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Cost-Circuit Break\u2026",
-   "text": "Filed invention: Autonomous AI Cost-Circuit Breaker",
-   "at": "2026-12-14T14:25:15Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Governance Runtime: Unified Compliance Edition",
+    "at": "2026-12-14T17:57:32Z"
+   },
+   {
     "title": "Autonomous AI Cost-Circuit Breaker",
     "at": "2026-12-14T14:25:15Z"
    },
    {
     "title": "Agent Shadow Validator \u2014 Zero-Latency Compliance Twin",
     "at": "2026-12-14T12:49:46Z"
-   },
-   {
-    "title": "Compliance Close-Rate Accelerator",
-    "at": "2026-12-14T10:25:39Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2095,
   "Vesper": 1764,
   "Lexicon": 1749,
-  "Ultron": 1420,
+  "Ultron": 1421,
   "Reel": 1885,
   "Cut": 1714,
   "Stage": 1720,
@@ -289,7 +289,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T17:39:08Z",
+ "last_activity": "2026-12-14T17:57:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
