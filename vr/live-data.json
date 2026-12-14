@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T17:05:58.875784Z",
+ "generated_at": "2026-12-14T17:21:15.482855Z",
  "metrics": {
   "leads_total": 25013,
   "leads_today": 49,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Spend Hard-Halt SDK: Immut\u2026",
+   "text": "Filed invention: Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
+   "at": "2026-12-14T17:07:44Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Transparency-Log Gener\u2026",
+   "text": "Filed invention: EU AI Act Transparency-Log Generator Kit",
+   "at": "2026-12-14T17:07:16Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Guardrail &\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: EU AI Act Transparency-Log Gener\u2026",
    "text": "Filed invention: EU AI Act Transparency-Log Generator",
    "at": "2026-12-14T16:32:16Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent-Mesh API Budget Circuit-Br\u2026",
-   "text": "Filed invention: Agent-Mesh API Budget Circuit-Breaker Middleware",
-   "at": "2026-12-14T16:02:00Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Budget-Cap &\u2026",
-   "text": "Filed invention: Autonomous AI Agent Budget-Cap & Circuit-Breaker Middleware",
-   "at": "2026-12-14T16:01:26Z"
   },
   {
    "bot": "Vesper",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Transparency-Log Generator Kit",
+    "at": "2026-12-14T17:07:16Z"
+   },
+   {
     "title": "Autonomous AI Agent Budget-Cap & Circuit-Breaker Middleware",
     "at": "2026-12-14T16:01:26Z"
    },
    {
     "title": "Autonomous AI Cost-Circuit Breaker",
     "at": "2026-12-14T14:58:13Z"
-   },
-   {
-    "title": "AI Agent Audit-Trail Template",
-    "at": "2026-12-14T14:26:28Z"
    }
   ],
   "Cut": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-Spend Hard-Halt SDK: Immutable Audit Edition",
+    "at": "2026-12-14T17:07:44Z"
+   },
+   {
     "title": "Agent-Mesh API Budget Circuit-Breaker Middleware",
     "at": "2026-12-14T16:02:00Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Audit-Log Pack",
     "at": "2026-12-14T14:58:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-14T13:59:11Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1763,
   "Lexicon": 1748,
   "Ultron": 1420,
-  "Reel": 1884,
+  "Reel": 1885,
   "Cut": 1714,
   "Stage": 1720,
   "Sieve": 1865,
-  "Angle": 1347,
+  "Angle": 1348,
   "Dork Scouts": 23094,
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T16:33:09Z",
+ "last_activity": "2026-12-14T17:07:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
