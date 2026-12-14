@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T01:53:27.897322Z",
+ "generated_at": "2026-12-14T02:08:35.084533Z",
  "metrics": {
   "leads_total": 24958,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Puck",
+   "label": "Filed: Agent Kill-Switch Runbook with S\u2026",
+   "text": "Filed invention: Agent Kill-Switch Runbook with Synthetic Incident Demo ($49)",
+   "at": "2026-12-14T02:02:36Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: AI Agent Token Budget Enforcer \u2014\u2026",
    "text": "Filed invention: AI Agent Token Budget Enforcer \u2014 Runtime Gateway",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Token Budget Enforcer \u2014\u2026",
    "text": "Filed invention: AI Agent Token Budget Enforcer \u2014 Runtime Gateway ($49 Gumroad)",
    "at": "2026-12-14T01:27:04Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Cost-Anomaly Detection Proxy",
-   "text": "Filed invention: LLM Cost-Anomaly Detection Proxy",
-   "at": "2026-12-14T00:31:05Z"
   },
   {
    "bot": "Angle",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Kill-Switch Runbook with Synthetic Incident Demo ($49)",
+    "at": "2026-12-14T02:02:36Z"
+   },
+   {
     "title": "LLM Cost-Anomaly Detection Proxy",
     "at": "2026-12-14T00:31:05Z"
    },
    {
     "title": "Agent Guardrail Audit Kit",
     "at": "2026-12-13T21:38:55Z"
-   },
-   {
-    "title": "AI Agent Incident Response Toolkit",
-    "at": "2026-12-13T20:24:09Z"
    }
   ],
   "Forge": [
@@ -261,7 +261,7 @@
   ]
  },
  "totals": {
-  "Puck": 1780,
+  "Puck": 1781,
   "Forge": 2085,
   "Vesper": 1755,
   "Lexicon": 1739,
@@ -275,7 +275,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T01:28:45Z",
+ "last_activity": "2026-12-14T02:02:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
