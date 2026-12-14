@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T10:12:29.035140Z",
+ "generated_at": "2026-12-14T10:27:40.756167Z",
  "metrics": {
-  "leads_total": 24975,
-  "leads_today": 17,
+  "leads_total": 24981,
+  "leads_today": 23,
   "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Compliance Close-Rate Accelerator",
+   "text": "Filed invention: Compliance Close-Rate Accelerator",
+   "at": "2026-12-14T10:25:39Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: Agent-Mesh Automated SOC 2 Evide\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Mesh Latency & Cost Spillo\u2026",
    "text": "Filed invention: Agent-Mesh Latency & Cost Spillover Monitor",
    "at": "2026-12-14T08:26:56Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Generator",
-   "at": "2026-12-14T06:53:39Z"
   },
   {
    "bot": "Dork Scouts",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "Compliance Close-Rate Accelerator",
+    "at": "2026-12-14T10:25:39Z"
+   },
+   {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-14T06:53:39Z"
    },
    {
     "title": "EU AI Act Annex IV Evidence Pack Generator",
     "at": "2026-12-14T04:04:28Z"
-   },
-   {
-    "title": "AgentSpend Ledger",
-    "at": "2026-12-14T03:25:26Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 2087,
   "Vesper": 1757,
   "Lexicon": 1742,
-  "Ultron": 1417,
+  "Ultron": 1418,
   "Reel": 1877,
   "Cut": 1708,
   "Stage": 1714,
@@ -269,7 +269,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T10:01:18Z",
+ "last_activity": "2026-12-14T10:25:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
