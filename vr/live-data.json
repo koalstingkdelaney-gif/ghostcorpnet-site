@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T04:03:04.077110Z",
+ "generated_at": "2026-12-14T04:18:12.084523Z",
  "metrics": {
-  "leads_total": 24958,
-  "leads_today": 0,
+  "leads_total": 24963,
+  "leads_today": 5,
   "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Ultron",
-   "label": "Filed: AgentSpend Ledger",
-   "text": "Filed invention: AgentSpend Ledger",
-   "at": "2026-12-14T03:25:26Z"
+   "label": "Filed: EU AI Act Annex IV Evidence Pack\u2026",
+   "text": "Filed invention: EU AI Act Annex IV Evidence Pack Generator",
+   "at": "2026-12-14T04:04:28Z"
   },
   {
    "bot": "Angle",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Annex IV Evidence Pack Generator",
+    "at": "2026-12-14T04:04:28Z"
+   },
+   {
     "title": "AgentSpend Ledger",
     "at": "2026-12-14T03:25:26Z"
    },
    {
     "title": "Agent Control Plane",
     "at": "2026-12-14T02:33:33Z"
-   },
-   {
-    "title": "Agent-Ops Immutable Decision Ledger",
-    "at": "2026-12-13T20:02:07Z"
    }
   ],
   "Reel": [
@@ -265,7 +265,7 @@
   "Forge": 2085,
   "Vesper": 1755,
   "Lexicon": 1739,
-  "Ultron": 1415,
+  "Ultron": 1416,
   "Reel": 1874,
   "Cut": 1706,
   "Stage": 1712,
@@ -275,7 +275,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T03:25:26Z",
+ "last_activity": "2026-12-14T04:04:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
