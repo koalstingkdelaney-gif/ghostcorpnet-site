@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T23:18:00.977337Z",
+ "generated_at": "2026-12-14T23:33:13.328391Z",
  "metrics": {
-  "leads_total": 25029,
-  "leads_today": 65,
+  "leads_total": 25041,
+  "leads_today": 77,
   "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Wichita Home Works LLC",
+   "text": "Filed lead: Wichita Home Works LLC",
+   "at": "2026-12-14T23:27:01Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Budget Hard-Cap Middle\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: Autonomous Agent Spend Control M\u2026",
    "text": "Filed invention: Autonomous Agent Spend Control Middleware ($99)",
    "at": "2026-12-14T21:50:18Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: J & S Service Center",
-   "text": "Filed lead: J & S Service Center",
-   "at": "2026-12-14T17:26:33Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Brewers Heating and Cooling",
-    "at": "2026-12-14T17:26:33Z"
+    "title": "Lead: Haydn Halsted - Spokane WA Realtor",
+    "at": "2026-12-14T23:27:01Z"
    },
    {
-    "title": "Lead: Valdy Perez, REALTOR\u00ae (Key Realty)",
-    "at": "2026-12-14T17:26:33Z"
+    "title": "Lead: American Muffler & Auto Repair",
+    "at": "2026-12-14T23:27:01Z"
    },
    {
-    "title": "Lead: Pipe Monster Plumbing",
-    "at": "2026-12-14T17:26:33Z"
+    "title": "Lead: A Best Air & Heat Inc.",
+    "at": "2026-12-14T23:27:01Z"
    }
   ],
   "Jarvis": [
@@ -279,11 +279,11 @@
   "Stage": 1722,
   "Sieve": 1869,
   "Angle": 1352,
-  "Dork Scouts": 23106,
+  "Dork Scouts": 23118,
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T23:01:12Z",
+ "last_activity": "2026-12-14T23:27:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
