@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T08:56:46.271540Z",
+ "generated_at": "2026-12-14T09:11:54.017406Z",
  "metrics": {
   "leads_total": 24975,
   "leads_today": 17,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1469
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-to-Revenue Auditor",
+   "text": "Filed invention: AI Agent Spend-to-Revenue Auditor",
+   "at": "2026-12-14T08:59:13Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Mesh API Budget Guard Rails",
+   "text": "Filed invention: Agent-Mesh API Budget Guard Rails",
+   "at": "2026-12-14T08:59:00Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 11 Compliance\u2026",
@@ -70,18 +82,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-14T06:44:48.282Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Compliance Incident Response\u2026",
-   "text": "Filed invention: AI Compliance Incident Response Kit for Capital One",
-   "at": "2026-12-14T06:42:51Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
-   "at": "2026-12-14T06:42:08Z"
   }
  ],
  "outputs": {
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Mesh API Budget Guard Rails",
+    "at": "2026-12-14T08:59:00Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Trail Generator",
     "at": "2026-12-14T06:42:08Z"
    },
    {
     "title": "Agent Spend Guardrail Template",
     "at": "2026-12-14T00:27:58Z"
-   },
-   {
-    "title": "EU AI Act Agent Evidence Pack",
-    "at": "2026-12-13T22:21:47Z"
    }
   ],
   "Cut": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-to-Revenue Auditor",
+    "at": "2026-12-14T08:59:13Z"
+   },
+   {
     "title": "AI Compliance Incident Response Kit for Capital One",
     "at": "2026-12-14T06:42:51Z"
    },
    {
     "title": "Deal-Closing Sprint: One Named Buyer in 14 Days",
     "at": "2026-12-14T03:20:52Z"
-   },
-   {
-    "title": "EU AI Act Transparency Record Kit",
-    "at": "2026-12-14T00:28:50Z"
    }
   ],
   "Dork Scouts": [
@@ -260,16 +260,16 @@
   "Vesper": 1756,
   "Lexicon": 1741,
   "Ultron": 1417,
-  "Reel": 1875,
+  "Reel": 1876,
   "Cut": 1707,
   "Stage": 1713,
   "Sieve": 1857,
-  "Angle": 1340,
+  "Angle": 1341,
   "Dork Scouts": 23084,
   "Jarvis": 1230,
   "Google Geek Crew": 1415
  },
- "last_activity": "2026-12-14T08:28:22Z",
+ "last_activity": "2026-12-14T08:59:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
