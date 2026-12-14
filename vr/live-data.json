@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T22:02:05.600361Z",
+ "generated_at": "2026-12-14T22:17:15.570640Z",
  "metrics": {
   "leads_total": 25025,
   "leads_today": 61,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Compliance Evid\u2026",
+   "text": "Filed invention: Autonomous Agent Compliance Evidence Pipeline ($799)",
+   "at": "2026-12-14T22:12:45Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Permission Audi\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Budget Hard-Cap Middleware",
    "text": "Filed invention: Agent Budget Hard-Cap Middleware",
    "at": "2026-12-14T20:51:36Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Fleet Firewall: Unified Spen\u2026",
-   "text": "Filed invention: LLM Fleet Firewall: Unified Spend, Leak & Compliance Control Plane ($299)",
-   "at": "2026-12-14T20:08:15Z"
   },
   {
    "bot": "Dork Scouts",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Agent Compliance Evidence Pipeline ($799)",
+    "at": "2026-12-14T22:12:45Z"
+   },
+   {
     "title": "LLM Fleet Firewall: Unified Spend, Leak & Compliance Contro\u2026",
     "at": "2026-12-14T20:08:15Z"
    },
    {
     "title": "Sub-Millisecond Cost-Cap Proxy for Multi-Agent Fleets",
     "at": "2026-12-14T18:36:43Z"
-   },
-   {
-    "title": "Agent-Governance Runtime: Unified Compliance Edition",
-    "at": "2026-12-14T17:57:32Z"
    }
   ],
   "Reel": [
@@ -273,7 +273,7 @@
   "Forge": 2097,
   "Vesper": 1767,
   "Lexicon": 1751,
-  "Ultron": 1423,
+  "Ultron": 1424,
   "Reel": 1888,
   "Cut": 1717,
   "Stage": 1722,
@@ -283,7 +283,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T21:50:31Z",
+ "last_activity": "2026-12-14T22:12:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
