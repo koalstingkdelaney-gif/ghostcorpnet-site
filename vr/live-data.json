@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T21:08:43.772899Z",
+ "generated_at": "2026-12-15T21:23:56.014833Z",
  "metrics": {
   "leads_total": 25099,
   "leads_today": 55,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Trail Generator",
+   "text": "Filed invention: AI Agent Audit Trail Generator",
+   "at": "2026-12-15T21:15:04Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 50 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit",
    "at": "2026-12-15T20:30:40Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Act Article 50 Evidence Forge",
-   "text": "Filed invention: AI Act Article 50 Evidence Forge",
-   "at": "2026-12-15T20:20:48Z"
   },
   {
    "bot": "Sieve",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Trail Generator",
+    "at": "2026-12-15T21:15:04Z"
+   },
+   {
     "title": "AI Act Article 50 Evidence Forge",
     "at": "2026-12-15T20:20:48Z"
    },
    {
     "title": "Agent Guard Runtime Verifier (AGRV)",
     "at": "2026-12-15T19:39:09Z"
-   },
-   {
-    "title": "AI Agent Spend Attribution & Hard-Cap Engine",
-    "at": "2026-12-15T18:10:44Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2112,
   "Vesper": 1781,
   "Lexicon": 1765,
-  "Ultron": 1437,
+  "Ultron": 1438,
   "Reel": 1898,
   "Cut": 1732,
   "Stage": 1733,
@@ -289,7 +289,7 @@
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T20:30:40Z",
+ "last_activity": "2026-12-15T21:15:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
