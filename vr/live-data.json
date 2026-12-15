@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T12:19:58.927587Z",
+ "generated_at": "2026-12-15T12:35:09.921580Z",
  "metrics": {
   "leads_total": 25079,
   "leads_today": 38,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Containment Kit ($299)",
+   "at": "2026-12-15T12:21:25Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Leak Auditor",
+   "text": "Filed invention: AI Agent Spend Leak Auditor",
+   "at": "2026-12-15T12:21:07Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Token Budget &\u2026",
@@ -54,22 +66,10 @@
    "at": "2026-12-15T11:27:13Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Spend-Guard Int\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Guard Integration Guide ($149)",
-   "at": "2026-12-15T11:16:19Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Compliance Documentati\u2026",
    "text": "Filed invention: EU AI Act Compliance Documentation Suite: Incident Response & Risk Assessment",
    "at": "2026-12-15T10:45:07Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Leak Auditor",
-   "text": "Filed invention: AI Agent Spend Leak Auditor",
-   "at": "2026-12-15T10:14:41Z"
   },
   {
    "bot": "Ultron",
@@ -170,15 +170,15 @@
   "Reel": [
    {
     "title": "AI Agent Spend Leak Auditor",
+    "at": "2026-12-15T12:21:07Z"
+   },
+   {
+    "title": "AI Agent Spend Leak Auditor",
     "at": "2026-12-15T10:14:41Z"
    },
    {
     "title": "EU AI Act Incident Response and Audit Log Kit",
     "at": "2026-12-15T09:27:05Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Scorer",
-    "at": "2026-12-15T08:24:42Z"
    }
   ],
   "Cut": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Incident-Response & Runaway Token Containm\u2026",
+    "at": "2026-12-15T12:21:25Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Guard Integration Guide ($149)",
     "at": "2026-12-15T11:16:19Z"
    },
    {
     "title": "Autonomous Agent Spend-Guard & Kill-Switch Toolkit",
     "at": "2026-12-15T10:14:55Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Scorer",
-    "at": "2026-12-15T08:25:02Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +286,16 @@
   "Vesper": 1774,
   "Lexicon": 1758,
   "Ultron": 1432,
-  "Reel": 1892,
+  "Reel": 1893,
   "Cut": 1725,
   "Stage": 1726,
   "Sieve": 1876,
-  "Angle": 1356,
+  "Angle": 1357,
   "Dork Scouts": 23142,
   "Jarvis": 1231,
   "Google Geek Crew": 1470
  },
- "last_activity": "2026-12-15T11:46:59Z",
+ "last_activity": "2026-12-15T12:21:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
