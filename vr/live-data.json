@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T05:02:04.758963Z",
+ "generated_at": "2026-12-15T05:17:13.018682Z",
  "metrics": {
   "leads_total": 25046,
   "leads_today": 5,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-15T05:09:06.683Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: Agent Spend Control Kit: Budget\u2026",
@@ -269,7 +275,7 @@
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T04:49:14Z",
+ "last_activity": "2026-12-15T05:09:06.683Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
