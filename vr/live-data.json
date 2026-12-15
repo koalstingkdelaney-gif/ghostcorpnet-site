@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T12:50:19.944501Z",
+ "generated_at": "2026-12-15T13:05:32.924613Z",
  "metrics": {
   "leads_total": 25079,
   "leads_today": 38,
@@ -11,6 +11,48 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Token Waste & Runaway C\u2026",
+   "text": "Filed invention: AI Agent Token Waste & Runaway Cost Estimator",
+   "at": "2026-12-15T12:52:29Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Runaway Cost Co\u2026",
+   "text": "Filed invention: Autonomous Agent Runaway Cost Containment Kit ($299)",
+   "at": "2026-12-15T12:52:26Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Token Budget En\u2026",
+   "text": "Filed invention: Autonomous Agent Token Budget Enforcer Kit ($199)",
+   "at": "2026-12-15T12:52:20Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol for EU AI Act Compliance ($199)",
+   "at": "2026-12-15T12:52:05Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Compliance & Agent Aud\u2026",
+   "text": "Filed invention: EU AI Act Compliance & Agent Audit Trail Kit ($299)",
+   "at": "2026-12-15T12:52:01Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend Leak Auditor",
+   "text": "Filed invention: AI Agent Spend Leak Auditor",
+   "at": "2026-12-15T12:51:52Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Runaway Cost In\u2026",
+   "text": "Filed invention: Autonomous Agent Runaway Cost Insurance & Emergency Containment Kit ($299)",
+   "at": "2026-12-15T12:51:48Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Token Firewall: Runtime Bu\u2026",
@@ -30,52 +72,10 @@
    "at": "2026-12-15T12:21:07Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Token Budget &\u2026",
-   "text": "Filed invention: Autonomous Agent Token Budget & Cost Overrun Insurance Kit ($199)",
-   "at": "2026-12-15T11:46:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Prompt Injection\u2026",
-   "text": "Filed invention: Multi-Agent LLM Prompt Injection & Session Isolation Shield ($199)",
-   "at": "2026-12-15T11:46:54Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Spend-Guard Pro\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Guard Production Kit ($199)",
-   "at": "2026-12-15T11:46:49Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Spend-Guard Scr\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Guard Script Kit ($99)",
-   "at": "2026-12-15T11:46:44Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent API Token Leaka\u2026",
-   "text": "Filed invention: Autonomous Agent API Token Leakage & Exfiltration Interceptor ($199)",
-   "at": "2026-12-15T11:46:37Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leakage & Data Exfiltration Preventer ($199)",
-   "at": "2026-12-15T11:46:26Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: PrimeScape Solutions",
    "text": "Filed lead: PrimeScape Solutions",
    "at": "2026-12-15T11:27:13Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Compliance Documentati\u2026",
-   "text": "Filed invention: EU AI Act Compliance Documentation Suite: Incident Response & Risk Assessment",
-   "at": "2026-12-15T10:45:07Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -99,19 +99,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Runaway Cost Insurance & Emergency Contain\u2026",
+    "at": "2026-12-15T12:51:48Z"
+   },
+   {
     "title": "Multi-Agent LLM Token Leakage & Data Exfiltration Preventer\u2026",
     "at": "2026-12-15T11:46:26Z"
    },
    {
     "title": "Autonomous Agent Kill-Switch & Circuit Breaker Script Pack",
     "at": "2026-12-15T09:43:18Z"
-   },
-   {
-    "title": "The Agent Spend Kill-Switch: A 10-Minute Implementation Gui\u2026",
-    "at": "2026-12-15T06:49:38Z"
    }
   ],
   "Forge": [
+   {
+    "title": "EU AI Act Compliance & Agent Audit Trail Kit ($299)",
+    "at": "2026-12-15T12:52:01Z"
+   },
    {
     "title": "Autonomous Agent API Token Leakage & Exfiltration Intercept\u2026",
     "at": "2026-12-15T11:46:37Z"
@@ -119,13 +123,13 @@
    {
     "title": "AI Agent Incident Response & Audit-Ready Playbook",
     "at": "2026-12-15T10:45:15Z"
-   },
-   {
-    "title": "Production AI Spend Guard & Circuit Breaker Toolkit",
-    "at": "2026-12-15T09:43:40Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-to-Human Handoff Protocol for EU AI Act Compliance ($\u2026",
+    "at": "2026-12-15T12:52:05Z"
+   },
    {
     "title": "Autonomous Agent Spend-Guard Script Kit ($99)",
     "at": "2026-12-15T11:46:44Z"
@@ -133,13 +137,13 @@
    {
     "title": "Autonomous Agent Spend-Guard Integration Guide ($149)",
     "at": "2026-12-15T10:45:19Z"
-   },
-   {
-    "title": "Autonomous Agent Audit-Trail Schema Kit",
-    "at": "2026-12-15T08:55:46Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Spend Leak Auditor",
+    "at": "2026-12-15T12:51:52Z"
+   },
    {
     "title": "EU AI Act Compliance Documentation Suite: Incident Response\u2026",
     "at": "2026-12-15T10:45:07Z"
@@ -147,10 +151,6 @@
    {
     "title": "EU AI Act Compliance & Audit-Ready Logger",
     "at": "2026-12-15T09:43:31Z"
-   },
-   {
-    "title": "Agent-Audit Gap Analyzer",
-    "at": "2026-12-15T08:55:32Z"
    }
   ],
   "Ultron": [
@@ -183,19 +183,23 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous Agent Token Budget Enforcer Kit ($199)",
+    "at": "2026-12-15T12:52:20Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Guard Production Kit ($199)",
     "at": "2026-12-15T11:46:49Z"
    },
    {
     "title": "Autonomous Agent Spend-Guard Integration Guide ($149)",
     "at": "2026-12-15T10:45:29Z"
-   },
-   {
-    "title": "Production AI Spend Guard & Circuit Breaker Toolkit",
-    "at": "2026-12-15T09:43:57Z"
    }
   ],
   "Stage": [
+   {
+    "title": "Autonomous Agent Runaway Cost Containment Kit ($299)",
+    "at": "2026-12-15T12:52:26Z"
+   },
    {
     "title": "Multi-Agent LLM Prompt Injection & Session Isolation Shield\u2026",
     "at": "2026-12-15T11:46:54Z"
@@ -203,13 +207,13 @@
    {
     "title": "AI Agent Budget Risk Calculator",
     "at": "2026-12-15T09:44:02Z"
-   },
-   {
-    "title": "EU AI Act Compliance Risk Assessment & Remediation Suite",
-    "at": "2026-12-15T08:56:13Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Token Waste & Runaway Cost Estimator",
+    "at": "2026-12-15T12:52:29Z"
+   },
    {
     "title": "Autonomous Agent Token Budget & Cost Overrun Insurance Kit\u2026",
     "at": "2026-12-15T11:46:59Z"
@@ -217,10 +221,6 @@
    {
     "title": "Autonomous Agent Spend-Guard Integration Guide ($149)",
     "at": "2026-12-15T10:45:37Z"
-   },
-   {
-    "title": "EU AI Act Article 73 Audit-Ready Incident Logger & Runbook\u2026",
-    "at": "2026-12-15T09:44:09Z"
    }
   ],
   "Angle": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1795,
-  "Forge": 2106,
-  "Vesper": 1774,
-  "Lexicon": 1758,
+  "Puck": 1796,
+  "Forge": 2107,
+  "Vesper": 1775,
+  "Lexicon": 1759,
   "Ultron": 1433,
   "Reel": 1893,
-  "Cut": 1725,
-  "Stage": 1726,
-  "Sieve": 1876,
+  "Cut": 1726,
+  "Stage": 1727,
+  "Sieve": 1877,
   "Angle": 1357,
   "Dork Scouts": 23142,
   "Jarvis": 1231,
   "Google Geek Crew": 1470
  },
- "last_activity": "2026-12-15T12:42:23Z",
+ "last_activity": "2026-12-15T12:52:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
