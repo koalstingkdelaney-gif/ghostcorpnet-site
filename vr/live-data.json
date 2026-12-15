@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T11:13:43.563814Z",
+ "generated_at": "2026-12-15T11:28:53.820822Z",
  "metrics": {
-  "leads_total": 25067,
-  "leads_today": 26,
+  "leads_total": 25079,
+  "leads_today": 38,
   "ideas_built": 440,
   "ideas_total": 613,
   "outreach_sent_total": 1231,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: PrimeScape Solutions",
+   "text": "Filed lead: PrimeScape Solutions",
+   "at": "2026-12-15T11:27:13Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Spend-Guard Int\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Guard Integration Guide ($149)",
+   "at": "2026-12-15T11:16:19Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Spend-Guard Int\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-15T10:45:07Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Spend-Guard & K\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Guard & Kill-Switch Toolkit",
-   "at": "2026-12-15T10:14:55Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend Leak Auditor",
    "text": "Filed invention: AI Agent Spend Leak Auditor",
@@ -76,12 +82,6 @@
    "label": "Filed brief LD-20261215-020",
    "text": "Filed lead brief LD-20261215-020",
    "at": "2026-12-15T09:38:17.343771Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Kelly's Laser Aesthetics",
-   "text": "Filed lead: Kelly's Laser Aesthetics",
-   "at": "2026-12-15T05:27:50Z"
   },
   {
    "bot": "ChatGPT",
@@ -225,30 +225,30 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Spend-Guard Integration Guide ($149)",
+    "at": "2026-12-15T11:16:19Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Guard & Kill-Switch Toolkit",
     "at": "2026-12-15T10:14:55Z"
    },
    {
     "title": "AI Agent Compliance Readiness Scorer",
     "at": "2026-12-15T08:25:02Z"
-   },
-   {
-    "title": "EU AI Act Article 73 Incident Response Kit",
-    "at": "2026-12-15T00:39:24Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Auto Tech Specialists",
-    "at": "2026-12-15T05:27:50Z"
+    "title": "Lead: Crown Auto Sales & Service",
+    "at": "2026-12-15T11:27:13Z"
    },
    {
-    "title": "Lead: Frisbees",
-    "at": "2026-12-15T05:27:50Z"
+    "title": "Lead: Timeless Aesthetics",
+    "at": "2026-12-15T11:27:13Z"
    },
    {
-    "title": "Lead: Serenity Valley Family Dentistry",
-    "at": "2026-12-15T05:27:50Z"
+    "title": "Lead: The Aesthetic Lounge",
+    "at": "2026-12-15T11:27:13Z"
    }
   ],
   "Jarvis": [
@@ -290,12 +290,12 @@
   "Cut": 1724,
   "Stage": 1725,
   "Sieve": 1875,
-  "Angle": 1355,
-  "Dork Scouts": 23130,
+  "Angle": 1356,
+  "Dork Scouts": 23142,
   "Jarvis": 1231,
   "Google Geek Crew": 1470
  },
- "last_activity": "2026-12-15T10:45:37Z",
+ "last_activity": "2026-12-15T11:27:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
