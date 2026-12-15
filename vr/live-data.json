@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T15:20:17.001871Z",
+ "generated_at": "2026-12-15T15:35:27.597466Z",
  "metrics": {
   "leads_total": 25082,
   "leads_today": 38,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Audit Log Template",
+   "at": "2026-12-15T15:25:39Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
@@ -58,12 +64,6 @@
    "label": "Sent pitch to toolinsidr.com",
    "text": "Sent pitch to toolinsidr.com",
    "at": "2026-12-15T14:41:40.414398Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Hard-Stop Audit Kit",
-   "text": "Filed invention: AI Agent Hard-Stop Audit Kit",
-   "at": "2026-12-15T14:22:58Z"
   },
   {
    "bot": "Reel",
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Incident Response Playbook & Audit Log Tem\u2026",
+    "at": "2026-12-15T15:25:39Z"
+   },
+   {
     "title": "AI Agent Hard-Stop Audit Kit",
     "at": "2026-12-15T14:22:58Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Permission Audit Kit",
     "at": "2026-12-15T14:22:55Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Guard Integration Kit ($149)",
-    "at": "2026-12-15T13:20:56Z"
    }
   ],
   "Dork Scouts": [
@@ -290,12 +290,12 @@
   "Cut": 1728,
   "Stage": 1729,
   "Sieve": 1879,
-  "Angle": 1360,
+  "Angle": 1361,
   "Dork Scouts": 23142,
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T15:12:43Z",
+ "last_activity": "2026-12-15T15:25:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
