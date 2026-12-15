@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T05:32:22.395536Z",
+ "generated_at": "2026-12-15T05:47:30.748738Z",
  "metrics": {
   "leads_total": 25058,
   "leads_today": 17,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Compliance Scann\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Scanner",
+   "at": "2026-12-15T05:42:56Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Generator",
+   "at": "2026-12-15T05:41:40Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Agent Inventory Auditor",
+   "text": "Filed invention: EU AI Act Agent Inventory Auditor",
+   "at": "2026-12-15T05:39:41Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Kelly's Laser Aesthetics",
@@ -36,12 +54,6 @@
    "at": "2026-12-15T04:49:14Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Agent Spend Guardrails: Starter\u2026",
-   "text": "Filed invention: Agent Spend Guardrails: Starter Pack for AI Team Leads",
-   "at": "2026-12-15T03:38:38Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 73: The 4-Hour\u2026",
    "text": "Filed invention: EU AI Act Article 73: The 4-Hour Incident Ledger",
@@ -54,22 +66,10 @@
    "at": "2026-12-15T03:04:52.478317Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 73 Audit-Ready\u2026",
-   "text": "Filed invention: EU AI Act Article 73 Audit-Ready Incident Ledger",
-   "at": "2026-12-15T02:27:33Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent Spend Circuit Breaker",
    "text": "Filed invention: Agent Spend Circuit Breaker",
    "at": "2026-12-15T02:25:50Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
-   "at": "2026-12-15T01:09:55Z"
   },
   {
    "bot": "Angle",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Agent Inventory Auditor",
+    "at": "2026-12-15T05:39:41Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-15T01:09:55Z"
    },
    {
     "title": "Autonomous Agent Spend Circuit Breaker",
     "at": "2026-12-14T22:57:39Z"
-   },
-   {
-    "title": "Agent Budget Hard-Cap Middleware",
-    "at": "2026-12-14T20:51:36Z"
    }
   ],
   "Forge": [
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 11 Technical Documentation Generator",
+    "at": "2026-12-15T05:41:40Z"
+   },
+   {
     "title": "Agent Spend Guardrails: Starter Pack for AI Team Leads",
     "at": "2026-12-15T03:38:38Z"
    },
    {
     "title": "EU AI Act Article 73 Incident Response Kit \u2014 Verified Middl\u2026",
     "at": "2026-12-14T22:59:57Z"
-   },
-   {
-    "title": "Multi-Agent Circuit Breaker Kit ($199)",
-    "at": "2026-12-14T20:54:10Z"
    }
   ],
   "Stage": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent Compliance Scanner",
+    "at": "2026-12-15T05:42:56Z"
+   },
+   {
     "title": "EU AI Act Article 73 Audit-Ready Incident Ledger",
     "at": "2026-12-15T02:27:33Z"
    },
    {
     "title": "EU AI Act Article 73 Incident Response Runbook (Executable\u2026",
     "at": "2026-12-15T01:14:51Z"
-   },
-   {
-    "title": "EU AI Act Budget Hard-Cap Middleware",
-    "at": "2026-12-14T23:01:12Z"
    }
   ],
   "Angle": [
@@ -261,21 +261,21 @@
   ]
  },
  "totals": {
-  "Puck": 1791,
+  "Puck": 1792,
   "Forge": 2101,
   "Vesper": 1770,
   "Lexicon": 1754,
   "Ultron": 1428,
   "Reel": 1889,
-  "Cut": 1719,
+  "Cut": 1720,
   "Stage": 1722,
-  "Sieve": 1871,
+  "Sieve": 1872,
   "Angle": 1353,
   "Dork Scouts": 23130,
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T05:27:50Z",
+ "last_activity": "2026-12-15T05:42:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
