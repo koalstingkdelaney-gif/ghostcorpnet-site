@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T08:15:51.890455Z",
+ "generated_at": "2026-12-15T08:31:01.870612Z",
  "metrics": {
   "leads_total": 25058,
   "leads_today": 17,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Compliance Readiness Sc\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Scorer",
+   "at": "2026-12-15T08:25:02Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Compliance Readiness Sc\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Scorer",
+   "at": "2026-12-15T08:24:42Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Procurement Scorecard &\u2026",
@@ -76,18 +88,6 @@
    "label": "Sent pitch to attractgroup.com",
    "text": "Sent pitch to attractgroup.com",
    "at": "2026-12-15T03:04:52.478317Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 73 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 73 Incident Response Kit",
-   "at": "2026-12-15T00:39:24Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Gumroad Link Validator",
-   "text": "Filed invention: Gumroad Link Validator",
-   "at": "2026-12-14T22:25:15Z"
   }
  ],
  "outputs": {
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Compliance Readiness Scorer",
+    "at": "2026-12-15T08:24:42Z"
+   },
+   {
     "title": "Gumroad Link Validator",
     "at": "2026-12-14T22:25:15Z"
    },
    {
     "title": "EU AI Act Article 14 Logging Blueprint",
     "at": "2026-12-14T21:27:52Z"
-   },
-   {
-    "title": "EU AI Act Transparency-Log & Audit Trail Pack ($99)",
-    "at": "2026-12-14T19:16:43Z"
    }
   ],
   "Cut": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Compliance Readiness Scorer",
+    "at": "2026-12-15T08:25:02Z"
+   },
+   {
     "title": "EU AI Act Article 73 Incident Response Kit",
     "at": "2026-12-15T00:39:24Z"
    },
    {
     "title": "EU AI Act Incident Response Kit",
     "at": "2026-12-14T22:26:16Z"
-   },
-   {
-    "title": "Agent Budget Hard-Cap Middleware ($99)",
-    "at": "2026-12-14T21:28:36Z"
    }
   ],
   "Dork Scouts": [
@@ -266,16 +266,16 @@
   "Vesper": 1771,
   "Lexicon": 1755,
   "Ultron": 1430,
-  "Reel": 1889,
+  "Reel": 1890,
   "Cut": 1721,
   "Stage": 1723,
   "Sieve": 1872,
-  "Angle": 1353,
+  "Angle": 1354,
   "Dork Scouts": 23130,
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T08:07:36Z",
+ "last_activity": "2026-12-15T08:25:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
