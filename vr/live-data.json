@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T05:17:13.018682Z",
+ "generated_at": "2026-12-15T05:32:22.395536Z",
  "metrics": {
-  "leads_total": 25046,
-  "leads_today": 5,
+  "leads_total": 25058,
+  "leads_today": 17,
   "ideas_built": 440,
   "ideas_total": 613,
   "outreach_sent_total": 1231,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Kelly's Laser Aesthetics",
+   "text": "Filed lead: Kelly's Laser Aesthetics",
+   "at": "2026-12-15T05:27:50Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Regression Test Harness",
+   "text": "Filed invention: Agent Regression Test Harness",
+   "at": "2026-12-15T05:17:31Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -60,22 +72,10 @@
    "at": "2026-12-15T01:09:55Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: Article 73 Incident Response Mid\u2026",
-   "text": "Filed invention: Article 73 Incident Response Middleware",
-   "at": "2026-12-15T01:00:54Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 73 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 73 Incident Response Kit",
    "at": "2026-12-15T00:39:24Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Wichita Home Works LLC",
-   "text": "Filed lead: Wichita Home Works LLC",
-   "at": "2026-12-14T23:27:01Z"
   },
   {
    "bot": "Reel",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Regression Test Harness",
+    "at": "2026-12-15T05:17:31Z"
+   },
+   {
     "title": "Article 73 Incident Response Middleware",
     "at": "2026-12-15T01:00:54Z"
    },
    {
     "title": "Agent Compliance Compiler",
     "at": "2026-12-15T00:24:04Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Evidence Compiler \u2014 CI/CD-Native Compl\u2026",
-    "at": "2026-12-14T23:40:59Z"
    }
   ],
   "Reel": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Haydn Halsted - Spokane WA Realtor",
-    "at": "2026-12-14T23:27:01Z"
+    "title": "Lead: Auto Tech Specialists",
+    "at": "2026-12-15T05:27:50Z"
    },
    {
-    "title": "Lead: American Muffler & Auto Repair",
-    "at": "2026-12-14T23:27:01Z"
+    "title": "Lead: Frisbees",
+    "at": "2026-12-15T05:27:50Z"
    },
    {
-    "title": "Lead: A Best Air & Heat Inc.",
-    "at": "2026-12-14T23:27:01Z"
+    "title": "Lead: Serenity Valley Family Dentistry",
+    "at": "2026-12-15T05:27:50Z"
    }
   ],
   "Jarvis": [
@@ -265,17 +265,17 @@
   "Forge": 2101,
   "Vesper": 1770,
   "Lexicon": 1754,
-  "Ultron": 1427,
+  "Ultron": 1428,
   "Reel": 1889,
   "Cut": 1719,
   "Stage": 1722,
   "Sieve": 1871,
   "Angle": 1353,
-  "Dork Scouts": 23118,
+  "Dork Scouts": 23130,
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T05:09:06.683Z",
+ "last_activity": "2026-12-15T05:27:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
