@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T07:45:31.435924Z",
+ "generated_at": "2026-12-15T08:00:42.383492Z",
  "metrics": {
   "leads_total": 25058,
   "leads_today": 17,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Playbook for Agent Systems",
+   "at": "2026-12-15T07:51:58Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Registry & Incid\u2026",
+   "text": "Filed invention: EU AI Act Agent Registry & Incident Log Template Pack",
+   "at": "2026-12-15T07:51:40Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend Guard Audit Kit",
@@ -48,12 +60,6 @@
    "at": "2026-12-15T05:42:56Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Generator",
-   "at": "2026-12-15T05:41:40Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Kelly's Laser Aesthetics",
    "text": "Filed lead: Kelly's Laser Aesthetics",
@@ -82,12 +88,6 @@
    "label": "Filed: Gumroad Link Validator",
    "text": "Filed invention: Gumroad Link Validator",
    "at": "2026-12-14T22:25:15Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Spend Control M\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Control Middleware ($99)",
-   "at": "2026-12-14T21:50:18Z"
   }
  ],
  "outputs": {
@@ -177,19 +177,23 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Registry & Incident Log Template Pack",
+    "at": "2026-12-15T07:51:40Z"
+   },
+   {
     "title": "EU AI Act Article 11 Technical Documentation Generator",
     "at": "2026-12-15T05:41:40Z"
    },
    {
     "title": "Agent Spend Guardrails: Starter Pack for AI Team Leads",
     "at": "2026-12-15T03:38:38Z"
-   },
-   {
-    "title": "EU AI Act Article 73 Incident Response Kit \u2014 Verified Middl\u2026",
-    "at": "2026-12-14T22:59:57Z"
    }
   ],
   "Stage": [
+   {
+    "title": "EU AI Act Article 14 Human Oversight Playbook for Agent Sys\u2026",
+    "at": "2026-12-15T07:51:58Z"
+   },
    {
     "title": "Autonomous Agent Spend Control Middleware ($99)",
     "at": "2026-12-14T21:50:18Z"
@@ -197,10 +201,6 @@
    {
     "title": "Agent Budget Guard & EU AI Act Audit Log Bundle",
     "at": "2026-12-14T20:54:44Z"
-   },
-   {
-    "title": "Agent-Spend Hard-Halt SDK",
-    "at": "2026-12-14T16:33:01Z"
    }
   ],
   "Sieve": [
@@ -267,15 +267,15 @@
   "Lexicon": 1755,
   "Ultron": 1429,
   "Reel": 1889,
-  "Cut": 1720,
-  "Stage": 1722,
+  "Cut": 1721,
+  "Stage": 1723,
   "Sieve": 1872,
   "Angle": 1353,
   "Dork Scouts": 23130,
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T06:51:21Z",
+ "last_activity": "2026-12-15T07:51:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
