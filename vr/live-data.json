@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T09:31:42.864628Z",
+ "generated_at": "2026-12-15T09:42:24.682021Z",
  "metrics": {
   "leads_total": 25058,
   "leads_today": 17,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Policy Gateway",
+   "text": "Filed invention: AI Agent Policy Gateway",
+   "at": "2026-12-15T09:38:28Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261215-020",
+   "text": "Filed lead brief LD-20261215-020",
+   "at": "2026-12-15T09:38:17.343771Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Incident Response and\u2026",
@@ -52,12 +64,6 @@
    "label": "Filed: Agent-Audit Gap Analyzer",
    "text": "Filed invention: Agent-Audit Gap Analyzer",
    "at": "2026-12-15T08:55:32Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: API-Gatekeeper Compliance Wrapper",
-   "text": "Filed invention: API-Gatekeeper Compliance Wrapper",
-   "at": "2026-12-15T08:46:23Z"
   },
   {
    "bot": "Angle",
@@ -149,16 +155,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Policy Gateway",
+    "at": "2026-12-15T09:38:28Z"
+   },
+   {
     "title": "API-Gatekeeper Compliance Wrapper",
     "at": "2026-12-15T08:46:23Z"
    },
    {
     "title": "AI Agent Procurement Scorecard & Vendor Contract Addendum K\u2026",
     "at": "2026-12-15T08:07:36Z"
-   },
-   {
-    "title": "Agent Incident Replay Vault",
-    "at": "2026-12-15T05:59:06Z"
    }
   ],
   "Reel": [
@@ -258,6 +264,20 @@
     "title": "Pitch to fermi.ai",
     "at": "2026-12-13T16:36:20.759548Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261215-020",
+    "at": "2026-12-15T09:38:17.343771Z"
+   },
+   {
+    "title": "Brief LD-20261215-019",
+    "at": "2026-12-15T09:38:17.343771Z"
+   },
+   {
+    "title": "Brief LD-20261215-018",
+    "at": "2026-12-15T09:38:17.343771Z"
+   }
   ]
  },
  "totals": {
@@ -265,7 +285,7 @@
   "Forge": 2103,
   "Vesper": 1772,
   "Lexicon": 1756,
-  "Ultron": 1431,
+  "Ultron": 1432,
   "Reel": 1891,
   "Cut": 1722,
   "Stage": 1724,
@@ -273,9 +293,9 @@
   "Angle": 1354,
   "Dork Scouts": 23130,
   "Jarvis": 1231,
-  "Google Geek Crew": 1449
+  "Google Geek Crew": 1470
  },
- "last_activity": "2026-12-15T09:27:05Z",
+ "last_activity": "2026-12-15T09:38:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
