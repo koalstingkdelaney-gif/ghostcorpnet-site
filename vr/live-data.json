@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T20:23:10.271843Z",
+ "generated_at": "2026-12-15T20:38:21.536513Z",
  "metrics": {
   "leads_total": 25099,
   "leads_today": 55,
@@ -8,9 +8,15 @@
   "ideas_total": 613,
   "outreach_sent_total": 1256,
   "outreach_sent_today": 26,
-  "micro_drafts_total": 1520
+  "micro_drafts_total": 1532
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit",
+   "at": "2026-12-15T20:30:40Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Act Article 50 Evidence Forge",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Spend Audit Ledger",
    "text": "Filed invention: AI Agent Spend Audit Ledger",
    "at": "2026-12-15T19:37:48Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Autonomous Guardrail &\u2026",
-   "text": "Filed invention: AI Agent Autonomous Guardrail & Hard-Limit Kit",
-   "at": "2026-12-15T19:37:25Z"
   },
   {
    "bot": "Cut",
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 50 Compliance Playbook Kit",
+    "at": "2026-12-15T20:30:40Z"
+   },
+   {
     "title": "AI Agent Autonomous Guardrail & Hard-Limit Kit",
     "at": "2026-12-15T19:37:25Z"
    },
    {
     "title": "AI Agent EU AI Act Compliance Gap Assessment & Remediation\u2026",
     "at": "2026-12-15T17:39:38Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Kill-Switch\" Configuration Library",
-    "at": "2026-12-15T15:57:53Z"
    }
   ],
   "Sieve": [
@@ -282,14 +282,14 @@
   "Ultron": 1437,
   "Reel": 1898,
   "Cut": 1732,
-  "Stage": 1732,
+  "Stage": 1733,
   "Sieve": 1883,
   "Angle": 1363,
   "Dork Scouts": 23154,
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T20:20:48Z",
+ "last_activity": "2026-12-15T20:30:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
