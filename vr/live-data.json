@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T15:05:08.564117Z",
+ "generated_at": "2026-12-15T15:20:17.001871Z",
  "metrics": {
   "leads_total": 25082,
   "leads_today": 38,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Governance Layer",
+   "at": "2026-12-15T15:12:43Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
@@ -76,12 +82,6 @@
    "label": "Filed: Autonomous Agent Audit Trail & I\u2026",
    "text": "Filed invention: Autonomous Agent Audit Trail & Incident Response Bundle ($199)",
    "at": "2026-12-15T13:51:04Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Token Firewall: Runtime Bu\u2026",
-   "text": "Filed invention: Agent Token Firewall: Runtime Budget Enforcer",
-   "at": "2026-12-15T12:42:23Z"
   },
   {
    "bot": "Dork Scouts",
@@ -155,16 +155,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Spend Governance Layer",
+    "at": "2026-12-15T15:12:43Z"
+   },
+   {
     "title": "Agent Token Firewall: Runtime Budget Enforcer",
     "at": "2026-12-15T12:42:23Z"
    },
    {
     "title": "AI Agent Policy Gateway",
     "at": "2026-12-15T09:38:28Z"
-   },
-   {
-    "title": "API-Gatekeeper Compliance Wrapper",
-    "at": "2026-12-15T08:46:23Z"
    }
   ],
   "Reel": [
@@ -285,7 +285,7 @@
   "Forge": 2109,
   "Vesper": 1777,
   "Lexicon": 1760,
-  "Ultron": 1433,
+  "Ultron": 1434,
   "Reel": 1895,
   "Cut": 1728,
   "Stage": 1729,
@@ -295,7 +295,7 @@
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T14:53:59Z",
+ "last_activity": "2026-12-15T15:12:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
