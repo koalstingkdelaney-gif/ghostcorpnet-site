@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T04:46:02.165995Z",
+ "generated_at": "2026-12-15T05:02:04.758963Z",
  "metrics": {
   "leads_total": 25046,
   "leads_today": 5,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Spend Control Kit: Budget\u2026",
+   "text": "Filed invention: Agent Spend Control Kit: Budget Guardrails for AI Teams",
+   "at": "2026-12-15T04:49:14Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Agent Spend Guardrails: Starter\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Agent Spend Circuit Breaker",
    "text": "Filed invention: Agent Spend Circuit Breaker",
    "at": "2026-12-15T02:25:50Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Spend Guard \u2014 Containerize\u2026",
-   "text": "Filed invention: Agent Spend Guard \u2014 Containerized Middleware",
-   "at": "2026-12-15T01:11:08Z"
   },
   {
    "bot": "Puck",
@@ -101,16 +101,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent Spend Control Kit: Budget Guardrails for AI Teams",
+    "at": "2026-12-15T04:49:14Z"
+   },
+   {
     "title": "Agent Spend Guard \u2014 Containerized Middleware",
     "at": "2026-12-15T01:11:08Z"
    },
    {
     "title": "EU AI Act Article 12 Incident-Response Playbook for AI Agen\u2026",
     "at": "2026-12-15T00:01:32Z"
-   },
-   {
-    "title": "EU AI Act Article 73 Incident Response Kit \u2014 Proven Middlew\u2026",
-    "at": "2026-12-14T22:59:10Z"
    }
   ],
   "Vesper": [
@@ -256,7 +256,7 @@
  },
  "totals": {
   "Puck": 1791,
-  "Forge": 2100,
+  "Forge": 2101,
   "Vesper": 1770,
   "Lexicon": 1754,
   "Ultron": 1427,
@@ -269,7 +269,7 @@
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T03:38:38Z",
+ "last_activity": "2026-12-15T04:49:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
