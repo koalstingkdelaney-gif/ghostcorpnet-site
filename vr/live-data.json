@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T13:18:54.188663Z",
+ "generated_at": "2026-12-15T13:34:04.734449Z",
  "metrics": {
   "leads_total": 25079,
   "leads_today": 38,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Spend-Guard Int\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Guard Integration Kit ($149)",
+   "at": "2026-12-15T13:20:56Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Token Budget En\u2026",
+   "text": "Filed invention: Autonomous Agent Token Budget Enforcer Kit ($199)",
+   "at": "2026-12-15T13:20:28Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Token Waste & Runaway C\u2026",
@@ -58,18 +70,6 @@
    "label": "Filed: Agent Token Firewall: Runtime Bu\u2026",
    "text": "Filed invention: Agent Token Firewall: Runtime Budget Enforcer",
    "at": "2026-12-15T12:42:23Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Containment Kit ($299)",
-   "at": "2026-12-15T12:21:25Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Leak Auditor",
-   "text": "Filed invention: AI Agent Spend Leak Auditor",
-   "at": "2026-12-15T12:21:07Z"
   },
   {
    "bot": "Dork Scouts",
@@ -169,16 +169,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Token Budget Enforcer Kit ($199)",
+    "at": "2026-12-15T13:20:28Z"
+   },
+   {
     "title": "AI Agent Spend Leak Auditor",
     "at": "2026-12-15T12:21:07Z"
    },
    {
     "title": "AI Agent Spend Leak Auditor",
     "at": "2026-12-15T10:14:41Z"
-   },
-   {
-    "title": "EU AI Act Incident Response and Audit Log Kit",
-    "at": "2026-12-15T09:27:05Z"
    }
   ],
   "Cut": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Spend-Guard Integration Kit ($149)",
+    "at": "2026-12-15T13:20:56Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response & Runaway Token Containm\u2026",
     "at": "2026-12-15T12:21:25Z"
    },
    {
     "title": "Autonomous Agent Spend-Guard Integration Guide ($149)",
     "at": "2026-12-15T11:16:19Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Guard & Kill-Switch Toolkit",
-    "at": "2026-12-15T10:14:55Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +286,16 @@
   "Vesper": 1775,
   "Lexicon": 1759,
   "Ultron": 1433,
-  "Reel": 1893,
+  "Reel": 1894,
   "Cut": 1726,
   "Stage": 1727,
   "Sieve": 1877,
-  "Angle": 1357,
+  "Angle": 1358,
   "Dork Scouts": 23142,
   "Jarvis": 1231,
   "Google Geek Crew": 1470
  },
- "last_activity": "2026-12-15T12:52:29Z",
+ "last_activity": "2026-12-15T13:20:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
