@@ -40,7 +40,7 @@ gtag('config', 'G-541TCHWW98');
   h1,#result h2{font-size:1.8rem;margin-bottom:8px}
   .sub{color:var(--muted);margin-bottom:32px}
   .q{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:20px}
-  .q h3{font-size:1.15rem;margin-bottom:14px}
+  .q h2,.q-fallback h2{font-size:1.15rem;margin-bottom:14px}
   fieldset.q legend{padding:0;border:0}
   .opt{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);color:var(--text);
        border-radius:8px;padding:12px 16px;margin:12px 0;cursor:pointer;font-size:.95rem}
@@ -90,7 +90,7 @@ gtag('config', 'G-541TCHWW98');
     <div id="qbox" aria-live="polite"></div>
     <noscript>
       <div class="q-fallback">
-        <h3>This quiz needs JavaScript — here's the short version</h3>
+        <h2>This quiz needs JavaScript — here's the short version</h2>
         <ol style="text-align:left">
           <li>How many AI agents do you have in production (or close to it)?</li>
           <li>What&rsquo;s the most sensitive thing an agent can touch today?</li>
@@ -188,7 +188,7 @@ function render(){
   if(qi >= Q.length){ finish(); return; }
   const q = Q[qi];
   var sel = -1;
-  qbox.innerHTML = '<fieldset class="q"><legend><h3>'+(qi+1)+'. '+q.t+'</h3></legend>'+
+  qbox.innerHTML = '<fieldset class="q"><legend><h2>'+(qi+1)+'. '+q.t+'</h2></legend>'+
     '<div role="radiogroup" aria-label="Question '+(qi+1)+': '+q.t.replace(/'/g,"&#39;")+'">'+
     q.o.map((o,i)=>'<button class="opt" type="button" role="radio" aria-checked="false" data-i="'+i+'">'+o[0]+'</button>').join('')+'</div>'+
     '<button class="opt qnext" id="qnext" type="button" hidden>Next &#8594;</button></fieldset>';

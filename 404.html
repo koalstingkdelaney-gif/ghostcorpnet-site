@@ -35,10 +35,12 @@ p{color:#a89d89;line-height:1.6}
 a.btn{display:inline-block;margin:8px 6px 0;padding:12px 22px;border-radius:8px;background:#e07a5f;color:#101010;font-weight:700;text-decoration:none}
 a.ghost{color:#e07a5f;text-decoration:none;border-bottom:1px solid #e07a5f}
 a:focus-visible{outline:3px solid #f09474;outline-offset:3px;border-radius:4px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.skip{position:absolute;left:-9999px;top:0;background:#e07a5f;color:#101010;padding:10px 18px;font-weight:700;z-index:200;border-radius:0 0 8px 0}.skip:focus{left:0}
 </style>
 </head>
 <body>
-<div class="card">
+<a class="skip" href="#main">Skip to content</a>
+<main class="card" id="main">
 <h1>404</h1>
 <p class="brand">ghostcorpnet</p>
 <p id="c404">This agent wandered outside its approval gate — the page you're looking for doesn't exist.</p>
@@ -59,7 +61,7 @@ a:focus-visible{outline:3px solid #f09474;outline-offset:3px;border-radius:4px}@
 <a class="ghost" href="/articles/" style="margin:0 10px">Articles</a>
 <a class="ghost" href="/brands/" style="margin:0 10px">Brands</a>
 </nav>
-</div>
+</main>
 <script>
 /* Locale-aware 404: GitHub Pages only serves this ROOT 404.html for every 404,
    including /es/* and /pt/*. Detect a locale prefix
