@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T17:47:50.866883Z",
+ "generated_at": "2026-12-15T18:10:26.342584Z",
  "metrics": {
   "leads_total": 25099,
   "leads_today": 55,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Spend-Cap Hard\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Cap Hard Enforcement Kit",
+   "at": "2026-12-15T17:57:01Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent EU AI Act Compliance Ga\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous Agent Spend-Governanc\u2026",
    "text": "Filed invention: Autonomous Agent Spend-Governance Audit Framework",
    "at": "2026-12-15T17:08:09Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Audit Kit",
-   "at": "2026-12-15T17:07:40Z"
   },
   {
    "bot": "Sieve",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Spend-Cap Hard Enforcement Kit",
+    "at": "2026-12-15T17:57:01Z"
+   },
+   {
     "title": "Autonomous Agent Incident Response Playbook & Audit Kit",
     "at": "2026-12-15T17:07:40Z"
    },
    {
     "title": "AI Agent Runaway Cost Estimator",
     "at": "2026-12-15T16:03:13Z"
-   },
-   {
-    "title": "AI Agent Kill-Switch Implementation Kit",
-    "at": "2026-12-15T14:22:28Z"
    }
   ],
   "Cut": [
@@ -280,7 +280,7 @@
   "Vesper": 1780,
   "Lexicon": 1763,
   "Ultron": 1434,
-  "Reel": 1897,
+  "Reel": 1898,
   "Cut": 1730,
   "Stage": 1731,
   "Sieve": 1881,
@@ -289,7 +289,7 @@
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T17:39:38Z",
+ "last_activity": "2026-12-15T17:57:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
