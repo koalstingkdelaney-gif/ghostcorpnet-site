@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T05:47:30.748738Z",
+ "generated_at": "2026-12-15T06:02:40.489330Z",
  "metrics": {
   "leads_total": 25058,
   "leads_today": 17,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Incident Replay Vault",
+   "text": "Filed invention: Agent Incident Replay Vault",
+   "at": "2026-12-15T05:59:06Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Compliance Scann\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed lead: Kelly's Laser Aesthetics",
    "text": "Filed lead: Kelly's Laser Aesthetics",
    "at": "2026-12-15T05:27:50Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Regression Test Harness",
-   "text": "Filed invention: Agent Regression Test Harness",
-   "at": "2026-12-15T05:17:31Z"
   },
   {
    "bot": "ChatGPT",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Incident Replay Vault",
+    "at": "2026-12-15T05:59:06Z"
+   },
+   {
     "title": "Agent Regression Test Harness",
     "at": "2026-12-15T05:17:31Z"
    },
    {
     "title": "Article 73 Incident Response Middleware",
     "at": "2026-12-15T01:00:54Z"
-   },
-   {
-    "title": "Agent Compliance Compiler",
-    "at": "2026-12-15T00:24:04Z"
    }
   ],
   "Reel": [
@@ -265,7 +265,7 @@
   "Forge": 2101,
   "Vesper": 1770,
   "Lexicon": 1754,
-  "Ultron": 1428,
+  "Ultron": 1429,
   "Reel": 1889,
   "Cut": 1720,
   "Stage": 1722,
@@ -275,7 +275,7 @@
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T05:42:56Z",
+ "last_activity": "2026-12-15T05:59:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
