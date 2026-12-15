@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T23:17:48.593836Z",
+ "generated_at": "2026-12-15T23:32:56.053160Z",
  "metrics": {
-  "leads_total": 25103,
-  "leads_today": 59,
+  "leads_total": 25115,
+  "leads_today": 71,
   "ideas_built": 440,
   "ideas_total": 613,
   "outreach_sent_total": 1256,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Weller's Heating and Cooling",
+   "text": "Filed lead: Weller's Heating and Cooling",
+   "at": "2026-12-15T23:26:39Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cost Governance Suite \u2014\u2026",
+   "text": "Filed invention: AI Agent Cost Governance Suite \u2014 Hard-Limit Enforcement & Audit Trail",
+   "at": "2026-12-15T23:18:59Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend Guard Kit \u2013 Hard\u2011\u2026",
@@ -34,12 +46,6 @@
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit",
    "at": "2026-12-15T22:38:22Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Spend Guard Enterprise Suite",
-   "text": "Filed invention: AI Spend Guard Enterprise Suite",
-   "at": "2026-12-15T22:33:49Z"
   },
   {
    "bot": "Angle",
@@ -70,12 +76,6 @@
    "label": "Filed: AI Agent Token Cost & Anomaly Al\u2026",
    "text": "Filed invention: AI Agent Token Cost & Anomaly Alert System",
    "at": "2026-12-15T19:37:17Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: On The Rock Roofing & Const\u2026",
-   "text": "Filed lead: On The Rock Roofing & Construction",
-   "at": "2026-12-15T17:27:00Z"
   },
   {
    "bot": "Jarvis",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cost Governance Suite \u2014 Hard-Limit Enforcement & A\u2026",
+    "at": "2026-12-15T23:18:59Z"
+   },
+   {
     "title": "AI Spend Guard Enterprise Suite",
     "at": "2026-12-15T22:33:49Z"
    },
    {
     "title": "AI Agent Audit Trail Generator",
     "at": "2026-12-15T21:15:04Z"
-   },
-   {
-    "title": "AI Act Article 50 Evidence Forge",
-    "at": "2026-12-15T20:20:48Z"
    }
   ],
   "Reel": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Living Waters Plumbing & Mechanical",
-    "at": "2026-12-15T17:27:00Z"
+    "title": "Lead: Division One Plumbing",
+    "at": "2026-12-15T23:26:39Z"
    },
    {
-    "title": "Lead: Shonna Key Team",
-    "at": "2026-12-15T17:27:00Z"
+    "title": "Lead: Total Health Tucson",
+    "at": "2026-12-15T23:26:39Z"
    },
    {
-    "title": "Lead: RTE Property Group",
-    "at": "2026-12-15T17:27:00Z"
+    "title": "Lead: Emmanuel's Beautification Services",
+    "at": "2026-12-15T23:26:39Z"
    }
   ],
   "Jarvis": [
@@ -279,17 +279,17 @@
   "Forge": 2113,
   "Vesper": 1782,
   "Lexicon": 1767,
-  "Ultron": 1439,
+  "Ultron": 1440,
   "Reel": 1899,
   "Cut": 1732,
   "Stage": 1733,
   "Sieve": 1884,
   "Angle": 1364,
-  "Dork Scouts": 23154,
+  "Dork Scouts": 23166,
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T22:40:57Z",
+ "last_activity": "2026-12-15T23:26:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
