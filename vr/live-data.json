@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T18:10:26.342584Z",
+ "generated_at": "2026-12-15T18:25:35.821683Z",
  "metrics": {
   "leads_total": 25099,
   "leads_today": 55,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Spend Attribution & Har\u2026",
+   "text": "Filed invention: AI Agent Spend Attribution & Hard-Cap Engine",
+   "at": "2026-12-15T18:10:44Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: Autonomous Agent Spend-Cap Hard\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: AI Agent Spend-Limit Calculator",
    "text": "Filed invention: AI Agent Spend-Limit Calculator",
    "at": "2026-12-15T16:35:57Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend Governance Layer",
-   "at": "2026-12-15T15:12:43Z"
   },
   {
    "bot": "Jarvis",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Spend Attribution & Hard-Cap Engine",
+    "at": "2026-12-15T18:10:44Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend Governance Layer",
     "at": "2026-12-15T15:12:43Z"
    },
    {
     "title": "Agent Token Firewall: Runtime Budget Enforcer",
     "at": "2026-12-15T12:42:23Z"
-   },
-   {
-    "title": "AI Agent Policy Gateway",
-    "at": "2026-12-15T09:38:28Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2111,
   "Vesper": 1780,
   "Lexicon": 1763,
-  "Ultron": 1434,
+  "Ultron": 1435,
   "Reel": 1898,
   "Cut": 1730,
   "Stage": 1731,
@@ -289,7 +289,7 @@
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T17:57:01Z",
+ "last_activity": "2026-12-15T18:10:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
