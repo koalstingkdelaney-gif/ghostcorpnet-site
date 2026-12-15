@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T00:28:31.882186Z",
+ "generated_at": "2026-12-15T00:43:39.388524Z",
  "metrics": {
   "leads_total": 25041,
   "leads_today": 0,
-  "ideas_built": 439,
+  "ideas_built": 440,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 73 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 73 Incident Response Kit",
+   "at": "2026-12-15T00:39:24Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Compliance Compiler",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
    "text": "Filed invention: Autonomous Agent Spend Circuit Breaker",
    "at": "2026-12-14T22:57:39Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Incident Response Kit",
-   "text": "Filed invention: EU AI Act Incident Response Kit",
-   "at": "2026-12-14T22:26:16Z"
   },
   {
    "bot": "Reel",
@@ -207,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 73 Incident Response Kit",
+    "at": "2026-12-15T00:39:24Z"
+   },
+   {
     "title": "EU AI Act Incident Response Kit",
     "at": "2026-12-14T22:26:16Z"
    },
    {
     "title": "Agent Budget Hard-Cap Middleware ($99)",
     "at": "2026-12-14T21:28:36Z"
-   },
-   {
-    "title": "Multi-Agent Token Leak Circuit-Breaker & Hard-Stop Script (\u2026",
-    "at": "2026-12-14T19:17:09Z"
    }
   ],
   "Dork Scouts": [
@@ -258,12 +258,12 @@
   "Cut": 1718,
   "Stage": 1722,
   "Sieve": 1869,
-  "Angle": 1352,
+  "Angle": 1353,
   "Dork Scouts": 23118,
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T00:24:04Z",
+ "last_activity": "2026-12-15T00:39:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
