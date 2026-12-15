@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T17:32:42.316510Z",
+ "generated_at": "2026-12-15T17:47:50.866883Z",
  "metrics": {
   "leads_total": 25099,
   "leads_today": 55,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent EU AI Act Compliance Ga\u2026",
+   "text": "Filed invention: AI Agent EU AI Act Compliance Gap Assessment & Remediation Roadmap",
+   "at": "2026-12-15T17:39:38Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Spend Governanc\u2026",
+   "text": "Filed invention: Autonomous Agent Spend Governance Toolkit",
+   "at": "2026-12-15T17:39:36Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production AI Agent Cost Runaway\u2026",
+   "text": "Filed invention: Production AI Agent Cost Runaway Incident Playbook",
+   "at": "2026-12-15T17:38:44Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Fallback & Redu\u2026",
+   "text": "Filed invention: Autonomous Agent Fallback & Redundancy Architect Kit",
+   "at": "2026-12-15T17:38:34Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leakage & Cost Spike Forensics Toolkit",
+   "at": "2026-12-15T17:38:27Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Zero-Day Failur\u2026",
+   "text": "Filed invention: Autonomous Agent Zero-Day Failure Disclosure & Post-Mortem Template Bundle",
+   "at": "2026-12-15T17:38:23Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: On The Rock Roofing & Const\u2026",
@@ -36,42 +72,6 @@
    "at": "2026-12-15T16:35:57Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Production-Ready Agent Token-Thr\u2026",
-   "text": "Filed invention: Production-Ready Agent Token-Throttling Middleware Pack",
-   "at": "2026-12-15T16:35:15Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker SDK",
-   "at": "2026-12-15T16:34:17Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Configuration Library",
-   "at": "2026-12-15T15:57:53Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Configuration Library",
-   "at": "2026-12-15T15:57:46Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident-Response Simul\u2026",
-   "text": "Filed invention: AI Agent Incident-Response Simulation Tabletop",
-   "at": "2026-12-15T15:57:04Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: The \"Oops\" Liability Calculator:\u2026",
-   "text": "Filed invention: The \"Oops\" Liability Calculator: AI Agent Financial Exposure Estimator",
-   "at": "2026-12-15T15:55:50Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend Governance Layer",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Zero-Day Failure Disclosure & Post-Mortem\u2026",
+    "at": "2026-12-15T17:38:23Z"
+   },
+   {
     "title": "The \"Oops\" Liability Calculator: AI Agent Financial Exposur\u2026",
     "at": "2026-12-15T15:55:50Z"
    },
    {
     "title": "Autonomous Agent Audit Trail & Incident Response Bundle ($1\u2026",
     "at": "2026-12-15T13:51:04Z"
-   },
-   {
-    "title": "Autonomous Agent Runaway Cost Insurance & Emergency Contain\u2026",
-    "at": "2026-12-15T12:51:48Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Fallback & Redundancy Architect Kit",
+    "at": "2026-12-15T17:38:34Z"
+   },
    {
     "title": "AI Agent Incident-Response Simulation Tabletop",
     "at": "2026-12-15T15:57:04Z"
@@ -113,13 +117,13 @@
    {
     "title": "Autonomous AI Agent Budget Breaker Incident Kit",
     "at": "2026-12-15T14:53:37Z"
-   },
-   {
-    "title": "Autonomous Agent Permission Boundary & Escalation Kit ($199)",
-    "at": "2026-12-15T13:51:21Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production AI Agent Cost Runaway Incident Playbook",
+    "at": "2026-12-15T17:38:44Z"
+   },
    {
     "title": "Production-Ready Agent Token-Throttling Middleware Pack",
     "at": "2026-12-15T16:35:15Z"
@@ -127,13 +131,13 @@
    {
     "title": "Autonomous Agent Spend-Governor Implementation Guide",
     "at": "2026-12-15T15:57:39Z"
-   },
-   {
-    "title": "AI Agent Spend-Exposure Calculator",
-    "at": "2026-12-15T14:53:40Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Multi-Agent LLM Token Leakage & Cost Spike Forensics Toolkit",
+    "at": "2026-12-15T17:38:27Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker SDK",
     "at": "2026-12-15T16:34:17Z"
@@ -141,10 +145,6 @@
    {
     "title": "EU AI Act Compliance Readiness Kit: Technical Audit & Docum\u2026",
     "at": "2026-12-15T15:56:01Z"
-   },
-   {
-    "title": "EU AI Act Compliance Risk-Assessment Playbook",
-    "at": "2026-12-15T14:53:29Z"
    }
   ],
   "Ultron": [
@@ -177,19 +177,23 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous Agent Spend Governance Toolkit",
+    "at": "2026-12-15T17:39:36Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Kill-Switch\" Configuration Library",
     "at": "2026-12-15T15:57:46Z"
    },
    {
     "title": "Multi-Agent API Spend-Governor Kit",
     "at": "2026-12-15T14:53:52Z"
-   },
-   {
-    "title": "Autonomous Agent Token Budget Enforcer Kit ($199)",
-    "at": "2026-12-15T13:51:35Z"
    }
   ],
   "Stage": [
+   {
+    "title": "AI Agent EU AI Act Compliance Gap Assessment & Remediation\u2026",
+    "at": "2026-12-15T17:39:38Z"
+   },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Configuration Library",
     "at": "2026-12-15T15:57:53Z"
@@ -197,10 +201,6 @@
    {
     "title": "EU AI Act Multi-Agent Compliance Audit Kit",
     "at": "2026-12-15T14:53:57Z"
-   },
-   {
-    "title": "EU AI Act Compliance Documentation Automator ($299)",
-    "at": "2026-12-15T13:51:37Z"
    }
   ],
   "Sieve": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1798,
-  "Forge": 2110,
-  "Vesper": 1779,
-  "Lexicon": 1762,
+  "Puck": 1799,
+  "Forge": 2111,
+  "Vesper": 1780,
+  "Lexicon": 1763,
   "Ultron": 1434,
   "Reel": 1897,
-  "Cut": 1729,
-  "Stage": 1730,
+  "Cut": 1730,
+  "Stage": 1731,
   "Sieve": 1881,
   "Angle": 1363,
   "Dork Scouts": 23154,
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T17:27:00Z",
+ "last_activity": "2026-12-15T17:39:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
