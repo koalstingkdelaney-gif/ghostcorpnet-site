@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T17:02:18.349644Z",
+ "generated_at": "2026-12-15T17:17:33.305361Z",
  "metrics": {
   "leads_total": 25087,
   "leads_today": 43,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Spend-Governanc\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Governance Audit Framework",
+   "at": "2026-12-15T17:08:09Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Audit Kit",
+   "at": "2026-12-15T17:07:40Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend-Limit Calculator",
@@ -28,18 +40,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker SDK",
    "at": "2026-12-15T16:34:17Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent \"Circuit Breake\u2026",
-   "text": "Filed invention: Autonomous Agent \"Circuit Breaker\" Python Library",
-   "at": "2026-12-15T16:03:36Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Runaway Cost Estimator",
-   "text": "Filed invention: AI Agent Runaway Cost Estimator",
-   "at": "2026-12-15T16:03:13Z"
   },
   {
    "bot": "Stage",
@@ -88,12 +88,6 @@
    "label": "Filed lead: PrimeScape Solutions",
    "text": "Filed lead: PrimeScape Solutions",
    "at": "2026-12-15T11:27:13Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-15T05:09:06.683Z"
   }
  ],
  "outputs": {
@@ -169,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Incident Response Playbook & Audit Kit",
+    "at": "2026-12-15T17:07:40Z"
+   },
+   {
     "title": "AI Agent Runaway Cost Estimator",
     "at": "2026-12-15T16:03:13Z"
    },
    {
     "title": "AI Agent Kill-Switch Implementation Kit",
     "at": "2026-12-15T14:22:28Z"
-   },
-   {
-    "title": "Autonomous Agent Token Budget Enforcer Kit ($199)",
-    "at": "2026-12-15T13:20:28Z"
    }
   ],
   "Cut": [
@@ -225,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Spend-Governance Audit Framework",
+    "at": "2026-12-15T17:08:09Z"
+   },
+   {
     "title": "Autonomous Agent \"Circuit Breaker\" Python Library",
     "at": "2026-12-15T16:03:36Z"
    },
    {
     "title": "Autonomous Agent Incident Response Playbook & Audit Log Tem\u2026",
     "at": "2026-12-15T15:25:39Z"
-   },
-   {
-    "title": "AI Agent Hard-Stop Audit Kit",
-    "at": "2026-12-15T14:22:58Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +280,16 @@
   "Vesper": 1779,
   "Lexicon": 1762,
   "Ultron": 1434,
-  "Reel": 1896,
+  "Reel": 1897,
   "Cut": 1729,
   "Stage": 1730,
   "Sieve": 1881,
-  "Angle": 1362,
+  "Angle": 1363,
   "Dork Scouts": 23142,
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T16:35:57Z",
+ "last_activity": "2026-12-15T17:08:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
