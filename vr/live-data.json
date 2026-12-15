@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T14:04:25.564710Z",
+ "generated_at": "2026-12-15T14:19:38.905799Z",
  "metrics": {
   "leads_total": 25079,
   "leads_today": 38,
   "ideas_built": 440,
   "ideas_total": 613,
-  "outreach_sent_total": 1231,
-  "outreach_sent_today": 1,
+  "outreach_sent_total": 1242,
+  "outreach_sent_today": 12,
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to taplookspa.com",
+   "text": "Sent pitch to taplookspa.com",
+   "at": "2026-12-15T14:19:34.569338Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Spend-Guard Int\u2026",
@@ -88,12 +94,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-15T05:09:06.683Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to attractgroup.com",
-   "text": "Sent pitch to attractgroup.com",
-   "at": "2026-12-15T03:04:52.478317Z"
   }
  ],
  "outputs": {
@@ -253,16 +253,16 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to attractgroup.com",
-    "at": "2026-12-15T03:04:52.478317Z"
+    "title": "Pitch to taplookspa.com",
+    "at": "2026-12-15T14:19:34.569338Z"
    },
    {
-    "title": "Pitch to legaltype.com",
-    "at": "2026-12-13T18:16:46.168267Z"
+    "title": "Pitch to 333help.com",
+    "at": "2026-12-15T14:19:24.449474Z"
    },
    {
-    "title": "Pitch to fermi.ai",
-    "at": "2026-12-13T16:36:20.759548Z"
+    "title": "Pitch to gmail.com",
+    "at": "2026-12-15T14:19:21.264084Z"
    }
   ],
   "Google Geek Crew": [
@@ -292,10 +292,10 @@
   "Sieve": 1878,
   "Angle": 1358,
   "Dork Scouts": 23142,
-  "Jarvis": 1231,
+  "Jarvis": 1242,
   "Google Geek Crew": 1470
  },
- "last_activity": "2026-12-15T13:51:42Z",
+ "last_activity": "2026-12-15T14:19:34.569338Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
