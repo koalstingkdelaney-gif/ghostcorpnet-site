@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T14:34:48.478348Z",
+ "generated_at": "2026-12-15T14:49:59.595917Z",
  "metrics": {
   "leads_total": 25082,
   "leads_today": 38,
   "ideas_built": 440,
   "ideas_total": 613,
-  "outreach_sent_total": 1251,
-  "outreach_sent_today": 21,
+  "outreach_sent_total": 1256,
+  "outreach_sent_today": 26,
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to toolinsidr.com",
+   "text": "Sent pitch to toolinsidr.com",
+   "at": "2026-12-15T14:41:40.414398Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Hard-Stop Audit Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Kill-Switch Implementat\u2026",
    "text": "Filed invention: AI Agent Kill-Switch Implementation Kit",
    "at": "2026-12-15T14:22:28Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to CKMLawyer.com",
-   "text": "Sent pitch to CKMLawyer.com",
-   "at": "2026-12-15T14:20:18.551387Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -253,16 +253,16 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to CKMLawyer.com",
-    "at": "2026-12-15T14:20:18.551387Z"
+    "title": "Pitch to toolinsidr.com",
+    "at": "2026-12-15T14:41:40.414398Z"
    },
    {
-    "title": "Pitch to eckelberrylaw.com",
-    "at": "2026-12-15T14:20:14.392303Z"
+    "title": "Pitch to realbusinessowners.com",
+    "at": "2026-12-15T14:41:37.358888Z"
    },
    {
-    "title": "Pitch to nexusfamilylaw.com",
-    "at": "2026-12-15T14:20:03.545821Z"
+    "title": "Pitch to theprodromitiscompanies.com",
+    "at": "2026-12-15T14:41:34.340426Z"
    }
   ],
   "Google Geek Crew": [
@@ -292,10 +292,10 @@
   "Sieve": 1878,
   "Angle": 1360,
   "Dork Scouts": 23142,
-  "Jarvis": 1251,
+  "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T14:22:58Z",
+ "last_activity": "2026-12-15T14:41:40.414398Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
