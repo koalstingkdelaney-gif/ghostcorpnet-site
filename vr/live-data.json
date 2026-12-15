@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T08:00:42.383492Z",
+ "generated_at": "2026-12-15T08:15:51.890455Z",
  "metrics": {
   "leads_total": 25058,
   "leads_today": 17,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Procurement Scorecard &\u2026",
+   "text": "Filed invention: AI Agent Procurement Scorecard & Vendor Contract Addendum Kit",
+   "at": "2026-12-15T08:07:36Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: The Agent Spend Kill-Switch: A 1\u2026",
    "text": "Filed invention: The Agent Spend Kill-Switch: A 10-Minute Implementation Guide for EU AI Act Compliance",
    "at": "2026-12-15T06:49:38Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Incident Replay Vault",
-   "text": "Filed invention: Agent Incident Replay Vault",
-   "at": "2026-12-15T05:59:06Z"
   },
   {
    "bot": "Sieve",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Procurement Scorecard & Vendor Contract Addendum K\u2026",
+    "at": "2026-12-15T08:07:36Z"
+   },
+   {
     "title": "Agent Incident Replay Vault",
     "at": "2026-12-15T05:59:06Z"
    },
    {
     "title": "Agent Regression Test Harness",
     "at": "2026-12-15T05:17:31Z"
-   },
-   {
-    "title": "Article 73 Incident Response Middleware",
-    "at": "2026-12-15T01:00:54Z"
    }
   ],
   "Reel": [
@@ -265,7 +265,7 @@
   "Forge": 2102,
   "Vesper": 1771,
   "Lexicon": 1755,
-  "Ultron": 1429,
+  "Ultron": 1430,
   "Reel": 1889,
   "Cut": 1721,
   "Stage": 1723,
@@ -275,7 +275,7 @@
   "Jarvis": 1231,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T07:51:58Z",
+ "last_activity": "2026-12-15T08:07:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
