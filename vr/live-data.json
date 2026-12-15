@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T16:31:58.312292Z",
+ "generated_at": "2026-12-15T16:47:08.568058Z",
  "metrics": {
   "leads_total": 25087,
   "leads_today": 43,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Spend-Limit Calculator",
+   "text": "Filed invention: AI Agent Spend-Limit Calculator",
+   "at": "2026-12-15T16:35:57Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production-Ready Agent Token-Thr\u2026",
+   "text": "Filed invention: Production-Ready Agent Token-Throttling Middleware Pack",
+   "at": "2026-12-15T16:35:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker SDK",
+   "at": "2026-12-15T16:34:17Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent \"Circuit Breake\u2026",
    "text": "Filed invention: Autonomous Agent \"Circuit Breaker\" Python Library",
@@ -22,12 +40,6 @@
    "label": "Filed: AI Agent Runaway Cost Estimator",
    "text": "Filed invention: AI Agent Runaway Cost Estimator",
    "at": "2026-12-15T16:03:13Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Financial Risk & Compli\u2026",
-   "text": "Filed invention: AI Agent Financial Risk & Compliance Governance Kit",
-   "at": "2026-12-15T15:58:16Z"
   },
   {
    "bot": "Stage",
@@ -42,22 +54,10 @@
    "at": "2026-12-15T15:57:46Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Spend-Governor\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Governor Implementation Guide",
-   "at": "2026-12-15T15:57:39Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident-Response Simul\u2026",
    "text": "Filed invention: AI Agent Incident-Response Simulation Tabletop",
    "at": "2026-12-15T15:57:04Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Compliance Readiness K\u2026",
-   "text": "Filed invention: EU AI Act Compliance Readiness Kit: Technical Audit & Documentation Suite",
-   "at": "2026-12-15T15:56:01Z"
   },
   {
    "bot": "Puck",
@@ -127,19 +127,23 @@
   ],
   "Vesper": [
    {
+    "title": "Production-Ready Agent Token-Throttling Middleware Pack",
+    "at": "2026-12-15T16:35:15Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Governor Implementation Guide",
     "at": "2026-12-15T15:57:39Z"
    },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-15T14:53:40Z"
-   },
-   {
-    "title": "Production-Ready AI Agent Spend-Guard Integration Kit ($199)",
-    "at": "2026-12-15T13:51:28Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker SDK",
+    "at": "2026-12-15T16:34:17Z"
+   },
    {
     "title": "EU AI Act Compliance Readiness Kit: Technical Audit & Docum\u2026",
     "at": "2026-12-15T15:56:01Z"
@@ -147,10 +151,6 @@
    {
     "title": "EU AI Act Compliance Risk-Assessment Playbook",
     "at": "2026-12-15T14:53:29Z"
-   },
-   {
-    "title": "AI Agent Spend Leak Auditor",
-    "at": "2026-12-15T12:51:52Z"
    }
   ],
   "Ultron": [
@@ -211,16 +211,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Spend-Limit Calculator",
+    "at": "2026-12-15T16:35:57Z"
+   },
+   {
     "title": "AI Agent Financial Risk & Compliance Governance Kit",
     "at": "2026-12-15T15:58:16Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Permission Audit Kit",
     "at": "2026-12-15T14:53:59Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Guard Integration Kit",
-    "at": "2026-12-15T13:51:42Z"
    }
   ],
   "Angle": [
@@ -283,19 +283,19 @@
  "totals": {
   "Puck": 1798,
   "Forge": 2110,
-  "Vesper": 1778,
-  "Lexicon": 1761,
+  "Vesper": 1779,
+  "Lexicon": 1762,
   "Ultron": 1434,
   "Reel": 1896,
   "Cut": 1729,
   "Stage": 1730,
-  "Sieve": 1880,
+  "Sieve": 1881,
   "Angle": 1362,
   "Dork Scouts": 23142,
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T16:03:36Z",
+ "last_activity": "2026-12-15T16:35:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
