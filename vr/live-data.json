@@ -1,21 +1,39 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T14:19:38.905799Z",
+ "generated_at": "2026-12-15T14:34:48.478348Z",
  "metrics": {
-  "leads_total": 25079,
+  "leads_total": 25082,
   "leads_today": 38,
   "ideas_built": 440,
   "ideas_total": 613,
-  "outreach_sent_total": 1242,
-  "outreach_sent_today": 12,
+  "outreach_sent_total": 1251,
+  "outreach_sent_today": 21,
   "micro_drafts_total": 1514
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Hard-Stop Audit Kit",
+   "text": "Filed invention: AI Agent Hard-Stop Audit Kit",
+   "at": "2026-12-15T14:22:58Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Kill-Switch Implementat\u2026",
+   "text": "Filed invention: AI Agent Kill-Switch Implementation Kit",
+   "at": "2026-12-15T14:22:28Z"
+  },
+  {
    "bot": "Jarvis",
-   "label": "Sent pitch to taplookspa.com",
-   "text": "Sent pitch to taplookspa.com",
-   "at": "2026-12-15T14:19:34.569338Z"
+   "label": "Sent pitch to CKMLawyer.com",
+   "text": "Sent pitch to CKMLawyer.com",
+   "at": "2026-12-15T14:20:18.551387Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261215-032",
+   "text": "Filed lead brief LD-20261215-032",
+   "at": "2026-12-15T14:19:52.346354Z"
   },
   {
    "bot": "Sieve",
@@ -54,18 +72,6 @@
    "at": "2026-12-15T13:51:04Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Spend-Guard Int\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Guard Integration Kit ($149)",
-   "at": "2026-12-15T13:20:56Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Token Budget En\u2026",
-   "text": "Filed invention: Autonomous Agent Token Budget Enforcer Kit ($199)",
-   "at": "2026-12-15T13:20:28Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Spend Leak Auditor",
    "text": "Filed invention: AI Agent Spend Leak Auditor",
@@ -82,12 +88,6 @@
    "label": "Filed lead: PrimeScape Solutions",
    "text": "Filed lead: PrimeScape Solutions",
    "at": "2026-12-15T11:27:13Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261215-020",
-   "text": "Filed lead brief LD-20261215-020",
-   "at": "2026-12-15T09:38:17.343771Z"
   },
   {
    "bot": "ChatGPT",
@@ -169,16 +169,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Kill-Switch Implementation Kit",
+    "at": "2026-12-15T14:22:28Z"
+   },
+   {
     "title": "Autonomous Agent Token Budget Enforcer Kit ($199)",
     "at": "2026-12-15T13:20:28Z"
    },
    {
     "title": "AI Agent Spend Leak Auditor",
     "at": "2026-12-15T12:21:07Z"
-   },
-   {
-    "title": "AI Agent Spend Leak Auditor",
-    "at": "2026-12-15T10:14:41Z"
    }
   ],
   "Cut": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Hard-Stop Audit Kit",
+    "at": "2026-12-15T14:22:58Z"
+   },
+   {
+    "title": "Autonomous AI Agent Spend & Permission Audit Kit",
+    "at": "2026-12-15T14:22:55Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Guard Integration Kit ($149)",
     "at": "2026-12-15T13:20:56Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & Runaway Token Containm\u2026",
-    "at": "2026-12-15T12:21:25Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Guard Integration Guide ($149)",
-    "at": "2026-12-15T11:16:19Z"
    }
   ],
   "Dork Scouts": [
@@ -253,30 +253,30 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to taplookspa.com",
-    "at": "2026-12-15T14:19:34.569338Z"
+    "title": "Pitch to CKMLawyer.com",
+    "at": "2026-12-15T14:20:18.551387Z"
    },
    {
-    "title": "Pitch to 333help.com",
-    "at": "2026-12-15T14:19:24.449474Z"
+    "title": "Pitch to eckelberrylaw.com",
+    "at": "2026-12-15T14:20:14.392303Z"
    },
    {
-    "title": "Pitch to gmail.com",
-    "at": "2026-12-15T14:19:21.264084Z"
+    "title": "Pitch to nexusfamilylaw.com",
+    "at": "2026-12-15T14:20:03.545821Z"
    }
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261215-020",
-    "at": "2026-12-15T09:38:17.343771Z"
+    "title": "Brief LD-20261215-032",
+    "at": "2026-12-15T14:19:52.346354Z"
    },
    {
-    "title": "Brief LD-20261215-019",
-    "at": "2026-12-15T09:38:17.343771Z"
+    "title": "Brief LD-20261215-031",
+    "at": "2026-12-15T14:19:52.346354Z"
    },
    {
-    "title": "Brief LD-20261215-018",
-    "at": "2026-12-15T09:38:17.343771Z"
+    "title": "Brief LD-20261215-030",
+    "at": "2026-12-15T14:19:52.346354Z"
    }
   ]
  },
@@ -286,16 +286,16 @@
   "Vesper": 1776,
   "Lexicon": 1759,
   "Ultron": 1433,
-  "Reel": 1894,
+  "Reel": 1895,
   "Cut": 1727,
   "Stage": 1728,
   "Sieve": 1878,
-  "Angle": 1358,
+  "Angle": 1360,
   "Dork Scouts": 23142,
-  "Jarvis": 1242,
-  "Google Geek Crew": 1470
+  "Jarvis": 1251,
+  "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T14:19:34.569338Z",
+ "last_activity": "2026-12-15T14:22:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
