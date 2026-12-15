@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T09:42:24.682021Z",
+ "generated_at": "2026-12-15T09:57:38.862747Z",
  "metrics": {
   "leads_total": 25058,
   "leads_today": 17,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 73 Audit-Ready\u2026",
+   "text": "Filed invention: EU AI Act Article 73 Audit-Ready Incident Logger & Runbook Kit",
+   "at": "2026-12-15T09:44:09Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Budget Risk Calculator",
+   "text": "Filed invention: AI Agent Budget Risk Calculator",
+   "at": "2026-12-15T09:44:02Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production AI Spend Guard & Circ\u2026",
+   "text": "Filed invention: Production AI Spend Guard & Circuit Breaker Toolkit",
+   "at": "2026-12-15T09:43:57Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production AI Spend Guard & Circ\u2026",
+   "text": "Filed invention: Production AI Spend Guard & Circuit Breaker Toolkit",
+   "at": "2026-12-15T09:43:40Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Compliance & Audit-Rea\u2026",
+   "text": "Filed invention: EU AI Act Compliance & Audit-Ready Logger",
+   "at": "2026-12-15T09:43:31Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit Breaker Script Pack",
+   "at": "2026-12-15T09:43:18Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Policy Gateway",
@@ -30,52 +66,16 @@
    "at": "2026-12-15T09:27:05Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Compliance Readiness Sc\u2026",
-   "text": "Filed invention: AI Agent Compliance Readiness Scorer",
-   "at": "2026-12-15T08:56:17Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Compliance Risk Assess\u2026",
-   "text": "Filed invention: EU AI Act Compliance Risk Assessment & Remediation Suite",
-   "at": "2026-12-15T08:56:13Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Audit Compliance Playbook:\u2026",
-   "text": "Filed invention: Agent-Audit Compliance Playbook: EU AI Act Edition",
-   "at": "2026-12-15T08:56:05Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous Agent Audit-Trail Sch\u2026",
    "text": "Filed invention: Autonomous Agent Audit-Trail Schema Kit",
    "at": "2026-12-15T08:55:46Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Incident Response and\u2026",
-   "text": "Filed invention: EU AI Act Incident Response and Audit Log Kit",
-   "at": "2026-12-15T08:55:42Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Audit Gap Analyzer",
-   "text": "Filed invention: Agent-Audit Gap Analyzer",
-   "at": "2026-12-15T08:55:32Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: AI Agent Compliance Readiness Sc\u2026",
    "text": "Filed invention: AI Agent Compliance Readiness Scorer",
    "at": "2026-12-15T08:25:02Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: The Agent Spend Kill-Switch: A 1\u2026",
-   "text": "Filed invention: The Agent Spend Kill-Switch: A 10-Minute Implementation Guide for EU AI Act Compliance",
-   "at": "2026-12-15T06:49:38Z"
   },
   {
    "bot": "Dork Scouts",
@@ -99,19 +99,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Kill-Switch & Circuit Breaker Script Pack",
+    "at": "2026-12-15T09:43:18Z"
+   },
+   {
     "title": "The Agent Spend Kill-Switch: A 10-Minute Implementation Gui\u2026",
     "at": "2026-12-15T06:49:38Z"
    },
    {
     "title": "EU AI Act Agent Inventory Auditor",
     "at": "2026-12-15T05:39:41Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Dashboard",
-    "at": "2026-12-15T01:09:55Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production AI Spend Guard & Circuit Breaker Toolkit",
+    "at": "2026-12-15T09:43:40Z"
+   },
    {
     "title": "EU AI Act Incident Response and Audit Log Kit",
     "at": "2026-12-15T08:55:42Z"
@@ -119,10 +123,6 @@
    {
     "title": "EU AI Act Compliance Gate \u2014 Runnable Audit Kit",
     "at": "2026-12-15T06:50:45Z"
-   },
-   {
-    "title": "Agent Spend Control Kit: Budget Guardrails for AI Teams",
-    "at": "2026-12-15T04:49:14Z"
    }
   ],
   "Vesper": [
@@ -141,16 +141,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Compliance & Audit-Ready Logger",
+    "at": "2026-12-15T09:43:31Z"
+   },
+   {
     "title": "Agent-Audit Gap Analyzer",
     "at": "2026-12-15T08:55:32Z"
    },
    {
     "title": "EU AI Act Article 12 Evidence Pack Generator",
     "at": "2026-12-15T06:49:58Z"
-   },
-   {
-    "title": "EU AI Act Article 73: The 4-Hour Incident Ledger",
-    "at": "2026-12-15T03:35:25Z"
    }
   ],
   "Ultron": [
@@ -183,19 +183,23 @@
   ],
   "Cut": [
    {
+    "title": "Production AI Spend Guard & Circuit Breaker Toolkit",
+    "at": "2026-12-15T09:43:57Z"
+   },
+   {
     "title": "Agent-Audit Compliance Playbook: EU AI Act Edition",
     "at": "2026-12-15T08:56:05Z"
    },
    {
     "title": "EU AI Act Agent Registry & Incident Log Template Pack",
     "at": "2026-12-15T07:51:40Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Technical Documentation Generator",
-    "at": "2026-12-15T05:41:40Z"
    }
   ],
   "Stage": [
+   {
+    "title": "AI Agent Budget Risk Calculator",
+    "at": "2026-12-15T09:44:02Z"
+   },
    {
     "title": "EU AI Act Compliance Risk Assessment & Remediation Suite",
     "at": "2026-12-15T08:56:13Z"
@@ -203,13 +207,13 @@
    {
     "title": "EU AI Act Article 14 Human Oversight Playbook for Agent Sys\u2026",
     "at": "2026-12-15T07:51:58Z"
-   },
-   {
-    "title": "Autonomous Agent Spend Control Middleware ($99)",
-    "at": "2026-12-14T21:50:18Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 73 Audit-Ready Incident Logger & Runbook\u2026",
+    "at": "2026-12-15T09:44:09Z"
+   },
    {
     "title": "AI Agent Compliance Readiness Scorer",
     "at": "2026-12-15T08:56:17Z"
@@ -217,10 +221,6 @@
    {
     "title": "EU AI Act Agent Compliance Scanner",
     "at": "2026-12-15T05:42:56Z"
-   },
-   {
-    "title": "EU AI Act Article 73 Audit-Ready Incident Ledger",
-    "at": "2026-12-15T02:27:33Z"
    }
   ],
   "Angle": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1793,
-  "Forge": 2103,
+  "Puck": 1794,
+  "Forge": 2104,
   "Vesper": 1772,
-  "Lexicon": 1756,
+  "Lexicon": 1757,
   "Ultron": 1432,
   "Reel": 1891,
-  "Cut": 1722,
-  "Stage": 1724,
-  "Sieve": 1873,
+  "Cut": 1723,
+  "Stage": 1725,
+  "Sieve": 1874,
   "Angle": 1354,
   "Dork Scouts": 23130,
   "Jarvis": 1231,
   "Google Geek Crew": 1470
  },
- "last_activity": "2026-12-15T09:38:28Z",
+ "last_activity": "2026-12-15T09:44:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
