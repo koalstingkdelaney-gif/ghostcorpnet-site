@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-14T23:48:23.117083Z",
+ "generated_at": "2026-12-15T00:13:22.464152Z",
  "metrics": {
   "leads_total": 25041,
-  "leads_today": 77,
+  "leads_today": 0,
   "ideas_built": 439,
   "ideas_total": 613,
   "outreach_sent_total": 1230,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Kill-Switch and\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch and Drift Guard",
+   "at": "2026-12-15T00:01:59Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 12 Incident-Re\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Incident-Response Playbook for AI Agent Deployments",
+   "at": "2026-12-15T00:01:32Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 12 Evidence Co\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: EU AI Act Article 73 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 73 Incident Response Kit \u2014 Verified Middleware Bundle",
    "at": "2026-12-14T22:59:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 73 Incident-Re\u2026",
-   "text": "Filed invention: EU AI Act Article 73 Incident-Response Runbook (Self-Serve, 28 Pages)",
-   "at": "2026-12-14T22:59:31Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 73 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 73 Incident Response Kit \u2014 Proven Middleware Edition",
-   "at": "2026-12-14T22:59:10Z"
   },
   {
    "bot": "Lexicon",
@@ -76,12 +76,6 @@
    "label": "Filed: Autonomous Agent Spend Control M\u2026",
    "text": "Filed invention: Autonomous Agent Spend Control Middleware ($99)",
    "at": "2026-12-14T21:50:18Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261214-032",
-   "text": "Filed lead brief LD-20261214-032",
-   "at": "2026-12-14T14:18:34.611318Z"
   }
  ],
  "outputs": {
@@ -101,19 +95,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 12 Incident-Response Playbook for AI Agen\u2026",
+    "at": "2026-12-15T00:01:32Z"
+   },
+   {
     "title": "EU AI Act Article 73 Incident Response Kit \u2014 Proven Middlew\u2026",
     "at": "2026-12-14T22:59:10Z"
    },
    {
     "title": "AI Incident Response Playbook \u2013 \u201cContain & Recover\u201d",
     "at": "2026-12-14T20:52:59Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & Root-Cause Playbook",
-    "at": "2026-12-14T18:41:46Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Kill-Switch and Drift Guard",
+    "at": "2026-12-15T00:01:59Z"
+   },
    {
     "title": "EU AI Act Article 73 Incident-Response Runbook (Self-Serve,\u2026",
     "at": "2026-12-14T22:59:31Z"
@@ -121,10 +119,6 @@
    {
     "title": "Autonomous Agent Kill-Switch Runbook ($149)",
     "at": "2026-12-14T21:49:42Z"
-   },
-   {
-    "title": "Multi-Agent LLM Jailbreak & Prompt Injection Log Analyzer (\u2026",
-    "at": "2026-12-14T19:48:00Z"
    }
   ],
   "Lexicon": [
@@ -252,26 +246,12 @@
     "title": "Pitch to praetorian.com",
     "at": "2026-12-13T16:36:15.638422Z"
    }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261214-032",
-    "at": "2026-12-14T14:18:34.611318Z"
-   },
-   {
-    "title": "Brief LD-20261214-031",
-    "at": "2026-12-14T14:18:34.611318Z"
-   },
-   {
-    "title": "Brief LD-20261214-030",
-    "at": "2026-12-14T14:18:34.611318Z"
-   }
   ]
  },
  "totals": {
   "Puck": 1790,
-  "Forge": 2098,
-  "Vesper": 1768,
+  "Forge": 2099,
+  "Vesper": 1769,
   "Lexicon": 1752,
   "Ultron": 1425,
   "Reel": 1889,
@@ -283,7 +263,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-14T23:40:59Z",
+ "last_activity": "2026-12-15T00:01:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
