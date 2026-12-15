@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T00:13:22.464152Z",
+ "generated_at": "2026-12-15T00:28:31.882186Z",
  "metrics": {
   "leads_total": 25041,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Agent Compliance Compiler",
+   "text": "Filed invention: Agent Compliance Compiler",
+   "at": "2026-12-15T00:24:04Z"
+  },
+  {
    "bot": "Vesper",
    "label": "Filed: Autonomous Agent Kill-Switch and\u2026",
    "text": "Filed invention: Autonomous Agent Kill-Switch and Drift Guard",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Article 12 Incident-Re\u2026",
    "text": "Filed invention: EU AI Act Article 12 Incident-Response Playbook for AI Agent Deployments",
    "at": "2026-12-15T00:01:32Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 12 Evidence Co\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Evidence Compiler \u2014 CI/CD-Native Compliance Artifact Generator",
-   "at": "2026-12-14T23:40:59Z"
   },
   {
    "bot": "Dork Scouts",
@@ -137,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Compliance Compiler",
+    "at": "2026-12-15T00:24:04Z"
+   },
+   {
     "title": "EU AI Act Article 12 Evidence Compiler \u2014 CI/CD-Native Compl\u2026",
     "at": "2026-12-14T23:40:59Z"
    },
    {
     "title": "Autonomous Agent Compliance Evidence Pipeline ($799)",
     "at": "2026-12-14T22:12:45Z"
-   },
-   {
-    "title": "LLM Fleet Firewall: Unified Spend, Leak & Compliance Contro\u2026",
-    "at": "2026-12-14T20:08:15Z"
    }
   ],
   "Reel": [
@@ -253,7 +253,7 @@
   "Forge": 2099,
   "Vesper": 1769,
   "Lexicon": 1752,
-  "Ultron": 1425,
+  "Ultron": 1426,
   "Reel": 1889,
   "Cut": 1718,
   "Stage": 1722,
@@ -263,7 +263,7 @@
   "Jarvis": 1230,
   "Google Geek Crew": 1449
  },
- "last_activity": "2026-12-15T00:01:59Z",
+ "last_activity": "2026-12-15T00:24:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
