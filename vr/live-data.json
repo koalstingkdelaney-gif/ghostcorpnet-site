@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T17:17:33.305361Z",
+ "generated_at": "2026-12-15T17:32:42.316510Z",
  "metrics": {
-  "leads_total": 25087,
-  "leads_today": 43,
+  "leads_total": 25099,
+  "leads_today": 55,
   "ideas_built": 440,
   "ideas_total": 613,
   "outreach_sent_total": 1256,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1514
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: On The Rock Roofing & Const\u2026",
+   "text": "Filed lead: On The Rock Roofing & Construction",
+   "at": "2026-12-15T17:27:00Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Spend-Governanc\u2026",
@@ -82,12 +88,6 @@
    "label": "Filed brief LD-20261215-032",
    "text": "Filed lead brief LD-20261215-032",
    "at": "2026-12-15T14:19:52.346354Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: PrimeScape Solutions",
-   "text": "Filed lead: PrimeScape Solutions",
-   "at": "2026-12-15T11:27:13Z"
   }
  ],
  "outputs": {
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Crown Auto Sales & Service",
-    "at": "2026-12-15T11:27:13Z"
+    "title": "Lead: Living Waters Plumbing & Mechanical",
+    "at": "2026-12-15T17:27:00Z"
    },
    {
-    "title": "Lead: Timeless Aesthetics",
-    "at": "2026-12-15T11:27:13Z"
+    "title": "Lead: Shonna Key Team",
+    "at": "2026-12-15T17:27:00Z"
    },
    {
-    "title": "Lead: The Aesthetic Lounge",
-    "at": "2026-12-15T11:27:13Z"
+    "title": "Lead: RTE Property Group",
+    "at": "2026-12-15T17:27:00Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1730,
   "Sieve": 1881,
   "Angle": 1363,
-  "Dork Scouts": 23142,
+  "Dork Scouts": 23154,
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T17:08:09Z",
+ "last_activity": "2026-12-15T17:27:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
