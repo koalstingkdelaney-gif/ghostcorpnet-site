@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T11:22:28.722137Z",
+ "generated_at": "2026-12-16T11:37:39.651532Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AgentFuse: Production Circuit-Br\u2026",
+   "text": "Filed invention: AgentFuse: Production Circuit-Breaker SDK",
+   "at": "2026-12-16T11:24:04Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Circuit-Breaker\u2026",
+   "text": "Filed invention: Autonomous Agent Circuit-Breaker & Cost-Control SDK",
+   "at": "2026-12-16T11:23:56Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Cost-Governance\u2026",
+   "text": "Filed invention: Autonomous Agent Cost-Governance Policy Template Pack",
+   "at": "2026-12-16T11:23:46Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 50: Automated System Categorization & Compliance Audit Kit",
+   "at": "2026-12-16T11:23:37Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production AI Agent Circuit-Brea\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-16T10:44:26Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Production AI Agent Cost-Cap SDK\u2026",
-   "text": "Filed invention: Production AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
-   "at": "2026-12-16T10:22:34Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Transparency & Risk Cl\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Risk Classification Kit",
-   "at": "2026-12-16T10:22:25Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production-Ready AI Agent Cost-C\u2026",
-   "text": "Filed invention: Production-Ready AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
-   "at": "2026-12-16T10:22:19Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Ops Multi-Cloud Cost Spike\u2026",
    "text": "Filed invention: Agent-Ops Multi-Cloud Cost Spike Incident Response Playbook",
    "at": "2026-12-16T10:22:15Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Spend Circui\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend Circuit-Breaker Kit",
-   "at": "2026-12-16T10:22:05Z"
   },
   {
    "bot": "Puck",
@@ -76,12 +76,6 @@
    "label": "Sent pitch to pushbuild.com",
    "text": "Sent pitch to pushbuild.com",
    "at": "2026-12-16T00:06:05.740082Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Weller's Heating and Cooling",
-   "text": "Filed lead: Weller's Heating and Cooling",
-   "at": "2026-12-15T23:26:39Z"
   }
  ],
  "outputs": {
@@ -115,19 +109,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Cost-Governance Policy Template Pack",
+    "at": "2026-12-16T11:23:46Z"
+   },
+   {
     "title": "Production-Ready AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
     "at": "2026-12-16T10:22:19Z"
    },
    {
     "title": "EU AI Act Article 50 Audit Evidence Generator",
     "at": "2026-12-16T06:15:39Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook",
-    "at": "2026-12-16T02:35:10Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50: Automated System Categorization & Com\u2026",
+    "at": "2026-12-16T11:23:37Z"
+   },
    {
     "title": "Autonomous AI Agent Spend Circuit-Breaker Kit",
     "at": "2026-12-16T10:22:05Z"
@@ -135,10 +133,6 @@
    {
     "title": "AgentGuard: EU AI Act Article 50 Compliance & Cost-Cap SDK",
     "at": "2026-12-16T09:33:05Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Provenance Log Validator",
-    "at": "2026-12-16T08:31:27Z"
    }
   ],
   "Ultron": [
@@ -171,16 +165,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous Agent Circuit-Breaker & Cost-Control SDK",
+    "at": "2026-12-16T11:23:56Z"
+   },
+   {
     "title": "EU AI Act Transparency & Risk Classification Kit",
     "at": "2026-12-16T10:22:25Z"
    },
    {
     "title": "Agent-Mesh API Circuit-Breaker & Forensic Audit SDK",
     "at": "2026-12-16T09:33:38Z"
-   },
-   {
-    "title": "Agent-Loop Kill-Switch & Compliance Ledger",
-    "at": "2026-12-16T08:31:46Z"
    }
   ],
   "Stage": [
@@ -213,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "AgentFuse: Production Circuit-Breaker SDK",
+    "at": "2026-12-16T11:24:04Z"
+   },
+   {
     "title": "Production AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
     "at": "2026-12-16T10:22:34Z"
    },
    {
     "title": "Agent-Mesh API Circuit-Breaker SDK",
     "at": "2026-12-16T09:33:49Z"
-   },
-   {
-    "title": "Agent-Loop Kill-Switch & Compliance Ledger",
-    "at": "2026-12-16T08:31:56Z"
    }
   ],
   "Dork Scouts": [
@@ -257,19 +251,19 @@
  "totals": {
   "Puck": 1805,
   "Forge": 2121,
-  "Vesper": 1786,
-  "Lexicon": 1771,
+  "Vesper": 1787,
+  "Lexicon": 1772,
   "Ultron": 1445,
   "Reel": 1904,
-  "Cut": 1735,
+  "Cut": 1736,
   "Stage": 1737,
   "Sieve": 1889,
-  "Angle": 1368,
+  "Angle": 1369,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T10:53:14Z",
+ "last_activity": "2026-12-16T11:24:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
