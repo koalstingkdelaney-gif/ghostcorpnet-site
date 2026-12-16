@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T23:19:48.732323Z",
+ "generated_at": "2026-12-16T23:35:21.965227Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,16 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Spend Anomaly & Compliance A\u2026",
+   "text": "Filed invention: LLM Spend Anomaly & Compliance Audit Kit",
+   "at": "2026-12-16T23:33:35Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Cost Guardian & Incident Tri\u2026",
+   "text": "Filed invention: LLM Cost Guardian & Incident Trigger Kit",
+   "at": "2026-12-16T23:33:30Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Budget Sentinel",
+   "text": "Filed invention: LLM Budget Sentinel",
+   "at": "2026-12-16T23:20:14Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 50 Technical D\u2026",
    "text": "Filed invention: EU AI Act Article 50 Technical Documentation Generator",
    "at": "2026-12-16T23:01:38Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Router Optimizer: Shadow-Eva\u2026",
-   "text": "Filed invention: LLM Router Optimizer: Shadow-Eval Auto-Migration Engine",
-   "at": "2026-12-16T22:41:25Z"
   },
   {
    "bot": "Angle",
@@ -48,22 +60,10 @@
    "at": "2026-12-16T22:26:54Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-to-Human Escalation Gateway",
-   "text": "Filed invention: Agent-to-Human Escalation Gateway",
-   "at": "2026-12-16T22:26:03Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Data Exfiltration Incid\u2026",
    "text": "Filed invention: AI Agent Data Exfiltration Incident Playbook",
    "at": "2026-12-16T21:55:01Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Generator",
-   "at": "2026-12-16T21:19:56Z"
   },
   {
    "bot": "Reel",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Cost Guardian & Incident Trigger Kit",
+    "at": "2026-12-16T23:33:30Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency Audit Generator",
     "at": "2026-12-16T21:19:56Z"
    },
    {
     "title": "AI Agent Compliance & Audit Readiness Toolkit",
     "at": "2026-12-16T20:34:39Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency Evidence Kit",
-    "at": "2026-12-16T19:32:08Z"
    }
   ],
   "Forge": [
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "LLM Spend Anomaly & Compliance Audit Kit",
+    "at": "2026-12-16T23:33:35Z"
+   },
+   {
     "title": "Agent-to-Human Escalation Gateway",
     "at": "2026-12-16T22:26:03Z"
    },
    {
     "title": "Agent-Mesh Least-Privilege IAM Policy Generator",
     "at": "2026-12-16T20:34:42Z"
-   },
-   {
-    "title": "Production AI Spend-Guard & Circuit-Breaker Kit",
-    "at": "2026-12-16T19:32:43Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "LLM Budget Sentinel",
+    "at": "2026-12-16T23:20:14Z"
+   },
    {
     "title": "LLM Router Optimizer: Shadow-Eval Auto-Migration Engine",
     "at": "2026-12-16T22:41:25Z"
@@ -137,10 +141,6 @@
    {
     "title": "Autonomous Incident Triage & Zero-Day Patching Daemon",
     "at": "2026-12-16T21:01:55Z"
-   },
-   {
-    "title": "Agent-Flow Governance Fabric",
-    "at": "2026-12-16T19:31:16Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1812,
+  "Puck": 1813,
   "Forge": 2128,
   "Vesper": 1797,
-  "Lexicon": 1783,
-  "Ultron": 1451,
+  "Lexicon": 1784,
+  "Ultron": 1452,
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T23:01:38Z",
+ "last_activity": "2026-12-16T23:33:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
