@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T22:34:17.559799Z",
+ "generated_at": "2026-12-16T22:49:27.651222Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Router Optimizer: Shadow-Eva\u2026",
+   "text": "Filed invention: LLM Router Optimizer: Shadow-Eval Auto-Migration Engine",
+   "at": "2026-12-16T22:41:25Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Incident Forensic Log Scrubber",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Token-Cap Guard Kit",
    "text": "Filed invention: AI Agent Token-Cap Guard Kit",
    "at": "2026-12-16T21:07:47Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Incident Triage & Zer\u2026",
-   "text": "Filed invention: Autonomous Incident Triage & Zero-Day Patching Daemon",
-   "at": "2026-12-16T21:01:55Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Router Optimizer: Shadow-Eval Auto-Migration Engine",
+    "at": "2026-12-16T22:41:25Z"
+   },
+   {
     "title": "Autonomous Incident Triage & Zero-Day Patching Daemon",
     "at": "2026-12-16T21:01:55Z"
    },
    {
     "title": "Agent-Flow Governance Fabric",
     "at": "2026-12-16T19:31:16Z"
-   },
-   {
-    "title": "Autonomous Agent Canary Token & Silent Exfiltration Interce\u2026",
-    "at": "2026-12-16T16:41:22Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2128,
   "Vesper": 1797,
   "Lexicon": 1783,
-  "Ultron": 1450,
+  "Ultron": 1451,
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T22:28:57Z",
+ "last_activity": "2026-12-16T22:41:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
