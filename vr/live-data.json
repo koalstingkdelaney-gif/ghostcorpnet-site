@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T00:42:42.753334Z",
+ "generated_at": "2026-12-16T00:57:51.015650Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Red-Team Arena \u2014 Automa\u2026",
+   "text": "Filed invention: AI Agent Red-Team Arena \u2014 Automated Adversarial Testing Suite",
+   "at": "2026-12-16T00:53:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend & Incident Respon\u2026",
@@ -40,12 +46,6 @@
    "label": "Sent pitch to pushbuild.com",
    "text": "Sent pitch to pushbuild.com",
    "at": "2026-12-16T00:06:05.740082Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Governance Suite",
-   "text": "Filed invention: AI Agent Cost Governance Suite",
-   "at": "2026-12-16T00:04:49Z"
   },
   {
    "bot": "Dork Scouts",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Red-Team Arena \u2014 Automated Adversarial Testing Sui\u2026",
+    "at": "2026-12-16T00:53:59Z"
+   },
+   {
     "title": "AI Agent Cost Governance Suite",
     "at": "2026-12-16T00:04:49Z"
    },
    {
     "title": "AI Agent Cost Governance Suite \u2014 Hard-Limit Enforcement & A\u2026",
     "at": "2026-12-15T23:18:59Z"
-   },
-   {
-    "title": "AI Spend Guard Enterprise Suite",
-    "at": "2026-12-15T22:33:49Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 2115,
   "Vesper": 1783,
   "Lexicon": 1768,
-  "Ultron": 1441,
+  "Ultron": 1442,
   "Reel": 1899,
   "Cut": 1732,
   "Stage": 1733,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T00:34:31Z",
+ "last_activity": "2026-12-16T00:53:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
