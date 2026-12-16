@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T23:35:21.965227Z",
+ "generated_at": "2026-12-16T23:50:30.273818Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Spend Guard: One-Click Audit\u2026",
+   "text": "Filed invention: LLM Spend Guard: One-Click Audit & Hard-Stop CLI",
+   "at": "2026-12-16T23:37:06Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: LLM Spend Anomaly & Compliance A\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Spend Hard\u2011Stop & Audit\u2026",
    "text": "Filed invention: AI Agent Spend Hard\u2011Stop & Audit Kit",
    "at": "2026-12-16T22:27:40Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend & Permissions Pol\u2026",
-   "text": "Filed invention: AI Agent Spend & Permissions Policy Engine",
-   "at": "2026-12-16T22:26:56Z"
   },
   {
    "bot": "Forge",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Spend Guard: One-Click Audit & Hard-Stop CLI",
+    "at": "2026-12-16T23:37:06Z"
+   },
+   {
     "title": "AI Agent Spend & Permissions Policy Engine",
     "at": "2026-12-16T22:26:56Z"
    },
    {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-16T20:35:13Z"
-   },
-   {
-    "title": "Agent-Mesh Governance & Audit Readiness Kit",
-    "at": "2026-12-16T18:53:18Z"
    }
   ],
   "Lexicon": [
@@ -245,7 +245,7 @@
  "totals": {
   "Puck": 1813,
   "Forge": 2128,
-  "Vesper": 1797,
+  "Vesper": 1798,
   "Lexicon": 1784,
   "Ultron": 1452,
   "Reel": 1914,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T23:33:35Z",
+ "last_activity": "2026-12-16T23:37:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
