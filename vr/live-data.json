@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T08:52:12.043649Z",
+ "generated_at": "2026-12-16T09:07:24.289703Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
+   "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
+   "at": "2026-12-16T09:02:37Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
+   "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
+   "at": "2026-12-16T09:02:27Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Loop Kill-Switch & Complia\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: Autonomous Agent Permission Matr\u2026",
    "text": "Filed invention: Autonomous Agent Permission Matrix & Guardrail Kit",
    "at": "2026-12-16T08:31:21Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent Token Leakage Incide\u2026",
-   "text": "Filed invention: Multi-Agent Token Leakage Incident Playbook",
-   "at": "2026-12-16T08:01:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Mesh Spend-Cap Guard Script",
-   "text": "Filed invention: Agent Mesh Spend-Cap Guard Script",
-   "at": "2026-12-16T08:00:56Z"
   },
   {
    "bot": "Vesper",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
+    "at": "2026-12-16T09:02:27Z"
+   },
+   {
     "title": "Agent Mesh Spend-Cap Guard Script",
     "at": "2026-12-16T08:00:56Z"
    },
    {
     "title": "GhostCorpNet Autonomous Spend Guard Free Tier Directory",
     "at": "2026-12-16T06:51:07Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Playbook Kit",
-    "at": "2026-12-16T04:23:49Z"
    }
   ],
   "Cut": [
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
+    "at": "2026-12-16T09:02:37Z"
+   },
+   {
     "title": "Multi-Agent Token Leakage Incident Playbook",
     "at": "2026-12-16T08:01:08Z"
    },
    {
     "title": "AI Agent Incident Response & Audit Log Kit",
     "at": "2026-12-16T04:25:29Z"
-   },
-   {
-    "title": "AI Agent Spend Guard Kit \u2013 Hard\u2011Limit Enforcement for Auton\u2026",
-    "at": "2026-12-15T22:40:57Z"
    }
   ],
   "Angle": [
@@ -260,16 +260,16 @@
   "Vesper": 1785,
   "Lexicon": 1769,
   "Ultron": 1443,
-  "Reel": 1902,
+  "Reel": 1903,
   "Cut": 1733,
   "Stage": 1735,
-  "Sieve": 1886,
+  "Sieve": 1887,
   "Angle": 1366,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T08:31:56Z",
+ "last_activity": "2026-12-16T09:02:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
