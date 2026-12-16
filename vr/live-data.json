@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T10:21:47.434149Z",
+ "generated_at": "2026-12-16T10:36:59.688347Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Production AI Agent Cost-Cap SDK\u2026",
+   "text": "Filed invention: Production AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
+   "at": "2026-12-16T10:22:34Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Transparency & Risk Cl\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Risk Classification Kit",
+   "at": "2026-12-16T10:22:25Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production-Ready AI Agent Cost-C\u2026",
+   "text": "Filed invention: Production-Ready AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
+   "at": "2026-12-16T10:22:19Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Ops Multi-Cloud Cost Spike\u2026",
+   "text": "Filed invention: Agent-Ops Multi-Cloud Cost Spike Incident Response Playbook",
+   "at": "2026-12-16T10:22:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Spend Circui\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Circuit-Breaker Kit",
+   "at": "2026-12-16T10:22:05Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Token Leak & PII\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
+   "at": "2026-12-16T10:22:01Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AgentFuse: Zero-Config AI Spend\u2026",
@@ -30,46 +66,10 @@
    "at": "2026-12-16T09:51:48Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Mesh API Circuit-Breaker S\u2026",
-   "text": "Filed invention: Agent-Mesh API Circuit-Breaker SDK",
-   "at": "2026-12-16T09:33:49Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Mesh API Circuit-Breaker &\u2026",
-   "text": "Filed invention: Agent-Mesh API Circuit-Breaker & Forensic Audit SDK",
-   "at": "2026-12-16T09:33:38Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Multi-Agent LLM Spend Cap & Circ\u2026",
-   "text": "Filed invention: Multi-Agent LLM Spend Cap & Circuit-Breaker SDK",
-   "at": "2026-12-16T09:33:15Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AgentGuard: EU AI Act Article 50\u2026",
-   "text": "Filed invention: AgentGuard: EU AI Act Article 50 Compliance & Cost-Cap SDK",
-   "at": "2026-12-16T09:33:05Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
    "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
    "at": "2026-12-16T09:02:27Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Permission Matr\u2026",
-   "text": "Filed invention: Autonomous Agent Permission Matrix & Guardrail Kit",
-   "at": "2026-12-16T08:31:21Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 50 Audit Evide\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Audit Evidence Generator",
-   "at": "2026-12-16T06:15:39Z"
   },
   {
    "bot": "Jarvis",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
+    "at": "2026-12-16T10:22:01Z"
+   },
+   {
     "title": "Autonomous Agent Permission Matrix & Guardrail Kit",
     "at": "2026-12-16T08:31:21Z"
    },
    {
     "title": "EU AI Act Article 50 Agent Transparency Kit",
     "at": "2026-12-16T04:57:22Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Toolkit",
-    "at": "2026-12-16T01:41:31Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Ops Multi-Cloud Cost Spike Incident Response Playbook",
+    "at": "2026-12-16T10:22:15Z"
+   },
    {
     "title": "Multi-Agent LLM Spend Cap & Circuit-Breaker SDK",
     "at": "2026-12-16T09:33:15Z"
@@ -107,13 +111,13 @@
    {
     "title": "EU AI Act Article 50 Log-Schema Validator & Sanitizer",
     "at": "2026-12-16T08:31:33Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Audit Trail Generator",
-    "at": "2026-12-16T07:26:17Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production-Ready AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
+    "at": "2026-12-16T10:22:19Z"
+   },
    {
     "title": "EU AI Act Article 50 Audit Evidence Generator",
     "at": "2026-12-16T06:15:39Z"
@@ -121,13 +125,13 @@
    {
     "title": "AI Agent Incident Response Runbook",
     "at": "2026-12-16T02:35:10Z"
-   },
-   {
-    "title": "EU AI Act Article 50 AI Agent Compliance Checklist",
-    "at": "2026-12-16T00:32:49Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Spend Circuit-Breaker Kit",
+    "at": "2026-12-16T10:22:05Z"
+   },
    {
     "title": "AgentGuard: EU AI Act Article 50 Compliance & Cost-Cap SDK",
     "at": "2026-12-16T09:33:05Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Article 50 Provenance Log Validator",
     "at": "2026-12-16T08:31:27Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Technical Documentation Generator",
-    "at": "2026-12-16T00:30:42Z"
    }
   ],
   "Ultron": [
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Transparency & Risk Classification Kit",
+    "at": "2026-12-16T10:22:25Z"
+   },
+   {
     "title": "Agent-Mesh API Circuit-Breaker & Forensic Audit SDK",
     "at": "2026-12-16T09:33:38Z"
    },
    {
     "title": "Agent-Loop Kill-Switch & Compliance Ledger",
     "at": "2026-12-16T08:31:46Z"
-   },
-   {
-    "title": "AI Agent Token Cost & Anomaly Alert System",
-    "at": "2026-12-15T19:37:17Z"
    }
   ],
   "Stage": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "Production AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
+    "at": "2026-12-16T10:22:34Z"
+   },
+   {
     "title": "Agent-Mesh API Circuit-Breaker SDK",
     "at": "2026-12-16T09:33:49Z"
    },
    {
     "title": "Agent-Loop Kill-Switch & Compliance Ledger",
     "at": "2026-12-16T08:31:56Z"
-   },
-   {
-    "title": "AI Agent Spend & Incident Response Toolkit \u2014 Three-Tier Gum\u2026",
-    "at": "2026-12-16T00:34:31Z"
    }
   ],
   "Dork Scouts": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1804,
-  "Forge": 2120,
-  "Vesper": 1785,
-  "Lexicon": 1770,
+  "Puck": 1805,
+  "Forge": 2121,
+  "Vesper": 1786,
+  "Lexicon": 1771,
   "Ultron": 1444,
   "Reel": 1903,
-  "Cut": 1734,
+  "Cut": 1735,
   "Stage": 1736,
   "Sieve": 1888,
-  "Angle": 1367,
+  "Angle": 1368,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T10:01:56Z",
+ "last_activity": "2026-12-16T10:22:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
