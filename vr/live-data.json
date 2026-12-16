@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T03:32:56.312497Z",
+ "generated_at": "2026-12-16T03:48:04.794741Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response & Aud\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Audit Log Kit",
+   "at": "2026-12-16T03:47:30Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Spend & Compliance Dash\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Spend & Compliance Dash\u2026",
    "text": "Filed invention: AI Agent Spend & Compliance Dashboard Kit",
    "at": "2026-12-16T02:18:53Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Cost-Cap & Alerting Mid\u2026",
-   "text": "Filed invention: AI Agent Cost-Cap & Alerting Middleware",
-   "at": "2026-12-16T01:41:57Z"
   },
   {
    "bot": "Puck",
@@ -101,16 +101,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response & Audit Log Kit",
+    "at": "2026-12-16T03:47:30Z"
+   },
+   {
     "title": "AI Agent Cost-Cap & Alerting Middleware",
     "at": "2026-12-16T01:41:57Z"
    },
    {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-16T00:31:03Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook \u2013 Automated Log Analysi\u2026",
-    "at": "2026-12-15T23:49:38Z"
    }
   ],
   "Vesper": [
@@ -256,7 +256,7 @@
  },
  "totals": {
   "Puck": 1802,
-  "Forge": 2116,
+  "Forge": 2117,
   "Vesper": 1784,
   "Lexicon": 1768,
   "Ultron": 1443,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T03:03:52Z",
+ "last_activity": "2026-12-16T03:47:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
