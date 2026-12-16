@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T10:36:59.688347Z",
+ "generated_at": "2026-12-16T10:52:07.671394Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Fleet Token Ledger & Charg\u2026",
+   "text": "Filed invention: Agent Fleet Token Ledger & Chargeback Engine",
+   "at": "2026-12-16T10:44:26Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Production AI Agent Cost-Cap SDK\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: Multi-Agent LLM Token Leak & PII\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
    "at": "2026-12-16T10:22:01Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AgentFuse: Zero-Config AI Spend\u2026",
-   "text": "Filed invention: AgentFuse: Zero-Config AI Spend Governance Layer",
-   "at": "2026-12-16T10:01:56Z"
   },
   {
    "bot": "Sieve",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Fleet Token Ledger & Chargeback Engine",
+    "at": "2026-12-16T10:44:26Z"
+   },
+   {
     "title": "AgentFuse: Zero-Config AI Spend Governance Layer",
     "at": "2026-12-16T10:01:56Z"
    },
    {
     "title": "AI Agent Spend & Compliance Dashboard Kit",
     "at": "2026-12-16T03:03:52Z"
-   },
-   {
-    "title": "AI Agent Red-Team Arena \u2014 Automated Adversarial Testing Sui\u2026",
-    "at": "2026-12-16T00:53:59Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 2121,
   "Vesper": 1786,
   "Lexicon": 1771,
-  "Ultron": 1444,
+  "Ultron": 1445,
   "Reel": 1903,
   "Cut": 1735,
   "Stage": 1736,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T10:22:34Z",
+ "last_activity": "2026-12-16T10:44:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
