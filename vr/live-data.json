@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T16:10:33.847702Z",
+ "generated_at": "2026-12-16T16:25:42.393825Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Spend-Cap & Aud\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Cap & Audit Trail Middleware",
+   "at": "2026-12-16T16:13:23Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Drift & Cost Exposure\u2026",
+   "text": "Filed invention: LLM Agent Drift & Cost Exposure Audit Suite",
+   "at": "2026-12-16T16:13:07Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Token Cost Overrun Emergency\u2026",
+   "text": "Filed invention: LLM Token Cost Overrun Emergency Response Playbook",
+   "at": "2026-12-16T16:13:00Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production-Grade Agent Circuit-B\u2026",
+   "text": "Filed invention: Production-Grade Agent Circuit-Breaker & Cost-Ceiling Middleware",
+   "at": "2026-12-16T16:12:55Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
+   "at": "2026-12-16T16:12:48Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Post-Mortem &\u2026",
+   "text": "Filed invention: AI Agent Incident Post-Mortem & Liability Playbook",
+   "at": "2026-12-16T16:12:44Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Spend-Governance Runtime:\u2026",
@@ -30,50 +66,18 @@
    "at": "2026-12-16T15:42:16Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Spend-Guard & H\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Guard & Hard-Limit Middleware Bundle",
-   "at": "2026-12-16T15:22:15Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent Spend-Governance Audit Kit\u2026",
-   "text": "Filed invention: Agent Spend-Governance Audit Kit: EU AI Act & Internal Compliance",
-   "at": "2026-12-16T15:21:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-to-Cloud Financial Exposur\u2026",
-   "text": "Filed invention: Agent-to-Cloud Financial Exposure Estimator",
-   "at": "2026-12-16T15:21:28Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent Incident Response & Recove\u2026",
-   "text": "Filed invention: Agent Incident Response & Recovery Playbook: EU AI Act Edition",
-   "at": "2026-12-16T15:21:02Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend-to-Risk Calculator",
    "text": "Filed invention: AI Agent Spend-to-Risk Calculator",
    "at": "2026-12-16T14:50:35Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent Execution Guard\u2026",
-   "text": "Filed invention: Autonomous Agent Execution Guard: Python Decorator SDK",
-   "at": "2026-12-16T14:19:10Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Kill-Switch Mid\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch Middleware: Python SDK",
-   "at": "2026-12-16T14:18:51Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Incident Post-Mortem & Liability Playbook",
+    "at": "2026-12-16T16:12:44Z"
+   },
    {
     "title": "Autonomous Agent Kill-Switch Middleware: Python SDK",
     "at": "2026-12-16T14:18:51Z"
@@ -81,13 +85,13 @@
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-16T12:21:00Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
-    "at": "2026-12-16T10:22:01Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production-Grade Agent Circuit-Breaker & Cost-Ceiling Middl\u2026",
+    "at": "2026-12-16T16:12:55Z"
+   },
    {
     "title": "Autonomous Agent Execution Guard: Python Decorator SDK",
     "at": "2026-12-16T14:19:10Z"
@@ -95,13 +99,13 @@
    {
     "title": "AgentFuse SQLite State-Store Extension",
     "at": "2026-12-16T12:21:11Z"
-   },
-   {
-    "title": "Agent-Ops Multi-Cloud Cost Spike Incident Response Playbook",
-    "at": "2026-12-16T10:22:15Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "LLM Token Cost Overrun Emergency Response Playbook",
+    "at": "2026-12-16T16:13:00Z"
+   },
    {
     "title": "Agent-to-Cloud Financial Exposure Estimator",
     "at": "2026-12-16T15:21:28Z"
@@ -109,13 +113,13 @@
    {
     "title": "Autonomous Agent Token Budget Governor Kit",
     "at": "2026-12-16T14:19:16Z"
-   },
-   {
-    "title": "Autonomous Agent Audit & Cost-Control Runbook",
-    "at": "2026-12-16T13:16:29Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker Kit",
+    "at": "2026-12-16T16:12:48Z"
+   },
    {
     "title": "Agent Incident Response & Recovery Playbook: EU AI Act Edit\u2026",
     "at": "2026-12-16T15:21:02Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous Agent API Cost-Circuit Breaker Middleware",
     "at": "2026-12-16T14:18:59Z"
-   },
-   {
-    "title": "EU AI Act Article 50: Agent Logging & Transparency Complian\u2026",
-    "at": "2026-12-16T13:16:03Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Agent Drift & Cost Exposure Audit Suite",
+    "at": "2026-12-16T16:13:07Z"
+   },
+   {
     "title": "Agent Spend-Governance Audit Kit: EU AI Act & Internal Comp\u2026",
     "at": "2026-12-16T15:21:57Z"
    },
    {
     "title": "Autonomous Agent Kill-Switch Decorator Suite",
     "at": "2026-12-16T14:19:23Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & Audit Log Kit",
-    "at": "2026-12-16T13:16:44Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Spend-Cap & Audit Trail Middleware",
+    "at": "2026-12-16T16:13:23Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Guard & Hard-Limit Middleware Bundle",
     "at": "2026-12-16T15:22:15Z"
    },
    {
     "title": "Autonomous Agent API Circuit Breaker: Production Middleware\u2026",
     "at": "2026-12-16T14:19:42Z"
-   },
-   {
-    "title": "Multi-Agent Runaway Spend & API Cost Circuit-Breaker Kit",
-    "at": "2026-12-16T13:16:58Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1807,
-  "Forge": 2123,
-  "Vesper": 1791,
-  "Lexicon": 1776,
+  "Puck": 1808,
+  "Forge": 2124,
+  "Vesper": 1792,
+  "Lexicon": 1777,
   "Ultron": 1447,
   "Reel": 1909,
-  "Cut": 1740,
+  "Cut": 1741,
   "Stage": 1740,
   "Sieve": 1894,
-  "Angle": 1373,
+  "Angle": 1374,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T15:56:14Z",
+ "last_activity": "2026-12-16T16:13:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
