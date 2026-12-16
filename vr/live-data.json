@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T22:49:27.651222Z",
+ "generated_at": "2026-12-16T23:04:38.777932Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 50 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Technical Documentation Generator",
+   "at": "2026-12-16T23:01:38Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: LLM Router Optimizer: Shadow-Eva\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency Audit Generator",
    "at": "2026-12-16T21:19:56Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Permission Lifecycle Ma\u2026",
-   "text": "Filed invention: AI Agent Permission Lifecycle Manager Kit",
-   "at": "2026-12-16T21:08:54Z"
   },
   {
    "bot": "Reel",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 50 Technical Documentation Generator",
+    "at": "2026-12-16T23:01:38Z"
+   },
+   {
     "title": "AI Agent Permission Lifecycle Manager Kit",
     "at": "2026-12-16T21:08:54Z"
    },
    {
     "title": "AI Agent Least-Privilege IAM & Policy Kit",
     "at": "2026-12-16T20:04:24Z"
-   },
-   {
-    "title": "Autonomous Multi-Agent Access-Control & Role-Isolation Play\u2026",
-    "at": "2026-12-16T19:24:20Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
-  "Sieve": 1900,
+  "Sieve": 1901,
   "Angle": 1381,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T22:41:25Z",
+ "last_activity": "2026-12-16T23:01:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
