@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T19:30:49.179978Z",
+ "generated_at": "2026-12-16T19:46:05.650031Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Production AI Incident Response\u2026",
+   "text": "Filed invention: Production AI Incident Response & Post-Mortem Playbook Kit",
+   "at": "2026-12-16T19:33:35Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Data-Leak & PII Redacti\u2026",
+   "text": "Filed invention: AI Agent Data-Leak & PII Redaction Middleware Kit",
+   "at": "2026-12-16T19:33:09Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Incident Post-Mortem & Rem\u2026",
+   "text": "Filed invention: Agent-Incident Post-Mortem & Remediation Playbook",
+   "at": "2026-12-16T19:32:51Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Production AI Spend-Guard & Circ\u2026",
+   "text": "Filed invention: Production AI Spend-Guard & Circuit-Breaker Kit",
+   "at": "2026-12-16T19:32:43Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Evidence Kit",
+   "at": "2026-12-16T19:32:08Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Flow Governance Fabric",
+   "text": "Filed invention: Agent-Flow Governance Fabric",
+   "at": "2026-12-16T19:31:16Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Multi-Agent Access-Co\u2026",
@@ -24,56 +60,24 @@
    "at": "2026-12-16T19:24:10Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Production-Safety Circu\u2026",
-   "text": "Filed invention: AI Agent Production-Safety Circuit-Breaker Kit",
-   "at": "2026-12-16T18:53:39Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Cost-Governa\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Governance Middleware Kit",
-   "at": "2026-12-16T18:53:28Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Mesh Governance & Audit Re\u2026",
    "text": "Filed invention: Agent-Mesh Governance & Audit Readiness Kit",
    "at": "2026-12-16T18:53:18Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Compliance Readiness Ga\u2026",
-   "text": "Filed invention: AI Agent Compliance Readiness Gap Analyzer",
-   "at": "2026-12-16T18:53:02Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Guardrail Deployment &\u2026",
    "text": "Filed invention: AI Agent Guardrail Deployment & Permissions Policy Kit",
    "at": "2026-12-16T18:22:29Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit Breaker Kit",
-   "at": "2026-12-16T17:51:03Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Hallucinatio\u2026",
-   "text": "Filed invention: Autonomous AI Agent Hallucination Insurance & Incident Post-Mortem Kit",
-   "at": "2026-12-16T17:50:51Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Canary Token &\u2026",
-   "text": "Filed invention: Autonomous Agent Canary Token & Silent Exfiltration Interceptor",
-   "at": "2026-12-16T16:41:22Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act Article 50 Transparency Evidence Kit",
+    "at": "2026-12-16T19:32:08Z"
+   },
    {
     "title": "Autonomous AI Agent Hallucination Insurance & Incident Post\u2026",
     "at": "2026-12-16T17:50:51Z"
@@ -81,13 +85,13 @@
    {
     "title": "AI Agent Incident Post-Mortem & Liability Playbook",
     "at": "2026-12-16T16:12:44Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch Middleware: Python SDK",
-    "at": "2026-12-16T14:18:51Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Incident Post-Mortem & Remediation Playbook",
+    "at": "2026-12-16T19:32:51Z"
+   },
    {
     "title": "Autonomous Agent Kill-Switch & Circuit Breaker Kit",
     "at": "2026-12-16T17:51:03Z"
@@ -95,10 +99,6 @@
    {
     "title": "Production-Grade Agent Circuit-Breaker & Cost-Ceiling Middl\u2026",
     "at": "2026-12-16T16:12:55Z"
-   },
-   {
-    "title": "Autonomous Agent Execution Guard: Python Decorator SDK",
-    "at": "2026-12-16T14:19:10Z"
    }
   ],
   "Vesper": [
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "Production AI Spend-Guard & Circuit-Breaker Kit",
+    "at": "2026-12-16T19:32:43Z"
+   },
+   {
     "title": "AI Agent Compliance Readiness Gap Analyzer",
     "at": "2026-12-16T18:53:02Z"
    },
    {
     "title": "EU AI Act Transparency & Audit-Logging Middleware Kit",
     "at": "2026-12-16T17:50:57Z"
-   },
-   {
-    "title": "Multi-Agent LangChain Spend & Permission Boundary Audit Kit",
-    "at": "2026-12-16T17:14:26Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Agent-Flow Governance Fabric",
+    "at": "2026-12-16T19:31:16Z"
+   },
    {
     "title": "Autonomous Agent Canary Token & Silent Exfiltration Interce\u2026",
     "at": "2026-12-16T16:41:22Z"
@@ -137,10 +141,6 @@
    {
     "title": "Agent Spend-Governance Runtime: Verified Enforcement + Loca\u2026",
     "at": "2026-12-16T15:56:14Z"
-   },
-   {
-    "title": "Agent Fleet Cost Governor: Multi-Agent Budget Orchestration\u2026",
-    "at": "2026-12-16T14:27:37Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Data-Leak & PII Redaction Middleware Kit",
+    "at": "2026-12-16T19:33:09Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Governance Middleware Kit",
     "at": "2026-12-16T18:53:28Z"
    },
    {
     "title": "AI Agent Token Budget Enforcement & Hard-Stop Kit",
     "at": "2026-12-16T17:51:16Z"
-   },
-   {
-    "title": "LLM Agent Spend-Ceiling Middleware Kit",
-    "at": "2026-12-16T17:15:06Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Production AI Incident Response & Post-Mortem Playbook Kit",
+    "at": "2026-12-16T19:33:35Z"
+   },
+   {
     "title": "AI Agent Production-Safety Circuit-Breaker Kit",
     "at": "2026-12-16T18:53:39Z"
    },
    {
     "title": "Agent-Runaway Financial Loss Forensic Audit Kit",
     "at": "2026-12-16T17:51:28Z"
-   },
-   {
-    "title": "AI Agent Budget-to-Audit Gap Analyzer",
-    "at": "2026-12-16T17:15:15Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1809,
-  "Forge": 2125,
+  "Puck": 1810,
+  "Forge": 2126,
   "Vesper": 1795,
-  "Lexicon": 1780,
-  "Ultron": 1448,
+  "Lexicon": 1781,
+  "Ultron": 1449,
   "Reel": 1912,
-  "Cut": 1744,
+  "Cut": 1745,
   "Stage": 1743,
   "Sieve": 1898,
-  "Angle": 1377,
+  "Angle": 1378,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T19:24:20Z",
+ "last_activity": "2026-12-16T19:33:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
