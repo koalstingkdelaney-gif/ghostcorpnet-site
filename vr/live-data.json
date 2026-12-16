@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T22:19:05.715276Z",
+ "generated_at": "2026-12-16T22:34:17.559799Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,22 +12,40 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AI Incident Forensic Log Scrubber",
+   "text": "Filed invention: AI Incident Forensic Log Scrubber",
+   "at": "2026-12-16T22:28:57Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Hard\u2011Stop & Audit\u2026",
+   "text": "Filed invention: AI Agent Spend Hard\u2011Stop & Audit Kit",
+   "at": "2026-12-16T22:27:40Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend & Permissions Pol\u2026",
+   "text": "Filed invention: AI Agent Spend & Permissions Policy Engine",
+   "at": "2026-12-16T22:26:56Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Spend Hard-Stop & Audit Kit",
+   "text": "Filed invention: Agent Spend Hard-Stop & Audit Kit",
+   "at": "2026-12-16T22:26:54Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-to-Human Escalation Gateway",
+   "text": "Filed invention: Agent-to-Human Escalation Gateway",
+   "at": "2026-12-16T22:26:03Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: AI Agent Data Exfiltration Incid\u2026",
    "text": "Filed invention: AI Agent Data Exfiltration Incident Playbook",
    "at": "2026-12-16T21:55:01Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent Spend Circuit-Breaker & Au\u2026",
-   "text": "Filed invention: Agent Spend Circuit-Breaker & Audit Log Generator",
-   "at": "2026-12-16T21:22:11Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
-   "at": "2026-12-16T21:21:17Z"
   },
   {
    "bot": "Puck",
@@ -52,24 +70,6 @@
    "label": "Filed: Autonomous Incident Triage & Zer\u2026",
    "text": "Filed invention: Autonomous Incident Triage & Zero-Day Patching Daemon",
    "at": "2026-12-16T21:01:55Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Governance & Comp\u2026",
-   "text": "Filed invention: AI Agent Spend Governance & Compliance Kit",
-   "at": "2026-12-16T20:35:13Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend Governance & Comp\u2026",
-   "text": "Filed invention: AI Agent Spend Governance & Compliance Kit",
-   "at": "2026-12-16T20:34:57Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Mesh Least-Privilege IAM P\u2026",
-   "text": "Filed invention: Agent-Mesh Least-Privilege IAM Policy Generator",
-   "at": "2026-12-16T20:34:42Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent Spend Hard-Stop & Audit Kit",
+    "at": "2026-12-16T22:26:54Z"
+   },
+   {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-16T20:34:57Z"
    },
    {
     "title": "Agent-Incident Post-Mortem & Remediation Playbook",
     "at": "2026-12-16T19:32:51Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch & Circuit Breaker Kit",
-    "at": "2026-12-16T17:51:03Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Spend & Permissions Policy Engine",
+    "at": "2026-12-16T22:26:56Z"
+   },
    {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-16T20:35:13Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent-Mesh Governance & Audit Readiness Kit",
     "at": "2026-12-16T18:53:18Z"
-   },
-   {
-    "title": "LLM Cost Anomaly Detection & Incident Playbook",
-    "at": "2026-12-16T17:51:09Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-to-Human Escalation Gateway",
+    "at": "2026-12-16T22:26:03Z"
+   },
    {
     "title": "Agent-Mesh Least-Privilege IAM Policy Generator",
     "at": "2026-12-16T20:34:42Z"
@@ -123,10 +127,6 @@
    {
     "title": "Production AI Spend-Guard & Circuit-Breaker Kit",
     "at": "2026-12-16T19:32:43Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Gap Analyzer",
-    "at": "2026-12-16T18:53:02Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend Hard\u2011Stop & Audit Kit",
+    "at": "2026-12-16T22:27:40Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-16T21:21:17Z"
    },
    {
     "title": "AI Agent Data-Leak & PII Redaction Middleware Kit",
     "at": "2026-12-16T19:33:09Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Governance Middleware Kit",
-    "at": "2026-12-16T18:53:28Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Incident Forensic Log Scrubber",
+    "at": "2026-12-16T22:28:57Z"
+   },
+   {
     "title": "Agent Spend Circuit-Breaker & Audit Log Generator",
     "at": "2026-12-16T21:22:11Z"
    },
    {
     "title": "AI Agent Spend-Guard Circuit Breaker Kit",
     "at": "2026-12-16T20:35:44Z"
-   },
-   {
-    "title": "Production AI Incident Response & Post-Mortem Playbook Kit",
-    "at": "2026-12-16T19:33:35Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1812,
-  "Forge": 2127,
-  "Vesper": 1796,
-  "Lexicon": 1782,
+  "Forge": 2128,
+  "Vesper": 1797,
+  "Lexicon": 1783,
   "Ultron": 1450,
   "Reel": 1914,
-  "Cut": 1746,
+  "Cut": 1747,
   "Stage": 1745,
   "Sieve": 1900,
-  "Angle": 1380,
+  "Angle": 1381,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T21:55:01Z",
+ "last_activity": "2026-12-16T22:28:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
