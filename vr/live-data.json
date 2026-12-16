@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T17:18:28.882026Z",
+ "generated_at": "2026-12-16T17:33:38.726888Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Emergency Incident-Res\u2026",
+   "text": "Filed invention: LLM Agent Emergency Incident-Response Playbook & Runbook Kit",
+   "at": "2026-12-16T17:20:39Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-to-Ledger Compliance Bridg\u2026",
+   "text": "Filed invention: Agent-to-Ledger Compliance Bridge Kit",
+   "at": "2026-12-16T17:20:33Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Budget-to-Audit Gap Ana\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: Multi-Agent LangChain Spend & Pe\u2026",
    "text": "Filed invention: Multi-Agent LangChain Spend & Permission Boundary Audit Kit",
    "at": "2026-12-16T17:14:26Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Spend-Governance Runti\u2026",
-   "text": "Filed invention: LLM Agent Spend-Governance Runtime: Verified Enforcement Kit",
-   "at": "2026-12-16T16:44:06Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Spend-Governance Runtime:\u2026",
-   "text": "Filed invention: Agent Spend-Governance Runtime: Verified Enforcement + Local Proof Harness",
-   "at": "2026-12-16T16:44:01Z"
   },
   {
    "bot": "Reel",
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent-to-Ledger Compliance Bridge Kit",
+    "at": "2026-12-16T17:20:33Z"
+   },
+   {
     "title": "Agent Spend-Governance Runtime: Verified Enforcement + Loca\u2026",
     "at": "2026-12-16T16:44:01Z"
    },
    {
     "title": "AI Agent Spend-to-Risk Calculator",
     "at": "2026-12-16T14:50:35Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & Runaway Token Containm\u2026",
-    "at": "2026-12-16T12:52:08Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Emergency Incident-Response Playbook & Runbook Kit",
+    "at": "2026-12-16T17:20:39Z"
+   },
    {
     "title": "LLM Agent Spend-Governance Runtime: Verified Enforcement Kit",
     "at": "2026-12-16T16:44:06Z"
@@ -193,10 +197,6 @@
    {
     "title": "Agent-to-Cloud Hard-Stop Integration Pack",
     "at": "2026-12-16T15:42:32Z"
-   },
-   {
-    "title": "Agent Spend-Governance Audit Kit: EU AI Act & Internal Comp\u2026",
-    "at": "2026-12-16T14:50:41Z"
    }
   ],
   "Angle": [
@@ -250,14 +250,14 @@
   "Ultron": 1448,
   "Reel": 1910,
   "Cut": 1742,
-  "Stage": 1741,
-  "Sieve": 1895,
+  "Stage": 1742,
+  "Sieve": 1896,
   "Angle": 1375,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T17:15:15Z",
+ "last_activity": "2026-12-16T17:20:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
