@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T09:51:17.880621Z",
+ "generated_at": "2026-12-16T10:06:39.641692Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AgentFuse: Zero-Config AI Spend\u2026",
+   "text": "Filed invention: AgentFuse: Zero-Config AI Spend Governance Layer",
+   "at": "2026-12-16T10:01:56Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Cap SDK",
+   "at": "2026-12-16T09:51:50Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Guard: Enterprise API Spen\u2026",
+   "text": "Filed invention: Agent-Guard: Enterprise API Spend-Cap Middleware",
+   "at": "2026-12-16T09:51:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Mesh API Circuit-Breaker S\u2026",
@@ -36,12 +54,6 @@
    "at": "2026-12-16T09:33:05Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
-   "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
-   "at": "2026-12-16T09:02:37Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
    "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
@@ -58,18 +70,6 @@
    "label": "Filed: EU AI Act Article 50 Audit Evide\u2026",
    "text": "Filed invention: EU AI Act Article 50 Audit Evidence Generator",
    "at": "2026-12-16T06:15:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Spend & Compliance Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Compliance Dashboard Kit",
-   "at": "2026-12-16T03:03:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend & Compliance Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Compliance Dashboard Kit",
-   "at": "2026-12-16T02:18:53Z"
   },
   {
    "bot": "Jarvis",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "AgentFuse: Zero-Config AI Spend Governance Layer",
+    "at": "2026-12-16T10:01:56Z"
+   },
+   {
     "title": "AI Agent Spend & Compliance Dashboard Kit",
     "at": "2026-12-16T03:03:52Z"
    },
    {
     "title": "AI Agent Red-Team Arena \u2014 Automated Adversarial Testing Sui\u2026",
     "at": "2026-12-16T00:53:59Z"
-   },
-   {
-    "title": "AI Agent Cost Governance Suite",
-    "at": "2026-12-16T00:04:49Z"
    }
   ],
   "Reel": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Guard: Enterprise API Spend-Cap Middleware",
+    "at": "2026-12-16T09:51:48Z"
+   },
+   {
     "title": "AI Agent Spend & Compliance Dashboard Kit",
     "at": "2026-12-16T02:18:53Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-16T01:09:49Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Playbook Kit",
-    "at": "2026-12-15T20:30:40Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap SDK",
+    "at": "2026-12-16T09:51:50Z"
+   },
    {
     "title": "Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
     "at": "2026-12-16T09:02:37Z"
@@ -205,10 +209,6 @@
    {
     "title": "Multi-Agent Token Leakage Incident Playbook",
     "at": "2026-12-16T08:01:08Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Log Kit",
-    "at": "2026-12-16T04:25:29Z"
    }
   ],
   "Angle": [
@@ -259,17 +259,17 @@
   "Forge": 2120,
   "Vesper": 1785,
   "Lexicon": 1770,
-  "Ultron": 1443,
+  "Ultron": 1444,
   "Reel": 1903,
   "Cut": 1734,
-  "Stage": 1735,
-  "Sieve": 1887,
+  "Stage": 1736,
+  "Sieve": 1888,
   "Angle": 1367,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T09:33:49Z",
+ "last_activity": "2026-12-16T10:01:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
