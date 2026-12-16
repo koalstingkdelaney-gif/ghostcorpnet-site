@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T10:52:07.671394Z",
+ "generated_at": "2026-12-16T11:07:14.916570Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Production AI Agent Circuit-Breaker & Cost-Control SDK",
+   "at": "2026-12-16T10:53:14Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend-Cap Calculator",
+   "text": "Filed invention: AI Agent Spend-Cap Calculator",
+   "at": "2026-12-16T10:53:06Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Production AI Agent Circuit-Breaker SDK",
+   "at": "2026-12-16T10:53:02Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Fleet Token Ledger & Charg\u2026",
@@ -52,24 +70,6 @@
    "label": "Filed: Multi-Agent LLM Token Leak & PII\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
    "at": "2026-12-16T10:22:01Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Cap SDK",
-   "at": "2026-12-16T09:51:50Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Guard: Enterprise API Spen\u2026",
-   "text": "Filed invention: Agent-Guard: Enterprise API Spend-Cap Middleware",
-   "at": "2026-12-16T09:51:48Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
-   "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
-   "at": "2026-12-16T09:02:27Z"
   },
   {
    "bot": "Jarvis",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "Production AI Agent Circuit-Breaker SDK",
+    "at": "2026-12-16T10:53:02Z"
+   },
+   {
     "title": "Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
     "at": "2026-12-16T09:02:27Z"
    },
    {
     "title": "Agent Mesh Spend-Cap Guard Script",
     "at": "2026-12-16T08:00:56Z"
-   },
-   {
-    "title": "GhostCorpNet Autonomous Spend Guard Free Tier Directory",
-    "at": "2026-12-16T06:51:07Z"
    }
   ],
   "Cut": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend-Cap Calculator",
+    "at": "2026-12-16T10:53:06Z"
+   },
+   {
     "title": "Agent-Guard: Enterprise API Spend-Cap Middleware",
     "at": "2026-12-16T09:51:48Z"
    },
    {
     "title": "AI Agent Spend & Compliance Dashboard Kit",
     "at": "2026-12-16T02:18:53Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-16T01:09:49Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Production AI Agent Circuit-Breaker & Cost-Control SDK",
+    "at": "2026-12-16T10:53:14Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap SDK",
     "at": "2026-12-16T09:51:50Z"
@@ -205,10 +209,6 @@
    {
     "title": "Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
     "at": "2026-12-16T09:02:37Z"
-   },
-   {
-    "title": "Multi-Agent Token Leakage Incident Playbook",
-    "at": "2026-12-16T08:01:08Z"
    }
   ],
   "Angle": [
@@ -260,16 +260,16 @@
   "Vesper": 1786,
   "Lexicon": 1771,
   "Ultron": 1445,
-  "Reel": 1903,
+  "Reel": 1904,
   "Cut": 1735,
-  "Stage": 1736,
-  "Sieve": 1888,
+  "Stage": 1737,
+  "Sieve": 1889,
   "Angle": 1368,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T10:44:26Z",
+ "last_activity": "2026-12-16T10:53:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
