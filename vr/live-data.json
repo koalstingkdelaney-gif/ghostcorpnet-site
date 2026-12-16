@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T12:03:55.624677Z",
+ "generated_at": "2026-12-16T12:19:04.920867Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -70,12 +70,6 @@
    "label": "Filed: Multi-Agent LLM Token Leak & PII\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
    "at": "2026-12-16T10:22:01Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to pushbuild.com",
-   "text": "Sent pitch to pushbuild.com",
-   "at": "2026-12-16T00:06:05.740082Z"
   }
  ],
  "outputs": {
