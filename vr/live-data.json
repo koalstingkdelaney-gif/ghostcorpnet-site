@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T03:02:36.371604Z",
+ "generated_at": "2026-12-16T03:17:46.618779Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Spend & Compliance Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Dashboard Kit",
+   "at": "2026-12-16T03:03:52Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response & Aud\u2026",
    "text": "Filed invention: AI Agent Incident Response & Audit Toolkit",
    "at": "2026-12-16T01:41:31Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Red-Team Arena \u2014 Automa\u2026",
-   "text": "Filed invention: AI Agent Red-Team Arena \u2014 Automated Adversarial Testing Suite",
-   "at": "2026-12-16T00:53:59Z"
   },
   {
    "bot": "Angle",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Spend & Compliance Dashboard Kit",
+    "at": "2026-12-16T03:03:52Z"
+   },
+   {
     "title": "AI Agent Red-Team Arena \u2014 Automated Adversarial Testing Sui\u2026",
     "at": "2026-12-16T00:53:59Z"
    },
    {
     "title": "AI Agent Cost Governance Suite",
     "at": "2026-12-16T00:04:49Z"
-   },
-   {
-    "title": "AI Agent Cost Governance Suite \u2014 Hard-Limit Enforcement & A\u2026",
-    "at": "2026-12-15T23:18:59Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 2116,
   "Vesper": 1784,
   "Lexicon": 1768,
-  "Ultron": 1442,
+  "Ultron": 1443,
   "Reel": 1899,
   "Cut": 1732,
   "Stage": 1735,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T02:35:10Z",
+ "last_activity": "2026-12-16T03:03:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
