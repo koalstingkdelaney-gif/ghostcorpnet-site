@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T15:55:24.780187Z",
+ "generated_at": "2026-12-16T16:10:33.847702Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Spend-Governance Runtime:\u2026",
+   "text": "Filed invention: Agent Spend-Governance Runtime: Verified Enforcement + Local Proof Harness",
+   "at": "2026-12-16T15:56:14Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-to-Cloud Hard-Stop Integra\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Spend-to-Risk Calculator",
    "text": "Filed invention: AI Agent Spend-to-Risk Calculator",
    "at": "2026-12-16T14:50:35Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Fleet Cost Governor: Multi\u2026",
-   "text": "Filed invention: Agent Fleet Cost Governor: Multi-Agent Budget Orchestration Platform",
-   "at": "2026-12-16T14:27:37Z"
   },
   {
    "bot": "Forge",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Spend-Governance Runtime: Verified Enforcement + Loca\u2026",
+    "at": "2026-12-16T15:56:14Z"
+   },
+   {
     "title": "Agent Fleet Cost Governor: Multi-Agent Budget Orchestration\u2026",
     "at": "2026-12-16T14:27:37Z"
    },
    {
     "title": "Agent Fleet Token Ledger & Chargeback Engine",
     "at": "2026-12-16T10:44:26Z"
-   },
-   {
-    "title": "AgentFuse: Zero-Config AI Spend Governance Layer",
-    "at": "2026-12-16T10:01:56Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2123,
   "Vesper": 1791,
   "Lexicon": 1776,
-  "Ultron": 1446,
+  "Ultron": 1447,
   "Reel": 1909,
   "Cut": 1740,
   "Stage": 1740,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T15:42:32Z",
+ "last_activity": "2026-12-16T15:56:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
