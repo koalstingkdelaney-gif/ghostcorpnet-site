@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T21:17:13.665432Z",
+ "generated_at": "2026-12-16T21:33:31.986012Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent Spend Circuit-Breaker & Au\u2026",
+   "text": "Filed invention: Agent Spend Circuit-Breaker & Audit Log Generator",
+   "at": "2026-12-16T21:22:11Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
+   "at": "2026-12-16T21:21:17Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Generator",
+   "at": "2026-12-16T21:19:56Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Permission Lifecycle Ma\u2026",
@@ -28,12 +46,6 @@
    "label": "Filed: Autonomous Incident Triage & Zer\u2026",
    "text": "Filed invention: Autonomous Incident Triage & Zero-Day Patching Daemon",
    "at": "2026-12-16T21:01:55Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend-Guard Circuit Bre\u2026",
-   "text": "Filed invention: AI Agent Spend-Guard Circuit Breaker Kit",
-   "at": "2026-12-16T20:35:44Z"
   },
   {
    "bot": "Vesper",
@@ -54,26 +66,18 @@
    "at": "2026-12-16T20:34:42Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Compliance & Audit Read\u2026",
-   "text": "Filed invention: AI Agent Compliance & Audit Readiness Toolkit",
-   "at": "2026-12-16T20:34:39Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Token-Usage Audit & For\u2026",
    "text": "Filed invention: AI Agent Token-Usage Audit & Forecasting Dashboard",
    "at": "2026-12-16T20:04:19Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Data-Leak & PII Redacti\u2026",
-   "text": "Filed invention: AI Agent Data-Leak & PII Redaction Middleware Kit",
-   "at": "2026-12-16T19:33:09Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act Article 50 Transparency Audit Generator",
+    "at": "2026-12-16T21:19:56Z"
+   },
    {
     "title": "AI Agent Compliance & Audit Readiness Toolkit",
     "at": "2026-12-16T20:34:39Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act Article 50 Transparency Evidence Kit",
     "at": "2026-12-16T19:32:08Z"
-   },
-   {
-    "title": "Autonomous AI Agent Hallucination Insurance & Incident Post\u2026",
-    "at": "2026-12-16T17:50:51Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Runbook Kit",
+    "at": "2026-12-16T21:21:17Z"
+   },
+   {
     "title": "AI Agent Data-Leak & PII Redaction Middleware Kit",
     "at": "2026-12-16T19:33:09Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Governance Middleware Kit",
     "at": "2026-12-16T18:53:28Z"
-   },
-   {
-    "title": "AI Agent Token Budget Enforcement & Hard-Stop Kit",
-    "at": "2026-12-16T17:51:16Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent Spend Circuit-Breaker & Audit Log Generator",
+    "at": "2026-12-16T21:22:11Z"
+   },
+   {
     "title": "AI Agent Spend-Guard Circuit Breaker Kit",
     "at": "2026-12-16T20:35:44Z"
    },
    {
     "title": "Production AI Incident Response & Post-Mortem Playbook Kit",
     "at": "2026-12-16T19:33:35Z"
-   },
-   {
-    "title": "AI Agent Production-Safety Circuit-Breaker Kit",
-    "at": "2026-12-16T18:53:39Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1811,
+  "Puck": 1812,
   "Forge": 2127,
   "Vesper": 1796,
   "Lexicon": 1782,
   "Ultron": 1450,
   "Reel": 1914,
-  "Cut": 1745,
+  "Cut": 1746,
   "Stage": 1744,
   "Sieve": 1900,
-  "Angle": 1379,
+  "Angle": 1380,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T21:08:54Z",
+ "last_activity": "2026-12-16T21:22:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
