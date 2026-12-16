@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T06:50:25.299012Z",
+ "generated_at": "2026-12-16T07:05:36.302486Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: GhostCorpNet Autonomous Spend Gu\u2026",
+   "text": "Filed invention: GhostCorpNet Autonomous Spend Guard Free Tier Directory",
+   "at": "2026-12-16T06:51:07Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 50 Audit Evide\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Incident Response & Aud\u2026",
    "text": "Filed invention: AI Agent Incident Response & Audit Log Kit",
    "at": "2026-12-16T04:25:29Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit",
-   "at": "2026-12-16T04:23:49Z"
   },
   {
    "bot": "Forge",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "GhostCorpNet Autonomous Spend Guard Free Tier Directory",
+    "at": "2026-12-16T06:51:07Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Playbook Kit",
     "at": "2026-12-16T04:23:49Z"
    },
    {
     "title": "AI Agent Incident Response Runbook",
     "at": "2026-12-15T22:05:15Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Cap Hard Enforcement Kit",
-    "at": "2026-12-15T17:57:01Z"
    }
   ],
   "Cut": [
@@ -260,7 +260,7 @@
   "Vesper": 1785,
   "Lexicon": 1768,
   "Ultron": 1443,
-  "Reel": 1900,
+  "Reel": 1901,
   "Cut": 1732,
   "Stage": 1735,
   "Sieve": 1885,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T06:15:39Z",
+ "last_activity": "2026-12-16T06:51:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
