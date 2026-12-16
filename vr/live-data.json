@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T02:13:27.947684Z",
+ "generated_at": "2026-12-16T02:28:35.852271Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Compliance Dash\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Dashboard Kit",
+   "at": "2026-12-16T02:18:53Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: AI Agent Cost-Cap & Alerting Mid\u2026",
    "text": "Filed invention: AI Agent Cost-Cap & Alerting Middleware",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response & Aud\u2026",
    "text": "Filed invention: AI Agent Incident Response & Audit Toolkit",
    "at": "2026-12-16T01:41:31Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-16T01:09:49Z"
   },
   {
    "bot": "Ultron",
@@ -185,16 +185,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Compliance Dashboard Kit",
+    "at": "2026-12-16T02:18:53Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-16T01:09:49Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Playbook Kit",
     "at": "2026-12-15T20:30:40Z"
-   },
-   {
-    "title": "AI Agent Autonomous Guardrail & Hard-Limit Kit",
-    "at": "2026-12-15T19:37:25Z"
    }
   ],
   "Sieve": [
@@ -262,14 +262,14 @@
   "Ultron": 1442,
   "Reel": 1899,
   "Cut": 1732,
-  "Stage": 1734,
+  "Stage": 1735,
   "Sieve": 1884,
   "Angle": 1365,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T01:41:57Z",
+ "last_activity": "2026-12-16T02:18:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
