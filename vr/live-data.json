@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T18:49:32.115260Z",
+ "generated_at": "2026-12-16T19:04:41.128852Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Production-Safety Circu\u2026",
+   "text": "Filed invention: AI Agent Production-Safety Circuit-Breaker Kit",
+   "at": "2026-12-16T18:53:39Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Cost-Governa\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Governance Middleware Kit",
+   "at": "2026-12-16T18:53:28Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Mesh Governance & Audit Re\u2026",
+   "text": "Filed invention: Agent-Mesh Governance & Audit Readiness Kit",
+   "at": "2026-12-16T18:53:18Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Compliance Readiness Ga\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Gap Analyzer",
+   "at": "2026-12-16T18:53:02Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
@@ -30,34 +54,10 @@
    "at": "2026-12-16T18:22:24Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Runaway Financial Loss For\u2026",
-   "text": "Filed invention: Agent-Runaway Financial Loss Forensic Audit Kit",
-   "at": "2026-12-16T17:51:28Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Token Budget Enforcemen\u2026",
-   "text": "Filed invention: AI Agent Token Budget Enforcement & Hard-Stop Kit",
-   "at": "2026-12-16T17:51:16Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Cost Anomaly Detection & Inc\u2026",
-   "text": "Filed invention: LLM Cost Anomaly Detection & Incident Playbook",
-   "at": "2026-12-16T17:51:09Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
    "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit Breaker Kit",
    "at": "2026-12-16T17:51:03Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Transparency & Audit-L\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Audit-Logging Middleware Kit",
-   "at": "2026-12-16T17:50:57Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent-Mesh Governance & Audit Readiness Kit",
+    "at": "2026-12-16T18:53:18Z"
+   },
+   {
     "title": "LLM Cost Anomaly Detection & Incident Playbook",
     "at": "2026-12-16T17:51:09Z"
    },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-16T17:14:56Z"
-   },
-   {
-    "title": "LLM Token Cost Overrun Emergency Response Playbook",
-    "at": "2026-12-16T16:13:00Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Compliance Readiness Gap Analyzer",
+    "at": "2026-12-16T18:53:02Z"
+   },
    {
     "title": "EU AI Act Transparency & Audit-Logging Middleware Kit",
     "at": "2026-12-16T17:50:57Z"
@@ -123,10 +127,6 @@
    {
     "title": "Multi-Agent LangChain Spend & Permission Boundary Audit Kit",
     "at": "2026-12-16T17:14:26Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-16T16:12:48Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Cost-Governance Middleware Kit",
+    "at": "2026-12-16T18:53:28Z"
+   },
+   {
     "title": "AI Agent Token Budget Enforcement & Hard-Stop Kit",
     "at": "2026-12-16T17:51:16Z"
    },
    {
     "title": "LLM Agent Spend-Ceiling Middleware Kit",
     "at": "2026-12-16T17:15:06Z"
-   },
-   {
-    "title": "LLM Agent Drift & Cost Exposure Audit Suite",
-    "at": "2026-12-16T16:13:07Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Production-Safety Circuit-Breaker Kit",
+    "at": "2026-12-16T18:53:39Z"
+   },
+   {
     "title": "Agent-Runaway Financial Loss Forensic Audit Kit",
     "at": "2026-12-16T17:51:28Z"
    },
    {
     "title": "AI Agent Budget-to-Audit Gap Analyzer",
     "at": "2026-12-16T17:15:15Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Cap & Audit Trail Middleware",
-    "at": "2026-12-16T16:13:23Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1809,
   "Forge": 2125,
-  "Vesper": 1794,
-  "Lexicon": 1779,
+  "Vesper": 1795,
+  "Lexicon": 1780,
   "Ultron": 1448,
   "Reel": 1911,
-  "Cut": 1743,
+  "Cut": 1744,
   "Stage": 1743,
   "Sieve": 1897,
-  "Angle": 1376,
+  "Angle": 1377,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T18:22:37Z",
+ "last_activity": "2026-12-16T18:53:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
