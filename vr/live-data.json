@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T06:04:46.467937Z",
+ "generated_at": "2026-12-16T06:20:03.385104Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 50 Audit Evide\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Audit Evidence Generator",
+   "at": "2026-12-16T06:15:39Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 50 Agent Trans\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Spend & Compliance Dash\u2026",
    "text": "Filed invention: AI Agent Spend & Compliance Dashboard Kit",
    "at": "2026-12-16T03:03:52Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook",
-   "at": "2026-12-16T02:35:10Z"
   },
   {
    "bot": "Stage",
@@ -115,16 +115,16 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Article 50 Audit Evidence Generator",
+    "at": "2026-12-16T06:15:39Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook",
     "at": "2026-12-16T02:35:10Z"
    },
    {
     "title": "EU AI Act Article 50 AI Agent Compliance Checklist",
     "at": "2026-12-16T00:32:49Z"
-   },
-   {
-    "title": "AI Spend Guard Playbook",
-    "at": "2026-12-15T22:39:10Z"
    }
   ],
   "Lexicon": [
@@ -257,7 +257,7 @@
  "totals": {
   "Puck": 1803,
   "Forge": 2117,
-  "Vesper": 1784,
+  "Vesper": 1785,
   "Lexicon": 1768,
   "Ultron": 1443,
   "Reel": 1900,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T04:57:22Z",
+ "last_activity": "2026-12-16T06:15:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
