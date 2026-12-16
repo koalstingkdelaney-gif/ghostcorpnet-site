@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T17:11:10.520229Z",
+ "generated_at": "2026-12-16T17:18:28.882026Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Budget-to-Audit Gap Ana\u2026",
+   "text": "Filed invention: AI Agent Budget-to-Audit Gap Analyzer",
+   "at": "2026-12-16T17:15:15Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Spend-Ceiling Middlewa\u2026",
+   "text": "Filed invention: LLM Agent Spend-Ceiling Middleware Kit",
+   "at": "2026-12-16T17:15:06Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
+   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
+   "at": "2026-12-16T17:14:56Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Multi-Agent LangChain Spend & Pe\u2026",
+   "text": "Filed invention: Multi-Agent LangChain Spend & Permission Boundary Audit Kit",
+   "at": "2026-12-16T17:14:26Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Spend-Governance Runti\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-16T16:41:22Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Spend-Cap & Aud\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Cap & Audit Trail Middleware",
-   "at": "2026-12-16T16:13:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Drift & Cost Exposure\u2026",
-   "text": "Filed invention: LLM Agent Drift & Cost Exposure Audit Suite",
-   "at": "2026-12-16T16:13:07Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Token Cost Overrun Emergency\u2026",
-   "text": "Filed invention: LLM Token Cost Overrun Emergency Response Playbook",
-   "at": "2026-12-16T16:13:00Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Production-Grade Agent Circuit-B\u2026",
    "text": "Filed invention: Production-Grade Agent Circuit-Breaker & Cost-Ceiling Middleware",
    "at": "2026-12-16T16:12:55Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-16T16:12:48Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend-Exposure Calculator",
+    "at": "2026-12-16T17:14:56Z"
+   },
+   {
     "title": "LLM Token Cost Overrun Emergency Response Playbook",
     "at": "2026-12-16T16:13:00Z"
    },
    {
     "title": "Agent-to-Cloud Financial Exposure Estimator",
     "at": "2026-12-16T15:21:28Z"
-   },
-   {
-    "title": "Autonomous Agent Token Budget Governor Kit",
-    "at": "2026-12-16T14:19:16Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Multi-Agent LangChain Spend & Permission Boundary Audit Kit",
+    "at": "2026-12-16T17:14:26Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-16T16:12:48Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent Incident Response & Recovery Playbook: EU AI Act Edit\u2026",
     "at": "2026-12-16T15:21:02Z"
-   },
-   {
-    "title": "Autonomous Agent API Cost-Circuit Breaker Middleware",
-    "at": "2026-12-16T14:18:59Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Agent Spend-Ceiling Middleware Kit",
+    "at": "2026-12-16T17:15:06Z"
+   },
+   {
     "title": "LLM Agent Drift & Cost Exposure Audit Suite",
     "at": "2026-12-16T16:13:07Z"
    },
    {
     "title": "Agent Spend-Governance Audit Kit: EU AI Act & Internal Comp\u2026",
     "at": "2026-12-16T15:21:57Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch Decorator Suite",
-    "at": "2026-12-16T14:19:23Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Budget-to-Audit Gap Analyzer",
+    "at": "2026-12-16T17:15:15Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Cap & Audit Trail Middleware",
     "at": "2026-12-16T16:13:23Z"
    },
    {
     "title": "Autonomous Agent Spend-Guard & Hard-Limit Middleware Bundle",
     "at": "2026-12-16T15:22:15Z"
-   },
-   {
-    "title": "Autonomous Agent API Circuit Breaker: Production Middleware\u2026",
-    "at": "2026-12-16T14:19:42Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1808,
   "Forge": 2124,
-  "Vesper": 1792,
-  "Lexicon": 1777,
+  "Vesper": 1793,
+  "Lexicon": 1778,
   "Ultron": 1448,
   "Reel": 1910,
-  "Cut": 1741,
+  "Cut": 1742,
   "Stage": 1741,
   "Sieve": 1895,
-  "Angle": 1374,
+  "Angle": 1375,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T16:44:06Z",
+ "last_activity": "2026-12-16T17:15:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
