@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T14:15:41.143931Z",
+ "generated_at": "2026-12-16T14:30:53.080223Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,48 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Fleet Cost Governor: Multi\u2026",
+   "text": "Filed invention: Agent Fleet Cost Governor: Multi-Agent Budget Orchestration Platform",
+   "at": "2026-12-16T14:27:37Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent API Circuit Bre\u2026",
+   "text": "Filed invention: Autonomous Agent API Circuit Breaker: Production Middleware SDK",
+   "at": "2026-12-16T14:19:42Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Kill-Switch Dec\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch Decorator Suite",
+   "at": "2026-12-16T14:19:23Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Token Budget Go\u2026",
+   "text": "Filed invention: Autonomous Agent Token Budget Governor Kit",
+   "at": "2026-12-16T14:19:16Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Execution Guard\u2026",
+   "text": "Filed invention: Autonomous Agent Execution Guard: Python Decorator SDK",
+   "at": "2026-12-16T14:19:10Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent API Cost-Circui\u2026",
+   "text": "Filed invention: Autonomous Agent API Cost-Circuit Breaker Middleware",
+   "at": "2026-12-16T14:18:59Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Kill-Switch Mid\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch Middleware: Python SDK",
+   "at": "2026-12-16T14:18:51Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent API Cost-Exposure Calcu\u2026",
@@ -24,56 +66,18 @@
    "at": "2026-12-16T13:48:02Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Multi-Agent Runaway Spend & API\u2026",
-   "text": "Filed invention: Multi-Agent Runaway Spend & API Cost Circuit-Breaker Kit",
-   "at": "2026-12-16T13:16:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Audit Log Kit",
-   "at": "2026-12-16T13:16:44Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Audit & Cost-Co\u2026",
-   "text": "Filed invention: Autonomous Agent Audit & Cost-Control Runbook",
-   "at": "2026-12-16T13:16:29Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50: Agent Logg\u2026",
-   "text": "Filed invention: EU AI Act Article 50: Agent Logging & Transparency Compliance Kit",
-   "at": "2026-12-16T13:16:03Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Incident-Respon\u2026",
    "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Containment Playbook",
    "at": "2026-12-16T12:52:08Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AgentFuse SQLite State-Store Ext\u2026",
-   "text": "Filed invention: AgentFuse SQLite State-Store Extension",
-   "at": "2026-12-16T12:21:11Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
-   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
-   "at": "2026-12-16T12:21:00Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Fleet Token Ledger & Charg\u2026",
-   "text": "Filed invention: Agent Fleet Token Ledger & Chargeback Engine",
-   "at": "2026-12-16T10:44:26Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous Agent Kill-Switch Middleware: Python SDK",
+    "at": "2026-12-16T14:18:51Z"
+   },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-16T12:21:00Z"
@@ -81,13 +85,13 @@
    {
     "title": "Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
     "at": "2026-12-16T10:22:01Z"
-   },
-   {
-    "title": "Autonomous Agent Permission Matrix & Guardrail Kit",
-    "at": "2026-12-16T08:31:21Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Execution Guard: Python Decorator SDK",
+    "at": "2026-12-16T14:19:10Z"
+   },
    {
     "title": "AgentFuse SQLite State-Store Extension",
     "at": "2026-12-16T12:21:11Z"
@@ -95,13 +99,13 @@
    {
     "title": "Agent-Ops Multi-Cloud Cost Spike Incident Response Playbook",
     "at": "2026-12-16T10:22:15Z"
-   },
-   {
-    "title": "Multi-Agent LLM Spend Cap & Circuit-Breaker SDK",
-    "at": "2026-12-16T09:33:15Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Token Budget Governor Kit",
+    "at": "2026-12-16T14:19:16Z"
+   },
    {
     "title": "Autonomous Agent Audit & Cost-Control Runbook",
     "at": "2026-12-16T13:16:29Z"
@@ -109,13 +113,13 @@
    {
     "title": "AgentFuse SQLite State-Store Extension",
     "at": "2026-12-16T12:21:19Z"
-   },
-   {
-    "title": "Autonomous Agent Cost-Governance Policy Template Pack",
-    "at": "2026-12-16T11:23:46Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous Agent API Cost-Circuit Breaker Middleware",
+    "at": "2026-12-16T14:18:59Z"
+   },
    {
     "title": "EU AI Act Article 50: Agent Logging & Transparency Complian\u2026",
     "at": "2026-12-16T13:16:03Z"
@@ -123,13 +127,13 @@
    {
     "title": "AgentFuse Enterprise: LLM Spend-Guard & Audit Suite",
     "at": "2026-12-16T12:21:04Z"
-   },
-   {
-    "title": "EU AI Act Article 50: Automated System Categorization & Com\u2026",
-    "at": "2026-12-16T11:23:37Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Agent Fleet Cost Governor: Multi-Agent Budget Orchestration\u2026",
+    "at": "2026-12-16T14:27:37Z"
+   },
    {
     "title": "Agent Fleet Token Ledger & Chargeback Engine",
     "at": "2026-12-16T10:44:26Z"
@@ -137,10 +141,6 @@
    {
     "title": "AgentFuse: Zero-Config AI Spend Governance Layer",
     "at": "2026-12-16T10:01:56Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Dashboard Kit",
-    "at": "2026-12-16T03:03:52Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous Agent Kill-Switch Decorator Suite",
+    "at": "2026-12-16T14:19:23Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response & Audit Log Kit",
     "at": "2026-12-16T13:16:44Z"
    },
    {
     "title": "AgentFuse SQLite State-Store Bundle",
     "at": "2026-12-16T12:21:26Z"
-   },
-   {
-    "title": "Autonomous Agent Circuit-Breaker & Cost-Control SDK",
-    "at": "2026-12-16T11:23:56Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent API Circuit Breaker: Production Middleware\u2026",
+    "at": "2026-12-16T14:19:42Z"
+   },
+   {
     "title": "Multi-Agent Runaway Spend & API Cost Circuit-Breaker Kit",
     "at": "2026-12-16T13:16:58Z"
    },
    {
     "title": "AgentFuse Enterprise: SQLite-Backed Token Guardrail Kit",
     "at": "2026-12-16T12:21:38Z"
-   },
-   {
-    "title": "AgentFuse: Production Circuit-Breaker SDK",
-    "at": "2026-12-16T11:24:04Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1806,
-  "Forge": 2122,
-  "Vesper": 1789,
-  "Lexicon": 1774,
-  "Ultron": 1445,
+  "Puck": 1807,
+  "Forge": 2123,
+  "Vesper": 1790,
+  "Lexicon": 1775,
+  "Ultron": 1446,
   "Reel": 1907,
-  "Cut": 1738,
+  "Cut": 1739,
   "Stage": 1739,
   "Sieve": 1892,
-  "Angle": 1371,
+  "Angle": 1372,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T13:48:22Z",
+ "last_activity": "2026-12-16T14:27:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
