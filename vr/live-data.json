@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-15T23:48:03.591395Z",
+ "generated_at": "2026-12-16T00:03:12.047844Z",
  "metrics": {
   "leads_total": 25115,
-  "leads_today": 71,
+  "leads_today": 0,
   "ideas_built": 440,
   "ideas_total": 613,
   "outreach_sent_total": 1256,
-  "outreach_sent_today": 26,
+  "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook \u2013 Automated Log Analysis & Forensics Toolkit",
+   "at": "2026-12-15T23:49:38Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Weller's Heating and Cooling",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Spend Guard Playbook",
    "text": "Filed invention: AI Spend Guard Playbook",
    "at": "2026-12-15T22:39:10Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend Governance Kit \u2014\u2026",
-   "text": "Filed invention: AI Agent Spend Governance Kit \u2014 Hard-Limit Enforcement for Autonomous Workloads",
-   "at": "2026-12-15T22:38:47Z"
   },
   {
    "bot": "Lexicon",
@@ -82,12 +82,6 @@
    "label": "Sent pitch to toolinsidr.com",
    "text": "Sent pitch to toolinsidr.com",
    "at": "2026-12-15T14:41:40.414398Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261215-032",
-   "text": "Filed lead brief LD-20261215-032",
-   "at": "2026-12-15T14:19:52.346354Z"
   }
  ],
  "outputs": {
@@ -107,16 +101,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Playbook \u2013 Automated Log Analysi\u2026",
+    "at": "2026-12-15T23:49:38Z"
+   },
+   {
     "title": "AI Agent Spend Governance Kit \u2014 Hard-Limit Enforcement for\u2026",
     "at": "2026-12-15T22:38:47Z"
    },
    {
     "title": "AI Agent Spend & Compliance Ledger",
     "at": "2026-12-15T19:36:37Z"
-   },
-   {
-    "title": "Autonomous Agent Fallback & Redundancy Architect Kit",
-    "at": "2026-12-15T17:38:34Z"
    }
   ],
   "Vesper": [
@@ -258,25 +252,11 @@
     "title": "Pitch to theprodromitiscompanies.com",
     "at": "2026-12-15T14:41:34.340426Z"
    }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261215-032",
-    "at": "2026-12-15T14:19:52.346354Z"
-   },
-   {
-    "title": "Brief LD-20261215-031",
-    "at": "2026-12-15T14:19:52.346354Z"
-   },
-   {
-    "title": "Brief LD-20261215-030",
-    "at": "2026-12-15T14:19:52.346354Z"
-   }
   ]
  },
  "totals": {
   "Puck": 1801,
-  "Forge": 2113,
+  "Forge": 2114,
   "Vesper": 1782,
   "Lexicon": 1767,
   "Ultron": 1440,
@@ -289,7 +269,7 @@
   "Jarvis": 1256,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T23:26:39Z",
+ "last_activity": "2026-12-15T23:49:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
