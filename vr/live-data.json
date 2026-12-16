@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T00:18:20.119939Z",
+ "generated_at": "2026-12-16T00:42:42.753334Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Spend & Incident Response Toolkit \u2014 Three-Tier Gumroad Pack",
+   "at": "2026-12-16T00:34:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 50 AI Agent Co\u2026",
+   "text": "Filed invention: EU AI Act Article 50 AI Agent Compliance Checklist",
+   "at": "2026-12-16T00:32:49Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
+   "at": "2026-12-16T00:31:03Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Technical Documentation Generator",
+   "at": "2026-12-16T00:30:42Z"
+  },
   {
    "bot": "Jarvis",
    "label": "Sent pitch to pushbuild.com",
@@ -24,12 +48,6 @@
    "at": "2026-12-16T00:04:49Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook \u2013 Automated Log Analysis & Forensics Toolkit",
-   "at": "2026-12-15T23:49:38Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Weller's Heating and Cooling",
    "text": "Filed lead: Weller's Heating and Cooling",
@@ -40,24 +58,6 @@
    "label": "Filed: AI Agent Spend Guard Kit \u2013 Hard\u2011\u2026",
    "text": "Filed invention: AI Agent Spend Guard Kit \u2013 Hard\u2011Limit Enforcement for Autonomous Workloads",
    "at": "2026-12-15T22:40:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Spend Guard Playbook",
-   "text": "Filed invention: AI Spend Guard Playbook",
-   "at": "2026-12-15T22:39:10Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit",
-   "at": "2026-12-15T22:38:22Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Guard Kit",
-   "text": "Filed invention: AI Agent Spend Guard Kit",
-   "at": "2026-12-15T22:06:28Z"
   },
   {
    "bot": "Reel",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Runbook Kit",
+    "at": "2026-12-16T00:31:03Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook \u2013 Automated Log Analysi\u2026",
     "at": "2026-12-15T23:49:38Z"
    },
    {
     "title": "AI Agent Spend Governance Kit \u2014 Hard-Limit Enforcement for\u2026",
     "at": "2026-12-15T22:38:47Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Ledger",
-    "at": "2026-12-15T19:36:37Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 50 AI Agent Compliance Checklist",
+    "at": "2026-12-16T00:32:49Z"
+   },
    {
     "title": "AI Spend Guard Playbook",
     "at": "2026-12-15T22:39:10Z"
@@ -121,13 +125,13 @@
    {
     "title": "LLM Shadow-Spend Discovery Script",
     "at": "2026-12-15T18:30:05Z"
-   },
-   {
-    "title": "Production AI Agent Cost Runaway Incident Playbook",
-    "at": "2026-12-15T17:38:44Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50 Technical Documentation Generator",
+    "at": "2026-12-16T00:30:42Z"
+   },
    {
     "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
     "at": "2026-12-15T22:38:22Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Article 50 Compliance Playbook Kit",
     "at": "2026-12-15T21:43:22Z"
-   },
-   {
-    "title": "AI Agent Spend & Permissions Audit Kit",
-    "at": "2026-12-15T19:36:32Z"
    }
   ],
   "Ultron": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend & Incident Response Toolkit \u2014 Three-Tier Gum\u2026",
+    "at": "2026-12-16T00:34:31Z"
+   },
+   {
     "title": "AI Agent Spend Guard Kit",
     "at": "2026-12-15T22:06:28Z"
    },
    {
     "title": "Autonomous Agent Spend-Governance Audit Framework",
     "at": "2026-12-15T17:08:09Z"
-   },
-   {
-    "title": "Autonomous Agent \"Circuit Breaker\" Python Library",
-    "at": "2026-12-15T16:03:36Z"
    }
   ],
   "Dork Scouts": [
@@ -256,20 +256,20 @@
  },
  "totals": {
   "Puck": 1801,
-  "Forge": 2114,
-  "Vesper": 1782,
-  "Lexicon": 1767,
+  "Forge": 2115,
+  "Vesper": 1783,
+  "Lexicon": 1768,
   "Ultron": 1441,
   "Reel": 1899,
   "Cut": 1732,
   "Stage": 1733,
   "Sieve": 1884,
-  "Angle": 1364,
+  "Angle": 1365,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T00:06:05.740082Z",
+ "last_activity": "2026-12-16T00:34:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
