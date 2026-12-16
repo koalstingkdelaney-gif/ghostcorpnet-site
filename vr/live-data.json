@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T16:40:52.296918Z",
+ "generated_at": "2026-12-16T16:56:01.324696Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Spend-Governance Runti\u2026",
+   "text": "Filed invention: LLM Agent Spend-Governance Runtime: Verified Enforcement Kit",
+   "at": "2026-12-16T16:44:06Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Spend-Governance Runtime:\u2026",
+   "text": "Filed invention: Agent Spend-Governance Runtime: Verified Enforcement + Local Proof Harness",
+   "at": "2026-12-16T16:44:01Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Cost-Ceiling Middlewar\u2026",
+   "text": "Filed invention: LLM Agent Cost-Ceiling Middleware Kit",
+   "at": "2026-12-16T16:43:56Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Canary Token &\u2026",
+   "text": "Filed invention: Autonomous Agent Canary Token & Silent Exfiltration Interceptor",
+   "at": "2026-12-16T16:41:22Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Spend-Cap & Aud\u2026",
@@ -46,30 +70,6 @@
    "label": "Filed: AI Agent Incident Post-Mortem &\u2026",
    "text": "Filed invention: AI Agent Incident Post-Mortem & Liability Playbook",
    "at": "2026-12-16T16:12:44Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Spend-Governance Runtime:\u2026",
-   "text": "Filed invention: Agent Spend-Governance Runtime: Verified Enforcement + Local Proof Harness",
-   "at": "2026-12-16T15:56:14Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-to-Cloud Hard-Stop Integra\u2026",
-   "text": "Filed invention: Agent-to-Cloud Hard-Stop Integration Pack",
-   "at": "2026-12-16T15:42:32Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Guardrail Verifica\u2026",
-   "text": "Filed invention: Autonomous AI Guardrail Verification Suite",
-   "at": "2026-12-16T15:42:16Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-to-Risk Calculator",
-   "text": "Filed invention: AI Agent Spend-to-Risk Calculator",
-   "at": "2026-12-16T14:50:35Z"
   }
  ],
  "outputs": {
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Agent Canary Token & Silent Exfiltration Interce\u2026",
+    "at": "2026-12-16T16:41:22Z"
+   },
+   {
     "title": "Agent Spend-Governance Runtime: Verified Enforcement + Loca\u2026",
     "at": "2026-12-16T15:56:14Z"
    },
    {
     "title": "Agent Fleet Cost Governor: Multi-Agent Budget Orchestration\u2026",
     "at": "2026-12-16T14:27:37Z"
-   },
-   {
-    "title": "Agent Fleet Token Ledger & Chargeback Engine",
-    "at": "2026-12-16T10:44:26Z"
    }
   ],
   "Reel": [
+   {
+    "title": "LLM Agent Cost-Ceiling Middleware Kit",
+    "at": "2026-12-16T16:43:56Z"
+   },
    {
     "title": "Autonomous AI Guardrail Verification Suite",
     "at": "2026-12-16T15:42:16Z"
@@ -151,10 +155,6 @@
    {
     "title": "Autonomous Agent Kill-Switch Middleware SDK",
     "at": "2026-12-16T14:50:26Z"
-   },
-   {
-    "title": "AI Agent Spend Circuit-Breaker & Cost-Control Kit",
-    "at": "2026-12-16T13:48:02Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent Spend-Governance Runtime: Verified Enforcement + Loca\u2026",
+    "at": "2026-12-16T16:44:01Z"
+   },
+   {
     "title": "AI Agent Spend-to-Risk Calculator",
     "at": "2026-12-16T14:50:35Z"
    },
    {
     "title": "Autonomous Agent Incident-Response & Runaway Token Containm\u2026",
     "at": "2026-12-16T12:52:08Z"
-   },
-   {
-    "title": "AgentFuse Enterprise SQLite State-Store Extension",
-    "at": "2026-12-16T11:50:40Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Spend-Governance Runtime: Verified Enforcement Kit",
+    "at": "2026-12-16T16:44:06Z"
+   },
    {
     "title": "Agent-to-Cloud Hard-Stop Integration Pack",
     "at": "2026-12-16T15:42:32Z"
@@ -193,10 +197,6 @@
    {
     "title": "Agent Spend-Governance Audit Kit: EU AI Act & Internal Comp\u2026",
     "at": "2026-12-16T14:50:41Z"
-   },
-   {
-    "title": "AI Agent API Cost-Exposure Calculator",
-    "at": "2026-12-16T13:48:22Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 2124,
   "Vesper": 1792,
   "Lexicon": 1777,
-  "Ultron": 1447,
-  "Reel": 1909,
+  "Ultron": 1448,
+  "Reel": 1910,
   "Cut": 1741,
-  "Stage": 1740,
-  "Sieve": 1894,
+  "Stage": 1741,
+  "Sieve": 1895,
   "Angle": 1374,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T16:13:23Z",
+ "last_activity": "2026-12-16T16:44:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
