@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T04:48:51.691830Z",
+ "generated_at": "2026-12-16T05:04:00.544124Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 50 Agent Trans\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Agent Transparency Kit",
+   "at": "2026-12-16T04:57:22Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Incident Response & Aud\u2026",
@@ -48,12 +54,6 @@
    "at": "2026-12-16T02:18:53Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response & Aud\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Audit Toolkit",
-   "at": "2026-12-16T01:41:31Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend & Incident Respon\u2026",
    "text": "Filed invention: AI Agent Spend & Incident Response Toolkit \u2014 Three-Tier Gumroad Pack",
@@ -87,16 +87,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 50 Agent Transparency Kit",
+    "at": "2026-12-16T04:57:22Z"
+   },
+   {
     "title": "AI Agent Incident Response & Audit Toolkit",
     "at": "2026-12-16T01:41:31Z"
    },
    {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-15T21:43:17Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Guard",
-    "at": "2026-12-15T18:29:40Z"
    }
   ],
   "Forge": [
@@ -255,7 +255,7 @@
   ]
  },
  "totals": {
-  "Puck": 1802,
+  "Puck": 1803,
   "Forge": 2117,
   "Vesper": 1784,
   "Lexicon": 1768,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T04:25:29Z",
+ "last_activity": "2026-12-16T04:57:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
