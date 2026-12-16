@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T12:19:04.920867Z",
+ "generated_at": "2026-12-16T12:34:13.801586Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AgentFuse Enterprise: SQLite-Bac\u2026",
+   "text": "Filed invention: AgentFuse Enterprise: SQLite-Backed Token Guardrail Kit",
+   "at": "2026-12-16T12:21:38Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AgentFuse SQLite State-Store Bun\u2026",
+   "text": "Filed invention: AgentFuse SQLite State-Store Bundle",
+   "at": "2026-12-16T12:21:26Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AgentFuse SQLite State-Store Ext\u2026",
+   "text": "Filed invention: AgentFuse SQLite State-Store Extension",
+   "at": "2026-12-16T12:21:19Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AgentFuse SQLite State-Store Ext\u2026",
+   "text": "Filed invention: AgentFuse SQLite State-Store Extension",
+   "at": "2026-12-16T12:21:11Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AgentFuse Enterprise: LLM Spend-\u2026",
+   "text": "Filed invention: AgentFuse Enterprise: LLM Spend-Guard & Audit Suite",
+   "at": "2026-12-16T12:21:04Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
+   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
+   "at": "2026-12-16T12:21:00Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AgentFuse Enterprise State-Store\u2026",
@@ -30,50 +66,18 @@
    "at": "2026-12-16T11:50:26Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AgentFuse: Production Circuit-Br\u2026",
-   "text": "Filed invention: AgentFuse: Production Circuit-Breaker SDK",
-   "at": "2026-12-16T11:24:04Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Circuit-Breaker\u2026",
-   "text": "Filed invention: Autonomous Agent Circuit-Breaker & Cost-Control SDK",
-   "at": "2026-12-16T11:23:56Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Cost-Governance\u2026",
-   "text": "Filed invention: Autonomous Agent Cost-Governance Policy Template Pack",
-   "at": "2026-12-16T11:23:46Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 50: Automated System Categorization & Compliance Audit Kit",
-   "at": "2026-12-16T11:23:37Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent Fleet Token Ledger & Charg\u2026",
    "text": "Filed invention: Agent Fleet Token Ledger & Chargeback Engine",
    "at": "2026-12-16T10:44:26Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Ops Multi-Cloud Cost Spike\u2026",
-   "text": "Filed invention: Agent-Ops Multi-Cloud Cost Spike Incident Response Playbook",
-   "at": "2026-12-16T10:22:15Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Token Leak & PII\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
-   "at": "2026-12-16T10:22:01Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Spend-Exposure Calculator",
+    "at": "2026-12-16T12:21:00Z"
+   },
    {
     "title": "Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
     "at": "2026-12-16T10:22:01Z"
@@ -81,13 +85,13 @@
    {
     "title": "Autonomous Agent Permission Matrix & Guardrail Kit",
     "at": "2026-12-16T08:31:21Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Agent Transparency Kit",
-    "at": "2026-12-16T04:57:22Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AgentFuse SQLite State-Store Extension",
+    "at": "2026-12-16T12:21:11Z"
+   },
    {
     "title": "Agent-Ops Multi-Cloud Cost Spike Incident Response Playbook",
     "at": "2026-12-16T10:22:15Z"
@@ -95,13 +99,13 @@
    {
     "title": "Multi-Agent LLM Spend Cap & Circuit-Breaker SDK",
     "at": "2026-12-16T09:33:15Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Log-Schema Validator & Sanitizer",
-    "at": "2026-12-16T08:31:33Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AgentFuse SQLite State-Store Extension",
+    "at": "2026-12-16T12:21:19Z"
+   },
    {
     "title": "Autonomous Agent Cost-Governance Policy Template Pack",
     "at": "2026-12-16T11:23:46Z"
@@ -109,13 +113,13 @@
    {
     "title": "Production-Ready AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
     "at": "2026-12-16T10:22:19Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Audit Evidence Generator",
-    "at": "2026-12-16T06:15:39Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AgentFuse Enterprise: LLM Spend-Guard & Audit Suite",
+    "at": "2026-12-16T12:21:04Z"
+   },
    {
     "title": "EU AI Act Article 50: Automated System Categorization & Com\u2026",
     "at": "2026-12-16T11:23:37Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent Spend Circuit-Breaker Kit",
     "at": "2026-12-16T10:22:05Z"
-   },
-   {
-    "title": "AgentGuard: EU AI Act Article 50 Compliance & Cost-Cap SDK",
-    "at": "2026-12-16T09:33:05Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AgentFuse SQLite State-Store Bundle",
+    "at": "2026-12-16T12:21:26Z"
+   },
+   {
     "title": "Autonomous Agent Circuit-Breaker & Cost-Control SDK",
     "at": "2026-12-16T11:23:56Z"
    },
    {
     "title": "EU AI Act Transparency & Risk Classification Kit",
     "at": "2026-12-16T10:22:25Z"
-   },
-   {
-    "title": "Agent-Mesh API Circuit-Breaker & Forensic Audit SDK",
-    "at": "2026-12-16T09:33:38Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AgentFuse Enterprise: SQLite-Backed Token Guardrail Kit",
+    "at": "2026-12-16T12:21:38Z"
+   },
+   {
     "title": "AgentFuse: Production Circuit-Breaker SDK",
     "at": "2026-12-16T11:24:04Z"
    },
    {
     "title": "Production AI Agent Cost-Cap SDK & Circuit-Breaker Kit",
     "at": "2026-12-16T10:22:34Z"
-   },
-   {
-    "title": "Agent-Mesh API Circuit-Breaker SDK",
-    "at": "2026-12-16T09:33:49Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1805,
-  "Forge": 2121,
-  "Vesper": 1787,
-  "Lexicon": 1772,
+  "Puck": 1806,
+  "Forge": 2122,
+  "Vesper": 1788,
+  "Lexicon": 1773,
   "Ultron": 1445,
   "Reel": 1905,
-  "Cut": 1736,
+  "Cut": 1737,
   "Stage": 1738,
   "Sieve": 1890,
-  "Angle": 1369,
+  "Angle": 1370,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T11:50:43Z",
+ "last_activity": "2026-12-16T12:21:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
