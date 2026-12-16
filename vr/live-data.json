@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T13:45:09.724955Z",
+ "generated_at": "2026-12-16T14:00:21.261331Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent API Cost-Exposure Calcu\u2026",
+   "text": "Filed invention: AI Agent API Cost-Exposure Calculator",
+   "at": "2026-12-16T13:48:22Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Circuit-Breaker &\u2026",
+   "text": "Filed invention: AI Agent Spend Circuit-Breaker & Cost-Control Kit",
+   "at": "2026-12-16T13:48:02Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Multi-Agent Runaway Spend & API\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-16T13:16:03Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Runaway Toke\u2026",
-   "text": "Filed invention: Production AI Agent Runaway Token Circuit-Breaker Kit",
-   "at": "2026-12-16T12:52:13Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Incident-Respon\u2026",
    "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Containment Playbook",
    "at": "2026-12-16T12:52:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AgentFuse Enterprise SQLite Pers\u2026",
-   "text": "Filed invention: AgentFuse Enterprise SQLite Persistence Add-on",
-   "at": "2026-12-16T12:52:04Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Circuit-Breaker & Cost-Control Kit",
+    "at": "2026-12-16T13:48:02Z"
+   },
+   {
     "title": "AgentFuse Enterprise SQLite Persistence Add-on",
     "at": "2026-12-16T12:52:04Z"
    },
    {
     "title": "AgentFuse: Production Circuit-Breaker SDK",
     "at": "2026-12-16T11:50:26Z"
-   },
-   {
-    "title": "Production AI Agent Circuit-Breaker SDK",
-    "at": "2026-12-16T10:53:02Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent API Cost-Exposure Calculator",
+    "at": "2026-12-16T13:48:22Z"
+   },
+   {
     "title": "Production AI Agent Runaway Token Circuit-Breaker Kit",
     "at": "2026-12-16T12:52:13Z"
    },
    {
     "title": "AgentFuse Enterprise State-Store Module",
     "at": "2026-12-16T11:50:43Z"
-   },
-   {
-    "title": "Production AI Agent Circuit-Breaker & Cost-Control SDK",
-    "at": "2026-12-16T10:53:14Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1789,
   "Lexicon": 1774,
   "Ultron": 1445,
-  "Reel": 1906,
+  "Reel": 1907,
   "Cut": 1738,
   "Stage": 1739,
-  "Sieve": 1891,
+  "Sieve": 1892,
   "Angle": 1371,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T13:16:58Z",
+ "last_activity": "2026-12-16T13:48:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
