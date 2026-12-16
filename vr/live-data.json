@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T21:02:05.684913Z",
+ "generated_at": "2026-12-16T21:17:13.665432Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Permission Lifecycle Ma\u2026",
+   "text": "Filed invention: AI Agent Permission Lifecycle Manager Kit",
+   "at": "2026-12-16T21:08:54Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Token-Cap Guard Kit",
+   "text": "Filed invention: AI Agent Token-Cap Guard Kit",
+   "at": "2026-12-16T21:07:47Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous Incident Triage & Zer\u2026",
@@ -48,22 +60,10 @@
    "at": "2026-12-16T20:34:39Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Least-Privilege IAM & P\u2026",
-   "text": "Filed invention: AI Agent Least-Privilege IAM & Policy Kit",
-   "at": "2026-12-16T20:04:24Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Token-Usage Audit & For\u2026",
    "text": "Filed invention: AI Agent Token-Usage Audit & Forecasting Dashboard",
    "at": "2026-12-16T20:04:19Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Cost-Governa\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Governance Middleware Kit",
-   "at": "2026-12-16T20:04:12Z"
   },
   {
    "bot": "Cut",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Token-Cap Guard Kit",
+    "at": "2026-12-16T21:07:47Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Governance Middleware Kit",
     "at": "2026-12-16T20:04:12Z"
    },
    {
     "title": "Production AI Spend-Guard & Circuit-Breaker Kit",
     "at": "2026-12-16T19:24:10Z"
-   },
-   {
-    "title": "AI Agent Token Budget Enforcement & Hard-Stop Kit",
-    "at": "2026-12-16T18:22:24Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Permission Lifecycle Manager Kit",
+    "at": "2026-12-16T21:08:54Z"
+   },
+   {
     "title": "AI Agent Least-Privilege IAM & Policy Kit",
     "at": "2026-12-16T20:04:24Z"
    },
    {
     "title": "Autonomous Multi-Agent Access-Control & Role-Isolation Play\u2026",
     "at": "2026-12-16T19:24:20Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Integration Kit",
-    "at": "2026-12-16T18:22:37Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1796,
   "Lexicon": 1782,
   "Ultron": 1450,
-  "Reel": 1913,
+  "Reel": 1914,
   "Cut": 1745,
   "Stage": 1744,
-  "Sieve": 1899,
+  "Sieve": 1900,
   "Angle": 1379,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T21:01:55Z",
+ "last_activity": "2026-12-16T21:08:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
