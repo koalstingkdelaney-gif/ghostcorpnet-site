@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T15:16:39.172675Z",
+ "generated_at": "2026-12-16T15:31:49.213778Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Spend-Guard & H\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Guard & Hard-Limit Middleware Bundle",
+   "at": "2026-12-16T15:22:15Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Spend-Governance Audit Kit\u2026",
+   "text": "Filed invention: Agent Spend-Governance Audit Kit: EU AI Act & Internal Compliance",
+   "at": "2026-12-16T15:21:57Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-to-Cloud Financial Exposur\u2026",
+   "text": "Filed invention: Agent-to-Cloud Financial Exposure Estimator",
+   "at": "2026-12-16T15:21:28Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Incident Response & Recove\u2026",
+   "text": "Filed invention: Agent Incident Response & Recovery Playbook: EU AI Act Edition",
+   "at": "2026-12-16T15:21:02Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Spend-Governance Audit Kit\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-16T14:27:37Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent API Circuit Bre\u2026",
-   "text": "Filed invention: Autonomous Agent API Circuit Breaker: Production Middleware SDK",
-   "at": "2026-12-16T14:19:42Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Kill-Switch Dec\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch Decorator Suite",
-   "at": "2026-12-16T14:19:23Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Token Budget Go\u2026",
-   "text": "Filed invention: Autonomous Agent Token Budget Governor Kit",
-   "at": "2026-12-16T14:19:16Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous Agent Execution Guard\u2026",
    "text": "Filed invention: Autonomous Agent Execution Guard: Python Decorator SDK",
    "at": "2026-12-16T14:19:10Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent API Cost-Circui\u2026",
-   "text": "Filed invention: Autonomous Agent API Cost-Circuit Breaker Middleware",
-   "at": "2026-12-16T14:18:59Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent-to-Cloud Financial Exposure Estimator",
+    "at": "2026-12-16T15:21:28Z"
+   },
+   {
     "title": "Autonomous Agent Token Budget Governor Kit",
     "at": "2026-12-16T14:19:16Z"
    },
    {
     "title": "Autonomous Agent Audit & Cost-Control Runbook",
     "at": "2026-12-16T13:16:29Z"
-   },
-   {
-    "title": "AgentFuse SQLite State-Store Extension",
-    "at": "2026-12-16T12:21:19Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent Incident Response & Recovery Playbook: EU AI Act Edit\u2026",
+    "at": "2026-12-16T15:21:02Z"
+   },
    {
     "title": "Autonomous Agent API Cost-Circuit Breaker Middleware",
     "at": "2026-12-16T14:18:59Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 50: Agent Logging & Transparency Complian\u2026",
     "at": "2026-12-16T13:16:03Z"
-   },
-   {
-    "title": "AgentFuse Enterprise: LLM Spend-Guard & Audit Suite",
-    "at": "2026-12-16T12:21:04Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Spend-Governance Audit Kit: EU AI Act & Internal Comp\u2026",
+    "at": "2026-12-16T15:21:57Z"
+   },
+   {
     "title": "Autonomous Agent Kill-Switch Decorator Suite",
     "at": "2026-12-16T14:19:23Z"
    },
    {
     "title": "Autonomous Agent Incident-Response & Audit Log Kit",
     "at": "2026-12-16T13:16:44Z"
-   },
-   {
-    "title": "AgentFuse SQLite State-Store Bundle",
-    "at": "2026-12-16T12:21:26Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Spend-Guard & Hard-Limit Middleware Bundle",
+    "at": "2026-12-16T15:22:15Z"
+   },
+   {
     "title": "Autonomous Agent API Circuit Breaker: Production Middleware\u2026",
     "at": "2026-12-16T14:19:42Z"
    },
    {
     "title": "Multi-Agent Runaway Spend & API Cost Circuit-Breaker Kit",
     "at": "2026-12-16T13:16:58Z"
-   },
-   {
-    "title": "AgentFuse Enterprise: SQLite-Backed Token Guardrail Kit",
-    "at": "2026-12-16T12:21:38Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1807,
   "Forge": 2123,
-  "Vesper": 1790,
-  "Lexicon": 1775,
+  "Vesper": 1791,
+  "Lexicon": 1776,
   "Ultron": 1446,
   "Reel": 1908,
-  "Cut": 1739,
+  "Cut": 1740,
   "Stage": 1740,
   "Sieve": 1893,
-  "Angle": 1372,
+  "Angle": 1373,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T14:50:41Z",
+ "last_activity": "2026-12-16T15:22:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
