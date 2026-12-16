@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T07:51:16.308359Z",
+ "generated_at": "2026-12-16T08:06:26.343028Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent Token Leakage Incide\u2026",
+   "text": "Filed invention: Multi-Agent Token Leakage Incident Playbook",
+   "at": "2026-12-16T08:01:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Mesh Spend-Cap Guard Script",
+   "text": "Filed invention: Agent Mesh Spend-Cap Guard Script",
+   "at": "2026-12-16T08:00:56Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: EU AI Act Article 50 Audit Trail\u2026",
    "text": "Filed invention: EU AI Act Article 50 Audit Trail Generator",
    "at": "2026-12-16T07:26:17Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: GhostCorpNet Autonomous Spend Gu\u2026",
-   "text": "Filed invention: GhostCorpNet Autonomous Spend Guard Free Tier Directory",
-   "at": "2026-12-16T06:51:07Z"
   },
   {
    "bot": "Vesper",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 50 Agent Trans\u2026",
    "text": "Filed invention: EU AI Act Article 50 Agent Transparency Kit",
    "at": "2026-12-16T04:57:22Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Incident Response & Aud\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Audit Log Kit",
-   "at": "2026-12-16T04:25:29Z"
   },
   {
    "bot": "Ultron",
@@ -151,16 +151,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Mesh Spend-Cap Guard Script",
+    "at": "2026-12-16T08:00:56Z"
+   },
+   {
     "title": "GhostCorpNet Autonomous Spend Guard Free Tier Directory",
     "at": "2026-12-16T06:51:07Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Playbook Kit",
     "at": "2026-12-16T04:23:49Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook",
-    "at": "2026-12-15T22:05:15Z"
    }
   ],
   "Cut": [
@@ -193,16 +193,16 @@
   ],
   "Sieve": [
    {
+    "title": "Multi-Agent Token Leakage Incident Playbook",
+    "at": "2026-12-16T08:01:08Z"
+   },
+   {
     "title": "AI Agent Incident Response & Audit Log Kit",
     "at": "2026-12-16T04:25:29Z"
    },
    {
     "title": "AI Agent Spend Guard Kit \u2013 Hard\u2011Limit Enforcement for Auton\u2026",
     "at": "2026-12-15T22:40:57Z"
-   },
-   {
-    "title": "AI Agent Spend Audit Ledger",
-    "at": "2026-12-15T19:37:48Z"
    }
   ],
   "Angle": [
@@ -254,16 +254,16 @@
   "Vesper": 1785,
   "Lexicon": 1768,
   "Ultron": 1443,
-  "Reel": 1901,
+  "Reel": 1902,
   "Cut": 1732,
   "Stage": 1735,
-  "Sieve": 1885,
+  "Sieve": 1886,
   "Angle": 1365,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T07:26:17Z",
+ "last_activity": "2026-12-16T08:01:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
