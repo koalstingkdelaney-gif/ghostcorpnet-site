@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T09:22:36.383300Z",
+ "generated_at": "2026-12-16T09:37:46.310164Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: Agent-Mesh API Circuit-Breaker S\u2026",
+   "text": "Filed invention: Agent-Mesh API Circuit-Breaker SDK",
+   "at": "2026-12-16T09:33:49Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Mesh API Circuit-Breaker &\u2026",
+   "text": "Filed invention: Agent-Mesh API Circuit-Breaker & Forensic Audit SDK",
+   "at": "2026-12-16T09:33:38Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Multi-Agent LLM Spend Cap & Circ\u2026",
+   "text": "Filed invention: Multi-Agent LLM Spend Cap & Circuit-Breaker SDK",
+   "at": "2026-12-16T09:33:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AgentGuard: EU AI Act Article 50\u2026",
+   "text": "Filed invention: AgentGuard: EU AI Act Article 50 Compliance & Cost-Cap SDK",
+   "at": "2026-12-16T09:33:05Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
    "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
@@ -22,30 +46,6 @@
    "label": "Filed: Multi-Agent API Spend Cap & Circ\u2026",
    "text": "Filed invention: Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
    "at": "2026-12-16T09:02:27Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent-Loop Kill-Switch & Complia\u2026",
-   "text": "Filed invention: Agent-Loop Kill-Switch & Compliance Ledger",
-   "at": "2026-12-16T08:31:56Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Loop Kill-Switch & Complia\u2026",
-   "text": "Filed invention: Agent-Loop Kill-Switch & Compliance Ledger",
-   "at": "2026-12-16T08:31:46Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 50 Log-Schema\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Log-Schema Validator & Sanitizer",
-   "at": "2026-12-16T08:31:33Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Provenance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Provenance Log Validator",
-   "at": "2026-12-16T08:31:27Z"
   },
   {
    "bot": "Puck",
@@ -101,16 +101,16 @@
   ],
   "Forge": [
    {
+    "title": "Multi-Agent LLM Spend Cap & Circuit-Breaker SDK",
+    "at": "2026-12-16T09:33:15Z"
+   },
+   {
     "title": "EU AI Act Article 50 Log-Schema Validator & Sanitizer",
     "at": "2026-12-16T08:31:33Z"
    },
    {
     "title": "EU AI Act Article 50 Audit Trail Generator",
     "at": "2026-12-16T07:26:17Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Log Kit",
-    "at": "2026-12-16T03:47:30Z"
    }
   ],
   "Vesper": [
@@ -129,16 +129,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AgentGuard: EU AI Act Article 50 Compliance & Cost-Cap SDK",
+    "at": "2026-12-16T09:33:05Z"
+   },
+   {
     "title": "EU AI Act Article 50 Provenance Log Validator",
     "at": "2026-12-16T08:31:27Z"
    },
    {
     "title": "EU AI Act Article 50 Technical Documentation Generator",
     "at": "2026-12-16T00:30:42Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
-    "at": "2026-12-15T22:38:22Z"
    }
   ],
   "Ultron": [
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Mesh API Circuit-Breaker & Forensic Audit SDK",
+    "at": "2026-12-16T09:33:38Z"
+   },
+   {
     "title": "Agent-Loop Kill-Switch & Compliance Ledger",
     "at": "2026-12-16T08:31:46Z"
    },
    {
     "title": "AI Agent Token Cost & Anomaly Alert System",
     "at": "2026-12-15T19:37:17Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Guard",
-    "at": "2026-12-15T18:30:15Z"
    }
   ],
   "Stage": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-Mesh API Circuit-Breaker SDK",
+    "at": "2026-12-16T09:33:49Z"
+   },
+   {
     "title": "Agent-Loop Kill-Switch & Compliance Ledger",
     "at": "2026-12-16T08:31:56Z"
    },
    {
     "title": "AI Agent Spend & Incident Response Toolkit \u2014 Three-Tier Gum\u2026",
     "at": "2026-12-16T00:34:31Z"
-   },
-   {
-    "title": "AI Agent Spend Guard Kit",
-    "at": "2026-12-15T22:06:28Z"
    }
   ],
   "Dork Scouts": [
@@ -256,20 +256,20 @@
  },
  "totals": {
   "Puck": 1804,
-  "Forge": 2119,
+  "Forge": 2120,
   "Vesper": 1785,
-  "Lexicon": 1769,
+  "Lexicon": 1770,
   "Ultron": 1443,
   "Reel": 1903,
-  "Cut": 1733,
+  "Cut": 1734,
   "Stage": 1735,
   "Sieve": 1887,
-  "Angle": 1366,
+  "Angle": 1367,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T09:02:37Z",
+ "last_activity": "2026-12-16T09:33:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
