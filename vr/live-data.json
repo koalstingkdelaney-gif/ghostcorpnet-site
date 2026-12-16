@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T20:46:55.694195Z",
+ "generated_at": "2026-12-16T21:02:05.684913Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Incident Triage & Zer\u2026",
+   "text": "Filed invention: Autonomous Incident Triage & Zero-Day Patching Daemon",
+   "at": "2026-12-16T21:01:55Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Guard Circuit Bre\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Data-Leak & PII Redacti\u2026",
    "text": "Filed invention: AI Agent Data-Leak & PII Redaction Middleware Kit",
    "at": "2026-12-16T19:33:09Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Flow Governance Fabric",
-   "text": "Filed invention: Agent-Flow Governance Fabric",
-   "at": "2026-12-16T19:31:16Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Incident Triage & Zero-Day Patching Daemon",
+    "at": "2026-12-16T21:01:55Z"
+   },
+   {
     "title": "Agent-Flow Governance Fabric",
     "at": "2026-12-16T19:31:16Z"
    },
    {
     "title": "Autonomous Agent Canary Token & Silent Exfiltration Interce\u2026",
     "at": "2026-12-16T16:41:22Z"
-   },
-   {
-    "title": "Agent Spend-Governance Runtime: Verified Enforcement + Loca\u2026",
-    "at": "2026-12-16T15:56:14Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2127,
   "Vesper": 1796,
   "Lexicon": 1782,
-  "Ultron": 1449,
+  "Ultron": 1450,
   "Reel": 1913,
   "Cut": 1745,
   "Stage": 1744,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T20:35:44Z",
+ "last_activity": "2026-12-16T21:01:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
