@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T00:57:51.015650Z",
+ "generated_at": "2026-12-16T01:12:58.212519Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-16T01:09:49Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Red-Team Arena \u2014 Automa\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: AI Agent Spend & Permission Dash\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Dashboard",
    "at": "2026-12-15T21:43:17Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit",
-   "at": "2026-12-15T20:30:40Z"
   },
   {
    "bot": "Cut",
@@ -185,16 +185,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-16T01:09:49Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Playbook Kit",
     "at": "2026-12-15T20:30:40Z"
    },
    {
     "title": "AI Agent Autonomous Guardrail & Hard-Limit Kit",
     "at": "2026-12-15T19:37:25Z"
-   },
-   {
-    "title": "AI Agent EU AI Act Compliance Gap Assessment & Remediation\u2026",
-    "at": "2026-12-15T17:39:38Z"
    }
   ],
   "Sieve": [
@@ -262,14 +262,14 @@
   "Ultron": 1442,
   "Reel": 1899,
   "Cut": 1732,
-  "Stage": 1733,
+  "Stage": 1734,
   "Sieve": 1884,
   "Angle": 1365,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T00:53:59Z",
+ "last_activity": "2026-12-16T01:09:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
