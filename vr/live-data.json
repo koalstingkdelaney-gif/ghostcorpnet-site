@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T00:03:12.047844Z",
+ "generated_at": "2026-12-16T00:18:20.119939Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
   "ideas_built": 440,
   "ideas_total": 613,
-  "outreach_sent_total": 1256,
-  "outreach_sent_today": 0,
+  "outreach_sent_total": 1258,
+  "outreach_sent_today": 2,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to pushbuild.com",
+   "text": "Sent pitch to pushbuild.com",
+   "at": "2026-12-16T00:06:05.740082Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cost Governance Suite",
+   "text": "Filed invention: AI Agent Cost Governance Suite",
+   "at": "2026-12-16T00:04:49Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -22,12 +34,6 @@
    "label": "Filed lead: Weller's Heating and Cooling",
    "text": "Filed lead: Weller's Heating and Cooling",
    "at": "2026-12-15T23:26:39Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Governance Suite \u2014\u2026",
-   "text": "Filed invention: AI Agent Cost Governance Suite \u2014 Hard-Limit Enforcement & Audit Trail",
-   "at": "2026-12-15T23:18:59Z"
   },
   {
    "bot": "Sieve",
@@ -76,12 +82,6 @@
    "label": "Filed: AI Agent Token Cost & Anomaly Al\u2026",
    "text": "Filed invention: AI Agent Token Cost & Anomaly Alert System",
    "at": "2026-12-15T19:37:17Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to toolinsidr.com",
-   "text": "Sent pitch to toolinsidr.com",
-   "at": "2026-12-15T14:41:40.414398Z"
   }
  ],
  "outputs": {
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cost Governance Suite",
+    "at": "2026-12-16T00:04:49Z"
+   },
+   {
     "title": "AI Agent Cost Governance Suite \u2014 Hard-Limit Enforcement & A\u2026",
     "at": "2026-12-15T23:18:59Z"
    },
    {
     "title": "AI Spend Guard Enterprise Suite",
     "at": "2026-12-15T22:33:49Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Generator",
-    "at": "2026-12-15T21:15:04Z"
    }
   ],
   "Reel": [
@@ -241,16 +241,16 @@
   ],
   "Jarvis": [
    {
+    "title": "Pitch to pushbuild.com",
+    "at": "2026-12-16T00:06:05.740082Z"
+   },
+   {
+    "title": "Pitch to growphile.com",
+    "at": "2026-12-16T00:05:59.189185Z"
+   },
+   {
     "title": "Pitch to toolinsidr.com",
     "at": "2026-12-15T14:41:40.414398Z"
-   },
-   {
-    "title": "Pitch to realbusinessowners.com",
-    "at": "2026-12-15T14:41:37.358888Z"
-   },
-   {
-    "title": "Pitch to theprodromitiscompanies.com",
-    "at": "2026-12-15T14:41:34.340426Z"
    }
   ]
  },
@@ -259,17 +259,17 @@
   "Forge": 2114,
   "Vesper": 1782,
   "Lexicon": 1767,
-  "Ultron": 1440,
+  "Ultron": 1441,
   "Reel": 1899,
   "Cut": 1732,
   "Stage": 1733,
   "Sieve": 1884,
   "Angle": 1364,
   "Dork Scouts": 23166,
-  "Jarvis": 1256,
+  "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-15T23:49:38Z",
+ "last_activity": "2026-12-16T00:06:05.740082Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
