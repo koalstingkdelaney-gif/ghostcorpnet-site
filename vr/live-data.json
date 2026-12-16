@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T01:28:04.745437Z",
+ "generated_at": "2026-12-16T01:43:12.903693Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Cost-Cap & Alerting Mid\u2026",
+   "text": "Filed invention: AI Agent Cost-Cap & Alerting Middleware",
+   "at": "2026-12-16T01:41:57Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response & Aud\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Audit Toolkit",
+   "at": "2026-12-16T01:41:31Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -34,12 +46,6 @@
    "label": "Filed: EU AI Act Article 50 AI Agent Co\u2026",
    "text": "Filed invention: EU AI Act Article 50 AI Agent Compliance Checklist",
    "at": "2026-12-16T00:32:49Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Kit",
-   "at": "2026-12-16T00:31:03Z"
   },
   {
    "bot": "Lexicon",
@@ -72,12 +78,6 @@
    "at": "2026-12-15T22:05:15Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
-   "at": "2026-12-15T21:43:17Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Token Cost & Anomaly Al\u2026",
    "text": "Filed invention: AI Agent Token Cost & Anomaly Alert System",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response & Audit Toolkit",
+    "at": "2026-12-16T01:41:31Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-15T21:43:17Z"
    },
    {
     "title": "AI Agent Spend & Compliance Guard",
     "at": "2026-12-15T18:29:40Z"
-   },
-   {
-    "title": "Autonomous Agent Zero-Day Failure Disclosure & Post-Mortem\u2026",
-    "at": "2026-12-15T17:38:23Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Cost-Cap & Alerting Middleware",
+    "at": "2026-12-16T01:41:57Z"
+   },
    {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-16T00:31:03Z"
@@ -107,10 +111,6 @@
    {
     "title": "AI Agent Incident Response Playbook \u2013 Automated Log Analysi\u2026",
     "at": "2026-12-15T23:49:38Z"
-   },
-   {
-    "title": "AI Agent Spend Governance Kit \u2014 Hard-Limit Enforcement for\u2026",
-    "at": "2026-12-15T22:38:47Z"
    }
   ],
   "Vesper": [
@@ -255,8 +255,8 @@
   ]
  },
  "totals": {
-  "Puck": 1801,
-  "Forge": 2115,
+  "Puck": 1802,
+  "Forge": 2116,
   "Vesper": 1783,
   "Lexicon": 1768,
   "Ultron": 1442,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T01:09:49Z",
+ "last_activity": "2026-12-16T01:41:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
