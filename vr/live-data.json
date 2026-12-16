@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T14:46:16.183654Z",
+ "generated_at": "2026-12-16T15:01:26.004641Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Spend-Governance Audit Kit\u2026",
+   "text": "Filed invention: Agent Spend-Governance Audit Kit: EU AI Act & Internal Compliance",
+   "at": "2026-12-16T14:50:41Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend-to-Risk Calculator",
+   "text": "Filed invention: AI Agent Spend-to-Risk Calculator",
+   "at": "2026-12-16T14:50:35Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Kill-Switch Mid\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch Middleware SDK",
+   "at": "2026-12-16T14:50:26Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Fleet Cost Governor: Multi\u2026",
@@ -52,24 +70,6 @@
    "label": "Filed: Autonomous Agent Kill-Switch Mid\u2026",
    "text": "Filed invention: Autonomous Agent Kill-Switch Middleware: Python SDK",
    "at": "2026-12-16T14:18:51Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent API Cost-Exposure Calcu\u2026",
-   "text": "Filed invention: AI Agent API Cost-Exposure Calculator",
-   "at": "2026-12-16T13:48:22Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Circuit-Breaker &\u2026",
-   "text": "Filed invention: AI Agent Spend Circuit-Breaker & Cost-Control Kit",
-   "at": "2026-12-16T13:48:02Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Containment Playbook",
-   "at": "2026-12-16T12:52:08Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Kill-Switch Middleware SDK",
+    "at": "2026-12-16T14:50:26Z"
+   },
+   {
     "title": "AI Agent Spend Circuit-Breaker & Cost-Control Kit",
     "at": "2026-12-16T13:48:02Z"
    },
    {
     "title": "AgentFuse Enterprise SQLite Persistence Add-on",
     "at": "2026-12-16T12:52:04Z"
-   },
-   {
-    "title": "AgentFuse: Production Circuit-Breaker SDK",
-    "at": "2026-12-16T11:50:26Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend-to-Risk Calculator",
+    "at": "2026-12-16T14:50:35Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response & Runaway Token Containm\u2026",
     "at": "2026-12-16T12:52:08Z"
    },
    {
     "title": "AgentFuse Enterprise SQLite State-Store Extension",
     "at": "2026-12-16T11:50:40Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap Calculator",
-    "at": "2026-12-16T10:53:06Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Agent Spend-Governance Audit Kit: EU AI Act & Internal Comp\u2026",
+    "at": "2026-12-16T14:50:41Z"
+   },
    {
     "title": "AI Agent API Cost-Exposure Calculator",
     "at": "2026-12-16T13:48:22Z"
@@ -193,10 +197,6 @@
    {
     "title": "Production AI Agent Runaway Token Circuit-Breaker Kit",
     "at": "2026-12-16T12:52:13Z"
-   },
-   {
-    "title": "AgentFuse Enterprise State-Store Module",
-    "at": "2026-12-16T11:50:43Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1790,
   "Lexicon": 1775,
   "Ultron": 1446,
-  "Reel": 1907,
+  "Reel": 1908,
   "Cut": 1739,
-  "Stage": 1739,
-  "Sieve": 1892,
+  "Stage": 1740,
+  "Sieve": 1893,
   "Angle": 1372,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T14:27:37Z",
+ "last_activity": "2026-12-16T14:50:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
