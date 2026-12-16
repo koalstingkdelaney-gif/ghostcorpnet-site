@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T18:19:13.746676Z",
+ "generated_at": "2026-12-16T18:34:22.882255Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Integration Kit",
+   "at": "2026-12-16T18:22:37Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Guardrail Deployment &\u2026",
+   "text": "Filed invention: AI Agent Guardrail Deployment & Permissions Policy Kit",
+   "at": "2026-12-16T18:22:29Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Token Budget Enforcemen\u2026",
+   "text": "Filed invention: AI Agent Token Budget Enforcement & Hard-Stop Kit",
+   "at": "2026-12-16T18:22:24Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Runaway Financial Loss For\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous AI Agent Hallucinatio\u2026",
    "text": "Filed invention: Autonomous AI Agent Hallucination Insurance & Incident Post-Mortem Kit",
    "at": "2026-12-16T17:50:51Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Emergency Incident-Res\u2026",
-   "text": "Filed invention: LLM Agent Emergency Incident-Response Playbook & Runbook Kit",
-   "at": "2026-12-16T17:20:39Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-to-Ledger Compliance Bridg\u2026",
-   "text": "Filed invention: Agent-to-Ledger Compliance Bridge Kit",
-   "at": "2026-12-16T17:20:33Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Cost-Ceiling Middlewar\u2026",
-   "text": "Filed invention: LLM Agent Cost-Ceiling Middleware Kit",
-   "at": "2026-12-16T16:43:56Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Token Budget Enforcement & Hard-Stop Kit",
+    "at": "2026-12-16T18:22:24Z"
+   },
+   {
     "title": "LLM Agent Cost-Ceiling Middleware Kit",
     "at": "2026-12-16T16:43:56Z"
    },
    {
     "title": "Autonomous AI Guardrail Verification Suite",
     "at": "2026-12-16T15:42:16Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch Middleware SDK",
-    "at": "2026-12-16T14:50:26Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Guardrail Deployment & Permissions Policy Kit",
+    "at": "2026-12-16T18:22:29Z"
+   },
+   {
     "title": "Agent-to-Ledger Compliance Bridge Kit",
     "at": "2026-12-16T17:20:33Z"
    },
    {
     "title": "Agent Spend-Governance Runtime: Verified Enforcement + Loca\u2026",
     "at": "2026-12-16T16:44:01Z"
-   },
-   {
-    "title": "AI Agent Spend-to-Risk Calculator",
-    "at": "2026-12-16T14:50:35Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker Integration Kit",
+    "at": "2026-12-16T18:22:37Z"
+   },
    {
     "title": "LLM Agent Emergency Incident-Response Playbook & Runbook Kit",
     "at": "2026-12-16T17:20:39Z"
@@ -193,10 +197,6 @@
    {
     "title": "LLM Agent Spend-Governance Runtime: Verified Enforcement Kit",
     "at": "2026-12-16T16:44:06Z"
-   },
-   {
-    "title": "Agent-to-Cloud Hard-Stop Integration Pack",
-    "at": "2026-12-16T15:42:32Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1794,
   "Lexicon": 1779,
   "Ultron": 1448,
-  "Reel": 1910,
+  "Reel": 1911,
   "Cut": 1743,
-  "Stage": 1742,
-  "Sieve": 1896,
+  "Stage": 1743,
+  "Sieve": 1897,
   "Angle": 1376,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T17:51:28Z",
+ "last_activity": "2026-12-16T18:22:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
