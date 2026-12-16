@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T21:48:45.488036Z",
+ "generated_at": "2026-12-16T22:03:56.450155Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Data Exfiltration Incid\u2026",
+   "text": "Filed invention: AI Agent Data Exfiltration Incident Playbook",
+   "at": "2026-12-16T21:55:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent Spend Circuit-Breaker & Au\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Mesh Least-Privilege IAM P\u2026",
    "text": "Filed invention: Agent-Mesh Least-Privilege IAM Policy Generator",
    "at": "2026-12-16T20:34:42Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Token-Usage Audit & For\u2026",
-   "text": "Filed invention: AI Agent Token-Usage Audit & Forecasting Dashboard",
-   "at": "2026-12-16T20:04:19Z"
   }
  ],
  "outputs": {
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Data Exfiltration Incident Playbook",
+    "at": "2026-12-16T21:55:01Z"
+   },
+   {
     "title": "AI Agent Token-Usage Audit & Forecasting Dashboard",
     "at": "2026-12-16T20:04:19Z"
    },
    {
     "title": "AI Agent Guardrail Deployment & Permissions Policy Kit",
     "at": "2026-12-16T18:22:29Z"
-   },
-   {
-    "title": "Agent-to-Ledger Compliance Bridge Kit",
-    "at": "2026-12-16T17:20:33Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1450,
   "Reel": 1914,
   "Cut": 1746,
-  "Stage": 1744,
+  "Stage": 1745,
   "Sieve": 1900,
   "Angle": 1380,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T21:22:11Z",
+ "last_activity": "2026-12-16T21:55:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
