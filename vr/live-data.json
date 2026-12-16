@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-16T12:49:22.700343Z",
+ "generated_at": "2026-12-16T13:04:30.282943Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent Runaway Toke\u2026",
+   "text": "Filed invention: Production AI Agent Runaway Token Circuit-Breaker Kit",
+   "at": "2026-12-16T12:52:13Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Runaway Token Containment Playbook",
+   "at": "2026-12-16T12:52:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AgentFuse Enterprise SQLite Pers\u2026",
+   "text": "Filed invention: AgentFuse Enterprise SQLite Persistence Add-on",
+   "at": "2026-12-16T12:52:04Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AgentFuse Enterprise: SQLite-Bac\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
    "text": "Filed invention: AI Agent Spend-Exposure Calculator",
    "at": "2026-12-16T12:21:00Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AgentFuse Enterprise State-Store\u2026",
-   "text": "Filed invention: AgentFuse Enterprise State-Store Module",
-   "at": "2026-12-16T11:50:43Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AgentFuse Enterprise SQLite Stat\u2026",
-   "text": "Filed invention: AgentFuse Enterprise SQLite State-Store Extension",
-   "at": "2026-12-16T11:50:40Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AgentFuse: Production Circuit-Br\u2026",
-   "text": "Filed invention: AgentFuse: Production Circuit-Breaker SDK",
-   "at": "2026-12-16T11:50:26Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AgentFuse Enterprise SQLite Persistence Add-on",
+    "at": "2026-12-16T12:52:04Z"
+   },
+   {
     "title": "AgentFuse: Production Circuit-Breaker SDK",
     "at": "2026-12-16T11:50:26Z"
    },
    {
     "title": "Production AI Agent Circuit-Breaker SDK",
     "at": "2026-12-16T10:53:02Z"
-   },
-   {
-    "title": "Multi-Agent API Spend Cap & Circuit-Breaker Toolkit",
-    "at": "2026-12-16T09:02:27Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Incident-Response & Runaway Token Containm\u2026",
+    "at": "2026-12-16T12:52:08Z"
+   },
+   {
     "title": "AgentFuse Enterprise SQLite State-Store Extension",
     "at": "2026-12-16T11:50:40Z"
    },
    {
     "title": "AI Agent Spend-Cap Calculator",
     "at": "2026-12-16T10:53:06Z"
-   },
-   {
-    "title": "Agent-Guard: Enterprise API Spend-Cap Middleware",
-    "at": "2026-12-16T09:51:48Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Production AI Agent Runaway Token Circuit-Breaker Kit",
+    "at": "2026-12-16T12:52:13Z"
+   },
    {
     "title": "AgentFuse Enterprise State-Store Module",
     "at": "2026-12-16T11:50:43Z"
@@ -193,10 +197,6 @@
    {
     "title": "Production AI Agent Circuit-Breaker & Cost-Control SDK",
     "at": "2026-12-16T10:53:14Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap SDK",
-    "at": "2026-12-16T09:51:50Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1788,
   "Lexicon": 1773,
   "Ultron": 1445,
-  "Reel": 1905,
+  "Reel": 1906,
   "Cut": 1737,
-  "Stage": 1738,
-  "Sieve": 1890,
+  "Stage": 1739,
+  "Sieve": 1891,
   "Angle": 1370,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T12:21:38Z",
+ "last_activity": "2026-12-16T12:52:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
