@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T02:19:01.124267Z",
+ "generated_at": "2026-12-17T02:34:09.670577Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Sandbox Escape Detectio\u2026",
+   "text": "Filed invention: AI Agent Sandbox Escape Detection & Containment Kit",
+   "at": "2026-12-17T02:30:25Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook Pack",
    "at": "2026-12-17T01:49:59Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent Kill-Switch & Escrow Middleware",
-   "at": "2026-12-17T01:37:13Z"
   },
   {
    "bot": "Lexicon",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Sandbox Escape Detection & Containment Kit",
+    "at": "2026-12-17T02:30:25Z"
+   },
+   {
     "title": "Autonomous AI Agent Kill-Switch & Escrow Middleware",
     "at": "2026-12-17T01:37:13Z"
    },
    {
     "title": "LLM Budget Sentinel",
     "at": "2026-12-16T23:20:14Z"
-   },
-   {
-    "title": "LLM Router Optimizer: Shadow-Eval Auto-Migration Engine",
-    "at": "2026-12-16T22:41:25Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2129,
   "Vesper": 1800,
   "Lexicon": 1785,
-  "Ultron": 1453,
+  "Ultron": 1454,
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T01:53:35Z",
+ "last_activity": "2026-12-17T02:30:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
