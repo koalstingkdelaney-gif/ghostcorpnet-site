@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T17:37:08.378050Z",
+ "generated_at": "2026-12-17T17:52:16.569051Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Spend Governance & Inc\u2026",
+   "text": "Filed invention: LLM Agent Spend Governance & Incident Playbook Kit ($199 Gumroad)",
+   "at": "2026-12-17T17:40:17Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent EU AI Act \"Article 52\"\u2026",
+   "text": "Filed invention: LLM Agent EU AI Act \"Article 52\" Disclosure & Real-Time Logging Suite ($249 Gumroad)",
+   "at": "2026-12-17T17:39:36Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Shadow-Spend & Cost-Al\u2026",
    "text": "Filed invention: LLM Agent Shadow-Spend & Cost-Allocation Audit Kit ($249 Gumroad)",
@@ -22,12 +34,6 @@
    "label": "Filed: LLM Agent \"Shadow-Spend\" Detecti\u2026",
    "text": "Filed invention: LLM Agent \"Shadow-Spend\" Detection & Cost-Allocation Dashboard ($249 Gumroad)",
    "at": "2026-12-17T17:09:07Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Spend Governance & Inc\u2026",
-   "text": "Filed invention: LLM Agent Spend Governance & Incident Playbook Kit ($199 Gumroad)",
-   "at": "2026-12-17T16:38:40Z"
   },
   {
    "bot": "Cut",
@@ -52,12 +58,6 @@
    "label": "Filed: Autonomous AI Agent Spend & Comp\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend & Compliance Gateway ($299 Gumroad)",
    "at": "2026-12-17T16:07:41Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Agent EU AI Act Article 50 \"\u2026",
-   "text": "Filed invention: LLM Agent EU AI Act Article 50 \"Technical Documentation\" Generator ($299 Gumroad)",
-   "at": "2026-12-17T15:37:42Z"
   },
   {
    "bot": "Puck",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "LLM Agent EU AI Act \"Article 52\" Disclosure & Real-Time Log\u2026",
+    "at": "2026-12-17T17:39:36Z"
+   },
+   {
     "title": "LLM Agent EU AI Act Article 50 \"Technical Documentation\" Ge\u2026",
     "at": "2026-12-17T15:37:42Z"
    },
    {
     "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
     "at": "2026-12-17T14:36:12Z"
-   },
-   {
-    "title": "Agent-Spend \"Circuit Breaker\" Python Library ($149 Gumroad)",
-    "at": "2026-12-17T13:55:55Z"
    }
   ],
   "Ultron": [
@@ -202,15 +202,15 @@
   "Angle": [
    {
     "title": "LLM Agent Spend Governance & Incident Playbook Kit ($199 Gu\u2026",
+    "at": "2026-12-17T17:40:17Z"
+   },
+   {
+    "title": "LLM Agent Spend Governance & Incident Playbook Kit ($199 Gu\u2026",
     "at": "2026-12-17T16:38:40Z"
    },
    {
     "title": "LLM Agent EU AI Act Article 50 \"Evidence-Lock\" SDK ($299 Gu\u2026",
     "at": "2026-12-17T15:38:15Z"
-   },
-   {
-    "title": "LLM Agent Emergency Incident Playbook: Containment & Post-M\u2026",
-    "at": "2026-12-17T14:36:48Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1819,
   "Forge": 2135,
   "Vesper": 1807,
-  "Lexicon": 1795,
+  "Lexicon": 1796,
   "Ultron": 1458,
   "Reel": 1922,
   "Cut": 1756,
   "Stage": 1753,
   "Sieve": 1913,
-  "Angle": 1391,
+  "Angle": 1392,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T17:09:12Z",
+ "last_activity": "2026-12-17T17:40:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
