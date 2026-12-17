@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T03:04:28.165911Z",
+ "generated_at": "2026-12-17T03:19:37.648920Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cost Attribution & Char\u2026",
+   "text": "Filed invention: AI Agent Cost Attribution & Chargeback Engine",
+   "at": "2026-12-17T03:11:48Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: LLM Token Budget Hard-Stop Middl\u2026",
    "text": "Filed invention: LLM Token Budget Hard-Stop Middleware",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency Evidence Pack",
    "at": "2026-12-17T03:00:05Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Sandbox Escape Detectio\u2026",
-   "text": "Filed invention: AI Agent Sandbox Escape Detection & Containment Kit",
-   "at": "2026-12-17T02:30:25Z"
   },
   {
    "bot": "Vesper",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cost Attribution & Chargeback Engine",
+    "at": "2026-12-17T03:11:48Z"
+   },
+   {
     "title": "AI Agent Sandbox Escape Detection & Containment Kit",
     "at": "2026-12-17T02:30:25Z"
    },
    {
     "title": "Autonomous AI Agent Kill-Switch & Escrow Middleware",
     "at": "2026-12-17T01:37:13Z"
-   },
-   {
-    "title": "LLM Budget Sentinel",
-    "at": "2026-12-16T23:20:14Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2129,
   "Vesper": 1800,
   "Lexicon": 1786,
-  "Ultron": 1454,
+  "Ultron": 1455,
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T03:03:30Z",
+ "last_activity": "2026-12-17T03:11:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
