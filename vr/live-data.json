@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T23:39:49.211278Z",
+ "generated_at": "2026-12-17T23:53:04.973258Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Flight Recorder ($299/s\u2026",
+   "text": "Filed invention: AI Agent Flight Recorder ($299/seat/yr)",
+   "at": "2026-12-17T23:47:41Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend & Permission Audi\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Kit ($149)",
    "at": "2026-12-17T23:35:54Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Liability Ledger ($499/\u2026",
-   "text": "Filed invention: AI Agent Liability Ledger ($499/seat/yr)",
-   "at": "2026-12-17T23:05:49Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Flight Recorder ($299/seat/yr)",
+    "at": "2026-12-17T23:47:41Z"
+   },
+   {
     "title": "AI Agent Liability Ledger ($499/seat/yr)",
     "at": "2026-12-17T23:05:49Z"
    },
    {
     "title": "AI Agent Audit Trail & Attestation Service",
     "at": "2026-12-17T22:19:16Z"
-   },
-   {
-    "title": "LLM Agent Spend-Contract: Orchestration-Layer Enforcement S\u2026",
-    "at": "2026-12-17T14:15:34Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2137,
   "Vesper": 1811,
   "Lexicon": 1801,
-  "Ultron": 1460,
+  "Ultron": 1461,
   "Reel": 1928,
   "Cut": 1759,
   "Stage": 1755,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T23:38:27Z",
+ "last_activity": "2026-12-17T23:47:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
