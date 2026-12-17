@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T05:16:30.524225Z",
+ "generated_at": "2026-12-17T05:31:47.783380Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-17T05:19:32Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: LLM Token Budget Hard-Stop Middl\u2026",
    "text": "Filed invention: LLM Token Budget Hard-Stop Middleware",
    "at": "2026-12-17T03:03:30Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Evidence Pack",
-   "at": "2026-12-17T03:00:05Z"
   },
   {
    "bot": "Forge",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-17T05:19:32Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency Evidence Pack",
     "at": "2026-12-17T03:00:05Z"
    },
    {
     "title": "CI/CD LLM Cost Gate & Audit Report Kit",
     "at": "2026-12-17T00:43:47Z"
-   },
-   {
-    "title": "LLM Spend Anomaly & Compliance Audit Kit",
-    "at": "2026-12-16T23:33:35Z"
    }
   ],
   "Ultron": [
@@ -246,7 +246,7 @@
   "Puck": 1815,
   "Forge": 2129,
   "Vesper": 1801,
-  "Lexicon": 1786,
+  "Lexicon": 1787,
   "Ultron": 1455,
   "Reel": 1914,
   "Cut": 1748,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T04:12:54Z",
+ "last_activity": "2026-12-17T05:19:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
