@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T12:16:23.167980Z",
+ "generated_at": "2026-12-17T12:23:14.525139Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Spend-Cap &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Cap & Circuit Breaker Middleware ($199 Gumroad)",
+   "at": "2026-12-17T12:20:57Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Multi-Agent Circuit Breaker & Au\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency Log Template ($79 Gumroad)",
    "at": "2026-12-17T11:49:25Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Cost-Contain\u2026",
-   "text": "Filed invention: Production AI Agent Cost-Containment Middleware ($199 Gumroad)",
-   "at": "2026-12-17T11:19:05Z"
   },
   {
    "bot": "Stage",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Spend-Cap & Circuit Breaker Middleware\u2026",
+    "at": "2026-12-17T12:20:57Z"
+   },
+   {
     "title": "Production AI Agent Cost-Containment Middleware ($199 Gumro\u2026",
     "at": "2026-12-17T11:19:05Z"
    },
    {
     "title": "AI Agent Token-Leak & Cost Incident Playbook ($99 Gumroad)",
     "at": "2026-12-17T10:17:33Z"
-   },
-   {
-    "title": "Production AI Agent Cost & Circuit Breaker Middleware Kit (\u2026",
-    "at": "2026-12-17T09:17:38Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1918,
   "Cut": 1751,
   "Stage": 1749,
-  "Sieve": 1907,
+  "Sieve": 1908,
   "Angle": 1387,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T11:50:09Z",
+ "last_activity": "2026-12-17T12:20:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
