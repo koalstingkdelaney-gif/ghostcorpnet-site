@@ -1,10 +1,10 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T00:35:59.253223Z",
+ "generated_at": "2026-12-17T00:51:07.460893Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 441,
+  "ideas_built": 442,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
@@ -12,28 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: LLM Spend Audit & Hard\u2011Stop CLI",
+   "text": "Filed invention: LLM Spend Audit & Hard\u2011Stop CLI",
+   "at": "2026-12-17T00:45:04Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: CI/CD LLM Cost Gate & Audit Repo\u2026",
+   "text": "Filed invention: CI/CD LLM Cost Gate & Audit Report Kit",
+   "at": "2026-12-17T00:43:47Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook \u2013 EU AI Act Compliance Kit",
+   "at": "2026-12-17T00:43:44Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: LLM Spend Guard: One\u2011Click Audit\u2026",
    "text": "Filed invention: LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
    "at": "2026-12-17T00:12:58Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Spend Guard: One-Click Audit\u2026",
-   "text": "Filed invention: LLM Spend Guard: One-Click Audit & Hard-Stop CLI",
-   "at": "2026-12-16T23:37:06Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Spend Anomaly & Compliance A\u2026",
-   "text": "Filed invention: LLM Spend Anomaly & Compliance Audit Kit",
-   "at": "2026-12-16T23:33:35Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Cost Guardian & Incident Tri\u2026",
-   "text": "Filed invention: LLM Cost Guardian & Incident Trigger Kit",
-   "at": "2026-12-16T23:33:30Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Playbook \u2013 EU AI Act Compliance\u2026",
+    "at": "2026-12-17T00:43:44Z"
+   },
+   {
     "title": "LLM Cost Guardian & Incident Trigger Kit",
     "at": "2026-12-16T23:33:30Z"
    },
    {
     "title": "EU AI Act Article 50 Transparency Audit Generator",
     "at": "2026-12-16T21:19:56Z"
-   },
-   {
-    "title": "AI Agent Compliance & Audit Readiness Toolkit",
-    "at": "2026-12-16T20:34:39Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Spend Audit & Hard\u2011Stop CLI",
+    "at": "2026-12-17T00:45:04Z"
+   },
+   {
     "title": "LLM Spend Guard: One-Click Audit & Hard-Stop CLI",
     "at": "2026-12-16T23:37:06Z"
    },
    {
     "title": "AI Agent Spend & Permissions Policy Engine",
     "at": "2026-12-16T22:26:56Z"
-   },
-   {
-    "title": "AI Agent Spend Governance & Compliance Kit",
-    "at": "2026-12-16T20:35:13Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "CI/CD LLM Cost Gate & Audit Report Kit",
+    "at": "2026-12-17T00:43:47Z"
+   },
    {
     "title": "LLM Spend Anomaly & Compliance Audit Kit",
     "at": "2026-12-16T23:33:35Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent-to-Human Escalation Gateway",
     "at": "2026-12-16T22:26:03Z"
-   },
-   {
-    "title": "Agent-Mesh Least-Privilege IAM Policy Generator",
-    "at": "2026-12-16T20:34:42Z"
    }
   ],
   "Ultron": [
@@ -243,10 +243,10 @@
   ]
  },
  "totals": {
-  "Puck": 1813,
+  "Puck": 1814,
   "Forge": 2128,
-  "Vesper": 1798,
-  "Lexicon": 1784,
+  "Vesper": 1799,
+  "Lexicon": 1785,
   "Ultron": 1452,
   "Reel": 1914,
   "Cut": 1747,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T00:12:58Z",
+ "last_activity": "2026-12-17T00:45:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
