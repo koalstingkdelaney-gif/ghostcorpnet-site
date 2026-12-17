@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T04:04:34.536483Z",
+ "generated_at": "2026-12-17T04:19:45.523515Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-17T04:12:54Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Cost Attribution & Chargebac\u2026",
+   "text": "Filed invention: LLM Cost Attribution & Chargeback Engine",
+   "at": "2026-12-17T04:12:22Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Cost Attribution & Char\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-17T03:00:05Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Permission Boundary & A\u2026",
-   "text": "Filed invention: AI Agent Permission Boundary & Audit Trail Kit",
-   "at": "2026-12-17T01:52:36Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Permission Boundary & A\u2026",
    "text": "Filed invention: AI Agent Permission Boundary & Audit Trail Kit",
@@ -52,12 +58,6 @@
    "label": "Filed: LLM Spend Guard: One\u2011Click Audit\u2026",
    "text": "Filed invention: LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
    "at": "2026-12-17T00:12:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend Hard\u2011Stop & Audit\u2026",
-   "text": "Filed invention: AI Agent Spend Hard\u2011Stop & Audit Kit",
-   "at": "2026-12-16T22:27:40Z"
   },
   {
    "bot": "Stage",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Cost Attribution & Chargeback Engine",
+    "at": "2026-12-17T04:12:22Z"
+   },
+   {
     "title": "AI Agent Permission Boundary & Audit Trail Kit",
     "at": "2026-12-17T01:52:36Z"
    },
    {
     "title": "LLM Spend Audit & Hard\u2011Stop CLI",
     "at": "2026-12-17T00:45:04Z"
-   },
-   {
-    "title": "LLM Spend Guard: One-Click Audit & Hard-Stop CLI",
-    "at": "2026-12-16T23:37:06Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-17T04:12:54Z"
+   },
+   {
     "title": "AI Agent Spend Hard\u2011Stop & Audit Kit",
     "at": "2026-12-16T22:27:40Z"
    },
    {
     "title": "AI Agent Incident Response Runbook Kit",
     "at": "2026-12-16T21:21:17Z"
-   },
-   {
-    "title": "AI Agent Data-Leak & PII Redaction Middleware Kit",
-    "at": "2026-12-16T19:33:09Z"
    }
   ],
   "Stage": [
@@ -245,11 +245,11 @@
  "totals": {
   "Puck": 1815,
   "Forge": 2129,
-  "Vesper": 1800,
+  "Vesper": 1801,
   "Lexicon": 1786,
   "Ultron": 1455,
   "Reel": 1914,
-  "Cut": 1747,
+  "Cut": 1748,
   "Stage": 1745,
   "Sieve": 1902,
   "Angle": 1383,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T03:11:48Z",
+ "last_activity": "2026-12-17T04:12:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
