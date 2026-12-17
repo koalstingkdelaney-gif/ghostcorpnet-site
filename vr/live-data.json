@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T15:35:18.413306Z",
+ "generated_at": "2026-12-17T15:50:29.354747Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent EU AI Act Article 50 \"\u2026",
+   "text": "Filed invention: LLM Agent EU AI Act Article 50 \"Evidence-Lock\" SDK ($299 Gumroad)",
+   "at": "2026-12-17T15:38:15Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Spend & Comp\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Compliance Gateway ($299 Gumroad)",
+   "at": "2026-12-17T15:38:05Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Agent Audit-Trail & Complian\u2026",
+   "text": "Filed invention: LLM Agent Audit-Trail & Compliance Evidence Pack ($199 Gumroad)",
+   "at": "2026-12-17T15:37:56Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Agent Spend-Contract Enforce\u2026",
+   "text": "Filed invention: LLM Agent Spend-Contract Enforcement Runtime ($299 Gumroad)",
+   "at": "2026-12-17T15:37:53Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent EU AI Act Article 50 \"\u2026",
+   "text": "Filed invention: LLM Agent EU AI Act Article 50 \"Technical Documentation\" Generator ($299 Gumroad)",
+   "at": "2026-12-17T15:37:42Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Spend-Cap & Token-Budg\u2026",
@@ -28,36 +58,6 @@
    "label": "Filed: LLM Agent Spend-Contract Enforce\u2026",
    "text": "Filed invention: LLM Agent Spend-Contract Enforcement Runtime ($299 Gumroad)",
    "at": "2026-12-17T15:07:10Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Emergency Incident Pla\u2026",
-   "text": "Filed invention: LLM Agent Emergency Incident Playbook: Containment & Post-Mortem Kit ($149 Gumroad)",
-   "at": "2026-12-17T14:36:48Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Shadow-Audit: Automate\u2026",
-   "text": "Filed invention: LLM Agent Shadow-Audit: Automated Compliance Log-Scraper ($199 Gumroad)",
-   "at": "2026-12-17T14:36:31Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Agent Cost-Control & Budget-\u2026",
-   "text": "Filed invention: LLM Agent Cost-Control & Budget-Cap Policy Kit ($149 Gumroad)",
-   "at": "2026-12-17T14:36:26Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM Agent Infrastructure: Automa\u2026",
-   "text": "Filed invention: LLM Agent Infrastructure: Automated Incident Response & Compliance Runbook ($199 Gumroad)",
-   "at": "2026-12-17T14:36:21Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit ($299 Gumroad)",
-   "at": "2026-12-17T14:36:12Z"
   },
   {
    "bot": "Puck",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "LLM Agent Spend-Contract Enforcement Runtime ($299 Gumroad)",
+    "at": "2026-12-17T15:37:53Z"
+   },
+   {
     "title": "LLM Agent Infrastructure: Automated Incident Response & Com\u2026",
     "at": "2026-12-17T14:36:21Z"
    },
    {
     "title": "EU AI Act Article 50: Agent Inventory & Risk-Mapping Kit ($\u2026",
     "at": "2026-12-17T12:54:26Z"
-   },
-   {
-    "title": "Production AI Agent Guardrail & Telemetry Middleware Kit ($\u2026",
-    "at": "2026-12-17T10:47:58Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "LLM Agent Audit-Trail & Compliance Evidence Pack ($199 Gumr\u2026",
+    "at": "2026-12-17T15:37:56Z"
+   },
    {
     "title": "LLM Agent Cost-Control & Budget-Cap Policy Kit ($149 Gumroa\u2026",
     "at": "2026-12-17T14:36:26Z"
@@ -109,13 +113,13 @@
    {
     "title": "LLM API Cost-Anomaly Alert System ($99 Gumroad)",
     "at": "2026-12-17T13:56:08Z"
-   },
-   {
-    "title": "Agent-Mesh Latency & Cost Auditor ($129 Gumroad)",
-    "at": "2026-12-17T11:49:44Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Agent EU AI Act Article 50 \"Technical Documentation\" Ge\u2026",
+    "at": "2026-12-17T15:37:42Z"
+   },
    {
     "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
     "at": "2026-12-17T14:36:12Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent-Spend \"Circuit Breaker\" Python Library ($149 Gumroad)",
     "at": "2026-12-17T13:55:55Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency Log Template ($79 Gumroad)",
-    "at": "2026-12-17T11:49:25Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Spend & Compliance Gateway ($299 Gumroa\u2026",
+    "at": "2026-12-17T15:38:05Z"
+   },
+   {
     "title": "LLM Agent Shadow-Audit: Automated Compliance Log-Scraper ($\u2026",
     "at": "2026-12-17T14:36:31Z"
    },
    {
     "title": "LLM Agent Spend-Hard-Limit Middleware ($149 Gumroad)",
     "at": "2026-12-17T13:56:18Z"
-   },
-   {
-    "title": "Autonomous AI Agent Kill-Switch & Forensic Audit Kit ($199\u2026",
-    "at": "2026-12-17T12:54:39Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent EU AI Act Article 50 \"Evidence-Lock\" SDK ($299 Gu\u2026",
+    "at": "2026-12-17T15:38:15Z"
+   },
+   {
     "title": "LLM Agent Emergency Incident Playbook: Containment & Post-M\u2026",
     "at": "2026-12-17T14:36:48Z"
    },
    {
     "title": "LLM Agent Spend-Guard: Hard-Limit Middleware ($149 Gumroad)",
     "at": "2026-12-17T13:56:27Z"
-   },
-   {
-    "title": "Multi-Agent Circuit Breaker & Audit Suite ($199 Gumroad)",
-    "at": "2026-12-17T11:50:09Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1819,
-  "Forge": 2133,
-  "Vesper": 1805,
-  "Lexicon": 1794,
+  "Forge": 2134,
+  "Vesper": 1806,
+  "Lexicon": 1795,
   "Ultron": 1458,
   "Reel": 1921,
-  "Cut": 1754,
+  "Cut": 1755,
   "Stage": 1751,
   "Sieve": 1911,
-  "Angle": 1389,
+  "Angle": 1390,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T15:07:27Z",
+ "last_activity": "2026-12-17T15:38:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
