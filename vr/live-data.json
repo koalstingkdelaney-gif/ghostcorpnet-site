@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T21:22:29.297729Z",
+ "generated_at": "2026-12-17T21:37:42.574446Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-Cap Calculator &\u2026",
+   "text": "Filed invention: AI Agent Spend-Cap Calculator & Compliance Readiness Evaluator",
+   "at": "2026-12-17T21:27:17Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Agent Rate-Limit & Token Ove\u2026",
+   "text": "Filed invention: LLM Agent Rate-Limit & Token Overrun Incident Response Playbook ($149 Gumroad)",
+   "at": "2026-12-17T21:26:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent API Usage & EU AI Act\u2026",
+   "text": "Filed invention: LLM Agent API Usage & EU AI Act Article 50 Compliance Logbook",
+   "at": "2026-12-17T21:25:39Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Spend-Cap & Signed-Aud\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: LLM Agent Spend-Cap & Signed-Aud\u2026",
    "text": "Filed invention: LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
    "at": "2026-12-17T20:23:33Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Audit Log Kit ($199 Gumroad)",
-   "at": "2026-12-17T20:22:53Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Spend-Cap & Incident-R\u2026",
-   "text": "Filed invention: LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
-   "at": "2026-12-17T19:44:08Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM API Cost-Exposure Calculator",
-   "text": "Filed invention: LLM API Cost-Exposure Calculator",
-   "at": "2026-12-17T19:43:52Z"
   },
   {
    "bot": "Forge",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Agent Rate-Limit & Token Overrun Incident Response Play\u2026",
+    "at": "2026-12-17T21:26:15Z"
+   },
+   {
     "title": "LLM API Cost-Exposure Calculator",
     "at": "2026-12-17T19:43:52Z"
    },
    {
     "title": "Autonomous AI Agent Cost Circuit-Breaker & Audit Logger ($1\u2026",
     "at": "2026-12-17T16:38:23Z"
-   },
-   {
-    "title": "LLM Agent Audit-Trail & Compliance Evidence Pack ($199 Gumr\u2026",
-    "at": "2026-12-17T15:37:56Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Agent API Usage & EU AI Act Article 50 Compliance Logbo\u2026",
+    "at": "2026-12-17T21:25:39Z"
+   },
    {
     "title": "Autonomous Agent Incident-Response & Audit Log Kit ($199 Gu\u2026",
     "at": "2026-12-17T20:22:53Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous Agent SOC2-Ready Financial Audit Log-Kit ($199 G\u2026",
     "at": "2026-12-17T19:43:40Z"
-   },
-   {
-    "title": "LLM Agent EU AI Act \"Article 52\" Disclosure & Real-Time Log\u2026",
-    "at": "2026-12-17T17:39:36Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-Cap Calculator & Compliance Readiness Evalua\u2026",
+    "at": "2026-12-17T21:27:17Z"
+   },
+   {
     "title": "LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
     "at": "2026-12-17T19:44:08Z"
    },
    {
     "title": "LLM Agent Spend Governance & Incident Playbook Kit ($199 Gu\u2026",
     "at": "2026-12-17T17:40:17Z"
-   },
-   {
-    "title": "LLM Agent Spend Governance & Incident Playbook Kit ($199 Gu\u2026",
-    "at": "2026-12-17T16:38:40Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1820,
   "Forge": 2136,
-  "Vesper": 1808,
-  "Lexicon": 1798,
+  "Vesper": 1809,
+  "Lexicon": 1799,
   "Ultron": 1458,
   "Reel": 1926,
   "Cut": 1758,
   "Stage": 1755,
   "Sieve": 1916,
-  "Angle": 1393,
+  "Angle": 1394,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T20:55:05Z",
+ "last_activity": "2026-12-17T21:27:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
