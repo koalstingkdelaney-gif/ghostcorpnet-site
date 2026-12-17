@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T23:24:38.206891Z",
+ "generated_at": "2026-12-17T23:39:49.211278Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Audit Kit ($99)",
+   "at": "2026-12-17T23:38:27Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Agent Spend & Permission Aud\u2026",
+   "text": "Filed invention: LLM Agent Spend & Permission Audit Kit",
+   "at": "2026-12-17T23:36:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit ($149)",
+   "at": "2026-12-17T23:35:54Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Liability Ledger ($499/\u2026",
@@ -30,34 +48,16 @@
    "at": "2026-12-17T23:04:03Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Guard Kit",
-   "text": "Filed invention: AI Agent Spend Guard Kit",
-   "at": "2026-12-17T22:30:34Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: LLM Agent Cost-Cap Governance Ki\u2026",
    "text": "Filed invention: LLM Agent Cost-Cap Governance Kit ($199)",
    "at": "2026-12-17T22:29:27Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Pack ($79)",
-   "at": "2026-12-17T22:29:04Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: LLM Agent Rate-Limit and Circuit\u2026",
    "text": "Filed invention: LLM Agent Rate-Limit and Circuit-Breaker Middleware ($149)",
    "at": "2026-12-17T22:28:35Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Pack ($79)",
-   "at": "2026-12-17T22:28:05Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Agent Spend & Permission Audit Kit",
+    "at": "2026-12-17T23:36:59Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
     "at": "2026-12-17T22:29:04Z"
    },
    {
     "title": "LLM Agent Rate-Limit & Token Overrun Incident Response Play\u2026",
     "at": "2026-12-17T21:26:15Z"
-   },
-   {
-    "title": "LLM API Cost-Exposure Calculator",
-    "at": "2026-12-17T19:43:52Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-to-Human Handoff Protocol Kit ($149)",
+    "at": "2026-12-17T23:35:54Z"
+   },
    {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
     "at": "2026-12-17T22:28:05Z"
@@ -123,10 +127,6 @@
    {
     "title": "LLM Agent API Usage & EU AI Act Article 50 Compliance Logbo\u2026",
     "at": "2026-12-17T21:25:39Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & Audit Log Kit ($199 Gu\u2026",
-    "at": "2026-12-17T20:22:53Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend & Permission Audit Kit ($99)",
+    "at": "2026-12-17T23:38:27Z"
+   },
+   {
     "title": "AI Agent Spend Guard Kit",
     "at": "2026-12-17T22:30:34Z"
    },
    {
     "title": "AI Agent Spend-Cap Calculator & Compliance Readiness Evalua\u2026",
     "at": "2026-12-17T21:27:17Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
-    "at": "2026-12-17T19:44:08Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1821,
   "Forge": 2137,
-  "Vesper": 1810,
-  "Lexicon": 1800,
+  "Vesper": 1811,
+  "Lexicon": 1801,
   "Ultron": 1460,
   "Reel": 1928,
   "Cut": 1759,
   "Stage": 1755,
   "Sieve": 1917,
-  "Angle": 1395,
+  "Angle": 1396,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T23:05:49Z",
+ "last_activity": "2026-12-17T23:38:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
