@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T00:05:40.366162Z",
+ "generated_at": "2026-12-17T00:20:49.719165Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 440,
+  "ideas_built": 441,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Spend Guard: One\u2011Click Audit\u2026",
+   "text": "Filed invention: LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
+   "at": "2026-12-17T00:12:58Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: LLM Spend Guard: One-Click Audit\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: LLM Budget Sentinel",
    "text": "Filed invention: LLM Budget Sentinel",
    "at": "2026-12-16T23:20:14Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Technical Documentation Generator",
-   "at": "2026-12-16T23:01:38Z"
   },
   {
    "bot": "Angle",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
+    "at": "2026-12-17T00:12:58Z"
+   },
+   {
     "title": "EU AI Act Article 50 Technical Documentation Generator",
     "at": "2026-12-16T23:01:38Z"
    },
    {
     "title": "AI Agent Permission Lifecycle Manager Kit",
     "at": "2026-12-16T21:08:54Z"
-   },
-   {
-    "title": "AI Agent Least-Privilege IAM & Policy Kit",
-    "at": "2026-12-16T20:04:24Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
-  "Sieve": 1901,
+  "Sieve": 1902,
   "Angle": 1381,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-16T23:37:06Z",
+ "last_activity": "2026-12-17T00:12:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
