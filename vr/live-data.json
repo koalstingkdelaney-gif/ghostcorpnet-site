@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T21:53:34.883997Z",
+ "generated_at": "2026-12-17T22:08:44.817996Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: GhostCorpNet Spend Guard Live De\u2026",
+   "text": "Filed invention: GhostCorpNet Spend Guard Live Demo",
+   "at": "2026-12-17T21:55:57Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Cap Calculator &\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: LLM Agent API Drift & Unauthoriz\u2026",
    "text": "Filed invention: LLM Agent API Drift & Unauthorized Tool-Call Detection Kit ($199 Gumroad)",
    "at": "2026-12-17T20:54:55Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Spend-Cap & Signed-Aud\u2026",
-   "text": "Filed invention: LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
-   "at": "2026-12-17T20:54:45Z"
   },
   {
    "bot": "Cut",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "GhostCorpNet Spend Guard Live Demo",
+    "at": "2026-12-17T21:55:57Z"
+   },
+   {
     "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
     "at": "2026-12-17T20:54:45Z"
    },
    {
     "title": "LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
     "at": "2026-12-17T19:57:20Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & Incident Response Kit ($199 Gumroad)",
-    "at": "2026-12-17T19:13:16Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1809,
   "Lexicon": 1799,
   "Ultron": 1458,
-  "Reel": 1926,
+  "Reel": 1927,
   "Cut": 1758,
   "Stage": 1755,
   "Sieve": 1916,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T21:27:17Z",
+ "last_activity": "2026-12-17T21:55:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
