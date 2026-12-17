@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T18:07:25.282894Z",
+ "generated_at": "2026-12-17T18:25:17.953752Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Emergency Kill-Switch\u2026",
+   "text": "Filed invention: LLM Agent Emergency Kill-Switch & Cost-Cap Library ($199 Gumroad)",
+   "at": "2026-12-17T18:12:09Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Spend Governance & Inc\u2026",
+   "text": "Filed invention: LLM Agent Spend Governance & Incident Response Kit ($199 Gumroad)",
+   "at": "2026-12-17T18:11:59Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: LLM Agent Spend Governance & Inc\u2026",
    "text": "Filed invention: LLM Agent Spend Governance & Incident Playbook Kit ($199 Gumroad)",
@@ -22,12 +34,6 @@
    "label": "Filed: LLM Agent EU AI Act \"Article 52\"\u2026",
    "text": "Filed invention: LLM Agent EU AI Act \"Article 52\" Disclosure & Real-Time Logging Suite ($249 Gumroad)",
    "at": "2026-12-17T17:39:36Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Shadow-Spend & Cost-Al\u2026",
-   "text": "Filed invention: LLM Agent Shadow-Spend & Cost-Allocation Audit Kit ($249 Gumroad)",
-   "at": "2026-12-17T17:09:12Z"
   },
   {
    "bot": "Stage",
@@ -52,12 +58,6 @@
    "label": "Filed: LLM Agent Rate-Limit & Token-Bud\u2026",
    "text": "Filed invention: LLM Agent Rate-Limit & Token-Budget Circuit Breaker ($199 Gumroad)",
    "at": "2026-12-17T16:38:16Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Spend & Comp\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Compliance Gateway ($299 Gumroad)",
-   "at": "2026-12-17T16:07:41Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Spend Governance & Incident Response Kit ($199 Gu\u2026",
+    "at": "2026-12-17T18:11:59Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Compliance Gateway ($299 Gumroa\u2026",
     "at": "2026-12-17T16:07:41Z"
    },
    {
     "title": "LLM Agent Spend-Contract Enforcement Runtime ($299 Gumroad)",
     "at": "2026-12-17T15:07:10Z"
-   },
-   {
-    "title": "LLM Agent Spend-Circuit Breaker Middleware ($149 Gumroad)",
-    "at": "2026-12-17T14:05:37Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Agent Emergency Kill-Switch & Cost-Cap Library ($199 Gu\u2026",
+    "at": "2026-12-17T18:12:09Z"
+   },
+   {
     "title": "LLM Agent Shadow-Spend & Cost-Allocation Audit Kit ($249 Gu\u2026",
     "at": "2026-12-17T17:09:12Z"
    },
    {
     "title": "LLM Agent Incident Response & Recovery Playbook ($199 Gumro\u2026",
     "at": "2026-12-17T16:07:55Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & Token-Budget Enforcer ($149 Gumroad)",
-    "at": "2026-12-17T15:07:27Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1807,
   "Lexicon": 1796,
   "Ultron": 1458,
-  "Reel": 1922,
+  "Reel": 1923,
   "Cut": 1756,
   "Stage": 1753,
-  "Sieve": 1913,
+  "Sieve": 1914,
   "Angle": 1392,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T17:40:17Z",
+ "last_activity": "2026-12-17T18:12:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
