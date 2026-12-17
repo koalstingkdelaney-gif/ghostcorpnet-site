@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T14:34:43.312322Z",
+ "generated_at": "2026-12-17T14:49:51.890884Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Emergency Incident Pla\u2026",
+   "text": "Filed invention: LLM Agent Emergency Incident Playbook: Containment & Post-Mortem Kit ($149 Gumroad)",
+   "at": "2026-12-17T14:36:48Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Shadow-Audit: Automate\u2026",
+   "text": "Filed invention: LLM Agent Shadow-Audit: Automated Compliance Log-Scraper ($199 Gumroad)",
+   "at": "2026-12-17T14:36:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Agent Cost-Control & Budget-\u2026",
+   "text": "Filed invention: LLM Agent Cost-Control & Budget-Cap Policy Kit ($149 Gumroad)",
+   "at": "2026-12-17T14:36:26Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Agent Infrastructure: Automa\u2026",
+   "text": "Filed invention: LLM Agent Infrastructure: Automated Incident Response & Compliance Runbook ($199 Gumroad)",
+   "at": "2026-12-17T14:36:21Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit ($299 Gumroad)",
+   "at": "2026-12-17T14:36:12Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Agent \"Kill-Switch\" Proxy Ga\u2026",
+   "text": "Filed invention: LLM Agent \"Kill-Switch\" Proxy Gateway ($199 Gumroad)",
+   "at": "2026-12-17T14:36:05Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: LLM Agent Spend-Contract: Orches\u2026",
@@ -34,46 +70,14 @@
    "label": "Filed: LLM Agent Spend-Circuit Breaker\u2026",
    "text": "Filed invention: LLM Agent Spend-Circuit Breaker Middleware ($149 Gumroad)",
    "at": "2026-12-17T14:05:37Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Spend-Guard: Hard-Limi\u2026",
-   "text": "Filed invention: LLM Agent Spend-Guard: Hard-Limit Middleware ($149 Gumroad)",
-   "at": "2026-12-17T13:56:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Spend-Hard-Limit Middl\u2026",
-   "text": "Filed invention: LLM Agent Spend-Hard-Limit Middleware ($149 Gumroad)",
-   "at": "2026-12-17T13:56:18Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM API Cost-Anomaly Alert Syste\u2026",
-   "text": "Filed invention: LLM API Cost-Anomaly Alert System ($99 Gumroad)",
-   "at": "2026-12-17T13:56:08Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Spend \"Circuit Breaker\" Py\u2026",
-   "text": "Filed invention: Agent-Spend \"Circuit Breaker\" Python Library ($149 Gumroad)",
-   "at": "2026-12-17T13:55:55Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 50: Agent Inve\u2026",
-   "text": "Filed invention: EU AI Act Article 50: Agent Inventory & Risk-Mapping Kit ($249 Gumroad)",
-   "at": "2026-12-17T12:54:26Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Budget Enforcer\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget Enforcer & Token Leak Interceptor ($149 Gumroad)",
-   "at": "2026-12-17T10:47:44Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "LLM Agent \"Kill-Switch\" Proxy Gateway ($199 Gumroad)",
+    "at": "2026-12-17T14:36:05Z"
+   },
    {
     "title": "Multi-Agent LLM Budget Enforcer & Token Leak Interceptor ($\u2026",
     "at": "2026-12-17T10:47:44Z"
@@ -81,13 +85,13 @@
    {
     "title": "Agent-to-Human Incident Escalation Playbook",
     "at": "2026-12-17T08:46:06Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Kit",
-    "at": "2026-12-17T07:46:47Z"
    }
   ],
   "Forge": [
+   {
+    "title": "LLM Agent Infrastructure: Automated Incident Response & Com\u2026",
+    "at": "2026-12-17T14:36:21Z"
+   },
    {
     "title": "EU AI Act Article 50: Agent Inventory & Risk-Mapping Kit ($\u2026",
     "at": "2026-12-17T12:54:26Z"
@@ -95,13 +99,13 @@
    {
     "title": "Production AI Agent Guardrail & Telemetry Middleware Kit ($\u2026",
     "at": "2026-12-17T10:47:58Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Spend Hard-Stop Kit",
-    "at": "2026-12-17T08:46:25Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "LLM Agent Cost-Control & Budget-Cap Policy Kit ($149 Gumroa\u2026",
+    "at": "2026-12-17T14:36:26Z"
+   },
    {
     "title": "LLM API Cost-Anomaly Alert System ($99 Gumroad)",
     "at": "2026-12-17T13:56:08Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent-Mesh Latency & Cost Auditor ($129 Gumroad)",
     "at": "2026-12-17T11:49:44Z"
-   },
-   {
-    "title": "EU AI Act Transparency Register & Technical Documentation K\u2026",
-    "at": "2026-12-17T09:46:08Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
+    "at": "2026-12-17T14:36:12Z"
+   },
    {
     "title": "Agent-Spend \"Circuit Breaker\" Python Library ($149 Gumroad)",
     "at": "2026-12-17T13:55:55Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 50 Transparency Log Template ($79 Gumroad)",
     "at": "2026-12-17T11:49:25Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
-    "at": "2026-12-17T10:47:50Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Agent Shadow-Audit: Automated Compliance Log-Scraper ($\u2026",
+    "at": "2026-12-17T14:36:31Z"
+   },
+   {
     "title": "LLM Agent Spend-Hard-Limit Middleware ($149 Gumroad)",
     "at": "2026-12-17T13:56:18Z"
    },
    {
     "title": "Autonomous AI Agent Kill-Switch & Forensic Audit Kit ($199\u2026",
     "at": "2026-12-17T12:54:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident-Response & Runaway Token Post-\u2026",
-    "at": "2026-12-17T10:48:11Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Emergency Incident Playbook: Containment & Post-M\u2026",
+    "at": "2026-12-17T14:36:48Z"
+   },
+   {
     "title": "LLM Agent Spend-Guard: Hard-Limit Middleware ($149 Gumroad)",
     "at": "2026-12-17T13:56:27Z"
    },
    {
     "title": "Multi-Agent Circuit Breaker & Audit Suite ($199 Gumroad)",
     "at": "2026-12-17T11:50:09Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Containment & Audit Middleware ($1\u2026",
-    "at": "2026-12-17T10:48:27Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1818,
-  "Forge": 2132,
-  "Vesper": 1804,
-  "Lexicon": 1793,
+  "Puck": 1819,
+  "Forge": 2133,
+  "Vesper": 1805,
+  "Lexicon": 1794,
   "Ultron": 1458,
   "Reel": 1920,
-  "Cut": 1753,
+  "Cut": 1754,
   "Stage": 1750,
   "Sieve": 1910,
-  "Angle": 1388,
+  "Angle": 1389,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T14:15:34Z",
+ "last_activity": "2026-12-17T14:36:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
