@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T19:55:51.110161Z",
+ "generated_at": "2026-12-17T20:11:03.955144Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Emergency Cost-Control\u2026",
+   "text": "Filed invention: LLM Agent Emergency Cost-Control & Kill-Switch Kit ($199 Gumroad)",
+   "at": "2026-12-17T19:57:41Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Spend-Cap & Incident-R\u2026",
+   "text": "Filed invention: LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
+   "at": "2026-12-17T19:57:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Spend-Cap & Incident-R\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-17T19:13:21Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Spend-Cap & Incident R\u2026",
-   "text": "Filed invention: LLM Agent Spend-Cap & Incident Response Kit ($199 Gumroad)",
-   "at": "2026-12-17T19:13:16Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: LLM Agent Spend Runaway Emergenc\u2026",
    "text": "Filed invention: LLM Agent Spend Runaway Emergency Shield ($199 Gumroad)",
@@ -58,12 +64,6 @@
    "label": "Filed: LLM Agent Unauthorized Action &\u2026",
    "text": "Filed invention: LLM Agent Unauthorized Action & Prompt Injection Audit Kit ($199 Gumroad)",
    "at": "2026-12-17T18:42:18Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Emergency Kill-Switch\u2026",
-   "text": "Filed invention: LLM Agent Emergency Kill-Switch & Cost-Cap Library ($199 Gumroad)",
-   "at": "2026-12-17T18:12:09Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
+    "at": "2026-12-17T19:57:20Z"
+   },
+   {
     "title": "LLM Agent Spend-Cap & Incident Response Kit ($199 Gumroad)",
     "at": "2026-12-17T19:13:16Z"
    },
    {
     "title": "LLM Agent Spend Governance & Incident Response Kit ($199 Gu\u2026",
     "at": "2026-12-17T18:11:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Compliance Gateway ($299 Gumroa\u2026",
-    "at": "2026-12-17T16:07:41Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Agent Emergency Cost-Control & Kill-Switch Kit ($199 Gu\u2026",
+    "at": "2026-12-17T19:57:41Z"
+   },
+   {
     "title": "LLM Agent Emergency Kill-Switch & Cost-Cap Library ($199 Gu\u2026",
     "at": "2026-12-17T18:12:09Z"
    },
    {
     "title": "LLM Agent Shadow-Spend & Cost-Allocation Audit Kit ($249 Gu\u2026",
     "at": "2026-12-17T17:09:12Z"
-   },
-   {
-    "title": "LLM Agent Incident Response & Recovery Playbook ($199 Gumro\u2026",
-    "at": "2026-12-17T16:07:55Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1808,
   "Lexicon": 1797,
   "Ultron": 1458,
-  "Reel": 1924,
+  "Reel": 1925,
   "Cut": 1757,
   "Stage": 1754,
-  "Sieve": 1914,
+  "Sieve": 1915,
   "Angle": 1393,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T19:44:08Z",
+ "last_activity": "2026-12-17T19:57:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
