@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T11:46:03.417717Z",
+ "generated_at": "2026-12-17T12:01:13.407621Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Multi-Agent Circuit Breaker & Au\u2026",
+   "text": "Filed invention: Multi-Agent Circuit Breaker & Audit Suite ($199 Gumroad)",
+   "at": "2026-12-17T11:50:09Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Mesh Latency & Cost Audito\u2026",
+   "text": "Filed invention: Agent-Mesh Latency & Cost Auditor ($129 Gumroad)",
+   "at": "2026-12-17T11:49:44Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Log Template ($79 Gumroad)",
+   "at": "2026-12-17T11:49:25Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production AI Agent Cost-Contain\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-17T11:18:54Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Cost-Contain\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Containment & Audit Middleware ($199)",
-   "at": "2026-12-17T10:48:27Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident-Response & Runaway Token Post-Mortem Kit ($99 Gumroad)",
@@ -48,22 +60,10 @@
    "at": "2026-12-17T10:47:58Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
-   "at": "2026-12-17T10:47:50Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Multi-Agent LLM Budget Enforcer\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget Enforcer & Token Leak Interceptor ($149 Gumroad)",
    "at": "2026-12-17T10:47:44Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Transparency Register\u2026",
-   "text": "Filed invention: EU AI Act Transparency Register & Technical Documentation Kit ($199 Gumroad)",
-   "at": "2026-12-17T09:46:08Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent-Mesh Latency & Cost Auditor ($129 Gumroad)",
+    "at": "2026-12-17T11:49:44Z"
+   },
+   {
     "title": "EU AI Act Transparency Register & Technical Documentation K\u2026",
     "at": "2026-12-17T09:46:08Z"
    },
    {
     "title": "LLM Cost Attribution & Chargeback Engine",
     "at": "2026-12-17T04:12:22Z"
-   },
-   {
-    "title": "AI Agent Permission Boundary & Audit Trail Kit",
-    "at": "2026-12-17T01:52:36Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50 Transparency Log Template ($79 Gumroad)",
+    "at": "2026-12-17T11:49:25Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
     "at": "2026-12-17T10:47:50Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent Cost & Circuit Breaker Compliance Kit (\u2026",
     "at": "2026-12-17T09:45:42Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Disclosure Automation Suite",
-    "at": "2026-12-17T08:46:13Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Multi-Agent Circuit Breaker & Audit Suite ($199 Gumroad)",
+    "at": "2026-12-17T11:50:09Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Containment & Audit Middleware ($1\u2026",
     "at": "2026-12-17T10:48:27Z"
    },
    {
     "title": "Production AI Agent Cost & Circuit Breaker Middleware Kit (\u2026",
     "at": "2026-12-17T09:46:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Circuit Breaker Implementation\u2026",
-    "at": "2026-12-17T08:46:57Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1818,
   "Forge": 2131,
-  "Vesper": 1802,
-  "Lexicon": 1791,
+  "Vesper": 1803,
+  "Lexicon": 1792,
   "Ultron": 1456,
   "Reel": 1918,
   "Cut": 1751,
   "Stage": 1749,
   "Sieve": 1907,
-  "Angle": 1386,
+  "Angle": 1387,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T11:19:05Z",
+ "last_activity": "2026-12-17T11:50:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
