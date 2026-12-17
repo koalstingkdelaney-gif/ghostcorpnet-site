@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T12:53:40.468651Z",
+ "generated_at": "2026-12-17T13:08:54.580461Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent Kill-Switch & Forensic Audit Kit ($199 Gumroad)",
+   "at": "2026-12-17T12:54:39Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 50: Agent Inve\u2026",
+   "text": "Filed invention: EU AI Act Article 50: Agent Inventory & Risk-Mapping Kit ($249 Gumroad)",
+   "at": "2026-12-17T12:54:26Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend-Cap &\u2026",
@@ -48,18 +60,6 @@
    "at": "2026-12-17T11:18:54Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident-Response & Runaway Token Post-Mortem Kit ($99 Gumroad)",
-   "at": "2026-12-17T10:48:11Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production AI Agent Guardrail &\u2026",
-   "text": "Filed invention: Production AI Agent Guardrail & Telemetry Middleware Kit ($149 Gumroad)",
-   "at": "2026-12-17T10:47:58Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Multi-Agent LLM Budget Enforcer\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget Enforcer & Token Leak Interceptor ($149 Gumroad)",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 50: Agent Inventory & Risk-Mapping Kit ($\u2026",
+    "at": "2026-12-17T12:54:26Z"
+   },
+   {
     "title": "Production AI Agent Guardrail & Telemetry Middleware Kit ($\u2026",
     "at": "2026-12-17T10:47:58Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Hard-Stop Kit",
     "at": "2026-12-17T08:46:25Z"
-   },
-   {
-    "title": "AI Agent Permission Boundary & Audit Trail Kit",
-    "at": "2026-12-17T01:52:16Z"
    }
   ],
   "Vesper": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Kill-Switch & Forensic Audit Kit ($199\u2026",
+    "at": "2026-12-17T12:54:39Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident-Response & Runaway Token Post-\u2026",
     "at": "2026-12-17T10:48:11Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Audit Log Kit ($149 G\u2026",
     "at": "2026-12-17T09:46:21Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leakage & Cost Circuit Breaker Kit",
-    "at": "2026-12-17T08:46:43Z"
    }
   ],
   "Stage": [
@@ -244,12 +244,12 @@
  },
  "totals": {
   "Puck": 1818,
-  "Forge": 2131,
+  "Forge": 2132,
   "Vesper": 1803,
   "Lexicon": 1792,
   "Ultron": 1456,
   "Reel": 1918,
-  "Cut": 1751,
+  "Cut": 1752,
   "Stage": 1749,
   "Sieve": 1908,
   "Angle": 1387,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T12:20:57Z",
+ "last_activity": "2026-12-17T12:54:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
