@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T20:21:37.325233Z",
+ "generated_at": "2026-12-17T20:36:49.552033Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Spend-Cap & Signed-Aud\u2026",
+   "text": "Filed invention: LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
+   "at": "2026-12-17T20:23:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Audit Log Kit ($199 Gumroad)",
+   "at": "2026-12-17T20:22:53Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Emergency Cost-Control\u2026",
@@ -42,22 +54,10 @@
    "at": "2026-12-17T19:43:49Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent SOC2-Ready Fina\u2026",
-   "text": "Filed invention: Autonomous Agent SOC2-Ready Financial Audit Log-Kit ($199 Gumroad)",
-   "at": "2026-12-17T19:43:40Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: LLM Agent Audit & Financial Comp\u2026",
    "text": "Filed invention: LLM Agent Audit & Financial Compliance Log-Extractor ($199 Gumroad)",
    "at": "2026-12-17T19:13:21Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Spend Runaway Emergenc\u2026",
-   "text": "Filed invention: LLM Agent Spend Runaway Emergency Shield ($199 Gumroad)",
-   "at": "2026-12-17T18:42:42Z"
   },
   {
    "bot": "Puck",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous Agent Incident-Response & Audit Log Kit ($199 Gu\u2026",
+    "at": "2026-12-17T20:22:53Z"
+   },
+   {
     "title": "Autonomous Agent SOC2-Ready Financial Audit Log-Kit ($199 G\u2026",
     "at": "2026-12-17T19:43:40Z"
    },
    {
     "title": "LLM Agent EU AI Act \"Article 52\" Disclosure & Real-Time Log\u2026",
     "at": "2026-12-17T17:39:36Z"
-   },
-   {
-    "title": "LLM Agent EU AI Act Article 50 \"Technical Documentation\" Ge\u2026",
-    "at": "2026-12-17T15:37:42Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
+    "at": "2026-12-17T20:23:33Z"
+   },
+   {
     "title": "LLM Agent Spend Runaway Emergency Shield ($199 Gumroad)",
     "at": "2026-12-17T18:42:42Z"
    },
    {
     "title": "LLM Agent EU AI Act \"Article 52\" Transparency Disclosure Ge\u2026",
     "at": "2026-12-17T16:38:29Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Compliance Gateway ($299 Gumroa\u2026",
-    "at": "2026-12-17T15:38:05Z"
    }
   ],
   "Stage": [
@@ -246,10 +246,10 @@
   "Puck": 1820,
   "Forge": 2136,
   "Vesper": 1808,
-  "Lexicon": 1797,
+  "Lexicon": 1798,
   "Ultron": 1458,
   "Reel": 1925,
-  "Cut": 1757,
+  "Cut": 1758,
   "Stage": 1754,
   "Sieve": 1915,
   "Angle": 1393,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T19:57:41Z",
+ "last_activity": "2026-12-17T20:23:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
