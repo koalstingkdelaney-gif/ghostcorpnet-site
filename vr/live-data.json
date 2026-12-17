@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T05:46:58.606797Z",
+ "generated_at": "2026-12-17T06:02:08.389694Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Compliance Audi\u2026",
+   "text": "Filed invention: Autonomous Agent Compliance Audit Log Runner",
+   "at": "2026-12-17T05:59:11Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: LLM Spend Guard: One\u2011Click Audit\u2026",
    "text": "Filed invention: LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
    "at": "2026-12-17T00:12:58Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Data Exfiltration Incid\u2026",
-   "text": "Filed invention: AI Agent Data Exfiltration Incident Playbook",
-   "at": "2026-12-16T21:55:01Z"
   },
   {
    "bot": "Reel",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Compliance Audit Log Runner",
+    "at": "2026-12-17T05:59:11Z"
+   },
+   {
     "title": "AI Agent Data Exfiltration Incident Playbook",
     "at": "2026-12-16T21:55:01Z"
    },
    {
     "title": "AI Agent Token-Usage Audit & Forecasting Dashboard",
     "at": "2026-12-16T20:04:19Z"
-   },
-   {
-    "title": "AI Agent Guardrail Deployment & Permissions Policy Kit",
-    "at": "2026-12-16T18:22:29Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1455,
   "Reel": 1914,
   "Cut": 1748,
-  "Stage": 1745,
+  "Stage": 1746,
   "Sieve": 1902,
   "Angle": 1383,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T05:19:32Z",
+ "last_activity": "2026-12-17T05:59:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
