@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T07:33:27.736403Z",
+ "generated_at": "2026-12-17T07:48:36.147827Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend & Permission Repo\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Report Generator",
+   "at": "2026-12-17T07:47:13Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Agent Compliance Kit",
+   "text": "Filed invention: EU AI Act Agent Compliance Kit",
+   "at": "2026-12-17T07:46:47Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
@@ -28,12 +40,6 @@
    "label": "Filed: Autonomous Agent Compliance Audi\u2026",
    "text": "Filed invention: Autonomous Agent Compliance Audit Log Runner",
    "at": "2026-12-17T05:59:11Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-17T05:19:32Z"
   },
   {
    "bot": "Cut",
@@ -60,12 +66,6 @@
    "at": "2026-12-17T01:52:16Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Pack",
-   "at": "2026-12-17T01:49:59Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Token-Cap Guard Kit",
    "text": "Filed invention: AI Agent Token-Cap Guard Kit",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Agent Compliance Kit",
+    "at": "2026-12-17T07:46:47Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Pack",
     "at": "2026-12-17T01:49:59Z"
    },
    {
     "title": "AI Agent Incident Response Playbook \u2013 EU AI Act Compliance\u2026",
     "at": "2026-12-17T00:43:44Z"
-   },
-   {
-    "title": "LLM Cost Guardian & Incident Trigger Kit",
-    "at": "2026-12-16T23:33:30Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Spend & Permission Report Generator",
+    "at": "2026-12-17T07:47:13Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-17T05:19:32Z"
    },
    {
     "title": "EU AI Act Article 50 Transparency Evidence Pack",
     "at": "2026-12-17T03:00:05Z"
-   },
-   {
-    "title": "CI/CD LLM Cost Gate & Audit Report Kit",
-    "at": "2026-12-17T00:43:47Z"
    }
   ],
   "Ultron": [
@@ -243,10 +243,10 @@
   ]
  },
  "totals": {
-  "Puck": 1815,
+  "Puck": 1816,
   "Forge": 2129,
   "Vesper": 1801,
-  "Lexicon": 1787,
+  "Lexicon": 1788,
   "Ultron": 1456,
   "Reel": 1914,
   "Cut": 1748,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T07:14:15Z",
+ "last_activity": "2026-12-17T07:47:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
