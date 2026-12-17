@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T10:14:59.418251Z",
+ "generated_at": "2026-12-17T10:30:10.402809Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Token-Leak & Cost Incid\u2026",
+   "text": "Filed invention: AI Agent Token-Leak & Cost Incident Playbook ($99 Gumroad)",
+   "at": "2026-12-17T10:17:33Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend-Cap & Audit Trail\u2026",
+   "text": "Filed invention: AI Agent Spend-Cap & Audit Trail Middleware Kit ($149)",
+   "at": "2026-12-17T10:17:28Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
+   "at": "2026-12-17T10:17:17Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Production AI Agent Cost & Circu\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: Autonomous AI Agent Cost & Circu\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost & Circuit Breaker Compliance Kit ($149 Gumroad)",
    "at": "2026-12-17T09:45:42Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Cost & Circu\u2026",
-   "text": "Filed invention: Production AI Agent Cost & Circuit Breaker Middleware Kit ($149 Gumroad)",
-   "at": "2026-12-17T09:17:38Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-17T09:17:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Circuit Breaker Implementation Guide",
-   "at": "2026-12-17T09:17:23Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
+    "at": "2026-12-17T10:17:17Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Circuit Breaker Implementation\u2026",
     "at": "2026-12-17T09:17:23Z"
    },
    {
     "title": "EU AI Act Article 50 Disclosure & Attestation Kit",
     "at": "2026-12-17T08:15:34Z"
-   },
-   {
-    "title": "AI Agent Token-Cap Guard Kit",
-    "at": "2026-12-16T21:07:47Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend-Cap & Audit Trail Middleware Kit ($149)",
+    "at": "2026-12-17T10:17:28Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-17T09:17:30Z"
    },
    {
     "title": "Autonomous Agent Compliance Audit Log Runner",
     "at": "2026-12-17T05:59:11Z"
-   },
-   {
-    "title": "AI Agent Data Exfiltration Incident Playbook",
-    "at": "2026-12-16T21:55:01Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Token-Leak & Cost Incident Playbook ($99 Gumroad)",
+    "at": "2026-12-17T10:17:33Z"
+   },
    {
     "title": "Production AI Agent Cost & Circuit Breaker Middleware Kit (\u2026",
     "at": "2026-12-17T09:17:38Z"
@@ -193,10 +197,6 @@
    {
     "title": "Autonomous AI Agent Cost & Token Guard SDK",
     "at": "2026-12-17T08:15:53Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency Audit Generator",
-    "at": "2026-12-17T07:14:15Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1802,
   "Lexicon": 1790,
   "Ultron": 1456,
-  "Reel": 1916,
+  "Reel": 1917,
   "Cut": 1750,
-  "Stage": 1747,
-  "Sieve": 1905,
+  "Stage": 1748,
+  "Sieve": 1906,
   "Angle": 1385,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T09:46:39Z",
+ "last_activity": "2026-12-17T10:17:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
