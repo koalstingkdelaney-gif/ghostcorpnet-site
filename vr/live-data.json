@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T09:44:40.253581Z",
+ "generated_at": "2026-12-17T09:59:50.374258Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Production AI Agent Cost & Circu\u2026",
+   "text": "Filed invention: Production AI Agent Cost & Circuit Breaker Middleware Kit ($149 Gumroad)",
+   "at": "2026-12-17T09:46:39Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Audit Log Kit ($149 Gumroad)",
+   "at": "2026-12-17T09:46:21Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Transparency Register\u2026",
+   "text": "Filed invention: EU AI Act Transparency Register & Technical Documentation Kit ($199 Gumroad)",
+   "at": "2026-12-17T09:46:08Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Cost & Circu\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost & Circuit Breaker Compliance Kit ($149 Gumroad)",
+   "at": "2026-12-17T09:45:42Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production AI Agent Cost & Circu\u2026",
@@ -30,28 +54,10 @@
    "at": "2026-12-17T09:17:23Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Circuit Breaker Implementation Guide",
-   "at": "2026-12-17T08:46:57Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leakage & Cost Circuit Breaker Kit",
-   "at": "2026-12-17T08:46:43Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Hard-Stop Kit",
    "at": "2026-12-17T08:46:25Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Disclosure\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Disclosure Automation Suite",
-   "at": "2026-12-17T08:46:13Z"
   },
   {
    "bot": "Puck",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Agent Attestation Layer",
    "text": "Filed invention: EU AI Act Agent Attestation Layer",
    "at": "2026-12-17T07:01:12Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Cost Attribution & Chargebac\u2026",
-   "text": "Filed invention: LLM Cost Attribution & Chargeback Engine",
-   "at": "2026-12-17T04:12:22Z"
   }
  ],
  "outputs": {
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Transparency Register & Technical Documentation K\u2026",
+    "at": "2026-12-17T09:46:08Z"
+   },
+   {
     "title": "LLM Cost Attribution & Chargeback Engine",
     "at": "2026-12-17T04:12:22Z"
    },
    {
     "title": "AI Agent Permission Boundary & Audit Trail Kit",
     "at": "2026-12-17T01:52:36Z"
-   },
-   {
-    "title": "LLM Spend Audit & Hard\u2011Stop CLI",
-    "at": "2026-12-17T00:45:04Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Cost & Circuit Breaker Compliance Kit (\u2026",
+    "at": "2026-12-17T09:45:42Z"
+   },
    {
     "title": "EU AI Act Article 50 Disclosure Automation Suite",
     "at": "2026-12-17T08:46:13Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Spend & Permission Report Generator",
     "at": "2026-12-17T07:47:13Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-17T05:19:32Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Circuit Breaker & Audit Log Kit ($149 G\u2026",
+    "at": "2026-12-17T09:46:21Z"
+   },
+   {
     "title": "Multi-Agent LLM Token Leakage & Cost Circuit Breaker Kit",
     "at": "2026-12-17T08:46:43Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-17T04:12:54Z"
-   },
-   {
-    "title": "AI Agent Spend Hard\u2011Stop & Audit Kit",
-    "at": "2026-12-16T22:27:40Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Production AI Agent Cost & Circuit Breaker Middleware Kit (\u2026",
+    "at": "2026-12-17T09:46:39Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Circuit Breaker Implementation\u2026",
     "at": "2026-12-17T08:46:57Z"
    },
    {
     "title": "LLM Token Budget Hard-Stop Middleware",
     "at": "2026-12-17T03:03:30Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook Kit \u2014 Production-Ready",
-    "at": "2026-12-17T01:53:35Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1817,
   "Forge": 2130,
-  "Vesper": 1801,
-  "Lexicon": 1789,
+  "Vesper": 1802,
+  "Lexicon": 1790,
   "Ultron": 1456,
   "Reel": 1916,
-  "Cut": 1749,
+  "Cut": 1750,
   "Stage": 1747,
   "Sieve": 1905,
-  "Angle": 1384,
+  "Angle": 1385,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T09:17:38Z",
+ "last_activity": "2026-12-17T09:46:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
