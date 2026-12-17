@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T22:08:44.817996Z",
+ "generated_at": "2026-12-17T22:23:57.213534Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Trail & Attestati\u2026",
+   "text": "Filed invention: AI Agent Audit Trail & Attestation Service",
+   "at": "2026-12-17T22:19:16Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: GhostCorpNet Spend Guard Live De\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: LLM Agent Unauthorized Action &\u2026",
    "text": "Filed invention: LLM Agent Unauthorized Action & Prompt Injection Audit Kit ($199 Gumroad)",
    "at": "2026-12-17T18:42:18Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Agent Spend-Contract: Orches\u2026",
-   "text": "Filed invention: LLM Agent Spend-Contract: Orchestration-Layer Enforcement SDK ($299 Gumroad + $49/mo telemetry)",
-   "at": "2026-12-17T14:15:34Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Trail & Attestation Service",
+    "at": "2026-12-17T22:19:16Z"
+   },
+   {
     "title": "LLM Agent Spend-Contract: Orchestration-Layer Enforcement S\u2026",
     "at": "2026-12-17T14:15:34Z"
    },
    {
     "title": "Token-Fuse: Hard-Limit Middleware for LLM Agents ($199 Gumr\u2026",
     "at": "2026-12-17T13:36:55Z"
-   },
-   {
-    "title": "EU AI Act Agent Attestation Layer",
-    "at": "2026-12-17T07:01:12Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2136,
   "Vesper": 1809,
   "Lexicon": 1799,
-  "Ultron": 1458,
+  "Ultron": 1459,
   "Reel": 1927,
   "Cut": 1758,
   "Stage": 1755,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T21:55:57Z",
+ "last_activity": "2026-12-17T22:19:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
