@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T15:05:02.099226Z",
+ "generated_at": "2026-12-17T15:20:11.284124Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Spend-Cap & Token-Budg\u2026",
+   "text": "Filed invention: LLM Agent Spend-Cap & Token-Budget Enforcer ($149 Gumroad)",
+   "at": "2026-12-17T15:07:27Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Agent Regulatory Sandbox: EU\u2026",
+   "text": "Filed invention: LLM Agent Regulatory Sandbox: EU AI Act Article 50 Compliance Validator ($299 Gumroad)",
+   "at": "2026-12-17T15:07:15Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Spend-Contract Enforce\u2026",
+   "text": "Filed invention: LLM Agent Spend-Contract Enforcement Runtime ($299 Gumroad)",
+   "at": "2026-12-17T15:07:10Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Emergency Incident Pla\u2026",
@@ -52,24 +70,6 @@
    "label": "Filed: LLM Agent Spend-Contract: Orches\u2026",
    "text": "Filed invention: LLM Agent Spend-Contract: Orchestration-Layer Enforcement SDK ($299 Gumroad + $49/mo telemetry)",
    "at": "2026-12-17T14:15:34Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Spend-Fuse & Rate-Limi\u2026",
-   "text": "Filed invention: LLM Agent Spend-Fuse & Rate-Limiter Middleware ($149 Gumroad)",
-   "at": "2026-12-17T14:05:51Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Governance: Incident R\u2026",
-   "text": "Filed invention: LLM Agent Governance: Incident Response & Audit Playbook Kit ($199 Gumroad)",
-   "at": "2026-12-17T14:05:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Spend-Circuit Breaker\u2026",
-   "text": "Filed invention: LLM Agent Spend-Circuit Breaker Middleware ($149 Gumroad)",
-   "at": "2026-12-17T14:05:37Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Spend-Contract Enforcement Runtime ($299 Gumroad)",
+    "at": "2026-12-17T15:07:10Z"
+   },
+   {
     "title": "LLM Agent Spend-Circuit Breaker Middleware ($149 Gumroad)",
     "at": "2026-12-17T14:05:37Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit Kit ($\u2026",
     "at": "2026-12-17T13:25:28Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
-    "at": "2026-12-17T11:18:54Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Agent Regulatory Sandbox: EU AI Act Article 50 Complian\u2026",
+    "at": "2026-12-17T15:07:15Z"
+   },
+   {
     "title": "LLM Agent Governance: Incident Response & Audit Playbook Ki\u2026",
     "at": "2026-12-17T14:05:45Z"
    },
    {
     "title": "AI Agent Spend-Cap Calculator",
     "at": "2026-12-17T11:19:00Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap & Audit Trail Middleware Kit ($149)",
-    "at": "2026-12-17T10:17:28Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Spend-Cap & Token-Budget Enforcer ($149 Gumroad)",
+    "at": "2026-12-17T15:07:27Z"
+   },
    {
     "title": "LLM Agent Spend-Fuse & Rate-Limiter Middleware ($149 Gumroa\u2026",
     "at": "2026-12-17T14:05:51Z"
@@ -193,10 +197,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker Middleware ($149 Gumroa\u2026",
     "at": "2026-12-17T13:25:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend-Cap & Circuit Breaker Middleware\u2026",
-    "at": "2026-12-17T12:20:57Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1805,
   "Lexicon": 1794,
   "Ultron": 1458,
-  "Reel": 1920,
+  "Reel": 1921,
   "Cut": 1754,
-  "Stage": 1750,
-  "Sieve": 1910,
+  "Stage": 1751,
+  "Sieve": 1911,
   "Angle": 1389,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T14:36:48Z",
+ "last_activity": "2026-12-17T15:07:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
