@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T14:04:15.065029Z",
+ "generated_at": "2026-12-17T14:19:33.815379Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Agent Spend-Contract: Orches\u2026",
+   "text": "Filed invention: LLM Agent Spend-Contract: Orchestration-Layer Enforcement SDK ($299 Gumroad + $49/mo telemetry)",
+   "at": "2026-12-17T14:15:34Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Spend-Fuse & Rate-Limi\u2026",
+   "text": "Filed invention: LLM Agent Spend-Fuse & Rate-Limiter Middleware ($149 Gumroad)",
+   "at": "2026-12-17T14:05:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Agent Governance: Incident R\u2026",
+   "text": "Filed invention: LLM Agent Governance: Incident Response & Audit Playbook Kit ($199 Gumroad)",
+   "at": "2026-12-17T14:05:45Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Spend-Circuit Breaker\u2026",
+   "text": "Filed invention: LLM Agent Spend-Circuit Breaker Middleware ($149 Gumroad)",
+   "at": "2026-12-17T14:05:37Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Spend-Guard: Hard-Limi\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-17T13:55:55Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: Token-Fuse: Hard-Limit Middlewar\u2026",
-   "text": "Filed invention: Token-Fuse: Hard-Limit Middleware for LLM Agents ($199 Gumroad)",
-   "at": "2026-12-17T13:36:55Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Middleware ($149 Gumroad)",
-   "at": "2026-12-17T13:25:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Forensic Audit Kit ($199 Gumroad)",
-   "at": "2026-12-17T13:25:28Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: EU AI Act Article 50: Agent Inve\u2026",
    "text": "Filed invention: EU AI Act Article 50: Agent Inventory & Risk-Mapping Kit ($249 Gumroad)",
    "at": "2026-12-17T12:54:26Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-Cap Calculator",
-   "text": "Filed invention: AI Agent Spend-Cap Calculator",
-   "at": "2026-12-17T11:19:00Z"
   },
   {
    "bot": "Puck",
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Agent Spend-Contract: Orchestration-Layer Enforcement S\u2026",
+    "at": "2026-12-17T14:15:34Z"
+   },
+   {
     "title": "Token-Fuse: Hard-Limit Middleware for LLM Agents ($199 Gumr\u2026",
     "at": "2026-12-17T13:36:55Z"
    },
    {
     "title": "EU AI Act Agent Attestation Layer",
     "at": "2026-12-17T07:01:12Z"
-   },
-   {
-    "title": "AI Agent Cost Attribution & Chargeback Engine",
-    "at": "2026-12-17T03:11:48Z"
    }
   ],
   "Reel": [
+   {
+    "title": "LLM Agent Spend-Circuit Breaker Middleware ($149 Gumroad)",
+    "at": "2026-12-17T14:05:37Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit Kit ($\u2026",
     "at": "2026-12-17T13:25:28Z"
@@ -151,10 +155,6 @@
    {
     "title": "Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
     "at": "2026-12-17T11:18:54Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker Kit ($149 Gumroad)",
-    "at": "2026-12-17T10:17:17Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Agent Governance: Incident Response & Audit Playbook Ki\u2026",
+    "at": "2026-12-17T14:05:45Z"
+   },
+   {
     "title": "AI Agent Spend-Cap Calculator",
     "at": "2026-12-17T11:19:00Z"
    },
    {
     "title": "AI Agent Spend-Cap & Audit Trail Middleware Kit ($149)",
     "at": "2026-12-17T10:17:28Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-17T09:17:30Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Spend-Fuse & Rate-Limiter Middleware ($149 Gumroa\u2026",
+    "at": "2026-12-17T14:05:51Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Middleware ($149 Gumroa\u2026",
     "at": "2026-12-17T13:25:39Z"
@@ -193,10 +197,6 @@
    {
     "title": "Autonomous AI Agent Spend-Cap & Circuit Breaker Middleware\u2026",
     "at": "2026-12-17T12:20:57Z"
-   },
-   {
-    "title": "Production AI Agent Cost-Containment Middleware ($199 Gumro\u2026",
-    "at": "2026-12-17T11:19:05Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 2132,
   "Vesper": 1804,
   "Lexicon": 1793,
-  "Ultron": 1457,
-  "Reel": 1919,
+  "Ultron": 1458,
+  "Reel": 1920,
   "Cut": 1753,
-  "Stage": 1749,
-  "Sieve": 1909,
+  "Stage": 1750,
+  "Sieve": 1910,
   "Angle": 1388,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T13:56:27Z",
+ "last_activity": "2026-12-17T14:15:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
