@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T01:48:34.355924Z",
+ "generated_at": "2026-12-17T02:03:52.052677Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,16 +12,34 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Kit \u2014 Production-Ready",
+   "at": "2026-12-17T01:53:35Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Permission Boundary & A\u2026",
+   "text": "Filed invention: AI Agent Permission Boundary & Audit Trail Kit",
+   "at": "2026-12-17T01:52:36Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Permission Boundary & A\u2026",
+   "text": "Filed invention: AI Agent Permission Boundary & Audit Trail Kit",
+   "at": "2026-12-17T01:52:16Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook Pack",
+   "at": "2026-12-17T01:49:59Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent Kill-Switch & Escrow Middleware",
    "at": "2026-12-17T01:37:13Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Spend Audit & Hard\u2011Stop CLI",
-   "text": "Filed invention: LLM Spend Audit & Hard\u2011Stop CLI",
-   "at": "2026-12-17T00:45:04Z"
   },
   {
    "bot": "Lexicon",
@@ -30,34 +48,16 @@
    "at": "2026-12-17T00:43:47Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook \u2013 EU AI Act Compliance Kit",
-   "at": "2026-12-17T00:43:44Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: LLM Spend Guard: One\u2011Click Audit\u2026",
    "text": "Filed invention: LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
    "at": "2026-12-17T00:12:58Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Incident Forensic Log Scrubber",
-   "text": "Filed invention: AI Incident Forensic Log Scrubber",
-   "at": "2026-12-16T22:28:57Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Hard\u2011Stop & Audit\u2026",
    "text": "Filed invention: AI Agent Spend Hard\u2011Stop & Audit Kit",
    "at": "2026-12-16T22:27:40Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Spend Hard-Stop & Audit Kit",
-   "text": "Filed invention: Agent Spend Hard-Stop & Audit Kit",
-   "at": "2026-12-16T22:26:54Z"
   },
   {
    "bot": "Stage",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Runbook Pack",
+    "at": "2026-12-17T01:49:59Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook \u2013 EU AI Act Compliance\u2026",
     "at": "2026-12-17T00:43:44Z"
    },
    {
     "title": "LLM Cost Guardian & Incident Trigger Kit",
     "at": "2026-12-16T23:33:30Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency Audit Generator",
-    "at": "2026-12-16T21:19:56Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Permission Boundary & Audit Trail Kit",
+    "at": "2026-12-17T01:52:16Z"
+   },
    {
     "title": "Agent Spend Hard-Stop & Audit Kit",
     "at": "2026-12-16T22:26:54Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-16T20:34:57Z"
-   },
-   {
-    "title": "Agent-Incident Post-Mortem & Remediation Playbook",
-    "at": "2026-12-16T19:32:51Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Permission Boundary & Audit Trail Kit",
+    "at": "2026-12-17T01:52:36Z"
+   },
    {
     "title": "LLM Spend Audit & Hard\u2011Stop CLI",
     "at": "2026-12-17T00:45:04Z"
@@ -109,10 +113,6 @@
    {
     "title": "LLM Spend Guard: One-Click Audit & Hard-Stop CLI",
     "at": "2026-12-16T23:37:06Z"
-   },
-   {
-    "title": "AI Agent Spend & Permissions Policy Engine",
-    "at": "2026-12-16T22:26:56Z"
    }
   ],
   "Lexicon": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Incident Response Runbook Kit \u2014 Production-Ready",
+    "at": "2026-12-17T01:53:35Z"
+   },
+   {
     "title": "AI Incident Forensic Log Scrubber",
     "at": "2026-12-16T22:28:57Z"
    },
    {
     "title": "Agent Spend Circuit-Breaker & Audit Log Generator",
     "at": "2026-12-16T21:22:11Z"
-   },
-   {
-    "title": "AI Agent Spend-Guard Circuit Breaker Kit",
-    "at": "2026-12-16T20:35:44Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1814,
-  "Forge": 2128,
-  "Vesper": 1799,
+  "Puck": 1815,
+  "Forge": 2129,
+  "Vesper": 1800,
   "Lexicon": 1785,
   "Ultron": 1453,
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
   "Sieve": 1902,
-  "Angle": 1381,
+  "Angle": 1382,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T01:37:13Z",
+ "last_activity": "2026-12-17T01:53:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
