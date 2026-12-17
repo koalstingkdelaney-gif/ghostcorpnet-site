@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T20:52:01.480143Z",
+ "generated_at": "2026-12-17T21:07:18.641111Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Spend-Cap & Signed-Aud\u2026",
+   "text": "Filed invention: LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
+   "at": "2026-12-17T20:55:05Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Agent API Drift & Unauthoriz\u2026",
+   "text": "Filed invention: LLM Agent API Drift & Unauthorized Tool-Call Detection Kit ($199 Gumroad)",
+   "at": "2026-12-17T20:54:55Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Spend-Cap & Signed-Aud\u2026",
+   "text": "Filed invention: LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
+   "at": "2026-12-17T20:54:45Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: LLM Agent Spend-Cap & Signed-Aud\u2026",
    "text": "Filed invention: LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
@@ -22,18 +40,6 @@
    "label": "Filed: Autonomous Agent Incident-Respon\u2026",
    "text": "Filed invention: Autonomous Agent Incident-Response & Audit Log Kit ($199 Gumroad)",
    "at": "2026-12-17T20:22:53Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Emergency Cost-Control\u2026",
-   "text": "Filed invention: LLM Agent Emergency Cost-Control & Kill-Switch Kit ($199 Gumroad)",
-   "at": "2026-12-17T19:57:41Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Spend-Cap & Incident-R\u2026",
-   "text": "Filed invention: LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
-   "at": "2026-12-17T19:57:20Z"
   },
   {
    "bot": "Angle",
@@ -52,12 +58,6 @@
    "label": "Filed: LLM Agent Spend-Cap & SOC2 Audit\u2026",
    "text": "Filed invention: LLM Agent Spend-Cap & SOC2 Audit Middleware ($199 Gumroad)",
    "at": "2026-12-17T19:43:49Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Audit & Financial Comp\u2026",
-   "text": "Filed invention: LLM Agent Audit & Financial Compliance Log-Extractor ($199 Gumroad)",
-   "at": "2026-12-17T19:13:21Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
+    "at": "2026-12-17T20:54:45Z"
+   },
+   {
     "title": "LLM Agent Spend-Cap & Incident-Response Kit ($199 Gumroad)",
     "at": "2026-12-17T19:57:20Z"
    },
    {
     "title": "LLM Agent Spend-Cap & Incident Response Kit ($199 Gumroad)",
     "at": "2026-12-17T19:13:16Z"
-   },
-   {
-    "title": "LLM Agent Spend Governance & Incident Response Kit ($199 Gu\u2026",
-    "at": "2026-12-17T18:11:59Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Agent API Drift & Unauthorized Tool-Call Detection Kit\u2026",
+    "at": "2026-12-17T20:54:55Z"
+   },
+   {
     "title": "LLM Agent Audit & Financial Compliance Log-Extractor ($199\u2026",
     "at": "2026-12-17T19:13:21Z"
    },
    {
     "title": "LLM Agent \"Shadow-Spend\" Detection & Cost-Allocation Dashbo\u2026",
     "at": "2026-12-17T17:09:07Z"
-   },
-   {
-    "title": "Enterprise AI Agent Compliance & Incident Response Kit ($19\u2026",
-    "at": "2026-12-17T16:07:53Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
+    "at": "2026-12-17T20:55:05Z"
+   },
    {
     "title": "LLM Agent Emergency Cost-Control & Kill-Switch Kit ($199 Gu\u2026",
     "at": "2026-12-17T19:57:41Z"
@@ -193,10 +197,6 @@
    {
     "title": "LLM Agent Emergency Kill-Switch & Cost-Cap Library ($199 Gu\u2026",
     "at": "2026-12-17T18:12:09Z"
-   },
-   {
-    "title": "LLM Agent Shadow-Spend & Cost-Allocation Audit Kit ($249 Gu\u2026",
-    "at": "2026-12-17T17:09:12Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1808,
   "Lexicon": 1798,
   "Ultron": 1458,
-  "Reel": 1925,
+  "Reel": 1926,
   "Cut": 1758,
-  "Stage": 1754,
-  "Sieve": 1915,
+  "Stage": 1755,
+  "Sieve": 1916,
   "Angle": 1393,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T20:23:33Z",
+ "last_activity": "2026-12-17T20:55:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
