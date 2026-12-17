@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T01:36:35.225968Z",
+ "generated_at": "2026-12-17T01:48:34.355924Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent Kill-Switch & Escrow Middleware",
+   "at": "2026-12-17T01:37:13Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: LLM Spend Audit & Hard\u2011Stop CLI",
@@ -34,12 +40,6 @@
    "label": "Filed: LLM Spend Guard: One\u2011Click Audit\u2026",
    "text": "Filed invention: LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
    "at": "2026-12-17T00:12:58Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Budget Sentinel",
-   "text": "Filed invention: LLM Budget Sentinel",
-   "at": "2026-12-16T23:20:14Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Kill-Switch & Escrow Middleware",
+    "at": "2026-12-17T01:37:13Z"
+   },
+   {
     "title": "LLM Budget Sentinel",
     "at": "2026-12-16T23:20:14Z"
    },
    {
     "title": "LLM Router Optimizer: Shadow-Eval Auto-Migration Engine",
     "at": "2026-12-16T22:41:25Z"
-   },
-   {
-    "title": "Autonomous Incident Triage & Zero-Day Patching Daemon",
-    "at": "2026-12-16T21:01:55Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2128,
   "Vesper": 1799,
   "Lexicon": 1785,
-  "Ultron": 1452,
+  "Ultron": 1453,
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T00:45:04Z",
+ "last_activity": "2026-12-17T01:37:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
