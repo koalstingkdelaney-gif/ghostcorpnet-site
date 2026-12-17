@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T02:49:19.300464Z",
+ "generated_at": "2026-12-17T03:04:28.165911Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: LLM Token Budget Hard-Stop Middl\u2026",
+   "text": "Filed invention: LLM Token Budget Hard-Stop Middleware",
+   "at": "2026-12-17T03:03:30Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Evidence Pack",
+   "at": "2026-12-17T03:00:05Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Sandbox Escape Detectio\u2026",
    "text": "Filed invention: AI Agent Sandbox Escape Detection & Containment Kit",
    "at": "2026-12-17T02:30:25Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Kit \u2014 Production-Ready",
-   "at": "2026-12-17T01:53:35Z"
   },
   {
    "bot": "Vesper",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook Pack",
    "at": "2026-12-17T01:49:59Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: CI/CD LLM Cost Gate & Audit Repo\u2026",
-   "text": "Filed invention: CI/CD LLM Cost Gate & Audit Report Kit",
-   "at": "2026-12-17T00:43:47Z"
   },
   {
    "bot": "Sieve",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 50 Transparency Evidence Pack",
+    "at": "2026-12-17T03:00:05Z"
+   },
+   {
     "title": "CI/CD LLM Cost Gate & Audit Report Kit",
     "at": "2026-12-17T00:43:47Z"
    },
    {
     "title": "LLM Spend Anomaly & Compliance Audit Kit",
     "at": "2026-12-16T23:33:35Z"
-   },
-   {
-    "title": "Agent-to-Human Escalation Gateway",
-    "at": "2026-12-16T22:26:03Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Token Budget Hard-Stop Middleware",
+    "at": "2026-12-17T03:03:30Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Kit \u2014 Production-Ready",
     "at": "2026-12-17T01:53:35Z"
    },
    {
     "title": "AI Incident Forensic Log Scrubber",
     "at": "2026-12-16T22:28:57Z"
-   },
-   {
-    "title": "Agent Spend Circuit-Breaker & Audit Log Generator",
-    "at": "2026-12-16T21:22:11Z"
    }
   ],
   "Dork Scouts": [
@@ -246,18 +246,18 @@
   "Puck": 1815,
   "Forge": 2129,
   "Vesper": 1800,
-  "Lexicon": 1785,
+  "Lexicon": 1786,
   "Ultron": 1454,
   "Reel": 1914,
   "Cut": 1747,
   "Stage": 1745,
   "Sieve": 1902,
-  "Angle": 1382,
+  "Angle": 1383,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T02:30:25Z",
+ "last_activity": "2026-12-17T03:03:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
