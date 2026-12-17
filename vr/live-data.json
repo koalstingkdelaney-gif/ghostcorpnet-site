@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T08:14:02.780925Z",
+ "generated_at": "2026-12-17T08:30:00.075835Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Cost & Token\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost & Token Guard SDK",
+   "at": "2026-12-17T08:15:53Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 50 Disclosure\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Disclosure & Attestation Kit",
+   "at": "2026-12-17T08:15:34Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Spend & Permission Repo\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Report Generator",
@@ -22,12 +34,6 @@
    "label": "Filed: EU AI Act Agent Compliance Kit",
    "text": "Filed invention: EU AI Act Agent Compliance Kit",
    "at": "2026-12-17T07:46:47Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Generator",
-   "at": "2026-12-17T07:14:15Z"
   },
   {
    "bot": "Ultron",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Permission Boundary & A\u2026",
    "text": "Filed invention: AI Agent Permission Boundary & Audit Trail Kit",
    "at": "2026-12-17T01:52:16Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Token-Cap Guard Kit",
-   "text": "Filed invention: AI Agent Token-Cap Guard Kit",
-   "at": "2026-12-16T21:07:47Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 50 Disclosure & Attestation Kit",
+    "at": "2026-12-17T08:15:34Z"
+   },
+   {
     "title": "AI Agent Token-Cap Guard Kit",
     "at": "2026-12-16T21:07:47Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Governance Middleware Kit",
     "at": "2026-12-16T20:04:12Z"
-   },
-   {
-    "title": "Production AI Spend-Guard & Circuit-Breaker Kit",
-    "at": "2026-12-16T19:24:10Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Cost & Token Guard SDK",
+    "at": "2026-12-17T08:15:53Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency Audit Generator",
     "at": "2026-12-17T07:14:15Z"
    },
    {
     "title": "LLM Spend Guard: One\u2011Click Audit & Hard\u2011Stop CLI",
     "at": "2026-12-17T00:12:58Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Technical Documentation Generator",
-    "at": "2026-12-16T23:01:38Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1801,
   "Lexicon": 1788,
   "Ultron": 1456,
-  "Reel": 1914,
+  "Reel": 1915,
   "Cut": 1748,
   "Stage": 1746,
-  "Sieve": 1903,
+  "Sieve": 1904,
   "Angle": 1383,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T07:47:13Z",
+ "last_activity": "2026-12-17T08:15:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
