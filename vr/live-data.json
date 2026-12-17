@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T06:47:48.438030Z",
+ "generated_at": "2026-12-17T07:02:58.519718Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Agent Attestation Layer",
+   "text": "Filed invention: EU AI Act Agent Attestation Layer",
+   "at": "2026-12-17T07:01:12Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Compliance Audi\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: LLM Cost Attribution & Chargebac\u2026",
    "text": "Filed invention: LLM Cost Attribution & Chargeback Engine",
    "at": "2026-12-17T04:12:22Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Attribution & Char\u2026",
-   "text": "Filed invention: AI Agent Cost Attribution & Chargeback Engine",
-   "at": "2026-12-17T03:11:48Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Agent Attestation Layer",
+    "at": "2026-12-17T07:01:12Z"
+   },
+   {
     "title": "AI Agent Cost Attribution & Chargeback Engine",
     "at": "2026-12-17T03:11:48Z"
    },
    {
     "title": "AI Agent Sandbox Escape Detection & Containment Kit",
     "at": "2026-12-17T02:30:25Z"
-   },
-   {
-    "title": "Autonomous AI Agent Kill-Switch & Escrow Middleware",
-    "at": "2026-12-17T01:37:13Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2129,
   "Vesper": 1801,
   "Lexicon": 1787,
-  "Ultron": 1455,
+  "Ultron": 1456,
   "Reel": 1914,
   "Cut": 1748,
   "Stage": 1746,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T05:59:11Z",
+ "last_activity": "2026-12-17T07:01:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
