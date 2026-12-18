@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T21:57:51.599554Z",
+ "generated_at": "2026-12-18T22:16:57.771078Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Multi-Agent LLM Token Leak & Ano\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leak & Anomaly Detection Gateway ($199)",
+   "at": "2026-12-18T22:06:45Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Pack ($299)",
+   "at": "2026-12-18T22:06:03Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Incident Post-Mort\u2026",
+   "text": "Filed invention: Autonomous AI Incident Post-Mortem Generator ($149)",
+   "at": "2026-12-18T22:05:32Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 50 Compliance\u2026",
@@ -36,28 +54,10 @@
    "at": "2026-12-18T21:01:59Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Spend-Cap & Audit Midd\u2026",
-   "text": "Filed invention: LLM Agent Spend-Cap & Audit Middleware Bundle ($249)",
-   "at": "2026-12-18T21:00:50Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Mesh Audit & Incident Resp\u2026",
    "text": "Filed invention: Agent-Mesh Audit & Incident Response Playbook ($199)",
    "at": "2026-12-18T21:00:33Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Mesh Audit & Compliance Lo\u2026",
-   "text": "Filed invention: Agent-Mesh Audit & Compliance Log-Sync ($299)",
-   "at": "2026-12-18T21:00:20Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Guard: EU AI Act Article 5\u2026",
-   "text": "Filed invention: Agent-Guard: EU AI Act Article 50 Compliance & Audit Bundle ($249)",
-   "at": "2026-12-18T21:00:14Z"
   },
   {
    "bot": "Forge",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Incident Post-Mortem Generator ($149)",
+    "at": "2026-12-18T22:05:32Z"
+   },
+   {
     "title": "Agent-Guard: EU AI Act Article 50 Compliance & Audit Bundle\u2026",
     "at": "2026-12-18T21:00:14Z"
    },
    {
     "title": "Agent-Mesh Failover & Circuit Breaker Kit ($199)",
     "at": "2026-12-18T19:57:38Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response Playbook ($299)",
-    "at": "2026-12-18T18:08:52Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 50 Compliance Evidence Pack ($299)",
+    "at": "2026-12-18T22:06:03Z"
+   },
+   {
     "title": "Agent-Mesh Audit & Compliance Log-Sync ($299)",
     "at": "2026-12-18T21:00:20Z"
    },
    {
     "title": "LLM Cost-Governance & Failover Architecture Guide",
     "at": "2026-12-18T19:57:46Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response & Forensic Log-Pack ($149)",
-    "at": "2026-12-18T19:14:36Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Multi-Agent LLM Token Leak & Anomaly Detection Gateway ($19\u2026",
+    "at": "2026-12-18T22:06:45Z"
+   },
+   {
     "title": "LLM Agent Spend-Cap & Audit Middleware Bundle ($249)",
     "at": "2026-12-18T21:00:50Z"
    },
    {
     "title": "AI Agent Spend Cap & Circuit Breaker Kit ($199)",
     "at": "2026-12-18T19:58:31Z"
-   },
-   {
-    "title": "Agent-Mesh API Token Fuse: Production Hard-Stop Kit ($149)",
-    "at": "2026-12-18T19:14:57Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1834,
+  "Puck": 1835,
   "Forge": 2147,
   "Vesper": 1828,
-  "Lexicon": 1816,
+  "Lexicon": 1817,
   "Ultron": 1475,
   "Reel": 1948,
-  "Cut": 1774,
+  "Cut": 1775,
   "Stage": 1773,
   "Sieve": 1936,
   "Angle": 1413,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T21:34:52Z",
+ "last_activity": "2026-12-18T22:06:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
