@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T13:23:17.661057Z",
+ "generated_at": "2026-12-18T13:50:10.933398Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
+   "at": "2026-12-18T13:41:46Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response & Rec\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Recovery Kit ($199)",
+   "at": "2026-12-18T13:41:39Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker Middleware ($249)",
+   "at": "2026-12-18T13:41:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Governance & EU AI Act\u2026",
+   "text": "Filed invention: AI Agent Governance & EU AI Act Article 50 Compliance Playbook",
+   "at": "2026-12-18T13:41:23Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend & Compliance Audi\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-18T13:01:03Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Runaway Spen\u2026",
-   "text": "Filed invention: Autonomous AI Agent Runaway Spend & Loop Killer ($199)",
-   "at": "2026-12-18T12:40:40Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Multi-Agent Permissio\u2026",
-   "text": "Filed invention: Autonomous Multi-Agent Permission Boundary & Scope Enforcement Kit ($249)",
-   "at": "2026-12-18T12:40:31Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Cost Overrun Incident Log &\u2026",
-   "text": "Filed invention: LLM Cost Overrun Incident Log & Post-Mortem Template ($39)",
-   "at": "2026-12-18T12:40:22Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: LLM Agent API Usage Hard-Stop Mi\u2026",
    "text": "Filed invention: LLM Agent API Usage Hard-Stop Middleware ($299)",
    "at": "2026-12-18T12:40:16Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Latency & Cost\u2026",
-   "text": "Filed invention: Autonomous Agent Latency & Cost Circuit Breaker Module",
-   "at": "2026-12-18T12:40:08Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous AI Agent Circuit Breaker Middleware ($249)",
+    "at": "2026-12-18T13:41:33Z"
+   },
+   {
     "title": "LLM Cost Overrun Incident Log & Post-Mortem Template ($39)",
     "at": "2026-12-18T12:40:22Z"
    },
    {
     "title": "LLM Agent Cost-Anomaly Detection & Recovery Protocol ($149)",
     "at": "2026-12-18T11:38:51Z"
-   },
-   {
-    "title": "Redis-Backed AI Agent Spend-Governor Kit ($199)",
-    "at": "2026-12-18T09:43:59Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Governance & EU AI Act Article 50 Compliance Playb\u2026",
+    "at": "2026-12-18T13:41:23Z"
+   },
    {
     "title": "Autonomous Agent Latency & Cost Circuit Breaker Module",
     "at": "2026-12-18T12:40:08Z"
@@ -123,10 +127,6 @@
    {
     "title": "LLM Agent Incident Response Runbook & Escalation Matrix ($1\u2026",
     "at": "2026-12-18T11:38:35Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
-    "at": "2026-12-18T10:45:31Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response & Recovery Kit ($199)",
+    "at": "2026-12-18T13:41:39Z"
+   },
+   {
     "title": "Autonomous Multi-Agent Permission Boundary & Scope Enforcem\u2026",
     "at": "2026-12-18T12:40:31Z"
    },
    {
     "title": "LLM Agent Rate-Limit Circuit Breaker Kit ($199)",
     "at": "2026-12-18T10:45:49Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response Playbook ($199)",
-    "at": "2026-12-18T08:48:50Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
+    "at": "2026-12-18T13:41:46Z"
+   },
+   {
     "title": "Autonomous AI Agent Runaway Spend & Loop Killer ($199)",
     "at": "2026-12-18T12:40:40Z"
    },
    {
     "title": "LLM Agent Post-Mortem & Incident Response Playbook ($199)",
     "at": "2026-12-18T11:39:16Z"
-   },
-   {
-    "title": "LLM Agent Cost-Spike Incident Response Playbook ($149)",
-    "at": "2026-12-18T10:46:00Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1829,
   "Forge": 2143,
-  "Vesper": 1819,
-  "Lexicon": 1809,
+  "Vesper": 1820,
+  "Lexicon": 1810,
   "Ultron": 1472,
   "Reel": 1939,
-  "Cut": 1765,
+  "Cut": 1766,
   "Stage": 1765,
   "Sieve": 1927,
-  "Angle": 1404,
+  "Angle": 1405,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T13:11:09Z",
+ "last_activity": "2026-12-18T13:41:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
