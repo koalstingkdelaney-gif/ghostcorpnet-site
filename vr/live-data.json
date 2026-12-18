@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-17T23:53:04.973258Z",
+ "generated_at": "2026-12-18T00:08:13.320314Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend Control & Complia\u2026",
+   "text": "Filed invention: AI Agent Spend Control & Compliance Audit Kit ($99)",
+   "at": "2026-12-17T23:55:29Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Control & Rate Li\u2026",
+   "text": "Filed invention: AI Agent Spend Control & Rate Limit Kit ($99)",
+   "at": "2026-12-17T23:54:57Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Flight Recorder ($299/s\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-17T23:05:03Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Kit ($99)",
-   "at": "2026-12-17T23:04:03Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: LLM Agent Cost-Cap Governance Ki\u2026",
    "text": "Filed invention: LLM Agent Cost-Cap Governance Kit ($199)",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency Checker ($49)",
    "at": "2026-12-17T22:27:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent API Drift & Unauthoriz\u2026",
-   "text": "Filed invention: LLM Agent API Drift & Unauthorized Tool-Call Detection Kit ($199 Gumroad)",
-   "at": "2026-12-17T20:54:55Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Control & Rate Limit Kit ($99)",
+    "at": "2026-12-17T23:54:57Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Kit ($99)",
     "at": "2026-12-17T23:04:03Z"
    },
    {
     "title": "GhostCorpNet Spend Guard Live Demo",
     "at": "2026-12-17T21:55:57Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
-    "at": "2026-12-17T20:54:45Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend Control & Compliance Audit Kit ($99)",
+    "at": "2026-12-17T23:55:29Z"
+   },
+   {
     "title": "LLM Agent API Drift & Unauthorized Tool-Call Detection Kit\u2026",
     "at": "2026-12-17T20:54:55Z"
    },
    {
     "title": "LLM Agent Audit & Financial Compliance Log-Extractor ($199\u2026",
     "at": "2026-12-17T19:13:21Z"
-   },
-   {
-    "title": "LLM Agent \"Shadow-Spend\" Detection & Cost-Allocation Dashbo\u2026",
-    "at": "2026-12-17T17:09:07Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1811,
   "Lexicon": 1801,
   "Ultron": 1461,
-  "Reel": 1928,
+  "Reel": 1929,
   "Cut": 1759,
-  "Stage": 1755,
+  "Stage": 1756,
   "Sieve": 1917,
   "Angle": 1396,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T23:47:41Z",
+ "last_activity": "2026-12-17T23:55:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
