@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T15:21:14.042971Z",
+ "generated_at": "2026-12-18T15:33:33.165032Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Forensic Log-Bundle ($249)",
+   "at": "2026-12-18T15:24:14Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident-Response Runbook ($299)",
+   "at": "2026-12-18T15:24:05Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Latency & Cost\u2026",
+   "text": "Filed invention: Autonomous Agent Latency & Cost Impact Benchmark ($199)",
+   "at": "2026-12-18T15:23:57Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Audit-Ready\u2026",
+   "text": "Filed invention: Autonomous AI Agent Audit-Ready Compliance Playbook ($299)",
+   "at": "2026-12-18T15:23:38Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production AI Agent Cost-Cap Kit\u2026",
@@ -30,24 +54,6 @@
    "at": "2026-12-18T14:53:11Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Production AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Production AI Agent Circuit-Breaker Kit ($149)",
-   "at": "2026-12-18T14:22:53Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Cost-Cap Dec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap Decorator ($99)",
-   "at": "2026-12-18T14:22:43Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Cost-Cap Dec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap Decorator ($99)",
-   "at": "2026-12-18T14:22:39Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit Breaker Middleware ($149)",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Spend-Risk Calculator",
    "text": "Filed invention: AI Agent Spend-Risk Calculator",
    "at": "2026-12-18T14:22:23Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Governance & EU AI Act\u2026",
-   "text": "Filed invention: AI Agent Governance & EU AI Act Article 50 Compliance Playbook",
-   "at": "2026-12-18T13:41:23Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Latency & Cost Impact Benchmark ($199)",
+    "at": "2026-12-18T15:23:57Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Cap Decorator ($99)",
     "at": "2026-12-18T14:22:39Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker Middleware ($249)",
     "at": "2026-12-18T13:41:33Z"
-   },
-   {
-    "title": "LLM Cost Overrun Incident Log & Post-Mortem Template ($39)",
-    "at": "2026-12-18T12:40:22Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Audit-Ready Compliance Playbook ($299)",
+    "at": "2026-12-18T15:23:38Z"
+   },
    {
     "title": "AI Agent Governance & EU AI Act Article 50 Compliance Playb\u2026",
     "at": "2026-12-18T13:41:23Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous Agent Latency & Cost Circuit Breaker Module",
     "at": "2026-12-18T12:40:08Z"
-   },
-   {
-    "title": "LLM Agent Incident Response Runbook & Escalation Matrix ($1\u2026",
-    "at": "2026-12-18T11:38:35Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Incident-Response Runbook ($299)",
+    "at": "2026-12-18T15:24:05Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Cap Decorator ($99)",
     "at": "2026-12-18T14:22:43Z"
    },
    {
     "title": "AI Agent Incident Response & Recovery Kit ($199)",
     "at": "2026-12-18T13:41:39Z"
-   },
-   {
-    "title": "Autonomous Multi-Agent Permission Boundary & Scope Enforcem\u2026",
-    "at": "2026-12-18T12:40:31Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Forensic Log-Bundle (\u2026",
+    "at": "2026-12-18T15:24:14Z"
+   },
+   {
     "title": "Production AI Agent Circuit-Breaker Kit ($149)",
     "at": "2026-12-18T14:22:53Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
     "at": "2026-12-18T13:41:46Z"
-   },
-   {
-    "title": "Autonomous AI Agent Runaway Spend & Loop Killer ($199)",
-    "at": "2026-12-18T12:40:40Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1830,
   "Forge": 2144,
-  "Vesper": 1821,
-  "Lexicon": 1810,
+  "Vesper": 1822,
+  "Lexicon": 1811,
   "Ultron": 1472,
   "Reel": 1941,
-  "Cut": 1767,
+  "Cut": 1768,
   "Stage": 1766,
   "Sieve": 1929,
-  "Angle": 1406,
+  "Angle": 1407,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T14:53:20Z",
+ "last_activity": "2026-12-18T15:24:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
