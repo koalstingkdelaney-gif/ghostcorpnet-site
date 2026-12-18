@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T06:55:06.971897Z",
+ "generated_at": "2026-12-18T07:10:16.886587Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook",
+   "at": "2026-12-18T06:57:04Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Permission Boundary Enf\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Incident Response Playbook\u2026",
    "text": "Filed invention: Agent Incident Response Playbook: EU AI Act Article 50 Compliance",
    "at": "2026-12-18T03:45:29Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Runaway Agent Budget Guard \u2014 Log\u2026",
-   "text": "Filed invention: Runaway Agent Budget Guard \u2014 Log-Paring Circuit Breaker",
-   "at": "2026-12-18T02:40:40Z"
   }
  ],
  "outputs": {
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Incident Response Runbook",
+    "at": "2026-12-18T06:57:04Z"
+   },
+   {
     "title": "Runaway Agent Budget Guard \u2014 Log-Paring Circuit Breaker",
     "at": "2026-12-18T02:40:40Z"
    },
    {
     "title": "AI Agent Spend Guard: A Working Python Harness ($49)",
     "at": "2026-12-18T01:33:25Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Audit Kit ($99)",
-    "at": "2026-12-17T23:38:27Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1762,
   "Stage": 1759,
   "Sieve": 1921,
-  "Angle": 1398,
+  "Angle": 1399,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T06:54:16Z",
+ "last_activity": "2026-12-18T06:57:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
