@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T23:32:48.544182Z",
+ "generated_at": "2026-12-18T23:47:57.864535Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Egress Control Plane (AECP)",
+   "text": "Filed invention: Agent Egress Control Plane (AECP)",
+   "at": "2026-12-18T23:39:22Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Incident Response & For\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Article 50 Governance\u2026",
    "text": "Filed invention: EU AI Act Article 50 Governance Playbook ($249)",
    "at": "2026-12-18T22:51:52Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous API Egress Firewall (\u2026",
-   "text": "Filed invention: Autonomous API Egress Firewall ($299)",
-   "at": "2026-12-18T22:48:14Z"
   },
   {
    "bot": "Reel",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Egress Control Plane (AECP)",
+    "at": "2026-12-18T23:39:22Z"
+   },
+   {
     "title": "Autonomous API Egress Firewall ($299)",
     "at": "2026-12-18T22:48:14Z"
    },
    {
     "title": "Agent-Mesh Token Fuse ($199)",
     "at": "2026-12-18T19:04:19Z"
-   },
-   {
-    "title": "Agent-Mesh Runtime Compliance Engine ($499)",
-    "at": "2026-12-18T18:27:55Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2147,
   "Vesper": 1829,
   "Lexicon": 1818,
-  "Ultron": 1476,
+  "Ultron": 1477,
   "Reel": 1949,
   "Cut": 1776,
   "Stage": 1774,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T23:25:45Z",
+ "last_activity": "2026-12-18T23:39:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
