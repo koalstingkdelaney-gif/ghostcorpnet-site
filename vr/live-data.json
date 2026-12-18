@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T10:43:03.834632Z",
+ "generated_at": "2026-12-18T10:58:13.840897Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Cost-Spike Incident Re\u2026",
+   "text": "Filed invention: LLM Agent Cost-Spike Incident Response Playbook ($149)",
+   "at": "2026-12-18T10:46:00Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Rate-Limit Circuit Bre\u2026",
+   "text": "Filed invention: LLM Agent Rate-Limit Circuit Breaker Kit ($199)",
+   "at": "2026-12-18T10:45:49Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Agent Shadow-Spend Audit Scr\u2026",
+   "text": "Filed invention: LLM Agent Shadow-Spend Audit Script ($129)",
+   "at": "2026-12-18T10:45:38Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit ($199)",
+   "at": "2026-12-18T10:45:31Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Cost-Anomaly Incident Respon\u2026",
+   "text": "Filed invention: LLM Cost-Anomaly Incident Response Runbook ($149)",
+   "at": "2026-12-18T10:45:26Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Agent API Key Quarantine &\u2026",
@@ -36,44 +66,18 @@
    "at": "2026-12-18T10:08:22Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous API Spend-Limit Gatew\u2026",
-   "text": "Filed invention: Autonomous API Spend-Limit Gateway ($199)",
-   "at": "2026-12-18T09:44:31Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Redis-Backed AI Agent Spend-Gove\u2026",
    "text": "Filed invention: Redis-Backed AI Agent Spend-Governor Kit ($199)",
    "at": "2026-12-18T09:43:59Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend-Exposure Stress T\u2026",
-   "text": "Filed invention: AI Agent Spend-Exposure Stress Tester",
-   "at": "2026-12-18T09:43:37Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
-   "text": "Filed invention: Agent-Mesh Incident Response Playbook ($199)",
-   "at": "2026-12-18T08:48:50Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
-   "text": "Filed invention: Agent-Mesh Incident Response Playbook ($199)",
-   "at": "2026-12-18T08:48:29Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent Prompt Injection Fir\u2026",
-   "text": "Filed invention: Multi-Agent Prompt Injection Firewall Kit ($199)",
-   "at": "2026-12-18T08:48:08Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "LLM Cost-Anomaly Incident Response Runbook ($149)",
+    "at": "2026-12-18T10:45:26Z"
+   },
    {
     "title": "Multi-Agent Prompt Injection Firewall Kit ($199)",
     "at": "2026-12-18T08:48:08Z"
@@ -81,13 +85,13 @@
    {
     "title": "AI Agent Incident Response Runbook ($149)",
     "at": "2026-12-18T06:53:44Z"
-   },
-   {
-    "title": "Agent Spend Arbitrage & Budget Guard Kit ($99)",
-    "at": "2026-12-18T04:54:52Z"
    }
   ],
   "Forge": [
+   {
+    "title": "LLM Agent Shadow-Spend Audit Script ($129)",
+    "at": "2026-12-18T10:45:38Z"
+   },
    {
     "title": "Agent-Mesh Incident Response Playbook ($199)",
     "at": "2026-12-18T08:48:29Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Agent Spend & Permission Governance Kit ($199)",
     "at": "2026-12-18T07:43:52Z"
-   },
-   {
-    "title": "AI Agent Permission Boundary Enforcement Kit ($179)",
-    "at": "2026-12-18T06:54:16Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
+    "at": "2026-12-18T10:45:31Z"
+   },
+   {
     "title": "AI Agent Spend-Exposure Stress Tester",
     "at": "2026-12-18T09:43:37Z"
    },
    {
     "title": "Autonomous LLM Spend-Cap Proxy Middleware",
     "at": "2026-12-18T08:48:22Z"
-   },
-   {
-    "title": "Agent Incident Response Playbook: EU AI Act Article 50 Comp\u2026",
-    "at": "2026-12-18T03:45:29Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Agent Rate-Limit Circuit Breaker Kit ($199)",
+    "at": "2026-12-18T10:45:49Z"
+   },
+   {
     "title": "Agent-Mesh Incident Response Playbook ($199)",
     "at": "2026-12-18T08:48:50Z"
    },
    {
     "title": "Agent Audit Trail Exporter for EU AI Act Article 50 Complia\u2026",
     "at": "2026-12-18T04:57:42Z"
-   },
-   {
-    "title": "AI Agent Compliance Audit Kit ($199)",
-    "at": "2026-12-18T03:47:49Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Cost-Spike Incident Response Playbook ($149)",
+    "at": "2026-12-18T10:46:00Z"
+   },
+   {
     "title": "Autonomous API Spend-Limit Gateway ($199)",
     "at": "2026-12-18T09:44:31Z"
    },
    {
     "title": "Multi-Agent API Budget Guardrail Controller ($199)",
     "at": "2026-12-18T08:49:09Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook",
-    "at": "2026-12-18T06:57:04Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1827,
-  "Forge": 2141,
+  "Puck": 1828,
+  "Forge": 2142,
   "Vesper": 1817,
-  "Lexicon": 1806,
+  "Lexicon": 1807,
   "Ultron": 1471,
   "Reel": 1936,
-  "Cut": 1763,
+  "Cut": 1764,
   "Stage": 1762,
   "Sieve": 1924,
-  "Angle": 1401,
+  "Angle": 1402,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T10:15:17Z",
+ "last_activity": "2026-12-18T10:46:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
