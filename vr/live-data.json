@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T22:16:57.771078Z",
+ "generated_at": "2026-12-18T22:32:12.016209Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Spend Cap & Audit Log K\u2026",
+   "text": "Filed invention: AI Agent Spend Cap & Audit Log Kit ($149)",
+   "at": "2026-12-18T22:21:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend-Cap & Circuit-Bre\u2026",
+   "text": "Filed invention: AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
+   "at": "2026-12-18T22:20:14Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Multi-Agent LLM Token Leak & Ano\u2026",
@@ -30,22 +42,10 @@
    "at": "2026-12-18T22:05:32Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Pack ($299)",
-   "at": "2026-12-18T21:34:52Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend\u2011Cap & Audit Dashb\u2026",
    "text": "Filed invention: AI Agent Spend\u2011Cap & Audit Dashboard Kit",
    "at": "2026-12-18T21:34:44Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend\u2011Cap & Circuit\u2011Bre\u2026",
-   "text": "Filed invention: AI Agent Spend\u2011Cap & Circuit\u2011Breaker Kit ($199)",
-   "at": "2026-12-18T21:34:26Z"
   },
   {
    "bot": "Angle",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
+    "at": "2026-12-18T22:20:14Z"
+   },
+   {
     "title": "AI Agent Spend\u2011Cap & Circuit\u2011Breaker Kit ($199)",
     "at": "2026-12-18T21:34:26Z"
    },
    {
     "title": "LLM Cost Governance Incident Playbook",
     "at": "2026-12-18T20:29:18Z"
-   },
-   {
-    "title": "Agent-Mesh API Budget Hard-Stop Kit ($149)",
-    "at": "2026-12-18T19:45:41Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Spend Cap & Audit Log Kit ($149)",
+    "at": "2026-12-18T22:21:08Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($299)",
     "at": "2026-12-18T21:34:52Z"
    },
    {
     "title": "AI Agent Spend Governance & Incident Response Kit",
     "at": "2026-12-18T20:29:46Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budget Governor ($199)",
-    "at": "2026-12-18T19:45:53Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1828,
   "Lexicon": 1817,
   "Ultron": 1475,
-  "Reel": 1948,
+  "Reel": 1949,
   "Cut": 1775,
   "Stage": 1773,
-  "Sieve": 1936,
+  "Sieve": 1937,
   "Angle": 1413,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T22:06:45Z",
+ "last_activity": "2026-12-18T22:21:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
