@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T09:57:20.824493Z",
+ "generated_at": "2026-12-18T10:12:36.990385Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Fleet Spend-Governance App\u2026",
+   "text": "Filed invention: Agent Fleet Spend-Governance Appliance ($499)",
+   "at": "2026-12-18T10:08:22Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous API Spend-Limit Gatew\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Multi-Agent Prompt Injection Fir\u2026",
    "text": "Filed invention: Multi-Agent Prompt Injection Firewall Kit ($199)",
    "at": "2026-12-18T08:48:08Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous API Spend-Cap Interce\u2026",
-   "text": "Filed invention: Autonomous API Spend-Cap Interceptor",
-   "at": "2026-12-18T08:42:13Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Fleet Spend-Governance Appliance ($499)",
+    "at": "2026-12-18T10:08:22Z"
+   },
+   {
     "title": "Autonomous API Spend-Cap Interceptor",
     "at": "2026-12-18T08:42:13Z"
    },
    {
     "title": "AI Agent Audit Evidence Packager (AAEP)",
     "at": "2026-12-18T07:23:50Z"
-   },
-   {
-    "title": "AI Agent Compliance Orchestrator (AACO)",
-    "at": "2026-12-18T06:40:21Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2141,
   "Vesper": 1817,
   "Lexicon": 1806,
-  "Ultron": 1470,
+  "Ultron": 1471,
   "Reel": 1935,
   "Cut": 1763,
   "Stage": 1761,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T09:44:31Z",
+ "last_activity": "2026-12-18T10:08:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
