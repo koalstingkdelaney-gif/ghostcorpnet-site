@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T02:30:31.384490Z",
+ "generated_at": "2026-12-18T02:45:41.089375Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Runaway Agent Budget Guard \u2014 Log\u2026",
+   "text": "Filed invention: Runaway Agent Budget Guard \u2014 Log-Paring Circuit Breaker",
+   "at": "2026-12-18T02:40:40Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Kit ($149)",
+   "at": "2026-12-18T02:39:22Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent Spend Guard: Productio\u2026",
+   "text": "Filed invention: LLM Agent Spend Guard: Production Integration Kit ($149)",
+   "at": "2026-12-18T02:37:37Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Spend & Incident Response Kit ($149)",
+   "at": "2026-12-18T02:37:33Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: LLM Cost Governance Suite ($299)",
@@ -24,28 +48,10 @@
    "at": "2026-12-18T02:06:39Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Guard: A Working\u2026",
-   "text": "Filed invention: AI Agent Spend Guard: A Working Python Harness ($49)",
-   "at": "2026-12-18T01:33:25Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend Governance Kit",
    "text": "Filed invention: AI Agent Spend Governance Kit",
    "at": "2026-12-18T01:32:22Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Kit ($149)",
-   "at": "2026-12-18T01:31:48Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit ($149)",
-   "at": "2026-12-18T01:31:45Z"
   },
   {
    "bot": "Stage",
@@ -60,12 +66,6 @@
    "at": "2026-12-18T01:01:26Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Cost-Cap Governance Ki\u2026",
-   "text": "Filed invention: LLM Agent Cost-Cap Governance Kit ($199)",
-   "at": "2026-12-17T22:29:27Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: LLM Agent Rate-Limit and Circuit\u2026",
    "text": "Filed invention: LLM Agent Rate-Limit and Circuit-Breaker Middleware ($149)",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend & Incident Response Kit ($149)",
+    "at": "2026-12-18T02:37:33Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Kit ($149)",
     "at": "2026-12-18T01:31:45Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Templates ($49)",
     "at": "2026-12-18T00:26:24Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency Checker ($49)",
-    "at": "2026-12-17T22:27:52Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "LLM Agent Spend Guard: Production Integration Kit ($149)",
+    "at": "2026-12-18T02:37:37Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency Audit Kit ($149)",
     "at": "2026-12-18T01:31:48Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Kit ($149)",
     "at": "2026-12-17T23:35:54Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
-    "at": "2026-12-17T22:28:05Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Article 50 Transparency Audit Kit ($149)",
+    "at": "2026-12-18T02:39:22Z"
+   },
+   {
     "title": "LLM Agent Cost-Cap Governance Kit ($199)",
     "at": "2026-12-17T22:29:27Z"
    },
    {
     "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
     "at": "2026-12-17T20:23:33Z"
-   },
-   {
-    "title": "LLM Agent Spend Runaway Emergency Shield ($199 Gumroad)",
-    "at": "2026-12-17T18:42:42Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Runaway Agent Budget Guard \u2014 Log-Paring Circuit Breaker",
+    "at": "2026-12-18T02:40:40Z"
+   },
+   {
     "title": "AI Agent Spend Guard: A Working Python Harness ($49)",
     "at": "2026-12-18T01:33:25Z"
    },
    {
     "title": "AI Agent Spend & Permission Audit Kit ($99)",
     "at": "2026-12-17T23:38:27Z"
-   },
-   {
-    "title": "AI Agent Spend Guard Kit",
-    "at": "2026-12-17T22:30:34Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1823,
+  "Puck": 1824,
   "Forge": 2137,
   "Vesper": 1813,
-  "Lexicon": 1802,
+  "Lexicon": 1803,
   "Ultron": 1463,
   "Reel": 1930,
-  "Cut": 1759,
+  "Cut": 1760,
   "Stage": 1757,
   "Sieve": 1919,
-  "Angle": 1397,
+  "Angle": 1398,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T02:12:00Z",
+ "last_activity": "2026-12-18T02:40:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
