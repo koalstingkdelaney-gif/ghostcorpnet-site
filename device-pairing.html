@@ -77,7 +77,7 @@ hr{border:0;border-top:1px solid var(--line);margin:20px 0}
       csrf = data.csrf_token;
       status.className = "status good";
       status.textContent = "Owner session verified. You can create one pairing code.";
-      generate.disabled = false;
+      generate.disabled = codeActive;
     } catch (error) {
       status.className = "status warn";
       status.textContent = "Owner session unavailable: " + error.message + ". The HTTPS API proxy/backend may not be deployed.";
