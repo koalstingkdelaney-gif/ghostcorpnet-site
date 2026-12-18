@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T07:40:48.155509Z",
+ "generated_at": "2026-12-18T07:55:58.952357Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Gove\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Governance Kit ($199)",
+   "at": "2026-12-18T07:43:52Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Audit Evidence Packager\u2026",
    "text": "Filed invention: AI Agent Audit Evidence Packager (AAEP)",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook",
    "at": "2026-12-18T06:57:04Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Permission Boundary Enf\u2026",
-   "text": "Filed invention: AI Agent Permission Boundary Enforcement Kit ($179)",
-   "at": "2026-12-18T06:54:16Z"
   },
   {
    "bot": "Puck",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Spend & Permission Governance Kit ($199)",
+    "at": "2026-12-18T07:43:52Z"
+   },
+   {
     "title": "AI Agent Permission Boundary Enforcement Kit ($179)",
     "at": "2026-12-18T06:54:16Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Circuit Breaker Kit ($149)",
     "at": "2026-12-18T04:55:37Z"
-   },
-   {
-    "title": "LLM Agent Rate-Limit and Circuit-Breaker Middleware ($149)",
-    "at": "2026-12-17T22:28:35Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1826,
-  "Forge": 2139,
+  "Forge": 2140,
   "Vesper": 1815,
   "Lexicon": 1804,
   "Ultron": 1469,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T07:23:50Z",
+ "last_activity": "2026-12-18T07:43:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
