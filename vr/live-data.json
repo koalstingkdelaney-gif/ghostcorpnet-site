@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T23:17:39.317369Z",
+ "generated_at": "2026-12-18T23:32:48.544182Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Incident Response & For\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Forensics Kit ($199)",
+   "at": "2026-12-18T23:25:45Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Spend Attribution & Audit\u2026",
+   "text": "Filed invention: Agent Spend Attribution & Audit Ledger ($149)",
+   "at": "2026-12-18T23:25:39Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent Runaway Bill Forensics Kit\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-18T22:48:14Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend Cap & Audit Log K\u2026",
-   "text": "Filed invention: AI Agent Spend Cap & Audit Log Kit ($149)",
-   "at": "2026-12-18T22:21:08Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend-Cap & Circuit-Bre\u2026",
    "text": "Filed invention: AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous AI Incident Post-Mort\u2026",
    "text": "Filed invention: Autonomous AI Incident Post-Mortem Generator ($149)",
    "at": "2026-12-18T22:05:32Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend\u2011Cap & Audit Dashb\u2026",
-   "text": "Filed invention: AI Agent Spend\u2011Cap & Audit Dashboard Kit",
-   "at": "2026-12-18T21:34:44Z"
   },
   {
    "bot": "Forge",
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent Spend Attribution & Audit Ledger ($149)",
+    "at": "2026-12-18T23:25:39Z"
+   },
+   {
     "title": "AI Agent Spend\u2011Cap & Audit Dashboard Kit",
     "at": "2026-12-18T21:34:44Z"
    },
    {
     "title": "AI Agent Spend-Anomaly Risk Calculator",
     "at": "2026-12-18T20:29:24Z"
-   },
-   {
-    "title": "Agent-Mesh API Budget Compliance Kit",
-    "at": "2026-12-18T19:45:49Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Incident Response & Forensics Kit ($199)",
+    "at": "2026-12-18T23:25:45Z"
+   },
    {
     "title": "AI Agent Spend Cap & Audit Log Kit ($149)",
     "at": "2026-12-18T22:21:08Z"
@@ -193,10 +197,6 @@
    {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($299)",
     "at": "2026-12-18T21:34:52Z"
-   },
-   {
-    "title": "AI Agent Spend Governance & Incident Response Kit",
-    "at": "2026-12-18T20:29:46Z"
    }
   ],
   "Angle": [
@@ -250,14 +250,14 @@
   "Ultron": 1476,
   "Reel": 1949,
   "Cut": 1776,
-  "Stage": 1773,
-  "Sieve": 1937,
+  "Stage": 1774,
+  "Sieve": 1938,
   "Angle": 1414,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T22:53:21Z",
+ "last_activity": "2026-12-18T23:25:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
