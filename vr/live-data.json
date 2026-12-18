@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T11:28:36.872501Z",
+ "generated_at": "2026-12-18T11:52:21.065325Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Post-Mortem & Incident\u2026",
+   "text": "Filed invention: LLM Agent Post-Mortem & Incident Response Playbook ($199)",
+   "at": "2026-12-18T11:39:16Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Agent Cost-Anomaly Detection\u2026",
+   "text": "Filed invention: LLM Agent Cost-Anomaly Detection & Recovery Protocol ($149)",
+   "at": "2026-12-18T11:38:51Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent Incident Response Runb\u2026",
+   "text": "Filed invention: LLM Agent Incident Response Runbook & Escalation Matrix ($149)",
+   "at": "2026-12-18T11:38:35Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Agent LLM Cost Governance\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-18T11:16:22Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Cost-Spike Incident Re\u2026",
-   "text": "Filed invention: LLM Agent Cost-Spike Incident Response Playbook ($149)",
-   "at": "2026-12-18T10:46:00Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: LLM Agent Rate-Limit Circuit Bre\u2026",
    "text": "Filed invention: LLM Agent Rate-Limit Circuit Breaker Kit ($199)",
@@ -48,12 +60,6 @@
    "at": "2026-12-18T10:45:38Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit ($199)",
-   "at": "2026-12-18T10:45:31Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: LLM Cost-Anomaly Incident Respon\u2026",
    "text": "Filed invention: LLM Cost-Anomaly Incident Response Runbook ($149)",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Fleet Spend-Governance App\u2026",
    "text": "Filed invention: Agent Fleet Spend-Governance Appliance ($499)",
    "at": "2026-12-18T10:08:22Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Redis-Backed AI Agent Spend-Gove\u2026",
-   "text": "Filed invention: Redis-Backed AI Agent Spend-Governor Kit ($199)",
-   "at": "2026-12-18T09:43:59Z"
   }
  ],
  "outputs": {
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Agent Cost-Anomaly Detection & Recovery Protocol ($149)",
+    "at": "2026-12-18T11:38:51Z"
+   },
+   {
     "title": "Redis-Backed AI Agent Spend-Governor Kit ($199)",
     "at": "2026-12-18T09:43:59Z"
    },
    {
     "title": "Autonomous API Spend-Cap Middleware Kit",
     "at": "2026-12-18T08:48:44Z"
-   },
-   {
-    "title": "LLM Incident Post-Mortem & Containment Runbook ($149)",
-    "at": "2026-12-18T04:56:31Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Agent Incident Response Runbook & Escalation Matrix ($1\u2026",
+    "at": "2026-12-18T11:38:35Z"
+   },
    {
     "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
     "at": "2026-12-18T10:45:31Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Spend-Exposure Stress Tester",
     "at": "2026-12-18T09:43:37Z"
-   },
-   {
-    "title": "Autonomous LLM Spend-Cap Proxy Middleware",
-    "at": "2026-12-18T08:48:22Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Post-Mortem & Incident Response Playbook ($199)",
+    "at": "2026-12-18T11:39:16Z"
+   },
+   {
     "title": "LLM Agent Cost-Spike Incident Response Playbook ($149)",
     "at": "2026-12-18T10:46:00Z"
    },
    {
     "title": "Autonomous API Spend-Limit Gateway ($199)",
     "at": "2026-12-18T09:44:31Z"
-   },
-   {
-    "title": "Multi-Agent API Budget Guardrail Controller ($199)",
-    "at": "2026-12-18T08:49:09Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1828,
   "Forge": 2142,
-  "Vesper": 1817,
-  "Lexicon": 1807,
+  "Vesper": 1818,
+  "Lexicon": 1808,
   "Ultron": 1471,
   "Reel": 1937,
   "Cut": 1764,
   "Stage": 1763,
   "Sieve": 1925,
-  "Angle": 1402,
+  "Angle": 1403,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T11:16:31Z",
+ "last_activity": "2026-12-18T11:39:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
