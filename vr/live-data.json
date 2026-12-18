@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T03:31:08.487827Z",
+ "generated_at": "2026-12-18T03:43:33.366481Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: Agent Contract Enforcement Layer\u2026",
+   "text": "Filed invention: Agent Contract Enforcement Layer (ACEL)",
+   "at": "2026-12-18T03:32:36Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: AI Agent Hallucination Alert Kit",
    "text": "Filed invention: AI Agent Hallucination Alert Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Spend Guard: Production\u2026",
    "text": "Filed invention: AI Agent Spend Guard: Production Integration Kit",
    "at": "2026-12-18T03:12:54Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Liability Runtime",
-   "text": "Filed invention: Agent Liability Runtime",
-   "at": "2026-12-18T02:53:16Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Contract Enforcement Layer (ACEL)",
+    "at": "2026-12-18T03:32:36Z"
+   },
+   {
     "title": "Agent Liability Runtime",
     "at": "2026-12-18T02:53:16Z"
    },
    {
     "title": "LLM Cost Governance Suite ($299)",
     "at": "2026-12-18T02:12:00Z"
-   },
-   {
-    "title": "AI Agent Runtime Compliance Shim ($299/mo per seat)",
-    "at": "2026-12-18T01:18:38Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2137,
   "Vesper": 1813,
   "Lexicon": 1803,
-  "Ultron": 1464,
+  "Ultron": 1465,
   "Reel": 1931,
   "Cut": 1760,
   "Stage": 1758,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T03:12:59Z",
+ "last_activity": "2026-12-18T03:32:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
