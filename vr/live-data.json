@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T17:04:49.430701Z",
+ "generated_at": "2026-12-18T17:19:59.326247Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Python Agent-Budget Decorator Li\u2026",
+   "text": "Filed invention: Python Agent-Budget Decorator Library ($149)",
+   "at": "2026-12-18T17:07:57Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Spend-Guard Implementation\u2026",
+   "text": "Filed invention: Agent Spend-Guard Implementation Suite ($199)",
+   "at": "2026-12-18T17:07:49Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
+   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
+   "at": "2026-12-18T17:07:42Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Governance\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Governance Implementation Kit ($299)",
+   "at": "2026-12-18T17:07:30Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent-Governance Runtime Gateway\u2026",
@@ -36,24 +60,6 @@
    "at": "2026-12-18T16:37:02Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Spend-Govern\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend-Governance & Forensic Audit-Kit ($249)",
-   "at": "2026-12-18T16:06:39Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Governance Hard-Stop Decor\u2026",
-   "text": "Filed invention: Agent-Governance Hard-Stop Decorator Kit ($249)",
-   "at": "2026-12-18T16:06:30Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Governance Hard-Stop Decor\u2026",
-   "text": "Filed invention: Agent-Governance Hard-Stop Decorator Kit ($249)",
-   "at": "2026-12-18T16:06:24Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Governance Hard-Stop Decor\u2026",
    "text": "Filed invention: Agent-Governance Hard-Stop Decorator Kit ($249)",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
    "text": "Filed invention: AI Agent Spend-Exposure Calculator",
    "at": "2026-12-18T16:05:58Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Audit-Ready\u2026",
-   "text": "Filed invention: Autonomous AI Agent Audit-Ready Compliance Playbook ($299)",
-   "at": "2026-12-18T15:23:38Z"
   }
  ],
  "outputs": {
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend-Exposure Calculator",
+    "at": "2026-12-18T17:07:42Z"
+   },
+   {
     "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
     "at": "2026-12-18T16:06:24Z"
    },
    {
     "title": "Autonomous Agent Latency & Cost Impact Benchmark ($199)",
     "at": "2026-12-18T15:23:57Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap Decorator ($99)",
-    "at": "2026-12-18T14:22:39Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50 Governance Implementation Kit ($299)",
+    "at": "2026-12-18T17:07:30Z"
+   },
    {
     "title": "Autonomous AI Agent Audit-Ready Compliance Playbook ($299)",
     "at": "2026-12-18T15:23:38Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Governance & EU AI Act Article 50 Compliance Playb\u2026",
     "at": "2026-12-18T13:41:23Z"
-   },
-   {
-    "title": "Autonomous Agent Latency & Cost Circuit Breaker Module",
-    "at": "2026-12-18T12:40:08Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Spend-Guard Implementation Suite ($199)",
+    "at": "2026-12-18T17:07:49Z"
+   },
+   {
     "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
     "at": "2026-12-18T16:06:30Z"
    },
    {
     "title": "Autonomous AI Agent Incident-Response Runbook ($299)",
     "at": "2026-12-18T15:24:05Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap Decorator ($99)",
-    "at": "2026-12-18T14:22:43Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Python Agent-Budget Decorator Library ($149)",
+    "at": "2026-12-18T17:07:57Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend-Governance & Forensic Audit-Kit (\u2026",
     "at": "2026-12-18T16:06:39Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Forensic Log-Bundle (\u2026",
     "at": "2026-12-18T15:24:14Z"
-   },
-   {
-    "title": "Production AI Agent Circuit-Breaker Kit ($149)",
-    "at": "2026-12-18T14:22:53Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1831,
   "Forge": 2145,
-  "Vesper": 1823,
-  "Lexicon": 1811,
+  "Vesper": 1824,
+  "Lexicon": 1812,
   "Ultron": 1473,
   "Reel": 1943,
-  "Cut": 1769,
+  "Cut": 1770,
   "Stage": 1768,
   "Sieve": 1931,
-  "Angle": 1408,
+  "Angle": 1409,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T16:58:13Z",
+ "last_activity": "2026-12-18T17:07:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
