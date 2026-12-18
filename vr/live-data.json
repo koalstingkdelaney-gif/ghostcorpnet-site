@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T15:33:33.165032Z",
+ "generated_at": "2026-12-18T15:48:50.588473Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($249)",
+   "at": "2026-12-18T15:35:48Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Spend-Govern\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Governance & Forensic Audit-Kit ($249)",
+   "at": "2026-12-18T15:35:36Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($249)",
+   "at": "2026-12-18T15:35:14Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: Autonomous AI Agent Audit-Ready\u2026",
    "text": "Filed invention: Autonomous AI Agent Audit-Ready Compliance Playbook ($299)",
    "at": "2026-12-18T15:23:38Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Cost-Cap Kit\u2026",
-   "text": "Filed invention: Production AI Agent Cost-Cap Kit ($149)",
-   "at": "2026-12-18T14:53:20Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Financial Exposure Calc\u2026",
-   "text": "Filed invention: AI Agent Financial Exposure Calculator",
-   "at": "2026-12-18T14:53:16Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend-Cap Package ($149)",
-   "at": "2026-12-18T14:53:11Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($\u2026",
+    "at": "2026-12-18T15:35:14Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit Breaker & Spend-Cap Package ($1\u2026",
     "at": "2026-12-18T14:53:11Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker Middleware ($249)",
     "at": "2026-12-18T13:51:55Z"
-   },
-   {
-    "title": "LLM API Spend Exposure Calculator",
-    "at": "2026-12-18T13:11:00Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Spend-Governance & Forensic Audit-Kit (\u2026",
+    "at": "2026-12-18T15:35:36Z"
+   },
+   {
     "title": "AI Agent Financial Exposure Calculator",
     "at": "2026-12-18T14:53:16Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
     "at": "2026-12-18T13:11:04Z"
-   },
-   {
-    "title": "LLM API Budget Guardrail & Automated Audit Kit ($199)",
-    "at": "2026-12-18T12:09:50Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($\u2026",
+    "at": "2026-12-18T15:35:48Z"
+   },
    {
     "title": "Production AI Agent Cost-Cap Kit ($149)",
     "at": "2026-12-18T14:53:20Z"
@@ -193,10 +197,6 @@
    {
     "title": "Production AI Agent Cost Cap & Rate Limiter ($149)",
     "at": "2026-12-18T13:52:08Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Audit Kit ($299)",
-    "at": "2026-12-18T13:11:09Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1822,
   "Lexicon": 1811,
   "Ultron": 1472,
-  "Reel": 1941,
+  "Reel": 1942,
   "Cut": 1768,
-  "Stage": 1766,
-  "Sieve": 1929,
+  "Stage": 1767,
+  "Sieve": 1930,
   "Angle": 1407,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T15:24:14Z",
+ "last_activity": "2026-12-18T15:35:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
