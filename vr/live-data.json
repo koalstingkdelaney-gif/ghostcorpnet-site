@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T04:44:16.906338Z",
+ "generated_at": "2026-12-18T04:59:25.901478Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Cut",
+   "label": "Filed: Agent Audit Trail Exporter for E\u2026",
+   "text": "Filed invention: Agent Audit Trail Exporter for EU AI Act Article 50 Compliance ($149)",
+   "at": "2026-12-18T04:57:42Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Incident Post-Mortem & Conta\u2026",
+   "text": "Filed invention: LLM Incident Post-Mortem & Containment Runbook ($149)",
+   "at": "2026-12-18T04:56:31Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Kit ($149)",
+   "at": "2026-12-18T04:55:37Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Arbitrage & Budget G\u2026",
+   "text": "Filed invention: Agent Spend Arbitrage & Budget Guard Kit ($99)",
+   "at": "2026-12-18T04:54:52Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: Agent Policy Runtime (APR)",
    "text": "Filed invention: Agent Policy Runtime (APR)",
@@ -22,18 +46,6 @@
    "label": "Filed: Gumroad Link Validator",
    "text": "Filed invention: Gumroad Link Validator",
    "at": "2026-12-18T04:21:33Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
-   "text": "Filed invention: AI Agent Compliance Audit Kit ($199)",
-   "at": "2026-12-18T03:47:49Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Incident Retrospective Too\u2026",
-   "text": "Filed invention: Agent Incident Retrospective Toolkit ($149)",
-   "at": "2026-12-18T03:47:30Z"
   },
   {
    "bot": "Lexicon",
@@ -54,26 +66,18 @@
    "at": "2026-12-18T02:40:40Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
-   "text": "Filed invention: AI Agent Spend & Incident Response Kit ($149)",
-   "at": "2026-12-18T02:37:33Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend Guard: Production\u2026",
    "text": "Filed invention: AI Agent Spend Guard: Production Integration Kit ($149)",
    "at": "2026-12-18T02:06:39Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM Agent Rate-Limit and Circuit\u2026",
-   "text": "Filed invention: LLM Agent Rate-Limit and Circuit-Breaker Middleware ($149)",
-   "at": "2026-12-17T22:28:35Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent Spend Arbitrage & Budget Guard Kit ($99)",
+    "at": "2026-12-18T04:54:52Z"
+   },
    {
     "title": "AI Agent Spend & Incident Response Kit ($149)",
     "at": "2026-12-18T02:37:33Z"
@@ -81,13 +85,13 @@
    {
     "title": "AI Agent Incident Response Playbook Kit ($149)",
     "at": "2026-12-18T01:31:45Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Templates ($49)",
-    "at": "2026-12-18T00:26:24Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Failover & Circuit Breaker Kit ($149)",
+    "at": "2026-12-18T04:55:37Z"
+   },
    {
     "title": "LLM Agent Rate-Limit and Circuit-Breaker Middleware ($149)",
     "at": "2026-12-17T22:28:35Z"
@@ -95,13 +99,13 @@
    {
     "title": "LLM Agent Spend-Cap & SOC2 Audit Middleware ($199 Gumroad)",
     "at": "2026-12-17T19:43:49Z"
-   },
-   {
-    "title": "LLM Agent Rate-Limit & Token-Budget Circuit Breaker ($199 G\u2026",
-    "at": "2026-12-17T16:38:16Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "LLM Incident Post-Mortem & Containment Runbook ($149)",
+    "at": "2026-12-18T04:56:31Z"
+   },
    {
     "title": "Agent Incident Retrospective Toolkit ($149)",
     "at": "2026-12-18T03:47:30Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Agent Spend Governance Kit",
     "at": "2026-12-18T01:32:22Z"
-   },
-   {
-    "title": "AI Agent Token Budget Enforcement Kit ($99)",
-    "at": "2026-12-18T00:28:55Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Audit Trail Exporter for EU AI Act Article 50 Complia\u2026",
+    "at": "2026-12-18T04:57:42Z"
+   },
+   {
     "title": "AI Agent Compliance Audit Kit ($199)",
     "at": "2026-12-18T03:47:49Z"
    },
    {
     "title": "EU AI Act Article 50 Transparency Audit Kit ($149)",
     "at": "2026-12-18T02:39:22Z"
-   },
-   {
-    "title": "LLM Agent Cost-Cap Governance Kit ($199)",
-    "at": "2026-12-17T22:29:27Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1824,
-  "Forge": 2137,
-  "Vesper": 1814,
+  "Puck": 1825,
+  "Forge": 2138,
+  "Vesper": 1815,
   "Lexicon": 1804,
   "Ultron": 1466,
   "Reel": 1932,
-  "Cut": 1761,
+  "Cut": 1762,
   "Stage": 1758,
   "Sieve": 1919,
   "Angle": 1398,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T04:25:23Z",
+ "last_activity": "2026-12-18T04:57:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
