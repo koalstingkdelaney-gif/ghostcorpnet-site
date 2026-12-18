@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T09:11:52.116467Z",
+ "generated_at": "2026-12-18T09:27:01.321443Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Agent Spend-Contro\u2026",
+   "text": "Filed invention: Enterprise AI Agent Spend-Control & Audit Framework ($299)",
+   "at": "2026-12-18T09:19:53Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent Prompt Injection Fir\u2026",
+   "text": "Filed invention: Multi-Agent Prompt Injection Firewall Kit ($199)",
+   "at": "2026-12-18T09:19:39Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous API Spend-Cap Middlew\u2026",
+   "text": "Filed invention: Autonomous API Spend-Cap Middleware Kit ($199)",
+   "at": "2026-12-18T09:19:34Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Multi-Agent API Budget Guardrail\u2026",
@@ -52,24 +70,6 @@
    "label": "Filed: Autonomous API Spend-Cap Interce\u2026",
    "text": "Filed invention: Autonomous API Spend-Cap Interceptor",
    "at": "2026-12-18T08:42:13Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent-Audit Log Generator for EU\u2026",
-   "text": "Filed invention: Agent-Audit Log Generator for EU AI Act ($149)",
-   "at": "2026-12-18T08:17:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Autonomous Guardrails D\u2026",
-   "text": "Filed invention: AI Agent Autonomous Guardrails Deployment Kit ($149)",
-   "at": "2026-12-18T08:17:50Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend-Cap Guard Impleme\u2026",
-   "text": "Filed invention: AI Agent Spend-Cap Guard Implementation Kit ($149)",
-   "at": "2026-12-18T08:17:42Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous API Spend-Cap Middleware Kit ($199)",
+    "at": "2026-12-18T09:19:34Z"
+   },
+   {
     "title": "AI Agent Spend-Cap Guard Implementation Kit ($149)",
     "at": "2026-12-18T08:17:42Z"
    },
    {
     "title": "AI Agent Rollback & State Recovery Playbook ($149)",
     "at": "2026-12-18T05:32:21Z"
-   },
-   {
-    "title": "Gumroad Link Validator",
-    "at": "2026-12-18T04:21:33Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent Prompt Injection Firewall Kit ($199)",
+    "at": "2026-12-18T09:19:39Z"
+   },
+   {
     "title": "AI Agent Autonomous Guardrails Deployment Kit ($149)",
     "at": "2026-12-18T08:17:50Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Playbook Kit ($149)",
     "at": "2026-12-18T06:21:27Z"
-   },
-   {
-    "title": "AI Agent Hallucination Alert Kit",
-    "at": "2026-12-18T03:12:59Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Enterprise AI Agent Spend-Control & Audit Framework ($299)",
+    "at": "2026-12-18T09:19:53Z"
+   },
    {
     "title": "Agent-Audit Log Generator for EU AI Act ($149)",
     "at": "2026-12-18T08:17:52Z"
@@ -193,10 +197,6 @@
    {
     "title": "Agent-to-Human Handoff Protocol Kit ($129)",
     "at": "2026-12-18T06:22:05Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Compliance Dashboard ($199)",
-    "at": "2026-12-18T05:33:42Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1816,
   "Lexicon": 1805,
   "Ultron": 1470,
-  "Reel": 1934,
+  "Reel": 1935,
   "Cut": 1763,
-  "Stage": 1760,
-  "Sieve": 1922,
+  "Stage": 1761,
+  "Sieve": 1923,
   "Angle": 1400,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T08:49:09Z",
+ "last_activity": "2026-12-18T09:19:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
