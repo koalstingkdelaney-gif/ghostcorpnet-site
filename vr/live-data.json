@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T09:42:10.813890Z",
+ "generated_at": "2026-12-18T09:57:20.824493Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous API Spend-Limit Gatew\u2026",
+   "text": "Filed invention: Autonomous API Spend-Limit Gateway ($199)",
+   "at": "2026-12-18T09:44:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Redis-Backed AI Agent Spend-Gove\u2026",
+   "text": "Filed invention: Redis-Backed AI Agent Spend-Governor Kit ($199)",
+   "at": "2026-12-18T09:43:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend-Exposure Stress T\u2026",
+   "text": "Filed invention: AI Agent Spend-Exposure Stress Tester",
+   "at": "2026-12-18T09:43:37Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Agent Spend-Contro\u2026",
@@ -30,34 +48,16 @@
    "at": "2026-12-18T09:19:34Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Multi-Agent API Budget Guardrail\u2026",
-   "text": "Filed invention: Multi-Agent API Budget Guardrail Controller ($199)",
-   "at": "2026-12-18T08:49:09Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
    "text": "Filed invention: Agent-Mesh Incident Response Playbook ($199)",
    "at": "2026-12-18T08:48:50Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous API Spend-Cap Middlew\u2026",
-   "text": "Filed invention: Autonomous API Spend-Cap Middleware Kit",
-   "at": "2026-12-18T08:48:44Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
    "text": "Filed invention: Agent-Mesh Incident Response Playbook ($199)",
    "at": "2026-12-18T08:48:29Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous LLM Spend-Cap Proxy M\u2026",
-   "text": "Filed invention: Autonomous LLM Spend-Cap Proxy Middleware",
-   "at": "2026-12-18T08:48:22Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Redis-Backed AI Agent Spend-Governor Kit ($199)",
+    "at": "2026-12-18T09:43:59Z"
+   },
+   {
     "title": "Autonomous API Spend-Cap Middleware Kit",
     "at": "2026-12-18T08:48:44Z"
    },
    {
     "title": "LLM Incident Post-Mortem & Containment Runbook ($149)",
     "at": "2026-12-18T04:56:31Z"
-   },
-   {
-    "title": "Agent Incident Retrospective Toolkit ($149)",
-    "at": "2026-12-18T03:47:30Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Spend-Exposure Stress Tester",
+    "at": "2026-12-18T09:43:37Z"
+   },
    {
     "title": "Autonomous LLM Spend-Cap Proxy Middleware",
     "at": "2026-12-18T08:48:22Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent Incident Response Playbook: EU AI Act Article 50 Comp\u2026",
     "at": "2026-12-18T03:45:29Z"
-   },
-   {
-    "title": "LLM Agent Spend Guard: Production Integration Kit ($149)",
-    "at": "2026-12-18T02:37:37Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous API Spend-Limit Gateway ($199)",
+    "at": "2026-12-18T09:44:31Z"
+   },
+   {
     "title": "Multi-Agent API Budget Guardrail Controller ($199)",
     "at": "2026-12-18T08:49:09Z"
    },
    {
     "title": "AI Agent Incident Response Runbook",
     "at": "2026-12-18T06:57:04Z"
-   },
-   {
-    "title": "Runaway Agent Budget Guard \u2014 Log-Paring Circuit Breaker",
-    "at": "2026-12-18T02:40:40Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1827,
   "Forge": 2141,
-  "Vesper": 1816,
-  "Lexicon": 1805,
+  "Vesper": 1817,
+  "Lexicon": 1806,
   "Ultron": 1470,
   "Reel": 1935,
   "Cut": 1763,
   "Stage": 1761,
   "Sieve": 1923,
-  "Angle": 1400,
+  "Angle": 1401,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T09:19:53Z",
+ "last_activity": "2026-12-18T09:44:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
