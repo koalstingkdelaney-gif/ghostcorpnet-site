@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T04:13:57.691940Z",
+ "generated_at": "2026-12-18T04:29:07.257824Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Runtime (APR)",
+   "text": "Filed invention: Agent Policy Runtime (APR)",
+   "at": "2026-12-18T04:25:23Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Gumroad Link Validator",
+   "text": "Filed invention: Gumroad Link Validator",
+   "at": "2026-12-18T04:21:33Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
@@ -30,22 +42,10 @@
    "at": "2026-12-18T03:45:29Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: Agent Contract Enforcement Layer\u2026",
-   "text": "Filed invention: Agent Contract Enforcement Layer (ACEL)",
-   "at": "2026-12-18T03:32:36Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Hallucination Alert Kit",
    "text": "Filed invention: AI Agent Hallucination Alert Kit",
    "at": "2026-12-18T03:12:59Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Guard: Production\u2026",
-   "text": "Filed invention: AI Agent Spend Guard: Production Integration Kit",
-   "at": "2026-12-18T03:12:54Z"
   },
   {
    "bot": "Angle",
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Policy Runtime (APR)",
+    "at": "2026-12-18T04:25:23Z"
+   },
+   {
     "title": "Agent Contract Enforcement Layer (ACEL)",
     "at": "2026-12-18T03:32:36Z"
    },
    {
     "title": "Agent Liability Runtime",
     "at": "2026-12-18T02:53:16Z"
-   },
-   {
-    "title": "LLM Cost Governance Suite ($299)",
-    "at": "2026-12-18T02:12:00Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Gumroad Link Validator",
+    "at": "2026-12-18T04:21:33Z"
+   },
    {
     "title": "AI Agent Spend Guard: Production Integration Kit",
     "at": "2026-12-18T03:12:54Z"
@@ -151,10 +155,6 @@
    {
     "title": "AI Agent Incident Response Playbook Kit ($149)",
     "at": "2026-12-18T01:01:26Z"
-   },
-   {
-    "title": "AI Agent Spend Control & Rate Limit Kit ($99)",
-    "at": "2026-12-17T23:54:57Z"
    }
   ],
   "Cut": [
@@ -247,8 +247,8 @@
   "Forge": 2137,
   "Vesper": 1814,
   "Lexicon": 1804,
-  "Ultron": 1465,
-  "Reel": 1931,
+  "Ultron": 1466,
+  "Reel": 1932,
   "Cut": 1761,
   "Stage": 1758,
   "Sieve": 1919,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T03:47:49Z",
+ "last_activity": "2026-12-18T04:25:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
