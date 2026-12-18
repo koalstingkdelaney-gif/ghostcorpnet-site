@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T02:00:13.017858Z",
+ "generated_at": "2026-12-18T02:15:21.420628Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Cost Governance Suite ($299)",
+   "text": "Filed invention: LLM Cost Governance Suite ($299)",
+   "at": "2026-12-18T02:12:00Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Spend Guard: Production\u2026",
+   "text": "Filed invention: AI Agent Spend Guard: Production Integration Kit ($149)",
+   "at": "2026-12-18T02:06:39Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend Guard: A Working\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Kit ($149)",
    "at": "2026-12-18T01:31:45Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Compliance Shim\u2026",
-   "text": "Filed invention: AI Agent Runtime Compliance Shim ($299/mo per seat)",
-   "at": "2026-12-18T01:18:38Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
-   "text": "Filed invention: AI Agent Compliance Audit Kit ($149)",
-   "at": "2026-12-18T01:05:53Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Cost Governance Suite ($299)",
+    "at": "2026-12-18T02:12:00Z"
+   },
+   {
     "title": "AI Agent Runtime Compliance Shim ($299/mo per seat)",
     "at": "2026-12-18T01:18:38Z"
    },
    {
     "title": "AI Agent Flight Recorder ($299/seat/yr)",
     "at": "2026-12-17T23:47:41Z"
-   },
-   {
-    "title": "AI Agent Liability Ledger ($499/seat/yr)",
-    "at": "2026-12-17T23:05:49Z"
    }
   ],
   "Reel": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Spend Guard: Production Integration Kit ($149)",
+    "at": "2026-12-18T02:06:39Z"
+   },
+   {
     "title": "AI Agent Compliance Audit Kit ($149)",
     "at": "2026-12-18T01:05:53Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
     "at": "2026-12-17T23:05:03Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
-    "at": "2026-12-17T20:55:05Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 2137,
   "Vesper": 1813,
   "Lexicon": 1802,
-  "Ultron": 1462,
+  "Ultron": 1463,
   "Reel": 1930,
   "Cut": 1759,
   "Stage": 1757,
-  "Sieve": 1918,
+  "Sieve": 1919,
   "Angle": 1397,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T01:33:25Z",
+ "last_activity": "2026-12-18T02:12:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
