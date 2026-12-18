@@ -122,7 +122,7 @@ hr{border:0;border-top:1px solid var(--line);margin:20px 0}
       status.className = "status warn";
       status.textContent = "Could not create pairing code: " + error.message;
     } finally {
-      generate.disabled = false;
+      generate.disabled = codeActive || !csrf;
     }
   }
 
