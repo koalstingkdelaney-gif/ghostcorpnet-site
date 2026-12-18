@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T18:58:10.416548Z",
+ "generated_at": "2026-12-18T19:13:20.152666Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Mesh Token Fuse ($199)",
+   "text": "Filed invention: Agent-Mesh Token Fuse ($199)",
+   "at": "2026-12-18T19:04:19Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-Mesh API Budget Circuit-Br\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Agent-Mesh API Spend-Guard & Com\u2026",
    "text": "Filed invention: Agent-Mesh API Spend-Guard & Compliance Circuit Breaker Kit ($199)",
    "at": "2026-12-18T18:44:08Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Mesh Runtime Compliance En\u2026",
-   "text": "Filed invention: Agent-Mesh Runtime Compliance Engine ($499)",
-   "at": "2026-12-18T18:27:55Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Mesh Token Fuse ($199)",
+    "at": "2026-12-18T19:04:19Z"
+   },
+   {
     "title": "Agent-Mesh Runtime Compliance Engine ($499)",
     "at": "2026-12-18T18:27:55Z"
    },
    {
     "title": "Agent-Governance Runtime Gateway ($349)",
     "at": "2026-12-18T16:58:13Z"
-   },
-   {
-    "title": "Agent Mesh Observability & Drift Detector ($349)",
-    "at": "2026-12-18T13:01:03Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2146,
   "Vesper": 1825,
   "Lexicon": 1813,
-  "Ultron": 1474,
+  "Ultron": 1475,
   "Reel": 1945,
   "Cut": 1771,
   "Stage": 1770,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T18:44:20Z",
+ "last_activity": "2026-12-18T19:04:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
