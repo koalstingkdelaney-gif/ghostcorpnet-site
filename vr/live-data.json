@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T05:29:46.532973Z",
+ "generated_at": "2026-12-18T05:39:13.982231Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Spend & Permission Comp\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Compliance Dashboard ($199)",
+   "at": "2026-12-18T05:33:42Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Rollback & State Recove\u2026",
+   "text": "Filed invention: AI Agent Rollback & State Recovery Playbook ($149)",
+   "at": "2026-12-18T05:32:21Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Agent Audit Trail Exporter for E\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-18T04:25:23Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Gumroad Link Validator",
-   "text": "Filed invention: Gumroad Link Validator",
-   "at": "2026-12-18T04:21:33Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent Incident Response Playbook\u2026",
    "text": "Filed invention: Agent Incident Response Playbook: EU AI Act Article 50 Compliance",
@@ -64,12 +70,6 @@
    "label": "Filed: Runaway Agent Budget Guard \u2014 Log\u2026",
    "text": "Filed invention: Runaway Agent Budget Guard \u2014 Log-Paring Circuit Breaker",
    "at": "2026-12-18T02:40:40Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend Guard: Production\u2026",
-   "text": "Filed invention: AI Agent Spend Guard: Production Integration Kit ($149)",
-   "at": "2026-12-18T02:06:39Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Rollback & State Recovery Playbook ($149)",
+    "at": "2026-12-18T05:32:21Z"
+   },
+   {
     "title": "Gumroad Link Validator",
     "at": "2026-12-18T04:21:33Z"
    },
    {
     "title": "AI Agent Spend Guard: Production Integration Kit",
     "at": "2026-12-18T03:12:54Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit ($149)",
-    "at": "2026-12-18T01:01:26Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Spend & Permission Compliance Dashboard ($199)",
+    "at": "2026-12-18T05:33:42Z"
+   },
+   {
     "title": "AI Agent Spend Guard: Production Integration Kit ($149)",
     "at": "2026-12-18T02:06:39Z"
    },
    {
     "title": "AI Agent Compliance Audit Kit ($149)",
     "at": "2026-12-18T01:05:53Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
-    "at": "2026-12-17T23:05:03Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1815,
   "Lexicon": 1804,
   "Ultron": 1466,
-  "Reel": 1932,
+  "Reel": 1933,
   "Cut": 1762,
   "Stage": 1758,
-  "Sieve": 1919,
+  "Sieve": 1920,
   "Angle": 1398,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T04:57:42Z",
+ "last_activity": "2026-12-18T05:33:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
