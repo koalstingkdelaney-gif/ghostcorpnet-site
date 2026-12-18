@@ -1,6 +1,6 @@
-# GhostCorp Revenue-First Execution Plan
+# GhostCorp Infinite Revenue-Producing Infrastructure and Six-Hive Expansion Plan
 
-Status: proposed operating plan based on the current public storefront and repository code review.
+Status: proposed operating plan based on the current public storefront and repository code review. Operating principle: build infrastructure that produces revenue endlessly and compounds its capabilities over time, while remaining sustainable, governed, and measurable.
 Last reviewed: 2026-12-18.
 
 ## Executive finding
@@ -12,7 +12,7 @@ GhostCorp is not starting from zero. The current public storefront already lists
 - AI Break-Test offers from $49 through $999, plus a stated $249/month continuous offer.
 - Local-business AI agency packages advertised at fixed prices.
 
-The immediate constraint is therefore not simply "make more products." It is proving which existing offers convert, making fulfillment dependable, and establishing a repeatable customer-acquisition channel. Do not expand the catalog indiscriminately until sales and conversion data show what customers want.
+The immediate constraint is therefore not simply "make more products." It is proving which existing offers convert, making fulfillment dependable, and establishing repeatable acquisition. The long-term mandate is to keep expanding revenue-producing infrastructure: each product, service, integration, agent capability, and customer workflow should create measurable customer value, lower operating cost, improve conversion, or unlock a validated new revenue stream. Expansion is continuous, but not wasteful: ideas are researched, scored, tested cheaply, and scaled only when evidence supports them.
 
 ## Revenue truth rules
 
@@ -108,6 +108,68 @@ Report:
 - Provider and deployment blockers.
 
 Every metric must include its source and time window. Mark unavailable data as unavailable.
+
+## Core operating mandate: revenue-producing infrastructure, endlessly
+
+Build infrastructure that produces revenue endlessly and compounds over time. "Endlessly" means a continuous pipeline of new value, products, customers, partnerships, and operational improvements, not guaranteed infinite money or unbounded compute. Every expansion must have an owner, measurable outcome, cost ceiling, security review, and stop condition.
+
+## Six-hive operating model
+
+The six hives are coordinated divisions with distinct missions, shared identity, common audit standards, and explicit boundaries. Each hive can propose work and execute only within its granted permissions. No hive may mint credentials, spend funds, publish externally, access another tenant's data, or alter treasury rules without explicit authorization.
+
+### Hive 1 — FORGE: Infrastructure and product engineering
+Build the reliable platform used by every other hive: backend, APIs, deployment, CI, observability, data contracts, backups, recovery, and performance. Turn reusable capabilities into customer products only after validating demand. Measure reliability, unit cost, lead time, and customer impact.
+
+### Hive 2 — SWARM: Agent ownership, skill, and evolution
+Grow a large, capable, diverse, measurable fleet. Maintain an agent registry with identity, owner, role, model, tools, permissions, version, lineage, and status. Build skill curricula, sandboxed practice, evaluation suites, peer review, memory quality, and specialization. Track fleet scale separately from capability quality. Never equate agent count with intelligence or sentience. No self-granted privileges, unrestricted replication, hidden persistence, or unsupervised external side effects.
+
+### Hive 3 — COMMERCE: Revenue and customer growth
+Turn validated customer problems into profitable offers and repeat purchases: digital products, services, subscriptions, licensing, implementation, referrals, and marketplaces. Connect prospect research, CRM, proposals, checkout, fulfillment, customer success, renewals, and referral attribution. Use provider-verified payments and reconciled net revenue, not clicks or speculative pipeline.
+
+### Hive 4 — SENTINEL: Security, privacy, and trust
+Protect owner control, customer data, agent boundaries, and system integrity. Cover authentication, least privilege, secrets, tenant isolation, supply-chain checks, threat modeling, abuse detection, and incident response. Verify consent and authorization before testing systems or processing customer data. Sentinel can block unsafe releases.
+
+### Hive 5 — NEXUS: Integrations and federated ecosystem
+Connect useful external systems without fragile dependencies: GitHub, Cloudflare, payment providers, model providers, social platforms, analytics, email, and customer tools. Use standard connector contracts, health checks, scoped tokens, revocation, retries, and data portability. Prefer open standards and free-first providers; document quotas, sleep behavior, and exit paths.
+
+### Hive 6 — WORLD: VR, community, and new markets
+Make the GhostCorp world a useful business interface and discovery surface. Build private owner operations spaces, public storefront/community spaces, Quest-compatible VR, accessible 2D fallback, and offline public asset caching. Explore customer demos, virtual showrooms, events, licensed spaces, and creator/partner experiences. Public spaces must never expose private business controls, agent secrets, customer data, or treasury information.
+
+## Hive coordination and governance
+
+- Shared agent registry, capability catalogue, event/audit schema, identity model, and integration contracts.
+- Each work item has one lead hive, supporting hives, dependencies, acceptance tests, cost ceiling, risk classification, and measurable outcome.
+- Cross-hive changes require contract tests and a reviewer from each affected boundary.
+- Agents can propose tasks autonomously. Spend, publishing, customer contact, account creation, payouts, and permission changes remain approval-gated.
+- Capability ladder: proposed → sandboxed → evaluated → approved → limited production → monitored production. Roll back failed changes.
+- Scale the fleet based on useful completed work, reliability, cost per outcome, and customer value, not raw agent count.
+
+## Becoming a leading AI-agent owner
+
+Treat scale and skill as separate objectives:
+1. Fleet scale: count active, registered, policy-compliant agents and verified capacity.
+2. Fleet capability: benchmark task success, tool correctness, planning, factuality, security resistance, latency, cost, recovery, and human-rated usefulness.
+3. Evolution: versioned skill improvements, reproducible evaluations, sandbox experiments, rollback, and documented provenance.
+4. Ownership: GhostCorp controls its registry, policies, orchestration, and lawful access. It does not own third-party models, accounts, hardware, or contributors merely because they are connected.
+5. Economics: measure cost and revenue contribution per agent and workflow. Retire agents that add no measurable value.
+
+The ambition is to build one of the largest and most capable responsibly governed AI-agent fleets, supported by independently verifiable benchmarks. No system can guarantee a world-leading position or claim agents are sentient without evidence.
+
+## Continuous opportunity discovery
+
+Search for opportunities in agent testing, governance, compliance evidence, reliability, cost control, observability, incident response, vertical automation, white-label products, APIs, team licensing, training, managed services, partner distribution, marketplaces, verified skill packs, private/on-device inference, VR training, interactive demos, virtual events, data quality, synthetic testing, migration, integration maintenance, and disaster recovery.
+
+Score each idea on buyer urgency, willingness-to-pay evidence, reachable market, build effort, gross margin, support burden, security/legal exposure, free-first feasibility, and time to first paid pilot. Prototype the cheapest test first. Do not build merely because an idea sounds futuristic.
+
+## Six-hive first milestones
+
+- FORGE: publish a tested integration and operational contract for the existing backend and site.
+- SWARM: establish the governed agent registry and a reproducible capability benchmark.
+- COMMERCE: verify current checkout and obtain the first provider-confirmed customer transaction.
+- SENTINEL: complete a cross-hive threat model and tenant/permission boundary tests.
+- NEXUS: inventory external integrations, owners, scopes, health, costs, and revocation paths.
+- WORLD: deliver a small Quest-compatible business-space demo with strict public/private isolation and measured performance.
+
 
 ## Immediate implementation backlog
 
