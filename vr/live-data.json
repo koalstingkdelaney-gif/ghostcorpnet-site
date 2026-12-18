@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T03:43:33.366481Z",
+ "generated_at": "2026-12-18T03:58:48.623634Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
+   "text": "Filed invention: AI Agent Compliance Audit Kit ($199)",
+   "at": "2026-12-18T03:47:49Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Incident Retrospective Too\u2026",
+   "text": "Filed invention: Agent Incident Retrospective Toolkit ($149)",
+   "at": "2026-12-18T03:47:30Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Incident Response Playbook\u2026",
+   "text": "Filed invention: Agent Incident Response Playbook: EU AI Act Article 50 Compliance",
+   "at": "2026-12-18T03:45:29Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Contract Enforcement Layer\u2026",
@@ -36,18 +54,6 @@
    "at": "2026-12-18T02:40:40Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Kit ($149)",
-   "at": "2026-12-18T02:39:22Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Agent Spend Guard: Productio\u2026",
-   "text": "Filed invention: LLM Agent Spend Guard: Production Integration Kit ($149)",
-   "at": "2026-12-18T02:37:37Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Spend & Incident Respon\u2026",
    "text": "Filed invention: AI Agent Spend & Incident Response Kit ($149)",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Spend Guard: Production\u2026",
    "text": "Filed invention: AI Agent Spend Guard: Production Integration Kit ($149)",
    "at": "2026-12-18T02:06:39Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Governance Kit",
-   "text": "Filed invention: AI Agent Spend Governance Kit",
-   "at": "2026-12-18T01:32:22Z"
   },
   {
    "bot": "Forge",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Incident Retrospective Toolkit ($149)",
+    "at": "2026-12-18T03:47:30Z"
+   },
+   {
     "title": "AI Agent Spend Governance Kit",
     "at": "2026-12-18T01:32:22Z"
    },
    {
     "title": "AI Agent Token Budget Enforcement Kit ($99)",
     "at": "2026-12-18T00:28:55Z"
-   },
-   {
-    "title": "LLM Agent Spend & Permission Audit Kit",
-    "at": "2026-12-17T23:36:59Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent Incident Response Playbook: EU AI Act Article 50 Comp\u2026",
+    "at": "2026-12-18T03:45:29Z"
+   },
    {
     "title": "LLM Agent Spend Guard: Production Integration Kit ($149)",
     "at": "2026-12-18T02:37:37Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 50 Transparency Audit Kit ($149)",
     "at": "2026-12-18T01:31:48Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Kit ($149)",
-    "at": "2026-12-17T23:35:54Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Compliance Audit Kit ($199)",
+    "at": "2026-12-18T03:47:49Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency Audit Kit ($149)",
     "at": "2026-12-18T02:39:22Z"
    },
    {
     "title": "LLM Agent Cost-Cap Governance Kit ($199)",
     "at": "2026-12-17T22:29:27Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
-    "at": "2026-12-17T20:23:33Z"
    }
   ],
   "Stage": [
@@ -245,11 +245,11 @@
  "totals": {
   "Puck": 1824,
   "Forge": 2137,
-  "Vesper": 1813,
-  "Lexicon": 1803,
+  "Vesper": 1814,
+  "Lexicon": 1804,
   "Ultron": 1465,
   "Reel": 1931,
-  "Cut": 1760,
+  "Cut": 1761,
   "Stage": 1758,
   "Sieve": 1919,
   "Angle": 1398,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T03:32:36Z",
+ "last_activity": "2026-12-18T03:47:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
