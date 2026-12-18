@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T00:53:50.942355Z",
+ "generated_at": "2026-12-18T01:03:05.003493Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 443,
+  "ideas_built": 444,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
+   "text": "Filed invention: AI Agent Compliance Audit Kit ($149)",
+   "at": "2026-12-18T01:01:31Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit ($149)",
+   "at": "2026-12-18T01:01:26Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Token Budget Enforcemen\u2026",
@@ -22,18 +34,6 @@
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Templates ($49)",
    "at": "2026-12-18T00:26:24Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend Control & Complia\u2026",
-   "text": "Filed invention: AI Agent Spend Control & Compliance Audit Kit ($99)",
-   "at": "2026-12-17T23:55:29Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Control & Rate Li\u2026",
-   "text": "Filed invention: AI Agent Spend Control & Rate Limit Kit ($99)",
-   "at": "2026-12-17T23:54:57Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Playbook Kit ($149)",
+    "at": "2026-12-18T01:01:26Z"
+   },
+   {
     "title": "AI Agent Spend Control & Rate Limit Kit ($99)",
     "at": "2026-12-17T23:54:57Z"
    },
    {
     "title": "AI Agent Incident Response Runbook Kit ($99)",
     "at": "2026-12-17T23:04:03Z"
-   },
-   {
-    "title": "GhostCorpNet Spend Guard Live Demo",
-    "at": "2026-12-17T21:55:57Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Compliance Audit Kit ($149)",
+    "at": "2026-12-18T01:01:31Z"
+   },
+   {
     "title": "AI Agent Spend Control & Compliance Audit Kit ($99)",
     "at": "2026-12-17T23:55:29Z"
    },
    {
     "title": "LLM Agent API Drift & Unauthorized Tool-Call Detection Kit\u2026",
     "at": "2026-12-17T20:54:55Z"
-   },
-   {
-    "title": "LLM Agent Audit & Financial Compliance Log-Extractor ($199\u2026",
-    "at": "2026-12-17T19:13:21Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1812,
   "Lexicon": 1801,
   "Ultron": 1461,
-  "Reel": 1929,
+  "Reel": 1930,
   "Cut": 1759,
-  "Stage": 1756,
+  "Stage": 1757,
   "Sieve": 1917,
   "Angle": 1396,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T00:28:55Z",
+ "last_activity": "2026-12-18T01:01:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
