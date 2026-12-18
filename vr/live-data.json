@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T06:09:39.951099Z",
+ "generated_at": "2026-12-18T06:24:49.825436Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit ($129)",
+   "at": "2026-12-18T06:22:05Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit ($149)",
+   "at": "2026-12-18T06:21:27Z"
+  },
+  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Audit Trail Notarizer (\u2026",
    "text": "Filed invention: AI Agent Audit Trail Notarizer (AANT)",
    "at": "2026-12-18T05:54:51Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend & Permission Comp\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Compliance Dashboard ($199)",
-   "at": "2026-12-18T05:33:42Z"
   },
   {
    "bot": "Reel",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent Incident Response Playbook\u2026",
    "text": "Filed invention: Agent Incident Response Playbook: EU AI Act Article 50 Compliance",
    "at": "2026-12-18T03:45:29Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Hallucination Alert Kit",
-   "text": "Filed invention: AI Agent Hallucination Alert Kit",
-   "at": "2026-12-18T03:12:59Z"
   },
   {
    "bot": "Angle",
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 50 Compliance Playbook Kit ($149)",
+    "at": "2026-12-18T06:21:27Z"
+   },
+   {
     "title": "AI Agent Hallucination Alert Kit",
     "at": "2026-12-18T03:12:59Z"
    },
    {
     "title": "AI Agent Compliance Audit Kit ($149)",
     "at": "2026-12-18T01:01:31Z"
-   },
-   {
-    "title": "AI Agent Spend Control & Compliance Audit Kit ($99)",
-    "at": "2026-12-17T23:55:29Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Agent-to-Human Handoff Protocol Kit ($129)",
+    "at": "2026-12-18T06:22:05Z"
+   },
    {
     "title": "AI Agent Spend & Permission Compliance Dashboard ($199)",
     "at": "2026-12-18T05:33:42Z"
@@ -193,10 +197,6 @@
    {
     "title": "AI Agent Spend Guard: Production Integration Kit ($149)",
     "at": "2026-12-18T02:06:39Z"
-   },
-   {
-    "title": "AI Agent Compliance Audit Kit ($149)",
-    "at": "2026-12-18T01:05:53Z"
    }
   ],
   "Angle": [
@@ -250,14 +250,14 @@
   "Ultron": 1467,
   "Reel": 1933,
   "Cut": 1762,
-  "Stage": 1758,
-  "Sieve": 1920,
+  "Stage": 1759,
+  "Sieve": 1921,
   "Angle": 1398,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T05:54:51Z",
+ "last_activity": "2026-12-18T06:22:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
