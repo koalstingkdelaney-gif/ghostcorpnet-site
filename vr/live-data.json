@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T12:07:32.089503Z",
+ "generated_at": "2026-12-18T12:22:40.346550Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM API Spend Exposure Calculator",
+   "text": "Filed invention: LLM API Spend Exposure Calculator",
+   "at": "2026-12-18T12:09:53Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM API Budget Guardrail & Autom\u2026",
+   "text": "Filed invention: LLM API Budget Guardrail & Automated Audit Kit ($199)",
+   "at": "2026-12-18T12:09:50Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Kill-Switch & Audit\u2026",
+   "text": "Filed invention: Agent Spend Kill-Switch & Audit Kit ($199)",
+   "at": "2026-12-18T12:09:42Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Post-Mortem & Incident\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: LLM Agent Incident Response Runb\u2026",
    "text": "Filed invention: LLM Agent Incident Response Runbook & Escalation Matrix ($149)",
    "at": "2026-12-18T11:38:35Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Cost Governance\u2026",
-   "text": "Filed invention: Multi-Agent LLM Cost Governance Playbook ($199)",
-   "at": "2026-12-18T11:16:31Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Forensic Audit & Incid\u2026",
-   "text": "Filed invention: LLM Agent Forensic Audit & Incident Response Kit ($149)",
-   "at": "2026-12-18T11:16:27Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Spend-Limit Guard Kit\u2026",
-   "text": "Filed invention: LLM Agent Spend-Limit Guard Kit ($199)",
-   "at": "2026-12-18T11:16:22Z"
   },
   {
    "bot": "Cut",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Kill-Switch & Audit Kit ($199)",
+    "at": "2026-12-18T12:09:42Z"
+   },
+   {
     "title": "LLM Agent Spend-Limit Guard Kit ($199)",
     "at": "2026-12-18T11:16:22Z"
    },
    {
     "title": "Autonomous API Spend-Limit Gateway ($199)",
     "at": "2026-12-18T10:15:07Z"
-   },
-   {
-    "title": "Autonomous API Spend-Cap Middleware Kit ($199)",
-    "at": "2026-12-18T09:19:34Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM API Budget Guardrail & Automated Audit Kit ($199)",
+    "at": "2026-12-18T12:09:50Z"
+   },
+   {
     "title": "LLM Agent Forensic Audit & Incident Response Kit ($149)",
     "at": "2026-12-18T11:16:27Z"
    },
    {
     "title": "Autonomous API Spend-Limit Gateway ($199)",
     "at": "2026-12-18T10:15:15Z"
-   },
-   {
-    "title": "Multi-Agent Prompt Injection Firewall Kit ($199)",
-    "at": "2026-12-18T09:19:39Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM API Spend Exposure Calculator",
+    "at": "2026-12-18T12:09:53Z"
+   },
    {
     "title": "Multi-Agent LLM Cost Governance Playbook ($199)",
     "at": "2026-12-18T11:16:31Z"
@@ -193,10 +197,6 @@
    {
     "title": "Multi-Agent API Key Quarantine & Revocation Playbook ($149)",
     "at": "2026-12-18T10:15:17Z"
-   },
-   {
-    "title": "Enterprise AI Agent Spend-Control & Audit Framework ($299)",
-    "at": "2026-12-18T09:19:53Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1818,
   "Lexicon": 1808,
   "Ultron": 1471,
-  "Reel": 1937,
+  "Reel": 1938,
   "Cut": 1764,
-  "Stage": 1763,
-  "Sieve": 1925,
+  "Stage": 1764,
+  "Sieve": 1926,
   "Angle": 1403,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T11:39:16Z",
+ "last_activity": "2026-12-18T12:09:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
