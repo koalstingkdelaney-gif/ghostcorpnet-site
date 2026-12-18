@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T16:49:34.047091Z",
+ "generated_at": "2026-12-18T17:04:49.430701Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Governance Runtime Gateway\u2026",
+   "text": "Filed invention: Agent-Governance Runtime Gateway ($349)",
+   "at": "2026-12-18T16:58:13Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Forensic Audit & Incid\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous AI Agent Audit-Ready\u2026",
    "text": "Filed invention: Autonomous AI Agent Audit-Ready Compliance Playbook ($299)",
    "at": "2026-12-18T15:23:38Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Mesh Observability & Drift\u2026",
-   "text": "Filed invention: Agent Mesh Observability & Drift Detector ($349)",
-   "at": "2026-12-18T13:01:03Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Governance Runtime Gateway ($349)",
+    "at": "2026-12-18T16:58:13Z"
+   },
+   {
     "title": "Agent Mesh Observability & Drift Detector ($349)",
     "at": "2026-12-18T13:01:03Z"
    },
    {
     "title": "Agent Fleet Spend-Governance Appliance ($499)",
     "at": "2026-12-18T10:08:22Z"
-   },
-   {
-    "title": "Autonomous API Spend-Cap Interceptor",
-    "at": "2026-12-18T08:42:13Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2145,
   "Vesper": 1823,
   "Lexicon": 1811,
-  "Ultron": 1472,
+  "Ultron": 1473,
   "Reel": 1943,
   "Cut": 1769,
   "Stage": 1768,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T16:37:13Z",
+ "last_activity": "2026-12-18T16:58:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
