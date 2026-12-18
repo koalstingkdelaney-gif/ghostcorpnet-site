@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T14:20:30.551663Z",
+ "generated_at": "2026-12-18T14:35:38.599245Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,36 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: Production AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Production AI Agent Circuit-Breaker Kit ($149)",
+   "at": "2026-12-18T14:22:53Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Cost-Cap Dec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap Decorator ($99)",
+   "at": "2026-12-18T14:22:43Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Cost-Cap Dec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap Decorator ($99)",
+   "at": "2026-12-18T14:22:39Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker Middleware ($149)",
+   "at": "2026-12-18T14:22:34Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend-Risk Calculator",
+   "text": "Filed invention: AI Agent Spend-Risk Calculator",
+   "at": "2026-12-18T14:22:23Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: Production AI Agent Cost Cap & R\u2026",
    "text": "Filed invention: Production AI Agent Cost Cap & Rate Limiter ($149)",
@@ -22,24 +52,6 @@
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit Breaker Middleware ($249)",
    "at": "2026-12-18T13:51:55Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
-   "at": "2026-12-18T13:41:46Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response & Rec\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Recovery Kit ($199)",
-   "at": "2026-12-18T13:41:39Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker Middleware ($249)",
-   "at": "2026-12-18T13:41:33Z"
   },
   {
    "bot": "Lexicon",
@@ -58,22 +70,14 @@
    "label": "Filed: Agent Mesh Observability & Drift\u2026",
    "text": "Filed invention: Agent Mesh Observability & Drift Detector ($349)",
    "at": "2026-12-18T13:01:03Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM Agent API Usage Hard-Stop Mi\u2026",
-   "text": "Filed invention: LLM Agent API Usage Hard-Stop Middleware ($299)",
-   "at": "2026-12-18T12:40:16Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Agent \"Circuit Breaker\" Depl\u2026",
-   "text": "Filed invention: LLM Agent \"Circuit Breaker\" Deployment Module ($299)",
-   "at": "2026-12-18T12:40:03Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Spend-Risk Calculator",
+    "at": "2026-12-18T14:22:23Z"
+   },
    {
     "title": "LLM Agent \"Circuit Breaker\" Deployment Module ($299)",
     "at": "2026-12-18T12:40:03Z"
@@ -81,13 +85,13 @@
    {
     "title": "LLM Cost-Anomaly Incident Response Runbook ($149)",
     "at": "2026-12-18T10:45:26Z"
-   },
-   {
-    "title": "Multi-Agent Prompt Injection Firewall Kit ($199)",
-    "at": "2026-12-18T08:48:08Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Circuit Breaker Middleware ($149)",
+    "at": "2026-12-18T14:22:34Z"
+   },
    {
     "title": "LLM Agent API Usage Hard-Stop Middleware ($299)",
     "at": "2026-12-18T12:40:16Z"
@@ -95,13 +99,13 @@
    {
     "title": "LLM Agent Shadow-Spend Audit Script ($129)",
     "at": "2026-12-18T10:45:38Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response Playbook ($199)",
-    "at": "2026-12-18T08:48:29Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent Cost-Cap Decorator ($99)",
+    "at": "2026-12-18T14:22:39Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit Breaker Middleware ($249)",
     "at": "2026-12-18T13:41:33Z"
@@ -109,10 +113,6 @@
    {
     "title": "LLM Cost Overrun Incident Log & Post-Mortem Template ($39)",
     "at": "2026-12-18T12:40:22Z"
-   },
-   {
-    "title": "LLM Agent Cost-Anomaly Detection & Recovery Protocol ($149)",
-    "at": "2026-12-18T11:38:51Z"
    }
   ],
   "Lexicon": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Cost-Cap Decorator ($99)",
+    "at": "2026-12-18T14:22:43Z"
+   },
+   {
     "title": "AI Agent Incident Response & Recovery Kit ($199)",
     "at": "2026-12-18T13:41:39Z"
    },
    {
     "title": "Autonomous Multi-Agent Permission Boundary & Scope Enforcem\u2026",
     "at": "2026-12-18T12:40:31Z"
-   },
-   {
-    "title": "LLM Agent Rate-Limit Circuit Breaker Kit ($199)",
-    "at": "2026-12-18T10:45:49Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Production AI Agent Circuit-Breaker Kit ($149)",
+    "at": "2026-12-18T14:22:53Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
     "at": "2026-12-18T13:41:46Z"
    },
    {
     "title": "Autonomous AI Agent Runaway Spend & Loop Killer ($199)",
     "at": "2026-12-18T12:40:40Z"
-   },
-   {
-    "title": "LLM Agent Post-Mortem & Incident Response Playbook ($199)",
-    "at": "2026-12-18T11:39:16Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1829,
-  "Forge": 2143,
-  "Vesper": 1820,
+  "Puck": 1830,
+  "Forge": 2144,
+  "Vesper": 1821,
   "Lexicon": 1810,
   "Ultron": 1472,
   "Reel": 1940,
-  "Cut": 1766,
+  "Cut": 1767,
   "Stage": 1765,
   "Sieve": 1928,
-  "Angle": 1405,
+  "Angle": 1406,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T13:52:08Z",
+ "last_activity": "2026-12-18T14:22:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
