@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T13:50:10.933398Z",
+ "generated_at": "2026-12-18T14:05:20.101092Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent Cost Cap & R\u2026",
+   "text": "Filed invention: Production AI Agent Cost Cap & Rate Limiter ($149)",
+   "at": "2026-12-18T13:52:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker Middleware ($249)",
+   "at": "2026-12-18T13:51:55Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-18T13:41:23Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend & Compliance Audi\u2026",
-   "text": "Filed invention: AI Agent Spend & Compliance Audit Kit ($299)",
-   "at": "2026-12-18T13:11:09Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
    "at": "2026-12-18T13:11:04Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM API Spend Exposure Calculator",
-   "text": "Filed invention: LLM API Spend Exposure Calculator",
-   "at": "2026-12-18T13:11:00Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit Breaker Middleware ($249)",
+    "at": "2026-12-18T13:51:55Z"
+   },
+   {
     "title": "LLM API Spend Exposure Calculator",
     "at": "2026-12-18T13:11:00Z"
    },
    {
     "title": "Agent Spend Kill-Switch & Audit Kit ($199)",
     "at": "2026-12-18T12:09:42Z"
-   },
-   {
-    "title": "LLM Agent Spend-Limit Guard Kit ($199)",
-    "at": "2026-12-18T11:16:22Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Production AI Agent Cost Cap & Rate Limiter ($149)",
+    "at": "2026-12-18T13:52:08Z"
+   },
+   {
     "title": "AI Agent Spend & Compliance Audit Kit ($299)",
     "at": "2026-12-18T13:11:09Z"
    },
    {
     "title": "LLM API Spend Exposure Calculator",
     "at": "2026-12-18T12:09:53Z"
-   },
-   {
-    "title": "Multi-Agent LLM Cost Governance Playbook ($199)",
-    "at": "2026-12-18T11:16:31Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1820,
   "Lexicon": 1810,
   "Ultron": 1472,
-  "Reel": 1939,
+  "Reel": 1940,
   "Cut": 1766,
   "Stage": 1765,
-  "Sieve": 1927,
+  "Sieve": 1928,
   "Angle": 1405,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T13:41:46Z",
+ "last_activity": "2026-12-18T13:52:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
