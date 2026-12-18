@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T23:47:57.864535Z",
+ "generated_at": "2026-12-18T23:58:40.561088Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Anomaly Detector",
+   "text": "Filed invention: AI Agent Spend Anomaly Detector",
+   "at": "2026-12-18T23:57:28Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Pack (29)",
+   "at": "2026-12-18T23:55:54Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Egress Control Plane (AECP)",
@@ -36,12 +48,6 @@
    "at": "2026-12-18T22:53:21Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Raw-HTTP Agent Spend Guard & Aud\u2026",
-   "text": "Filed invention: Raw-HTTP Agent Spend Guard & Audit Log Kit ($199)",
-   "at": "2026-12-18T22:52:48Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent Egress Firewall: Raw-HTTP\u2026",
    "text": "Filed invention: Agent Egress Firewall: Raw-HTTP Spend Guard",
@@ -60,12 +66,6 @@
    "at": "2026-12-18T22:20:14Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Incident Post-Mort\u2026",
-   "text": "Filed invention: Autonomous AI Incident Post-Mortem Generator ($149)",
-   "at": "2026-12-18T22:05:32Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Mesh Circuit Breaker & Fal\u2026",
    "text": "Filed invention: Agent-Mesh Circuit Breaker & Fallback Kit ($199)",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 50 Transparency Audit Pack (29)",
+    "at": "2026-12-18T23:55:54Z"
+   },
+   {
     "title": "Autonomous AI Incident Post-Mortem Generator ($149)",
     "at": "2026-12-18T22:05:32Z"
    },
    {
     "title": "Agent-Guard: EU AI Act Article 50 Compliance & Audit Bundle\u2026",
     "at": "2026-12-18T21:00:14Z"
-   },
-   {
-    "title": "Agent-Mesh Failover & Circuit Breaker Kit ($199)",
-    "at": "2026-12-18T19:57:38Z"
    }
   ],
   "Forge": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend Anomaly Detector",
+    "at": "2026-12-18T23:57:28Z"
+   },
+   {
     "title": "Raw-HTTP Agent Spend Guard & Audit Log Kit ($199)",
     "at": "2026-12-18T22:52:48Z"
    },
    {
     "title": "Multi-Agent LLM Token Leak & Anomaly Detection Gateway ($19\u2026",
     "at": "2026-12-18T22:06:45Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & Audit Middleware Bundle ($249)",
-    "at": "2026-12-18T21:00:50Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1835,
+  "Puck": 1836,
   "Forge": 2147,
   "Vesper": 1829,
   "Lexicon": 1818,
   "Ultron": 1477,
   "Reel": 1949,
-  "Cut": 1776,
+  "Cut": 1777,
   "Stage": 1774,
   "Sieve": 1938,
   "Angle": 1414,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T23:39:22Z",
+ "last_activity": "2026-12-18T23:57:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
