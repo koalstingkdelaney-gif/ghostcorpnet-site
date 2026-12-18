@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T01:18:21.670296Z",
+ "generated_at": "2026-12-18T01:29:48.401351Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Runtime Compliance Shim\u2026",
+   "text": "Filed invention: AI Agent Runtime Compliance Shim ($299/mo per seat)",
+   "at": "2026-12-18T01:18:38Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Templates ($49)",
    "at": "2026-12-18T00:26:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Flight Recorder ($299/s\u2026",
-   "text": "Filed invention: AI Agent Flight Recorder ($299/seat/yr)",
-   "at": "2026-12-17T23:47:41Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Runtime Compliance Shim ($299/mo per seat)",
+    "at": "2026-12-18T01:18:38Z"
+   },
+   {
     "title": "AI Agent Flight Recorder ($299/seat/yr)",
     "at": "2026-12-17T23:47:41Z"
    },
    {
     "title": "AI Agent Liability Ledger ($499/seat/yr)",
     "at": "2026-12-17T23:05:49Z"
-   },
-   {
-    "title": "AI Agent Audit Trail & Attestation Service",
-    "at": "2026-12-17T22:19:16Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2137,
   "Vesper": 1812,
   "Lexicon": 1801,
-  "Ultron": 1461,
+  "Ultron": 1462,
   "Reel": 1930,
   "Cut": 1759,
   "Stage": 1757,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T01:05:53Z",
+ "last_activity": "2026-12-18T01:18:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
