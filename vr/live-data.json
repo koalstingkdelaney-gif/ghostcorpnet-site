@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T18:05:28.841530Z",
+ "generated_at": "2026-12-18T18:12:34.808897Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Mesh API Spend-Guard & Com\u2026",
+   "text": "Filed invention: Agent-Mesh API Spend-Guard & Compliance Circuit Breaker Kit ($199)",
+   "at": "2026-12-18T18:09:28Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-Mesh EU AI Act Compliance\u2026",
+   "text": "Filed invention: Agent-Mesh EU AI Act Compliance Gap-Analyzer ($199)",
+   "at": "2026-12-18T18:09:18Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Cost Overrun Incident Post-M\u2026",
+   "text": "Filed invention: LLM Cost Overrun Incident Post-Mortem & Remediation Template",
+   "at": "2026-12-18T18:09:12Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous LLM Failover & Fallba\u2026",
+   "text": "Filed invention: Autonomous LLM Failover & Fallback Kit ($199)",
+   "at": "2026-12-18T18:09:06Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Compliance & Audit Read\u2026",
+   "text": "Filed invention: AI Agent Compliance & Audit Readiness Kit ($299)",
+   "at": "2026-12-18T18:08:58Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
+   "text": "Filed invention: Agent-Mesh Incident Response Playbook ($299)",
+   "at": "2026-12-18T18:08:52Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Readiness Au\u2026",
@@ -30,50 +66,18 @@
    "at": "2026-12-18T17:38:29Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Python Agent-Budget Decorator Li\u2026",
-   "text": "Filed invention: Python Agent-Budget Decorator Library ($149)",
-   "at": "2026-12-18T17:07:57Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent Spend-Guard Implementation\u2026",
-   "text": "Filed invention: Agent Spend-Guard Implementation Suite ($199)",
-   "at": "2026-12-18T17:07:49Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
-   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
-   "at": "2026-12-18T17:07:42Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Governance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Governance Implementation Kit ($299)",
-   "at": "2026-12-18T17:07:30Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent-Governance Runtime Gateway\u2026",
    "text": "Filed invention: Agent-Governance Runtime Gateway ($349)",
    "at": "2026-12-18T16:58:13Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Governance Hard-Stop Decor\u2026",
-   "text": "Filed invention: Agent-Governance Hard-Stop Decorator Kit ($249)",
-   "at": "2026-12-18T16:06:19Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
-   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
-   "at": "2026-12-18T16:05:58Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-Mesh Incident Response Playbook ($299)",
+    "at": "2026-12-18T18:08:52Z"
+   },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-18T16:05:58Z"
@@ -81,13 +85,13 @@
    {
     "title": "AI Agent Spend-Risk Calculator",
     "at": "2026-12-18T14:22:23Z"
-   },
-   {
-    "title": "LLM Agent \"Circuit Breaker\" Deployment Module ($299)",
-    "at": "2026-12-18T12:40:03Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous LLM Failover & Fallback Kit ($199)",
+    "at": "2026-12-18T18:09:06Z"
+   },
    {
     "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
     "at": "2026-12-18T16:06:19Z"
@@ -95,13 +99,13 @@
    {
     "title": "Autonomous AI Agent Circuit Breaker Middleware ($149)",
     "at": "2026-12-18T14:22:34Z"
-   },
-   {
-    "title": "LLM Agent API Usage Hard-Stop Middleware ($299)",
-    "at": "2026-12-18T12:40:16Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "LLM Cost Overrun Incident Post-Mortem & Remediation Template",
+    "at": "2026-12-18T18:09:12Z"
+   },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-18T17:07:42Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
     "at": "2026-12-18T16:06:24Z"
-   },
-   {
-    "title": "Autonomous Agent Latency & Cost Impact Benchmark ($199)",
-    "at": "2026-12-18T15:23:57Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Compliance & Audit Readiness Kit ($299)",
+    "at": "2026-12-18T18:08:58Z"
+   },
    {
     "title": "EU AI Act Article 50 Governance Implementation Kit ($299)",
     "at": "2026-12-18T17:07:30Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent Audit-Ready Compliance Playbook ($299)",
     "at": "2026-12-18T15:23:38Z"
-   },
-   {
-    "title": "AI Agent Governance & EU AI Act Article 50 Compliance Playb\u2026",
-    "at": "2026-12-18T13:41:23Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-Mesh EU AI Act Compliance Gap-Analyzer ($199)",
+    "at": "2026-12-18T18:09:18Z"
+   },
+   {
     "title": "Agent Spend-Guard Implementation Suite ($199)",
     "at": "2026-12-18T17:07:49Z"
    },
    {
     "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
     "at": "2026-12-18T16:06:30Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident-Response Runbook ($299)",
-    "at": "2026-12-18T15:24:05Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-Mesh API Spend-Guard & Compliance Circuit Breaker Kit\u2026",
+    "at": "2026-12-18T18:09:28Z"
+   },
+   {
     "title": "Python Agent-Budget Decorator Library ($149)",
     "at": "2026-12-18T17:07:57Z"
    },
    {
     "title": "Autonomous AI Agent Spend-Governance & Forensic Audit-Kit (\u2026",
     "at": "2026-12-18T16:06:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Forensic Log-Bundle (\u2026",
-    "at": "2026-12-18T15:24:14Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1831,
-  "Forge": 2145,
-  "Vesper": 1824,
-  "Lexicon": 1812,
+  "Puck": 1832,
+  "Forge": 2146,
+  "Vesper": 1825,
+  "Lexicon": 1813,
   "Ultron": 1473,
   "Reel": 1944,
-  "Cut": 1770,
+  "Cut": 1771,
   "Stage": 1769,
   "Sieve": 1932,
-  "Angle": 1409,
+  "Angle": 1410,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T17:38:37Z",
+ "last_activity": "2026-12-18T18:09:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
