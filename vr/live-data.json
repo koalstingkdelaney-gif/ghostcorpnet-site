@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T01:03:05.003493Z",
+ "generated_at": "2026-12-18T01:18:21.670296Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 444,
+  "ideas_built": 445,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
+   "text": "Filed invention: AI Agent Compliance Audit Kit ($149)",
+   "at": "2026-12-18T01:05:53Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Compliance Audit Kit ($\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Kit ($149)",
    "at": "2026-12-17T23:35:54Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Pack ($79)",
-   "at": "2026-12-17T23:05:03Z"
   },
   {
    "bot": "Cut",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Compliance Audit Kit ($149)",
+    "at": "2026-12-18T01:05:53Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
     "at": "2026-12-17T23:05:03Z"
    },
    {
     "title": "LLM Agent Spend-Cap & Signed-Audit Middleware ($199 Gumroad)",
     "at": "2026-12-17T20:55:05Z"
-   },
-   {
-    "title": "LLM Agent Emergency Cost-Control & Kill-Switch Kit ($199 Gu\u2026",
-    "at": "2026-12-17T19:57:41Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 1930,
   "Cut": 1759,
   "Stage": 1757,
-  "Sieve": 1917,
+  "Sieve": 1918,
   "Angle": 1396,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T01:01:31Z",
+ "last_activity": "2026-12-18T01:05:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
