@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T12:52:58.978934Z",
+ "generated_at": "2026-12-18T13:08:09.099176Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Mesh Observability & Drift\u2026",
+   "text": "Filed invention: Agent Mesh Observability & Drift Detector ($349)",
+   "at": "2026-12-18T13:01:03Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Runaway Spen\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Spend Kill-Switch & Audit\u2026",
    "text": "Filed invention: Agent Spend Kill-Switch & Audit Kit ($199)",
    "at": "2026-12-18T12:09:42Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Fleet Spend-Governance App\u2026",
-   "text": "Filed invention: Agent Fleet Spend-Governance Appliance ($499)",
-   "at": "2026-12-18T10:08:22Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Mesh Observability & Drift Detector ($349)",
+    "at": "2026-12-18T13:01:03Z"
+   },
+   {
     "title": "Agent Fleet Spend-Governance Appliance ($499)",
     "at": "2026-12-18T10:08:22Z"
    },
    {
     "title": "Autonomous API Spend-Cap Interceptor",
     "at": "2026-12-18T08:42:13Z"
-   },
-   {
-    "title": "AI Agent Audit Evidence Packager (AAEP)",
-    "at": "2026-12-18T07:23:50Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2143,
   "Vesper": 1819,
   "Lexicon": 1809,
-  "Ultron": 1471,
+  "Ultron": 1472,
   "Reel": 1938,
   "Cut": 1765,
   "Stage": 1764,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T12:40:40Z",
+ "last_activity": "2026-12-18T13:01:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
