@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T18:43:00.452078Z",
+ "generated_at": "2026-12-18T18:58:10.416548Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Mesh API Budget Circuit-Br\u2026",
+   "text": "Filed invention: Agent-Mesh API Budget Circuit-Breaker Kit ($199)",
+   "at": "2026-12-18T18:44:20Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Mesh Rate-Limit & Quota Go\u2026",
+   "text": "Filed invention: Agent-Mesh Rate-Limit & Quota Governor ($199)",
+   "at": "2026-12-18T18:44:14Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Mesh API Spend-Guard & Com\u2026",
+   "text": "Filed invention: Agent-Mesh API Spend-Guard & Compliance Circuit Breaker Kit ($199)",
+   "at": "2026-12-18T18:44:08Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent-Mesh Runtime Compliance En\u2026",
@@ -52,24 +70,6 @@
    "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
    "text": "Filed invention: Agent-Mesh Incident Response Playbook ($299)",
    "at": "2026-12-18T18:08:52Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Compliance Readiness Au\u2026",
-   "text": "Filed invention: AI Agent Compliance Readiness Auditor",
-   "at": "2026-12-18T17:38:37Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Mesh Audit & Compliance Lo\u2026",
-   "text": "Filed invention: Agent-Mesh Audit & Compliance Log-Kit ($249)",
-   "at": "2026-12-18T17:38:35Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Runaway Cost-Kill Switch Kit\u2026",
-   "text": "Filed invention: LLM Runaway Cost-Kill Switch Kit ($149)",
-   "at": "2026-12-18T17:38:29Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Mesh API Spend-Guard & Compliance Circuit Breaker Kit\u2026",
+    "at": "2026-12-18T18:44:08Z"
+   },
+   {
     "title": "LLM Runaway Cost-Kill Switch Kit ($149)",
     "at": "2026-12-18T17:38:29Z"
    },
    {
     "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
     "at": "2026-12-18T16:37:02Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($\u2026",
-    "at": "2026-12-18T15:35:14Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Mesh Rate-Limit & Quota Governor ($199)",
+    "at": "2026-12-18T18:44:14Z"
+   },
+   {
     "title": "Agent-Mesh Audit & Compliance Log-Kit ($249)",
     "at": "2026-12-18T17:38:35Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Runbook & Escalation\u2026",
     "at": "2026-12-18T16:37:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend-Governance & Forensic Audit-Kit (\u2026",
-    "at": "2026-12-18T15:35:36Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Agent-Mesh API Budget Circuit-Breaker Kit ($199)",
+    "at": "2026-12-18T18:44:20Z"
+   },
    {
     "title": "AI Agent Compliance Readiness Auditor",
     "at": "2026-12-18T17:38:37Z"
@@ -193,10 +197,6 @@
    {
     "title": "LLM Agent Forensic Audit & Incident Response Playbook ($299)",
     "at": "2026-12-18T16:37:13Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($\u2026",
-    "at": "2026-12-18T15:35:48Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1825,
   "Lexicon": 1813,
   "Ultron": 1474,
-  "Reel": 1944,
+  "Reel": 1945,
   "Cut": 1771,
-  "Stage": 1769,
-  "Sieve": 1932,
+  "Stage": 1770,
+  "Sieve": 1933,
   "Angle": 1410,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T18:27:55Z",
+ "last_activity": "2026-12-18T18:44:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
