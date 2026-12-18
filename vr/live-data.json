@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T16:34:18.794232Z",
+ "generated_at": "2026-12-18T16:49:34.047091Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Forensic Audit & Incid\u2026",
+   "text": "Filed invention: LLM Agent Forensic Audit & Incident Response Playbook ($299)",
+   "at": "2026-12-18T16:37:13Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Runbook & Escalation Kit ($199)",
+   "at": "2026-12-18T16:37:07Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Governance Hard-Stop Decor\u2026",
+   "text": "Filed invention: Agent-Governance Hard-Stop Decorator Kit ($249)",
+   "at": "2026-12-18T16:37:02Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Spend-Govern\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
    "text": "Filed invention: AI Agent Spend-Exposure Calculator",
    "at": "2026-12-18T16:05:58Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($249)",
-   "at": "2026-12-18T15:35:48Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Spend-Govern\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend-Governance & Forensic Audit-Kit ($249)",
-   "at": "2026-12-18T15:35:36Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($249)",
-   "at": "2026-12-18T15:35:14Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
+    "at": "2026-12-18T16:37:02Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($\u2026",
     "at": "2026-12-18T15:35:14Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Spend-Cap Package ($1\u2026",
     "at": "2026-12-18T14:53:11Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker Middleware ($249)",
-    "at": "2026-12-18T13:51:55Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Incident Response Runbook & Escalation\u2026",
+    "at": "2026-12-18T16:37:07Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend-Governance & Forensic Audit-Kit (\u2026",
     "at": "2026-12-18T15:35:36Z"
    },
    {
     "title": "AI Agent Financial Exposure Calculator",
     "at": "2026-12-18T14:53:16Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Audit Suite ($499)",
-    "at": "2026-12-18T13:11:04Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Forensic Audit & Incident Response Playbook ($299)",
+    "at": "2026-12-18T16:37:13Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Forensic Audit-Kit ($\u2026",
     "at": "2026-12-18T15:35:48Z"
@@ -193,10 +197,6 @@
    {
     "title": "Production AI Agent Cost-Cap Kit ($149)",
     "at": "2026-12-18T14:53:20Z"
-   },
-   {
-    "title": "Production AI Agent Cost Cap & Rate Limiter ($149)",
-    "at": "2026-12-18T13:52:08Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1823,
   "Lexicon": 1811,
   "Ultron": 1472,
-  "Reel": 1942,
+  "Reel": 1943,
   "Cut": 1769,
-  "Stage": 1767,
-  "Sieve": 1930,
+  "Stage": 1768,
+  "Sieve": 1931,
   "Angle": 1408,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T16:06:39Z",
+ "last_activity": "2026-12-18T16:37:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
