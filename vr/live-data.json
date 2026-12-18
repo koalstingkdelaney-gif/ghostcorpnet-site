@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T00:23:27.941456Z",
+ "generated_at": "2026-12-18T00:38:37.059565Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 442,
+  "ideas_built": 443,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Token Budget Enforcemen\u2026",
+   "text": "Filed invention: AI Agent Token Budget Enforcement Kit ($99)",
+   "at": "2026-12-18T00:28:55Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Templates ($49)",
+   "at": "2026-12-18T00:26:24Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend Control & Complia\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-17T23:38:27Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: LLM Agent Spend & Permission Aud\u2026",
-   "text": "Filed invention: LLM Agent Spend & Permission Audit Kit",
-   "at": "2026-12-17T23:36:59Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Kit ($149)",
@@ -64,16 +70,14 @@
    "label": "Filed: LLM Agent Rate-Limit and Circuit\u2026",
    "text": "Filed invention: LLM Agent Rate-Limit and Circuit-Breaker Middleware ($149)",
    "at": "2026-12-17T22:28:35Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Checker ($49)",
-   "at": "2026-12-17T22:27:52Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-to-Human Handoff Protocol Templates ($49)",
+    "at": "2026-12-18T00:26:24Z"
+   },
    {
     "title": "EU AI Act Article 50 Transparency Checker ($49)",
     "at": "2026-12-17T22:27:52Z"
@@ -81,10 +85,6 @@
    {
     "title": "LLM Agent Unauthorized Action & Prompt Injection Audit Kit\u2026",
     "at": "2026-12-17T18:42:18Z"
-   },
-   {
-    "title": "LLM Agent \"Kill-Switch\" Proxy Gateway ($199 Gumroad)",
-    "at": "2026-12-17T14:36:05Z"
    }
   ],
   "Forge": [
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Token Budget Enforcement Kit ($99)",
+    "at": "2026-12-18T00:28:55Z"
+   },
+   {
     "title": "LLM Agent Spend & Permission Audit Kit",
     "at": "2026-12-17T23:36:59Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
     "at": "2026-12-17T22:29:04Z"
-   },
-   {
-    "title": "LLM Agent Rate-Limit & Token Overrun Incident Response Play\u2026",
-    "at": "2026-12-17T21:26:15Z"
    }
   ],
   "Lexicon": [
@@ -243,9 +243,9 @@
   ]
  },
  "totals": {
-  "Puck": 1821,
+  "Puck": 1822,
   "Forge": 2137,
-  "Vesper": 1811,
+  "Vesper": 1812,
   "Lexicon": 1801,
   "Ultron": 1461,
   "Reel": 1929,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-17T23:55:29Z",
+ "last_activity": "2026-12-18T00:28:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
