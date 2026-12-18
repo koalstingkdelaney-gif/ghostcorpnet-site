@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T06:39:58.846076Z",
+ "generated_at": "2026-12-18T06:55:06.971897Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Permission Boundary Enf\u2026",
+   "text": "Filed invention: AI Agent Permission Boundary Enforcement Kit ($179)",
+   "at": "2026-12-18T06:54:16Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook ($149)",
+   "at": "2026-12-18T06:53:44Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Orchestrator\u2026",
+   "text": "Filed invention: AI Agent Compliance Orchestrator (AACO)",
+   "at": "2026-12-18T06:40:21Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Kit ($129)",
@@ -22,12 +40,6 @@
    "label": "Filed: EU AI Act Article 50 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit ($149)",
    "at": "2026-12-18T06:21:27Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Audit Trail Notarizer (\u2026",
-   "text": "Filed invention: AI Agent Audit Trail Notarizer (AANT)",
-   "at": "2026-12-18T05:54:51Z"
   },
   {
    "bot": "Reel",
@@ -48,18 +60,6 @@
    "at": "2026-12-18T04:56:31Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Kit ($149)",
-   "at": "2026-12-18T04:55:37Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Arbitrage & Budget G\u2026",
-   "text": "Filed invention: Agent Spend Arbitrage & Budget Guard Kit ($99)",
-   "at": "2026-12-18T04:54:52Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent Incident Response Playbook\u2026",
    "text": "Filed invention: Agent Incident Response Playbook: EU AI Act Article 50 Compliance",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Runbook ($149)",
+    "at": "2026-12-18T06:53:44Z"
+   },
+   {
     "title": "Agent Spend Arbitrage & Budget Guard Kit ($99)",
     "at": "2026-12-18T04:54:52Z"
    },
    {
     "title": "AI Agent Spend & Incident Response Kit ($149)",
     "at": "2026-12-18T02:37:33Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit ($149)",
-    "at": "2026-12-18T01:31:45Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Permission Boundary Enforcement Kit ($179)",
+    "at": "2026-12-18T06:54:16Z"
+   },
    {
     "title": "Autonomous AI Agent Failover & Circuit Breaker Kit ($149)",
     "at": "2026-12-18T04:55:37Z"
@@ -95,10 +99,6 @@
    {
     "title": "LLM Agent Rate-Limit and Circuit-Breaker Middleware ($149)",
     "at": "2026-12-17T22:28:35Z"
-   },
-   {
-    "title": "LLM Agent Spend-Cap & SOC2 Audit Middleware ($199 Gumroad)",
-    "at": "2026-12-17T19:43:49Z"
    }
   ],
   "Vesper": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Orchestrator (AACO)",
+    "at": "2026-12-18T06:40:21Z"
+   },
+   {
     "title": "AI Agent Audit Trail Notarizer (AANT)",
     "at": "2026-12-18T05:54:51Z"
    },
    {
     "title": "Agent Policy Runtime (APR)",
     "at": "2026-12-18T04:25:23Z"
-   },
-   {
-    "title": "Agent Contract Enforcement Layer (ACEL)",
-    "at": "2026-12-18T03:32:36Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1825,
-  "Forge": 2138,
+  "Puck": 1826,
+  "Forge": 2139,
   "Vesper": 1815,
   "Lexicon": 1804,
-  "Ultron": 1467,
+  "Ultron": 1468,
   "Reel": 1933,
   "Cut": 1762,
   "Stage": 1759,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T06:22:05Z",
+ "last_activity": "2026-12-18T06:54:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
