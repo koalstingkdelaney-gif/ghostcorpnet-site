@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T01:29:48.401351Z",
+ "generated_at": "2026-12-18T01:45:05.033972Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend Guard: A Working\u2026",
+   "text": "Filed invention: AI Agent Spend Guard: A Working Python Harness ($49)",
+   "at": "2026-12-18T01:33:25Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend Governance Kit",
+   "text": "Filed invention: AI Agent Spend Governance Kit",
+   "at": "2026-12-18T01:32:22Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Kit ($149)",
+   "at": "2026-12-18T01:31:48Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit ($149)",
+   "at": "2026-12-18T01:31:45Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Compliance Shim\u2026",
@@ -36,30 +60,6 @@
    "at": "2026-12-18T01:01:26Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Token Budget Enforcemen\u2026",
-   "text": "Filed invention: AI Agent Token Budget Enforcement Kit ($99)",
-   "at": "2026-12-18T00:28:55Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Templates ($49)",
-   "at": "2026-12-18T00:26:24Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Audit Kit ($99)",
-   "at": "2026-12-17T23:38:27Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
-   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit ($149)",
-   "at": "2026-12-17T23:35:54Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: LLM Agent Cost-Cap Governance Ki\u2026",
    "text": "Filed invention: LLM Agent Cost-Cap Governance Kit ($199)",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Playbook Kit ($149)",
+    "at": "2026-12-18T01:31:45Z"
+   },
+   {
     "title": "Agent-to-Human Handoff Protocol Templates ($49)",
     "at": "2026-12-18T00:26:24Z"
    },
    {
     "title": "EU AI Act Article 50 Transparency Checker ($49)",
     "at": "2026-12-17T22:27:52Z"
-   },
-   {
-    "title": "LLM Agent Unauthorized Action & Prompt Injection Audit Kit\u2026",
-    "at": "2026-12-17T18:42:18Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend Governance Kit",
+    "at": "2026-12-18T01:32:22Z"
+   },
+   {
     "title": "AI Agent Token Budget Enforcement Kit ($99)",
     "at": "2026-12-18T00:28:55Z"
    },
    {
     "title": "LLM Agent Spend & Permission Audit Kit",
     "at": "2026-12-17T23:36:59Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
-    "at": "2026-12-17T22:29:04Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50 Transparency Audit Kit ($149)",
+    "at": "2026-12-18T01:31:48Z"
+   },
    {
     "title": "Agent-to-Human Handoff Protocol Kit ($149)",
     "at": "2026-12-17T23:35:54Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($79)",
     "at": "2026-12-17T22:28:05Z"
-   },
-   {
-    "title": "LLM Agent API Usage & EU AI Act Article 50 Compliance Logbo\u2026",
-    "at": "2026-12-17T21:25:39Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend Guard: A Working Python Harness ($49)",
+    "at": "2026-12-18T01:33:25Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Audit Kit ($99)",
     "at": "2026-12-17T23:38:27Z"
    },
    {
     "title": "AI Agent Spend Guard Kit",
     "at": "2026-12-17T22:30:34Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap Calculator & Compliance Readiness Evalua\u2026",
-    "at": "2026-12-17T21:27:17Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1822,
+  "Puck": 1823,
   "Forge": 2137,
-  "Vesper": 1812,
-  "Lexicon": 1801,
+  "Vesper": 1813,
+  "Lexicon": 1802,
   "Ultron": 1462,
   "Reel": 1930,
   "Cut": 1759,
   "Stage": 1757,
   "Sieve": 1918,
-  "Angle": 1396,
+  "Angle": 1397,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T01:18:38Z",
+ "last_activity": "2026-12-18T01:33:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
