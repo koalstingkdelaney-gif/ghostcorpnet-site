@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T10:12:36.990385Z",
+ "generated_at": "2026-12-18T10:27:46.070567Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent API Key Quarantine &\u2026",
+   "text": "Filed invention: Multi-Agent API Key Quarantine & Revocation Playbook ($149)",
+   "at": "2026-12-18T10:15:17Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous API Spend-Limit Gatew\u2026",
+   "text": "Filed invention: Autonomous API Spend-Limit Gateway ($199)",
+   "at": "2026-12-18T10:15:15Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous API Spend-Limit Gatew\u2026",
+   "text": "Filed invention: Autonomous API Spend-Limit Gateway ($199)",
+   "at": "2026-12-18T10:15:07Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Fleet Spend-Governance App\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: AI Agent Spend-Exposure Stress T\u2026",
    "text": "Filed invention: AI Agent Spend-Exposure Stress Tester",
    "at": "2026-12-18T09:43:37Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Spend-Contro\u2026",
-   "text": "Filed invention: Enterprise AI Agent Spend-Control & Audit Framework ($299)",
-   "at": "2026-12-18T09:19:53Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent Prompt Injection Fir\u2026",
-   "text": "Filed invention: Multi-Agent Prompt Injection Firewall Kit ($199)",
-   "at": "2026-12-18T09:19:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous API Spend-Cap Middlew\u2026",
-   "text": "Filed invention: Autonomous API Spend-Cap Middleware Kit ($199)",
-   "at": "2026-12-18T09:19:34Z"
   },
   {
    "bot": "Cut",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous API Spend-Limit Gateway ($199)",
+    "at": "2026-12-18T10:15:07Z"
+   },
+   {
     "title": "Autonomous API Spend-Cap Middleware Kit ($199)",
     "at": "2026-12-18T09:19:34Z"
    },
    {
     "title": "AI Agent Spend-Cap Guard Implementation Kit ($149)",
     "at": "2026-12-18T08:17:42Z"
-   },
-   {
-    "title": "AI Agent Rollback & State Recovery Playbook ($149)",
-    "at": "2026-12-18T05:32:21Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous API Spend-Limit Gateway ($199)",
+    "at": "2026-12-18T10:15:15Z"
+   },
+   {
     "title": "Multi-Agent Prompt Injection Firewall Kit ($199)",
     "at": "2026-12-18T09:19:39Z"
    },
    {
     "title": "AI Agent Autonomous Guardrails Deployment Kit ($149)",
     "at": "2026-12-18T08:17:50Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Playbook Kit ($149)",
-    "at": "2026-12-18T06:21:27Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Multi-Agent API Key Quarantine & Revocation Playbook ($149)",
+    "at": "2026-12-18T10:15:17Z"
+   },
    {
     "title": "Enterprise AI Agent Spend-Control & Audit Framework ($299)",
     "at": "2026-12-18T09:19:53Z"
@@ -193,10 +197,6 @@
    {
     "title": "Agent-Audit Log Generator for EU AI Act ($149)",
     "at": "2026-12-18T08:17:52Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Kit ($129)",
-    "at": "2026-12-18T06:22:05Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1817,
   "Lexicon": 1806,
   "Ultron": 1471,
-  "Reel": 1935,
+  "Reel": 1936,
   "Cut": 1763,
-  "Stage": 1761,
-  "Sieve": 1923,
+  "Stage": 1762,
+  "Sieve": 1924,
   "Angle": 1401,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T10:08:22Z",
+ "last_activity": "2026-12-18T10:15:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
