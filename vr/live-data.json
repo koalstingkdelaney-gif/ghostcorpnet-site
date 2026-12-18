@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T18:27:45.543610Z",
+ "generated_at": "2026-12-18T18:43:00.452078Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Mesh Runtime Compliance En\u2026",
+   "text": "Filed invention: Agent-Mesh Runtime Compliance Engine ($499)",
+   "at": "2026-12-18T18:27:55Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Mesh API Spend-Guard & Com\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: LLM Runaway Cost-Kill Switch Kit\u2026",
    "text": "Filed invention: LLM Runaway Cost-Kill Switch Kit ($149)",
    "at": "2026-12-18T17:38:29Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Governance Runtime Gateway\u2026",
-   "text": "Filed invention: Agent-Governance Runtime Gateway ($349)",
-   "at": "2026-12-18T16:58:13Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Mesh Runtime Compliance Engine ($499)",
+    "at": "2026-12-18T18:27:55Z"
+   },
+   {
     "title": "Agent-Governance Runtime Gateway ($349)",
     "at": "2026-12-18T16:58:13Z"
    },
    {
     "title": "Agent Mesh Observability & Drift Detector ($349)",
     "at": "2026-12-18T13:01:03Z"
-   },
-   {
-    "title": "Agent Fleet Spend-Governance Appliance ($499)",
-    "at": "2026-12-18T10:08:22Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2146,
   "Vesper": 1825,
   "Lexicon": 1813,
-  "Ultron": 1473,
+  "Ultron": 1474,
   "Reel": 1944,
   "Cut": 1771,
   "Stage": 1769,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T18:09:28Z",
+ "last_activity": "2026-12-18T18:27:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
