@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T07:10:16.886587Z",
+ "generated_at": "2026-12-18T07:25:25.729469Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Evidence Packager\u2026",
+   "text": "Filed invention: AI Agent Audit Evidence Packager (AAEP)",
+   "at": "2026-12-18T07:23:50Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook ($149)",
    "at": "2026-12-18T06:53:44Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Orchestrator\u2026",
-   "text": "Filed invention: AI Agent Compliance Orchestrator (AACO)",
-   "at": "2026-12-18T06:40:21Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Evidence Packager (AAEP)",
+    "at": "2026-12-18T07:23:50Z"
+   },
+   {
     "title": "AI Agent Compliance Orchestrator (AACO)",
     "at": "2026-12-18T06:40:21Z"
    },
    {
     "title": "AI Agent Audit Trail Notarizer (AANT)",
     "at": "2026-12-18T05:54:51Z"
-   },
-   {
-    "title": "Agent Policy Runtime (APR)",
-    "at": "2026-12-18T04:25:23Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2139,
   "Vesper": 1815,
   "Lexicon": 1804,
-  "Ultron": 1468,
+  "Ultron": 1469,
   "Reel": 1933,
   "Cut": 1762,
   "Stage": 1759,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T06:57:04Z",
+ "last_activity": "2026-12-18T07:23:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
