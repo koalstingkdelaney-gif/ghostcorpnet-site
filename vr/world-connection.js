@@ -69,11 +69,18 @@ function validSnapshot(snapshot) {
   );
 }
 function validEvents(payload) {
-  return payload && Array.isArray(payload.items) && payload.items.every((event) =>
-    event && Number.isSafeInteger(event.seq) && event.seq > 0 &&
-    typeof event.event_type === "string" &&
-    event.payload && typeof event.payload === "object" && !Array.isArray(event.payload)
-  );
+  if (!payload || !Array.isArray(payload.items)) return false;
+  let previousSequence = eventCursor;
+  return payload.items.every((event) => {
+    if (!event || !Number.isSafeInteger(event.seq) || event.seq <= previousSequence ||
+        event.schema_version !== 1 || typeof event.event_id !== "string" ||
+        typeof event.event_type !== "string" || !event.event_type ||
+        !event.payload || typeof event.payload !== "object" || Array.isArray(event.payload)) {
+      return false;
+    }
+    previousSequence = event.seq;
+    return true;
+  });
 }
 function requireOwner() {
   visible(signInLink, true);
