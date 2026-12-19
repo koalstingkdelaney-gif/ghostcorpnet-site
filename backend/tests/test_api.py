@@ -41,6 +41,26 @@ def test_task_checkpoint_persists_and_emits_event(monkeypatch, tmp_path):
     assert [e["event_type"] for e in events] == ["TaskCreated","TaskCheckpointed"]
 
 
+def test_terminal_task_cannot_be_reopened_or_overwritten(monkeypatch, tmp_path):
+    client, _ = load_app(monkeypatch, tmp_path)
+    created = client.post("/api/v1/tasks", headers=headers(),
+                          json={"title":"Finish deployment checklist"})
+    task_id = created.json()["id"]
+    completed = client.put(f"/api/v1/tasks/{task_id}/checkpoint", headers=headers(),
+                            json={"checkpoint":{"step":"done"},"status":"completed"})
+    assert completed.status_code == 200
+
+    reopened = client.put(f"/api/v1/tasks/{task_id}/checkpoint", headers=headers(),
+                          json={"checkpoint":{"step":"restart"},"status":"running"})
+    assert reopened.status_code == 409
+
+    item = client.get("/api/v1/tasks", headers=headers()).json()["items"][0]
+    assert item["status"] == "completed"
+    assert item["checkpoint"] == {"step":"done"}
+    events = client.get("/api/v1/events", headers=headers()).json()["items"]
+    assert [event["event_type"] for event in events] == ["TaskCreated", "TaskCheckpointed"]
+
+
 def test_world_revision_and_agent_state(monkeypatch, tmp_path):
     client, _ = load_app(monkeypatch, tmp_path)
     first = client.put("/api/v1/world/entities/scene:atrium", headers=headers(),
