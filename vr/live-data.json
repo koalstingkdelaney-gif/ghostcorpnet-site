@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T14:58:18.242419Z",
+ "generated_at": "2026-12-19T15:13:26.269493Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Emergency Incident Pla\u2026",
+   "text": "Filed invention: LLM Agent Emergency Incident Playbook & Post-Mortem Kit",
+   "at": "2026-12-19T15:00:43Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Agent Production \"Kill-Switc\u2026",
+   "text": "Filed invention: LLM Agent Production \"Kill-Switch\" Integration Kit",
+   "at": "2026-12-19T15:00:39Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Spend-Limit Enforcemen\u2026",
+   "text": "Filed invention: LLM Agent Spend-Limit Enforcement Checklist & Production Audit Guide",
+   "at": "2026-12-19T15:00:32Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: LLM Cost Attribution & Auto-Opti\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: Agent-Risk Exposure Calculator",
    "text": "Filed invention: Agent-Risk Exposure Calculator",
    "at": "2026-12-19T14:29:47Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Production API Spend-Cap & I\u2026",
-   "text": "Filed invention: LLM Production API Spend-Cap & Integration Harness",
-   "at": "2026-12-19T13:59:34Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-19T13:59:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Production Cost & Toke\u2026",
-   "text": "Filed invention: LLM Agent Production Cost & Token-Spike Guard Kit",
-   "at": "2026-12-19T13:59:22Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Spend-Limit Enforcement Checklist & Production Au\u2026",
+    "at": "2026-12-19T15:00:32Z"
+   },
+   {
     "title": "LLM Agent Production Cost & Token-Spike Guard Kit",
     "at": "2026-12-19T13:59:22Z"
    },
    {
     "title": "LLM Production Cost-Cap & Hard-Limit Integration Kit",
     "at": "2026-12-19T13:04:25Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
-    "at": "2026-12-19T12:03:15Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Agent Production \"Kill-Switch\" Integration Kit",
+    "at": "2026-12-19T15:00:39Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-19T13:59:30Z"
    },
    {
     "title": "LLM Multi-Agent Sandbox Escape Incident Response Kit",
     "at": "2026-12-19T13:04:29Z"
-   },
-   {
-    "title": "LLM Cost-Governance Diagnostic & Alerting Suite",
-    "at": "2026-12-19T12:03:23Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Emergency Incident Playbook & Post-Mortem Kit",
+    "at": "2026-12-19T15:00:43Z"
+   },
    {
     "title": "LLM Production API Spend-Cap & Integration Harness",
     "at": "2026-12-19T13:59:34Z"
@@ -193,10 +197,6 @@
    {
     "title": "LLM Cost-Cap & Hard-Limit Integration Kit",
     "at": "2026-12-19T13:04:33Z"
-   },
-   {
-    "title": "AI Agent API Spend-Cap Calculator",
-    "at": "2026-12-19T12:03:26Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1838,
   "Lexicon": 1829,
   "Ultron": 1486,
-  "Reel": 1958,
+  "Reel": 1959,
   "Cut": 1787,
-  "Stage": 1783,
-  "Sieve": 1947,
+  "Stage": 1784,
+  "Sieve": 1948,
   "Angle": 1424,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T14:39:27Z",
+ "last_activity": "2026-12-19T15:00:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
