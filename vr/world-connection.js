@@ -120,10 +120,25 @@ async function syncOnce() {
 
   const events = await requestJson("/api/vr/events?after=" + encodeURIComponent(eventCursor));
   if (!validEvents(events)) throw new GatewayError("Owner event stream schema is invalid");
+  let receivedEvents = false;
   for (const event of events.items) {
     if (event.seq <= eventCursor) continue;
     eventCursor = event.seq;
+    receivedEvents = true;
     window.dispatchEvent(new CustomEvent("ghostcorp:world-event", { detail: event }));
+  }
+
+  // The current scene renderer consumes complete snapshots, not incremental
+  // mutations. Refresh after new events so Quest visibly reflects later edits.
+  if (receivedEvents) {
+    const refreshed = await requestJson("/api/vr/world/snapshot");
+    if (!validSnapshot(refreshed)) {
+      clearPrivateWorld();
+      throw new GatewayError("Refreshed world snapshot schema is invalid");
+    }
+    eventCursor = Math.max(eventCursor, refreshed.event_cursor);
+    window.dispatchEvent(new CustomEvent("ghostcorp:world-snapshot", { detail: refreshed }));
+    label("PRIVATE WORLD UPDATED · " + refreshed.count + " WORLD RECORDS");
   }
 }
 async function tick() {
