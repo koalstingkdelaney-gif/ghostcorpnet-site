@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T05:30:27.434138Z",
+ "generated_at": "2026-12-19T05:45:36.948215Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Registry & Risk Scoring\u2026",
+   "text": "Filed invention: AI Agent Registry & Risk Scoring Platform",
+   "at": "2026-12-19T05:37:20Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 50 Incident Re\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Incident Evidence Pack",
    "text": "Filed invention: AI Agent Incident Evidence Pack",
    "at": "2026-12-19T04:53:13Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Attribution Engine",
-   "text": "Filed invention: AI Agent Cost Attribution Engine",
-   "at": "2026-12-19T04:46:23Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Registry & Risk Scoring Platform",
+    "at": "2026-12-19T05:37:20Z"
+   },
+   {
     "title": "AI Agent Cost Attribution Engine",
     "at": "2026-12-19T04:46:23Z"
    },
    {
     "title": "AI Vendor Risk Ledger",
     "at": "2026-12-19T04:00:38Z"
-   },
-   {
-    "title": "Agent Egress Control Plane (AECP)",
-    "at": "2026-12-18T23:39:22Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2149,
   "Vesper": 1831,
   "Lexicon": 1822,
-  "Ultron": 1479,
+  "Ultron": 1480,
   "Reel": 1951,
   "Cut": 1780,
   "Stage": 1775,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T05:28:32Z",
+ "last_activity": "2026-12-19T05:37:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
