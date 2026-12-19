@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T13:02:28.732564Z",
+ "generated_at": "2026-12-19T13:17:44.458251Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Cost-Cap & Hard-Limit Integr\u2026",
+   "text": "Filed invention: LLM Cost-Cap & Hard-Limit Integration Kit",
+   "at": "2026-12-19T13:04:33Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Multi-Agent Sandbox Escape I\u2026",
+   "text": "Filed invention: LLM Multi-Agent Sandbox Escape Incident Response Kit",
+   "at": "2026-12-19T13:04:29Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Production Cost-Cap & Hard-L\u2026",
+   "text": "Filed invention: LLM Production Cost-Cap & Hard-Limit Integration Kit",
+   "at": "2026-12-19T13:04:25Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Agent Emergency Kill-Switch\u2026",
+   "text": "Filed invention: LLM Agent Emergency Kill-Switch & Audit Terminal",
+   "at": "2026-12-19T13:02:55Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM API Spend Guard & Alerting K\u2026",
@@ -46,30 +70,6 @@
    "label": "Filed: AI Agent Shadow-IT Audit Scanner",
    "text": "Filed invention: AI Agent Shadow-IT Audit Scanner",
    "at": "2026-12-19T12:33:36Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent API Spend-Cap Calculator",
-   "text": "Filed invention: AI Agent API Spend-Cap Calculator",
-   "at": "2026-12-19T12:03:26Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Cost-Governance Diagnostic &\u2026",
-   "text": "Filed invention: LLM Cost-Governance Diagnostic & Alerting Suite",
-   "at": "2026-12-19T12:03:23Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Cost-Cap & A\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
-   "at": "2026-12-19T12:03:15Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Profitability L\u2026",
-   "text": "Filed invention: Autonomous Agent Profitability Ledger",
-   "at": "2026-12-19T10:50:57Z"
   }
  ],
  "outputs": {
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Agent Emergency Kill-Switch & Audit Terminal",
+    "at": "2026-12-19T13:02:55Z"
+   },
+   {
     "title": "Autonomous Agent Profitability Ledger",
     "at": "2026-12-19T10:50:57Z"
    },
    {
     "title": "AI Cost Optimizer Engine",
     "at": "2026-12-19T09:57:29Z"
-   },
-   {
-    "title": "AI Agent Cost Attribution Ledger",
-    "at": "2026-12-19T07:47:29Z"
    }
   ],
   "Reel": [
+   {
+    "title": "LLM Production Cost-Cap & Hard-Limit Integration Kit",
+    "at": "2026-12-19T13:04:25Z"
+   },
    {
     "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
     "at": "2026-12-19T12:03:15Z"
@@ -151,10 +155,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-19T11:02:04Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
-    "at": "2026-12-19T10:00:34Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Multi-Agent Sandbox Escape Incident Response Kit",
+    "at": "2026-12-19T13:04:29Z"
+   },
+   {
     "title": "LLM Cost-Governance Diagnostic & Alerting Suite",
     "at": "2026-12-19T12:03:23Z"
    },
    {
     "title": "Agent-Mesh Incident Response Playbook Kit",
     "at": "2026-12-19T11:02:09Z"
-   },
-   {
-    "title": "Enterprise AI Agent Cost-Governor & Incident Response Kit",
-    "at": "2026-12-19T10:00:45Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Cost-Cap & Hard-Limit Integration Kit",
+    "at": "2026-12-19T13:04:33Z"
+   },
    {
     "title": "AI Agent API Spend-Cap Calculator",
     "at": "2026-12-19T12:03:26Z"
@@ -193,10 +197,6 @@
    {
     "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
     "at": "2026-12-19T11:02:14Z"
-   },
-   {
-    "title": "Agent-Governor Incident Response Playbook & Middleware Kit",
-    "at": "2026-12-19T10:00:50Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 2153,
   "Vesper": 1836,
   "Lexicon": 1828,
-  "Ultron": 1484,
-  "Reel": 1956,
+  "Ultron": 1485,
+  "Reel": 1957,
   "Cut": 1785,
-  "Stage": 1781,
-  "Sieve": 1945,
+  "Stage": 1782,
+  "Sieve": 1946,
   "Angle": 1422,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T12:34:05Z",
+ "last_activity": "2026-12-19T13:04:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
