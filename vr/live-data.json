@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T04:14:36.925012Z",
+ "generated_at": "2026-12-19T04:29:45.700808Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Shadow-IT Audit Playbook",
+   "text": "Filed invention: AI Agent Shadow-IT Audit Playbook",
+   "at": "2026-12-19T04:16:00Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Vendor Risk Ledger",
@@ -60,12 +66,6 @@
    "at": "2026-12-19T01:05:59Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Forensics: The CTO's\u2026",
-   "text": "Filed invention: Agent Spend Forensics: The CTO's Audit Kit",
-   "at": "2026-12-19T01:04:44Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend Anomaly Detector",
    "text": "Filed invention: AI Agent Spend Anomaly Detector",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Shadow-IT Audit Playbook",
+    "at": "2026-12-19T04:16:00Z"
+   },
+   {
     "title": "Agent Spend Forensics: The CTO's Audit Kit",
     "at": "2026-12-19T01:04:44Z"
    },
    {
     "title": "EU AI Act Article 50 Transparency Audit Pack (29)",
     "at": "2026-12-18T23:55:54Z"
-   },
-   {
-    "title": "Autonomous AI Incident Post-Mortem Generator ($149)",
-    "at": "2026-12-18T22:05:32Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1837,
+  "Puck": 1838,
   "Forge": 2148,
   "Vesper": 1830,
   "Lexicon": 1821,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T04:00:38Z",
+ "last_activity": "2026-12-19T04:16:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
