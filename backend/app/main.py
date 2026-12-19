@@ -161,13 +161,16 @@ def list_tasks(status: str | None = None, limit: int = 100):
 def checkpoint_task(task_id: str, body: Checkpoint):
     now = time.time()
     with db() as conn:
-        row = conn.execute("SELECT status FROM tasks WHERE id=?", (task_id,)).fetchone()
-        if not row:
-            raise HTTPException(status_code=404, detail="Task not found")
-        if row["status"] in ("completed", "failed"):
+        cur = conn.execute(
+            "UPDATE tasks SET checkpoint=?,status=?,updated_at=? "
+            "WHERE id=? AND status NOT IN ('completed','failed')",
+            (json.dumps(body.checkpoint),body.status,now,task_id)
+        )
+        if cur.rowcount == 0:
+            row = conn.execute("SELECT status FROM tasks WHERE id=?", (task_id,)).fetchone()
+            if not row:
+                raise HTTPException(status_code=404, detail="Task not found")
             raise HTTPException(status_code=409, detail="Terminal task cannot be changed; create a new task to retry")
-        conn.execute("UPDATE tasks SET checkpoint=?,status=?,updated_at=? WHERE id=?",
-                     (json.dumps(body.checkpoint),body.status,now,task_id))
         emit(conn, "TaskCheckpointed", {"task_id":task_id,"status":body.status})
     return {"id":task_id,"status":body.status,"updated_at":now}
 
