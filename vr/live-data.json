@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T04:45:01.623931Z",
+ "generated_at": "2026-12-19T05:00:10.705267Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,16 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Incident Response\u2026",
+   "text": "Filed invention: Enterprise AI Incident Response Playbook",
+   "at": "2026-12-19T04:55:03Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Evidence Pack",
+   "text": "Filed invention: AI Agent Incident Evidence Pack",
+   "at": "2026-12-19T04:53:13Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cost Attribution Engine",
+   "text": "Filed invention: AI Agent Cost Attribution Engine",
+   "at": "2026-12-19T04:46:23Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: AI Agent Shadow-IT Audit Playbook",
    "text": "Filed invention: AI Agent Shadow-IT Audit Playbook",
    "at": "2026-12-19T04:16:00Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Vendor Risk Ledger",
-   "text": "Filed invention: AI Vendor Risk Ledger",
-   "at": "2026-12-19T04:00:38Z"
   },
   {
    "bot": "Angle",
@@ -48,12 +60,6 @@
    "at": "2026-12-19T02:15:59Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Liability C\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Liability Calculator",
-   "at": "2026-12-19T01:42:26Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 50: The LLM In\u2026",
    "text": "Filed invention: EU AI Act Article 50: The LLM Incident Response Playbook",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend Guard Kit",
    "text": "Filed invention: AI Agent Spend Guard Kit",
    "at": "2026-12-19T01:05:59Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Anomaly Detector",
-   "text": "Filed invention: AI Agent Spend Anomaly Detector",
-   "at": "2026-12-19T00:33:12Z"
   }
  ],
  "outputs": {
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cost Attribution Engine",
+    "at": "2026-12-19T04:46:23Z"
+   },
+   {
     "title": "AI Vendor Risk Ledger",
     "at": "2026-12-19T04:00:38Z"
    },
    {
     "title": "Agent Egress Control Plane (AECP)",
     "at": "2026-12-18T23:39:22Z"
-   },
-   {
-    "title": "Autonomous API Egress Firewall ($299)",
-    "at": "2026-12-18T22:48:14Z"
    }
   ],
   "Reel": [
+   {
+    "title": "AI Agent Incident Evidence Pack",
+    "at": "2026-12-19T04:53:13Z"
+   },
    {
     "title": "AI Agent Spend Anomaly Detector",
     "at": "2026-12-19T00:33:12Z"
@@ -151,10 +155,6 @@
    {
     "title": "AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
     "at": "2026-12-18T22:20:14Z"
-   },
-   {
-    "title": "AI Agent Spend\u2011Cap & Circuit\u2011Breaker Kit ($199)",
-    "at": "2026-12-18T21:34:26Z"
    }
   ],
   "Cut": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Enterprise AI Incident Response Playbook",
+    "at": "2026-12-19T04:55:03Z"
+   },
+   {
     "title": "EU AI Act Article 50 Liability Calculator",
     "at": "2026-12-19T01:42:26Z"
    },
    {
     "title": "AI Agent Incident Response & Forensics Kit ($199)",
     "at": "2026-12-18T23:25:45Z"
-   },
-   {
-    "title": "AI Agent Spend Cap & Audit Log Kit ($149)",
-    "at": "2026-12-18T22:21:08Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 2148,
   "Vesper": 1830,
   "Lexicon": 1821,
-  "Ultron": 1478,
-  "Reel": 1950,
+  "Ultron": 1479,
+  "Reel": 1951,
   "Cut": 1779,
   "Stage": 1775,
-  "Sieve": 1939,
+  "Sieve": 1940,
   "Angle": 1418,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T04:16:00Z",
+ "last_activity": "2026-12-19T04:55:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
