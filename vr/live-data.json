@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T11:30:10.776753Z",
+ "generated_at": "2026-12-19T11:45:20.796664Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-Cap Calculator",
+   "text": "Filed invention: AI Agent Spend-Cap Calculator",
+   "at": "2026-12-19T11:32:57Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Cost-Cap & A\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
+   "at": "2026-12-19T11:32:48Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Multi-Agent API Key Rotation & R\u2026",
+   "text": "Filed invention: Multi-Agent API Key Rotation & Revocation Playbook",
+   "at": "2026-12-19T11:32:41Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Transparency Log & Rec\u2026",
+   "text": "Filed invention: EU AI Act Transparency Log & Record-Keeping Kit",
+   "at": "2026-12-19T11:32:28Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Cost-Cap & A\u2026",
@@ -36,40 +60,16 @@
    "at": "2026-12-19T10:50:57Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
-   "at": "2026-12-19T10:31:28Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production AI Agent Cost-Cap & A\u2026",
-   "text": "Filed invention: Production AI Agent Cost-Cap & Audit Trail Kit",
-   "at": "2026-12-19T10:31:22Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Production AI Agent Cost-Cap & A\u2026",
    "text": "Filed invention: Production AI Agent Cost-Cap & Audit Trail Kit",
    "at": "2026-12-19T10:31:17Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
-   "at": "2026-12-19T10:31:09Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
    "at": "2026-12-19T10:31:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Kit",
-   "at": "2026-12-19T09:36:23Z"
   }
  ],
  "outputs": {
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Multi-Agent API Key Rotation & Revocation Playbook",
+    "at": "2026-12-19T11:32:41Z"
+   },
+   {
     "title": "Production AI Agent Cost-Cap & Audit Trail Kit",
     "at": "2026-12-19T10:31:22Z"
    },
    {
     "title": "Production-Ready API Cost-Governor Kit",
     "at": "2026-12-19T09:36:07Z"
-   },
-   {
-    "title": "Agent Spend-Cap & Audit Trail Starter Kit",
-    "at": "2026-12-19T08:35:06Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Transparency Log & Record-Keeping Kit",
+    "at": "2026-12-19T11:32:28Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
     "at": "2026-12-19T10:31:09Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 50 Compliance Playbook Kit",
     "at": "2026-12-19T09:35:58Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap & Compliance Guardrail Kit",
-    "at": "2026-12-19T08:34:56Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
+    "at": "2026-12-19T11:32:48Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
     "at": "2026-12-19T10:31:28Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Governor Kit",
     "at": "2026-12-19T09:36:15Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Kit",
-    "at": "2026-12-19T08:35:11Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-Cap Calculator",
+    "at": "2026-12-19T11:32:57Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
     "at": "2026-12-19T09:36:23Z"
    },
    {
     "title": "Autonomous Agent Spend-Guard API Middleware",
     "at": "2026-12-19T08:35:19Z"
-   },
-   {
-    "title": "AI Agent Spend Guard Kit",
-    "at": "2026-12-19T03:35:03Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1841,
   "Forge": 2152,
-  "Vesper": 1834,
-  "Lexicon": 1826,
+  "Vesper": 1835,
+  "Lexicon": 1827,
   "Ultron": 1484,
   "Reel": 1955,
-  "Cut": 1783,
+  "Cut": 1784,
   "Stage": 1780,
   "Sieve": 1944,
-  "Angle": 1420,
+  "Angle": 1421,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T11:02:14Z",
+ "last_activity": "2026-12-19T11:32:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
