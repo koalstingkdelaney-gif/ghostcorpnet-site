@@ -45,7 +45,7 @@ async function syncOnce() {
   if (!snap) {
     label("FEED OFFLINE — STANDBY · NO ACTIVITY FAKED");
     window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-      detail: { live: false, agents: [], counts: { total: 16, live: 0 } }
+      detail: { live: false, agents: [], counts: { total: 0, live: 0 } }
     }));
     return;
   }
@@ -53,7 +53,7 @@ async function syncOnce() {
   const recent = Array.isArray(snap.recent) ? snap.recent : [];
   label("LIVE · LEADS " + fmt(m.leads_total) + " · IDEAS " + (m.ideas_built ?? "—") + "/" + (m.ideas_total ?? "—") + " · SENT " + fmt(m.outreach_sent_total) + " · AS OF " + asOf(snap.generated_at));
   window.dispatchEvent(new CustomEvent("ghostcorp:agent-snapshot", {
-    detail: { live: true, generated_at: snap.generated_at, metrics: m, recent, agents: recent.map((e) => e.bot), counts: { total: 16, live: recent.length } }
+    detail: { live: true, generated_at: snap.generated_at, metrics: m, recent, agents: recent.map((e) => e.bot), counts: { total: Number.isFinite(Number(m.agents_total ?? m.agent_count)) ? Math.max(0, Number(m.agents_total ?? m.agent_count)) : recent.length, live: recent.length } }
   }));
 }
 async function tick() {
