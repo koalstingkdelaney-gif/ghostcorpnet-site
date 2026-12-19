@@ -190,6 +190,40 @@ def test_owner_conversation_archive_encrypts_deduplicates_and_deletes(monkeypatc
     assert client.get(f"/api/vr/conversations/{conversation_id}", cookies=owner_cookie).status_code == 404
 
 
+def test_owner_archive_rejects_cross_origin_mutations(monkeypatch, tmp_path):
+    monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
+    monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
+    monkeypatch.setenv("GHOSTCORP_PUBLIC_ORIGIN", "https://ghostcorp.example")
+    client, _ = load_app(monkeypatch, tmp_path)
+
+    import app.vr_auth as vr_auth
+    signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
+    cookie = {"__Host-ghostcorp_owner": signed}
+    payload = {
+        "source": "ghostcorp", "external_id": "csrf-check",
+        "title": "Origin check",
+        "messages": [{"role": "user", "content": "test"}]
+    }
+
+    rejected_import = client.post(
+        "/api/vr/conversations", cookies=cookie,
+        headers={"Origin": "https://attacker.example"}, json=payload
+    )
+    assert rejected_import.status_code == 403
+
+    rejected_delete = client.delete(
+        "/api/vr/conversations/nonexistent", cookies=cookie,
+        headers={"Origin": "https://attacker.example"}
+    )
+    assert rejected_delete.status_code == 403
+
+    accepted = client.post(
+        "/api/vr/conversations", cookies=cookie,
+        headers={"Origin": "https://ghostcorp.example"}, json=payload
+    )
+    assert accepted.status_code == 201
+
+
 def test_conversation_archive_fails_closed_without_encryption_key(monkeypatch, tmp_path):
     monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
     monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
