@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T06:18:47.604794Z",
+ "generated_at": "2026-12-19T06:33:57.619296Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Ultron",
-   "label": "Filed: AI Agent Registry & Risk Scoring\u2026",
-   "text": "Filed invention: AI Agent Registry & Risk Scoring Platform",
-   "at": "2026-12-19T05:37:20Z"
+   "label": "Filed: AI Agent Cost Attribution & Auto\u2026",
+   "text": "Filed invention: AI Agent Cost Attribution & Auto-Optimization Platform",
+   "at": "2026-12-19T06:18:59Z"
   },
   {
    "bot": "Cut",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cost Attribution & Auto-Optimization Platform",
+    "at": "2026-12-19T06:18:59Z"
+   },
+   {
     "title": "AI Agent Registry & Risk Scoring Platform",
     "at": "2026-12-19T05:37:20Z"
    },
    {
     "title": "AI Agent Cost Attribution Engine",
     "at": "2026-12-19T04:46:23Z"
-   },
-   {
-    "title": "AI Vendor Risk Ledger",
-    "at": "2026-12-19T04:00:38Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2149,
   "Vesper": 1831,
   "Lexicon": 1822,
-  "Ultron": 1480,
+  "Ultron": 1481,
   "Reel": 1951,
   "Cut": 1780,
   "Stage": 1775,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T05:37:20Z",
+ "last_activity": "2026-12-19T06:18:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
