@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T14:27:58.258509Z",
+ "generated_at": "2026-12-19T14:43:08.231553Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Cost Attribution & Auto-Opti\u2026",
+   "text": "Filed invention: LLM Cost Attribution & Auto-Optimizer",
+   "at": "2026-12-19T14:39:27Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Spend-Guard Production\u2026",
+   "text": "Filed invention: LLM Agent Spend-Guard Production Playbook",
+   "at": "2026-12-19T14:30:14Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Production-Ready Rate-\u2026",
+   "text": "Filed invention: LLM Agent Production-Ready Rate-Limiter Harness",
+   "at": "2026-12-19T14:30:06Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Cost Overrun Incident Post-M\u2026",
+   "text": "Filed invention: LLM Cost Overrun Incident Post-Mortem & Remediation Playbook",
+   "at": "2026-12-19T14:30:01Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Agent Production Cost Guard\u2026",
+   "text": "Filed invention: LLM Agent Production Cost Guard Kit",
+   "at": "2026-12-19T14:29:57Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Risk Exposure Calculator",
+   "text": "Filed invention: Agent-Risk Exposure Calculator",
+   "at": "2026-12-19T14:29:47Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Production API Spend-Cap & I\u2026",
@@ -30,50 +66,18 @@
    "at": "2026-12-19T13:59:22Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Drift & Compliance Rem\u2026",
-   "text": "Filed invention: LLM Agent Drift & Compliance Remediation Kit",
-   "at": "2026-12-19T13:35:11Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Permission & Scope-Con\u2026",
-   "text": "Filed invention: LLM Agent Permission & Scope-Control Policy Kit",
-   "at": "2026-12-19T13:35:03Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Production Audit & Complianc\u2026",
-   "text": "Filed invention: LLM Production Audit & Compliance Log-Pack",
-   "at": "2026-12-19T13:34:57Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Transparency & Technic\u2026",
    "text": "Filed invention: EU AI Act Transparency & Technical Documentation Generator",
    "at": "2026-12-19T13:34:46Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Agent Emergency Kill-Switch\u2026",
-   "text": "Filed invention: LLM Agent Emergency Kill-Switch & Audit Terminal",
-   "at": "2026-12-19T13:02:55Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM API Circuit-Breaker & Cost-G\u2026",
-   "text": "Filed invention: LLM API Circuit-Breaker & Cost-Governance Kit",
-   "at": "2026-12-19T12:33:47Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Shadow-IT Audit Scanner",
-   "text": "Filed invention: AI Agent Shadow-IT Audit Scanner",
-   "at": "2026-12-19T12:33:36Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-Risk Exposure Calculator",
+    "at": "2026-12-19T14:29:47Z"
+   },
    {
     "title": "AI Agent Shadow-IT Audit Scanner",
     "at": "2026-12-19T12:33:36Z"
@@ -81,13 +85,13 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
     "at": "2026-12-19T10:31:04Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency Evidence Pack: One-Click\u2026",
-    "at": "2026-12-19T06:36:12Z"
    }
   ],
   "Forge": [
+   {
+    "title": "LLM Agent Production Cost Guard Kit",
+    "at": "2026-12-19T14:29:57Z"
+   },
    {
     "title": "LLM API Circuit-Breaker & Cost-Governance Kit",
     "at": "2026-12-19T12:33:47Z"
@@ -95,13 +99,13 @@
    {
     "title": "Production AI Agent Cost-Cap & Audit Trail Kit",
     "at": "2026-12-19T10:31:17Z"
-   },
-   {
-    "title": "Autonomous Agent Spend & Compliance Guard Kit",
-    "at": "2026-12-19T09:36:05Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "LLM Cost Overrun Incident Post-Mortem & Remediation Playbook",
+    "at": "2026-12-19T14:30:01Z"
+   },
    {
     "title": "LLM Production Audit & Compliance Log-Pack",
     "at": "2026-12-19T13:34:57Z"
@@ -109,10 +113,6 @@
    {
     "title": "Production LLM Cost-Cap & Emergency Circuit-Breaker Kit",
     "at": "2026-12-19T12:33:51Z"
-   },
-   {
-    "title": "Multi-Agent API Key Rotation & Revocation Playbook",
-    "at": "2026-12-19T11:32:41Z"
    }
   ],
   "Lexicon": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Cost Attribution & Auto-Optimizer",
+    "at": "2026-12-19T14:39:27Z"
+   },
+   {
     "title": "LLM Agent Emergency Kill-Switch & Audit Terminal",
     "at": "2026-12-19T13:02:55Z"
    },
    {
     "title": "Autonomous Agent Profitability Ledger",
     "at": "2026-12-19T10:50:57Z"
-   },
-   {
-    "title": "AI Cost Optimizer Engine",
-    "at": "2026-12-19T09:57:29Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Agent Production-Ready Rate-Limiter Harness",
+    "at": "2026-12-19T14:30:06Z"
+   },
+   {
     "title": "LLM Agent Permission & Scope-Control Policy Kit",
     "at": "2026-12-19T13:35:03Z"
    },
    {
     "title": "LLM Incident Response & Remediation Playbook",
     "at": "2026-12-19T12:33:56Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
-    "at": "2026-12-19T11:32:48Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Spend-Guard Production Playbook",
+    "at": "2026-12-19T14:30:14Z"
+   },
+   {
     "title": "LLM Agent Drift & Compliance Remediation Kit",
     "at": "2026-12-19T13:35:11Z"
    },
    {
     "title": "LLM API Spend Guard & Alerting Kit",
     "at": "2026-12-19T12:34:05Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap Calculator",
-    "at": "2026-12-19T11:32:57Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1842,
-  "Forge": 2153,
-  "Vesper": 1837,
+  "Puck": 1843,
+  "Forge": 2154,
+  "Vesper": 1838,
   "Lexicon": 1829,
-  "Ultron": 1485,
+  "Ultron": 1486,
   "Reel": 1958,
-  "Cut": 1786,
+  "Cut": 1787,
   "Stage": 1783,
   "Sieve": 1947,
-  "Angle": 1423,
+  "Angle": 1424,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T13:59:34Z",
+ "last_activity": "2026-12-19T14:39:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
