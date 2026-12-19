@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T12:00:30.785295Z",
+ "generated_at": "2026-12-19T12:16:48.819658Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent API Spend-Cap Calculator",
+   "text": "Filed invention: AI Agent API Spend-Cap Calculator",
+   "at": "2026-12-19T12:03:26Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Cost-Governance Diagnostic &\u2026",
+   "text": "Filed invention: LLM Cost-Governance Diagnostic & Alerting Suite",
+   "at": "2026-12-19T12:03:23Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Cost-Cap & A\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
+   "at": "2026-12-19T12:03:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Cap Calculator",
@@ -34,24 +52,6 @@
    "label": "Filed: EU AI Act Transparency Log & Rec\u2026",
    "text": "Filed invention: EU AI Act Transparency Log & Record-Keeping Kit",
    "at": "2026-12-19T11:32:28Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Cost-Cap & A\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
-   "at": "2026-12-19T11:02:14Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
-   "text": "Filed invention: Agent-Mesh Incident Response Playbook Kit",
-   "at": "2026-12-19T11:02:09Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-19T11:02:04Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
+    "at": "2026-12-19T12:03:15Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-19T11:02:04Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
     "at": "2026-12-19T10:00:34Z"
-   },
-   {
-    "title": "AI Agent Cost-Cap Runbook & Middleware Pack",
-    "at": "2026-12-19T09:05:36Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Cost-Governance Diagnostic & Alerting Suite",
+    "at": "2026-12-19T12:03:23Z"
+   },
+   {
     "title": "Agent-Mesh Incident Response Playbook Kit",
     "at": "2026-12-19T11:02:09Z"
    },
    {
     "title": "Enterprise AI Agent Cost-Governor & Incident Response Kit",
     "at": "2026-12-19T10:00:45Z"
-   },
-   {
-    "title": "LLM API Budget Burn Calculator",
-    "at": "2026-12-19T09:05:40Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent API Spend-Cap Calculator",
+    "at": "2026-12-19T12:03:26Z"
+   },
    {
     "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
     "at": "2026-12-19T11:02:14Z"
@@ -193,10 +197,6 @@
    {
     "title": "Agent-Governor Incident Response Playbook & Middleware Kit",
     "at": "2026-12-19T10:00:50Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Governance & Audit Middleware",
-    "at": "2026-12-19T09:05:44Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1835,
   "Lexicon": 1827,
   "Ultron": 1484,
-  "Reel": 1955,
+  "Reel": 1956,
   "Cut": 1784,
-  "Stage": 1780,
-  "Sieve": 1944,
+  "Stage": 1781,
+  "Sieve": 1945,
   "Angle": 1421,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T11:32:57Z",
+ "last_activity": "2026-12-19T12:03:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
