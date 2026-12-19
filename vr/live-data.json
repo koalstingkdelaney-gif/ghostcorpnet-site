@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T20:53:36.374107Z",
+ "generated_at": "2026-12-19T21:08:45.061935Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Circuit\u2011Breaker\u2026",
+   "text": "Filed invention: AI Agent Spend & Circuit\u2011Breaker Deployment Kit",
+   "at": "2026-12-19T20:55:04Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Audit Toolkit",
+   "at": "2026-12-19T20:54:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Production LLM Cost Circuit-Brea\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent Token-Burn Calculator &\u2026",
    "text": "Filed invention: AI Agent Token-Burn Calculator & Risk Profiler",
    "at": "2026-12-19T19:50:36Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit",
-   "at": "2026-12-19T19:50:34Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
-   "at": "2026-12-19T19:50:28Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend & Permission Audit Toolkit",
+    "at": "2026-12-19T20:54:59Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
     "at": "2026-12-19T19:50:28Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Token Governor Kit",
     "at": "2026-12-19T18:49:16Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response & Recovery Kit",
-    "at": "2026-12-19T17:52:48Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Circuit\u2011Breaker Deployment Kit",
+    "at": "2026-12-19T20:55:04Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
     "at": "2026-12-19T19:50:34Z"
    },
    {
     "title": "Autonomous Agent API Circuit-Breaker Middleware",
     "at": "2026-12-19T18:49:21Z"
-   },
-   {
-    "title": "Agent-Mesh Audit Trail & Compliance Documentation Suite",
-    "at": "2026-12-19T17:52:55Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1841,
   "Lexicon": 1833,
   "Ultron": 1487,
-  "Reel": 1964,
+  "Reel": 1965,
   "Cut": 1793,
-  "Stage": 1789,
+  "Stage": 1790,
   "Sieve": 1953,
   "Angle": 1430,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T20:21:10Z",
+ "last_activity": "2026-12-19T20:55:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
