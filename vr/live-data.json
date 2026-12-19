@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T22:09:21.806441Z",
+ "generated_at": "2026-12-19T22:31:04.657640Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Permission B\u2026",
+   "text": "Filed invention: Autonomous AI Agent Permission Boundary Kit",
+   "at": "2026-12-19T22:17:27Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend-Guard & Complianc\u2026",
+   "text": "Filed invention: AI Agent Spend-Guard & Compliance Middleware Kit",
+   "at": "2026-12-19T22:17:21Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM API Cost-Exposure Auditor",
+   "text": "Filed invention: LLM API Cost-Exposure Auditor",
+   "at": "2026-12-19T22:17:04Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 50: Mandatory\u2026",
@@ -48,24 +66,6 @@
    "at": "2026-12-19T21:25:53Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Runaway Loop Incident R\u2026",
-   "text": "Filed invention: AI Agent Runaway Loop Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-19T21:25:30Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Runaway Loop Post-Morte\u2026",
-   "text": "Filed invention: AI Agent Runaway Loop Post-Mortem & Incident Response Playbook",
-   "at": "2026-12-19T21:25:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Kit",
-   "at": "2026-12-19T20:20:51Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: LLM Runaway Cost Insurance & Ind\u2026",
    "text": "Filed invention: LLM Runaway Cost Insurance & Indemnification Proxy",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM API Cost-Exposure Auditor",
+    "at": "2026-12-19T22:17:04Z"
+   },
+   {
     "title": "AI Agent Runaway Loop Post-Mortem & Incident Response Playb\u2026",
     "at": "2026-12-19T21:25:27Z"
    },
    {
     "title": "Multi-Agent LLM Incident Response & Post-Mortem Playbook",
     "at": "2026-12-19T20:20:43Z"
-   },
-   {
-    "title": "EU AI Act: High-Risk Agent Documentation & Audit-Readiness\u2026",
-    "at": "2026-12-19T18:18:18Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Permission Boundary Kit",
+    "at": "2026-12-19T22:17:27Z"
+   },
    {
     "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
     "at": "2026-12-19T20:20:51Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
     "at": "2026-12-19T19:19:48Z"
-   },
-   {
-    "title": "Agent-Mesh Runtime Compliance Evidence Generator",
-    "at": "2026-12-19T18:18:35Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Spend-Guard & Compliance Middleware Kit",
+    "at": "2026-12-19T22:17:21Z"
+   },
+   {
     "title": "AI Agent Runaway Loop Incident Response & Post-Mortem Playb\u2026",
     "at": "2026-12-19T21:25:30Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance & Incident Response Kit",
     "at": "2026-12-19T20:20:47Z"
-   },
-   {
-    "title": "Autonomous Agent Immutable Audit & Circuit-Breaker Suite",
-    "at": "2026-12-19T19:19:42Z"
    }
   ],
   "Ultron": [
@@ -243,10 +243,10 @@
   ]
  },
  "totals": {
-  "Puck": 1848,
-  "Forge": 2158,
+  "Puck": 1849,
+  "Forge": 2159,
   "Vesper": 1842,
-  "Lexicon": 1834,
+  "Lexicon": 1835,
   "Ultron": 1487,
   "Reel": 1966,
   "Cut": 1794,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T21:59:12Z",
+ "last_activity": "2026-12-19T22:17:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
