@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T00:29:08.456074Z",
+ "generated_at": "2026-12-19T00:44:18.433002Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 446,
+  "ideas_built": 447,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Anomaly Detector",
+   "text": "Filed invention: AI Agent Spend Anomaly Detector",
+   "at": "2026-12-19T00:33:12Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend Guard Toolkit",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 50 Governance\u2026",
    "text": "Filed invention: EU AI Act Article 50 Governance Playbook ($249)",
    "at": "2026-12-18T22:51:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend-Cap & Circuit-Bre\u2026",
-   "text": "Filed invention: AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
-   "at": "2026-12-18T22:20:14Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Anomaly Detector",
+    "at": "2026-12-19T00:33:12Z"
+   },
+   {
     "title": "AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
     "at": "2026-12-18T22:20:14Z"
    },
    {
     "title": "AI Agent Spend\u2011Cap & Circuit\u2011Breaker Kit ($199)",
     "at": "2026-12-18T21:34:26Z"
-   },
-   {
-    "title": "LLM Cost Governance Incident Playbook",
-    "at": "2026-12-18T20:29:18Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1829,
   "Lexicon": 1818,
   "Ultron": 1477,
-  "Reel": 1949,
+  "Reel": 1950,
   "Cut": 1777,
   "Stage": 1774,
   "Sieve": 1938,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T00:00:16Z",
+ "last_activity": "2026-12-19T00:33:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
