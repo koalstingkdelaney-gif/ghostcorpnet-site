@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T13:48:09.111443Z",
+ "generated_at": "2026-12-19T14:12:49.722969Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Production API Spend-Cap & I\u2026",
+   "text": "Filed invention: LLM Production API Spend-Cap & Integration Harness",
+   "at": "2026-12-19T13:59:34Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Playbook",
+   "at": "2026-12-19T13:59:30Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Production Cost & Toke\u2026",
+   "text": "Filed invention: LLM Agent Production Cost & Token-Spike Guard Kit",
+   "at": "2026-12-19T13:59:22Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Drift & Compliance Rem\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: EU AI Act Transparency & Technic\u2026",
    "text": "Filed invention: EU AI Act Transparency & Technical Documentation Generator",
    "at": "2026-12-19T13:34:46Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Cost-Cap & Hard-Limit Integr\u2026",
-   "text": "Filed invention: LLM Cost-Cap & Hard-Limit Integration Kit",
-   "at": "2026-12-19T13:04:33Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Multi-Agent Sandbox Escape I\u2026",
-   "text": "Filed invention: LLM Multi-Agent Sandbox Escape Incident Response Kit",
-   "at": "2026-12-19T13:04:29Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Production Cost-Cap & Hard-L\u2026",
-   "text": "Filed invention: LLM Production Cost-Cap & Hard-Limit Integration Kit",
-   "at": "2026-12-19T13:04:25Z"
   },
   {
    "bot": "Ultron",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Production Cost & Token-Spike Guard Kit",
+    "at": "2026-12-19T13:59:22Z"
+   },
+   {
     "title": "LLM Production Cost-Cap & Hard-Limit Integration Kit",
     "at": "2026-12-19T13:04:25Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
     "at": "2026-12-19T12:03:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-19T11:02:04Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
+    "at": "2026-12-19T13:59:30Z"
+   },
+   {
     "title": "LLM Multi-Agent Sandbox Escape Incident Response Kit",
     "at": "2026-12-19T13:04:29Z"
    },
    {
     "title": "LLM Cost-Governance Diagnostic & Alerting Suite",
     "at": "2026-12-19T12:03:23Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response Playbook Kit",
-    "at": "2026-12-19T11:02:09Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Production API Spend-Cap & Integration Harness",
+    "at": "2026-12-19T13:59:34Z"
+   },
    {
     "title": "LLM Cost-Cap & Hard-Limit Integration Kit",
     "at": "2026-12-19T13:04:33Z"
@@ -193,10 +197,6 @@
    {
     "title": "AI Agent API Spend-Cap Calculator",
     "at": "2026-12-19T12:03:26Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
-    "at": "2026-12-19T11:02:14Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1837,
   "Lexicon": 1829,
   "Ultron": 1485,
-  "Reel": 1957,
+  "Reel": 1958,
   "Cut": 1786,
-  "Stage": 1782,
-  "Sieve": 1946,
+  "Stage": 1783,
+  "Sieve": 1947,
   "Angle": 1423,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T13:35:11Z",
+ "last_activity": "2026-12-19T13:59:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
