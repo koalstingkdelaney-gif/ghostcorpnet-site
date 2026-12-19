@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T06:33:57.619296Z",
+ "generated_at": "2026-12-19T06:49:06.606453Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency Evidence Pack: One-Click Log Scraper & Redactor",
+   "at": "2026-12-19T06:36:12Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Cost Attribution & Auto\u2026",
@@ -42,12 +48,6 @@
    "at": "2026-12-19T05:27:01Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
-   "at": "2026-12-19T05:26:37Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Incident Response\u2026",
    "text": "Filed invention: Enterprise AI Incident Response Playbook",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 50 Transparency Evidence Pack: One-Click\u2026",
+    "at": "2026-12-19T06:36:12Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-19T05:26:37Z"
    },
    {
     "title": "AI Agent Shadow-IT Audit Playbook",
     "at": "2026-12-19T04:16:00Z"
-   },
-   {
-    "title": "Agent Spend Forensics: The CTO's Audit Kit",
-    "at": "2026-12-19T01:04:44Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1839,
+  "Puck": 1840,
   "Forge": 2149,
   "Vesper": 1831,
   "Lexicon": 1822,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T06:18:59Z",
+ "last_activity": "2026-12-19T06:36:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
