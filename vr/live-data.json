@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T03:47:57.579232Z",
+ "generated_at": "2026-12-19T04:03:05.690154Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Vendor Risk Ledger",
+   "text": "Filed invention: AI Vendor Risk Ledger",
+   "at": "2026-12-19T04:00:38Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend Guard Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend Anomaly Detector",
    "text": "Filed invention: AI Agent Spend Anomaly Detector",
    "at": "2026-12-19T00:33:12Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Egress Control Plane (AECP)",
-   "text": "Filed invention: Agent Egress Control Plane (AECP)",
-   "at": "2026-12-18T23:39:22Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Vendor Risk Ledger",
+    "at": "2026-12-19T04:00:38Z"
+   },
+   {
     "title": "Agent Egress Control Plane (AECP)",
     "at": "2026-12-18T23:39:22Z"
    },
    {
     "title": "Autonomous API Egress Firewall ($299)",
     "at": "2026-12-18T22:48:14Z"
-   },
-   {
-    "title": "Agent-Mesh Token Fuse ($199)",
-    "at": "2026-12-18T19:04:19Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2148,
   "Vesper": 1830,
   "Lexicon": 1821,
-  "Ultron": 1477,
+  "Ultron": 1478,
   "Reel": 1950,
   "Cut": 1779,
   "Stage": 1775,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T03:35:03Z",
+ "last_activity": "2026-12-19T04:00:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
