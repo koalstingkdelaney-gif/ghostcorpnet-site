@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T09:48:55.631303Z",
+ "generated_at": "2026-12-19T09:58:56.648281Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Cost Optimizer Engine",
+   "text": "Filed invention: AI Cost Optimizer Engine",
+   "at": "2026-12-19T09:57:29Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Cost-Cap Runbook & Midd\u2026",
    "text": "Filed invention: AI Agent Cost-Cap Runbook & Middleware Pack",
    "at": "2026-12-19T09:05:36Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Attribution Ledger",
-   "text": "Filed invention: AI Agent Cost Attribution Ledger",
-   "at": "2026-12-19T07:47:29Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Cost Optimizer Engine",
+    "at": "2026-12-19T09:57:29Z"
+   },
+   {
     "title": "AI Agent Cost Attribution Ledger",
     "at": "2026-12-19T07:47:29Z"
    },
    {
     "title": "AI Agent Cost Attribution & Auto-Optimization Platform",
     "at": "2026-12-19T06:18:59Z"
-   },
-   {
-    "title": "AI Agent Registry & Risk Scoring Platform",
-    "at": "2026-12-19T05:37:20Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2151,
   "Vesper": 1833,
   "Lexicon": 1825,
-  "Ultron": 1482,
+  "Ultron": 1483,
   "Reel": 1953,
   "Cut": 1782,
   "Stage": 1778,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T09:36:23Z",
+ "last_activity": "2026-12-19T09:57:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
