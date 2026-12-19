@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T23:16:29.452553Z",
+ "generated_at": "2026-12-19T23:31:37.100937Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
+   "at": "2026-12-19T23:26:15Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit \u2013 Self\u2011Serve Python Middleware",
+   "at": "2026-12-19T23:24:49Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
+   "at": "2026-12-19T23:23:10Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend & Rate\u2026",
@@ -30,28 +48,10 @@
    "at": "2026-12-19T22:50:19Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Permission B\u2026",
-   "text": "Filed invention: Autonomous AI Agent Permission Boundary Kit",
-   "at": "2026-12-19T22:17:27Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Spend-Guard & Complianc\u2026",
    "text": "Filed invention: AI Agent Spend-Guard & Compliance Middleware Kit",
    "at": "2026-12-19T22:17:21Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM API Cost-Exposure Auditor",
-   "text": "Filed invention: LLM API Cost-Exposure Auditor",
-   "at": "2026-12-19T22:17:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Runaway Spend-Halt Middlewar\u2026",
-   "text": "Filed invention: LLM Runaway Spend-Halt Middleware: Verified Execution Kit",
-   "at": "2026-12-19T21:26:43Z"
   },
   {
    "bot": "Cut",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend & Compliance Guard Kit",
+    "at": "2026-12-19T23:23:10Z"
+   },
+   {
     "title": "LLM API Cost-Exposure Auditor",
     "at": "2026-12-19T22:17:04Z"
    },
    {
     "title": "AI Agent Runaway Loop Post-Mortem & Incident Response Playb\u2026",
     "at": "2026-12-19T21:25:27Z"
-   },
-   {
-    "title": "Multi-Agent LLM Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-19T20:20:43Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Spend & Compliance Guard Kit \u2013 Self\u2011Serve Python M\u2026",
+    "at": "2026-12-19T23:24:49Z"
+   },
    {
     "title": "Autonomous AI Agent Permission Boundary Kit",
     "at": "2026-12-19T22:17:27Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
     "at": "2026-12-19T20:20:51Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
-    "at": "2026-12-19T19:19:48Z"
    }
   ],
   "Vesper": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend & Compliance Guard Kit",
+    "at": "2026-12-19T23:26:15Z"
+   },
+   {
     "title": "LLM Runaway Spend-Halt Middleware: Verified Execution Kit",
     "at": "2026-12-19T21:26:43Z"
    },
    {
     "title": "Production LLM Cost Circuit-Breaker & Python Middleware Kit",
     "at": "2026-12-19T20:21:10Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
-    "at": "2026-12-19T19:20:07Z"
    }
   ],
   "Dork Scouts": [
@@ -243,8 +243,8 @@
   ]
  },
  "totals": {
-  "Puck": 1849,
-  "Forge": 2159,
+  "Puck": 1850,
+  "Forge": 2160,
   "Vesper": 1842,
   "Lexicon": 1835,
   "Ultron": 1487,
@@ -252,12 +252,12 @@
   "Cut": 1794,
   "Stage": 1792,
   "Sieve": 1955,
-  "Angle": 1431,
+  "Angle": 1432,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T22:51:57Z",
+ "last_activity": "2026-12-19T23:26:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
