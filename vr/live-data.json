@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T08:33:10.315062Z",
+ "generated_at": "2026-12-19T08:48:18.798822Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Spend-Guard API\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Guard API Middleware",
+   "at": "2026-12-19T08:35:19Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
+   "at": "2026-12-19T08:35:11Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Spend-Cap & Audit Trail St\u2026",
+   "text": "Filed invention: Agent Spend-Cap & Audit Trail Starter Kit",
+   "at": "2026-12-19T08:35:06Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
+   "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
+   "at": "2026-12-19T08:35:02Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend-Cap & Compliance\u2026",
+   "text": "Filed invention: AI Agent Spend-Cap & Compliance Guardrail Kit",
+   "at": "2026-12-19T08:34:56Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Incident Post-Mortem Pl\u2026",
@@ -36,40 +66,10 @@
    "at": "2026-12-19T07:47:29Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Audit Log Standardizati\u2026",
-   "text": "Filed invention: AI Agent Audit Log Standardization Kit",
-   "at": "2026-12-19T07:46:04Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency Evidence Pack: One-Click Log Scraper & Redactor",
    "at": "2026-12-19T06:36:12Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 50 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Incident Response Kit",
-   "at": "2026-12-19T05:28:32Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Cost Anomaly Alerting K\u2026",
-   "text": "Filed invention: AI Agent Cost Anomaly Alerting Kit",
-   "at": "2026-12-19T05:27:52Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit",
-   "at": "2026-12-19T05:27:18Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Guard Kit",
-   "text": "Filed invention: AI Agent Spend Guard Kit",
-   "at": "2026-12-19T03:35:03Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "Agent-to-Human Handoff Protocol Kit",
+    "at": "2026-12-19T08:35:02Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Playbook Kit",
     "at": "2026-12-19T05:27:18Z"
    },
    {
     "title": "LLM Shadow-IT Discovery & Risk Audit Kit",
     "at": "2026-12-19T02:15:59Z"
-   },
-   {
-    "title": "Agent-Mesh Circuit Breaker & Fallback Kit ($199)",
-    "at": "2026-12-18T19:57:56Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent Spend-Cap & Audit Trail Starter Kit",
+    "at": "2026-12-19T08:35:06Z"
+   },
    {
     "title": "AI Agent Cost Anomaly Alerting Kit",
     "at": "2026-12-19T05:27:52Z"
@@ -109,13 +113,13 @@
    {
     "title": "AI Agent Spend Guard Kit",
     "at": "2026-12-19T01:05:59Z"
-   },
-   {
-    "title": "Agent Egress Firewall: Raw-HTTP Spend Guard",
-    "at": "2026-12-18T22:52:42Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Spend-Cap & Compliance Guardrail Kit",
+    "at": "2026-12-19T08:34:56Z"
+   },
    {
     "title": "AI Agent Audit Log Standardization Kit",
     "at": "2026-12-19T07:46:04Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-19T05:27:01Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparency Compliance Checklist",
-    "at": "2026-12-19T03:31:57Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent-to-Human Handoff Protocol Kit",
+    "at": "2026-12-19T08:35:11Z"
+   },
+   {
     "title": "EU AI Act Article 50 Incident Response Kit",
     "at": "2026-12-19T05:28:32Z"
    },
    {
     "title": "AI Compliance Audit Toolkit for Small Businesses",
     "at": "2026-12-19T03:33:31Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Incident Response Kit: Breach Logs, No\u2026",
-    "at": "2026-12-19T02:20:53Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Spend-Guard API Middleware",
+    "at": "2026-12-19T08:35:19Z"
+   },
+   {
     "title": "AI Agent Spend Guard Kit",
     "at": "2026-12-19T03:35:03Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Gap Audit",
     "at": "2026-12-19T02:22:05Z"
-   },
-   {
-    "title": "AI Incident Response Playbook: Real\u2011Time LLM Breach Contain\u2026",
-    "at": "2026-12-19T01:07:59Z"
    }
   ],
   "Dork Scouts": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1840,
-  "Forge": 2149,
-  "Vesper": 1831,
-  "Lexicon": 1823,
+  "Forge": 2150,
+  "Vesper": 1832,
+  "Lexicon": 1824,
   "Ultron": 1482,
   "Reel": 1952,
-  "Cut": 1780,
+  "Cut": 1781,
   "Stage": 1777,
   "Sieve": 1941,
-  "Angle": 1418,
+  "Angle": 1419,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T08:04:41Z",
+ "last_activity": "2026-12-19T08:35:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
