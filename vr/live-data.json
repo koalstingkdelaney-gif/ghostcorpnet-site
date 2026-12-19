@@ -1,10 +1,10 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T00:59:37.452941Z",
+ "generated_at": "2026-12-19T01:14:47.177354Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 447,
+  "ideas_built": 448,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
@@ -12,28 +12,40 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AI Incident Response Playbook: R\u2026",
+   "text": "Filed invention: AI Incident Response Playbook: Real\u2011Time LLM Breach Containment Kit",
+   "at": "2026-12-19T01:07:59Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend Guard Kit",
+   "text": "Filed invention: AI Agent Spend Guard Kit",
+   "at": "2026-12-19T01:05:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
+   "at": "2026-12-19T01:04:47Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Forensics: The CTO's\u2026",
+   "text": "Filed invention: Agent Spend Forensics: The CTO's Audit Kit",
+   "at": "2026-12-19T01:04:44Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend Anomaly Detector",
    "text": "Filed invention: AI Agent Spend Anomaly Detector",
    "at": "2026-12-19T00:33:12Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Guard Toolkit",
-   "text": "Filed invention: AI Agent Spend Guard Toolkit",
-   "at": "2026-12-19T00:00:16Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Anomaly Detector",
    "text": "Filed invention: AI Agent Spend Anomaly Detector",
    "at": "2026-12-18T23:57:28Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Audit Pack (29)",
-   "at": "2026-12-18T23:55:54Z"
   },
   {
    "bot": "Ultron",
@@ -54,18 +66,6 @@
    "at": "2026-12-18T23:25:39Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Agent Egress Firewall: Raw-HTTP\u2026",
-   "text": "Filed invention: Agent Egress Firewall: Raw-HTTP Spend Guard",
-   "at": "2026-12-18T22:52:42Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Governance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Governance Playbook ($249)",
-   "at": "2026-12-18T22:51:52Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Mesh Circuit Breaker & Fal\u2026",
    "text": "Filed invention: Agent-Mesh Circuit Breaker & Fallback Kit ($199)",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend Forensics: The CTO's Audit Kit",
+    "at": "2026-12-19T01:04:44Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency Audit Pack (29)",
     "at": "2026-12-18T23:55:54Z"
    },
    {
     "title": "Autonomous AI Incident Post-Mortem Generator ($149)",
     "at": "2026-12-18T22:05:32Z"
-   },
-   {
-    "title": "Agent-Guard: EU AI Act Article 50 Compliance & Audit Bundle\u2026",
-    "at": "2026-12-18T21:00:14Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend Guard Kit",
+    "at": "2026-12-19T01:05:59Z"
+   },
+   {
     "title": "Agent Egress Firewall: Raw-HTTP Spend Guard",
     "at": "2026-12-18T22:52:42Z"
    },
    {
     "title": "Agent-Mesh Audit & Incident Response Playbook ($199)",
     "at": "2026-12-18T21:00:33Z"
-   },
-   {
-    "title": "Production AI Spend-Cap & Graceful Degradation Framework ($\u2026",
-    "at": "2026-12-18T19:58:02Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Spend & Compliance Guard Kit",
+    "at": "2026-12-19T01:04:47Z"
+   },
    {
     "title": "EU AI Act Article 50 Governance Playbook ($249)",
     "at": "2026-12-18T22:51:52Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Article 50 Compliance Evidence Pack ($299)",
     "at": "2026-12-18T22:06:03Z"
-   },
-   {
-    "title": "Agent-Mesh Audit & Compliance Log-Sync ($299)",
-    "at": "2026-12-18T21:00:20Z"
    }
   ],
   "Ultron": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Incident Response Playbook: Real\u2011Time LLM Breach Contain\u2026",
+    "at": "2026-12-19T01:07:59Z"
+   },
+   {
     "title": "AI Agent Spend Guard Toolkit",
     "at": "2026-12-19T00:00:16Z"
    },
    {
     "title": "Agent Runaway Bill Forensics Kit ($149)",
     "at": "2026-12-18T22:53:21Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
-    "at": "2026-12-18T21:01:59Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1836,
+  "Puck": 1837,
   "Forge": 2147,
-  "Vesper": 1829,
-  "Lexicon": 1818,
+  "Vesper": 1830,
+  "Lexicon": 1819,
   "Ultron": 1477,
   "Reel": 1950,
   "Cut": 1777,
   "Stage": 1774,
   "Sieve": 1938,
-  "Angle": 1415,
+  "Angle": 1416,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T00:33:12Z",
+ "last_activity": "2026-12-19T01:07:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
