@@ -205,6 +205,11 @@ def test_owner_archive_rejects_cross_origin_mutations(monkeypatch, tmp_path):
         "messages": [{"role": "user", "content": "test"}]
     }
 
+    missing_origin_import = client.post(
+        "/api/vr/conversations", cookies=cookie, json=payload
+    )
+    assert missing_origin_import.status_code == 403
+
     rejected_import = client.post(
         "/api/vr/conversations", cookies=cookie,
         headers={"Origin": "https://attacker.example"}, json=payload
@@ -232,7 +237,8 @@ def test_conversation_archive_fails_closed_without_encryption_key(monkeypatch, t
     signed = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
     monkeypatch.delenv("GHOSTCORP_ARCHIVE_ENCRYPTION_KEY", raising=False)
 
-    response = client.post("/api/vr/conversations", cookies={"__Host-ghostcorp_owner": signed}, json={
+    response = client.post("/api/vr/conversations", cookies={"__Host-ghostcorp_owner": signed},
+                           headers={"Origin": "https://ghostcorp.example"}, json={
         "source": "ghostcorp", "external_id": "native-001", "title": "Native chat",
         "messages": [{"role": "user", "content": "hello"}]
     })
