@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-18T23:58:40.561088Z",
+ "generated_at": "2026-12-19T00:13:55.871303Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 445,
+  "ideas_built": 446,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend Guard Toolkit",
+   "text": "Filed invention: AI Agent Spend Guard Toolkit",
+   "at": "2026-12-19T00:00:16Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Anomaly Detector",
@@ -40,12 +46,6 @@
    "label": "Filed: Agent Spend Attribution & Audit\u2026",
    "text": "Filed invention: Agent Spend Attribution & Audit Ledger ($149)",
    "at": "2026-12-18T23:25:39Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent Runaway Bill Forensics Kit\u2026",
-   "text": "Filed invention: Agent Runaway Bill Forensics Kit ($149)",
-   "at": "2026-12-18T22:53:21Z"
   },
   {
    "bot": "Vesper",
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend Guard Toolkit",
+    "at": "2026-12-19T00:00:16Z"
+   },
+   {
     "title": "Agent Runaway Bill Forensics Kit ($149)",
     "at": "2026-12-18T22:53:21Z"
    },
    {
     "title": "AI Agent Spend-Cap & Circuit-Breaker Kit ($199)",
     "at": "2026-12-18T21:01:59Z"
-   },
-   {
-    "title": "AI Agent Cost-Governance & Audit Framework ($299)",
-    "at": "2026-12-18T19:58:44Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1777,
   "Stage": 1774,
   "Sieve": 1938,
-  "Angle": 1414,
+  "Angle": 1415,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-18T23:57:28Z",
+ "last_activity": "2026-12-19T00:00:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
