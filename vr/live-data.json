@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T02:15:31.424768Z",
+ "generated_at": "2026-12-19T02:16:56.387056Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Shadow-IT Discovery & Risk A\u2026",
+   "text": "Filed invention: LLM Shadow-IT Discovery & Risk Audit Kit",
+   "at": "2026-12-19T02:15:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
+   "at": "2026-12-19T02:15:52Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 50 Liability C\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-19T01:05:59Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
-   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
-   "at": "2026-12-19T01:04:47Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent Spend Forensics: The CTO's\u2026",
    "text": "Filed invention: Agent Spend Forensics: The CTO's Audit Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Egress Control Plane (AECP)",
    "text": "Filed invention: Agent Egress Control Plane (AECP)",
    "at": "2026-12-18T23:39:22Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Mesh Circuit Breaker & Fal\u2026",
-   "text": "Filed invention: Agent-Mesh Circuit Breaker & Fallback Kit ($199)",
-   "at": "2026-12-18T19:57:56Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "LLM Shadow-IT Discovery & Risk Audit Kit",
+    "at": "2026-12-19T02:15:59Z"
+   },
+   {
     "title": "Agent-Mesh Circuit Breaker & Fallback Kit ($199)",
     "at": "2026-12-18T19:57:56Z"
    },
    {
     "title": "Autonomous LLM Failover & Fallback Kit ($199)",
     "at": "2026-12-18T18:09:06Z"
-   },
-   {
-    "title": "Agent-Governance Hard-Stop Decorator Kit ($249)",
-    "at": "2026-12-18T16:06:19Z"
    }
   ],
   "Vesper": [
@@ -118,15 +118,15 @@
   "Lexicon": [
    {
     "title": "AI Agent Spend & Compliance Guard Kit",
+    "at": "2026-12-19T02:15:52Z"
+   },
+   {
+    "title": "AI Agent Spend & Compliance Guard Kit",
     "at": "2026-12-19T01:04:47Z"
    },
    {
     "title": "EU AI Act Article 50 Governance Playbook ($249)",
     "at": "2026-12-18T22:51:52Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Evidence Pack ($299)",
-    "at": "2026-12-18T22:06:03Z"
    }
   ],
   "Ultron": [
@@ -244,9 +244,9 @@
  },
  "totals": {
   "Puck": 1837,
-  "Forge": 2147,
+  "Forge": 2148,
   "Vesper": 1830,
-  "Lexicon": 1819,
+  "Lexicon": 1820,
   "Ultron": 1477,
   "Reel": 1950,
   "Cut": 1777,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T01:42:26Z",
+ "last_activity": "2026-12-19T02:15:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
