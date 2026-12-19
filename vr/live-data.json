@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T07:34:36.620948Z",
+ "generated_at": "2026-12-19T07:49:46.607828Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cost Attribution Ledger",
+   "text": "Filed invention: AI Agent Cost Attribution Ledger",
+   "at": "2026-12-19T07:47:29Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Audit Log Standardizati\u2026",
+   "text": "Filed invention: AI Agent Audit Log Standardization Kit",
+   "at": "2026-12-19T07:46:04Z"
+  },
+  {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
@@ -22,12 +34,6 @@
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency Evidence Pack: One-Click Log Scraper & Redactor",
    "at": "2026-12-19T06:36:12Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Attribution & Auto\u2026",
-   "text": "Filed invention: AI Agent Cost Attribution & Auto-Optimization Platform",
-   "at": "2026-12-19T06:18:59Z"
   },
   {
    "bot": "Cut",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Article 50 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 50 Compliance Playbook Kit",
    "at": "2026-12-19T05:27:18Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend & Permission Dash\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Dashboard",
-   "at": "2026-12-19T05:27:01Z"
   },
   {
    "bot": "Sieve",
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Audit Log Standardization Kit",
+    "at": "2026-12-19T07:46:04Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Dashboard",
     "at": "2026-12-19T05:27:01Z"
    },
    {
     "title": "EU AI Act Article 50 Transparency Compliance Checklist",
     "at": "2026-12-19T03:31:57Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Guard Kit",
-    "at": "2026-12-19T02:15:52Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "AI Agent Cost Attribution Ledger",
+    "at": "2026-12-19T07:47:29Z"
+   },
    {
     "title": "AI Agent Cost Attribution & Auto-Optimization Platform",
     "at": "2026-12-19T06:18:59Z"
@@ -137,10 +141,6 @@
    {
     "title": "AI Agent Registry & Risk Scoring Platform",
     "at": "2026-12-19T05:37:20Z"
-   },
-   {
-    "title": "AI Agent Cost Attribution Engine",
-    "at": "2026-12-19T04:46:23Z"
    }
   ],
   "Reel": [
@@ -246,8 +246,8 @@
   "Puck": 1840,
   "Forge": 2149,
   "Vesper": 1831,
-  "Lexicon": 1822,
-  "Ultron": 1481,
+  "Lexicon": 1823,
+  "Ultron": 1482,
   "Reel": 1951,
   "Cut": 1780,
   "Stage": 1776,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T07:13:15Z",
+ "last_activity": "2026-12-19T07:47:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
