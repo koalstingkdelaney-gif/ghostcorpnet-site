@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T07:04:17.610883Z",
+ "generated_at": "2026-12-19T07:19:27.611631Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
+   "at": "2026-12-19T07:13:15Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend Guard Kit",
    "text": "Filed invention: AI Agent Spend Guard Kit",
    "at": "2026-12-19T03:35:03Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 50: The LLM In\u2026",
-   "text": "Filed invention: EU AI Act Article 50: The LLM Incident Response Playbook",
-   "at": "2026-12-19T01:42:23Z"
   }
  ],
  "outputs": {
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook Bundle",
+    "at": "2026-12-19T07:13:15Z"
+   },
+   {
     "title": "EU AI Act Article 50: The LLM Incident Response Playbook",
     "at": "2026-12-19T01:42:23Z"
    },
    {
     "title": "Agent Spend Attribution & Audit Ledger ($149)",
     "at": "2026-12-18T23:25:39Z"
-   },
-   {
-    "title": "AI Agent Spend\u2011Cap & Audit Dashboard Kit",
-    "at": "2026-12-18T21:34:44Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1481,
   "Reel": 1951,
   "Cut": 1780,
-  "Stage": 1775,
+  "Stage": 1776,
   "Sieve": 1940,
   "Angle": 1418,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T06:36:12Z",
+ "last_activity": "2026-12-19T07:13:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
