@@ -12,7 +12,7 @@
 header{position:absolute;z-index:1000;top:12px;left:12px;right:12px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between;pointer-events:none}
 .panel{pointer-events:auto;background:rgba(7,17,29,.94);border:1px solid var(--line);border-radius:13px;padding:12px;box-shadow:0 12px 35px #0007;backdrop-filter:blur(12px)}
 .brand{min-width:160px}.brand strong{display:block;color:var(--cyan);letter-spacing:.15em;font-size:12px}.brand span{font-size:10px;color:var(--muted)}
-.controls{width:min(420px,calc(100vw - 24px));display:grid;grid-template-columns:1fr auto;gap:7px}
+.controls{width:min(470px,calc(100vw - 24px));display:grid;grid-template-columns:1fr auto;gap:7px}\n.layers{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.layers button{font-size:11px;padding:8px}.layers button[aria-pressed="true"]{border-color:var(--cyan);background:#10435a}
 input,button{font:inherit;border-radius:9px;border:1px solid #34536a;background:#071522;color:var(--text);padding:10px;min-height:40px}
 input{min-width:0;width:100%}button{cursor:pointer;font-weight:700}button.primary{background:#075d78;border-color:var(--cyan)}button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .actions{display:flex;gap:7px;flex-wrap:wrap;grid-column:1/-1}.actions button{flex:1}
@@ -33,11 +33,11 @@ a{color:var(--cyan)}
   <input id="search" type="search" maxlength="180" placeholder="Search a place or address" autocomplete="off" aria-label="Search a place or address">
   <button id="searchBtn" class="primary">SEARCH</button>
   <div id="results" aria-live="polite"></div>
-  <div class="actions"><button id="locate">MY LOCATION</button><button id="route">ROUTE TO SELECTED</button><button id="clear">CLEAR</button><a href="/vr/" style="display:flex;align-items:center;padding:0 8px">VR HQ</a></div>
+  <div class="layers" aria-label="Public data layers"><button id="businessLayer" aria-pressed="false">BUSINESSES · LOAD VIEW</button><button id="financeLayer" aria-pressed="false">MONEY PLACES · LOAD VIEW</button><button id="publicLayer" aria-pressed="false">PUBLIC ASSETS · LOAD VIEW</button><button id="clearLayers">CLEAR DATA LAYERS</button></div>\n  <div class="actions"><button id="locate">MY LOCATION</button><button id="route">ROUTE TO SELECTED</button><button id="clear">CLEAR</button><a href="/vr/" style="display:flex;align-items:center;padding:0 8px">VR HQ</a></div>
   <div id="status" role="status">Map ready. Search a place or allow location access to begin.</div>
  </section>
 </header>
-<footer>Street map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Search: Nominatim. Routes: OSRM public demo service. These community endpoints have usage limits and no uptime guarantee. No live traffic, surveillance feeds, or satellite imagery are represented.</footer>
+<footer>Map and public place layers © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Place search: Nominatim. Routes: OSRM demo. Business, financial-location and public-asset layers query OpenStreetMap via Overpass for the visible map area only. Public endpoints have usage limits; results are incomplete and not a census. Financial locations are not transaction, account-balance, ownership or revenue data. No live traffic, surveillance feeds or satellite imagery are represented.</footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
 (() => {
@@ -50,6 +50,67 @@ a{color:var(--cyan)}
  }).addTo(map);
  L.control.layers({"OpenStreetMap":streets},{},{position:"bottomright"}).addTo(map);
  let selected=null, origin=null, routeLine=null, originMarker=null, destinationMarker=null;
+ const businessLayer=L.layerGroup().addTo(map), financeLayer=L.layerGroup().addTo(map), publicLayer=L.layerGroup().addTo(map);
+ const layerState={business:false,finance:false,public:false};
+ const layerButtons={business:document.getElementById("businessLayer"),finance:document.getElementById("financeLayer"),public:document.getElementById("publicLayer")};
+ const overpassEndpoints=["https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter"];
+ const layerGroups={business:businessLayer,finance:financeLayer,public:publicLayer};
+ const layerQueries={
+  business:'nwr["shop"]({{bbox}});nwr["office"]({{bbox}});nwr["craft"]({{bbox}});nwr["tourism"="attraction"]({{bbox}});nwr["amenity"~"restaurant|cafe|bar|fast_food|marketplace"]({{bbox}});',
+  finance:'nwr["amenity"~"bank|atm|bureau_de_change"]({{bbox}});nwr["payment:cash"="yes"]({{bbox}});nwr["amenity"="post_office"]({{bbox}});',
+  public:'nwr["amenity"~"school|university|hospital|clinic|fire_station|police|library|community_centre"]({{bbox}});nwr["leisure"~"park|sports_centre|playground"]({{bbox}});nwr["public_transport"~"station|platform"]({{bbox}});'
+ };
+ function featurePoint(el){
+  if(Number.isFinite(el.lat)&&Number.isFinite(el.lon))return [el.lat,el.lon];
+  if(el.center&&Number.isFinite(el.center.lat)&&Number.isFinite(el.center.lon))return [el.center.lat,el.center.lon];
+  return null;
+ }
+ function featureName(tags){return safeText(tags.name||tags.brand||tags.operator||tags.amenity||tags.shop||tags.office||tags.craft||"Mapped feature");}
+ function makePopup(el,point){
+  const box=document.createElement("div"),title=document.createElement("strong"),detail=document.createElement("div"),source=document.createElement("small");
+  title.textContent=featureName(el.tags||{});detail.textContent=Object.entries(el.tags||{}).filter(([k])=>["amenity","shop","office","craft","brand","operator","cuisine","leisure"].includes(k)).map(([k,v])=>k+": "+v).join(" · ");
+  source.textContent="OpenStreetMap feature · OSM "+el.type+" "+el.id;
+  box.append(title,document.createElement("br"),detail,document.createElement("br"),source);
+  return box;
+ }
+ async function fetchOverpass(query){
+  const b=map.getBounds(),bbox=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(n=>n.toFixed(5)).join(",");
+  const body='[out:json][timeout:20];('+query.replaceAll("{{bbox}}",bbox)+');out center tags;';
+  let last;
+  for(const endpoint of overpassEndpoints){
+   try{const res=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded;charset=UTF-8"},body:"data="+encodeURIComponent(body)});
+    if(!res.ok)throw new Error("Public map data service returned "+res.status);
+    return await res.json();
+   }catch(e){last=e;}
+  }
+  throw last||new Error("Public map data service unavailable");
+ }
+ async function loadLayer(name){
+  const group=layerGroups[name],button=layerButtons[name];
+  if(layerState[name]){group.clearLayers();group.remove();layerState[name]=false;button.setAttribute("aria-pressed","false");setStatus(name+" layer hidden.");return;}
+  const bounds=map.getBounds();
+  if(bounds.getNorth()-bounds.getSouth()>1.5||bounds.getEast()-bounds.getWest()>1.5){setStatus("Zoom in closer before loading this data layer. Maximum view is about 1.5 degrees.");return;}
+  setStatus("Loading "+name+" features for the visible area from OpenStreetMap…");
+  button.disabled=true;
+  try{
+   const data=await fetchOverpass(layerQueries[name]);
+   group.clearLayers();
+   for(const el of (data.elements||[]).slice(0,500)){
+    const point=featurePoint(el);if(!point)continue;
+    const marker=L.circleMarker(point,{radius:5,weight:1,color:"#6cecff",fillColor:name==="finance"?"#ffbd79":name==="public"?"#85d6a4":"#6cecff",fillOpacity:.82});
+    marker.bindPopup(makePopup(el,point));marker.addTo(group);
+   }
+   group.addTo(map);layerState[name]=true;button.setAttribute("aria-pressed","true");
+   setStatus((data.elements||[]).length+" "+name+" source features returned for this view. Results may be incomplete; mapped does not mean verified or currently open.");
+  }catch(e){setStatus("Could not load "+name+" layer: "+e.message);}
+  finally{button.disabled=false;}
+ }
+ for(const name of Object.keys(layerButtons))layerButtons[name].addEventListener("click",()=>loadLayer(name));
+ document.getElementById("clearLayers").addEventListener("click",()=>{
+  for(const name of Object.keys(layerGroups)){layerGroups[name].clearLayers();map.removeLayer(layerGroups[name]);layerState[name]=false;layerButtons[name].setAttribute("aria-pressed","false");}
+  setStatus("Public data layers cleared.");
+ });
+
  const setStatus=(s)=>status.textContent=s;
  const safeText=(s)=>String(s||"").slice(0,240);
  async function geocode(q){
