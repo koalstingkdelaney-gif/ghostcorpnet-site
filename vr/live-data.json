@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T18:17:10.195500Z",
+ "generated_at": "2026-12-19T18:32:19.582785Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Token Governor Kit",
+   "at": "2026-12-19T18:18:58Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
+   "text": "Filed invention: Multi-Agent LLM Budget Governor & Circuit Breaker Kit",
+   "at": "2026-12-19T18:18:47Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Mesh Runtime Compliance Ev\u2026",
+   "text": "Filed invention: Agent-Mesh Runtime Compliance Evidence Generator",
+   "at": "2026-12-19T18:18:35Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act: High-Risk Agent Docum\u2026",
+   "text": "Filed invention: EU AI Act: High-Risk Agent Documentation & Audit-Readiness Kit",
+   "at": "2026-12-19T18:18:18Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Production LLM Agent Token Budge\u2026",
@@ -30,18 +54,6 @@
    "at": "2026-12-19T17:52:48Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Spike Guard Kit",
-   "at": "2026-12-19T17:22:19Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Financial Gu\u2026",
-   "text": "Filed invention: Autonomous AI Agent Financial Guardrail & Circuit-Breaker Kit",
-   "at": "2026-12-19T17:22:12Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
    "text": "Filed invention: AI Agent Spend-Exposure Calculator",
@@ -54,18 +66,6 @@
    "at": "2026-12-19T17:21:53Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Spike Guard Kit",
-   "at": "2026-12-19T17:21:50Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM-Spend-Guard Production Suite",
-   "text": "Filed invention: LLM-Spend-Guard Production Suite",
-   "at": "2026-12-19T16:20:39Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: LLM Runaway Cost Insurance & Ind\u2026",
    "text": "Filed invention: LLM Runaway Cost Insurance & Indemnification Proxy",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act: High-Risk Agent Documentation & Audit-Readiness\u2026",
+    "at": "2026-12-19T18:18:18Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Spike Guard Kit",
     "at": "2026-12-19T17:21:50Z"
    },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-19T16:20:18Z"
-   },
-   {
-    "title": "Agent-Risk Exposure Calculator",
-    "at": "2026-12-19T14:29:47Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Mesh Runtime Compliance Evidence Generator",
+    "at": "2026-12-19T18:18:35Z"
+   },
    {
     "title": "LLM-Spend-Guard Production Suite",
     "at": "2026-12-19T16:20:39Z"
@@ -95,10 +99,6 @@
    {
     "title": "LLM Agent Production Cost Guard Kit",
     "at": "2026-12-19T14:29:57Z"
-   },
-   {
-    "title": "LLM API Circuit-Breaker & Cost-Governance Kit",
-    "at": "2026-12-19T12:33:47Z"
    }
   ],
   "Vesper": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Multi-Agent LLM Budget Governor & Circuit Breaker Kit",
+    "at": "2026-12-19T18:18:47Z"
+   },
+   {
     "title": "Autonomous AI Agent Financial Guardrail & Circuit-Breaker K\u2026",
     "at": "2026-12-19T17:22:12Z"
    },
    {
     "title": "LLM Agent Governance & Incident Response Playbook",
     "at": "2026-12-19T16:20:51Z"
-   },
-   {
-    "title": "LLM Agent Governance & Cost-Control Playbook",
-    "at": "2026-12-19T15:31:18Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Token Governor Kit",
+    "at": "2026-12-19T18:18:58Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Spike Guard Kit",
     "at": "2026-12-19T17:22:19Z"
    },
    {
     "title": "LLM Agent Governance & Incident Response Playbook",
     "at": "2026-12-19T16:21:05Z"
-   },
-   {
-    "title": "Autonomous AI Agent Budget Breaker Kit",
-    "at": "2026-12-19T15:31:25Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1845,
-  "Forge": 2155,
+  "Puck": 1846,
+  "Forge": 2156,
   "Vesper": 1840,
   "Lexicon": 1831,
   "Ultron": 1487,
   "Reel": 1962,
-  "Cut": 1790,
+  "Cut": 1791,
   "Stage": 1787,
   "Sieve": 1951,
-  "Angle": 1427,
+  "Angle": 1428,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T17:52:58Z",
+ "last_activity": "2026-12-19T18:18:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
