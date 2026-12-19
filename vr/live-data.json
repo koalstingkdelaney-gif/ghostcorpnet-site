@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T01:30:02.516711Z",
+ "generated_at": "2026-12-19T01:45:12.422504Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
-  "ideas_built": 448,
+  "ideas_built": 449,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 50 Liability C\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Liability Calculator",
+   "at": "2026-12-19T01:42:26Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 50: The LLM In\u2026",
+   "text": "Filed invention: EU AI Act Article 50: The LLM Incident Response Playbook",
+   "at": "2026-12-19T01:42:23Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Incident Response Playbook: R\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: Agent Egress Control Plane (AECP)",
    "text": "Filed invention: Agent Egress Control Plane (AECP)",
    "at": "2026-12-18T23:39:22Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Incident Response & For\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Forensics Kit ($199)",
-   "at": "2026-12-18T23:25:45Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Spend Attribution & Audit\u2026",
-   "text": "Filed invention: Agent Spend Attribution & Audit Ledger ($149)",
-   "at": "2026-12-18T23:25:39Z"
   },
   {
    "bot": "Forge",
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 50: The LLM Incident Response Playbook",
+    "at": "2026-12-19T01:42:23Z"
+   },
+   {
     "title": "Agent Spend Attribution & Audit Ledger ($149)",
     "at": "2026-12-18T23:25:39Z"
    },
    {
     "title": "AI Agent Spend\u2011Cap & Audit Dashboard Kit",
     "at": "2026-12-18T21:34:44Z"
-   },
-   {
-    "title": "AI Agent Spend-Anomaly Risk Calculator",
-    "at": "2026-12-18T20:29:24Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 50 Liability Calculator",
+    "at": "2026-12-19T01:42:26Z"
+   },
    {
     "title": "AI Agent Incident Response & Forensics Kit ($199)",
     "at": "2026-12-18T23:25:45Z"
@@ -193,10 +197,6 @@
    {
     "title": "AI Agent Spend Cap & Audit Log Kit ($149)",
     "at": "2026-12-18T22:21:08Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance Evidence Pack ($299)",
-    "at": "2026-12-18T21:34:52Z"
    }
   ],
   "Angle": [
@@ -250,14 +250,14 @@
   "Ultron": 1477,
   "Reel": 1950,
   "Cut": 1777,
-  "Stage": 1774,
-  "Sieve": 1938,
+  "Stage": 1775,
+  "Sieve": 1939,
   "Angle": 1416,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T01:07:59Z",
+ "last_activity": "2026-12-19T01:42:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
