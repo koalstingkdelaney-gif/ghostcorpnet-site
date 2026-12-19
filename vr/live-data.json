@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T15:58:54.224189Z",
+ "generated_at": "2026-12-19T16:14:06.213540Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Spend-Guard Production\u2026",
+   "text": "Filed invention: LLM Agent Spend-Guard Production Suite",
+   "at": "2026-12-19T16:02:00Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM API Circuit Breaker & Compli\u2026",
+   "text": "Filed invention: LLM API Circuit Breaker & Compliance Audit Kit",
+   "at": "2026-12-19T16:01:58Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Spend-Guard Production\u2026",
+   "text": "Filed invention: LLM Agent Spend-Guard Production Suite",
+   "at": "2026-12-19T16:01:51Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: LLM Runaway Cost Insurance & Ind\u2026",
+   "text": "Filed invention: LLM Runaway Cost Insurance & Indemnification Proxy",
+   "at": "2026-12-19T15:59:09Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Budget Break\u2026",
@@ -34,30 +58,6 @@
    "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
    "text": "Filed invention: EU AI Act Article 50 Transparency & Reporting Kit",
    "at": "2026-12-19T15:30:55Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Emergency Incident Pla\u2026",
-   "text": "Filed invention: LLM Agent Emergency Incident Playbook & Post-Mortem Kit",
-   "at": "2026-12-19T15:00:43Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Production \"Kill-Switc\u2026",
-   "text": "Filed invention: LLM Agent Production \"Kill-Switch\" Integration Kit",
-   "at": "2026-12-19T15:00:39Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Spend-Limit Enforcemen\u2026",
-   "text": "Filed invention: LLM Agent Spend-Limit Enforcement Checklist & Production Audit Guide",
-   "at": "2026-12-19T15:00:32Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Cost Attribution & Auto-Opti\u2026",
-   "text": "Filed invention: LLM Cost Attribution & Auto-Optimizer",
-   "at": "2026-12-19T14:39:27Z"
   },
   {
    "bot": "Forge",
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "LLM Runaway Cost Insurance & Indemnification Proxy",
+    "at": "2026-12-19T15:59:09Z"
+   },
+   {
     "title": "LLM Cost Attribution & Auto-Optimizer",
     "at": "2026-12-19T14:39:27Z"
    },
    {
     "title": "LLM Agent Emergency Kill-Switch & Audit Terminal",
     "at": "2026-12-19T13:02:55Z"
-   },
-   {
-    "title": "Autonomous Agent Profitability Ledger",
-    "at": "2026-12-19T10:50:57Z"
    }
   ],
   "Reel": [
+   {
+    "title": "LLM Agent Spend-Guard Production Suite",
+    "at": "2026-12-19T16:01:51Z"
+   },
    {
     "title": "LLM Agent Spend-Limit Enforcement Checklist & Production Au\u2026",
     "at": "2026-12-19T15:00:32Z"
@@ -151,10 +155,6 @@
    {
     "title": "LLM Agent Production Cost & Token-Spike Guard Kit",
     "at": "2026-12-19T13:59:22Z"
-   },
-   {
-    "title": "LLM Production Cost-Cap & Hard-Limit Integration Kit",
-    "at": "2026-12-19T13:04:25Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM API Circuit Breaker & Compliance Audit Kit",
+    "at": "2026-12-19T16:01:58Z"
+   },
+   {
     "title": "LLM Agent Production \"Kill-Switch\" Integration Kit",
     "at": "2026-12-19T15:00:39Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-19T13:59:30Z"
-   },
-   {
-    "title": "LLM Multi-Agent Sandbox Escape Incident Response Kit",
-    "at": "2026-12-19T13:04:29Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Spend-Guard Production Suite",
+    "at": "2026-12-19T16:02:00Z"
+   },
    {
     "title": "LLM Agent Emergency Incident Playbook & Post-Mortem Kit",
     "at": "2026-12-19T15:00:43Z"
@@ -193,10 +197,6 @@
    {
     "title": "LLM Production API Spend-Cap & Integration Harness",
     "at": "2026-12-19T13:59:34Z"
-   },
-   {
-    "title": "LLM Cost-Cap & Hard-Limit Integration Kit",
-    "at": "2026-12-19T13:04:33Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 2154,
   "Vesper": 1839,
   "Lexicon": 1830,
-  "Ultron": 1486,
-  "Reel": 1959,
+  "Ultron": 1487,
+  "Reel": 1960,
   "Cut": 1788,
-  "Stage": 1784,
-  "Sieve": 1948,
+  "Stage": 1785,
+  "Sieve": 1949,
   "Angle": 1425,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T15:31:25Z",
+ "last_activity": "2026-12-19T16:02:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
