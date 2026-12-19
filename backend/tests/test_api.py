@@ -203,3 +203,26 @@ def test_conversation_archive_fails_closed_without_encryption_key(monkeypatch, t
         "messages": [{"role": "user", "content": "hello"}]
     })
     assert response.status_code == 503
+
+
+
+def test_quest_owner_session_rejects_expired_tampered_and_non_owner_cookies(monkeypatch, tmp_path):
+    monkeypatch.setenv("GHOSTCORP_OWNER_GITHUB_LOGIN", "founder-test")
+    monkeypatch.setenv("GHOSTCORP_SESSION_SECRET", "test-session-secret-long-enough-for-ci")
+    client, _ = load_app(monkeypatch, tmp_path)
+
+    import app.vr_auth as vr_auth
+
+    cookie_name = "__Host-ghostcorp_owner"
+    expired = vr_auth.sign_session("founder-test", int(time.time()) - 1)
+    tampered = vr_auth.sign_session("founder-test", int(time.time()) + 3600) + "tampered"
+    other_account = vr_auth.sign_session("someone-else", int(time.time()) + 3600)
+
+    for invalid_cookie in (expired, tampered, other_account, "not-a-session"):
+        response = client.get("/api/vr/session", cookies={cookie_name: invalid_cookie})
+        assert response.status_code == 401
+
+    valid = vr_auth.sign_session("founder-test", int(time.time()) + 3600)
+    response = client.get("/api/vr/session", cookies={cookie_name: valid})
+    assert response.status_code == 200
+    assert response.json() == {"authenticated": True, "role": "owner"}
