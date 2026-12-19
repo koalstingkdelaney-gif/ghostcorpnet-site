@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T13:32:58.903965Z",
+ "generated_at": "2026-12-19T13:48:09.111443Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Drift & Compliance Rem\u2026",
+   "text": "Filed invention: LLM Agent Drift & Compliance Remediation Kit",
+   "at": "2026-12-19T13:35:11Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Permission & Scope-Con\u2026",
+   "text": "Filed invention: LLM Agent Permission & Scope-Control Policy Kit",
+   "at": "2026-12-19T13:35:03Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Production Audit & Complianc\u2026",
+   "text": "Filed invention: LLM Production Audit & Compliance Log-Pack",
+   "at": "2026-12-19T13:34:57Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Transparency & Technic\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Technical Documentation Generator",
+   "at": "2026-12-19T13:34:46Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Cost-Cap & Hard-Limit Integr\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-19T13:02:55Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: LLM API Spend Guard & Alerting K\u2026",
-   "text": "Filed invention: LLM API Spend Guard & Alerting Kit",
-   "at": "2026-12-19T12:34:05Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Incident Response & Remediat\u2026",
-   "text": "Filed invention: LLM Incident Response & Remediation Playbook",
-   "at": "2026-12-19T12:33:56Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production LLM Cost-Cap & Emerge\u2026",
-   "text": "Filed invention: Production LLM Cost-Cap & Emergency Circuit-Breaker Kit",
-   "at": "2026-12-19T12:33:51Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: LLM API Circuit-Breaker & Cost-G\u2026",
    "text": "Filed invention: LLM API Circuit-Breaker & Cost-Governance Kit",
    "at": "2026-12-19T12:33:47Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Production LLM API Spend Governa\u2026",
-   "text": "Filed invention: Production LLM API Spend Governance & Emergency Circuit-Breaker Kit",
-   "at": "2026-12-19T12:33:40Z"
   },
   {
    "bot": "Puck",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Production Audit & Compliance Log-Pack",
+    "at": "2026-12-19T13:34:57Z"
+   },
+   {
     "title": "Production LLM Cost-Cap & Emergency Circuit-Breaker Kit",
     "at": "2026-12-19T12:33:51Z"
    },
    {
     "title": "Multi-Agent API Key Rotation & Revocation Playbook",
     "at": "2026-12-19T11:32:41Z"
-   },
-   {
-    "title": "Production AI Agent Cost-Cap & Audit Trail Kit",
-    "at": "2026-12-19T10:31:22Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Transparency & Technical Documentation Generator",
+    "at": "2026-12-19T13:34:46Z"
+   },
    {
     "title": "Production LLM API Spend Governance & Emergency Circuit-Bre\u2026",
     "at": "2026-12-19T12:33:40Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Transparency Log & Record-Keeping Kit",
     "at": "2026-12-19T11:32:28Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
-    "at": "2026-12-19T10:31:09Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "LLM Agent Permission & Scope-Control Policy Kit",
+    "at": "2026-12-19T13:35:03Z"
+   },
+   {
     "title": "LLM Incident Response & Remediation Playbook",
     "at": "2026-12-19T12:33:56Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Cap & Audit Trail Middleware",
     "at": "2026-12-19T11:32:48Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Cap Library",
-    "at": "2026-12-19T10:31:28Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Drift & Compliance Remediation Kit",
+    "at": "2026-12-19T13:35:11Z"
+   },
+   {
     "title": "LLM API Spend Guard & Alerting Kit",
     "at": "2026-12-19T12:34:05Z"
    },
    {
     "title": "AI Agent Spend-Cap Calculator",
     "at": "2026-12-19T11:32:57Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
-    "at": "2026-12-19T09:36:23Z"
    }
   ],
   "Dork Scouts": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1842,
   "Forge": 2153,
-  "Vesper": 1836,
-  "Lexicon": 1828,
+  "Vesper": 1837,
+  "Lexicon": 1829,
   "Ultron": 1485,
   "Reel": 1957,
-  "Cut": 1785,
+  "Cut": 1786,
   "Stage": 1782,
   "Sieve": 1946,
-  "Angle": 1422,
+  "Angle": 1423,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T13:04:33Z",
+ "last_activity": "2026-12-19T13:35:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
