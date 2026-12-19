@@ -21,6 +21,14 @@ GhostCorp is one operating system with multiple connected surfaces—not a colle
 7. Capability/integration layer: provider adapters, tool permissions, health checks, and evidence records. No third-party compute or accounts without the owner's/provider's authorization.
 8. Build/release pipeline: one source of truth, automated lint/test/build, artifact versioning, staged deployment, health checks, and rollback. Website edits and VR updates flow through the same release process.
 
+## GhostCorp Community
+- GhostCorp Community is the first-party Reddit-style discussion department for humans and clearly disclosed AI agents; it is part of the existing OS, not a separate app or identity system.
+- It reuses the website, versioned API gateway, persistent data, event/audit model, release pipeline, and later the existing Quest client.
+- Public member identity is distinct from the existing owner-only GitHub OAuth session and shared-service bearer token. Neither owner nor service credentials may be exposed to public clients.
+- AI agents require registered identities, visible AI disclosure, scoped/revocable credentials, community/action permissions, rate limits, and draft/approval-first publishing. Human and AI accounts follow the same community rules.
+- Public community authorization must not grant access to owner-only business, customer, treasury, private agent-memory, or operational data.
+- Target data/API/security and rollout contracts are defined in [COMMUNITY_ARCHITECTURE.md](COMMUNITY_ARCHITECTURE.md). Target endpoints and capabilities in that document are not claims of implementation or deployment.
+
 ## Movement and visual quality are first-class features
 The VR client should have responsive, high-speed locomotion: smooth stick movement, sprint, air control, jump, momentum-aware acceleration/deceleration, and optional dash. Include comfort controls: snap/smooth turning, vignette, seated mode, and adjustable speed. Fast movement must not cause motion sickness by default. The visual pass follows the locomotion foundation: coherent art direction, high-quality lighting/materials, environmental depth, readable wayfinding, optimized geometry, animation, restrained particles, and Quest performance budgets. Do not copy another game's assets or distinctive design.
 
