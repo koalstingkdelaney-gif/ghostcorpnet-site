@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T10:44:33.694240Z",
+ "generated_at": "2026-12-19T10:59:43.002088Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Profitability L\u2026",
+   "text": "Filed invention: Autonomous Agent Profitability Ledger",
+   "at": "2026-12-19T10:50:57Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Kit",
    "at": "2026-12-19T10:00:34Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Cost Optimizer Engine",
-   "text": "Filed invention: AI Cost Optimizer Engine",
-   "at": "2026-12-19T09:57:29Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Agent Profitability Ledger",
+    "at": "2026-12-19T10:50:57Z"
+   },
+   {
     "title": "AI Cost Optimizer Engine",
     "at": "2026-12-19T09:57:29Z"
    },
    {
     "title": "AI Agent Cost Attribution Ledger",
     "at": "2026-12-19T07:47:29Z"
-   },
-   {
-    "title": "AI Agent Cost Attribution & Auto-Optimization Platform",
-    "at": "2026-12-19T06:18:59Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2152,
   "Vesper": 1834,
   "Lexicon": 1826,
-  "Ultron": 1483,
+  "Ultron": 1484,
   "Reel": 1954,
   "Cut": 1783,
   "Stage": 1779,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T10:31:28Z",
+ "last_activity": "2026-12-19T10:50:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
