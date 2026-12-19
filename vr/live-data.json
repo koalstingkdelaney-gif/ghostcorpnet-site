@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T17:50:08.942587Z",
+ "generated_at": "2026-12-19T18:05:32.094714Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production LLM Agent Token Budge\u2026",
+   "text": "Filed invention: Production LLM Agent Token Budget & Hard Stop Kit",
+   "at": "2026-12-19T17:52:58Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Mesh Audit Trail & Complia\u2026",
+   "text": "Filed invention: Agent-Mesh Audit Trail & Compliance Documentation Suite",
+   "at": "2026-12-19T17:52:55Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent-Mesh Incident Response & R\u2026",
+   "text": "Filed invention: Agent-Mesh Incident Response & Recovery Kit",
+   "at": "2026-12-19T17:52:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Spike Guard Kit",
    "at": "2026-12-19T17:21:50Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Automated T\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Automated Transparency & Audit Log Kit",
-   "at": "2026-12-19T16:51:40Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Security Inc\u2026",
-   "text": "Filed invention: Autonomous AI Agent Security Incident Runbook & Containment Script Suite",
-   "at": "2026-12-19T16:51:36Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Cost & Token Spike Hard-Stop\u2026",
-   "text": "Filed invention: LLM Cost & Token Spike Hard-Stop Guard Kit",
-   "at": "2026-12-19T16:51:31Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent-Mesh Incident Response & Recovery Kit",
+    "at": "2026-12-19T17:52:48Z"
+   },
+   {
     "title": "LLM Cost & Token Spike Hard-Stop Guard Kit",
     "at": "2026-12-19T16:51:31Z"
    },
    {
     "title": "LLM Agent Spend-Guard Production Suite",
     "at": "2026-12-19T16:01:51Z"
-   },
-   {
-    "title": "LLM Agent Spend-Limit Enforcement Checklist & Production Au\u2026",
-    "at": "2026-12-19T15:00:32Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Mesh Audit Trail & Compliance Documentation Suite",
+    "at": "2026-12-19T17:52:55Z"
+   },
+   {
     "title": "Autonomous AI Agent Security Incident Runbook & Containment\u2026",
     "at": "2026-12-19T16:51:36Z"
    },
    {
     "title": "LLM API Circuit Breaker & Compliance Audit Kit",
     "at": "2026-12-19T16:01:58Z"
-   },
-   {
-    "title": "LLM Agent Production \"Kill-Switch\" Integration Kit",
-    "at": "2026-12-19T15:00:39Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Production LLM Agent Token Budget & Hard Stop Kit",
+    "at": "2026-12-19T17:52:58Z"
+   },
    {
     "title": "EU AI Act Article 50 Automated Transparency & Audit Log Kit",
     "at": "2026-12-19T16:51:40Z"
@@ -193,10 +197,6 @@
    {
     "title": "LLM Agent Spend-Guard Production Suite",
     "at": "2026-12-19T16:02:00Z"
-   },
-   {
-    "title": "LLM Agent Emergency Incident Playbook & Post-Mortem Kit",
-    "at": "2026-12-19T15:00:43Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1840,
   "Lexicon": 1831,
   "Ultron": 1487,
-  "Reel": 1961,
+  "Reel": 1962,
   "Cut": 1790,
-  "Stage": 1786,
-  "Sieve": 1950,
+  "Stage": 1787,
+  "Sieve": 1951,
   "Angle": 1427,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T17:22:19Z",
+ "last_activity": "2026-12-19T17:52:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
