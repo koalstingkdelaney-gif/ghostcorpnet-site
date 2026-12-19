@@ -171,9 +171,11 @@ def owner_archive_login(request: Request) -> str:
 
 
 def require_same_origin(request: Request) -> None:
-    origin = request.headers.get("origin")
-    if origin and PUBLIC_ORIGIN and not hmac.compare_digest(origin.rstrip("/"), PUBLIC_ORIGIN):
-        raise HTTPException(status_code=403, detail="Cross-origin owner mutation rejected")
+    if not PUBLIC_ORIGIN:
+        raise HTTPException(status_code=503, detail="Owner mutation origin is not configured")
+    origin = request.headers.get("origin", "").rstrip("/")
+    if not origin or not hmac.compare_digest(origin, PUBLIC_ORIGIN):
+        raise HTTPException(status_code=403, detail="Same-origin owner mutation required")
 
 
 @router.post("/api/vr/conversations", status_code=201)
