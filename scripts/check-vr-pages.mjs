@@ -130,6 +130,9 @@ try {
     }
     if (!bridge.includes("Array.isArray(snapshot.entities)") || !bridge.includes("snapshot.schema_version !== 1")) fail("Quest bridge must validate the owner world snapshot schema");
     if (!bridge.includes("Array.isArray(payload.items)")) fail("Quest bridge must validate the owner event stream schema");
+    for (const token of ["event.seq <= previousSequence", "event.schema_version !== 1", "typeof event.event_id !== \"string\""]) {
+      if (!bridge.includes(token)) fail("Quest bridge must reject unordered or unsupported owner events: " + token);
+    }
     if (bridge.includes("/api/world/snapshot") || bridge.includes("ghostcorp:agent-snapshot")) fail("Quest bridge must not use the obsolete public-agent snapshot contract");
     if (/(?:localStorage|sessionStorage|indexedDB)\s*\.\s*(?:setItem|getItem|put|add|open)/i.test(bridge)) fail("Quest bridge must not persist private owner data in browser storage");
   }
