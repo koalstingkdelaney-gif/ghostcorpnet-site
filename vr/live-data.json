@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T21:23:53.442395Z",
+ "generated_at": "2026-12-19T21:39:03.321481Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Runaway Spend-Halt Middlewar\u2026",
+   "text": "Filed invention: LLM Runaway Spend-Halt Middleware: Verified Execution Kit",
+   "at": "2026-12-19T21:26:43Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Audit & Compliance Ledg\u2026",
+   "text": "Filed invention: AI Agent Audit & Compliance Ledger Kit",
+   "at": "2026-12-19T21:26:25Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Audit Toolkit",
+   "at": "2026-12-19T21:25:53Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Runaway Loop Incident R\u2026",
+   "text": "Filed invention: AI Agent Runaway Loop Incident Response & Post-Mortem Playbook",
+   "at": "2026-12-19T21:25:30Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Runaway Loop Post-Morte\u2026",
+   "text": "Filed invention: AI Agent Runaway Loop Post-Mortem & Incident Response Playbook",
+   "at": "2026-12-19T21:25:27Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend & Circuit\u2011Breaker\u2026",
@@ -24,46 +54,16 @@
    "at": "2026-12-19T20:54:59Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Production LLM Cost Circuit-Brea\u2026",
-   "text": "Filed invention: Production LLM Cost Circuit-Breaker & Python Middleware Kit",
-   "at": "2026-12-19T20:21:10Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Implementation Guide",
-   "at": "2026-12-19T20:20:59Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Kit",
    "at": "2026-12-19T20:20:51Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance & Incident Response Kit",
-   "at": "2026-12-19T20:20:47Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
-   "text": "Filed invention: Multi-Agent LLM Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-19T20:20:43Z"
-  },
-  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Token-Burn Calculator &\u2026",
    "text": "Filed invention: AI Agent Token-Burn Calculator & Risk Profiler",
    "at": "2026-12-19T19:50:36Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent API Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous Agent API Kill-Switch & Immutable Ledger Kit",
-   "at": "2026-12-19T19:19:52Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Runaway Loop Post-Mortem & Incident Response Playb\u2026",
+    "at": "2026-12-19T21:25:27Z"
+   },
+   {
     "title": "Multi-Agent LLM Incident Response & Post-Mortem Playbook",
     "at": "2026-12-19T20:20:43Z"
    },
    {
     "title": "EU AI Act: High-Risk Agent Documentation & Audit-Readiness\u2026",
     "at": "2026-12-19T18:18:18Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Spike Guard Kit",
-    "at": "2026-12-19T17:21:50Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend & Permission Audit Toolkit",
+    "at": "2026-12-19T21:25:53Z"
+   },
+   {
     "title": "Autonomous Agent API Kill-Switch & Immutable Ledger Kit",
     "at": "2026-12-19T19:19:52Z"
    },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-19T17:22:04Z"
-   },
-   {
-    "title": "LLM Agent API Token Throttle & Circuit Breaker Library",
-    "at": "2026-12-19T15:31:10Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Runaway Loop Incident Response & Post-Mortem Playb\u2026",
+    "at": "2026-12-19T21:25:30Z"
+   },
    {
     "title": "EU AI Act Article 50 Compliance & Incident Response Kit",
     "at": "2026-12-19T20:20:47Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous Agent Immutable Audit & Circuit-Breaker Suite",
     "at": "2026-12-19T19:19:42Z"
-   },
-   {
-    "title": "Autonomous AI Agent Runtime Audit & Kill-Switch Package",
-    "at": "2026-12-19T17:21:53Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Audit & Compliance Ledger Kit",
+    "at": "2026-12-19T21:26:25Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker Implementation Guide",
     "at": "2026-12-19T20:20:59Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
     "at": "2026-12-19T19:20:00Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budget Governor & Circuit Breaker Kit",
-    "at": "2026-12-19T18:18:47Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Runaway Spend-Halt Middleware: Verified Execution Kit",
+    "at": "2026-12-19T21:26:43Z"
+   },
+   {
     "title": "Production LLM Cost Circuit-Breaker & Python Middleware Kit",
     "at": "2026-12-19T20:21:10Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
     "at": "2026-12-19T19:20:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Token Governor Kit",
-    "at": "2026-12-19T18:18:58Z"
    }
   ],
   "Dork Scouts": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1847,
+  "Puck": 1848,
   "Forge": 2158,
-  "Vesper": 1841,
-  "Lexicon": 1833,
+  "Vesper": 1842,
+  "Lexicon": 1834,
   "Ultron": 1487,
   "Reel": 1965,
-  "Cut": 1793,
+  "Cut": 1794,
   "Stage": 1790,
   "Sieve": 1953,
-  "Angle": 1430,
+  "Angle": 1431,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T20:55:04Z",
+ "last_activity": "2026-12-19T21:26:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
