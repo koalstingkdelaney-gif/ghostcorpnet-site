@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T19:48:03.397802Z",
+ "generated_at": "2026-12-19T20:03:12.358761Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Token-Burn Calculator &\u2026",
+   "text": "Filed invention: AI Agent Token-Burn Calculator & Risk Profiler",
+   "at": "2026-12-19T19:50:36Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparency & Watermarking Compliance Kit",
+   "at": "2026-12-19T19:50:34Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
+   "at": "2026-12-19T19:50:28Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: Autonomous Agent Immutable Audit\u2026",
    "text": "Filed invention: Autonomous Agent Immutable Audit & Circuit-Breaker Suite",
    "at": "2026-12-19T19:19:42Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-19T18:49:24Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent API Circuit-Bre\u2026",
-   "text": "Filed invention: Autonomous Agent API Circuit-Breaker Middleware",
-   "at": "2026-12-19T18:49:21Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Token Governor Kit",
-   "at": "2026-12-19T18:49:16Z"
   },
   {
    "bot": "Puck",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
+    "at": "2026-12-19T19:50:28Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Token Governor Kit",
     "at": "2026-12-19T18:49:16Z"
    },
    {
     "title": "Agent-Mesh Incident Response & Recovery Kit",
     "at": "2026-12-19T17:52:48Z"
-   },
-   {
-    "title": "LLM Cost & Token Spike Hard-Stop Guard Kit",
-    "at": "2026-12-19T16:51:31Z"
    }
   ],
   "Cut": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 50 Transparency & Watermarking Compliance\u2026",
+    "at": "2026-12-19T19:50:34Z"
+   },
+   {
     "title": "Autonomous Agent API Circuit-Breaker Middleware",
     "at": "2026-12-19T18:49:21Z"
    },
    {
     "title": "Agent-Mesh Audit Trail & Compliance Documentation Suite",
     "at": "2026-12-19T17:52:55Z"
-   },
-   {
-    "title": "Autonomous AI Agent Security Incident Runbook & Containment\u2026",
-    "at": "2026-12-19T16:51:36Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Token-Burn Calculator & Risk Profiler",
+    "at": "2026-12-19T19:50:36Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-19T18:49:24Z"
@@ -193,10 +197,6 @@
    {
     "title": "Production LLM Agent Token Budget & Hard Stop Kit",
     "at": "2026-12-19T17:52:58Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Automated Transparency & Audit Log Kit",
-    "at": "2026-12-19T16:51:40Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1841,
   "Lexicon": 1832,
   "Ultron": 1487,
-  "Reel": 1963,
+  "Reel": 1964,
   "Cut": 1792,
-  "Stage": 1788,
-  "Sieve": 1952,
+  "Stage": 1789,
+  "Sieve": 1953,
   "Angle": 1429,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T19:20:07Z",
+ "last_activity": "2026-12-19T19:50:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
