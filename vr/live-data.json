@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T06:07:04.399900Z",
+ "generated_at": "2026-12-20T06:16:36.735582Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Puck",
-   "label": "Filed: EU AI Act Article 50 Transparenc\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparency Generator",
-   "at": "2026-12-20T04:56:11Z"
+   "label": "Filed: AI Agent Spend & Compliance Guard",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard",
+   "at": "2026-12-20T06:12:15Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend & Compliance Guard",
+    "at": "2026-12-20T06:12:15Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparency Generator",
     "at": "2026-12-20T04:56:11Z"
    },
    {
     "title": "AI Agent Incident Response & Recovery Kit",
     "at": "2026-12-20T03:40:22Z"
-   },
-   {
-    "title": "Autonomous Agent Spend Guardrail & Audit API",
-    "at": "2026-12-20T01:31:24Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1854,
+  "Puck": 1855,
   "Forge": 2162,
   "Vesper": 1843,
   "Lexicon": 1836,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T04:56:11Z",
+ "last_activity": "2026-12-20T06:12:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
