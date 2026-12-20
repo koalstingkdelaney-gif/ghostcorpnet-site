@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T20:02:59.429921Z",
+ "generated_at": "2026-12-20T20:18:08.457670Z",
  "metrics": {
   "leads_total": 25128,
   "leads_today": 13,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Hard-Stop SDK & A\u2026",
+   "text": "Filed invention: AI Agent Spend Hard-Stop SDK & Audit Trail ($199)",
+   "at": "2026-12-20T20:07:25Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend & Incident Respon\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
    "text": "Filed invention: AI Agent Spend-Exposure Calculator",
    "at": "2026-12-20T19:04:18Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
-   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
-   "at": "2026-12-20T19:04:07Z"
   },
   {
    "bot": "Reel",
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend Hard-Stop SDK & Audit Trail ($199)",
+    "at": "2026-12-20T20:07:25Z"
+   },
+   {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-20T19:04:07Z"
    },
    {
     "title": "AI Agent Spend-Cap & Kill-Switch SDK ($199)",
     "at": "2026-12-20T18:03:31Z"
-   },
-   {
-    "title": "AI Agent Stop-Loss Incident Response Kit",
-    "at": "2026-12-20T17:02:25Z"
    }
   ],
   "Stage": [
@@ -281,7 +281,7 @@
   "Lexicon": 1848,
   "Ultron": 1492,
   "Reel": 1980,
-  "Cut": 1807,
+  "Cut": 1808,
   "Stage": 1803,
   "Sieve": 1968,
   "Angle": 1445,
@@ -289,7 +289,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T19:35:21Z",
+ "last_activity": "2026-12-20T20:07:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
