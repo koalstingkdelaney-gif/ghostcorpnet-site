@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T14:42:55.526810Z",
+ "generated_at": "2026-12-20T14:58:04.103786Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker SDK",
+   "at": "2026-12-20T14:45:11Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production LLM API Token Burn Ra\u2026",
+   "text": "Filed invention: Production LLM API Token Burn Rate Calculator & Enforcer Kit",
+   "at": "2026-12-20T14:44:53Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Recovery Playbook",
+   "at": "2026-12-20T14:44:46Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Agent Production Cost Circui\u2026",
+   "text": "Filed invention: LLM Agent Production Cost Circuit-Breaker Kit",
+   "at": "2026-12-20T14:44:42Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Spend-Cap & Cir\u2026",
@@ -30,12 +54,6 @@
    "at": "2026-12-20T14:14:03Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Production Circuit-Bre\u2026",
-   "text": "Filed invention: LLM Agent Production Circuit-Breaker & Cost Hard-Stop SDK",
-   "at": "2026-12-20T13:49:14Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent Cost Overrun\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost Overrun Insurance & Circuit-Breaker SDK",
@@ -48,24 +66,6 @@
    "at": "2026-12-20T13:48:59Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Production LLM Cost Circuit-Brea\u2026",
-   "text": "Filed invention: Production LLM Cost Circuit-Breaker & Compliance SDK",
-   "at": "2026-12-20T13:48:47Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Agent Emergency Incident-Res\u2026",
-   "text": "Filed invention: LLM Agent Emergency Incident-Response Playbook & Forensic Kit",
-   "at": "2026-12-20T13:48:43Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM Agent Audit Trail & Forensic\u2026",
-   "text": "Filed invention: LLM Agent Audit Trail & Forensic Log Kit",
-   "at": "2026-12-20T12:47:40Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous Agent Kill-Switch & F\u2026",
    "text": "Filed invention: Autonomous Agent Kill-Switch & Forensic Black Box",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Agent Production Cost Circuit-Breaker Kit",
+    "at": "2026-12-20T14:44:42Z"
+   },
+   {
     "title": "LLM Agent Emergency Incident-Response Playbook & Forensic K\u2026",
     "at": "2026-12-20T13:48:43Z"
    },
    {
     "title": "Autonomous AI Agent Permission Boundary & Escalation Policy\u2026",
     "at": "2026-12-20T12:47:30Z"
-   },
-   {
-    "title": "Autonomous Agent API Runaway Insurance & Guardrail Kit",
-    "at": "2026-12-20T11:45:44Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production LLM API Token Burn Rate Calculator & Enforcer Kit",
+    "at": "2026-12-20T14:44:53Z"
+   },
    {
     "title": "LLM Agent Audit Trail & Forensic Log Kit",
     "at": "2026-12-20T12:47:40Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous Agent Circuit Breaker & Spend-Hard-Stop Kit",
     "at": "2026-12-20T10:44:11Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response Playbook Kit",
-    "at": "2026-12-20T08:48:20Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous Agent Incident-Response & Recovery Playbook",
+    "at": "2026-12-20T14:44:46Z"
+   },
+   {
     "title": "Production LLM Cost Circuit-Breaker & Compliance SDK",
     "at": "2026-12-20T13:48:47Z"
    },
    {
     "title": "EU AI Act Article 50 Governance & Incident Response Kit",
     "at": "2026-12-20T12:47:34Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token-Burst Rate Limiter & Circuit Breaker\u2026",
-    "at": "2026-12-20T11:45:47Z"
    }
   ],
   "Ultron": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker SDK",
+    "at": "2026-12-20T14:45:11Z"
+   },
+   {
     "title": "LLM Agent Production Circuit-Breaker & Cost Hard-Stop SDK",
     "at": "2026-12-20T13:49:14Z"
    },
    {
     "title": "LLM Agent Production Guard-Rail & Audit SDK",
     "at": "2026-12-20T12:47:57Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Circuit-Breaker Kit",
-    "at": "2026-12-20T11:46:05Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1860,
-  "Forge": 2165,
+  "Puck": 1861,
+  "Forge": 2166,
   "Vesper": 1849,
-  "Lexicon": 1842,
+  "Lexicon": 1843,
   "Ultron": 1491,
   "Reel": 1975,
   "Cut": 1802,
   "Stage": 1798,
-  "Sieve": 1963,
+  "Sieve": 1964,
   "Angle": 1440,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T14:14:23Z",
+ "last_activity": "2026-12-20T14:45:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
