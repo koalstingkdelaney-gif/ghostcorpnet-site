@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T18:31:43.452520Z",
+ "generated_at": "2026-12-20T18:46:52.462542Z",
  "metrics": {
   "leads_total": 25128,
   "leads_today": 13,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent API Cost Allocation\u2026",
+   "text": "Filed invention: Multi-Agent API Cost Allocation & Permission Firewall ($199)",
+   "at": "2026-12-20T18:33:29Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Spend-Cap & Kil\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Cap & Kill-Switch SDK ($199)",
+   "at": "2026-12-20T18:33:23Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Token Overrun P\u2026",
+   "text": "Filed invention: Autonomous Agent Token Overrun Post-Mortem & Incident Response Kit ($49)",
+   "at": "2026-12-20T18:33:13Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent API Spend-Limit\u2026",
+   "text": "Filed invention: Autonomous Agent API Spend-Limiter SDK ($199)",
+   "at": "2026-12-20T18:33:07Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Enterprise AI Guardrail Audit &\u2026",
+   "text": "Filed invention: Enterprise AI Guardrail Audit & Remediation Framework ($299)",
+   "at": "2026-12-20T18:32:58Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Post-Mortem &\u2026",
+   "text": "Filed invention: AI Agent Incident Post-Mortem & Root-Cause Playbook ($49)",
+   "at": "2026-12-20T18:32:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Guard & Hard Kill\u2026",
@@ -28,30 +64,6 @@
    "label": "Filed: AI Agent Runaway Cost Circuit-Br\u2026",
    "text": "Filed invention: AI Agent Runaway Cost Circuit-Breaker SDK ($199)",
    "at": "2026-12-20T18:03:28Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Financial Circuit-Break\u2026",
-   "text": "Filed invention: AI Agent Financial Circuit-Breaker SDK ($199)",
-   "at": "2026-12-20T17:33:02Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM API Spend-Cap & Incident Res\u2026",
-   "text": "Filed invention: LLM API Spend-Cap & Incident Response SDK ($199)",
-   "at": "2026-12-20T17:32:58Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Financial Circuit-Break\u2026",
-   "text": "Filed invention: AI Agent Financial Circuit-Breaker Playbook ($199)",
-   "at": "2026-12-20T17:32:49Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Financial Stop-Loss & I\u2026",
-   "text": "Filed invention: AI Agent Financial Stop-Loss & Incident Response Kit ($199)",
-   "at": "2026-12-20T17:32:41Z"
   },
   {
    "bot": "Dork Scouts",
@@ -76,22 +88,14 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-20T16:39:17.938Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Governor Production Middle\u2026",
-   "text": "Filed invention: Agent-Governor Production Middleware",
-   "at": "2026-12-20T16:31:41Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Governor Production Middle\u2026",
-   "text": "Filed invention: Agent-Governor Production Middleware",
-   "at": "2026-12-20T16:31:22Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Incident Post-Mortem & Root-Cause Playbook ($49)",
+    "at": "2026-12-20T18:32:48Z"
+   },
    {
     "title": "Agent-Governor Production Middleware",
     "at": "2026-12-20T16:31:22Z"
@@ -99,13 +103,13 @@
    {
     "title": "LLM Agent Production Cost Circuit-Breaker Kit",
     "at": "2026-12-20T14:44:42Z"
-   },
-   {
-    "title": "LLM Agent Emergency Incident-Response Playbook & Forensic K\u2026",
-    "at": "2026-12-20T13:48:43Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent API Spend-Limiter SDK ($199)",
+    "at": "2026-12-20T18:33:07Z"
+   },
    {
     "title": "Agent-Governor Production Middleware",
     "at": "2026-12-20T16:31:41Z"
@@ -113,13 +117,13 @@
    {
     "title": "Production LLM API Token Burn Rate Calculator & Enforcer Kit",
     "at": "2026-12-20T14:44:53Z"
-   },
-   {
-    "title": "LLM Agent Audit Trail & Forensic Log Kit",
-    "at": "2026-12-20T12:47:40Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Token Overrun Post-Mortem & Incident Respo\u2026",
+    "at": "2026-12-20T18:33:13Z"
+   },
    {
     "title": "AI Agent Financial Circuit-Breaker Playbook ($199)",
     "at": "2026-12-20T17:32:49Z"
@@ -127,13 +131,13 @@
    {
     "title": "Agent-Killswitch Deployment Kit",
     "at": "2026-12-20T15:46:10Z"
-   },
-   {
-    "title": "LLM Agent Production Circuit-Breaker & Audit SDK",
-    "at": "2026-12-20T13:48:59Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Enterprise AI Guardrail Audit & Remediation Framework ($299)",
+    "at": "2026-12-20T18:32:58Z"
+   },
    {
     "title": "AI Agent Financial Stop-Loss & Incident Response Kit ($199)",
     "at": "2026-12-20T17:32:41Z"
@@ -141,10 +145,6 @@
    {
     "title": "Agent-Governor Production Middleware: Hard-Cap Library",
     "at": "2026-12-20T16:31:29Z"
-   },
-   {
-    "title": "AI Agent Cost-Exposure Auditor",
-    "at": "2026-12-20T15:46:01Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Spend-Cap & Kill-Switch SDK ($199)",
+    "at": "2026-12-20T18:33:23Z"
+   },
+   {
     "title": "LLM API Spend-Cap & Incident Response SDK ($199)",
     "at": "2026-12-20T17:32:58Z"
    },
    {
     "title": "AI Agent Runaway Cost Kill-Switch Playbook & Python Guard K\u2026",
     "at": "2026-12-20T16:31:56Z"
-   },
-   {
-    "title": "Agent-Guard Enterprise Incident Response Playbook",
-    "at": "2026-12-20T15:46:16Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Multi-Agent API Cost Allocation & Permission Firewall ($199)",
+    "at": "2026-12-20T18:33:29Z"
+   },
    {
     "title": "AI Agent Financial Circuit-Breaker SDK ($199)",
     "at": "2026-12-20T17:33:02Z"
@@ -211,10 +215,6 @@
    {
     "title": "Production AI Agent Kill-Switch & Runaway Cost Governor",
     "at": "2026-12-20T16:32:03Z"
-   },
-   {
-    "title": "LLM Agent Incident Response & Recovery Playbook",
-    "at": "2026-12-20T15:46:23Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1862,
-  "Forge": 2167,
-  "Vesper": 1851,
-  "Lexicon": 1846,
+  "Puck": 1863,
+  "Forge": 2168,
+  "Vesper": 1852,
+  "Lexicon": 1847,
   "Ultron": 1492,
   "Reel": 1979,
   "Cut": 1806,
-  "Stage": 1801,
-  "Sieve": 1967,
+  "Stage": 1802,
+  "Sieve": 1968,
   "Angle": 1444,
   "Dork Scouts": 23179,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T18:03:38Z",
+ "last_activity": "2026-12-20T18:33:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
