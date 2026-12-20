@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T16:28:58.958809Z",
+ "generated_at": "2026-12-20T16:45:08.489116Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,48 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261220-020",
+   "text": "Filed lead brief LD-20261220-020",
+   "at": "2026-12-20T16:39:38.850329Z"
+  },
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-20T16:39:17.938Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent Kill-Switch\u2026",
+   "text": "Filed invention: Production AI Agent Kill-Switch & Runaway Cost Governor",
+   "at": "2026-12-20T16:32:03Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Runaway Cost Kill-Switc\u2026",
+   "text": "Filed invention: AI Agent Runaway Cost Kill-Switch Playbook & Python Guard Kit",
+   "at": "2026-12-20T16:31:56Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Governor Production Middle\u2026",
+   "text": "Filed invention: Agent-Governor Production Middleware",
+   "at": "2026-12-20T16:31:41Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Governor Production Middle\u2026",
+   "text": "Filed invention: Agent-Governor Production Middleware: Hard-Cap Library",
+   "at": "2026-12-20T16:31:29Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Governor Production Middle\u2026",
+   "text": "Filed invention: Agent-Governor Production Middleware",
+   "at": "2026-12-20T16:31:22Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Governor Production Middle\u2026",
@@ -30,40 +72,10 @@
    "at": "2026-12-20T16:16:48Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Incident Response & Re\u2026",
-   "text": "Filed invention: LLM Agent Incident Response & Recovery Playbook",
-   "at": "2026-12-20T15:46:23Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Guard Enterprise Incident\u2026",
-   "text": "Filed invention: Agent-Guard Enterprise Incident Response Playbook",
-   "at": "2026-12-20T15:46:16Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Killswitch Deployment Kit",
    "text": "Filed invention: Agent-Killswitch Deployment Kit",
    "at": "2026-12-20T15:46:10Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Cost-Exposure Auditor",
-   "text": "Filed invention: AI Agent Cost-Exposure Auditor",
-   "at": "2026-12-20T15:46:01Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production LLM API Token Burn Ra\u2026",
-   "text": "Filed invention: Production LLM API Token Burn Rate Calculator & Enforcer Kit",
-   "at": "2026-12-20T14:44:53Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Agent Production Cost Circui\u2026",
-   "text": "Filed invention: LLM Agent Production Cost Circuit-Breaker Kit",
-   "at": "2026-12-20T14:44:42Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Governor Production Middleware",
+    "at": "2026-12-20T16:31:22Z"
+   },
+   {
     "title": "LLM Agent Production Cost Circuit-Breaker Kit",
     "at": "2026-12-20T14:44:42Z"
    },
    {
     "title": "LLM Agent Emergency Incident-Response Playbook & Forensic K\u2026",
     "at": "2026-12-20T13:48:43Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission Boundary & Escalation Policy\u2026",
-    "at": "2026-12-20T12:47:30Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Governor Production Middleware",
+    "at": "2026-12-20T16:31:41Z"
+   },
    {
     "title": "Production LLM API Token Burn Rate Calculator & Enforcer Kit",
     "at": "2026-12-20T14:44:53Z"
@@ -95,10 +111,6 @@
    {
     "title": "LLM Agent Audit Trail & Forensic Log Kit",
     "at": "2026-12-20T12:47:40Z"
-   },
-   {
-    "title": "Autonomous Agent Circuit Breaker & Spend-Hard-Stop Kit",
-    "at": "2026-12-20T10:44:11Z"
    }
   ],
   "Vesper": [
@@ -117,16 +129,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-Governor Production Middleware: Hard-Cap Library",
+    "at": "2026-12-20T16:31:29Z"
+   },
+   {
     "title": "AI Agent Cost-Exposure Auditor",
     "at": "2026-12-20T15:46:01Z"
    },
    {
     "title": "Autonomous Agent Incident-Response & Recovery Playbook",
     "at": "2026-12-20T14:44:46Z"
-   },
-   {
-    "title": "Production LLM Cost Circuit-Breaker & Compliance SDK",
-    "at": "2026-12-20T13:48:47Z"
    }
   ],
   "Ultron": [
@@ -173,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Runaway Cost Kill-Switch Playbook & Python Guard K\u2026",
+    "at": "2026-12-20T16:31:56Z"
+   },
+   {
     "title": "Agent-Guard Enterprise Incident Response Playbook",
     "at": "2026-12-20T15:46:16Z"
    },
    {
     "title": "Autonomous AI Agent Cost Overrun Insurance & Circuit-Breake\u2026",
     "at": "2026-12-20T13:49:07Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token-Burst Rate Limiter & Circuit Breaker\u2026",
-    "at": "2026-12-20T11:46:01Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Production AI Agent Kill-Switch & Runaway Cost Governor",
+    "at": "2026-12-20T16:32:03Z"
+   },
    {
     "title": "LLM Agent Incident Response & Recovery Playbook",
     "at": "2026-12-20T15:46:23Z"
@@ -193,10 +209,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker SDK",
     "at": "2026-12-20T14:45:11Z"
-   },
-   {
-    "title": "LLM Agent Production Circuit-Breaker & Cost Hard-Stop SDK",
-    "at": "2026-12-20T13:49:14Z"
    }
   ],
   "Angle": [
@@ -240,24 +252,38 @@
     "title": "Pitch to toolinsidr.com",
     "at": "2026-12-15T14:41:40.414398Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261220-020",
+    "at": "2026-12-20T16:39:38.850329Z"
+   },
+   {
+    "title": "Brief LD-20261220-019",
+    "at": "2026-12-20T16:39:38.850329Z"
+   },
+   {
+    "title": "Brief LD-20261220-018",
+    "at": "2026-12-20T16:39:38.850329Z"
+   }
   ]
  },
  "totals": {
-  "Puck": 1861,
-  "Forge": 2166,
+  "Puck": 1862,
+  "Forge": 2167,
   "Vesper": 1850,
-  "Lexicon": 1844,
+  "Lexicon": 1845,
   "Ultron": 1491,
   "Reel": 1977,
   "Cut": 1804,
-  "Stage": 1799,
-  "Sieve": 1965,
+  "Stage": 1800,
+  "Sieve": 1966,
   "Angle": 1442,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
-  "Google Geek Crew": 1483
+  "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T16:17:00Z",
+ "last_activity": "2026-12-20T16:39:38.850329Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
