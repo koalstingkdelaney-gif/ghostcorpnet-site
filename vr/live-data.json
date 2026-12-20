@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T08:46:09.907764Z",
+ "generated_at": "2026-12-20T09:01:20.208766Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Agent Permissions\u2026",
+   "text": "Filed invention: Enterprise AI Agent Permissions & Cost Control Playbook",
+   "at": "2026-12-20T08:48:47Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 50 Transparent\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparent Disclosure & Compliance Ledger Kit",
+   "at": "2026-12-20T08:48:45Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production-Ready AI Agent Spend-\u2026",
+   "text": "Filed invention: Production-Ready AI Agent Spend-Governor Kit",
+   "at": "2026-12-20T08:48:35Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
+   "text": "Filed invention: Agent-Mesh Incident Response Playbook Kit",
+   "at": "2026-12-20T08:48:20Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Transparent\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparent Disclosure Kit",
+   "at": "2026-12-20T08:48:14Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Risk-Exposure Heatmap\u2026",
+   "text": "Filed invention: EU AI Act Risk-Exposure Heatmap Generator",
+   "at": "2026-12-20T08:47:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-Spend & EU AI Act Complian\u2026",
@@ -30,50 +66,18 @@
    "at": "2026-12-20T08:17:32Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Automated C\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Automated Compliance Kit",
-   "at": "2026-12-20T08:10:11Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Spend Guardrail API",
-   "text": "Filed invention: Agent-Spend Guardrail API",
-   "at": "2026-12-20T08:09:56Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 50 Disclosure\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Disclosure Generator & Audit Log",
-   "at": "2026-12-20T08:09:49Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend & Compliance Guard",
-   "text": "Filed invention: AI Agent Spend & Compliance Guard",
-   "at": "2026-12-20T06:12:15Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Agent Permission Boundary Aud\u2026",
    "text": "Filed invention: AI Agent Permission Boundary Audit Kit",
    "at": "2026-12-20T03:58:16Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Permission Boundary Aud\u2026",
-   "text": "Filed invention: AI Agent Permission Boundary Audit Kit",
-   "at": "2026-12-20T03:42:20Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 50 Audit Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Audit Trail Generator",
-   "at": "2026-12-20T00:26:05Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "EU AI Act Risk-Exposure Heatmap Generator",
+    "at": "2026-12-20T08:47:59Z"
+   },
    {
     "title": "AI Agent Spend & Compliance Guard",
     "at": "2026-12-20T06:12:15Z"
@@ -81,13 +85,13 @@
    {
     "title": "EU AI Act Article 50 Transparency Generator",
     "at": "2026-12-20T04:56:11Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Recovery Kit",
-    "at": "2026-12-20T03:40:22Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Mesh Incident Response Playbook Kit",
+    "at": "2026-12-20T08:48:20Z"
+   },
    {
     "title": "AI Agent Permission Boundary Audit Kit",
     "at": "2026-12-20T03:42:20Z"
@@ -95,13 +99,13 @@
    {
     "title": "AI Agent Spend Guardrail & Audit Toolkit",
     "at": "2026-12-20T01:33:22Z"
-   },
-   {
-    "title": "AI Agent Spend & Compliance Guard Kit \u2013 Self\u2011Serve Python M\u2026",
-    "at": "2026-12-19T23:24:49Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Production-Ready AI Agent Spend-Governor Kit",
+    "at": "2026-12-20T08:48:35Z"
+   },
    {
     "title": "EU AI Act Article 50 Disclosure Generator & Audit Log",
     "at": "2026-12-20T08:09:49Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Article 50 Compliance Checklist & Audit Log Templ\u2026",
     "at": "2026-12-20T01:33:24Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Audit Toolkit",
-    "at": "2026-12-19T21:25:53Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50 Transparent Disclosure Kit",
+    "at": "2026-12-20T08:48:14Z"
+   },
    {
     "title": "EU AI Act Article 50 Audit Trail Generator",
     "at": "2026-12-20T00:26:05Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Spend-Guard & Compliance Middleware Kit",
     "at": "2026-12-19T22:17:21Z"
-   },
-   {
-    "title": "AI Agent Runaway Loop Incident Response & Post-Mortem Playb\u2026",
-    "at": "2026-12-19T21:25:30Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 50 Transparent Disclosure & Compliance Le\u2026",
+    "at": "2026-12-20T08:48:45Z"
+   },
+   {
     "title": "Agent-Spend Guardrail API",
     "at": "2026-12-20T08:09:56Z"
    },
    {
     "title": "AI Agent Spend & Compliance Guard Kit",
     "at": "2026-12-19T23:57:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
-    "at": "2026-12-19T22:51:26Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Enterprise AI Agent Permissions & Cost Control Playbook",
+    "at": "2026-12-20T08:48:47Z"
+   },
    {
     "title": "EU AI Act Article 50 Automated Compliance Kit",
     "at": "2026-12-20T08:10:11Z"
@@ -193,10 +197,6 @@
    {
     "title": "AI Agent Spend & Compliance Guard Kit",
     "at": "2026-12-19T23:58:24Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Rate\u2011Limit Guard Kit",
-    "at": "2026-12-19T22:51:57Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1855,
-  "Forge": 2162,
-  "Vesper": 1844,
-  "Lexicon": 1836,
+  "Puck": 1856,
+  "Forge": 2163,
+  "Vesper": 1845,
+  "Lexicon": 1837,
   "Ultron": 1490,
   "Reel": 1969,
   "Cut": 1796,
-  "Stage": 1794,
-  "Sieve": 1957,
+  "Stage": 1795,
+  "Sieve": 1958,
   "Angle": 1434,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T08:17:50Z",
+ "last_activity": "2026-12-20T08:48:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
