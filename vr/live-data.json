@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T18:00:54.835372Z",
+ "generated_at": "2026-12-20T18:16:02.827450Z",
  "metrics": {
   "leads_total": 25128,
   "leads_today": 13,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-Guard & Hard Kill\u2026",
+   "text": "Filed invention: AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
+   "at": "2026-12-20T18:03:38Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend-Cap & Kill-Switch\u2026",
+   "text": "Filed invention: AI Agent Spend-Cap & Kill-Switch SDK ($199)",
+   "at": "2026-12-20T18:03:31Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Runaway Cost Circuit-Br\u2026",
+   "text": "Filed invention: AI Agent Runaway Cost Circuit-Breaker SDK ($199)",
+   "at": "2026-12-20T18:03:28Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Financial Circuit-Break\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed lead: AlaTex Landscaping",
    "text": "Filed lead: AlaTex Landscaping",
    "at": "2026-12-20T17:27:28Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Runaway Cost Stop-Loss\u2026",
-   "text": "Filed invention: AI Agent Runaway Cost Stop-Loss Kit ($199)",
-   "at": "2026-12-20T17:02:34Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Stop-Loss Incident Resp\u2026",
-   "text": "Filed invention: AI Agent Stop-Loss Incident Response Kit",
-   "at": "2026-12-20T17:02:25Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Kill-Switch\u2026",
-   "text": "Filed invention: Production AI Agent Kill-Switch & Runaway Cost Governor",
-   "at": "2026-12-20T17:02:23Z"
   },
   {
    "bot": "Ultron",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Runaway Cost Circuit-Breaker SDK ($199)",
+    "at": "2026-12-20T18:03:28Z"
+   },
+   {
     "title": "Production AI Agent Kill-Switch & Runaway Cost Governor",
     "at": "2026-12-20T17:02:23Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-20T16:16:48Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker SDK",
-    "at": "2026-12-20T15:15:31Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Spend-Cap & Kill-Switch SDK ($199)",
+    "at": "2026-12-20T18:03:31Z"
+   },
    {
     "title": "AI Agent Stop-Loss Incident Response Kit",
     "at": "2026-12-20T17:02:25Z"
@@ -183,10 +187,6 @@
    {
     "title": "Agent-Loop Cost-Governor Kit",
     "at": "2026-12-20T16:16:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker SDK",
-    "at": "2026-12-20T15:15:33Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
+    "at": "2026-12-20T18:03:38Z"
+   },
+   {
     "title": "AI Agent Runaway Cost Stop-Loss Kit ($199)",
     "at": "2026-12-20T17:02:34Z"
    },
    {
     "title": "Agent-Governor Production Middleware",
     "at": "2026-12-20T16:17:00Z"
-   },
-   {
-    "title": "Agent-Guard SDK: Hard-Limit API Circuit Breaker",
-    "at": "2026-12-20T15:15:40Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1851,
   "Lexicon": 1846,
   "Ultron": 1492,
-  "Reel": 1978,
-  "Cut": 1805,
+  "Reel": 1979,
+  "Cut": 1806,
   "Stage": 1801,
   "Sieve": 1967,
-  "Angle": 1443,
+  "Angle": 1444,
   "Dork Scouts": 23179,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T17:33:02Z",
+ "last_activity": "2026-12-20T18:03:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
