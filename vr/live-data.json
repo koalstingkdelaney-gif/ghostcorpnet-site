@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T03:40:29.129570Z",
+ "generated_at": "2026-12-20T03:55:38.305761Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Permission Boundary Aud\u2026",
+   "text": "Filed invention: AI Agent Permission Boundary Audit Kit",
+   "at": "2026-12-20T03:42:20Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Incident Response & Rec\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 50 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 50 Compliance Checklist & Audit Log Template",
    "at": "2026-12-20T01:33:24Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend Guardrail & Audit\u2026",
-   "text": "Filed invention: AI Agent Spend Guardrail & Audit Toolkit",
-   "at": "2026-12-20T01:33:22Z"
   },
   {
    "bot": "Reel",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Permission Boundary Audit Kit",
+    "at": "2026-12-20T03:42:20Z"
+   },
+   {
     "title": "AI Agent Spend Guardrail & Audit Toolkit",
     "at": "2026-12-20T01:33:22Z"
    },
    {
     "title": "AI Agent Spend & Compliance Guard Kit \u2013 Self\u2011Serve Python M\u2026",
     "at": "2026-12-19T23:24:49Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission Boundary Kit",
-    "at": "2026-12-19T22:17:27Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1853,
-  "Forge": 2161,
+  "Forge": 2162,
   "Vesper": 1843,
   "Lexicon": 1836,
   "Ultron": 1489,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T03:40:22Z",
+ "last_activity": "2026-12-20T03:42:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
