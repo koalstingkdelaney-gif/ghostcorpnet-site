@@ -43,6 +43,18 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
     <section class="panel"><h2>Dream Realm review queue</h2><p class="small">Dream proposals cannot deploy, publish, contact customers or spend money on their own.</p><div id="dreams"></div></section>
     <section class="panel"><h2>Agent lifecycle and task queue</h2><div id="runtime"></div></section>
     <section class="panel"><h2>Website service requests</h2><p class="small">Customer-approved workflow: audit, proposal, one-time approval link, verified Gumroad payment, then manual delivery. No customer emails are sent automatically.</p><div id="serviceRequests"></div></section>
+    <section class="panel"><h2>Prospect discovery and CRM</h2>
+      <p class="small">Find public business listings for a city, review source evidence, qualify a service fit, and draft a fixed-price proposal. Public phone numbers and websites are not contact consent. Nothing is sent automatically.</p>
+      <form id="prospectDiscoveryForm" class="grid" style="align-items:end;margin:12px 0">
+        <label>City <input id="prospectCity" value="Connersville" minlength="2" maxlength="80" required style="width:100%;padding:10px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px"></label>
+        <label>State <input id="prospectState" value="Indiana" minlength="2" maxlength="80" required style="width:100%;padding:10px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px"></label>
+        <label>Maximum results <select id="prospectLimit" style="width:100%;padding:10px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px"><option value="10">10</option><option value="25" selected>25</option><option value="50">50</option></select></label>
+        <button id="prospectDiscoverButton" type="submit">Find public businesses</button>
+      </form>
+      <p id="prospectStatus" class="small" role="status">Owner sign-in required. Discovery uses OpenStreetMap and is rate-limited to one query every 15 minutes per worker.</p>
+      <div id="prospects"></div>
+      <p class="small">Map data attribution: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL 1.0</a>.</p>
+    </section>
     <section class="panel"><h2>Research task results</h2><div id="researchResults"></div></section>
     <section class="panel"><h2>Current limitations</h2><div id="capabilities"></div></section>
   </div>
@@ -54,6 +66,51 @@ async function api(path,options={}){const headers={'Content-Type':'application/j
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=String(text);return el}
 function sectionItem(parent,title,detail,meta){const wrap=node('div','item');wrap.append(node('div','tag',meta||''));wrap.append(node('strong','',title||'Untitled'));wrap.append(node('p','muted',detail||''));parent.append(wrap);return wrap}
 function actionButton(parent,label,fn){const b=node('button','',label);b.addEventListener('click',async()=>{b.disabled=true;try{await fn();await loadDashboard();}catch(e){$('#message').textContent=e.message;b.disabled=false;}});parent.append(b)}
+async function loadProspects(){
+ const list=$('#prospects'),status=$('#prospectStatus');list.replaceChildren();
+ try{
+  const leads=await api('/api/leads?limit=100');
+  if(!Array.isArray(leads)||!leads.length){list.append(node('p','muted','No prospects in the CRM yet. Run a public business search above or import an approved provider list.'));return;}
+  status.textContent=leads.length+' prospects loaded. Select a service to prepare a private proposal draft.';
+  for(const lead of leads){
+   const item=sectionItem(list,lead.name,(lead.city||'Location not recorded')+' · '+(lead.vertical||'business type unrecorded'),'Score '+(lead.score||0)+' · '+(lead.status||'ready'));
+   if(lead.public_phone)item.append(node('p','small','Public phone: '+lead.public_phone));
+   if(lead.email)item.append(node('p','small','Published business email: '+lead.email));
+   if(lead.contact_permission)item.append(node('p','small','Contact permission: '+lead.contact_permission));
+   const links=node('div','small');
+   for(const [label,value] of [['Business site / contact page',lead.contact_url],['Source record',lead.source_url]]){
+    if(!value)continue;
+    try{const u=new URL(value);if(!['https:','http:'].includes(u.protocol)||u.username||u.password)continue;
+     const a=node('a','',label);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';links.append(a,node('span','small',' · '));
+    }catch(e){}
+   }
+   item.append(links);
+   let reasons=[];try{reasons=JSON.parse(lead.score_reasons||'[]');}catch(e){}
+   if(reasons.length)item.append(node('p','small',reasons.join(' · ')));
+   const controls=node('div','row');
+   const select=node('select','');
+   select.style.cssText='padding:9px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px';
+   for(const [value,label] of [['AI Front Desk','AI Front Desk · $299 + $149/mo'],['AI Website','AI Website · $499'],['Property Video Walkthroughs','Property Video · $199']]){
+    const option=node('option','',label);option.value=value;select.append(option);
+   }
+   select.value=lead.service||'AI Front Desk';
+   const draft=node('button','','Qualify and draft proposal');
+   draft.addEventListener('click',async()=>{
+    draft.disabled=true;status.textContent='Qualifying prospect and drafting proposal…';
+    try{
+     await api('/api/leads/'+lead.id+'/qualify',{method:'POST',body:JSON.stringify({service:select.value})});
+     const proposal=await api('/api/leads/'+lead.id+'/proposal',{method:'POST',body:'{}'});
+     const pre=node('p','small',proposal.body||'Proposal draft saved.');pre.style.whiteSpace='pre-wrap';item.append(pre);
+     status.textContent='Proposal draft saved for '+lead.name+'. It has not been sent.';
+     await loadProspects();
+    }catch(e){status.textContent=e.message;draft.disabled=false;}
+   });
+   controls.append(select,draft);item.append(controls);
+  }
+ }catch(e){
+  status.textContent='CRM unavailable: '+e.message+'. The private backend must be deployed and routed to this website.';
+ }
+}
 async function loadDashboard(){
  $('#message').textContent='Loading private owner data…';
  const d=await api('/api/owner/action-center');
@@ -113,6 +170,7 @@ async function loadDashboard(){
  for(const task of tasks){const result=task.result||{};const item=sectionItem(research,task.task_key+' · '+task.status,result.content||result.reason||'No model result recorded.',task.division_slug+' · attempts '+task.attempt_count);}
  $('#capabilities').replaceChildren();
  for(const [k,v] of Object.entries(d.capability_status||{}))$('#capabilities').append(node('p','small',k.replaceAll('_',' ')+': '+v));
+ await loadProspects();
  $('#message').textContent='Private data refreshed. No production actions were triggered.';
 }
 $('#productDraftForm').addEventListener('submit',async event=>{
@@ -127,6 +185,20 @@ $('#productDraftForm').addEventListener('submit',async event=>{
   status.textContent='Draft #'+result.id+' saved. No product was published.';
   $('#productDraftForm').reset();$('#productSourceId').value='0';await loadDashboard();
  }catch(e){status.textContent=e.message;}finally{button.disabled=false;}
+});
+$('#prospectDiscoveryForm').addEventListener('submit',async event=>{
+ event.preventDefault();
+ const button=$('#prospectDiscoverButton'),status=$('#prospectStatus');
+ button.disabled=true;status.textContent='Searching public business listings…';
+ try{
+  const result=await api('/api/discovery/openstreetmap',{method:'POST',body:JSON.stringify({
+   city:$('#prospectCity').value.trim(),state:$('#prospectState').value.trim(),limit:Number($('#prospectLimit').value)
+  })});
+  const counts=result.import?.counts||{};
+  status.textContent='Search complete: '+(counts.added||0)+' new, '+(counts.duplicate||0)+' already known, '+(counts.suppressed||0)+' suppressed, '+(counts.rejected||0)+' rejected. '+result.attribution+'. No outreach was sent.';
+  await loadProspects();
+ }catch(e){status.textContent=e.message;}
+ finally{button.disabled=false;}
 });
 async function init(){
  try{const auth=await api('/auth/me');if(!auth.authenticated){$('#gateText').textContent='Sign in using the authorized owner GitHub account. The OAuth application must be configured on the backend.';$('#signIn').hidden=false;return;}csrf=auth.csrf_token;$('#ownerLabel').dataset.owner=auth.owner;await loadDashboard();loaded=true;}
