@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T17:15:29.846953Z",
+ "generated_at": "2026-12-20T17:30:39.863972Z",
  "metrics": {
-  "leads_total": 25115,
-  "leads_today": 0,
+  "leads_total": 25128,
+  "leads_today": 13,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: AlaTex Landscaping",
+   "text": "Filed lead: AlaTex Landscaping",
+   "at": "2026-12-20T17:27:28Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Runaway Cost Stop-Loss\u2026",
@@ -227,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Division One Plumbing",
-    "at": "2026-12-15T23:26:39Z"
+    "title": "Lead: Skin10 Med Spa",
+    "at": "2026-12-20T17:27:28Z"
    },
    {
-    "title": "Lead: Total Health Tucson",
-    "at": "2026-12-15T23:26:39Z"
+    "title": "Lead: Big Time Lawn & Home LLC",
+    "at": "2026-12-20T17:27:28Z"
    },
    {
-    "title": "Lead: Emmanuel's Beautification Services",
-    "at": "2026-12-15T23:26:39Z"
+    "title": "Lead: The Southern Landscape Firm",
+    "at": "2026-12-20T17:27:28Z"
    }
   ],
   "Jarvis": [
@@ -279,11 +285,11 @@
   "Stage": 1800,
   "Sieve": 1966,
   "Angle": 1443,
-  "Dork Scouts": 23166,
+  "Dork Scouts": 23179,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T17:02:34Z",
+ "last_activity": "2026-12-20T17:27:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
