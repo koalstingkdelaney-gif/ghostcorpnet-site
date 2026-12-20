@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T10:02:10.457661Z",
+ "generated_at": "2026-12-20T10:26:46.067319Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Production Circuit Bre\u2026",
+   "text": "Filed invention: LLM Agent Production Circuit Breaker & Spend Hard-Stop Kit",
+   "at": "2026-12-20T10:13:39Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 50 Transparent\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Transparent Disclosure & Log-Guard Bundle",
+   "at": "2026-12-20T10:13:30Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Hard-Stop Spend Guard &\u2026",
+   "text": "Filed invention: AI Agent Hard-Stop Spend Guard & Compliance Kit",
+   "at": "2026-12-20T10:13:21Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 50 Disclosure\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: EU AI Act Article 50 Automated C\u2026",
    "text": "Filed invention: EU AI Act Article 50 Automated Compliance Auditor",
    "at": "2026-12-20T09:49:31Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Multi-Agent LLM Budget Governor:\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget Governor: Production-Ready Rate Limiting & Token Cap Middleware",
-   "at": "2026-12-20T09:19:20Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Multi-Agent Token Spend & API Co\u2026",
-   "text": "Filed invention: Multi-Agent Token Spend & API Cost Circuit Breaker Kit",
-   "at": "2026-12-20T09:19:10Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 50 Transparent\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Transparent Disclosure & Compliance Kit",
-   "at": "2026-12-20T09:19:08Z"
   },
   {
    "bot": "Forge",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Hard-Stop Spend Guard & Compliance Kit",
+    "at": "2026-12-20T10:13:21Z"
+   },
+   {
     "title": "EU AI Act Article 50 Transparent Disclosure & Compliance Kit",
     "at": "2026-12-20T09:19:08Z"
    },
    {
     "title": "Agent-Spend Guardrail API & Compliance Log",
     "at": "2026-12-20T08:17:32Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook (v1)",
-    "at": "2026-12-20T00:59:50Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Article 50 Transparent Disclosure & Log-Guard Bun\u2026",
+    "at": "2026-12-20T10:13:30Z"
+   },
    {
     "title": "Multi-Agent Token Spend & API Cost Circuit Breaker Kit",
     "at": "2026-12-20T09:19:10Z"
@@ -165,10 +169,6 @@
    {
     "title": "Agent-Spend Guardrail & EU AI Act Audit Kit",
     "at": "2026-12-20T08:17:40Z"
-   },
-   {
-    "title": "Agent Permission Denial Log Generator",
-    "at": "2026-12-20T00:27:25Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Production Circuit Breaker & Spend Hard-Stop Kit",
+    "at": "2026-12-20T10:13:39Z"
+   },
+   {
     "title": "Multi-Agent LLM Budget Governor: Production-Ready Rate Limi\u2026",
     "at": "2026-12-20T09:19:20Z"
    },
    {
     "title": "Agent-Spend & EU AI Act Compliance Ledger Kit",
     "at": "2026-12-20T08:17:50Z"
-   },
-   {
-    "title": "Agent Runaway Incident Response Playbook & Audit Log Genera\u2026",
-    "at": "2026-12-20T01:35:06Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1846,
   "Lexicon": 1838,
   "Ultron": 1490,
-  "Reel": 1970,
-  "Cut": 1797,
+  "Reel": 1971,
+  "Cut": 1798,
   "Stage": 1796,
   "Sieve": 1959,
-  "Angle": 1435,
+  "Angle": 1436,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T09:50:12Z",
+ "last_activity": "2026-12-20T10:13:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
