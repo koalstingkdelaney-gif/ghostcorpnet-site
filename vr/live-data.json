@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T19:32:39.300114Z",
+ "generated_at": "2026-12-20T19:47:49.390825Z",
  "metrics": {
   "leads_total": 25128,
   "leads_today": 13,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Spend & Incident Response Playbook ($149)",
+   "at": "2026-12-20T19:35:21Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Token Overrun P\u2026",
+   "text": "Filed invention: Autonomous Agent Token Overrun Post-Mortem & Incident Response Kit ($49)",
+   "at": "2026-12-20T19:34:51Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50: Mandatory\u2026",
+   "text": "Filed invention: EU AI Act Article 50: Mandatory Disclosure & Incident Reporting Log ($149)",
+   "at": "2026-12-20T19:34:38Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend & Permission Fire\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Firewall Kit ($199)",
+   "at": "2026-12-20T19:34:24Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-20T18:33:29Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Spend-Cap & Kil\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Cap & Kill-Switch SDK ($199)",
-   "at": "2026-12-20T18:33:23Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Token Overrun P\u2026",
-   "text": "Filed invention: Autonomous Agent Token Overrun Post-Mortem & Incident Response Kit ($49)",
-   "at": "2026-12-20T18:33:13Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous Agent API Spend-Limit\u2026",
    "text": "Filed invention: Autonomous Agent API Spend-Limiter SDK ($199)",
    "at": "2026-12-20T18:33:07Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Enterprise AI Guardrail Audit &\u2026",
-   "text": "Filed invention: Enterprise AI Guardrail Audit & Remediation Framework ($299)",
-   "at": "2026-12-20T18:32:58Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Post-Mortem &\u2026",
-   "text": "Filed invention: AI Agent Incident Post-Mortem & Root-Cause Playbook ($49)",
-   "at": "2026-12-20T18:32:48Z"
   },
   {
    "bot": "Dork Scouts",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend & Permission Firewall Kit ($199)",
+    "at": "2026-12-20T19:34:24Z"
+   },
+   {
     "title": "AI Agent Incident Post-Mortem & Root-Cause Playbook ($49)",
     "at": "2026-12-20T18:32:48Z"
    },
    {
     "title": "Agent-Governor Production Middleware",
     "at": "2026-12-20T16:31:22Z"
-   },
-   {
-    "title": "LLM Agent Production Cost Circuit-Breaker Kit",
-    "at": "2026-12-20T14:44:42Z"
    }
   ],
   "Forge": [
@@ -122,18 +122,22 @@
   "Vesper": [
    {
     "title": "Autonomous Agent Token Overrun Post-Mortem & Incident Respo\u2026",
+    "at": "2026-12-20T19:34:51Z"
+   },
+   {
+    "title": "Autonomous Agent Token Overrun Post-Mortem & Incident Respo\u2026",
     "at": "2026-12-20T18:33:13Z"
    },
    {
     "title": "AI Agent Financial Circuit-Breaker Playbook ($199)",
     "at": "2026-12-20T17:32:49Z"
-   },
-   {
-    "title": "Agent-Killswitch Deployment Kit",
-    "at": "2026-12-20T15:46:10Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 50: Mandatory Disclosure & Incident Repor\u2026",
+    "at": "2026-12-20T19:34:38Z"
+   },
    {
     "title": "Enterprise AI Guardrail Audit & Remediation Framework ($299)",
     "at": "2026-12-20T18:32:58Z"
@@ -141,10 +145,6 @@
    {
     "title": "AI Agent Financial Stop-Loss & Incident Response Kit ($199)",
     "at": "2026-12-20T17:32:41Z"
-   },
-   {
-    "title": "Agent-Governor Production Middleware: Hard-Cap Library",
-    "at": "2026-12-20T16:31:29Z"
    }
   ],
   "Ultron": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Incident Response Playbook ($149)",
+    "at": "2026-12-20T19:35:21Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Cap & Kill-Switch SDK ($199)",
     "at": "2026-12-20T18:33:23Z"
    },
    {
     "title": "LLM API Spend-Cap & Incident Response SDK ($199)",
     "at": "2026-12-20T17:32:58Z"
-   },
-   {
-    "title": "AI Agent Runaway Cost Kill-Switch Playbook & Python Guard K\u2026",
-    "at": "2026-12-20T16:31:56Z"
    }
   ],
   "Sieve": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1863,
+  "Puck": 1864,
   "Forge": 2168,
-  "Vesper": 1852,
-  "Lexicon": 1847,
+  "Vesper": 1853,
+  "Lexicon": 1848,
   "Ultron": 1492,
   "Reel": 1980,
   "Cut": 1807,
-  "Stage": 1802,
+  "Stage": 1803,
   "Sieve": 1968,
   "Angle": 1445,
   "Dork Scouts": 23179,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T19:04:18Z",
+ "last_activity": "2026-12-20T19:35:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
