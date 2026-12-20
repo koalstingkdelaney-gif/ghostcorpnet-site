@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T17:00:18.952186Z",
+ "generated_at": "2026-12-20T17:15:29.846953Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Runaway Cost Stop-Loss\u2026",
+   "text": "Filed invention: AI Agent Runaway Cost Stop-Loss Kit ($199)",
+   "at": "2026-12-20T17:02:34Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Stop-Loss Incident Resp\u2026",
+   "text": "Filed invention: AI Agent Stop-Loss Incident Response Kit",
+   "at": "2026-12-20T17:02:25Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Kill-Switch\u2026",
+   "text": "Filed invention: Production AI Agent Kill-Switch & Runaway Cost Governor",
+   "at": "2026-12-20T17:02:23Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: The Autonomous Compliance Sentin\u2026",
+   "text": "Filed invention: The Autonomous Compliance Sentinel",
+   "at": "2026-12-20T17:01:23Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261220-020",
@@ -54,34 +78,10 @@
    "at": "2026-12-20T16:31:22Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Agent-Governor Production Middle\u2026",
-   "text": "Filed invention: Agent-Governor Production Middleware",
-   "at": "2026-12-20T16:17:00Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-Loop Cost-Governor Kit",
-   "text": "Filed invention: Agent-Loop Cost-Governor Kit",
-   "at": "2026-12-20T16:16:53Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-20T16:16:48Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Killswitch Deployment Kit",
    "text": "Filed invention: Agent-Killswitch Deployment Kit",
    "at": "2026-12-20T15:46:10Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Agent Kill-Switch & F\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch & Forensic Black Box",
-   "at": "2026-12-20T11:12:50Z"
   }
  ],
  "outputs": {
@@ -143,19 +143,23 @@
   ],
   "Ultron": [
    {
+    "title": "The Autonomous Compliance Sentinel",
+    "at": "2026-12-20T17:01:23Z"
+   },
+   {
     "title": "Autonomous Agent Kill-Switch & Forensic Black Box",
     "at": "2026-12-20T11:12:50Z"
    },
    {
     "title": "AI Agent Permission Boundary Audit Kit",
     "at": "2026-12-20T03:58:16Z"
-   },
-   {
-    "title": "AI Agent Runaway Containment Kit",
-    "at": "2026-12-20T01:57:33Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Production AI Agent Kill-Switch & Runaway Cost Governor",
+    "at": "2026-12-20T17:02:23Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-20T16:16:48Z"
@@ -163,13 +167,13 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker SDK",
     "at": "2026-12-20T15:15:31Z"
-   },
-   {
-    "title": "LLM Agent Production Cost Circuit-Breaker Kit",
-    "at": "2026-12-20T14:14:03Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Stop-Loss Incident Response Kit",
+    "at": "2026-12-20T17:02:25Z"
+   },
    {
     "title": "Agent-Loop Cost-Governor Kit",
     "at": "2026-12-20T16:16:53Z"
@@ -177,10 +181,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker SDK",
     "at": "2026-12-20T15:15:33Z"
-   },
-   {
-    "title": "LLM Agent Production Cost Circuit-Breaker Kit",
-    "at": "2026-12-20T14:14:10Z"
    }
   ],
   "Stage": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Runaway Cost Stop-Loss Kit ($199)",
+    "at": "2026-12-20T17:02:34Z"
+   },
+   {
     "title": "Agent-Governor Production Middleware",
     "at": "2026-12-20T16:17:00Z"
    },
    {
     "title": "Agent-Guard SDK: Hard-Limit API Circuit Breaker",
     "at": "2026-12-20T15:15:40Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Cap & Circuit-Breaker SDK",
-    "at": "2026-12-20T14:14:23Z"
    }
   ],
   "Dork Scouts": [
@@ -273,17 +273,17 @@
   "Forge": 2167,
   "Vesper": 1850,
   "Lexicon": 1845,
-  "Ultron": 1491,
-  "Reel": 1977,
-  "Cut": 1804,
+  "Ultron": 1492,
+  "Reel": 1978,
+  "Cut": 1805,
   "Stage": 1800,
   "Sieve": 1966,
-  "Angle": 1442,
+  "Angle": 1443,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T16:39:38.850329Z",
+ "last_activity": "2026-12-20T17:02:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
