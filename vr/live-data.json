@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T15:13:13.966420Z",
+ "generated_at": "2026-12-20T15:28:22.974384Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-Guard SDK: Hard-Limit API\u2026",
+   "text": "Filed invention: Agent-Guard SDK: Hard-Limit API Circuit Breaker",
+   "at": "2026-12-20T15:15:40Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker SDK",
+   "at": "2026-12-20T15:15:33Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker SDK",
+   "at": "2026-12-20T15:15:31Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: LLM Agent Production Cost Circui\u2026",
    "text": "Filed invention: LLM Agent Production Cost Circuit-Breaker Kit",
    "at": "2026-12-20T14:44:42Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Spend-Cap & Cir\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Cap & Circuit-Breaker SDK",
-   "at": "2026-12-20T14:14:23Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Production Cost Circui\u2026",
-   "text": "Filed invention: LLM Agent Production Cost Circuit-Breaker Kit",
-   "at": "2026-12-20T14:14:10Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Production Cost Circui\u2026",
-   "text": "Filed invention: LLM Agent Production Cost Circuit-Breaker Kit",
-   "at": "2026-12-20T14:14:03Z"
   },
   {
    "bot": "Stage",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker SDK",
+    "at": "2026-12-20T15:15:31Z"
+   },
+   {
     "title": "LLM Agent Production Cost Circuit-Breaker Kit",
     "at": "2026-12-20T14:14:03Z"
    },
    {
     "title": "LLM Agent Production Circuit-Breaker & Audit SDK",
     "at": "2026-12-20T13:18:17Z"
-   },
-   {
-    "title": "Production-Grade LLM API Cost Circuit-Breaker & Incident Pl\u2026",
-    "at": "2026-12-20T12:17:05Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker SDK",
+    "at": "2026-12-20T15:15:33Z"
+   },
    {
     "title": "LLM Agent Production Cost Circuit-Breaker Kit",
     "at": "2026-12-20T14:14:10Z"
@@ -165,10 +169,6 @@
    {
     "title": "LLM Agent Production Circuit-Breaker & Audit SDK",
     "at": "2026-12-20T13:18:19Z"
-   },
-   {
-    "title": "LLM Agent Incident Response & Audit Log Kit",
-    "at": "2026-12-20T12:17:09Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-Guard SDK: Hard-Limit API Circuit Breaker",
+    "at": "2026-12-20T15:15:40Z"
+   },
+   {
     "title": "Autonomous Agent Spend-Cap & Circuit-Breaker SDK",
     "at": "2026-12-20T14:14:23Z"
    },
    {
     "title": "LLM Agent Spend-Governance Middleware SDK",
     "at": "2026-12-20T13:18:29Z"
-   },
-   {
-    "title": "LLM Cost Breach Post-Mortem & Incident Playbook Kit",
-    "at": "2026-12-20T12:17:19Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1849,
   "Lexicon": 1843,
   "Ultron": 1491,
-  "Reel": 1975,
-  "Cut": 1802,
+  "Reel": 1976,
+  "Cut": 1803,
   "Stage": 1798,
   "Sieve": 1964,
-  "Angle": 1440,
+  "Angle": 1441,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T14:45:11Z",
+ "last_activity": "2026-12-20T15:15:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
