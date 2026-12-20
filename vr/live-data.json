@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T12:13:07.083092Z",
+ "generated_at": "2026-12-20T12:30:37.145456Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Cost Breach Post-Mortem & In\u2026",
+   "text": "Filed invention: LLM Cost Breach Post-Mortem & Incident Playbook Kit",
+   "at": "2026-12-20T12:17:19Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Incident Response & Au\u2026",
+   "text": "Filed invention: LLM Agent Incident Response & Audit Log Kit",
+   "at": "2026-12-20T12:17:09Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production-Grade LLM API Cost Ci\u2026",
+   "text": "Filed invention: Production-Grade LLM API Cost Circuit-Breaker & Incident Playbook Kit",
+   "at": "2026-12-20T12:17:05Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend Circui\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: Autonomous Agent API Runaway Ins\u2026",
    "text": "Filed invention: Autonomous Agent API Runaway Insurance & Guardrail Kit",
    "at": "2026-12-20T11:45:44Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: CTO Autonomous Agent Spend Circu\u2026",
-   "text": "Filed invention: CTO Autonomous Agent Spend Circuit-Breaker Kit",
-   "at": "2026-12-20T11:15:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Circuit Breaker & Incident Runbook",
-   "at": "2026-12-20T11:15:18Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Circuit Breaker & Incident Runbook",
-   "at": "2026-12-20T11:15:15Z"
   },
   {
    "bot": "Ultron",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Production-Grade LLM API Cost Circuit-Breaker & Incident Pl\u2026",
+    "at": "2026-12-20T12:17:05Z"
+   },
+   {
     "title": "Autonomous Agent Spend Circuit Breaker & Incident Runbook",
     "at": "2026-12-20T11:15:15Z"
    },
    {
     "title": "AI Agent Hard-Stop Spend Guard & Compliance Kit",
     "at": "2026-12-20T10:13:21Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Transparent Disclosure & Compliance Kit",
-    "at": "2026-12-20T09:19:08Z"
    }
   ],
   "Cut": [
+   {
+    "title": "LLM Agent Incident Response & Audit Log Kit",
+    "at": "2026-12-20T12:17:09Z"
+   },
    {
     "title": "Autonomous Agent Spend Circuit Breaker & Incident Runbook",
     "at": "2026-12-20T11:15:18Z"
@@ -165,10 +169,6 @@
    {
     "title": "EU AI Act Article 50 Transparent Disclosure & Log-Guard Bun\u2026",
     "at": "2026-12-20T10:13:30Z"
-   },
-   {
-    "title": "Multi-Agent Token Spend & API Cost Circuit Breaker Kit",
-    "at": "2026-12-20T09:19:10Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Cost Breach Post-Mortem & Incident Playbook Kit",
+    "at": "2026-12-20T12:17:19Z"
+   },
+   {
     "title": "CTO Autonomous Agent Spend Circuit-Breaker Kit",
     "at": "2026-12-20T11:15:27Z"
    },
    {
     "title": "LLM Agent Production Circuit Breaker & Spend Hard-Stop Kit",
     "at": "2026-12-20T10:13:39Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budget Governor: Production-Ready Rate Limi\u2026",
-    "at": "2026-12-20T09:19:20Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1847,
   "Lexicon": 1840,
   "Ultron": 1491,
-  "Reel": 1972,
-  "Cut": 1799,
+  "Reel": 1973,
+  "Cut": 1800,
   "Stage": 1797,
   "Sieve": 1961,
-  "Angle": 1437,
+  "Angle": 1438,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T11:46:05Z",
+ "last_activity": "2026-12-20T12:17:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
