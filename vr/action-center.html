@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="ghostcorp-api-base" content="https://api.ghostcorpnet.com">
 <meta name="theme-color" content="#07111d"><title>GhostCorp · Owner Action Center</title>
 <style>
 :root{color-scheme:dark;--bg:#07111d;--panel:#102338;--line:#25445a;--cyan:#62e8ff;--muted:#a0b7c9;--text:#eff8ff;--green:#79e6b2;--red:#ff9d9d}
@@ -24,7 +25,7 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
 <main>
   <div class="tag">PRIVATE CONTROL PLANE</div><h1>Owner Action Center</h1>
   <p class="muted">One place to review customer problems, research, products, dream proposals and system health. Only authenticated owner sessions can load business records.</p>
-  <section id="gate" class="panel"><h2>Owner sign-in</h2><p id="gateText" class="muted">Checking secure owner session…</p><a id="signIn" href="/auth/github/start" hidden><button>Sign in with authorized GitHub account</button></a></section>
+  <section id="gate" class="panel"><h2>Owner sign-in</h2><p id="gateText" class="muted">Checking secure owner session…</p><a id="signIn" href="https://api.ghostcorpnet.com/auth/github/start" hidden><button>Sign in with authorized GitHub account</button></a></section>
   <div id="dashboard" hidden>
     <div class="row"><span id="ownerLabel" class="small"></span><button id="refresh">Refresh</button><button id="logout">Sign out</button></div>
     <div id="stats" class="grid"></div>
@@ -62,7 +63,8 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
 </main>
 <script type="module">
 const $=s=>document.querySelector(s);let csrf='';let loaded=false;
-async function api(path,options={}){const headers={'Content-Type':'application/json',...(options.headers||{})};if(options.method&&options.method!=='GET'&&csrf)headers['X-CSRF-Token']=csrf;const response=await fetch(path,{...options,headers,credentials:'same-origin'});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.detail||('Request failed: '+response.status));return data}
+const API_BASE=document.querySelector('meta[name="ghostcorp-api-base"]')?.content||'https://api.ghostcorpnet.com';
+async function api(path,options={}){const headers={'Content-Type':'application/json',...(options.headers||{})};if(options.method&&options.method!=='GET'&&csrf)headers['X-CSRF-Token']=csrf;const response=await fetch(API_BASE+path,{...options,headers,credentials:'include'});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.detail||('Request failed: '+response.status));return data}
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=String(text);return el}
 function sectionItem(parent,title,detail,meta){const wrap=node('div','item');wrap.append(node('div','tag',meta||''));wrap.append(node('strong','',title||'Untitled'));wrap.append(node('p','muted',detail||''));parent.append(wrap);return wrap}
 function actionButton(parent,label,fn){const b=node('button','',label);b.addEventListener('click',async()=>{b.disabled=true;try{await fn();await loadDashboard();}catch(e){$('#message').textContent=e.message;b.disabled=false;}});parent.append(b)}
