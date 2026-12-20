@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T17:30:39.863972Z",
+ "generated_at": "2026-12-20T17:45:47.658884Z",
  "metrics": {
   "leads_total": 25128,
   "leads_today": 13,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Financial Circuit-Break\u2026",
+   "text": "Filed invention: AI Agent Financial Circuit-Breaker SDK ($199)",
+   "at": "2026-12-20T17:33:02Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM API Spend-Cap & Incident Res\u2026",
+   "text": "Filed invention: LLM API Spend-Cap & Incident Response SDK ($199)",
+   "at": "2026-12-20T17:32:58Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Financial Circuit-Break\u2026",
+   "text": "Filed invention: AI Agent Financial Circuit-Breaker Playbook ($199)",
+   "at": "2026-12-20T17:32:49Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Financial Stop-Loss & I\u2026",
+   "text": "Filed invention: AI Agent Financial Stop-Loss & Incident Response Kit ($199)",
+   "at": "2026-12-20T17:32:41Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: AlaTex Landscaping",
@@ -54,40 +78,16 @@
    "at": "2026-12-20T16:39:17.938Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Kill-Switch\u2026",
-   "text": "Filed invention: Production AI Agent Kill-Switch & Runaway Cost Governor",
-   "at": "2026-12-20T16:32:03Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Runaway Cost Kill-Switc\u2026",
-   "text": "Filed invention: AI Agent Runaway Cost Kill-Switch Playbook & Python Guard Kit",
-   "at": "2026-12-20T16:31:56Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Governor Production Middle\u2026",
    "text": "Filed invention: Agent-Governor Production Middleware",
    "at": "2026-12-20T16:31:41Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Governor Production Middle\u2026",
-   "text": "Filed invention: Agent-Governor Production Middleware: Hard-Cap Library",
-   "at": "2026-12-20T16:31:29Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent-Governor Production Middle\u2026",
    "text": "Filed invention: Agent-Governor Production Middleware",
    "at": "2026-12-20T16:31:22Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Killswitch Deployment Kit",
-   "text": "Filed invention: Agent-Killswitch Deployment Kit",
-   "at": "2026-12-20T15:46:10Z"
   }
  ],
  "outputs": {
@@ -121,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Financial Circuit-Breaker Playbook ($199)",
+    "at": "2026-12-20T17:32:49Z"
+   },
+   {
     "title": "Agent-Killswitch Deployment Kit",
     "at": "2026-12-20T15:46:10Z"
    },
    {
     "title": "LLM Agent Production Circuit-Breaker & Audit SDK",
     "at": "2026-12-20T13:48:59Z"
-   },
-   {
-    "title": "LLM Agent Spend-Governance & Circuit-Breaker Middleware Kit",
-    "at": "2026-12-20T12:47:45Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Financial Stop-Loss & Incident Response Kit ($199)",
+    "at": "2026-12-20T17:32:41Z"
+   },
    {
     "title": "Agent-Governor Production Middleware: Hard-Cap Library",
     "at": "2026-12-20T16:31:29Z"
@@ -141,10 +145,6 @@
    {
     "title": "AI Agent Cost-Exposure Auditor",
     "at": "2026-12-20T15:46:01Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & Recovery Playbook",
-    "at": "2026-12-20T14:44:46Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM API Spend-Cap & Incident Response SDK ($199)",
+    "at": "2026-12-20T17:32:58Z"
+   },
+   {
     "title": "AI Agent Runaway Cost Kill-Switch Playbook & Python Guard K\u2026",
     "at": "2026-12-20T16:31:56Z"
    },
    {
     "title": "Agent-Guard Enterprise Incident Response Playbook",
     "at": "2026-12-20T15:46:16Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Overrun Insurance & Circuit-Breake\u2026",
-    "at": "2026-12-20T13:49:07Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Financial Circuit-Breaker SDK ($199)",
+    "at": "2026-12-20T17:33:02Z"
+   },
    {
     "title": "Production AI Agent Kill-Switch & Runaway Cost Governor",
     "at": "2026-12-20T16:32:03Z"
@@ -211,10 +215,6 @@
    {
     "title": "LLM Agent Incident Response & Recovery Playbook",
     "at": "2026-12-20T15:46:23Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker SDK",
-    "at": "2026-12-20T14:45:11Z"
    }
   ],
   "Angle": [
@@ -277,19 +277,19 @@
  "totals": {
   "Puck": 1862,
   "Forge": 2167,
-  "Vesper": 1850,
-  "Lexicon": 1845,
+  "Vesper": 1851,
+  "Lexicon": 1846,
   "Ultron": 1492,
   "Reel": 1978,
   "Cut": 1805,
-  "Stage": 1800,
-  "Sieve": 1966,
+  "Stage": 1801,
+  "Sieve": 1967,
   "Angle": 1443,
   "Dork Scouts": 23179,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T17:27:28Z",
+ "last_activity": "2026-12-20T17:33:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
