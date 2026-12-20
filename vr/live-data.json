@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-19T23:46:44.983961Z",
+ "generated_at": "2026-12-20T00:01:52.602573Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
+   "at": "2026-12-19T23:58:24Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
+   "at": "2026-12-19T23:57:39Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
    "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
    "at": "2026-12-19T23:23:10Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Spend & Rate\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Rate\u2011Limit Guard Kit",
-   "at": "2026-12-19T22:51:57Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Kit",
-   "at": "2026-12-19T22:51:26Z"
   },
   {
    "bot": "Reel",
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Compliance Guard Kit",
+    "at": "2026-12-19T23:57:39Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-19T22:51:26Z"
    },
    {
     "title": "AI Agent Spend & Permission Audit Toolkit",
     "at": "2026-12-19T21:58:54Z"
-   },
-   {
-    "title": "AI Agent Spend & Circuit\u2011Breaker Deployment Kit",
-    "at": "2026-12-19T20:55:04Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Spend & Compliance Guard Kit",
+    "at": "2026-12-19T23:58:24Z"
+   },
    {
     "title": "Autonomous AI Agent Spend & Rate\u2011Limit Guard Kit",
     "at": "2026-12-19T22:51:57Z"
@@ -193,10 +197,6 @@
    {
     "title": "EU AI Act Article 50: Mandatory Disclosure & Compliance Rea\u2026",
     "at": "2026-12-19T21:59:12Z"
-   },
-   {
-    "title": "AI Agent Token-Burn Calculator & Risk Profiler",
-    "at": "2026-12-19T19:50:36Z"
    }
   ],
   "Angle": [
@@ -250,14 +250,14 @@
   "Ultron": 1487,
   "Reel": 1967,
   "Cut": 1794,
-  "Stage": 1792,
-  "Sieve": 1955,
+  "Stage": 1793,
+  "Sieve": 1956,
   "Angle": 1432,
   "Dork Scouts": 23166,
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T23:26:15Z",
+ "last_activity": "2026-12-19T23:58:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
