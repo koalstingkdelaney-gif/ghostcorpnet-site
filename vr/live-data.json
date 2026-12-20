@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T00:17:07.646151Z",
+ "generated_at": "2026-12-20T00:39:43.012941Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Permission Denial Log Gene\u2026",
+   "text": "Filed invention: Agent Permission Denial Log Generator",
+   "at": "2026-12-20T00:27:25Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 50 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Audit Trail Generator",
+   "at": "2026-12-20T00:26:05Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend & Compliance Midd\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Middleware Pack",
+   "at": "2026-12-20T00:25:40Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Token Budget Shield",
+   "text": "Filed invention: Autonomous Token Budget Shield",
+   "at": "2026-12-20T00:25:37Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
@@ -36,44 +60,24 @@
    "at": "2026-12-19T23:24:49Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
-   "text": "Filed invention: AI Agent Spend & Compliance Guard Kit",
-   "at": "2026-12-19T23:23:10Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Autonomous Agent Spend & Rate-Li\u2026",
    "text": "Filed invention: Autonomous Agent Spend & Rate-Limit Guard Kit",
    "at": "2026-12-19T22:50:19Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend-Guard & Complianc\u2026",
-   "text": "Filed invention: AI Agent Spend-Guard & Compliance Middleware Kit",
-   "at": "2026-12-19T22:17:21Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Audit & Compliance Ledg\u2026",
-   "text": "Filed invention: AI Agent Audit & Compliance Ledger Kit",
-   "at": "2026-12-19T21:26:25Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend & Permission Audi\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Audit Toolkit",
    "at": "2026-12-19T21:25:53Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: LLM Runaway Cost Insurance & Ind\u2026",
-   "text": "Filed invention: LLM Runaway Cost Insurance & Indemnification Proxy",
-   "at": "2026-12-19T15:59:09Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Spend & Compliance Middleware Pack",
+    "at": "2026-12-20T00:25:40Z"
+   },
    {
     "title": "AI Agent Spend & Compliance Guard Kit",
     "at": "2026-12-19T23:23:10Z"
@@ -81,10 +85,6 @@
    {
     "title": "LLM API Cost-Exposure Auditor",
     "at": "2026-12-19T22:17:04Z"
-   },
-   {
-    "title": "AI Agent Runaway Loop Post-Mortem & Incident Response Playb\u2026",
-    "at": "2026-12-19T21:25:27Z"
    }
   ],
   "Forge": [
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 50 Audit Trail Generator",
+    "at": "2026-12-20T00:26:05Z"
+   },
+   {
     "title": "AI Agent Spend-Guard & Compliance Middleware Kit",
     "at": "2026-12-19T22:17:21Z"
    },
    {
     "title": "AI Agent Runaway Loop Incident Response & Post-Mortem Playb\u2026",
     "at": "2026-12-19T21:25:30Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Compliance & Incident Response Kit",
-    "at": "2026-12-19T20:20:47Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Autonomous Token Budget Shield",
+    "at": "2026-12-20T00:25:37Z"
+   },
    {
     "title": "LLM Runaway Cost Insurance & Indemnification Proxy",
     "at": "2026-12-19T15:59:09Z"
@@ -137,10 +141,6 @@
    {
     "title": "LLM Cost Attribution & Auto-Optimizer",
     "at": "2026-12-19T14:39:27Z"
-   },
-   {
-    "title": "LLM Agent Emergency Kill-Switch & Audit Terminal",
-    "at": "2026-12-19T13:02:55Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Permission Denial Log Generator",
+    "at": "2026-12-20T00:27:25Z"
+   },
+   {
     "title": "AI Agent Audit & Compliance Ledger Kit",
     "at": "2026-12-19T21:26:25Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Implementation Guide",
     "at": "2026-12-19T20:20:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Immutable Audit Suite",
-    "at": "2026-12-19T19:20:00Z"
    }
   ],
   "Stage": [
@@ -243,13 +243,13 @@
   ]
  },
  "totals": {
-  "Puck": 1850,
+  "Puck": 1851,
   "Forge": 2160,
   "Vesper": 1842,
-  "Lexicon": 1835,
-  "Ultron": 1487,
+  "Lexicon": 1836,
+  "Ultron": 1488,
   "Reel": 1967,
-  "Cut": 1794,
+  "Cut": 1795,
   "Stage": 1793,
   "Sieve": 1956,
   "Angle": 1432,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-19T23:58:24Z",
+ "last_activity": "2026-12-20T00:27:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
