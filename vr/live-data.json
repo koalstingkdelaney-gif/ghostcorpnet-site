@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T23:26:23.284925Z",
+ "generated_at": "2026-12-20T23:41:35.019448Z",
  "metrics": {
-  "leads_total": 25133,
-  "leads_today": 18,
+  "leads_total": 25146,
+  "leads_today": 31,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Nellis Family Dentistry",
+   "text": "Filed lead: Nellis Family Dentistry",
+   "at": "2026-12-20T23:27:10Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Spend Guard & Compliance Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous Agent API Spend-Limit\u2026",
    "text": "Filed invention: Autonomous Agent API Spend-Limiter SDK ($199)",
    "at": "2026-12-20T18:33:07Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: AlaTex Landscaping",
-   "text": "Filed lead: AlaTex Landscaping",
-   "at": "2026-12-20T17:27:28Z"
   },
   {
    "bot": "Ultron",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Skin10 Med Spa",
-    "at": "2026-12-20T17:27:28Z"
+    "title": "Lead: Holliday Heating + Cooling + Electric",
+    "at": "2026-12-20T23:27:10Z"
    },
    {
-    "title": "Lead: Big Time Lawn & Home LLC",
-    "at": "2026-12-20T17:27:28Z"
+    "title": "Lead: Des Moines Radon Pros",
+    "at": "2026-12-20T23:27:10Z"
    },
    {
-    "title": "Lead: The Southern Landscape Firm",
-    "at": "2026-12-20T17:27:28Z"
+    "title": "Lead: Running Water Plumbing LLC",
+    "at": "2026-12-20T23:27:10Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1803,
   "Sieve": 1968,
   "Angle": 1446,
-  "Dork Scouts": 23179,
+  "Dork Scouts": 23192,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T21:12:04Z",
+ "last_activity": "2026-12-20T23:27:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
