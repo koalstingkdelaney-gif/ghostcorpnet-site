@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T21:04:10.070669Z",
+ "generated_at": "2026-12-20T21:19:20.532108Z",
  "metrics": {
   "leads_total": 25128,
   "leads_today": 13,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Spend Guard & Compliance Kit",
+   "text": "Filed invention: AI Spend Guard & Compliance Kit",
+   "at": "2026-12-20T21:12:04Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Hard-Stop SDK & A\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Spend & Permission Fire\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Firewall Kit ($199)",
    "at": "2026-12-20T19:34:24Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
-   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
-   "at": "2026-12-20T19:04:18Z"
   },
   {
    "bot": "Reel",
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Spend Guard & Compliance Kit",
+    "at": "2026-12-20T21:12:04Z"
+   },
+   {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-20T19:04:18Z"
    },
    {
     "title": "AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
     "at": "2026-12-20T18:03:38Z"
-   },
-   {
-    "title": "AI Agent Runaway Cost Stop-Loss Kit ($199)",
-    "at": "2026-12-20T17:02:34Z"
    }
   ],
   "Dork Scouts": [
@@ -284,12 +284,12 @@
   "Cut": 1808,
   "Stage": 1803,
   "Sieve": 1968,
-  "Angle": 1445,
+  "Angle": 1446,
   "Dork Scouts": 23179,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T20:07:25Z",
+ "last_activity": "2026-12-20T21:12:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
