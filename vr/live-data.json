@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T00:54:52.055190Z",
+ "generated_at": "2026-12-20T01:10:00.655888Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1538
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook (v1)",
+   "at": "2026-12-20T00:59:50Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Agent Permission Denial Log Gene\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Spend & Compliance Guar\u2026",
    "text": "Filed invention: AI Agent Spend & Compliance Guard Kit \u2013 Self\u2011Serve Python Middleware",
    "at": "2026-12-19T23:24:49Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Spend & Rate-Li\u2026",
-   "text": "Filed invention: Autonomous Agent Spend & Rate-Limit Guard Kit",
-   "at": "2026-12-19T22:50:19Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response Playbook (v1)",
+    "at": "2026-12-20T00:59:50Z"
+   },
+   {
     "title": "Autonomous Agent Spend & Rate-Limit Guard Kit",
     "at": "2026-12-19T22:50:19Z"
    },
    {
     "title": "LLM Runaway Spend-Halt Middleware Kit",
     "at": "2026-12-19T21:57:59Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Audit Toolkit",
-    "at": "2026-12-19T20:54:59Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1842,
   "Lexicon": 1836,
   "Ultron": 1488,
-  "Reel": 1967,
+  "Reel": 1968,
   "Cut": 1795,
   "Stage": 1793,
   "Sieve": 1956,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T00:27:25Z",
+ "last_activity": "2026-12-20T00:59:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
