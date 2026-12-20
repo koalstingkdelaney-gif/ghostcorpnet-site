@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T03:55:38.305761Z",
+ "generated_at": "2026-12-20T04:10:46.633179Z",
  "metrics": {
   "leads_total": 25115,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Permission Boundary Aud\u2026",
+   "text": "Filed invention: AI Agent Permission Boundary Audit Kit",
+   "at": "2026-12-20T03:58:16Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: AI Agent Permission Boundary Aud\u2026",
    "text": "Filed invention: AI Agent Permission Boundary Audit Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response & Rec\u2026",
    "text": "Filed invention: AI Agent Incident Response & Recovery Kit",
    "at": "2026-12-20T03:40:22Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runaway Containment Kit",
-   "text": "Filed invention: AI Agent Runaway Containment Kit",
-   "at": "2026-12-20T01:57:33Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Permission Boundary Audit Kit",
+    "at": "2026-12-20T03:58:16Z"
+   },
+   {
     "title": "AI Agent Runaway Containment Kit",
     "at": "2026-12-20T01:57:33Z"
    },
    {
     "title": "Autonomous Token Budget Shield",
     "at": "2026-12-20T00:25:37Z"
-   },
-   {
-    "title": "LLM Runaway Cost Insurance & Indemnification Proxy",
-    "at": "2026-12-19T15:59:09Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2162,
   "Vesper": 1843,
   "Lexicon": 1836,
-  "Ultron": 1489,
+  "Ultron": 1490,
   "Reel": 1968,
   "Cut": 1795,
   "Stage": 1793,
@@ -257,7 +257,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1483
  },
- "last_activity": "2026-12-20T03:42:20Z",
+ "last_activity": "2026-12-20T03:58:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
