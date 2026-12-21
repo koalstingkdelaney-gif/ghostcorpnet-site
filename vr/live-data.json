@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T17:46:48.721842Z",
+ "generated_at": "2026-12-21T18:01:57.868927Z",
  "metrics": {
   "leads_total": 25212,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Governance & Comp\u2026",
+   "text": "Filed invention: AI Agent Spend Governance & Compliance Kit",
+   "at": "2026-12-21T17:51:07Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Louisville Jerky Company",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Spend Governor & Kill-S\u2026",
    "text": "Filed invention: AI Agent Spend Governor & Kill-Switch Toolkit",
    "at": "2026-12-21T16:47:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Cost-Spike Incident Response\u2026",
-   "text": "Filed invention: LLM Cost-Spike Incident Response Playbook",
-   "at": "2026-12-21T16:47:40Z"
   },
   {
    "bot": "Angle",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Governance & Compliance Kit",
+    "at": "2026-12-21T17:51:07Z"
+   },
+   {
     "title": "LLM Cost-Spike Incident Response Playbook",
     "at": "2026-12-21T16:47:40Z"
    },
    {
     "title": "LLM Cost Overrun Incident Response & Post-Mortem Kit",
     "at": "2026-12-21T15:38:33Z"
-   },
-   {
-    "title": "LLM Cost Overrun Incident Response & Post-Mortem Kit",
-    "at": "2026-12-21T14:33:26Z"
    }
   ],
   "Cut": [
@@ -280,7 +280,7 @@
   "Vesper": 1863,
   "Lexicon": 1854,
   "Ultron": 1493,
-  "Reel": 1991,
+  "Reel": 1992,
   "Cut": 1818,
   "Stage": 1811,
   "Sieve": 1977,
@@ -289,7 +289,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T17:28:23Z",
+ "last_activity": "2026-12-21T17:51:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
