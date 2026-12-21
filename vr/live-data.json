@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T08:57:50.435156Z",
+ "generated_at": "2026-12-21T09:13:00.443313Z",
  "metrics": {
   "leads_total": 25164,
   "leads_today": 18,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Access Control\u2026",
+   "text": "Filed invention: Autonomous Agent Access Control & Permission Boundary Kit",
+   "at": "2026-12-21T09:00:18Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production AI Agent Audit Log &\u2026",
+   "text": "Filed invention: Production AI Agent Audit Log & Tamper-Proof Trail Kit",
+   "at": "2026-12-21T09:00:04Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Autonomous Agent Token & Cost Ov\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-21T08:12:31Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & EU AI Act Compliance Playbook",
-   "at": "2026-12-21T08:12:14Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous Agent Access Control\u2026",
    "text": "Filed invention: Autonomous Agent Access Control & Permission Playbook",
@@ -46,12 +52,6 @@
    "label": "Filed: Autonomous Agent Shadow-Spend &\u2026",
    "text": "Filed invention: Autonomous Agent Shadow-Spend & API Cost Leak Audit Kit",
    "at": "2026-12-21T08:12:03Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Incident Response & Complianc\u2026",
-   "text": "Filed invention: AI Incident Response & Compliance Playbook for Autonomous Agent Deployments",
-   "at": "2026-12-21T06:19:56Z"
   },
   {
    "bot": "Ultron",
@@ -115,16 +115,16 @@
   ],
   "Vesper": [
    {
+    "title": "Production AI Agent Audit Log & Tamper-Proof Trail Kit",
+    "at": "2026-12-21T09:00:04Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response & EU AI Act Compliance P\u2026",
     "at": "2026-12-21T08:12:14Z"
    },
    {
     "title": "AI Agent Spend Guard & Audit Kit",
     "at": "2026-12-21T01:25:24Z"
-   },
-   {
-    "title": "AI Agent Spend Guard & Audit Kit",
-    "at": "2026-12-21T00:17:52Z"
    }
   ],
   "Lexicon": [
@@ -185,16 +185,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Access Control & Permission Boundary Kit",
+    "at": "2026-12-21T09:00:18Z"
+   },
+   {
     "title": "AI Incident Response & Compliance Playbook for Autonomous A\u2026",
     "at": "2026-12-21T06:19:56Z"
    },
    {
     "title": "AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
     "at": "2026-12-21T04:25:02Z"
-   },
-   {
-    "title": "AI Agent Spend & Incident Response Playbook ($149)",
-    "at": "2026-12-20T19:35:21Z"
    }
   ],
   "Sieve": [
@@ -257,19 +257,19 @@
  "totals": {
   "Puck": 1866,
   "Forge": 2170,
-  "Vesper": 1856,
+  "Vesper": 1857,
   "Lexicon": 1850,
   "Ultron": 1493,
   "Reel": 1982,
   "Cut": 1812,
-  "Stage": 1805,
+  "Stage": 1806,
   "Sieve": 1970,
   "Angle": 1448,
   "Dork Scouts": 23204,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T08:28:55Z",
+ "last_activity": "2026-12-21T09:00:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
