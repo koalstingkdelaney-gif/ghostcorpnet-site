@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T05:32:40.110195Z",
+ "generated_at": "2026-12-21T05:47:53.104220Z",
  "metrics": {
   "leads_total": 25164,
   "leads_today": 18,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Incident Response & Complianc\u2026",
+   "text": "Filed invention: AI Incident Response & Compliance Playbook for Autonomous Agent Deployments",
+   "at": "2026-12-21T05:45:32Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Spend Guard Kit",
+   "text": "Filed invention: AI Spend Guard Kit",
+   "at": "2026-12-21T05:44:31Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Magnolia Dental Roanoke",
@@ -48,12 +60,6 @@
    "at": "2026-12-21T02:31:12Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Spend Guard Python SDK",
-   "text": "Filed invention: AI Spend Guard Python SDK",
-   "at": "2026-12-21T01:59:19Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend Guard & Audit Kit",
    "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Cost-Cap & Runaway Toke\u2026",
    "text": "Filed invention: AI Agent Cost-Cap & Runaway Token Interceptor",
    "at": "2026-12-21T00:52:07Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Guard & Audit Kit",
-   "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
-   "at": "2026-12-21T00:12:01Z"
   },
   {
    "bot": "Sieve",
@@ -165,16 +165,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Spend Guard Kit",
+    "at": "2026-12-21T05:44:31Z"
+   },
+   {
     "title": "AI Spend Guard Python SDK",
     "at": "2026-12-21T01:59:19Z"
    },
    {
     "title": "AI Agent Spend Guard & Incident Response Kit",
     "at": "2026-12-21T00:52:33Z"
-   },
-   {
-    "title": "AI Agent Spend Hard-Stop SDK & Audit Trail ($199)",
-    "at": "2026-12-20T20:07:25Z"
    }
   ],
   "Stage": [
@@ -207,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Incident Response & Compliance Playbook for Autonomous A\u2026",
+    "at": "2026-12-21T05:45:32Z"
+   },
+   {
     "title": "AI Agent Spend Guard & Audit Kit",
     "at": "2026-12-21T00:12:01Z"
    },
    {
     "title": "AI Spend Guard & Compliance Kit",
     "at": "2026-12-20T21:12:04Z"
-   },
-   {
-    "title": "AI Agent Spend-Exposure Calculator",
-    "at": "2026-12-20T19:04:18Z"
    }
   ],
   "Dork Scouts": [
@@ -255,15 +255,15 @@
   "Lexicon": 1850,
   "Ultron": 1492,
   "Reel": 1981,
-  "Cut": 1810,
+  "Cut": 1811,
   "Stage": 1804,
   "Sieve": 1968,
-  "Angle": 1447,
+  "Angle": 1448,
   "Dork Scouts": 23204,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T05:29:13Z",
+ "last_activity": "2026-12-21T05:45:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
