@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-20T23:56:49.908646Z",
+ "generated_at": "2026-12-21T00:11:59.830155Z",
  "metrics": {
   "leads_total": 25146,
-  "leads_today": 31,
+  "leads_today": 0,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
@@ -76,12 +76,6 @@
    "label": "Filed: The Autonomous Compliance Sentin\u2026",
    "text": "Filed invention: The Autonomous Compliance Sentinel",
    "at": "2026-12-20T17:01:23Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261220-020",
-   "text": "Filed lead brief LD-20261220-020",
-   "at": "2026-12-20T16:39:38.850329Z"
   },
   {
    "bot": "ChatGPT",
@@ -258,20 +252,6 @@
     "title": "Pitch to toolinsidr.com",
     "at": "2026-12-15T14:41:40.414398Z"
    }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261220-020",
-    "at": "2026-12-20T16:39:38.850329Z"
-   },
-   {
-    "title": "Brief LD-20261220-019",
-    "at": "2026-12-20T16:39:38.850329Z"
-   },
-   {
-    "title": "Brief LD-20261220-018",
-    "at": "2026-12-20T16:39:38.850329Z"
-   }
   ]
  },
  "totals": {
@@ -284,7 +264,7 @@
   "Cut": 1808,
   "Stage": 1803,
   "Sieve": 1968,
-  "Angle": 1446,
+  "Angle": 1447,
   "Dork Scouts": 23192,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
