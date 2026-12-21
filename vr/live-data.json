@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T16:02:48.944585Z",
+ "generated_at": "2026-12-21T16:17:59.182665Z",
  "metrics": {
   "leads_total": 25195,
   "leads_today": 44,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Production Billing Spike Eme\u2026",
+   "text": "Filed invention: LLM Production Billing Spike Emergency Containment Playbook",
+   "at": "2026-12-21T16:11:49Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Emergency API Spend Circuit\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: LLM Token Cost Overrun Incident\u2026",
    "text": "Filed invention: LLM Token Cost Overrun Incident Response & Post\u2011Mortem Kit",
    "at": "2026-12-21T15:04:49Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Cost Overrun & Post-Mortem I\u2026",
-   "text": "Filed invention: LLM Cost Overrun & Post-Mortem Incident Kit",
-   "at": "2026-12-21T15:04:40Z"
   },
   {
    "bot": "Jarvis",
@@ -141,16 +141,16 @@
   ],
   "Lexicon": [
    {
+    "title": "LLM Production Billing Spike Emergency Containment Playbook",
+    "at": "2026-12-21T16:11:49Z"
+   },
+   {
     "title": "LLM Cost Overrun & Post-Mortem Incident Kit",
     "at": "2026-12-21T15:04:40Z"
    },
    {
     "title": "Agent Incident Response & Forensic Audit Kit",
     "at": "2026-12-21T13:01:52Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for Multi-Agent Deployments (\u2026",
-    "at": "2026-12-21T03:12:46Z"
    }
   ],
   "Ultron": [
@@ -284,7 +284,7 @@
   "Puck": 1869,
   "Forge": 2174,
   "Vesper": 1862,
-  "Lexicon": 1852,
+  "Lexicon": 1853,
   "Ultron": 1493,
   "Reel": 1990,
   "Cut": 1817,
@@ -295,7 +295,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T15:38:56Z",
+ "last_activity": "2026-12-21T16:11:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
