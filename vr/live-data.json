@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T12:29:05.384160Z",
+ "generated_at": "2026-12-21T12:44:15.603417Z",
  "metrics": {
   "leads_total": 25190,
   "leads_today": 44,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Transparency & Risk Cl\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Risk Classification Kit",
+   "at": "2026-12-21T12:30:31Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM API Budget Sentinel & Kill-S\u2026",
+   "text": "Filed invention: LLM API Budget Sentinel & Kill-Switch SDK",
+   "at": "2026-12-21T12:30:14Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Kill-Switch SDK & Au\u2026",
+   "text": "Filed invention: Agent Spend Kill-Switch SDK & Audit Kit",
+   "at": "2026-12-21T12:30:10Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent API Cost Overrun & Anom\u2026",
@@ -42,18 +60,6 @@
    "at": "2026-12-21T11:51:17Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: LLM Token-Runaway Incident Post-\u2026",
-   "text": "Filed invention: LLM Token-Runaway Incident Post-Mortem Template Kit",
-   "at": "2026-12-21T11:30:47Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend & Circuit Breaker\u2026",
-   "text": "Filed invention: AI Agent Spend & Circuit Breaker Incident Playbook",
-   "at": "2026-12-21T11:30:29Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Tabor Roofing & Exteriors",
    "text": "Filed lead: Tabor Roofing & Exteriors",
@@ -64,12 +70,6 @@
    "label": "Filed: Multi-Agent LLM Token-Runaway &\u2026",
    "text": "Filed invention: Multi-Agent LLM Token-Runaway & Cost Circuit Breaker Middleware",
    "at": "2026-12-21T10:59:24Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Bundle",
-   "at": "2026-12-21T10:28:02Z"
   },
   {
    "bot": "Ultron",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Kill-Switch SDK & Audit Kit",
+    "at": "2026-12-21T12:30:10Z"
+   },
+   {
     "title": "AI Agent Spend & Circuit Breaker Incident Playbook",
     "at": "2026-12-21T11:30:29Z"
    },
    {
     "title": "Production AI Agent Kill-Switch & Automated Circuit Breaker\u2026",
     "at": "2026-12-21T10:27:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Runaway Token Control Kit",
-    "at": "2026-12-21T09:31:22Z"
    }
   ],
   "Cut": [
+   {
+    "title": "LLM API Budget Sentinel & Kill-Switch SDK",
+    "at": "2026-12-21T12:30:14Z"
+   },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Bu\u2026",
     "at": "2026-12-21T10:28:02Z"
@@ -183,10 +187,6 @@
    {
     "title": "Autonomous AI Agent Cost & Runaway Token Control Kit",
     "at": "2026-12-21T09:31:29Z"
-   },
-   {
-    "title": "Autonomous Agent Token & Cost Overrun Prevention Kit",
-    "at": "2026-12-21T08:28:55Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Transparency & Risk Classification Kit",
+    "at": "2026-12-21T12:30:31Z"
+   },
+   {
     "title": "LLM Token-Runaway Incident Post-Mortem Template Kit",
     "at": "2026-12-21T11:30:47Z"
    },
    {
     "title": "Enterprise AI Agent Cost & Runaway Token Control Kit",
     "at": "2026-12-21T10:28:27Z"
-   },
-   {
-    "title": "Production AI Agent Runaway Spend Circuit Breaker Kit",
-    "at": "2026-12-21T09:31:55Z"
    }
   ],
   "Dork Scouts": [
@@ -266,16 +266,16 @@
   "Vesper": 1860,
   "Lexicon": 1850,
   "Ultron": 1493,
-  "Reel": 1985,
-  "Cut": 1814,
+  "Reel": 1986,
+  "Cut": 1815,
   "Stage": 1807,
   "Sieve": 1973,
-  "Angle": 1451,
+  "Angle": 1452,
   "Dork Scouts": 23216,
   "Jarvis": 1260,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T12:01:40Z",
+ "last_activity": "2026-12-21T12:30:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
