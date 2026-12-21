@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T05:17:30.067950Z",
+ "generated_at": "2026-12-21T05:32:40.110195Z",
  "metrics": {
-  "leads_total": 25152,
-  "leads_today": 6,
+  "leads_total": 25164,
+  "leads_today": 18,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Magnolia Dental Roanoke",
+   "text": "Filed lead: Magnolia Dental Roanoke",
+   "at": "2026-12-21T05:29:13Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend Guard & Audit Kit",
    "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
    "at": "2026-12-21T00:12:01Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Nellis Family Dentistry",
-   "text": "Filed lead: Nellis Family Dentistry",
-   "at": "2026-12-20T23:27:10Z"
   },
   {
    "bot": "Sieve",
@@ -221,16 +221,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Holliday Heating + Cooling + Electric",
-    "at": "2026-12-20T23:27:10Z"
+    "title": "Lead: Mosher Trucking & Excavating LLC",
+    "at": "2026-12-21T05:29:13Z"
    },
    {
-    "title": "Lead: Des Moines Radon Pros",
-    "at": "2026-12-20T23:27:10Z"
+    "title": "Lead: Brown Plumbing & Heating",
+    "at": "2026-12-21T05:29:13Z"
    },
    {
-    "title": "Lead: Running Water Plumbing LLC",
-    "at": "2026-12-20T23:27:10Z"
+    "title": "Lead: A&M Autos",
+    "at": "2026-12-21T05:29:13Z"
    }
   ],
   "Jarvis": [
@@ -259,11 +259,11 @@
   "Stage": 1804,
   "Sieve": 1968,
   "Angle": 1447,
-  "Dork Scouts": 23192,
+  "Dork Scouts": 23204,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T05:09:39.000Z",
+ "last_activity": "2026-12-21T05:29:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
