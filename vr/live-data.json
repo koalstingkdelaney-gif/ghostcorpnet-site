@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T19:50:19.123071Z",
+ "generated_at": "2026-12-21T20:05:31.807463Z",
  "metrics": {
   "leads_total": 25212,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Kill Switch Kit",
+   "text": "Filed invention: Agent Spend Kill Switch Kit",
+   "at": "2026-12-21T20:03:06Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Cost Overrun Incident Respon\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Autonomous Ledger Sentinel",
    "text": "Filed invention: Autonomous Ledger Sentinel",
    "at": "2026-12-21T18:47:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Governance & Comp\u2026",
-   "text": "Filed invention: AI Agent Spend Governance & Compliance Kit",
-   "at": "2026-12-21T17:51:07Z"
   },
   {
    "bot": "Dork Scouts",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Kill Switch Kit",
+    "at": "2026-12-21T20:03:06Z"
+   },
+   {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-21T17:51:07Z"
    },
    {
     "title": "LLM Cost-Spike Incident Response Playbook",
     "at": "2026-12-21T16:47:40Z"
-   },
-   {
-    "title": "LLM Cost Overrun Incident Response & Post-Mortem Kit",
-    "at": "2026-12-21T15:38:33Z"
    }
   ],
   "Cut": [
@@ -280,7 +280,7 @@
   "Vesper": 1863,
   "Lexicon": 1855,
   "Ultron": 1494,
-  "Reel": 1992,
+  "Reel": 1993,
   "Cut": 1819,
   "Stage": 1811,
   "Sieve": 1978,
@@ -289,7 +289,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T19:29:16Z",
+ "last_activity": "2026-12-21T20:03:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
