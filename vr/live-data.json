@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T19:19:53.506604Z",
+ "generated_at": "2026-12-21T19:35:05.024047Z",
  "metrics": {
   "leads_total": 25212,
   "leads_today": 56,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Cost Overrun Incident Respon\u2026",
+   "text": "Filed invention: LLM Cost Overrun Incident Response Kit",
+   "at": "2026-12-21T19:29:16Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Spend Kill Switch Script",
+   "text": "Filed invention: Agent Spend Kill Switch Script",
+   "at": "2026-12-21T19:25:53Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Audit Playbook",
+   "text": "Filed invention: Agent Spend Audit Playbook",
+   "at": "2026-12-21T19:25:12Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Agent Spend Kill Switch Script",
@@ -36,12 +54,6 @@
    "at": "2026-12-21T17:28:23Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: LLM Spend Monitoring & Alert Das\u2026",
-   "text": "Filed invention: LLM Spend Monitoring & Alert Dashboard",
-   "at": "2026-12-21T17:20:07Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent EU Compliance Risk Calc\u2026",
    "text": "Filed invention: AI Agent EU Compliance Risk Calculator",
@@ -60,12 +72,6 @@
    "at": "2026-12-21T17:19:01Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Agent Governance & Audit Doc\u2026",
-   "text": "Filed invention: LLM Agent Governance & Audit Documentation Suite",
-   "at": "2026-12-21T17:18:52Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: LLM Emergency API Spend Circuit\u2026",
    "text": "Filed invention: LLM Emergency API Spend Circuit Breaker & Post-Mortem Playbook",
@@ -82,16 +88,14 @@
    "label": "Filed brief LD-20261221-030",
    "text": "Filed lead brief LD-20261221-030",
    "at": "2026-12-21T14:18:45.370383Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Budget Sandbox &\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget Sandbox & Simulation Kit",
-   "at": "2026-12-21T14:04:20Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent Spend Audit Playbook",
+    "at": "2026-12-21T19:25:12Z"
+   },
    {
     "title": "Multi-Agent LLM Budget Sandbox & Simulation Kit",
     "at": "2026-12-21T14:04:20Z"
@@ -99,10 +103,6 @@
    {
     "title": "Multi-Agent LLM Budget & Rate-Limit Guard Kit",
     "at": "2026-12-21T12:01:01Z"
-   },
-   {
-    "title": "Multi-Tenant AI API Cost Attribution & Rebill Playbook",
-    "at": "2026-12-21T10:02:11Z"
    }
   ],
   "Forge": [
@@ -135,16 +135,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Spend Kill Switch Script",
+    "at": "2026-12-21T19:25:53Z"
+   },
+   {
     "title": "LLM Agent Governance & Audit Documentation Suite",
     "at": "2026-12-21T17:18:52Z"
    },
    {
     "title": "LLM Production Billing Spike Emergency Containment Playbook",
     "at": "2026-12-21T16:11:49Z"
-   },
-   {
-    "title": "LLM Cost Overrun & Post-Mortem Incident Kit",
-    "at": "2026-12-21T15:04:40Z"
    }
   ],
   "Ultron": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Cost Overrun Incident Response Kit",
+    "at": "2026-12-21T19:29:16Z"
+   },
+   {
     "title": "LLM Spend Monitoring & Alert Dashboard",
     "at": "2026-12-21T17:20:07Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Kit",
     "at": "2026-12-21T15:05:51Z"
-   },
-   {
-    "title": "Agent Spend Forensics & EU AI Act Audit Trail Kit",
-    "at": "2026-12-21T14:06:16Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1869,
+  "Puck": 1870,
   "Forge": 2175,
   "Vesper": 1863,
-  "Lexicon": 1854,
+  "Lexicon": 1855,
   "Ultron": 1494,
   "Reel": 1992,
   "Cut": 1819,
   "Stage": 1811,
-  "Sieve": 1977,
+  "Sieve": 1978,
   "Angle": 1455,
   "Dork Scouts": 23228,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T18:53:22Z",
+ "last_activity": "2026-12-21T19:29:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
