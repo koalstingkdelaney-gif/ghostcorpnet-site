@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T17:16:29.688226Z",
+ "generated_at": "2026-12-21T17:31:38.703618Z",
  "metrics": {
-  "leads_total": 25200,
-  "leads_today": 44,
+  "leads_total": 25212,
+  "leads_today": 56,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1288,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Louisville Jerky Company",
+   "text": "Filed lead: Louisville Jerky Company",
+   "at": "2026-12-21T17:28:23Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Spend Monitoring & Alert Das\u2026",
+   "text": "Filed invention: LLM Spend Monitoring & Alert Dashboard",
+   "at": "2026-12-21T17:20:07Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent EU Compliance Risk Calc\u2026",
+   "text": "Filed invention: AI Agent EU Compliance Risk Calculator",
+   "at": "2026-12-21T17:19:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 14 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Technical Documentation Checklist",
+   "at": "2026-12-21T17:19:05Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend Governance & Comp\u2026",
+   "text": "Filed invention: AI Agent Spend Governance & Compliance Kit",
+   "at": "2026-12-21T17:19:01Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent Governance & Audit Doc\u2026",
+   "text": "Filed invention: LLM Agent Governance & Audit Documentation Suite",
+   "at": "2026-12-21T17:18:52Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Governor & Kill-S\u2026",
@@ -24,46 +60,16 @@
    "at": "2026-12-21T16:47:40Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Production Billing Spike Eme\u2026",
-   "text": "Filed invention: LLM Production Billing Spike Emergency Containment Playbook",
-   "at": "2026-12-21T16:11:49Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: LLM Emergency API Spend Circuit\u2026",
    "text": "Filed invention: LLM Emergency API Spend Circuit Breaker & Post-Mortem Playbook",
    "at": "2026-12-21T15:38:56Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Guard Kit",
-   "at": "2026-12-21T15:05:51Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act High-Risk System Docum\u2026",
-   "text": "Filed invention: EU AI Act High-Risk System Documentation Kit",
-   "at": "2026-12-21T15:05:05Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM Token Cost Overrun Incident\u2026",
-   "text": "Filed invention: LLM Token Cost Overrun Incident Response & Post\u2011Mortem Kit",
-   "at": "2026-12-21T15:04:49Z"
-  },
-  {
    "bot": "Jarvis",
    "label": "Sent pitch to aivalley.ai",
    "text": "Sent pitch to aivalley.ai",
    "at": "2026-12-21T14:41:31.954535Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Compliance Incident Response\u2026",
-   "text": "Filed invention: AI Compliance Incident Response Kit for Enterprise Teams",
-   "at": "2026-12-21T14:33:58Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -76,12 +82,6 @@
    "label": "Filed: Multi-Agent LLM Budget Sandbox &\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget Sandbox & Simulation Kit",
    "at": "2026-12-21T14:04:20Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Tabor Roofing & Exteriors",
-   "text": "Filed lead: Tabor Roofing & Exteriors",
-   "at": "2026-12-21T11:27:37Z"
   },
   {
    "bot": "Ultron",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Spend Governance & Compliance Kit",
+    "at": "2026-12-21T17:19:01Z"
+   },
+   {
     "title": "LLM Token Cost Overrun Incident Response & Post\u2011Mortem Kit",
     "at": "2026-12-21T15:04:49Z"
    },
    {
     "title": "LLM Automated Circuit-Breaker & Cost Quarantine Kit",
     "at": "2026-12-21T14:04:48Z"
-   },
-   {
-    "title": "AI Agent Prompt Injection Incident Audit & Remediation Kit",
-    "at": "2026-12-21T12:01:17Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 14 Technical Documentation Checklist",
+    "at": "2026-12-21T17:19:05Z"
+   },
    {
     "title": "EU AI Act High-Risk System Documentation Kit",
     "at": "2026-12-21T15:05:05Z"
@@ -127,13 +131,13 @@
    {
     "title": "LLM Cost Overrun Incident Response & Post-Mortem Playbook",
     "at": "2026-12-21T14:05:06Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Compliance & Automated Log-Retention K\u2026",
-    "at": "2026-12-21T12:01:25Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Agent Governance & Audit Documentation Suite",
+    "at": "2026-12-21T17:18:52Z"
+   },
    {
     "title": "LLM Production Billing Spike Emergency Containment Playbook",
     "at": "2026-12-21T16:11:49Z"
@@ -141,10 +145,6 @@
    {
     "title": "LLM Cost Overrun & Post-Mortem Incident Kit",
     "at": "2026-12-21T15:04:40Z"
-   },
-   {
-    "title": "Agent Incident Response & Forensic Audit Kit",
-    "at": "2026-12-21T13:01:52Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent EU Compliance Risk Calculator",
+    "at": "2026-12-21T17:19:31Z"
+   },
+   {
     "title": "AI Compliance Incident Response Kit for Enterprise Teams",
     "at": "2026-12-21T14:33:58Z"
    },
    {
     "title": "LLM Token Cost Surge Response Playbook",
     "at": "2026-12-21T14:05:50Z"
-   },
-   {
-    "title": "LLM Cost Overrun Forensic Audit Playbook",
-    "at": "2026-12-21T13:02:52Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Spend Monitoring & Alert Dashboard",
+    "at": "2026-12-21T17:20:07Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Kit",
     "at": "2026-12-21T15:05:51Z"
@@ -211,10 +215,6 @@
    {
     "title": "Agent Spend Forensics & EU AI Act Audit Trail Kit",
     "at": "2026-12-21T14:06:16Z"
-   },
-   {
-    "title": "LLM API Spend Governance & Forensic Audit Bundle",
-    "at": "2026-12-21T13:03:00Z"
    }
   ],
   "Angle": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Twin Ports Custom Climate",
-    "at": "2026-12-21T11:27:37Z"
+    "title": "Lead: BEEST Snacks",
+    "at": "2026-12-21T17:28:23Z"
    },
    {
-    "title": "Lead: Rochester Drain Rite",
-    "at": "2026-12-21T11:27:37Z"
+    "title": "Lead: Louisville Jerky Company",
+    "at": "2026-12-21T17:28:23Z"
    },
    {
-    "title": "Lead: H&H Fencing and Landscape Solutions",
-    "at": "2026-12-21T11:27:37Z"
+    "title": "Lead: Beardsage Grooming Co.",
+    "at": "2026-12-21T17:27:40Z"
    }
   ],
   "Jarvis": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1869,
-  "Forge": 2174,
-  "Vesper": 1862,
-  "Lexicon": 1853,
+  "Forge": 2175,
+  "Vesper": 1863,
+  "Lexicon": 1854,
   "Ultron": 1493,
   "Reel": 1991,
   "Cut": 1818,
-  "Stage": 1810,
-  "Sieve": 1976,
+  "Stage": 1811,
+  "Sieve": 1977,
   "Angle": 1455,
-  "Dork Scouts": 23216,
+  "Dork Scouts": 23228,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T16:47:45Z",
+ "last_activity": "2026-12-21T17:28:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
