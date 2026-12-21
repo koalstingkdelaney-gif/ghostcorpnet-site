@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T01:45:51.840373Z",
+ "generated_at": "2026-12-21T02:01:00.488434Z",
  "metrics": {
   "leads_total": 25146,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Cut",
+   "label": "Filed: AI Spend Guard Python SDK",
+   "text": "Filed invention: AI Spend Guard Python SDK",
+   "at": "2026-12-21T01:59:19Z"
+  },
+  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend Guard & Audit Kit",
    "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
    "at": "2026-12-21T01:25:24Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend Guard & Incident\u2026",
-   "text": "Filed invention: AI Agent Spend Guard & Incident Response Kit",
-   "at": "2026-12-21T00:52:33Z"
   },
   {
    "bot": "Reel",
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Spend Guard Python SDK",
+    "at": "2026-12-21T01:59:19Z"
+   },
+   {
     "title": "AI Agent Spend Guard & Incident Response Kit",
     "at": "2026-12-21T00:52:33Z"
    },
    {
     "title": "AI Agent Spend Hard-Stop SDK & Audit Trail ($199)",
     "at": "2026-12-20T20:07:25Z"
-   },
-   {
-    "title": "AI Agent Spend-Exposure Calculator",
-    "at": "2026-12-20T19:04:07Z"
    }
   ],
   "Stage": [
@@ -261,7 +261,7 @@
   "Lexicon": 1848,
   "Ultron": 1492,
   "Reel": 1981,
-  "Cut": 1809,
+  "Cut": 1810,
   "Stage": 1803,
   "Sieve": 1968,
   "Angle": 1447,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T01:25:24Z",
+ "last_activity": "2026-12-21T01:59:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
