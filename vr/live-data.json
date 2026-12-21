@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T12:59:26.553084Z",
+ "generated_at": "2026-12-21T13:14:39.115295Z",
  "metrics": {
   "leads_total": 25190,
   "leads_today": 44,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261221-018",
+   "text": "Filed lead brief LD-20261221-018",
+   "at": "2026-12-21T13:07:38.210664Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM API Spend Governance & Foren\u2026",
+   "text": "Filed invention: LLM API Spend Governance & Forensic Audit Bundle",
+   "at": "2026-12-21T13:03:00Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Cost Overrun Forensic Audit\u2026",
+   "text": "Filed invention: LLM Cost Overrun Forensic Audit Playbook",
+   "at": "2026-12-21T13:02:52Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Incident Response & Forens\u2026",
+   "text": "Filed invention: Agent Incident Response & Forensic Audit Kit",
+   "at": "2026-12-21T13:01:52Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Transparency & Risk Cl\u2026",
@@ -28,12 +52,6 @@
    "label": "Filed: Agent Spend Kill-Switch SDK & Au\u2026",
    "text": "Filed invention: Agent Spend Kill-Switch SDK & Audit Kit",
    "at": "2026-12-21T12:30:10Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent API Cost Overrun & Anom\u2026",
-   "text": "Filed invention: AI Agent API Cost Overrun & Anomaly Detection Audit Kit",
-   "at": "2026-12-21T12:01:40Z"
   },
   {
    "bot": "Vesper",
@@ -66,12 +84,6 @@
    "at": "2026-12-21T11:27:37Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Token-Runaway &\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token-Runaway & Cost Circuit Breaker Middleware",
-   "at": "2026-12-21T10:59:24Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: AI Spend Guard & Hard Kill\u2011Switc\u2026",
    "text": "Filed invention: AI Spend Guard & Hard Kill\u2011Switch SDK",
@@ -82,12 +94,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-21T05:09:39.000Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for Multi-Agent Deployments ($249)",
-   "at": "2026-12-21T03:12:46Z"
   }
  ],
  "outputs": {
@@ -135,16 +141,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Incident Response & Forensic Audit Kit",
+    "at": "2026-12-21T13:01:52Z"
+   },
+   {
     "title": "AI Incident Response Playbook for Multi-Agent Deployments (\u2026",
     "at": "2026-12-21T03:12:46Z"
    },
    {
     "title": "AI Spend Guard Python SDK",
     "at": "2026-12-21T02:31:42Z"
-   },
-   {
-    "title": "EU AI Act Article 50: Mandatory Disclosure & Incident Repor\u2026",
-    "at": "2026-12-20T19:34:38Z"
    }
   ],
   "Ultron": [
@@ -191,19 +197,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Cost Overrun Forensic Audit Playbook",
+    "at": "2026-12-21T13:02:52Z"
+   },
+   {
     "title": "Multi-Agent LLM Token-Runaway & Cost Circuit Breaker Middle\u2026",
     "at": "2026-12-21T10:59:24Z"
    },
    {
     "title": "Autonomous Agent Access Control & Permission Boundary Kit",
     "at": "2026-12-21T09:00:18Z"
-   },
-   {
-    "title": "AI Incident Response & Compliance Playbook for Autonomous A\u2026",
-    "at": "2026-12-21T06:19:56Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM API Spend Governance & Forensic Audit Bundle",
+    "at": "2026-12-21T13:03:00Z"
+   },
    {
     "title": "AI Agent API Cost Overrun & Anomaly Detection Audit Kit",
     "at": "2026-12-21T12:01:40Z"
@@ -211,10 +221,6 @@
    {
     "title": "EU AI Act Article 50 Watermarking & Disclosure Compliance K\u2026",
     "at": "2026-12-21T10:59:29Z"
-   },
-   {
-    "title": "Production AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
-    "at": "2026-12-21T10:03:03Z"
    }
   ],
   "Angle": [
@@ -258,24 +264,38 @@
     "title": "Pitch to pushbuild.com",
     "at": "2026-12-16T00:06:05.740082Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261221-018",
+    "at": "2026-12-21T13:07:38.210664Z"
+   },
+   {
+    "title": "Brief LD-20261221-017",
+    "at": "2026-12-21T13:07:38.210664Z"
+   },
+   {
+    "title": "Brief LD-20261221-016",
+    "at": "2026-12-21T13:07:38.210664Z"
+   }
   ]
  },
  "totals": {
   "Puck": 1868,
   "Forge": 2172,
   "Vesper": 1860,
-  "Lexicon": 1850,
+  "Lexicon": 1851,
   "Ultron": 1493,
   "Reel": 1986,
   "Cut": 1815,
-  "Stage": 1807,
-  "Sieve": 1973,
+  "Stage": 1808,
+  "Sieve": 1974,
   "Angle": 1452,
   "Dork Scouts": 23216,
   "Jarvis": 1260,
-  "Google Geek Crew": 1504
+  "Google Geek Crew": 1523
  },
- "last_activity": "2026-12-21T12:30:31Z",
+ "last_activity": "2026-12-21T13:07:38.210664Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
