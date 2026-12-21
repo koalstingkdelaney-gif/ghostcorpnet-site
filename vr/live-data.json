@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T16:46:10.773677Z",
+ "generated_at": "2026-12-21T17:01:20.774879Z",
  "metrics": {
   "leads_total": 25200,
   "leads_today": 44,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Governor & Kill-S\u2026",
+   "text": "Filed invention: AI Agent Spend Governor & Kill-Switch Toolkit",
+   "at": "2026-12-21T16:47:45Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Cost-Spike Incident Response\u2026",
+   "text": "Filed invention: LLM Cost-Spike Incident Response Playbook",
+   "at": "2026-12-21T16:47:40Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: LLM Production Billing Spike Eme\u2026",
    "text": "Filed invention: LLM Production Billing Spike Emergency Containment Playbook",
@@ -22,12 +34,6 @@
    "label": "Filed: LLM Emergency API Spend Circuit\u2026",
    "text": "Filed invention: LLM Emergency API Spend Circuit Breaker & Post-Mortem Playbook",
    "at": "2026-12-21T15:38:56Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Cost Overrun Incident Respon\u2026",
-   "text": "Filed invention: LLM Cost Overrun Incident Response & Post-Mortem Kit",
-   "at": "2026-12-21T15:38:33Z"
   },
   {
    "bot": "Sieve",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Compliance Incident Response\u2026",
    "text": "Filed invention: AI Compliance Incident Response Kit for Enterprise Teams",
    "at": "2026-12-21T14:33:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Permission G\u2026",
-   "text": "Filed invention: Autonomous AI Agent Permission Guard & Scopes Audit Kit",
-   "at": "2026-12-21T14:33:38Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -169,19 +169,23 @@
   ],
   "Reel": [
    {
+    "title": "LLM Cost-Spike Incident Response Playbook",
+    "at": "2026-12-21T16:47:40Z"
+   },
+   {
     "title": "LLM Cost Overrun Incident Response & Post-Mortem Kit",
     "at": "2026-12-21T15:38:33Z"
    },
    {
     "title": "LLM Cost Overrun Incident Response & Post-Mortem Kit",
     "at": "2026-12-21T14:33:26Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Compliance Kit",
-    "at": "2026-12-21T14:33:22Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Spend Governor & Kill-Switch Toolkit",
+    "at": "2026-12-21T16:47:45Z"
+   },
    {
     "title": "Autonomous AI Agent Permission Guard & Scopes Audit Kit",
     "at": "2026-12-21T14:33:38Z"
@@ -189,10 +193,6 @@
    {
     "title": "Autonomous AI Agent Permission Boundary & IAM Audit Kit",
     "at": "2026-12-21T13:33:51Z"
-   },
-   {
-    "title": "LLM API Budget Sentinel & Kill-Switch SDK",
-    "at": "2026-12-21T12:30:14Z"
    }
   ],
   "Stage": [
@@ -286,8 +286,8 @@
   "Vesper": 1862,
   "Lexicon": 1853,
   "Ultron": 1493,
-  "Reel": 1990,
-  "Cut": 1817,
+  "Reel": 1991,
+  "Cut": 1818,
   "Stage": 1810,
   "Sieve": 1976,
   "Angle": 1455,
@@ -295,7 +295,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T16:11:49Z",
+ "last_activity": "2026-12-21T16:47:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
