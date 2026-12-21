@@ -1,21 +1,39 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T11:27:16.540966Z",
+ "generated_at": "2026-12-21T11:42:27.512530Z",
  "metrics": {
-  "leads_total": 25184,
-  "leads_today": 38,
+  "leads_total": 25190,
+  "leads_today": 44,
   "ideas_built": 452,
   "ideas_total": 613,
-  "outreach_sent_total": 1258,
-  "outreach_sent_today": 0,
+  "outreach_sent_total": 1259,
+  "outreach_sent_today": 1,
   "micro_drafts_total": 1571
  },
  "recent": [
   {
+   "bot": "Jarvis",
+   "label": "Sent pitch to openrouter.ai",
+   "text": "Sent pitch to openrouter.ai",
+   "at": "2026-12-21T11:41:19Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Token-Runaway Incident Post-\u2026",
+   "text": "Filed invention: LLM Token-Runaway Incident Post-Mortem Template Kit",
+   "at": "2026-12-21T11:30:47Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend & Circuit Breaker\u2026",
+   "text": "Filed invention: AI Agent Spend & Circuit Breaker Incident Playbook",
+   "at": "2026-12-21T11:30:29Z"
+  },
+  {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Dragon Girl Tea",
-   "text": "Filed lead: Dragon Girl Tea",
-   "at": "2026-12-21T11:27:09Z"
+   "label": "Filed lead: Tabor Roofing & Exteriors",
+   "text": "Filed lead: Tabor Roofing & Exteriors",
+   "at": "2026-12-21T11:27:37Z"
   },
   {
    "bot": "Sieve",
@@ -36,22 +54,10 @@
    "at": "2026-12-21T10:59:05Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Enterprise AI Agent Cost & Runaw\u2026",
-   "text": "Filed invention: Enterprise AI Agent Cost & Runaway Token Control Kit",
-   "at": "2026-12-21T10:28:27Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Bundle",
    "at": "2026-12-21T10:28:02Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Kill-Switch\u2026",
-   "text": "Filed invention: Production AI Agent Kill-Switch & Automated Circuit Breaker SDK",
-   "at": "2026-12-21T10:27:53Z"
   },
   {
    "bot": "Forge",
@@ -157,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend & Circuit Breaker Incident Playbook",
+    "at": "2026-12-21T11:30:29Z"
+   },
+   {
     "title": "Production AI Agent Kill-Switch & Automated Circuit Breaker\u2026",
     "at": "2026-12-21T10:27:53Z"
    },
    {
     "title": "Autonomous AI Agent Cost & Runaway Token Control Kit",
     "at": "2026-12-21T09:31:22Z"
-   },
-   {
-    "title": "Autonomous Agent Spend & Rate-Limit Governor Kit",
-    "at": "2026-12-21T08:28:48Z"
    }
   ],
   "Cut": [
@@ -213,33 +219,37 @@
   ],
   "Angle": [
    {
+    "title": "LLM Token-Runaway Incident Post-Mortem Template Kit",
+    "at": "2026-12-21T11:30:47Z"
+   },
+   {
     "title": "Enterprise AI Agent Cost & Runaway Token Control Kit",
     "at": "2026-12-21T10:28:27Z"
    },
    {
     "title": "Production AI Agent Runaway Spend Circuit Breaker Kit",
     "at": "2026-12-21T09:31:55Z"
-   },
-   {
-    "title": "AI Incident Response & Compliance Playbook for Autonomous A\u2026",
-    "at": "2026-12-21T05:45:32Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Attri",
-    "at": "2026-12-21T11:27:09Z"
+    "title": "Lead: Twin Ports Custom Climate",
+    "at": "2026-12-21T11:27:37Z"
    },
    {
-    "title": "Lead: Surf's Up Social",
-    "at": "2026-12-21T11:27:09Z"
+    "title": "Lead: Rochester Drain Rite",
+    "at": "2026-12-21T11:27:37Z"
    },
    {
-    "title": "Lead: Mind Studio",
-    "at": "2026-12-21T11:27:09Z"
+    "title": "Lead: H&H Fencing and Landscape Solutions",
+    "at": "2026-12-21T11:27:37Z"
    }
   ],
   "Jarvis": [
+   {
+    "title": "Pitch to openrouter.ai",
+    "at": "2026-12-21T11:41:19Z"
+   },
    {
     "title": "Pitch to pushbuild.com",
     "at": "2026-12-16T00:06:05.740082Z"
@@ -247,10 +257,6 @@
    {
     "title": "Pitch to growphile.com",
     "at": "2026-12-16T00:05:59.189185Z"
-   },
-   {
-    "title": "Pitch to toolinsidr.com",
-    "at": "2026-12-15T14:41:40.414398Z"
    }
   ]
  },
@@ -260,16 +266,16 @@
   "Vesper": 1859,
   "Lexicon": 1850,
   "Ultron": 1493,
-  "Reel": 1984,
+  "Reel": 1985,
   "Cut": 1814,
   "Stage": 1807,
   "Sieve": 1972,
-  "Angle": 1450,
-  "Dork Scouts": 23210,
-  "Jarvis": 1258,
+  "Angle": 1451,
+  "Dork Scouts": 23216,
+  "Jarvis": 1259,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T11:27:09Z",
+ "last_activity": "2026-12-21T11:41:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
