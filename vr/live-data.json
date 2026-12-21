@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T00:11:59.830155Z",
+ "generated_at": "2026-12-21T00:14:50.997250Z",
  "metrics": {
   "leads_total": 25146,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend Guard & Audit Kit",
+   "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
+   "at": "2026-12-21T00:12:01Z"
+  },
+  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Nellis Family Dentistry",
    "text": "Filed lead: Nellis Family Dentistry",
    "at": "2026-12-20T23:27:10Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Spend Guard & Compliance Kit",
-   "text": "Filed invention: AI Spend Guard & Compliance Kit",
-   "at": "2026-12-20T21:12:04Z"
   },
   {
    "bot": "Cut",
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend Guard & Audit Kit",
+    "at": "2026-12-21T00:12:01Z"
+   },
+   {
     "title": "AI Spend Guard & Compliance Kit",
     "at": "2026-12-20T21:12:04Z"
    },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-20T19:04:18Z"
-   },
-   {
-    "title": "AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
-    "at": "2026-12-20T18:03:38Z"
    }
   ],
   "Dork Scouts": [
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-20T23:27:10Z",
+ "last_activity": "2026-12-21T00:12:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
