@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T07:58:46.437486Z",
+ "generated_at": "2026-12-21T08:13:55.784959Z",
  "metrics": {
   "leads_total": 25164,
   "leads_today": 18,
@@ -13,9 +13,27 @@
  "recent": [
   {
    "bot": "Sieve",
-   "label": "Filed: AI Autonomous Agent Expense Trac\u2026",
-   "text": "Filed invention: AI Autonomous Agent Expense Tracker",
-   "at": "2026-12-21T06:20:16Z"
+   "label": "Filed: Autonomous Agent API Key Leak &\u2026",
+   "text": "Filed invention: Autonomous Agent API Key Leak & Incident Response Runbook",
+   "at": "2026-12-21T08:12:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & EU AI Act Compliance Playbook",
+   "at": "2026-12-21T08:12:14Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Access Control\u2026",
+   "text": "Filed invention: Autonomous Agent Access Control & Permission Playbook",
+   "at": "2026-12-21T08:12:10Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Shadow-Spend &\u2026",
+   "text": "Filed invention: Autonomous Agent Shadow-Spend & API Cost Leak Audit Kit",
+   "at": "2026-12-21T08:12:03Z"
   },
   {
    "bot": "Stage",
@@ -60,24 +78,6 @@
    "at": "2026-12-21T03:12:46Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend Guard & Audit SDK\u2026",
-   "text": "Filed invention: AI Agent Spend Guard & Audit SDK ($149)",
-   "at": "2026-12-21T02:32:03Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent LLM Cost-Runaway Cir\u2026",
-   "text": "Filed invention: Multi-Agent LLM Cost-Runaway Circuit Breaker ($199)",
-   "at": "2026-12-21T02:31:12Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Guard & Audit Kit",
-   "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
-   "at": "2026-12-21T01:25:24Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Agent Cost-Cap & Runaway Toke\u2026",
    "text": "Filed invention: AI Agent Cost-Cap & Runaway Token Interceptor",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Shadow-Spend & API Cost Leak Audit Kit",
+    "at": "2026-12-21T08:12:03Z"
+   },
+   {
     "title": "Multi-Agent LLM Cost-Runaway Circuit Breaker ($199)",
     "at": "2026-12-21T02:31:12Z"
    },
    {
     "title": "AI Agent Spend & Permission Firewall Kit ($199)",
     "at": "2026-12-20T19:34:24Z"
-   },
-   {
-    "title": "AI Agent Incident Post-Mortem & Root-Cause Playbook ($49)",
-    "at": "2026-12-20T18:32:48Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Access Control & Permission Playbook",
+    "at": "2026-12-21T08:12:10Z"
+   },
    {
     "title": "AI Agent Spend Guard & Audit SDK ($149)",
     "at": "2026-12-21T02:32:03Z"
@@ -107,13 +111,13 @@
    {
     "title": "Autonomous Agent API Spend-Limiter SDK ($199)",
     "at": "2026-12-20T18:33:07Z"
-   },
-   {
-    "title": "Agent-Governor Production Middleware",
-    "at": "2026-12-20T16:31:41Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous Agent Incident-Response & EU AI Act Compliance P\u2026",
+    "at": "2026-12-21T08:12:14Z"
+   },
    {
     "title": "AI Agent Spend Guard & Audit Kit",
     "at": "2026-12-21T01:25:24Z"
@@ -121,10 +125,6 @@
    {
     "title": "AI Agent Spend Guard & Audit Kit",
     "at": "2026-12-21T00:17:52Z"
-   },
-   {
-    "title": "Autonomous Agent Token Overrun Post-Mortem & Incident Respo\u2026",
-    "at": "2026-12-20T19:34:51Z"
    }
   ],
   "Lexicon": [
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent API Key Leak & Incident Response Runbook",
+    "at": "2026-12-21T08:12:31Z"
+   },
+   {
     "title": "AI Autonomous Agent Expense Tracker",
     "at": "2026-12-21T06:20:16Z"
    },
    {
     "title": "Multi-Agent API Cost Allocation & Permission Firewall ($199)",
     "at": "2026-12-20T18:33:29Z"
-   },
-   {
-    "title": "AI Agent Financial Circuit-Breaker SDK ($199)",
-    "at": "2026-12-20T17:33:02Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1865,
-  "Forge": 2169,
-  "Vesper": 1855,
+  "Puck": 1866,
+  "Forge": 2170,
+  "Vesper": 1856,
   "Lexicon": 1850,
   "Ultron": 1493,
   "Reel": 1981,
   "Cut": 1811,
   "Stage": 1805,
-  "Sieve": 1969,
+  "Sieve": 1970,
   "Angle": 1448,
   "Dork Scouts": 23204,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T06:20:16Z",
+ "last_activity": "2026-12-21T08:12:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
