@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T05:02:15.132012Z",
+ "generated_at": "2026-12-21T05:17:30.067950Z",
  "metrics": {
   "leads_total": 25152,
   "leads_today": 6,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-21T05:09:39.000Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend-Guard & Hard Kill\u2026",
@@ -257,7 +263,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T04:25:02Z",
+ "last_activity": "2026-12-21T05:09:39.000Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
