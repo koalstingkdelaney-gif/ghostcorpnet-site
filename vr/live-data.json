@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T15:02:16.069507Z",
+ "generated_at": "2026-12-21T15:17:24.196263Z",
  "metrics": {
   "leads_total": 25195,
   "leads_today": 44,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Guard Kit",
+   "at": "2026-12-21T15:05:51Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act High-Risk System Docum\u2026",
+   "text": "Filed invention: EU AI Act High-Risk System Documentation Kit",
+   "at": "2026-12-21T15:05:05Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Token Cost Overrun Incident\u2026",
+   "text": "Filed invention: LLM Token Cost Overrun Incident Response & Post\u2011Mortem Kit",
+   "at": "2026-12-21T15:04:49Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Cost Overrun & Post-Mortem I\u2026",
+   "text": "Filed invention: LLM Cost Overrun & Post-Mortem Incident Kit",
+   "at": "2026-12-21T15:04:40Z"
+  },
   {
    "bot": "Jarvis",
    "label": "Sent pitch to aivalley.ai",
@@ -48,34 +72,10 @@
    "at": "2026-12-21T14:18:45.370383Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent Spend Forensics & EU AI Ac\u2026",
-   "text": "Filed invention: Agent Spend Forensics & EU AI Act Audit Trail Kit",
-   "at": "2026-12-21T14:06:16Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Cost Overrun Incident Respon\u2026",
-   "text": "Filed invention: LLM Cost Overrun Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-21T14:05:06Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM Automated Circuit-Breaker &\u2026",
-   "text": "Filed invention: LLM Automated Circuit-Breaker & Cost Quarantine Kit",
-   "at": "2026-12-21T14:04:48Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Multi-Agent LLM Budget Sandbox &\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget Sandbox & Simulation Kit",
    "at": "2026-12-21T14:04:20Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent Incident Response & Forens\u2026",
-   "text": "Filed invention: Agent Incident Response & Forensic Audit Kit",
-   "at": "2026-12-21T13:01:52Z"
   },
   {
    "bot": "Dork Scouts",
@@ -113,19 +113,23 @@
   ],
   "Forge": [
    {
+    "title": "LLM Token Cost Overrun Incident Response & Post\u2011Mortem Kit",
+    "at": "2026-12-21T15:04:49Z"
+   },
+   {
     "title": "LLM Automated Circuit-Breaker & Cost Quarantine Kit",
     "at": "2026-12-21T14:04:48Z"
    },
    {
     "title": "AI Agent Prompt Injection Incident Audit & Remediation Kit",
     "at": "2026-12-21T12:01:17Z"
-   },
-   {
-    "title": "Production AI Agent Kill-Switch & Automated Circuit Breaker\u2026",
-    "at": "2026-12-21T10:02:23Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act High-Risk System Documentation Kit",
+    "at": "2026-12-21T15:05:05Z"
+   },
    {
     "title": "LLM Cost Overrun Incident Response & Post-Mortem Playbook",
     "at": "2026-12-21T14:05:06Z"
@@ -133,13 +137,13 @@
    {
     "title": "EU AI Act Article 12 Compliance & Automated Log-Retention K\u2026",
     "at": "2026-12-21T12:01:25Z"
-   },
-   {
-    "title": "EU AI Act Transparency & Risk-Classification Toolkit for Mi\u2026",
-    "at": "2026-12-21T10:59:05Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Cost Overrun & Post-Mortem Incident Kit",
+    "at": "2026-12-21T15:04:40Z"
+   },
    {
     "title": "Agent Incident Response & Forensic Audit Kit",
     "at": "2026-12-21T13:01:52Z"
@@ -147,10 +151,6 @@
    {
     "title": "AI Incident Response Playbook for Multi-Agent Deployments (\u2026",
     "at": "2026-12-21T03:12:46Z"
-   },
-   {
-    "title": "AI Spend Guard Python SDK",
-    "at": "2026-12-21T02:31:42Z"
    }
   ],
   "Ultron": [
@@ -211,16 +211,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Kit",
+    "at": "2026-12-21T15:05:51Z"
+   },
+   {
     "title": "Agent Spend Forensics & EU AI Act Audit Trail Kit",
     "at": "2026-12-21T14:06:16Z"
    },
    {
     "title": "LLM API Spend Governance & Forensic Audit Bundle",
     "at": "2026-12-21T13:03:00Z"
-   },
-   {
-    "title": "AI Agent API Cost Overrun & Anomaly Detection Audit Kit",
-    "at": "2026-12-21T12:01:40Z"
    }
   ],
   "Angle": [
@@ -282,20 +282,20 @@
  },
  "totals": {
   "Puck": 1869,
-  "Forge": 2173,
-  "Vesper": 1861,
-  "Lexicon": 1851,
+  "Forge": 2174,
+  "Vesper": 1862,
+  "Lexicon": 1852,
   "Ultron": 1493,
   "Reel": 1989,
   "Cut": 1817,
   "Stage": 1810,
-  "Sieve": 1975,
+  "Sieve": 1976,
   "Angle": 1454,
   "Dork Scouts": 23216,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T14:41:31.954535Z",
+ "last_activity": "2026-12-21T15:05:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
