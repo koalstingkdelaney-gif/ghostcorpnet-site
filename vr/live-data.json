@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T11:57:38.022703Z",
+ "generated_at": "2026-12-21T12:12:49.915762Z",
  "metrics": {
   "leads_total": 25190,
   "leads_today": 44,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent API Cost Overrun & Anom\u2026",
+   "text": "Filed invention: AI Agent API Cost Overrun & Anomaly Detection Audit Kit",
+   "at": "2026-12-21T12:01:40Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Compliance & Automated Log-Retention Kit",
+   "at": "2026-12-21T12:01:25Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Prompt Injection Incide\u2026",
+   "text": "Filed invention: AI Agent Prompt Injection Incident Audit & Remediation Kit",
+   "at": "2026-12-21T12:01:17Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Budget & Rate-Li\u2026",
+   "text": "Filed invention: Multi-Agent LLM Budget & Rate-Limit Guard Kit",
+   "at": "2026-12-21T12:01:01Z"
+  },
   {
    "bot": "Jarvis",
    "label": "Sent pitch to chathub.gg",
@@ -36,40 +60,16 @@
    "at": "2026-12-21T11:27:37Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 50 Watermarkin\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Watermarking & Disclosure Compliance Kit",
-   "at": "2026-12-21T10:59:29Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Multi-Agent LLM Token-Runaway &\u2026",
    "text": "Filed invention: Multi-Agent LLM Token-Runaway & Cost Circuit Breaker Middleware",
    "at": "2026-12-21T10:59:24Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Transparency & Risk-Cl\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Risk-Classification Toolkit for Mid-Market CTOs",
-   "at": "2026-12-21T10:59:05Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Bundle",
    "at": "2026-12-21T10:28:02Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production AI Agent Kill-Switch\u2026",
-   "text": "Filed invention: Production AI Agent Kill-Switch & Automated Circuit Breaker SDK",
-   "at": "2026-12-21T10:02:23Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Tenant AI API Cost Attribu\u2026",
-   "text": "Filed invention: Multi-Tenant AI API Cost Attribution & Rebill Playbook",
-   "at": "2026-12-21T10:02:11Z"
   },
   {
    "bot": "Ultron",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Multi-Agent LLM Budget & Rate-Limit Guard Kit",
+    "at": "2026-12-21T12:01:01Z"
+   },
+   {
     "title": "Multi-Tenant AI API Cost Attribution & Rebill Playbook",
     "at": "2026-12-21T10:02:11Z"
    },
    {
     "title": "Autonomous Agent Shadow-Spend & API Cost Leak Audit Kit",
     "at": "2026-12-21T08:12:03Z"
-   },
-   {
-    "title": "Multi-Agent LLM Cost-Runaway Circuit Breaker ($199)",
-    "at": "2026-12-21T02:31:12Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Prompt Injection Incident Audit & Remediation Kit",
+    "at": "2026-12-21T12:01:17Z"
+   },
    {
     "title": "Production AI Agent Kill-Switch & Automated Circuit Breaker\u2026",
     "at": "2026-12-21T10:02:23Z"
@@ -113,13 +117,13 @@
    {
     "title": "Autonomous Agent Access Control & Permission Playbook",
     "at": "2026-12-21T08:12:10Z"
-   },
-   {
-    "title": "AI Agent Spend Guard & Audit SDK ($149)",
-    "at": "2026-12-21T02:32:03Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 12 Compliance & Automated Log-Retention K\u2026",
+    "at": "2026-12-21T12:01:25Z"
+   },
    {
     "title": "EU AI Act Transparency & Risk-Classification Toolkit for Mi\u2026",
     "at": "2026-12-21T10:59:05Z"
@@ -127,10 +131,6 @@
    {
     "title": "Production AI Agent API Spend & Token Overrun Kit",
     "at": "2026-12-21T10:02:28Z"
-   },
-   {
-    "title": "Production AI Agent Audit Log & Tamper-Proof Trail Kit",
-    "at": "2026-12-21T09:00:04Z"
    }
   ],
   "Lexicon": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent API Cost Overrun & Anomaly Detection Audit Kit",
+    "at": "2026-12-21T12:01:40Z"
+   },
+   {
     "title": "EU AI Act Article 50 Watermarking & Disclosure Compliance K\u2026",
     "at": "2026-12-21T10:59:29Z"
    },
    {
     "title": "Production AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
     "at": "2026-12-21T10:03:03Z"
-   },
-   {
-    "title": "Autonomous Agent API Key Leak & Incident Response Runbook",
-    "at": "2026-12-21T08:12:31Z"
    }
   ],
   "Angle": [
@@ -261,21 +261,21 @@
   ]
  },
  "totals": {
-  "Puck": 1867,
-  "Forge": 2171,
-  "Vesper": 1859,
+  "Puck": 1868,
+  "Forge": 2172,
+  "Vesper": 1860,
   "Lexicon": 1850,
   "Ultron": 1493,
   "Reel": 1985,
   "Cut": 1814,
   "Stage": 1807,
-  "Sieve": 1972,
+  "Sieve": 1973,
   "Angle": 1451,
   "Dork Scouts": 23216,
   "Jarvis": 1260,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T11:51:17Z",
+ "last_activity": "2026-12-21T12:01:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
