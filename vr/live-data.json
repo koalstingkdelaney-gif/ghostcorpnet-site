@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T23:16:18.394064Z",
+ "generated_at": "2026-12-21T23:38:36.449483Z",
  "metrics": {
-  "leads_total": 25215,
-  "leads_today": 59,
+  "leads_total": 25227,
+  "leads_today": 71,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1288,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: The Spa Boise",
+   "text": "Filed lead: The Spa Boise",
+   "at": "2026-12-21T23:27:17Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Compliance Incident Response\u2026",
+   "text": "Filed invention: AI Compliance Incident Response Playbook",
+   "at": "2026-12-21T23:26:30Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Guard Kit",
@@ -46,18 +58,6 @@
    "label": "Filed: Autonomous Ledger Sentinel",
    "text": "Filed invention: Autonomous Ledger Sentinel",
    "at": "2026-12-21T18:47:30Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Louisville Jerky Company",
-   "text": "Filed lead: Louisville Jerky Company",
-   "at": "2026-12-21T17:28:23Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent EU Compliance Risk Calc\u2026",
-   "text": "Filed invention: AI Agent EU Compliance Risk Calculator",
-   "at": "2026-12-21T17:19:31Z"
   },
   {
    "bot": "Vesper",
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Compliance Incident Response Playbook",
+    "at": "2026-12-21T23:26:30Z"
+   },
+   {
     "title": "AI Agent EU Compliance Risk Calculator",
     "at": "2026-12-21T17:19:31Z"
    },
    {
     "title": "AI Compliance Incident Response Kit for Enterprise Teams",
     "at": "2026-12-21T14:33:58Z"
-   },
-   {
-    "title": "LLM Token Cost Surge Response Playbook",
-    "at": "2026-12-21T14:05:50Z"
    }
   ],
   "Sieve": [
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: BEEST Snacks",
-    "at": "2026-12-21T17:28:23Z"
+    "title": "Lead: Skinner Roofing",
+    "at": "2026-12-21T23:27:17Z"
    },
    {
-    "title": "Lead: Louisville Jerky Company",
-    "at": "2026-12-21T17:28:23Z"
+    "title": "Lead: Rejuv Medspa",
+    "at": "2026-12-21T23:27:17Z"
    },
    {
-    "title": "Lead: Beardsage Grooming Co.",
-    "at": "2026-12-21T17:27:40Z"
+    "title": "Lead: Refined Aesthetics",
+    "at": "2026-12-21T23:27:17Z"
    }
   ],
   "Jarvis": [
@@ -282,14 +282,14 @@
   "Ultron": 1494,
   "Reel": 1993,
   "Cut": 1820,
-  "Stage": 1811,
+  "Stage": 1812,
   "Sieve": 1978,
   "Angle": 1455,
-  "Dork Scouts": 23228,
+  "Dork Scouts": 23240,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T20:46:46Z",
+ "last_activity": "2026-12-21T23:27:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
