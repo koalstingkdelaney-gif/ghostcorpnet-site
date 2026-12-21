@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T15:32:31.979818Z",
+ "generated_at": "2026-12-21T15:47:41.405143Z",
  "metrics": {
   "leads_total": 25195,
   "leads_today": 44,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Emergency API Spend Circuit\u2026",
+   "text": "Filed invention: LLM Emergency API Spend Circuit Breaker & Post-Mortem Playbook",
+   "at": "2026-12-21T15:38:56Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Cost Overrun Incident Respon\u2026",
+   "text": "Filed invention: LLM Cost Overrun Incident Response & Post-Mortem Kit",
+   "at": "2026-12-21T15:38:33Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-21T14:41:31.954535Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Circuit Breaker Toolkit",
-   "at": "2026-12-21T14:34:22Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Compliance Incident Response\u2026",
    "text": "Filed invention: AI Compliance Incident Response Kit for Enterprise Teams",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous AI Agent Permission G\u2026",
    "text": "Filed invention: Autonomous AI Agent Permission Guard & Scopes Audit Kit",
    "at": "2026-12-21T14:33:38Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Cost Overrun Incident Respon\u2026",
-   "text": "Filed invention: LLM Cost Overrun Incident Response & Post-Mortem Kit",
-   "at": "2026-12-21T14:33:26Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -170,15 +170,15 @@
   "Reel": [
    {
     "title": "LLM Cost Overrun Incident Response & Post-Mortem Kit",
+    "at": "2026-12-21T15:38:33Z"
+   },
+   {
+    "title": "LLM Cost Overrun Incident Response & Post-Mortem Kit",
     "at": "2026-12-21T14:33:26Z"
    },
    {
     "title": "AI Agent Audit Trail Compliance Kit",
     "at": "2026-12-21T14:33:22Z"
-   },
-   {
-    "title": "LLM API Token Bleed & Runaway Loop Prevention Kit",
-    "at": "2026-12-21T13:33:46Z"
    }
   ],
   "Cut": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Emergency API Spend Circuit Breaker & Post-Mortem Playb\u2026",
+    "at": "2026-12-21T15:38:56Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Circuit Breaker Toolkit",
     "at": "2026-12-21T14:34:22Z"
    },
    {
     "title": "LLM Production Cost Spike Emergency Runbook",
     "at": "2026-12-21T13:34:04Z"
-   },
-   {
-    "title": "EU AI Act Transparency & Risk Classification Kit",
-    "at": "2026-12-21T12:30:31Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +286,16 @@
   "Vesper": 1862,
   "Lexicon": 1852,
   "Ultron": 1493,
-  "Reel": 1989,
+  "Reel": 1990,
   "Cut": 1817,
   "Stage": 1810,
   "Sieve": 1976,
-  "Angle": 1454,
+  "Angle": 1455,
   "Dork Scouts": 23216,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T15:05:51Z",
+ "last_activity": "2026-12-21T15:38:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
