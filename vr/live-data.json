@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T04:23:57.701758Z",
+ "generated_at": "2026-12-21T04:31:39.850610Z",
  "metrics": {
   "leads_total": 25152,
   "leads_today": 6,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend-Guard & Hard Kill\u2026",
+   "text": "Filed invention: AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
+   "at": "2026-12-21T04:25:02Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed lead: Nellis Family Dentistry",
    "text": "Filed lead: Nellis Family Dentistry",
    "at": "2026-12-20T23:27:10Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
-   "text": "Filed invention: AI Agent Spend & Incident Response Playbook ($149)",
-   "at": "2026-12-20T19:35:21Z"
   },
   {
    "bot": "Sieve",
@@ -185,16 +185,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
+    "at": "2026-12-21T04:25:02Z"
+   },
+   {
     "title": "AI Agent Spend & Incident Response Playbook ($149)",
     "at": "2026-12-20T19:35:21Z"
    },
    {
     "title": "Autonomous Agent Spend-Cap & Kill-Switch SDK ($199)",
     "at": "2026-12-20T18:33:23Z"
-   },
-   {
-    "title": "LLM API Spend-Cap & Incident Response SDK ($199)",
-    "at": "2026-12-20T17:32:58Z"
    }
   ],
   "Sieve": [
@@ -262,14 +262,14 @@
   "Ultron": 1492,
   "Reel": 1981,
   "Cut": 1810,
-  "Stage": 1803,
+  "Stage": 1804,
   "Sieve": 1968,
   "Angle": 1447,
   "Dork Scouts": 23192,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T03:12:46Z",
+ "last_activity": "2026-12-21T04:25:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
