@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T18:49:30.545948Z",
+ "generated_at": "2026-12-21T19:04:39.737238Z",
  "metrics": {
   "leads_total": 25212,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Spend Kill Switch Script",
+   "text": "Filed invention: Agent Spend Kill Switch Script",
+   "at": "2026-12-21T18:53:22Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous Ledger Sentinel",
@@ -58,12 +64,6 @@
    "label": "Filed: LLM Agent Governance & Audit Doc\u2026",
    "text": "Filed invention: LLM Agent Governance & Audit Documentation Suite",
    "at": "2026-12-21T17:18:52Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend Governor & Kill-S\u2026",
-   "text": "Filed invention: AI Agent Spend Governor & Kill-Switch Toolkit",
-   "at": "2026-12-21T16:47:45Z"
   },
   {
    "bot": "Angle",
@@ -177,16 +177,16 @@
   ],
   "Cut": [
    {
+    "title": "Agent Spend Kill Switch Script",
+    "at": "2026-12-21T18:53:22Z"
+   },
+   {
     "title": "AI Agent Spend Governor & Kill-Switch Toolkit",
     "at": "2026-12-21T16:47:45Z"
    },
    {
     "title": "Autonomous AI Agent Permission Guard & Scopes Audit Kit",
     "at": "2026-12-21T14:33:38Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission Boundary & IAM Audit Kit",
-    "at": "2026-12-21T13:33:51Z"
    }
   ],
   "Stage": [
@@ -281,7 +281,7 @@
   "Lexicon": 1854,
   "Ultron": 1494,
   "Reel": 1992,
-  "Cut": 1818,
+  "Cut": 1819,
   "Stage": 1811,
   "Sieve": 1977,
   "Angle": 1455,
@@ -289,7 +289,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T18:47:30Z",
+ "last_activity": "2026-12-21T18:53:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
