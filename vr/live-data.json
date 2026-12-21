@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T06:18:11.414645Z",
+ "generated_at": "2026-12-21T06:27:44.765416Z",
  "metrics": {
   "leads_total": 25164,
   "leads_today": 18,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Autonomous Agent Expense Trac\u2026",
+   "text": "Filed invention: AI Autonomous Agent Expense Tracker",
+   "at": "2026-12-21T06:20:16Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Incident Response & Complianc\u2026",
+   "text": "Filed invention: AI Incident Response & Compliance Playbook for Autonomous Agent Deployments",
+   "at": "2026-12-21T06:19:56Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Spend Guard & Hard Kill\u2011Switc\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-21T05:09:39.000Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-Guard & Hard Kill\u2026",
-   "text": "Filed invention: AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
-   "at": "2026-12-21T04:25:02Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for Multi-Agent Deployments ($249)",
@@ -76,12 +82,6 @@
    "label": "Filed: AI Agent Cost-Cap & Runaway Toke\u2026",
    "text": "Filed invention: AI Agent Cost-Cap & Runaway Token Interceptor",
    "at": "2026-12-21T00:52:07Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent API Cost Allocation\u2026",
-   "text": "Filed invention: Multi-Agent API Cost Allocation & Permission Firewall ($199)",
-   "at": "2026-12-20T18:33:29Z"
   }
  ],
  "outputs": {
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Incident Response & Compliance Playbook for Autonomous A\u2026",
+    "at": "2026-12-21T06:19:56Z"
+   },
+   {
     "title": "AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
     "at": "2026-12-21T04:25:02Z"
    },
    {
     "title": "AI Agent Spend & Incident Response Playbook ($149)",
     "at": "2026-12-20T19:35:21Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Cap & Kill-Switch SDK ($199)",
-    "at": "2026-12-20T18:33:23Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Autonomous Agent Expense Tracker",
+    "at": "2026-12-21T06:20:16Z"
+   },
    {
     "title": "Multi-Agent API Cost Allocation & Permission Firewall ($199)",
     "at": "2026-12-20T18:33:29Z"
@@ -205,10 +209,6 @@
    {
     "title": "AI Agent Financial Circuit-Breaker SDK ($199)",
     "at": "2026-12-20T17:33:02Z"
-   },
-   {
-    "title": "Production AI Agent Kill-Switch & Runaway Cost Governor",
-    "at": "2026-12-20T16:32:03Z"
    }
   ],
   "Angle": [
@@ -262,14 +262,14 @@
   "Ultron": 1493,
   "Reel": 1981,
   "Cut": 1811,
-  "Stage": 1804,
-  "Sieve": 1968,
+  "Stage": 1805,
+  "Sieve": 1969,
   "Angle": 1448,
   "Dork Scouts": 23204,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T06:02:23Z",
+ "last_activity": "2026-12-21T06:20:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
