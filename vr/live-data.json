@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T01:15:34.712532Z",
+ "generated_at": "2026-12-21T01:30:43.894571Z",
  "metrics": {
   "leads_total": 25146,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend Guard & Audit Kit",
+   "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
+   "at": "2026-12-21T01:25:24Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Guard & Incident\u2026",
    "text": "Filed invention: AI Agent Spend Guard & Incident Response Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Cost-Cap & Runaway Toke\u2026",
    "text": "Filed invention: AI Agent Cost-Cap & Runaway Token Interceptor",
    "at": "2026-12-21T00:52:07Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Guard & Audit Kit",
-   "text": "Filed invention: AI Agent Spend Guard & Audit Kit",
-   "at": "2026-12-21T00:17:52Z"
   },
   {
    "bot": "Angle",
@@ -116,15 +116,15 @@
   "Vesper": [
    {
     "title": "AI Agent Spend Guard & Audit Kit",
+    "at": "2026-12-21T01:25:24Z"
+   },
+   {
+    "title": "AI Agent Spend Guard & Audit Kit",
     "at": "2026-12-21T00:17:52Z"
    },
    {
     "title": "Autonomous Agent Token Overrun Post-Mortem & Incident Respo\u2026",
     "at": "2026-12-20T19:34:51Z"
-   },
-   {
-    "title": "Autonomous Agent Token Overrun Post-Mortem & Incident Respo\u2026",
-    "at": "2026-12-20T18:33:13Z"
    }
   ],
   "Lexicon": [
@@ -257,7 +257,7 @@
  "totals": {
   "Puck": 1864,
   "Forge": 2168,
-  "Vesper": 1854,
+  "Vesper": 1855,
   "Lexicon": 1848,
   "Ultron": 1492,
   "Reel": 1981,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T00:52:33Z",
+ "last_activity": "2026-12-21T01:25:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
