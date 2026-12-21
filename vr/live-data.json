@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T14:15:20.907472Z",
+ "generated_at": "2026-12-21T14:30:35.117975Z",
  "metrics": {
-  "leads_total": 25190,
+  "leads_total": 25195,
   "leads_today": 44,
   "ideas_built": 452,
   "ideas_total": 613,
-  "outreach_sent_total": 1263,
-  "outreach_sent_today": 5,
+  "outreach_sent_total": 1283,
+  "outreach_sent_today": 25,
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to stuartlaw.com",
+   "text": "Sent pitch to stuartlaw.com",
+   "at": "2026-12-21T14:19:52.852052Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261221-030",
+   "text": "Filed lead brief LD-20261221-030",
+   "at": "2026-12-21T14:18:45.370383Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Spend Forensics & EU AI Ac\u2026",
@@ -42,12 +54,6 @@
    "at": "2026-12-21T14:04:20Z"
   },
   {
-   "bot": "Jarvis",
-   "label": "Sent pitch to logz.io",
-   "text": "Sent pitch to logz.io",
-   "at": "2026-12-21T13:35:23.643733Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: LLM Production Cost Spike Emerge\u2026",
    "text": "Filed invention: LLM Production Cost Spike Emergency Runbook",
@@ -64,12 +70,6 @@
    "label": "Filed: LLM API Token Bleed & Runaway Lo\u2026",
    "text": "Filed invention: LLM API Token Bleed & Runaway Loop Prevention Kit",
    "at": "2026-12-21T13:33:46Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261221-018",
-   "text": "Filed lead brief LD-20261221-018",
-   "at": "2026-12-21T13:07:38.210664Z"
   },
   {
    "bot": "Lexicon",
@@ -253,30 +253,30 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to logz.io",
-    "at": "2026-12-21T13:35:23.643733Z"
+    "title": "Pitch to stuartlaw.com",
+    "at": "2026-12-21T14:19:52.852052Z"
    },
    {
-    "title": "Pitch to mezmo.com",
-    "at": "2026-12-21T13:35:11.021263Z"
+    "title": "Pitch to hwelaw.com",
+    "at": "2026-12-21T14:19:47.048927Z"
    },
    {
-    "title": "Pitch to coralogix.com",
-    "at": "2026-12-21T13:35:02.240074Z"
+    "title": "Pitch to bcclegal.com",
+    "at": "2026-12-21T14:19:41.079811Z"
    }
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261221-018",
-    "at": "2026-12-21T13:07:38.210664Z"
+    "title": "Brief LD-20261221-030",
+    "at": "2026-12-21T14:18:45.370383Z"
    },
    {
-    "title": "Brief LD-20261221-017",
-    "at": "2026-12-21T13:07:38.210664Z"
+    "title": "Brief LD-20261221-029",
+    "at": "2026-12-21T14:18:45.370383Z"
    },
    {
-    "title": "Brief LD-20261221-016",
-    "at": "2026-12-21T13:07:38.210664Z"
+    "title": "Brief LD-20261221-028",
+    "at": "2026-12-21T14:18:45.370383Z"
    }
   ]
  },
@@ -292,10 +292,10 @@
   "Sieve": 1975,
   "Angle": 1453,
   "Dork Scouts": 23216,
-  "Jarvis": 1263,
-  "Google Geek Crew": 1523
+  "Jarvis": 1283,
+  "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T14:06:16Z",
+ "last_activity": "2026-12-21T14:19:52.852052Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
