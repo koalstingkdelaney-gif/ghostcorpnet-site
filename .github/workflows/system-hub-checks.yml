@@ -1,15 +1,17 @@
-name: System Hub web checks
+name: Admin PWA static checks
 on:
   pull_request:
     paths:
-      - "system-hub/**"
+      - "admin-app/**"
+      - "admin-login.html"
       - "index.html"
       - "scripts/check-system-hub.mjs"
       - ".github/workflows/system-hub-checks.yml"
   push:
     branches: [main]
     paths:
-      - "system-hub/**"
+      - "admin-app/**"
+      - "admin-login.html"
       - "index.html"
       - "scripts/check-system-hub.mjs"
       - ".github/workflows/system-hub-checks.yml"
