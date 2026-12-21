@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T13:29:49.325936Z",
+ "generated_at": "2026-12-21T13:44:59.820353Z",
  "metrics": {
   "leads_total": 25190,
   "leads_today": 44,
   "ideas_built": 452,
   "ideas_total": 613,
-  "outreach_sent_total": 1260,
-  "outreach_sent_today": 2,
+  "outreach_sent_total": 1263,
+  "outreach_sent_today": 5,
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to logz.io",
+   "text": "Sent pitch to logz.io",
+   "at": "2026-12-21T13:35:23.643733Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Production Cost Spike Emerge\u2026",
+   "text": "Filed invention: LLM Production Cost Spike Emergency Runbook",
+   "at": "2026-12-21T13:34:04Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Permission B\u2026",
+   "text": "Filed invention: Autonomous AI Agent Permission Boundary & IAM Audit Kit",
+   "at": "2026-12-21T13:33:51Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM API Token Bleed & Runaway Lo\u2026",
+   "text": "Filed invention: LLM API Token Bleed & Runaway Loop Prevention Kit",
+   "at": "2026-12-21T13:33:46Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261221-018",
@@ -36,24 +60,6 @@
    "at": "2026-12-21T13:01:52Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Transparency & Risk Cl\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Risk Classification Kit",
-   "at": "2026-12-21T12:30:31Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM API Budget Sentinel & Kill-S\u2026",
-   "text": "Filed invention: LLM API Budget Sentinel & Kill-Switch SDK",
-   "at": "2026-12-21T12:30:14Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Spend Kill-Switch SDK & Au\u2026",
-   "text": "Filed invention: Agent Spend Kill-Switch SDK & Audit Kit",
-   "at": "2026-12-21T12:30:10Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 12 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 12 Compliance & Automated Log-Retention Kit",
@@ -70,12 +76,6 @@
    "label": "Filed: Multi-Agent LLM Budget & Rate-Li\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget & Rate-Limit Guard Kit",
    "at": "2026-12-21T12:01:01Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to chathub.gg",
-   "text": "Sent pitch to chathub.gg",
-   "at": "2026-12-21T11:51:17Z"
   },
   {
    "bot": "Dork Scouts",
@@ -169,19 +169,23 @@
   ],
   "Reel": [
    {
+    "title": "LLM API Token Bleed & Runaway Loop Prevention Kit",
+    "at": "2026-12-21T13:33:46Z"
+   },
+   {
     "title": "Agent Spend Kill-Switch SDK & Audit Kit",
     "at": "2026-12-21T12:30:10Z"
    },
    {
     "title": "AI Agent Spend & Circuit Breaker Incident Playbook",
     "at": "2026-12-21T11:30:29Z"
-   },
-   {
-    "title": "Production AI Agent Kill-Switch & Automated Circuit Breaker\u2026",
-    "at": "2026-12-21T10:27:53Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Permission Boundary & IAM Audit Kit",
+    "at": "2026-12-21T13:33:51Z"
+   },
    {
     "title": "LLM API Budget Sentinel & Kill-Switch SDK",
     "at": "2026-12-21T12:30:14Z"
@@ -189,10 +193,6 @@
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Bu\u2026",
     "at": "2026-12-21T10:28:02Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Runaway Token Control Kit",
-    "at": "2026-12-21T09:31:29Z"
    }
   ],
   "Stage": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Production Cost Spike Emergency Runbook",
+    "at": "2026-12-21T13:34:04Z"
+   },
+   {
     "title": "EU AI Act Transparency & Risk Classification Kit",
     "at": "2026-12-21T12:30:31Z"
    },
    {
     "title": "LLM Token-Runaway Incident Post-Mortem Template Kit",
     "at": "2026-12-21T11:30:47Z"
-   },
-   {
-    "title": "Enterprise AI Agent Cost & Runaway Token Control Kit",
-    "at": "2026-12-21T10:28:27Z"
    }
   ],
   "Dork Scouts": [
@@ -253,16 +253,16 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to chathub.gg",
-    "at": "2026-12-21T11:51:17Z"
+    "title": "Pitch to logz.io",
+    "at": "2026-12-21T13:35:23.643733Z"
    },
    {
-    "title": "Pitch to openrouter.ai",
-    "at": "2026-12-21T11:41:19Z"
+    "title": "Pitch to mezmo.com",
+    "at": "2026-12-21T13:35:11.021263Z"
    },
    {
-    "title": "Pitch to pushbuild.com",
-    "at": "2026-12-16T00:06:05.740082Z"
+    "title": "Pitch to coralogix.com",
+    "at": "2026-12-21T13:35:02.240074Z"
    }
   ],
   "Google Geek Crew": [
@@ -286,16 +286,16 @@
   "Vesper": 1860,
   "Lexicon": 1851,
   "Ultron": 1493,
-  "Reel": 1986,
-  "Cut": 1815,
+  "Reel": 1987,
+  "Cut": 1816,
   "Stage": 1808,
   "Sieve": 1974,
-  "Angle": 1452,
+  "Angle": 1453,
   "Dork Scouts": 23216,
-  "Jarvis": 1260,
+  "Jarvis": 1263,
   "Google Geek Crew": 1523
  },
- "last_activity": "2026-12-21T13:07:38.210664Z",
+ "last_activity": "2026-12-21T13:35:23.643733Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
