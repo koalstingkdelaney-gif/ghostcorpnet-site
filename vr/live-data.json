@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T17:01:20.774879Z",
+ "generated_at": "2026-12-21T17:16:29.688226Z",
  "metrics": {
   "leads_total": 25200,
   "leads_today": 44,
@@ -88,12 +88,6 @@
    "label": "Filed: AI Spend Guard & Hard Kill\u2011Switc\u2026",
    "text": "Filed invention: AI Spend Guard & Hard Kill\u2011Switch SDK",
    "at": "2026-12-21T06:02:23Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-21T05:09:39.000Z"
   }
  ],
  "outputs": {
