@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T18:01:57.868927Z",
+ "generated_at": "2026-12-21T18:17:06.331031Z",
  "metrics": {
   "leads_total": 25212,
   "leads_today": 56,
@@ -82,12 +82,6 @@
    "label": "Filed: Multi-Agent LLM Budget Sandbox &\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget Sandbox & Simulation Kit",
    "at": "2026-12-21T14:04:20Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Spend Guard & Hard Kill\u2011Switc\u2026",
-   "text": "Filed invention: AI Spend Guard & Hard Kill\u2011Switch SDK",
-   "at": "2026-12-21T06:02:23Z"
   }
  ],
  "outputs": {
