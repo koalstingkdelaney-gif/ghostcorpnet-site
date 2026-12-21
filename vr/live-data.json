@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T11:12:05.543724Z",
+ "generated_at": "2026-12-21T11:27:16.540966Z",
  "metrics": {
-  "leads_total": 25178,
-  "leads_today": 32,
+  "leads_total": 25184,
+  "leads_today": 38,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1258,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Dragon Girl Tea",
+   "text": "Filed lead: Dragon Girl Tea",
+   "at": "2026-12-21T11:27:09Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 50 Watermarkin\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Spend Guard & Hard Kill\u2011Switc\u2026",
    "text": "Filed invention: AI Spend Guard & Hard Kill\u2011Switch SDK",
    "at": "2026-12-21T06:02:23Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Magnolia Dental Roanoke",
-   "text": "Filed lead: Magnolia Dental Roanoke",
-   "at": "2026-12-21T05:29:13Z"
   },
   {
    "bot": "ChatGPT",
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Mosher Trucking & Excavating LLC",
-    "at": "2026-12-21T05:29:13Z"
+    "title": "Lead: Attri",
+    "at": "2026-12-21T11:27:09Z"
    },
    {
-    "title": "Lead: Brown Plumbing & Heating",
-    "at": "2026-12-21T05:29:13Z"
+    "title": "Lead: Surf's Up Social",
+    "at": "2026-12-21T11:27:09Z"
    },
    {
-    "title": "Lead: A&M Autos",
-    "at": "2026-12-21T05:29:13Z"
+    "title": "Lead: Mind Studio",
+    "at": "2026-12-21T11:27:09Z"
    }
   ],
   "Jarvis": [
@@ -265,11 +265,11 @@
   "Stage": 1807,
   "Sieve": 1972,
   "Angle": 1450,
-  "Dork Scouts": 23204,
+  "Dork Scouts": 23210,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T10:59:29Z",
+ "last_activity": "2026-12-21T11:27:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
