@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T08:27:28.978172Z",
+ "generated_at": "2026-12-21T08:42:38.488123Z",
  "metrics": {
   "leads_total": 25164,
   "leads_today": 18,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Token & Cost Ov\u2026",
+   "text": "Filed invention: Autonomous Agent Token & Cost Overrun Prevention Kit",
+   "at": "2026-12-21T08:28:55Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Spend & Rate-Li\u2026",
+   "text": "Filed invention: Autonomous Agent Spend & Rate-Limit Governor Kit",
+   "at": "2026-12-21T08:28:48Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent API Key Leak &\u2026",
@@ -54,12 +66,6 @@
    "at": "2026-12-21T05:45:32Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Spend Guard Kit",
-   "text": "Filed invention: AI Spend Guard Kit",
-   "at": "2026-12-21T05:44:31Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Magnolia Dental Roanoke",
    "text": "Filed lead: Magnolia Dental Roanoke",
@@ -76,12 +82,6 @@
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for Multi-Agent Deployments ($249)",
    "at": "2026-12-21T03:12:46Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Cost-Cap & Runaway Toke\u2026",
-   "text": "Filed invention: AI Agent Cost-Cap & Runaway Token Interceptor",
-   "at": "2026-12-21T00:52:07Z"
   }
  ],
  "outputs": {
@@ -157,19 +157,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Spend & Rate-Limit Governor Kit",
+    "at": "2026-12-21T08:28:48Z"
+   },
+   {
     "title": "AI Agent Cost-Cap & Runaway Token Interceptor",
     "at": "2026-12-21T00:52:07Z"
    },
    {
     "title": "AI Agent Spend-Cap & Kill-Switch SDK ($199)",
     "at": "2026-12-20T19:04:05Z"
-   },
-   {
-    "title": "AI Agent Runaway Cost Circuit-Breaker SDK ($199)",
-    "at": "2026-12-20T18:03:28Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous Agent Token & Cost Overrun Prevention Kit",
+    "at": "2026-12-21T08:28:55Z"
+   },
    {
     "title": "AI Spend Guard Kit",
     "at": "2026-12-21T05:44:31Z"
@@ -177,10 +181,6 @@
    {
     "title": "AI Spend Guard Python SDK",
     "at": "2026-12-21T01:59:19Z"
-   },
-   {
-    "title": "AI Agent Spend Guard & Incident Response Kit",
-    "at": "2026-12-21T00:52:33Z"
    }
   ],
   "Stage": [
@@ -260,8 +260,8 @@
   "Vesper": 1856,
   "Lexicon": 1850,
   "Ultron": 1493,
-  "Reel": 1981,
-  "Cut": 1811,
+  "Reel": 1982,
+  "Cut": 1812,
   "Stage": 1805,
   "Sieve": 1970,
   "Angle": 1448,
@@ -269,7 +269,7 @@
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T08:12:31Z",
+ "last_activity": "2026-12-21T08:28:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
