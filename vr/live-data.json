@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T10:56:55.559307Z",
+ "generated_at": "2026-12-21T11:12:05.543724Z",
  "metrics": {
   "leads_total": 25178,
   "leads_today": 32,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1571
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 50 Watermarkin\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Watermarking & Disclosure Compliance Kit",
+   "at": "2026-12-21T10:59:29Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent LLM Token-Runaway &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token-Runaway & Cost Circuit Breaker Middleware",
+   "at": "2026-12-21T10:59:24Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Transparency & Risk-Cl\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Risk-Classification Toolkit for Mid-Market CTOs",
+   "at": "2026-12-21T10:59:05Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Enterprise AI Agent Cost & Runaw\u2026",
@@ -30,18 +48,6 @@
    "at": "2026-12-21T10:27:53Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Defense Playbook",
-   "at": "2026-12-21T10:03:03Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production AI Agent API Spend &\u2026",
-   "text": "Filed invention: Production AI Agent API Spend & Token Overrun Kit",
-   "at": "2026-12-21T10:02:28Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Production AI Agent Kill-Switch\u2026",
    "text": "Filed invention: Production AI Agent Kill-Switch & Automated Circuit Breaker SDK",
@@ -52,12 +58,6 @@
    "label": "Filed: Multi-Tenant AI API Cost Attribu\u2026",
    "text": "Filed invention: Multi-Tenant AI API Cost Attribution & Rebill Playbook",
    "at": "2026-12-21T10:02:11Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Access Control\u2026",
-   "text": "Filed invention: Autonomous Agent Access Control & Permission Boundary Kit",
-   "at": "2026-12-21T09:00:18Z"
   },
   {
    "bot": "Ultron",
@@ -115,16 +115,16 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Transparency & Risk-Classification Toolkit for Mi\u2026",
+    "at": "2026-12-21T10:59:05Z"
+   },
+   {
     "title": "Production AI Agent API Spend & Token Overrun Kit",
     "at": "2026-12-21T10:02:28Z"
    },
    {
     "title": "Production AI Agent Audit Log & Tamper-Proof Trail Kit",
     "at": "2026-12-21T09:00:04Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & EU AI Act Compliance P\u2026",
-    "at": "2026-12-21T08:12:14Z"
    }
   ],
   "Lexicon": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent LLM Token-Runaway & Cost Circuit Breaker Middle\u2026",
+    "at": "2026-12-21T10:59:24Z"
+   },
+   {
     "title": "Autonomous Agent Access Control & Permission Boundary Kit",
     "at": "2026-12-21T09:00:18Z"
    },
    {
     "title": "AI Incident Response & Compliance Playbook for Autonomous A\u2026",
     "at": "2026-12-21T06:19:56Z"
-   },
-   {
-    "title": "AI Agent Spend-Guard & Hard Kill-Switch SDK ($199)",
-    "at": "2026-12-21T04:25:02Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 50 Watermarking & Disclosure Compliance K\u2026",
+    "at": "2026-12-21T10:59:29Z"
+   },
    {
     "title": "Production AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
     "at": "2026-12-21T10:03:03Z"
@@ -205,10 +209,6 @@
    {
     "title": "Autonomous Agent API Key Leak & Incident Response Runbook",
     "at": "2026-12-21T08:12:31Z"
-   },
-   {
-    "title": "AI Autonomous Agent Expense Tracker",
-    "at": "2026-12-21T06:20:16Z"
    }
   ],
   "Angle": [
@@ -257,19 +257,19 @@
  "totals": {
   "Puck": 1867,
   "Forge": 2171,
-  "Vesper": 1858,
+  "Vesper": 1859,
   "Lexicon": 1850,
   "Ultron": 1493,
   "Reel": 1984,
   "Cut": 1814,
-  "Stage": 1806,
-  "Sieve": 1971,
+  "Stage": 1807,
+  "Sieve": 1972,
   "Angle": 1450,
   "Dork Scouts": 23204,
   "Jarvis": 1258,
   "Google Geek Crew": 1504
  },
- "last_activity": "2026-12-21T10:28:27Z",
+ "last_activity": "2026-12-21T10:59:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
