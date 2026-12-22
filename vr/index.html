@@ -25,7 +25,7 @@
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b14;color:var(--ink);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}canvas{display:block;outline:0}
 #stage{position:fixed;inset:0}
 #hud{position:fixed;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:space-between;padding:calc(16px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));pointer-events:none}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand,.status,.glass{background:var(--glass);border:1px solid var(--edge);box-shadow:0 14px 48px #0006;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand,.status,.glass{background:var(--glass);border:1px solid var(--edge);box-shadow:0 14px 48px #0006;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
 .brand{padding:10px 15px;border-radius:14px}.brand strong{display:block;font-size:11px;letter-spacing:.2em;color:var(--cyan)}.brand span{display:block;color:var(--muted);font-size:10px;letter-spacing:.14em;margin-top:3px}
 .status{padding:9px 12px;border-radius:12px;color:#c4e7f5;font-size:10px;letter-spacing:.12em;text-align:right}
 .bottom{display:flex;align-items:end;justify-content:space-between;gap:14px}.glass{border-radius:16px}.welcome{padding:15px 17px;max-width:min(470px,70vw)}.eyebrow{font-size:9px;letter-spacing:.2em;color:var(--cyan);font-weight:800}.welcome h1{font-size:clamp(16px,2vw,23px);line-height:1.15;margin:5px 0}.welcome p{font-size:12px;color:var(--muted);margin:0;max-width:58ch}
@@ -56,7 +56,7 @@ button,a.btn{box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(210,245,2
 <div id="hud">
  <div class="topbar">
   <div class="brand"><strong>GHOSTCORP <span style="display:inline;color:#fff">/</span> IMMERSIVE SYSTEMS</strong><span>PRIVATE HQ CONCEPT · QUEST 3 OPTIMIZED</span></div>
-  <div class="status" id="status">WORLD INITIALIZING</div><div class="status" id="agentStatus">PRIVATE AGENT DATA LOCKED</div><div class="status" id="liveBadge" style="color:#ffb020">○ STANDBY — FEED OFFLINE</div>
+  <div class="status" id="status">WORLD INITIALIZING</div><div class="status" id="agentStatus">PRIVATE AGENT DATA LOCKED</div><div class="status" id="serviceHealthBadge" aria-live="polite" title="Public, read-only Render service health">SERVERS CHECKING</div><div class="status" id="liveBadge" style="color:#ffb020">○ STANDBY — FEED OFFLINE</div>
  </div>
  <div class="bottom">
   <section class="glass welcome"><div class="eyebrow" id="eyebrow">WELCOME · OWNER EXPERIENCE</div><h1 id="heading">A business world beyond the screen.</h1><p id="copy">This is the GhostCorp business world — walk the Brand District, meet the fleet on the Fleet Deck, and open the store, services, and articles. Every part of the business is reachable from inside here. Live agent data stays locked until the private backend is deployed; the roster you see is the real crew, shown on standby.</p></section>
@@ -1455,5 +1455,6 @@ if(navigator.xr)navigator.xr.isSessionSupported('immersive-vr').then(ok=>status.
 
 </script>
 <script src="./world-connection.js" defer></script>
+<script src="./service-health.js" defer></script>
 </body>
 </html>
