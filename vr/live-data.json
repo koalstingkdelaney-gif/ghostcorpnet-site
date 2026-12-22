@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T17:28:54.511286Z",
+ "generated_at": "2026-12-22T17:44:05.990107Z",
  "metrics": {
-  "leads_total": 25287,
-  "leads_today": 51,
+  "leads_total": 25292,
+  "leads_today": 56,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -12,10 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AgentSpend Firewall",
+   "text": "Filed invention: AgentSpend Firewall",
+   "at": "2026-12-22T17:32:43Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Documentation Kit",
+   "at": "2026-12-22T17:31:49Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Incident Response Pl\u2026",
+   "text": "Filed invention: Agent Spend Incident Response Playbook & Runbooks",
+   "at": "2026-12-22T17:31:28Z"
+  },
+  {
    "bot": "Dork Scouts",
-   "label": "Filed lead: Michael Wolsten Consulting",
-   "text": "Filed lead: Michael Wolsten Consulting",
-   "at": "2026-12-22T17:27:15Z"
+   "label": "Filed lead: Beyond Wellness",
+   "text": "Filed lead: Beyond Wellness",
+   "at": "2026-12-22T17:29:16Z"
   },
   {
    "bot": "Stage",
@@ -40,24 +58,6 @@
    "label": "Filed: AgentSpend Firewall",
    "text": "Filed invention: AgentSpend Firewall",
    "at": "2026-12-22T16:58:24Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Token Spend Governance\u2026",
-   "text": "Filed invention: AI Agent Token Spend Governance Kit \u2014 Per-Agent Budgets, Audit Trails & Incident Runbooks",
-   "at": "2026-12-22T16:40:22Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook for EU AI Act Compliance",
-   "at": "2026-12-22T16:39:49Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Token Spend & Anomaly I\u2026",
-   "text": "Filed invention: AI Agent Token Spend & Anomaly Incident Response Playbook",
-   "at": "2026-12-22T16:39:34Z"
   },
   {
    "bot": "Sieve",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Incident Response Playbook & Runbooks",
+    "at": "2026-12-22T17:31:28Z"
+   },
+   {
     "title": "AI Agent Token Spend & Anomaly Incident Response Playbook",
     "at": "2026-12-22T16:39:34Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
     "at": "2026-12-22T15:36:20Z"
-   },
-   {
-    "title": "LLM Incident Response Playbook & Audit Kit",
-    "at": "2026-12-22T14:30:30Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Article 14 Human Oversight Documentation Kit",
+    "at": "2026-12-22T17:31:49Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook for EU AI Act Compliance",
     "at": "2026-12-22T16:39:49Z"
@@ -183,10 +187,6 @@
    {
     "title": "Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
     "at": "2026-12-22T15:36:24Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Overrun & Spend Cap Kit",
-    "at": "2026-12-22T14:30:43Z"
    }
   ],
   "Stage": [
@@ -219,30 +219,30 @@
   ],
   "Angle": [
    {
+    "title": "AgentSpend Firewall",
+    "at": "2026-12-22T17:32:43Z"
+   },
+   {
     "title": "AI Agent Token Spend Governance Kit \u2014 Per-Agent Budgets, Au\u2026",
     "at": "2026-12-22T16:40:22Z"
    },
    {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Governor Kit",
     "at": "2026-12-22T15:36:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Cap & Cost Overrun Kit",
-    "at": "2026-12-22T14:31:44Z"
    }
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: New York Coffee Club",
-    "at": "2026-12-22T17:27:15Z"
+    "title": "Lead: Crockers Car Care",
+    "at": "2026-12-22T17:29:16Z"
    },
    {
-    "title": "Lead: workflowww",
-    "at": "2026-12-22T17:27:15Z"
+    "title": "Lead: Down To Earth Landscaping",
+    "at": "2026-12-22T17:29:16Z"
    },
    {
-    "title": "Lead: NestPet Co",
-    "at": "2026-12-22T17:27:15Z"
+    "title": "Lead: Better Homes and Gardens Real Estate Beyond",
+    "at": "2026-12-22T17:29:16Z"
    }
   ],
   "Jarvis": [
@@ -280,16 +280,16 @@
   "Vesper": 1870,
   "Lexicon": 1864,
   "Ultron": 1507,
-  "Reel": 2002,
-  "Cut": 1829,
+  "Reel": 2003,
+  "Cut": 1830,
   "Stage": 1822,
   "Sieve": 1989,
-  "Angle": 1468,
-  "Dork Scouts": 23272,
+  "Angle": 1469,
+  "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T17:27:15Z",
+ "last_activity": "2026-12-22T17:32:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
