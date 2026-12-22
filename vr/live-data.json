@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T10:14:26.039177Z",
+ "generated_at": "2026-12-22T10:29:36.391143Z",
  "metrics": {
-  "leads_total": 25245,
-  "leads_today": 18,
+  "leads_total": 25251,
+  "leads_today": 24,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1290,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent LLM Token-Burst Circ\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token-Burst Circuit Breaker & Cost Governor",
+   "at": "2026-12-22T10:16:33Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Compliance & Audit-Tra\u2026",
+   "text": "Filed invention: EU AI Act Compliance & Audit-Trail Playbook for AI Engineering Leads",
+   "at": "2026-12-22T10:16:30Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Spend Guardrail & Audit Co\u2026",
+   "text": "Filed invention: Agent-Spend Guardrail & Audit Compliance Suite",
+   "at": "2026-12-22T10:16:17Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Governance &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Governance & Audit-Trail Playbook",
+   "at": "2026-12-22T10:16:08Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Runbook Automation Kit",
+   "at": "2026-12-22T10:15:58Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous EU AI Act Article 14\u2026",
@@ -42,46 +72,16 @@
    "at": "2026-12-22T09:16:58.631480Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 14: Human-in-t\u2026",
-   "text": "Filed invention: EU AI Act Article 14: Human-in-the-Loop Agent Override Protocol",
-   "at": "2026-12-22T09:14:52Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Latency & Cost\u2026",
-   "text": "Filed invention: Autonomous Agent Latency & Cost Monitor: EU AI Act Edition",
-   "at": "2026-12-22T09:14:43Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous Agent Spend Guard & C\u2026",
    "text": "Filed invention: Autonomous Agent Spend Guard & Circuit Breaker Kit",
    "at": "2026-12-22T09:14:34Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Compliance Audi\u2026",
-   "text": "Filed invention: Autonomous Agent Compliance Audit Suite: EU AI Act Edition",
-   "at": "2026-12-22T09:14:20Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous AI Agent Audit Log &\u2026",
    "text": "Filed invention: Autonomous AI Agent Audit Log & Retention Kit",
    "at": "2026-12-22T08:56:08Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-to-Human Escalation Protoc\u2026",
-   "text": "Filed invention: Agent-to-Human Escalation Protocol Kit",
-   "at": "2026-12-22T08:25:14Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Incident Response \"Bl\u2026",
-   "text": "Filed invention: Autonomous Incident Response \"Black Box\" Recorder",
-   "at": "2026-12-22T08:25:06Z"
   },
   {
    "bot": "Dork Scouts",
@@ -99,19 +99,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Incident-Response & Runbook Automation Kit",
+    "at": "2026-12-22T10:15:58Z"
+   },
+   {
     "title": "Autonomous Incident Response \"Black Box\" Recorder",
     "at": "2026-12-22T08:25:06Z"
    },
    {
     "title": "AI Agent Incident Response Playbook \u2013 Article 4 Edition",
     "at": "2026-12-22T05:19:23Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Incident Response Runbook",
-    "at": "2026-12-22T04:29:29Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Spend Guardrail & Audit Compliance Suite",
+    "at": "2026-12-22T10:16:17Z"
+   },
    {
     "title": "Agent-to-Human Escalation Protocol Kit",
     "at": "2026-12-22T08:25:14Z"
@@ -119,10 +123,6 @@
    {
     "title": "AI Agent Incident Response Runbook: Article 14 Edition",
     "at": "2026-12-22T04:29:48Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2026-12-22T03:23:31Z"
    }
   ],
   "Vesper": [
@@ -141,16 +141,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous AI Agent Governance & Audit-Trail Playbook",
+    "at": "2026-12-22T10:16:08Z"
+   },
+   {
     "title": "Autonomous Agent Compliance Audit Suite: EU AI Act Edition",
     "at": "2026-12-22T09:14:20Z"
    },
    {
     "title": "AI Agent Deployment Compliance Evidence Pack",
     "at": "2026-12-22T03:23:20Z"
-   },
-   {
-    "title": "Agent Spend Control & Audit Kit",
-    "at": "2026-12-22T02:41:08Z"
    }
   ],
   "Ultron": [
@@ -197,19 +197,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Compliance & Audit-Trail Playbook for AI Engineer\u2026",
+    "at": "2026-12-22T10:16:30Z"
+   },
+   {
     "title": "Autonomous Agent Latency & Cost Monitor: EU AI Act Edition",
     "at": "2026-12-22T09:14:43Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Implementation Kit",
     "at": "2026-12-22T08:25:29Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Log Kit",
-    "at": "2026-12-22T07:22:39Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Multi-Agent LLM Token-Burst Circuit Breaker & Cost Governor",
+    "at": "2026-12-22T10:16:33Z"
+   },
    {
     "title": "EU AI Act Article 14: Human-in-the-Loop Agent Override Prot\u2026",
     "at": "2026-12-22T09:14:52Z"
@@ -217,10 +221,6 @@
    {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-22T08:25:32Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Log Kit",
-    "at": "2026-12-22T07:22:47Z"
    }
   ],
   "Angle": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1876,
-  "Forge": 2179,
+  "Puck": 1877,
+  "Forge": 2180,
   "Vesper": 1864,
-  "Lexicon": 1858,
+  "Lexicon": 1859,
   "Ultron": 1501,
   "Reel": 1996,
   "Cut": 1822,
-  "Stage": 1815,
-  "Sieve": 1982,
+  "Stage": 1816,
+  "Sieve": 1983,
   "Angle": 1460,
   "Dork Scouts": 23252,
   "Jarvis": 1290,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T10:14:10Z",
+ "last_activity": "2026-12-22T10:16:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
