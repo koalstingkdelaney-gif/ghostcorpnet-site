@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T15:19:58.512392Z",
+ "generated_at": "2026-12-22T15:35:11.413987Z",
  "metrics": {
   "leads_total": 25276,
   "leads_today": 43,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Trail Immobilizer",
+   "text": "Filed invention: AI Agent Audit Trail Immobilizer",
+   "at": "2026-12-22T15:31:01Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Kit for Enterprise Agent Deployments",
    "at": "2026-12-22T15:02:09Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Circuit Breaker: Real-Time\u2026",
-   "text": "Filed invention: Agent Circuit Breaker: Real-Time Cost & Policy Enforcement Sidecar",
-   "at": "2026-12-22T14:50:41Z"
   },
   {
    "bot": "Jarvis",
@@ -155,16 +155,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Trail Immobilizer",
+    "at": "2026-12-22T15:31:01Z"
+   },
+   {
     "title": "Agent Circuit Breaker: Real-Time Cost & Policy Enforcement\u2026",
     "at": "2026-12-22T14:50:41Z"
    },
    {
     "title": "LLM Cost Governance Runtime \u2014 `llm-guard`",
     "at": "2026-12-22T14:08:42Z"
-   },
-   {
-    "title": "AI Agent Compliance Runtime (AACR)",
-    "at": "2026-12-22T12:33:17Z"
    }
   ],
   "Reel": [
@@ -285,7 +285,7 @@
   "Forge": 2182,
   "Vesper": 1868,
   "Lexicon": 1864,
-  "Ultron": 1504,
+  "Ultron": 1505,
   "Reel": 2000,
   "Cut": 1827,
   "Stage": 1821,
@@ -295,7 +295,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T15:03:07Z",
+ "last_activity": "2026-12-22T15:31:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
