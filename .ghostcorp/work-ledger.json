@@ -58,7 +58,11 @@
         "The panel is read-only and does not upload, edit, delete, publish, share, or change asset visibility.",
         "Live account access requires SKIV_API_KEY in the backend deployment secret manager; no key was provided or configured."
       ],
-      "verification": "New UI awaits CI and live Skiv account verification; no deployment performed."
+      "verification": "Passed: website VR smoke run 2264 and repository integrity run 56 completed successfully. Backend PR workflow run 831 passed 484 tests (2 skipped), Ruff, dependency audit, Meshtastic contract, container build and persistent-data smoke test; backend integrity run 117 passed. Live Skiv account verification and deployment remain pending.",
+      "commits": [
+        "72a7ff05e9926ce197641affca98b15cf7fa6fe2",
+        "c995afaea72842a25a83aaf73c375de38dc542f8"
+      ]
     }
   ]
 }
