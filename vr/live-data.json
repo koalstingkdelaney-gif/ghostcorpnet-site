@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T17:06:11.136697Z",
+ "generated_at": "2026-12-22T17:21:20.854430Z",
  "metrics": {
   "leads_total": 25279,
   "leads_today": 43,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Token Budget & Incident\u2026",
+   "text": "Filed invention: AI Agent Token Budget & Incident Severity Calculator",
+   "at": "2026-12-22T17:11:39Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Multi-Agent API Cost Allocation\u2026",
+   "text": "Filed invention: Multi-Agent API Cost Allocation & Departmental Showback Ledger",
+   "at": "2026-12-22T17:10:58Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend Governance & Inci\u2026",
+   "text": "Filed invention: AI Agent Spend Governance & Incident Response Bundle",
+   "at": "2026-12-22T17:10:42Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AgentSpend Firewall",
@@ -42,28 +60,10 @@
    "at": "2026-12-22T16:08:13Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: LLM Agent Spend Governor: Hard-C\u2026",
-   "text": "Filed invention: LLM Agent Spend Governor: Hard-Cap Middleware & Incident Runbook",
-   "at": "2026-12-22T16:07:34Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Production AI Agent Kill-Switch\u2026",
    "text": "Filed invention: Production AI Agent Kill-Switch & Hard Spend Limit Middleware",
    "at": "2026-12-22T16:07:16Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous API Spend Throttler &\u2026",
-   "text": "Filed invention: Autonomous API Spend Throttler & Token Leak Circuit Breaker",
-   "at": "2026-12-22T16:06:49Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Budget & Token R\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
-   "at": "2026-12-22T15:02:53Z"
   },
   {
    "bot": "Lexicon",
@@ -88,16 +88,14 @@
    "label": "Filed lead: E-J Sebas Lawn Care & Lands\u2026",
    "text": "Filed lead: E-J Sebas Lawn Care & Landscaping",
    "at": "2026-12-22T11:29:00Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-22T05:09:08.618Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Spend Governance & Incident Response Bundle",
+    "at": "2026-12-22T17:10:42Z"
+   },
    {
     "title": "Autonomous API Spend Throttler & Token Leak Circuit Breaker",
     "at": "2026-12-22T16:06:49Z"
@@ -105,10 +103,6 @@
    {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit for Ent\u2026",
     "at": "2026-12-22T15:02:09Z"
-   },
-   {
-    "title": "Autonomous AI Agent Red-Teaming & Jailbreak Playbook",
-    "at": "2026-12-22T13:58:55Z"
    }
   ],
   "Forge": [
@@ -127,16 +121,16 @@
   ],
   "Vesper": [
    {
+    "title": "Multi-Agent API Cost Allocation & Departmental Showback Led\u2026",
+    "at": "2026-12-22T17:10:58Z"
+   },
+   {
     "title": "LLM Agent Spend Governor: Hard-Cap Middleware & Incident Ru\u2026",
     "at": "2026-12-22T16:07:34Z"
    },
    {
     "title": "Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
     "at": "2026-12-22T15:02:35Z"
-   },
-   {
-    "title": "Agent Spend-Guard Logic Audit Kit",
-    "at": "2026-12-22T13:14:34Z"
    }
   ],
   "Lexicon": [
@@ -197,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Token Budget & Incident Severity Calculator",
+    "at": "2026-12-22T17:11:39Z"
+   },
+   {
     "title": "Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
     "at": "2026-12-22T15:02:53Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit for Ent\u2026",
     "at": "2026-12-22T13:59:21Z"
-   },
-   {
-    "title": "Agent Spend-Guard Logic Audit Kit",
-    "at": "2026-12-22T13:14:41Z"
    }
   ],
   "Sieve": [
@@ -281,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1882,
+  "Puck": 1883,
   "Forge": 2183,
-  "Vesper": 1869,
+  "Vesper": 1870,
   "Lexicon": 1864,
   "Ultron": 1507,
   "Reel": 2002,
   "Cut": 1829,
-  "Stage": 1821,
+  "Stage": 1822,
   "Sieve": 1989,
   "Angle": 1468,
   "Dork Scouts": 23264,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T16:58:24Z",
+ "last_activity": "2026-12-22T17:11:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
