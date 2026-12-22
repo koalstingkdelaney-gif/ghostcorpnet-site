@@ -46,6 +46,19 @@
         "No always-on microphone, raw-audio backend upload, neural decoding, or automatic dispatch."
       ],
       "verification": "No CI status was returned for these new commits yet; earlier website smoke/integrity checks apply only to the prior commit."
+    },
+    {
+      "id": "skiv-owner-media-vault-2026-12-22",
+      "title": "Add read-only Skiv media library panel to GhostCorp owner Action Center",
+      "status": "implemented_pending_ci",
+      "branch": "feature/ghostmind-owner-console",
+      "details": [
+        "Added owner Action Center panel for Skiv (formerly Muse.ai) library status, video metadata, collection summaries, and in-library search results.",
+        "The UI calls only owner-authenticated GhostCorp API endpoints; no Skiv key is exposed to the browser.",
+        "The panel is read-only and does not upload, edit, delete, publish, share, or change asset visibility.",
+        "Live account access requires SKIV_API_KEY in the backend deployment secret manager; no key was provided or configured."
+      ],
+      "verification": "New UI awaits CI and live Skiv account verification; no deployment performed."
     }
   ]
 }
