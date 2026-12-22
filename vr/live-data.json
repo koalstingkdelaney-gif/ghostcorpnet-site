@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T17:44:05.990107Z",
+ "generated_at": "2026-12-22T17:59:18.792847Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AgentSpend Sentinel",
+   "text": "Filed invention: AgentSpend Sentinel",
+   "at": "2026-12-22T17:44:22Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AgentSpend Firewall",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Spend Governance & Inci\u2026",
    "text": "Filed invention: AI Agent Spend Governance & Incident Response Bundle",
    "at": "2026-12-22T17:10:42Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AgentSpend Firewall",
-   "text": "Filed invention: AgentSpend Firewall",
-   "at": "2026-12-22T16:58:24Z"
   },
   {
    "bot": "Sieve",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AgentSpend Sentinel",
+    "at": "2026-12-22T17:44:22Z"
+   },
+   {
     "title": "AgentSpend Firewall",
     "at": "2026-12-22T16:58:24Z"
    },
    {
     "title": "AgentToken Ledger",
     "at": "2026-12-22T16:17:31Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Immobilizer",
-    "at": "2026-12-22T15:31:01Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2183,
   "Vesper": 1870,
   "Lexicon": 1864,
-  "Ultron": 1507,
+  "Ultron": 1508,
   "Reel": 2003,
   "Cut": 1830,
   "Stage": 1822,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T17:32:43Z",
+ "last_activity": "2026-12-22T17:44:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
