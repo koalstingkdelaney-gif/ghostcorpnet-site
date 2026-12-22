@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T14:12:49.637997Z",
+ "generated_at": "2026-12-22T14:27:59.207454Z",
  "metrics": {
-  "leads_total": 25270,
+  "leads_total": 25276,
   "leads_today": 43,
   "ideas_built": 452,
   "ideas_total": 613,
-  "outreach_sent_total": 1291,
-  "outreach_sent_today": 3,
+  "outreach_sent_total": 1311,
+  "outreach_sent_today": 23,
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to air-comfort.com",
+   "text": "Sent pitch to air-comfort.com",
+   "at": "2026-12-22T14:19:31.797299Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261222-027",
+   "text": "Filed lead brief LD-20261222-027",
+   "at": "2026-12-22T14:19:31.590936Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: LLM Cost Governance Runtime \u2014 `l\u2026",
@@ -66,12 +78,6 @@
    "at": "2026-12-22T13:28:24Z"
   },
   {
-   "bot": "Jarvis",
-   "label": "Sent pitch to lounge.ai",
-   "text": "Sent pitch to lounge.ai",
-   "at": "2026-12-22T13:20:42Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent Spend-Guard Logic Audit Kit",
    "text": "Filed invention: Agent Spend-Guard Logic Audit Kit",
@@ -82,12 +88,6 @@
    "label": "Filed lead: E-J Sebas Lawn Care & Lands\u2026",
    "text": "Filed lead: E-J Sebas Lawn Care & Landscaping",
    "at": "2026-12-22T11:29:00Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261222-015",
-   "text": "Filed lead brief LD-20261222-015",
-   "at": "2026-12-22T09:16:58.631480Z"
   },
   {
    "bot": "ChatGPT",
@@ -253,30 +253,30 @@
   ],
   "Jarvis": [
    {
-    "title": "Pitch to lounge.ai",
-    "at": "2026-12-22T13:20:42Z"
+    "title": "Pitch to air-comfort.com",
+    "at": "2026-12-22T14:19:31.797299Z"
    },
    {
-    "title": "Pitch to infiniterankers.io",
-    "at": "2026-12-22T10:04:45.988745Z"
+    "title": "Pitch to gmail.com",
+    "at": "2026-12-22T14:19:27.280715Z"
    },
    {
-    "title": "Pitch to toolinsidr.com",
-    "at": "2026-12-22T09:31:21Z"
+    "title": "Pitch to capitolclimate.com",
+    "at": "2026-12-22T14:19:23.794913Z"
    }
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261222-015",
-    "at": "2026-12-22T09:16:58.631480Z"
+    "title": "Brief LD-20261222-027",
+    "at": "2026-12-22T14:19:31.590936Z"
    },
    {
-    "title": "Brief LD-20261222-014",
-    "at": "2026-12-22T09:16:58.631480Z"
+    "title": "Brief LD-20261222-026",
+    "at": "2026-12-22T14:19:31.590936Z"
    },
    {
-    "title": "Brief LD-20261222-013",
-    "at": "2026-12-22T09:16:58.631480Z"
+    "title": "Brief LD-20261222-025",
+    "at": "2026-12-22T14:19:31.590936Z"
    }
   ]
  },
@@ -292,10 +292,10 @@
   "Sieve": 1987,
   "Angle": 1464,
   "Dork Scouts": 23264,
-  "Jarvis": 1291,
-  "Google Geek Crew": 1552
+  "Jarvis": 1311,
+  "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T14:08:42Z",
+ "last_activity": "2026-12-22T14:19:31.797299Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
