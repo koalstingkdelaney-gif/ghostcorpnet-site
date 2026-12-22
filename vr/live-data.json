@@ -1,16 +1,52 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T13:12:11.990587Z",
+ "generated_at": "2026-12-22T13:27:16.549808Z",
  "metrics": {
   "leads_total": 25270,
   "leads_today": 43,
   "ideas_built": 452,
   "ideas_total": 613,
-  "outreach_sent_total": 1290,
-  "outreach_sent_today": 2,
+  "outreach_sent_total": 1291,
+  "outreach_sent_today": 3,
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to lounge.ai",
+   "text": "Sent pitch to lounge.ai",
+   "at": "2026-12-22T13:20:42Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Spend-Guard\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Guard Integration Kit",
+   "at": "2026-12-22T13:14:44Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Spend-Guard Logic Audit Kit",
+   "text": "Filed invention: Agent Spend-Guard Logic Audit Kit",
+   "at": "2026-12-22T13:14:41Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Spend-Guard Logic Audit Kit",
+   "text": "Filed invention: Agent Spend-Guard Logic Audit Kit",
+   "at": "2026-12-22T13:14:34Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Ops SOC-2 Audit Readiness\u2026",
+   "text": "Filed invention: Agent-Ops SOC-2 Audit Readiness Bundle",
+   "at": "2026-12-22T13:14:28Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Incident Post-M\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Post-Mortem Playbook",
+   "at": "2026-12-22T13:14:26Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Compliance\u2026",
@@ -36,52 +72,16 @@
    "at": "2026-12-22T12:33:17Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Compliance Suite",
-   "at": "2026-12-22T12:13:37Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Enterprise AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Enterprise AI Agent Circuit-Breaker & Audit Middleware",
-   "at": "2026-12-22T12:13:34Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production-Grade AI Agent Token\u2026",
-   "text": "Filed invention: Production-Grade AI Agent Token Governor & Circuit-Breaker Kit",
-   "at": "2026-12-22T12:13:16Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Middleware",
    "at": "2026-12-22T12:13:12Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 14 Autonomous\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Autonomous Agent Compliance Kit",
-   "at": "2026-12-22T12:13:00Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend-Velocity Calculat\u2026",
-   "text": "Filed invention: AI Agent Spend-Velocity Calculator",
-   "at": "2026-12-22T12:12:55Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: E-J Sebas Lawn Care & Lands\u2026",
    "text": "Filed lead: E-J Sebas Lawn Care & Landscaping",
    "at": "2026-12-22T11:29:00Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to infiniterankers.io",
-   "text": "Sent pitch to infiniterankers.io",
-   "at": "2026-12-22T10:04:45.988745Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -99,16 +99,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Incident Post-Mortem Playbook",
+    "at": "2026-12-22T13:14:26Z"
+   },
+   {
     "title": "AI Agent Spend-Velocity Calculator",
     "at": "2026-12-22T12:12:55Z"
    },
    {
     "title": "Autonomous Agent Incident-Response & Runbook Automation Kit",
     "at": "2026-12-22T10:15:58Z"
-   },
-   {
-    "title": "Autonomous Incident Response \"Black Box\" Recorder",
-    "at": "2026-12-22T08:25:06Z"
    }
   ],
   "Forge": [
@@ -127,19 +127,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Spend-Guard Logic Audit Kit",
+    "at": "2026-12-22T13:14:34Z"
+   },
+   {
     "title": "Production-Grade AI Agent Token Governor & Circuit-Breaker\u2026",
     "at": "2026-12-22T12:13:16Z"
    },
    {
     "title": "AI Agent Spend and Token-Burst Risk Matrix",
     "at": "2026-12-22T11:11:48Z"
-   },
-   {
-    "title": "Autonomous Agent Spend Guard & Circuit Breaker Kit",
-    "at": "2026-12-22T09:14:34Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent-Ops SOC-2 Audit Readiness Bundle",
+    "at": "2026-12-22T13:14:28Z"
+   },
    {
     "title": "EU AI Act Article 14 Autonomous Agent Compliance Kit",
     "at": "2026-12-22T12:13:00Z"
@@ -147,10 +151,6 @@
    {
     "title": "EU AI Act Article 14: Human-in-the-Loop Implementation Fram\u2026",
     "at": "2026-12-22T11:11:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Governance & Audit-Trail Playbook",
-    "at": "2026-12-22T10:16:08Z"
    }
   ],
   "Ultron": [
@@ -197,19 +197,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent Spend-Guard Logic Audit Kit",
+    "at": "2026-12-22T13:14:41Z"
+   },
+   {
     "title": "Enterprise AI Agent Circuit-Breaker & Audit Middleware",
     "at": "2026-12-22T12:13:34Z"
    },
    {
     "title": "Autonomous AI Agent Incident-Response Runbook Bundle",
     "at": "2026-12-22T11:11:56Z"
-   },
-   {
-    "title": "EU AI Act Compliance & Audit-Trail Playbook for AI Engineer\u2026",
-    "at": "2026-12-22T10:16:30Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Spend-Guard Integration Kit",
+    "at": "2026-12-22T13:14:44Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Compliance Suite",
     "at": "2026-12-22T12:13:37Z"
@@ -217,10 +221,6 @@
    {
     "title": "EU AI Act Article 14 Audit Trail Package",
     "at": "2026-12-22T11:12:04Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token-Burst Circuit Breaker & Cost Governor",
-    "at": "2026-12-22T10:16:33Z"
    }
   ],
   "Angle": [
@@ -253,16 +253,16 @@
   ],
   "Jarvis": [
    {
+    "title": "Pitch to lounge.ai",
+    "at": "2026-12-22T13:20:42Z"
+   },
+   {
     "title": "Pitch to infiniterankers.io",
     "at": "2026-12-22T10:04:45.988745Z"
    },
    {
     "title": "Pitch to toolinsidr.com",
     "at": "2026-12-22T09:31:21Z"
-   },
-   {
-    "title": "Pitch to aivalley.ai",
-    "at": "2026-12-21T14:41:31.954535Z"
    }
   ],
   "Google Geek Crew": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1878,
+  "Puck": 1879,
   "Forge": 2181,
-  "Vesper": 1866,
-  "Lexicon": 1861,
+  "Vesper": 1867,
+  "Lexicon": 1862,
   "Ultron": 1502,
   "Reel": 1998,
   "Cut": 1825,
-  "Stage": 1818,
-  "Sieve": 1985,
+  "Stage": 1819,
+  "Sieve": 1986,
   "Angle": 1463,
   "Dork Scouts": 23264,
-  "Jarvis": 1290,
+  "Jarvis": 1291,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T12:44:18Z",
+ "last_activity": "2026-12-22T13:20:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
