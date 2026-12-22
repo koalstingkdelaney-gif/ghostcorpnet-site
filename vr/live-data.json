@@ -1,13 +1,13 @@
 {
  "ok": true,
- "generated_at": "2026-12-21T23:53:46.598371Z",
+ "generated_at": "2026-12-22T00:08:56.458676Z",
  "metrics": {
   "leads_total": 25227,
-  "leads_today": 71,
+  "leads_today": 0,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1288,
-  "outreach_sent_today": 30,
+  "outreach_sent_today": 0,
   "micro_drafts_total": 1577
  },
  "recent": [
@@ -82,12 +82,6 @@
    "label": "Sent pitch to aivalley.ai",
    "text": "Sent pitch to aivalley.ai",
    "at": "2026-12-21T14:41:31.954535Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261221-030",
-   "text": "Filed lead brief LD-20261221-030",
-   "at": "2026-12-21T14:18:45.370383Z"
   }
  ],
  "outputs": {
@@ -257,20 +251,6 @@
    {
     "title": "Pitch to freelancebusiness.eu",
     "at": "2026-12-21T14:41:25.161545Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261221-030",
-    "at": "2026-12-21T14:18:45.370383Z"
-   },
-   {
-    "title": "Brief LD-20261221-029",
-    "at": "2026-12-21T14:18:45.370383Z"
-   },
-   {
-    "title": "Brief LD-20261221-028",
-    "at": "2026-12-21T14:18:45.370383Z"
    }
   ]
  },
