@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T07:19:40.577260Z",
+ "generated_at": "2026-12-22T07:34:49.336134Z",
  "metrics": {
   "leads_total": 25245,
   "leads_today": 18,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Log Kit",
+   "at": "2026-12-22T07:22:47Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Log Kit",
+   "at": "2026-12-22T07:22:39Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
@@ -60,22 +72,10 @@
    "at": "2026-12-22T04:29:48Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent Spend Control & Audit Kit",
-   "text": "Filed invention: Agent Spend Control & Audit Kit",
-   "at": "2026-12-22T03:26:16Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Deployment Compliance E\u2026",
    "text": "Filed invention: AI Agent Deployment Compliance Evidence Pack",
    "at": "2026-12-22T03:23:20Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Compliance Incident Response\u2026",
-   "text": "Filed invention: AI Compliance Incident Response Playbook",
-   "at": "2026-12-21T23:26:30Z"
   }
  ],
  "outputs": {
@@ -179,19 +179,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 14 Human Oversight Log Kit",
+    "at": "2026-12-22T07:22:39Z"
+   },
+   {
     "title": "AI Compliance Incident Response Playbook",
     "at": "2026-12-21T23:26:30Z"
    },
    {
     "title": "AI Agent EU Compliance Risk Calculator",
     "at": "2026-12-21T17:19:31Z"
-   },
-   {
-    "title": "AI Compliance Incident Response Kit for Enterprise Teams",
-    "at": "2026-12-21T14:33:58Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 14 Human Oversight Log Kit",
+    "at": "2026-12-22T07:22:47Z"
+   },
    {
     "title": "Agent Spend Control & Audit Kit",
     "at": "2026-12-22T03:26:16Z"
@@ -199,10 +203,6 @@
    {
     "title": "LLM Cost Overrun Incident Response Kit",
     "at": "2026-12-21T19:29:16Z"
-   },
-   {
-    "title": "LLM Spend Monitoring & Alert Dashboard",
-    "at": "2026-12-21T17:20:07Z"
    }
   ],
   "Angle": [
@@ -256,14 +256,14 @@
   "Ultron": 1498,
   "Reel": 1994,
   "Cut": 1821,
-  "Stage": 1812,
-  "Sieve": 1979,
+  "Stage": 1813,
+  "Sieve": 1980,
   "Angle": 1458,
   "Dork Scouts": 23252,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T07:05:41Z",
+ "last_activity": "2026-12-22T07:22:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
