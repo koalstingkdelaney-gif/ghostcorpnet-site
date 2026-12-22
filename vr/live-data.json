@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T09:43:57.391026Z",
+ "generated_at": "2026-12-22T09:59:08.444547Z",
  "metrics": {
   "leads_total": 25245,
   "leads_today": 18,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14: Human-in-t\u2026",
+   "text": "Filed invention: EU AI Act Article 14: Human-in-the-Loop Agent Override Protocol",
+   "at": "2026-12-22T09:45:51Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Kit",
+   "at": "2026-12-22T09:45:28Z"
+  },
   {
    "bot": "Jarvis",
    "label": "Sent pitch to toolinsidr.com",
@@ -48,22 +60,10 @@
    "at": "2026-12-22T09:14:20Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Oversight:\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Oversight: Agent Override Protocol",
-   "at": "2026-12-22T08:56:17Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous AI Agent Audit Log &\u2026",
    "text": "Filed invention: Autonomous AI Agent Audit Log & Retention Kit",
    "at": "2026-12-22T08:56:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Incident Response Playbook\u2026",
-   "text": "Filed invention: Agent Incident Response Playbook: EU AI Act Edition",
-   "at": "2026-12-22T08:56:05Z"
   },
   {
    "bot": "Ultron",
@@ -169,16 +169,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
+    "at": "2026-12-22T09:45:28Z"
+   },
+   {
     "title": "Agent Incident Response Playbook: EU AI Act Edition",
     "at": "2026-12-22T08:56:05Z"
    },
    {
     "title": "Agent Spend Guard Verification Kit",
     "at": "2026-12-22T05:03:05Z"
-   },
-   {
-    "title": "Agent Spend Kill Switch Kit",
-    "at": "2026-12-21T20:03:06Z"
    }
   ],
   "Cut": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14: Human-in-the-Loop Agent Override Prot\u2026",
+    "at": "2026-12-22T09:45:51Z"
+   },
+   {
     "title": "EU AI Act Article 14 Oversight: Agent Override Protocol",
     "at": "2026-12-22T08:56:17Z"
    },
    {
     "title": "EU AI Act Article 14 Incident Response Runbook",
     "at": "2026-12-22T07:05:41Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Evidence Kit",
-    "at": "2026-12-22T03:58:54Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +286,16 @@
   "Vesper": 1864,
   "Lexicon": 1858,
   "Ultron": 1500,
-  "Reel": 1995,
+  "Reel": 1996,
   "Cut": 1822,
   "Stage": 1815,
   "Sieve": 1982,
-  "Angle": 1459,
+  "Angle": 1460,
   "Dork Scouts": 23252,
   "Jarvis": 1289,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T09:31:21Z",
+ "last_activity": "2026-12-22T09:45:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
