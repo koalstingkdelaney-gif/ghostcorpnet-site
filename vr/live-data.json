@@ -1,16 +1,22 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T09:28:48.373111Z",
+ "generated_at": "2026-12-22T09:43:57.391026Z",
  "metrics": {
   "leads_total": 25245,
   "leads_today": 18,
   "ideas_built": 452,
   "ideas_total": 613,
-  "outreach_sent_total": 1288,
-  "outreach_sent_today": 0,
+  "outreach_sent_total": 1289,
+  "outreach_sent_today": 1,
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to toolinsidr.com",
+   "text": "Sent pitch to toolinsidr.com",
+   "at": "2026-12-22T09:31:21Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261222-015",
@@ -247,16 +253,16 @@
   ],
   "Jarvis": [
    {
+    "title": "Pitch to toolinsidr.com",
+    "at": "2026-12-22T09:31:21Z"
+   },
+   {
     "title": "Pitch to aivalley.ai",
     "at": "2026-12-21T14:41:31.954535Z"
    },
    {
     "title": "Pitch to freelance-heroes.com",
     "at": "2026-12-21T14:41:28.715432Z"
-   },
-   {
-    "title": "Pitch to freelancebusiness.eu",
-    "at": "2026-12-21T14:41:25.161545Z"
    }
   ],
   "Google Geek Crew": [
@@ -286,10 +292,10 @@
   "Sieve": 1982,
   "Angle": 1459,
   "Dork Scouts": 23252,
-  "Jarvis": 1288,
+  "Jarvis": 1289,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T09:16:58.631480Z",
+ "last_activity": "2026-12-22T09:31:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
