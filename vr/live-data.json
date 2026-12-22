@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T08:50:43.227253Z",
+ "generated_at": "2026-12-22T09:05:52.238031Z",
  "metrics": {
   "leads_total": 25245,
   "leads_today": 18,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Oversight:\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Oversight: Agent Override Protocol",
+   "at": "2026-12-22T08:56:17Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Audit Log &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Audit Log & Retention Kit",
+   "at": "2026-12-22T08:56:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Incident Response Playbook\u2026",
+   "text": "Filed invention: Agent Incident Response Playbook: EU AI Act Edition",
+   "at": "2026-12-22T08:56:05Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Kit Certification Pipeline",
@@ -42,12 +60,6 @@
    "at": "2026-12-22T08:25:06Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Incident Response Runbook",
-   "at": "2026-12-22T07:05:41Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: IndyGreen",
    "text": "Filed lead: IndyGreen",
@@ -58,18 +70,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-22T05:09:08.618Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Spend Guard Verification CLI",
-   "text": "Filed invention: Spend Guard Verification CLI",
-   "at": "2026-12-22T05:03:34Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Spend Guard Verification K\u2026",
-   "text": "Filed invention: Agent Spend Guard Verification Kit",
-   "at": "2026-12-22T05:03:05Z"
   },
   {
    "bot": "Lexicon",
@@ -151,19 +151,23 @@
   ],
   "Reel": [
    {
+    "title": "Agent Incident Response Playbook: EU AI Act Edition",
+    "at": "2026-12-22T08:56:05Z"
+   },
+   {
     "title": "Agent Spend Guard Verification Kit",
     "at": "2026-12-22T05:03:05Z"
    },
    {
     "title": "Agent Spend Kill Switch Kit",
     "at": "2026-12-21T20:03:06Z"
-   },
-   {
-    "title": "AI Agent Spend Governance & Compliance Kit",
-    "at": "2026-12-21T17:51:07Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Audit Log & Retention Kit",
+    "at": "2026-12-22T08:56:08Z"
+   },
    {
     "title": "Spend Guard Verification CLI",
     "at": "2026-12-22T05:03:34Z"
@@ -171,10 +175,6 @@
    {
     "title": "AI Agent Spend Guard Kit",
     "at": "2026-12-21T20:46:46Z"
-   },
-   {
-    "title": "Agent Spend Kill Switch Script",
-    "at": "2026-12-21T18:53:22Z"
    }
   ],
   "Stage": [
@@ -207,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Oversight: Agent Override Protocol",
+    "at": "2026-12-22T08:56:17Z"
+   },
+   {
     "title": "EU AI Act Article 14 Incident Response Runbook",
     "at": "2026-12-22T07:05:41Z"
    },
    {
     "title": "EU AI Act Article 14 Compliance Evidence Kit",
     "at": "2026-12-22T03:58:54Z"
-   },
-   {
-    "title": "AI Agent Spend Kill Switch Kit",
-    "at": "2026-12-22T01:02:21Z"
    }
   ],
   "Dork Scouts": [
@@ -254,16 +254,16 @@
   "Vesper": 1863,
   "Lexicon": 1857,
   "Ultron": 1500,
-  "Reel": 1994,
-  "Cut": 1821,
+  "Reel": 1995,
+  "Cut": 1822,
   "Stage": 1814,
   "Sieve": 1981,
-  "Angle": 1458,
+  "Angle": 1459,
   "Dork Scouts": 23252,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T08:42:08Z",
+ "last_activity": "2026-12-22T08:56:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
