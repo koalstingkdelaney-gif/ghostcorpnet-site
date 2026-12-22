@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T21:15:02.488482Z",
+ "generated_at": "2026-12-22T21:30:11.377812Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook \u2013 EU AI Act Edition",
+   "at": "2026-12-22T21:16:07Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Incident-Re\u2026",
@@ -72,12 +78,6 @@
    "at": "2026-12-22T17:29:16Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Production AI Agent Kill-Switch\u2026",
-   "text": "Filed invention: Production AI Agent Kill-Switch & Hard Spend Limit Middleware",
-   "at": "2026-12-22T16:07:16Z"
-  },
-  {
    "bot": "Jarvis",
    "label": "Sent pitch to lonelyoctopus.com",
    "text": "Sent pitch to lonelyoctopus.com",
@@ -107,16 +107,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Playbook \u2013 EU AI Act Edition",
+    "at": "2026-12-22T21:16:07Z"
+   },
+   {
     "title": "Production AI Agent Kill-Switch & Hard Spend Limit Middlewa\u2026",
     "at": "2026-12-22T16:07:16Z"
    },
    {
     "title": "Autonomous AI Agent Production Deployment Runbook",
     "at": "2026-12-22T13:59:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Middleware",
-    "at": "2026-12-22T12:13:12Z"
    }
   ],
   "Vesper": [
@@ -276,7 +276,7 @@
  },
  "totals": {
   "Puck": 1885,
-  "Forge": 2183,
+  "Forge": 2184,
   "Vesper": 1871,
   "Lexicon": 1865,
   "Ultron": 1510,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T20:43:10Z",
+ "last_activity": "2026-12-22T21:16:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
