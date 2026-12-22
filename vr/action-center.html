@@ -45,7 +45,7 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
     <section class="panel"><h2>Agent lifecycle and task queue</h2><div id="runtime"></div></section>
     <section class="panel" id="ghostmindPanel">
       <h2>GHOSTMIND · Thought capture and AI Hive</h2>
-      <p class="small">Private idea capture for the owner. Type an idea or paste a voice transcript. Saving is explicit. Dispatch sends a bounded research/planning task to an existing researcher agent; it does not publish, spend, contact people, execute code, or change production systems. Neural decoding and microphone capture are not connected.</p>
+      <p class="small">Private idea capture for the owner. Type an idea, paste a transcript, or use browser speech recognition with an explicit Start/Stop control. Speech recognition may depend on browser support and provider behavior. Saving is separate and requires consent. Dispatch sends a bounded research/planning task to an existing researcher agent; it does not publish, spend, contact people, execute code, or change production systems. Neural decoding is not connected.</p>
       <form id="ghostmindCaptureForm" style="display:grid;gap:9px;margin:12px 0">
         <label>Capture source
           <select id="ghostmindCaptureKind" style="display:block;width:100%;padding:10px;margin-top:5px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px">
@@ -56,6 +56,8 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
         <label>Idea or transcript
           <textarea id="ghostmindContent" required minlength="1" maxlength="4000" rows="4" placeholder="Capture the idea you want GhostCorp to work on…" style="display:block;width:100%;padding:10px;margin-top:5px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px"></textarea>
         </label>
+        <div class="row"><button id="ghostmindVoiceStart" type="button">Start voice capture</button><button id="ghostmindVoiceStop" type="button" disabled>Stop recording</button></div>
+        <p id="ghostmindVoiceStatus" class="small" role="status">Voice capture starts only when you press Start. Browser speech recognition availability varies by device.</p>
         <label class="small"><input id="ghostmindConsent" type="checkbox" required> I consent to storing this idea in my private GhostCorp memory.</label>
         <button id="ghostmindCaptureButton" type="submit">Save private idea</button>
         <p id="ghostmindCaptureStatus" class="small" role="status"></p>
@@ -267,6 +269,39 @@ $('#ghostmindCaptureForm').addEventListener('submit',async event=>{
  }catch(e){status.textContent=e.message;}
  finally{button.disabled=false;}
 });
+let ghostmindRecognition=null;
+const voiceStart=$('#ghostmindVoiceStart'),voiceStop=$('#ghostmindVoiceStop'),voiceStatus=$('#ghostmindVoiceStatus');
+function stopGhostMindVoice(){
+ if(ghostmindRecognition){try{ghostmindRecognition.stop();}catch(e){}}
+}
+voiceStart.addEventListener('click',()=>{
+ const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SpeechRecognition){voiceStatus.textContent='This browser does not provide speech recognition. Paste a transcript instead.';return;}
+ if(ghostmindRecognition){stopGhostMindVoice();return;}
+ const recognition=new SpeechRecognition();ghostmindRecognition=recognition;
+ recognition.lang=navigator.language||'en-US';recognition.continuous=true;recognition.interimResults=true;
+ voiceStart.disabled=true;voiceStop.disabled=false;
+ $('#ghostmindCaptureKind').value='voice_transcript';
+ voiceStatus.textContent='Listening. Press Stop when finished. Nothing is saved until you submit with consent.';
+ recognition.onresult=event=>{
+  let finalText='',interimText='';
+  for(let i=event.resultIndex;i<event.results.length;i++){
+   const part=event.results[i][0]?.transcript||'';
+   if(event.results[i].isFinal)finalText+=part+' ';else interimText+=part;
+  }
+  const area=$('#ghostmindContent');
+  if(finalText)area.value=(area.value+' '+finalText).trim().slice(0,4000);
+  voiceStatus.textContent='Listening… '+(interimText||'Speech captured. Press Stop when finished.');
+ };
+ recognition.onerror=event=>{voiceStatus.textContent='Speech recognition stopped: '+(event.error||'unknown error')+'. You can edit or paste the transcript.';};
+ recognition.onend=()=>{
+  ghostmindRecognition=null;voiceStart.disabled=false;voiceStop.disabled=true;
+  voiceStatus.textContent='Voice capture stopped. Review the transcript before saving.';
+ };
+ try{recognition.start();}catch(e){ghostmindRecognition=null;voiceStart.disabled=false;voiceStop.disabled=true;voiceStatus.textContent='Could not start microphone capture. Check browser permission and try again.';}
+});
+voiceStop.addEventListener('click',stopGhostMindVoice);
+window.addEventListener('pagehide',stopGhostMindVoice,{once:true});
 $('#ghostmindRefresh').addEventListener('click',()=>loadGhostMind());
 $('#prospectDiscoveryForm').addEventListener('submit',async event=>{
  event.preventDefault();
