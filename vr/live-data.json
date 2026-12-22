@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T13:27:16.549808Z",
+ "generated_at": "2026-12-22T13:42:30.818188Z",
  "metrics": {
   "leads_total": 25270,
   "leads_today": 43,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Token-Limit\u2026",
+   "text": "Filed invention: Autonomous AI Agent Token-Limit Enforcement Runbook",
+   "at": "2026-12-22T13:28:47Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance Documentati\u2026",
+   "text": "Filed invention: EU AI Act Compliance Documentation Suite for Agent-Ops",
+   "at": "2026-12-22T13:28:35Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident-Response Playbook",
+   "at": "2026-12-22T13:28:24Z"
+  },
   {
    "bot": "Jarvis",
    "label": "Sent pitch to lounge.ai",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous Agent Incident Post-M\u2026",
    "text": "Filed invention: Autonomous Agent Incident Post-Mortem Playbook",
    "at": "2026-12-22T13:14:26Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Compliance Playbook for AI Engineering Leads",
-   "at": "2026-12-22T12:44:18Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Playbook",
-   "at": "2026-12-22T12:44:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend-Guard Implementat\u2026",
-   "text": "Filed invention: AI Agent Spend-Guard Implementation Guide",
-   "at": "2026-12-22T12:44:06Z"
   },
   {
    "bot": "Ultron",
@@ -169,19 +169,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Incident-Response Playbook",
+    "at": "2026-12-22T13:28:24Z"
+   },
+   {
     "title": "AI Agent Spend-Guard Implementation Guide",
     "at": "2026-12-22T12:44:06Z"
    },
    {
     "title": "Autonomous AI Agent Incident-Response & Runbook Automation\u2026",
     "at": "2026-12-22T10:47:07Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
-    "at": "2026-12-22T09:45:28Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Compliance Documentation Suite for Agent-Ops",
+    "at": "2026-12-22T13:28:35Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Playbook",
     "at": "2026-12-22T12:44:08Z"
@@ -189,10 +193,6 @@
    {
     "title": "Autonomous AI Agent Audit & Incident Response Kit",
     "at": "2026-12-22T11:42:39Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap Calculator",
-    "at": "2026-12-22T10:47:10Z"
    }
   ],
   "Stage": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Token-Limit Enforcement Runbook",
+    "at": "2026-12-22T13:28:47Z"
+   },
+   {
     "title": "EU AI Act Article 14 Compliance Playbook for AI Engineering\u2026",
     "at": "2026-12-22T12:44:18Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Middleware",
     "at": "2026-12-22T11:42:48Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Compliance Toolkit",
-    "at": "2026-12-22T10:47:18Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +286,16 @@
   "Vesper": 1867,
   "Lexicon": 1862,
   "Ultron": 1502,
-  "Reel": 1998,
-  "Cut": 1825,
+  "Reel": 1999,
+  "Cut": 1826,
   "Stage": 1819,
   "Sieve": 1986,
-  "Angle": 1463,
+  "Angle": 1464,
   "Dork Scouts": 23264,
   "Jarvis": 1291,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T13:20:42Z",
+ "last_activity": "2026-12-22T13:28:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
