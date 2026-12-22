@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T09:59:08.444547Z",
+ "generated_at": "2026-12-22T10:14:26.039177Z",
  "metrics": {
   "leads_total": 25245,
   "leads_today": 18,
   "ideas_built": 452,
   "ideas_total": 613,
-  "outreach_sent_total": 1289,
-  "outreach_sent_today": 1,
+  "outreach_sent_total": 1290,
+  "outreach_sent_today": 2,
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous EU AI Act Article 14\u2026",
+   "text": "Filed invention: Autonomous EU AI Act Article 14 Runtime Kill-Switch",
+   "at": "2026-12-22T10:14:10Z"
+  },
+  {
+   "bot": "Jarvis",
+   "label": "Sent pitch to infiniterankers.io",
+   "text": "Sent pitch to infiniterankers.io",
+   "at": "2026-12-22T10:04:45.988745Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14: Human-in-t\u2026",
@@ -22,12 +34,6 @@
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Kit",
    "at": "2026-12-22T09:45:28Z"
-  },
-  {
-   "bot": "Jarvis",
-   "label": "Sent pitch to toolinsidr.com",
-   "text": "Sent pitch to toolinsidr.com",
-   "at": "2026-12-22T09:31:21Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous AI Agent Audit Log &\u2026",
    "text": "Filed invention: Autonomous AI Agent Audit Log & Retention Kit",
    "at": "2026-12-22T08:56:08Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Kit Certification Pipeline",
-   "text": "Filed invention: Kit Certification Pipeline",
-   "at": "2026-12-22T08:42:08Z"
   },
   {
    "bot": "Forge",
@@ -155,16 +155,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous EU AI Act Article 14 Runtime Kill-Switch",
+    "at": "2026-12-22T10:14:10Z"
+   },
+   {
     "title": "Kit Certification Pipeline",
     "at": "2026-12-22T08:42:08Z"
    },
    {
     "title": "EU AI Act Article 14 Compliance Verification Engine",
     "at": "2026-12-22T07:50:44Z"
-   },
-   {
-    "title": "AI Compliance Pricing & Verification Atlas",
-    "at": "2026-12-22T05:05:08Z"
    }
   ],
   "Reel": [
@@ -253,16 +253,16 @@
   ],
   "Jarvis": [
    {
+    "title": "Pitch to infiniterankers.io",
+    "at": "2026-12-22T10:04:45.988745Z"
+   },
+   {
     "title": "Pitch to toolinsidr.com",
     "at": "2026-12-22T09:31:21Z"
    },
    {
     "title": "Pitch to aivalley.ai",
     "at": "2026-12-21T14:41:31.954535Z"
-   },
-   {
-    "title": "Pitch to freelance-heroes.com",
-    "at": "2026-12-21T14:41:28.715432Z"
    }
   ],
   "Google Geek Crew": [
@@ -285,17 +285,17 @@
   "Forge": 2179,
   "Vesper": 1864,
   "Lexicon": 1858,
-  "Ultron": 1500,
+  "Ultron": 1501,
   "Reel": 1996,
   "Cut": 1822,
   "Stage": 1815,
   "Sieve": 1982,
   "Angle": 1460,
   "Dork Scouts": 23252,
-  "Jarvis": 1289,
+  "Jarvis": 1290,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T09:45:51Z",
+ "last_activity": "2026-12-22T10:14:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
