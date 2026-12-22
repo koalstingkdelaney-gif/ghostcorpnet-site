@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "repository": "ghostcorpnet-site",
+  "entries": [
+    {
+      "work_item": "GHOSTMIND owner Action Center capture and Hive dispatch panel",
+      "branch": "feature/ghostmind-owner-console",
+      "pull_request": 66,
+      "state": "in_review",
+      "scope": [
+        "typed idea capture",
+        "explicit-consent voice transcript capture",
+        "private idea history",
+        "research queue dispatch",
+        "queue status and result display"
+      ],
+      "verification": {
+        "vr_static_smoke": "passed",
+        "repository_integrity": "passed_after_manifest_added",
+        "production_deployment": "not_performed",
+        "end_to_end_backend": "pending_backend_deployment_and_owner_session"
+      },
+      "safety_boundaries": [
+        "owner session and CSRF protected API",
+        "no microphone or always-on audio capture",
+        "no raw EEG capture or arbitrary thought decoding",
+        "no code execution, spending, publication, or external contact"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-22",
+  "work_items": [
+    {
+      "id": "ghostmind-browser-voice-capture-2026-12-22",
+      "title": "Add explicit browser voice capture to GHOSTMIND owner console",
+      "status": "implemented_pending_ci",
+      "branch": "feature/ghostmind-owner-console",
+      "commits": [
+        "2b475d3b57a1fcf25564a8ae5279153e1db03f43",
+        "4ca0e853932f29b8489cf722130346519619af9b"
+      ],
+      "details": [
+        "Added user-triggered Start/Stop Web Speech API capture with editable transcript.",
+        "Saving remains separate and requires explicit private-memory consent.",
+        "Unsupported browsers retain manual transcript entry; Quest/mobile compatibility remains unverified.",
+        "No always-on microphone, raw-audio backend upload, neural decoding, or automatic dispatch."
+      ],
+      "verification": "No CI status was returned for these new commits yet; earlier website smoke/integrity checks apply only to the prior commit."
+    },
+    {
+      "id": "skiv-owner-media-vault-2026-12-22",
+      "title": "Add read-only Skiv media library panel to GhostCorp owner Action Center",
+      "status": "implemented_pending_ci",
+      "branch": "feature/ghostmind-owner-console",
+      "details": [
+        "Added owner Action Center panel for Skiv (formerly Muse.ai) library status, video metadata, collection summaries, and in-library search results.",
+        "The UI calls only owner-authenticated GhostCorp API endpoints; no Skiv key is exposed to the browser.",
+        "The panel is read-only and does not upload, edit, delete, publish, share, or change asset visibility.",
+        "Live account access requires SKIV_API_KEY in the backend deployment secret manager; no key was provided or configured.",
+        "Added on-demand owner transcript viewing for individual videos; transcript text is not persisted to GhostCorp.",
+        "Added direct owner links to Skiv video pages for assets with standalone pages; hidden videos do not receive standalone links."
+      ],
+      "verification": "Passed: website VR smoke run 2269 and repository integrity run 61 completed successfully. Backend PR workflow run 844 passed 487 tests (2 skipped, 1 warning), Ruff, dependency audit, Meshtastic contract, container build and persistent-data smoke test; backend integrity run 124 passed. Live Skiv account verification and deployment remain pending.",
+      "commits": [
+        "72a7ff05e9926ce197641affca98b15cf7fa6fe2",
+        "c995afaea72842a25a83aaf73c375de38dc542f8",
+        "9d8e52b0dcbc77056a06e9b7c11de622dd246342",
+        "5d1ae1b352aedaedf4225d26dcc7d1970a599b24",
+        "51508c81d854346ca90c512f70ff87094c0544f1"
+      ]
+    }
+  ]
+}

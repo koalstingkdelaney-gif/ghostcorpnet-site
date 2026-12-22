@@ -43,6 +43,48 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
       </form><div id="products"></div></section>
     <section class="panel"><h2>Dream Realm review queue</h2><p class="small">Dream proposals cannot deploy, publish, contact customers or spend money on their own.</p><div id="dreams"></div></section>
     <section class="panel"><h2>Agent lifecycle and task queue</h2><div id="runtime"></div></section>
+    <section class="panel" id="ghostmindPanel">
+      <h2>GHOSTMIND · Thought capture and AI Hive</h2>
+      <p class="small">Private idea capture for the owner. Type an idea, paste a transcript, or use browser speech recognition with an explicit Start/Stop control. Speech recognition may depend on browser support and provider behavior. Saving is separate and requires consent. Dispatch sends a bounded research/planning task to an existing researcher agent; it does not publish, spend, contact people, execute code, or change production systems. Neural decoding is not connected.</p>
+      <form id="ghostmindCaptureForm" style="display:grid;gap:9px;margin:12px 0">
+        <label>Capture source
+          <select id="ghostmindCaptureKind" style="display:block;width:100%;padding:10px;margin-top:5px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px">
+            <option value="text">Typed thought / idea</option>
+            <option value="voice_transcript">Voice transcript (paste text)</option>
+          </select>
+        </label>
+        <label>Idea or transcript
+          <textarea id="ghostmindContent" required minlength="1" maxlength="4000" rows="4" placeholder="Capture the idea you want GhostCorp to work on…" style="display:block;width:100%;padding:10px;margin-top:5px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px"></textarea>
+        </label>
+        <div class="row"><button id="ghostmindVoiceStart" type="button">Start voice capture</button><button id="ghostmindVoiceStop" type="button" disabled>Stop recording</button></div>
+        <p id="ghostmindVoiceStatus" class="small" role="status">Voice capture starts only when you press Start. Browser speech recognition availability varies by device.</p>
+        <label class="small"><input id="ghostmindConsent" type="checkbox" required> I consent to storing this idea in my private GhostCorp memory.</label>
+        <button id="ghostmindCaptureButton" type="submit">Save private idea</button>
+        <p id="ghostmindCaptureStatus" class="small" role="status"></p>
+      </form>
+      <div class="row" style="align-items:center;gap:10px">
+        <label class="small" for="ghostmindDivision">Research division</label>
+        <select id="ghostmindDivision" style="padding:9px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px"></select>
+        <button id="ghostmindRefresh" type="button">Refresh ideas</button>
+      </div>
+      <div id="ghostmindIdeas" style="margin-top:12px"></div>
+      <p id="ghostmindStatus" class="small" role="status">Checking GHOSTMIND availability…</p>
+    </section>
+    <section class="panel" id="skivPanel">
+      <h2>Skiv media vault · Muse.ai</h2>
+      <p class="small">Owner-only, read-only connection to your existing video library. Browse titles and collections, then search inside your videos for spoken words and visual matches. GhostCorp does not upload, edit, delete, publish, or change visibility. Your Skiv API key stays on the backend.</p>
+      <p><a href="https://skiv.com" target="_blank" rel="noopener noreferrer">Open Skiv library</a></p>
+      <p id="skivStatus" class="small" role="status">Checking Skiv connection…</p>
+      <div class="row" style="align-items:center;gap:10px;flex-wrap:wrap">
+        <label class="small" for="skivQuery">Search your video library</label>
+        <input id="skivQuery" type="search" minlength="2" maxlength="200" placeholder="A phrase, object, action, or topic" style="min-width:220px;padding:9px;background:#071725;color:#eff8ff;border:1px solid #25445a;border-radius:8px">
+        <button id="skivSearchButton" type="button">Search videos</button>
+        <button id="skivRefresh" type="button">Refresh library</button>
+      </div>
+      <div id="skivSearchResults" style="margin-top:12px"></div>
+      <h3>Videos</h3><div id="skivVideos"></div>
+      <h3>Collections</h3><div id="skivCollections"></div>
+    </section>
     <section class="panel"><h2>Website service requests</h2><p class="small">Customer-approved workflow: audit, proposal, one-time approval link, verified Gumroad payment, then manual delivery. No customer emails are sent automatically.</p><div id="serviceRequests"></div></section>
     <section class="panel"><h2>Prospect discovery and CRM</h2>
       <p class="small">Find public business listings for a city, review source evidence, qualify a service fit, and draft a fixed-price proposal. Public phone numbers and websites are not contact consent. Nothing is sent automatically.</p>
@@ -68,6 +110,110 @@ async function api(path,options={}){const headers={'Content-Type':'application/j
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=String(text);return el}
 function sectionItem(parent,title,detail,meta){const wrap=node('div','item');wrap.append(node('div','tag',meta||''));wrap.append(node('strong','',title||'Untitled'));wrap.append(node('p','muted',detail||''));parent.append(wrap);return wrap}
 function actionButton(parent,label,fn){const b=node('button','',label);b.addEventListener('click',async()=>{b.disabled=true;try{await fn();await loadDashboard();}catch(e){$('#message').textContent=e.message;b.disabled=false;}});parent.append(b)}
+async function loadGhostMind(){
+ const list=$('#ghostmindIdeas'),status=$('#ghostmindStatus'),division=$('#ghostmindDivision');
+ list.replaceChildren();
+ try{
+  const [state,ideas]=await Promise.all([
+   api('/api/ghostmind/status'),
+   api('/api/ghostmind/ideas?limit=50')
+  ]);
+  const selected=division.value;
+  division.replaceChildren();
+  for(const slug of (state.available_divisions||[])){
+   const option=node('option','',slug);option.value=slug;division.append(option);
+  }
+  if(selected&&[...division.options].some(o=>o.value===selected))division.value=selected;
+  status.textContent='GHOSTMIND online · '+(ideas.items||[]).length+' stored ideas · model gateway '+(state.model_gateway_default||'status unavailable')+'.';
+  const items=ideas.items||[];
+  if(!items.length)list.append(node('p','muted','No ideas captured yet.'));
+  for(const idea of items){
+   const taskState=idea.task_status||'not_dispatched';
+   const item=sectionItem(list,idea.content,idea.intent+' · '+idea.status+' · worker task: '+taskState,idea.capture_kind+' · '+new Date(idea.created_at).toLocaleString());
+   if(idea.task_result?.content)item.append(node('p','',idea.task_result.content));
+   else if(idea.task_result?.reason)item.append(node('p','small','Worker result: '+idea.task_result.reason));
+   if(idea.status==='CAPTURED'){
+    actionButton(item,'Dispatch to research Hive',async()=>{
+     if(!division.value)throw new Error('Create a GhostCorp division before dispatching ideas.');
+     await api('/api/ghostmind/ideas/'+encodeURIComponent(idea.id)+'/dispatch',{
+      method:'POST',body:JSON.stringify({division_slug:division.value})
+     });
+    });
+   }
+  }
+ }catch(e){
+  status.textContent='GHOSTMIND unavailable: '+e.message+'. The backend route must be deployed before ideas can be stored or dispatched.';
+  list.append(node('p','muted','No idea was changed.'));
+ }
+}
+
+async function loadSkivSearch(){
+ const status=$('#skivStatus'),results=$('#skivSearchResults'),query=$('#skivQuery').value.trim();
+ if(query.length<2){status.textContent='Enter at least two characters to search.';return;}
+ const button=$('#skivSearchButton');button.disabled=true;results.replaceChildren();
+ try{
+  const data=await api('/api/skiv/search?q='+encodeURIComponent(query));
+  const items=data.items||[];
+  if(!items.length)results.append(node('p','muted','No matching moments found.'));
+  for(const match of items){
+   const times=(match.timestamps||[]).map(t=>Math.round(t*10)/10+'s').join(' · ')||'No timestamp supplied';
+   const item=sectionItem(results,'Video '+match.svid,times,'Skiv match');
+   item.append(node('p','small','Open the matching video from your Skiv library. Search results do not copy video content into GhostCorp.'));
+  }
+ }catch(e){status.textContent='Skiv search unavailable: '+e.message;}
+ finally{button.disabled=false;}
+}
+async function loadSkiv(){
+ const status=$('#skivStatus'),videos=$('#skivVideos'),collections=$('#skivCollections');
+ videos.replaceChildren();collections.replaceChildren();
+ try{
+  const state=await api('/api/skiv/status');
+  if(!state.configured){
+   status.textContent='Not connected. Create a Skiv API key in Skiv Settings and add it as SKIV_API_KEY in the backend secret manager. Never paste the key into this page or chat.';
+   videos.append(node('p','muted','Library metadata will appear after the backend is configured and deployed.'));
+   collections.append(node('p','muted','No collection data loaded.'));
+   return;
+  }
+  status.textContent='Skiv connected · read-only mode. Loading your library…';
+  const [videoData,collectionData]=await Promise.all([
+   api('/api/skiv/videos?limit=50'),api('/api/skiv/collections')
+  ]);
+  const items=videoData.items||[],groups=collectionData.items||[];
+  status.textContent='Skiv connected · '+items.length+' videos · '+groups.length+' collections · read-only.';
+  if(!items.length)videos.append(node('p','muted','No videos returned by Skiv.'));
+  for(const video of items){
+   const meta=[video.visibility,video.media,video.duration?Math.round(video.duration)+' sec':'duration unavailable',video.ingesting?'processing':'indexed'].join(' · ');
+   const item=sectionItem(videos,video.title,video.description||'No description',meta);
+   const transcriptButton=node('button','','Load transcript');
+   transcriptButton.addEventListener('click',async()=>{
+    transcriptButton.disabled=true;transcriptButton.textContent='Loading transcript…';
+    try{
+     const result=await api('/api/skiv/videos/'+encodeURIComponent(video.svid)+'/transcript');
+     const transcript=node('pre','small',result.transcript||'No speech transcript available.');
+     transcript.style.whiteSpace='pre-wrap';transcript.style.overflowWrap='anywhere';transcript.style.maxHeight='320px';transcript.style.overflow='auto';
+     item.append(transcript);
+     transcriptButton.textContent='Transcript loaded';
+    }catch(e){transcriptButton.textContent='Transcript unavailable';status.textContent='Transcript could not be loaded: '+e.message;}
+    finally{transcriptButton.disabled=false;}
+   });
+   item.append(transcriptButton);
+   if(video.watch_url){
+    const openLink=node('a','','Open video in Skiv');
+    openLink.href=video.watch_url;openLink.target='_blank';openLink.rel='noopener noreferrer';
+    item.append(openLink);
+   }
+  }
+  if(!groups.length)collections.append(node('p','muted','No collections returned by Skiv.'));
+  for(const group of groups) sectionItem(collections,group.name,(group.video_count||0)+' videos',group.visibility);
+ }catch(e){
+  status.textContent='Skiv unavailable: '+e.message+'. Check backend deployment and SKIV_API_KEY.';
+  videos.append(node('p','muted','No library data changed.'));
+ }
+}
+$('#skivSearchButton').addEventListener('click',loadSkivSearch);
+$('#skivQuery').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();loadSkivSearch();}});
+$('#skivRefresh').addEventListener('click',loadSkiv);
+
 async function loadProspects(){
  const list=$('#prospects'),status=$('#prospectStatus');list.replaceChildren();
  try{
@@ -172,6 +318,8 @@ async function loadDashboard(){
  for(const task of tasks){const result=task.result||{};const item=sectionItem(research,task.task_key+' · '+task.status,result.content||result.reason||'No model result recorded.',task.division_slug+' · attempts '+task.attempt_count);}
  $('#capabilities').replaceChildren();
  for(const [k,v] of Object.entries(d.capability_status||{}))$('#capabilities').append(node('p','small',k.replaceAll('_',' ')+': '+v));
+ await loadGhostMind();
+ await loadSkiv();
  await loadProspects();
  $('#message').textContent='Private data refreshed. No production actions were triggered.';
 }
@@ -188,6 +336,57 @@ $('#productDraftForm').addEventListener('submit',async event=>{
   $('#productDraftForm').reset();$('#productSourceId').value='0';await loadDashboard();
  }catch(e){status.textContent=e.message;}finally{button.disabled=false;}
 });
+$('#ghostmindCaptureForm').addEventListener('submit',async event=>{
+ event.preventDefault();
+ const button=$('#ghostmindCaptureButton'),status=$('#ghostmindCaptureStatus');
+ const content=$('#ghostmindContent').value.trim();
+ if(!content){status.textContent='Enter an idea or transcript first.';return;}
+ if(!$('#ghostmindConsent').checked){status.textContent='Explicit storage consent is required.';return;}
+ button.disabled=true;status.textContent='Saving private idea…';
+ try{
+  await api('/api/ghostmind/ideas',{method:'POST',body:JSON.stringify({
+   capture_kind:$('#ghostmindCaptureKind').value,content,privacy_class:'internal',consent_to_store:true
+  })});
+  $('#ghostmindContent').value='';$('#ghostmindConsent').checked=false;
+  status.textContent='Idea saved privately. It has not been dispatched yet.';
+  await loadGhostMind();
+ }catch(e){status.textContent=e.message;}
+ finally{button.disabled=false;}
+});
+let ghostmindRecognition=null;
+const voiceStart=$('#ghostmindVoiceStart'),voiceStop=$('#ghostmindVoiceStop'),voiceStatus=$('#ghostmindVoiceStatus');
+function stopGhostMindVoice(){
+ if(ghostmindRecognition){try{ghostmindRecognition.stop();}catch(e){}}
+}
+voiceStart.addEventListener('click',()=>{
+ const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SpeechRecognition){voiceStatus.textContent='This browser does not provide speech recognition. Paste a transcript instead.';return;}
+ if(ghostmindRecognition){stopGhostMindVoice();return;}
+ const recognition=new SpeechRecognition();ghostmindRecognition=recognition;
+ recognition.lang=navigator.language||'en-US';recognition.continuous=true;recognition.interimResults=true;
+ voiceStart.disabled=true;voiceStop.disabled=false;
+ $('#ghostmindCaptureKind').value='voice_transcript';
+ voiceStatus.textContent='Listening. Press Stop when finished. Nothing is saved until you submit with consent.';
+ recognition.onresult=event=>{
+  let finalText='',interimText='';
+  for(let i=event.resultIndex;i<event.results.length;i++){
+   const part=event.results[i][0]?.transcript||'';
+   if(event.results[i].isFinal)finalText+=part+' ';else interimText+=part;
+  }
+  const area=$('#ghostmindContent');
+  if(finalText)area.value=(area.value+' '+finalText).trim().slice(0,4000);
+  voiceStatus.textContent='Listening… '+(interimText||'Speech captured. Press Stop when finished.');
+ };
+ recognition.onerror=event=>{voiceStatus.textContent='Speech recognition stopped: '+(event.error||'unknown error')+'. You can edit or paste the transcript.';};
+ recognition.onend=()=>{
+  ghostmindRecognition=null;voiceStart.disabled=false;voiceStop.disabled=true;
+  voiceStatus.textContent='Voice capture stopped. Review the transcript before saving.';
+ };
+ try{recognition.start();}catch(e){ghostmindRecognition=null;voiceStart.disabled=false;voiceStop.disabled=true;voiceStatus.textContent='Could not start microphone capture. Check browser permission and try again.';}
+});
+voiceStop.addEventListener('click',stopGhostMindVoice);
+window.addEventListener('pagehide',stopGhostMindVoice,{once:true});
+$('#ghostmindRefresh').addEventListener('click',()=>loadGhostMind());
 $('#prospectDiscoveryForm').addEventListener('submit',async event=>{
  event.preventDefault();
  const button=$('#prospectDiscoverButton'),status=$('#prospectStatus');

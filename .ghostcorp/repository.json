@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "repository": "ghostcorpnet-site",
+  "owner": "koalstingkdelaney-gif",
+  "role": "primary_website_and_vr_client",
+  "connection": {
+    "state": "core",
+    "canonical_backend": "koalstingkdelaney-gif/Ghostcorp",
+    "primary_website": "koalstingkdelaney-gif/ghostcorpnet-site",
+    "runtime_connected": false,
+    "integration_mode": "versioned_api_or_reviewed_package"
+  },
+  "automation": {
+    "scope": [
+      "website and VR client engineering",
+      "owner console integration",
+      "accessibility",
+      "tests",
+      "security review",
+      "documentation"
+    ],
+    "scheduled_integrity_check": true,
+    "write_mode": "pull_request_only",
+    "auto_merge": false,
+    "paid_spend": "disabled",
+    "production_deploy": false
+  },
+  "core_links": [
+    "koalstingkdelaney-gif/Ghostcorp",
+    "koalstingkdelaney-gif/ghostcorpnet-site"
+  ],
+  "work_ledger": {
+    "repository": "koalstingkdelaney-gif/ghostcorpnet-site",
+    "path": ".ghostcorp/work-ledger.json"
+  },
+  "status": "classified_not_runtime_certified",
+  "owner_controls": {
+    "pause_authority": "owner",
+    "approval_required": [
+      "production deploy",
+      "paid spend",
+      "money movement",
+      "destructive changes",
+      "private customer data"
+    ]
+  }
+}
