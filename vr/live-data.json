@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T05:20:19.773403Z",
+ "generated_at": "2026-12-22T05:35:48.777714Z",
  "metrics": {
-  "leads_total": 25233,
-  "leads_today": 6,
+  "leads_total": 25245,
+  "leads_today": 18,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1288,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: IndyGreen",
+   "text": "Filed lead: IndyGreen",
+   "at": "2026-12-22T05:27:41Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Deployment Compliance E\u2026",
    "text": "Filed invention: AI Agent Deployment Compliance Evidence Pack",
    "at": "2026-12-22T03:23:20Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: The Spa Boise",
-   "text": "Filed lead: The Spa Boise",
-   "at": "2026-12-21T23:27:17Z"
   },
   {
    "bot": "Stage",
@@ -221,16 +221,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Skinner Roofing",
-    "at": "2026-12-21T23:27:17Z"
+    "title": "Lead: Larkin Landscape and Design",
+    "at": "2026-12-22T05:27:41Z"
    },
    {
-    "title": "Lead: Rejuv Medspa",
-    "at": "2026-12-21T23:27:17Z"
+    "title": "Lead: Green Thumb Outdoor Solutions",
+    "at": "2026-12-22T05:27:41Z"
    },
    {
-    "title": "Lead: Refined Aesthetics",
-    "at": "2026-12-21T23:27:17Z"
+    "title": "Lead: Andy's Neighborhood Lawncare",
+    "at": "2026-12-22T05:27:41Z"
    }
   ],
   "Jarvis": [
@@ -259,11 +259,11 @@
   "Stage": 1812,
   "Sieve": 1979,
   "Angle": 1457,
-  "Dork Scouts": 23240,
+  "Dork Scouts": 23252,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T05:19:23Z",
+ "last_activity": "2026-12-22T05:27:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
