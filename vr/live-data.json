@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T16:05:30.943094Z",
+ "generated_at": "2026-12-22T16:20:44.492728Z",
  "metrics": {
   "leads_total": 25276,
   "leads_today": 43,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AgentToken Ledger",
+   "text": "Filed invention: AgentToken Ledger",
+   "at": "2026-12-22T16:17:31Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Per-Agent LLM Budget Governor &\u2026",
+   "text": "Filed invention: Per-Agent LLM Budget Governor & Audit Log",
+   "at": "2026-12-22T16:08:13Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Agent Spend Governor: Hard-C\u2026",
+   "text": "Filed invention: LLM Agent Spend Governor: Hard-Cap Middleware & Incident Runbook",
+   "at": "2026-12-22T16:07:34Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production AI Agent Kill-Switch\u2026",
+   "text": "Filed invention: Production AI Agent Kill-Switch & Hard Spend Limit Middleware",
+   "at": "2026-12-22T16:07:16Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous API Spend Throttler &\u2026",
+   "text": "Filed invention: Autonomous API Spend Throttler & Token Leak Circuit Breaker",
+   "at": "2026-12-22T16:06:49Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
@@ -30,40 +60,16 @@
    "at": "2026-12-22T15:36:20Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Audit Trail Immobilizer",
-   "text": "Filed invention: AI Agent Audit Trail Immobilizer",
-   "at": "2026-12-22T15:31:01Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Kit",
-   "at": "2026-12-22T15:03:07Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Multi-Agent LLM Budget & Token R\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
    "at": "2026-12-22T15:02:53Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent LLM Budget & Token R\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
-   "at": "2026-12-22T15:02:35Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Multi-Agent LLM Token Leak & PII\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
    "at": "2026-12-22T15:02:12Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Kit for Enterprise Agent Deployments",
-   "at": "2026-12-22T15:02:09Z"
   },
   {
    "bot": "Jarvis",
@@ -76,12 +82,6 @@
    "label": "Filed brief LD-20261222-027",
    "text": "Filed lead brief LD-20261222-027",
    "at": "2026-12-22T14:19:31.590936Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Production D\u2026",
-   "text": "Filed invention: Autonomous AI Agent Production Deployment Runbook",
-   "at": "2026-12-22T13:59:07Z"
   },
   {
    "bot": "Dork Scouts",
@@ -99,19 +99,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous API Spend Throttler & Token Leak Circuit Breaker",
+    "at": "2026-12-22T16:06:49Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit for Ent\u2026",
     "at": "2026-12-22T15:02:09Z"
    },
    {
     "title": "Autonomous AI Agent Red-Teaming & Jailbreak Playbook",
     "at": "2026-12-22T13:58:55Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Post-Mortem Playbook",
-    "at": "2026-12-22T13:14:26Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production AI Agent Kill-Switch & Hard Spend Limit Middlewa\u2026",
+    "at": "2026-12-22T16:07:16Z"
+   },
    {
     "title": "Autonomous AI Agent Production Deployment Runbook",
     "at": "2026-12-22T13:59:07Z"
@@ -119,13 +123,13 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker Middleware",
     "at": "2026-12-22T12:13:12Z"
-   },
-   {
-    "title": "Agent-Spend Guardrail & Audit Compliance Suite",
-    "at": "2026-12-22T10:16:17Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "LLM Agent Spend Governor: Hard-Cap Middleware & Incident Ru\u2026",
+    "at": "2026-12-22T16:07:34Z"
+   },
    {
     "title": "Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
     "at": "2026-12-22T15:02:35Z"
@@ -133,10 +137,6 @@
    {
     "title": "Agent Spend-Guard Logic Audit Kit",
     "at": "2026-12-22T13:14:34Z"
-   },
-   {
-    "title": "Production-Grade AI Agent Token Governor & Circuit-Breaker\u2026",
-    "at": "2026-12-22T12:13:16Z"
    }
   ],
   "Lexicon": [
@@ -155,16 +155,16 @@
   ],
   "Ultron": [
    {
+    "title": "AgentToken Ledger",
+    "at": "2026-12-22T16:17:31Z"
+   },
+   {
     "title": "AI Agent Audit Trail Immobilizer",
     "at": "2026-12-22T15:31:01Z"
    },
    {
     "title": "Agent Circuit Breaker: Real-Time Cost & Policy Enforcement\u2026",
     "at": "2026-12-22T14:50:41Z"
-   },
-   {
-    "title": "LLM Cost Governance Runtime \u2014 `llm-guard`",
-    "at": "2026-12-22T14:08:42Z"
    }
   ],
   "Reel": [
@@ -211,16 +211,16 @@
   ],
   "Sieve": [
    {
+    "title": "Per-Agent LLM Budget Governor & Audit Log",
+    "at": "2026-12-22T16:08:13Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
     "at": "2026-12-22T15:03:07Z"
    },
    {
     "title": "Autonomous AI Agent Security Incident Runbook",
     "at": "2026-12-22T13:59:23Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend-Guard Integration Kit",
-    "at": "2026-12-22T13:14:44Z"
    }
   ],
   "Angle": [
@@ -281,21 +281,21 @@
   ]
  },
  "totals": {
-  "Puck": 1881,
-  "Forge": 2182,
-  "Vesper": 1868,
+  "Puck": 1882,
+  "Forge": 2183,
+  "Vesper": 1869,
   "Lexicon": 1864,
-  "Ultron": 1505,
+  "Ultron": 1506,
   "Reel": 2001,
   "Cut": 1828,
   "Stage": 1821,
-  "Sieve": 1988,
+  "Sieve": 1989,
   "Angle": 1467,
   "Dork Scouts": 23264,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T15:36:33Z",
+ "last_activity": "2026-12-22T16:17:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
