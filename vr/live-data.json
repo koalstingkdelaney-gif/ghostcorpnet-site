@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T01:59:06.566078Z",
+ "generated_at": "2026-12-22T02:14:16.742381Z",
  "metrics": {
   "leads_total": 25227,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Observability & Control\u2026",
+   "text": "Filed invention: AI Agent Observability & Control Plane",
+   "at": "2026-12-22T02:10:05Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: EU AI Act Agent Compliance Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent Spend Kill Switch Script",
    "text": "Filed invention: Agent Spend Kill Switch Script",
    "at": "2026-12-21T19:25:53Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Ledger Sentinel",
-   "text": "Filed invention: Autonomous Ledger Sentinel",
-   "at": "2026-12-21T18:47:30Z"
   },
   {
    "bot": "Vesper",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Observability & Control Plane",
+    "at": "2026-12-22T02:10:05Z"
+   },
+   {
     "title": "Autonomous Ledger Sentinel",
     "at": "2026-12-21T18:47:30Z"
    },
    {
     "title": "AI Spend Guard & Hard Kill\u2011Switch SDK",
     "at": "2026-12-21T06:02:23Z"
-   },
-   {
-    "title": "The Autonomous Compliance Sentinel",
-    "at": "2026-12-20T17:01:23Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 2176,
   "Vesper": 1863,
   "Lexicon": 1855,
-  "Ultron": 1494,
+  "Ultron": 1495,
   "Reel": 1993,
   "Cut": 1820,
   "Stage": 1812,
@@ -269,7 +269,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T01:33:29Z",
+ "last_activity": "2026-12-22T02:10:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
