@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T17:21:20.854430Z",
+ "generated_at": "2026-12-22T17:28:54.511286Z",
  "metrics": {
-  "leads_total": 25279,
-  "leads_today": 43,
+  "leads_total": 25287,
+  "leads_today": 51,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Michael Wolsten Consulting",
+   "text": "Filed lead: Michael Wolsten Consulting",
+   "at": "2026-12-22T17:27:15Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Token Budget & Incident\u2026",
@@ -82,12 +88,6 @@
    "label": "Filed brief LD-20261222-027",
    "text": "Filed lead brief LD-20261222-027",
    "at": "2026-12-22T14:19:31.590936Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: E-J Sebas Lawn Care & Lands\u2026",
-   "text": "Filed lead: E-J Sebas Lawn Care & Landscaping",
-   "at": "2026-12-22T11:29:00Z"
   }
  ],
  "outputs": {
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Bozeman Site Services",
-    "at": "2026-12-22T11:29:00Z"
+    "title": "Lead: New York Coffee Club",
+    "at": "2026-12-22T17:27:15Z"
    },
    {
-    "title": "Lead: Alpine Aesthetic Landscapes",
-    "at": "2026-12-22T11:29:00Z"
+    "title": "Lead: workflowww",
+    "at": "2026-12-22T17:27:15Z"
    },
    {
-    "title": "Lead: MGI Landscapes & Outdoor Living",
-    "at": "2026-12-22T11:29:00Z"
+    "title": "Lead: NestPet Co",
+    "at": "2026-12-22T17:27:15Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1822,
   "Sieve": 1989,
   "Angle": 1468,
-  "Dork Scouts": 23264,
+  "Dork Scouts": 23272,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T17:11:39Z",
+ "last_activity": "2026-12-22T17:27:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
