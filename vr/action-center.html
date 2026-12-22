@@ -183,7 +183,20 @@ async function loadSkiv(){
   if(!items.length)videos.append(node('p','muted','No videos returned by Skiv.'));
   for(const video of items){
    const meta=[video.visibility,video.media,video.duration?Math.round(video.duration)+' sec':'duration unavailable',video.ingesting?'processing':'indexed'].join(' · ');
-   sectionItem(videos,video.title,video.description||'No description',meta);
+   const item=sectionItem(videos,video.title,video.description||'No description',meta);
+   const transcriptButton=node('button','','Load transcript');
+   transcriptButton.addEventListener('click',async()=>{
+    transcriptButton.disabled=true;transcriptButton.textContent='Loading transcript…';
+    try{
+     const result=await api('/api/skiv/videos/'+encodeURIComponent(video.svid)+'/transcript');
+     const transcript=node('pre','small',result.transcript||'No speech transcript available.');
+     transcript.style.whiteSpace='pre-wrap';transcript.style.overflowWrap='anywhere';transcript.style.maxHeight='320px';transcript.style.overflow='auto';
+     item.append(transcript);
+     transcriptButton.textContent='Transcript loaded';
+    }catch(e){transcriptButton.textContent='Transcript unavailable';status.textContent='Transcript could not be loaded: '+e.message;}
+    finally{transcriptButton.disabled=false;}
+   });
+   item.append(transcriptButton);
   }
   if(!groups.length)collections.append(node('p','muted','No collections returned by Skiv.'));
   for(const group of groups) sectionItem(collections,group.name,(group.video_count||0)+' videos',group.visibility);
