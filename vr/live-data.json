@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T20:29:36.813414Z",
+ "generated_at": "2026-12-22T20:44:45.805140Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Incident-Re\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Incident-Response Runbook for AI Agent Deployments",
+   "at": "2026-12-22T20:43:10Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 14 Incident-Re\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 14 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 14 Compliance Evidence Generator",
    "at": "2026-12-22T18:05:42Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AgentSpend Firewall",
-   "text": "Filed invention: AgentSpend Firewall",
-   "at": "2026-12-22T17:32:43Z"
   },
   {
    "bot": "Dork Scouts",
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Incident-Response Runbook for AI Agent\u2026",
+    "at": "2026-12-22T20:43:10Z"
+   },
+   {
     "title": "AgentSpend Firewall",
     "at": "2026-12-22T17:32:43Z"
    },
    {
     "title": "AI Agent Token Spend Governance Kit \u2014 Per-Agent Budgets, Au\u2026",
     "at": "2026-12-22T16:40:22Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Spend Governor Kit",
-    "at": "2026-12-22T15:36:33Z"
    }
   ],
   "Dork Scouts": [
@@ -284,12 +284,12 @@
   "Cut": 1831,
   "Stage": 1824,
   "Sieve": 1990,
-  "Angle": 1469,
+  "Angle": 1470,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T20:08:05Z",
+ "last_activity": "2026-12-22T20:43:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
