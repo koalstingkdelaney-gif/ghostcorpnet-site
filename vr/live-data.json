@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T22:00:07.792540Z",
+ "generated_at": "2026-12-22T22:15:17.041121Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Runtime Compliance Eng\u2026",
+   "text": "Filed invention: EU AI Act Runtime Compliance Engine",
+   "at": "2026-12-22T22:01:29Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 14 Incident-Re\u2026",
    "text": "Filed invention: EU AI Act Article 14 Incident-Response Runbook",
    "at": "2026-12-22T20:08:05Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Model Registry & Lifecycle Go\u2026",
-   "text": "Filed invention: AI Model Registry & Lifecycle Governance Platform",
-   "at": "2026-12-22T19:54:40Z"
   },
   {
    "bot": "Vesper",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Runtime Compliance Engine",
+    "at": "2026-12-22T22:01:29Z"
+   },
+   {
     "title": "AI Model Registry & Lifecycle Governance Platform",
     "at": "2026-12-22T19:54:40Z"
    },
    {
     "title": "Agent Policy Runtime Enforcer",
     "at": "2026-12-22T19:13:01Z"
-   },
-   {
-    "title": "AgentSpend Sentinel",
-    "at": "2026-12-22T17:44:22Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2184,
   "Vesper": 1871,
   "Lexicon": 1865,
-  "Ultron": 1510,
+  "Ultron": 1511,
   "Reel": 2004,
   "Cut": 1831,
   "Stage": 1824,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T21:16:07Z",
+ "last_activity": "2026-12-22T22:01:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
