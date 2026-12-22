@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="ghostcorp-api-base" content="https://api.ghostcorpnet.com">
-<meta name="theme-color" content="#07111d"><title>GhostCorp · Owner Action Center</title>
+<meta name="theme-color" content="#07111d"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Private GhostCorp owner operations app."><link rel="manifest" href="./owner-app.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><title>GhostCorp · Owner Action Center</title>
 <style>
 :root{color-scheme:dark;--bg:#07111d;--panel:#102338;--line:#25445a;--cyan:#62e8ff;--muted:#a0b7c9;--text:#eff8ff;--green:#79e6b2;--red:#ff9d9d}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#17364d,var(--bg) 58%);color:var(--text);font:15px/1.5 system-ui,sans-serif}
@@ -16,7 +16,7 @@ h1{font-size:clamp(1.7rem,4vw,2.6rem);margin:4px 0}h2{font-size:1.1rem;margin:0 
 button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radius:9px;padding:9px 13px;font:inherit;font-weight:700;cursor:pointer;margin:4px 6px 0 0}button:hover{border-color:var(--cyan)}button:disabled{opacity:.5}
 .item{border-top:1px solid var(--line);padding:13px 0}.item:first-of-type{border-top:0}.item p{white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0}.tag{font-size:.75rem;color:var(--cyan);letter-spacing:.08em}
 #gate{padding:28px;text-align:center}#message{white-space:pre-wrap;color:var(--muted);min-height:1.5em}
-.danger{color:var(--red)}.success{color:var(--green)}
+.danger{color:var(--red)}.success{color:var(--green)}\n.update-row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.update-actions{display:flex;gap:7px;flex-wrap:wrap}.update-actions button{margin:0}.update-meta{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}.update-panel{border-color:#2f6679;background:linear-gradient(135deg,#102d40,#0b1a29)}
 @media(max-width:560px){header{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
@@ -24,7 +24,7 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
 <header><div class="brand">GHOSTCORP / OWNER OPERATIONS</div><nav><a href="./index.html">VR WORLD</a> · <a href="/">PUBLIC SITE</a></nav></header>
 <main>
   <div class="tag">PRIVATE CONTROL PLANE</div><h1>Owner Action Center</h1>
-  <p class="muted">One place to review customer problems, research, products, dream proposals and system health. Only authenticated owner sessions can load business records.</p>
+  <p class="muted">One place to review customer problems, research, products, dream proposals and system health. Only authenticated owner sessions can load business records.</p>\n  <section id="appUpdate" class="panel update-panel" aria-live="polite"><div class="update-row"><div><h2>Owner app · repository updates</h2><p id="appUpdateStatus" class="small">Connecting to the GhostCorp repository release channel…</p><p id="appBuild" class="update-meta">Source folder: <a href="https://github.com/koalstingkdelaney-gif/ghostcorpnet-site/tree/main/vr" target="_blank" rel="noopener noreferrer">ghostcorpnet-site / vr</a></p></div><div class="update-actions"><button id="installOwnerApp" type="button">INSTALL APP</button><button id="checkOwnerUpdate" type="button">CHECK NOW</button><button id="applyOwnerUpdate" type="button" hidden>RELOAD TO UPDATE</button></div></div></section>
   <section id="gate" class="panel"><h2>Owner sign-in</h2><p id="gateText" class="muted">Checking secure owner session…</p><a id="signIn" href="https://api.ghostcorpnet.com/auth/github/start" hidden><button>Sign in with authorized GitHub account</button></a></section>
   <div id="dashboard" hidden>
     <div class="row"><span id="ownerLabel" class="small"></span><button id="refresh">Refresh</button><button id="logout">Sign out</button></div>
@@ -184,7 +184,7 @@ $('#productDraftForm').addEventListener('submit',async event=>{
    solution:$('#productSolution').value,description:$('#productDescription').value,
    format:$('#productFormat').value,proposed_price_cents:Number($('#productPrice').value||0)
   })});
-  status.textContent='Draft #'+result.id+' saved. No product was published.';
+  status.textContent='Draft #'+result.id+' saved. No product was published.';\n  window.ghostcorpOwnerAppMarkClean?.();
   $('#productDraftForm').reset();$('#productSourceId').value='0';await loadDashboard();
  }catch(e){status.textContent=e.message;}finally{button.disabled=false;}
 });
@@ -197,7 +197,7 @@ $('#prospectDiscoveryForm').addEventListener('submit',async event=>{
    city:$('#prospectCity').value.trim(),state:$('#prospectState').value.trim(),limit:Number($('#prospectLimit').value)
   })});
   const counts=result.import?.counts||{};
-  status.textContent='Search complete: '+(counts.added||0)+' new, '+(counts.duplicate||0)+' already known, '+(counts.suppressed||0)+' suppressed, '+(counts.rejected||0)+' rejected. '+result.attribution+'. No outreach was sent.';
+  status.textContent='Search complete: '+(counts.added||0)+' new, '+(counts.duplicate||0)+' already known, '+(counts.suppressed||0)+' suppressed, '+(counts.rejected||0)+' rejected. '+result.attribution+'. No outreach was sent.';\n  window.ghostcorpOwnerAppMarkClean?.();
   await loadProspects();
  }catch(e){status.textContent=e.message;}
  finally{button.disabled=false;}
@@ -210,4 +210,112 @@ $('#refresh').addEventListener('click',()=>loadDashboard().catch(e=>$('#message'
 $('#logout').addEventListener('click',async()=>{try{await api('/auth/logout',{method:'POST',body:'{}'});location.href='/';}catch(e){$('#message').textContent=e.message;}});
 init();
 </script>
+
+<script>
+(function(){
+  const status=document.getElementById('appUpdateStatus');
+  const buildLabel=document.getElementById('appBuild');
+  const installButton=document.getElementById('installOwnerApp');
+  const checkButton=document.getElementById('checkOwnerUpdate');
+  const applyButton=document.getElementById('applyOwnerUpdate');
+  let currentBuild=null, pendingUpdate=false, unsavedChanges=false, installPrompt=null, registration=null;
+  let hadController=Boolean(navigator.serviceWorker&&navigator.serviceWorker.controller);
+
+  function setStatus(message){status.textContent=message;}
+  function showUpdate(message){
+    pendingUpdate=true;
+    setStatus(message+(unsavedChanges?' Update is ready; finish or discard your unsaved form edits before reloading.':' Applying update automatically…'));
+    if(unsavedChanges){applyButton.hidden=false;return;}
+    applyButton.hidden=true;
+    window.setTimeout(()=>{if(pendingUpdate&&!unsavedChanges)location.reload();},700);
+  }
+  function markClean(){
+    unsavedChanges=false;
+    if(pendingUpdate){applyButton.hidden=true;showUpdate('Update ready.');}
+  }
+  window.ghostcorpOwnerAppMarkClean=markClean;
+
+  document.addEventListener('input',event=>{
+    if(event.target&&event.target.closest&&event.target.closest('form'))unsavedChanges=true;
+  });
+  document.addEventListener('change',event=>{
+    if(event.target&&event.target.closest&&event.target.closest('form'))unsavedChanges=true;
+  });
+  window.addEventListener('beforeunload',event=>{
+    if(unsavedChanges){event.preventDefault();event.returnValue='';}
+  });
+
+  async function checkRemoteBuild(){
+    try{
+      const response=await fetch('./owner-app-version.json?check='+Date.now(),{cache:'no-store',credentials:'omit'});
+      if(!response.ok)throw new Error('Version endpoint returned '+response.status);
+      const version=await response.json();
+      const build=String(version.build||'source');
+      const deployed=version.deployedAt?new Date(version.deployedAt).toLocaleString():'not deployed yet';
+      buildLabel.textContent='Build '+build.slice(0,12)+' · '+deployed+' · source: ghostcorpnet-site/vr';
+      if(currentBuild===null){currentBuild=build;setStatus('Connected to the repository deployment channel. Automatic update checks are active.');}
+      else if(build!==currentBuild){currentBuild=build;showUpdate('A new GhostCorp repository deployment was detected.');}
+    }catch(error){
+      if(currentBuild===null)setStatus('Update channel unavailable. The installed app remains usable; reconnect to check for repository updates.');
+    }
+  }
+
+  if('beforeinstallprompt' in window){
+    window.addEventListener('beforeinstallprompt',event=>{
+      event.preventDefault();installPrompt=event;installButton.textContent='INSTALL OWNER APP';
+    });
+  }
+  window.addEventListener('appinstalled',()=>{
+    installPrompt=null;installButton.textContent='APP INSTALLED';
+    setStatus('GhostCorp Owner Operations is installed. Repository updates will be checked automatically.');
+  });
+  installButton.addEventListener('click',async()=>{
+    if(installPrompt){
+      installPrompt.prompt();
+      await installPrompt.userChoice.catch(()=>({outcome:'dismissed'}));
+      installPrompt=null;
+    }else{
+      setStatus('To install: open your browser menu and choose Install app or Add to Home screen. The app is served from the GhostCorp /vr repository folder.');
+    }
+  });
+  checkButton.addEventListener('click',async()=>{
+    checkButton.disabled=true;
+    try{
+      if(registration)await registration.update();
+      await checkRemoteBuild();
+      if(!pendingUpdate)setStatus('Checked just now. This app is linked to the latest deployed repository build.');
+    }catch(error){setStatus('Update check failed: '+error.message);}
+    finally{checkButton.disabled=false;}
+  });
+  applyButton.addEventListener('click',()=>{
+    unsavedChanges=false;pendingUpdate=false;location.reload();
+  });
+
+  if('serviceWorker' in navigator){
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{
+      if(hadController)showUpdate('A new app shell has been installed.');
+      else hadController=true;
+    });
+    navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(async reg=>{
+      registration=reg;
+      await reg.update();
+      if(reg.waiting)reg.waiting.postMessage('SKIP_WAITING');
+      reg.addEventListener('updatefound',()=>{
+        const worker=reg.installing;
+        if(worker)worker.addEventListener('statechange',()=>{
+          if(worker.state==='installed'&&navigator.serviceWorker.controller){
+            if(reg.waiting)reg.waiting.postMessage('SKIP_WAITING');
+          }
+        });
+      });
+    }).catch(()=>setStatus('App shell update service could not register. Online repository checks will still run.'));
+    window.setInterval(()=>{if(registration&&document.visibilityState==='visible')registration.update().catch(()=>{});},300000);
+  }
+  checkRemoteBuild();
+  window.setInterval(()=>{if(document.visibilityState==='visible')checkRemoteBuild();},60000);
+  window.addEventListener('focus',()=>{checkRemoteBuild();if(registration)registration.update().catch(()=>{});});
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkRemoteBuild();if(registration)registration.update().catch(()=>{});}});
+})();
+</script>
+
 </body></html>
