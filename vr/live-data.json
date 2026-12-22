@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T04:53:20.028912Z",
+ "generated_at": "2026-12-22T05:08:29.047459Z",
  "metrics": {
   "leads_total": 25233,
   "leads_today": 6,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Pricing & Verifica\u2026",
+   "text": "Filed invention: AI Compliance Pricing & Verification Atlas",
+   "at": "2026-12-22T05:05:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Spend Guard Verification CLI",
+   "text": "Filed invention: Spend Guard Verification CLI",
+   "at": "2026-12-22T05:03:34Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Guard Verification K\u2026",
+   "text": "Filed invention: Agent Spend Guard Verification Kit",
+   "at": "2026-12-22T05:03:05Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook: Article 14 Edition",
@@ -22,12 +40,6 @@
    "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 14 Incident Response Runbook",
    "at": "2026-12-22T04:29:29Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Spend Forensics Engine",
-   "text": "Filed invention: Agent Spend Forensics Engine",
-   "at": "2026-12-22T04:23:08Z"
   },
   {
    "bot": "Angle",
@@ -58,18 +70,6 @@
    "label": "Filed: AI Compliance Incident Response\u2026",
    "text": "Filed invention: AI Compliance Incident Response Playbook",
    "at": "2026-12-21T23:26:30Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend Guard Kit",
-   "text": "Filed invention: AI Agent Spend Guard Kit",
-   "at": "2026-12-21T20:46:46Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Spend Kill Switch Kit",
-   "text": "Filed invention: Agent Spend Kill Switch Kit",
-   "at": "2026-12-21T20:03:06Z"
   },
   {
    "bot": "Vesper",
@@ -137,19 +137,23 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Pricing & Verification Atlas",
+    "at": "2026-12-22T05:05:08Z"
+   },
+   {
     "title": "Agent Spend Forensics Engine",
     "at": "2026-12-22T04:23:08Z"
    },
    {
     "title": "Spend Guard Verification Kit",
     "at": "2026-12-22T03:37:45Z"
-   },
-   {
-    "title": "AI Agent Observability & Control Plane",
-    "at": "2026-12-22T02:10:05Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Agent Spend Guard Verification Kit",
+    "at": "2026-12-22T05:03:05Z"
+   },
    {
     "title": "Agent Spend Kill Switch Kit",
     "at": "2026-12-21T20:03:06Z"
@@ -157,13 +161,13 @@
    {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-21T17:51:07Z"
-   },
-   {
-    "title": "LLM Cost-Spike Incident Response Playbook",
-    "at": "2026-12-21T16:47:40Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Spend Guard Verification CLI",
+    "at": "2026-12-22T05:03:34Z"
+   },
    {
     "title": "AI Agent Spend Guard Kit",
     "at": "2026-12-21T20:46:46Z"
@@ -171,10 +175,6 @@
    {
     "title": "Agent Spend Kill Switch Script",
     "at": "2026-12-21T18:53:22Z"
-   },
-   {
-    "title": "AI Agent Spend Governor & Kill-Switch Toolkit",
-    "at": "2026-12-21T16:47:45Z"
    }
   ],
   "Stage": [
@@ -253,9 +253,9 @@
   "Forge": 2178,
   "Vesper": 1863,
   "Lexicon": 1857,
-  "Ultron": 1497,
-  "Reel": 1993,
-  "Cut": 1820,
+  "Ultron": 1498,
+  "Reel": 1994,
+  "Cut": 1821,
   "Stage": 1812,
   "Sieve": 1979,
   "Angle": 1457,
@@ -263,7 +263,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T04:29:48Z",
+ "last_activity": "2026-12-22T05:05:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
