@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GhostCorp Edge Operator Privacy Notice</title>
+<style>
+body{max-width:850px;margin:48px auto;padding:0 22px;background:#0b1017;color:#e8eef5;font:16px/1.65 Segoe UI,Arial,sans-serif}
+h1,h2{color:#75ead8}a{color:#8fc6ff}.note{color:#a8bacb}
+li{margin:8px 0}
+</style>
+</head>
+<body>
+<p><a href="https://ghostcorpnet.com/">← GhostCorp</a></p>
+<h1>GhostCorp Edge Operator Privacy Notice</h1>
+<p class="note">Last updated: December 21, 2026</p>
+<p>GhostCorp Edge Operator is a local-first Microsoft Edge extension that provides a visible panel for user-requested browser actions and an optional encrypted login vault.</p>
+<h2>Data processed by the extension</h2>
+<ul>
+<li><strong>Page content:</strong> when you explicitly run a page-inspection, text-search, or link-list command, the extension reads the minimum page information needed to perform that command in the active tab.</li>
+<li><strong>Credentials:</strong> when you explicitly enter or capture login fields and choose Save, the extension encrypts the record in the local Edge extension storage. The master passphrase is not saved. Records are not transmitted to GhostCorp.</li>
+<li><strong>Activity feed:</strong> action labels, timestamps, and non-sensitive results appear locally in the side panel. Passwords and usernames are excluded from the feed.</li>
+<li><strong>Screenshots:</strong> a visible-tab screenshot is captured only when you invoke a screenshot action. The preview is held in the extension panel and is not uploaded.</li>
+</ul>
+<h2>Storage and encryption</h2>
+<p>Saved login records are encrypted locally using AES-256-GCM with a key derived from your master passphrase using PBKDF2-HMAC-SHA-256. Encrypted backup files are created only when you choose Export. Anyone with an exported backup and the master passphrase may be able to decrypt it. Keep both private and separate.</p>
+<h2>Sharing and transmission</h2>
+<p>This release does not include analytics, telemetry, advertising, remote code, a GhostCorp server connection, a Muse connection, or a TinyFish connection. It does not send page content, credentials, screenshots, or activity history to any server. ChatGPT remote control and cloud synchronization are not enabled in this release.</p>
+<h2>Permissions</h2>
+<p>The extension uses active-tab access to act on the tab you choose, scripting to perform explicitly requested page actions, storage to keep encrypted vault records, and side-panel access for its interface. Optional host permissions are requested for the specific site when you choose an action that needs page access.</p>
+<h2>Your choices</h2>
+<p>You decide when to inspect a page, capture login fields, save a credential, fill a form, or export a backup. Autofill requires an exact HTTPS origin match and does not submit the form. The extension does not read Edge's built-in password manager, browser cookies, session tokens, or MFA codes.</p>
+<h2>Retention and deletion</h2>
+<p>Encrypted vault records remain in your Edge extension storage until you remove them or uninstall/clear the extension data. Exported backups remain wherever you save them and must be deleted separately. The extension does not maintain a GhostCorp-side copy.</p>
+<h2>Contact</h2>
+<p>Privacy questions: <a href="mailto:corpghost420@gmail.com">corpghost420@gmail.com</a>.</p>
+<p class="note">This notice describes version 0.1.1. It must be updated if a later release adds remote services, analytics, synchronization, or new data collection.</p>
+</body>
+</html>
