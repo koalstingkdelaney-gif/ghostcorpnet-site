@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T04:23:00.355583Z",
+ "generated_at": "2026-12-22T04:38:10.967974Z",
  "metrics": {
   "leads_total": 25233,
   "leads_today": 6,
@@ -12,16 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook: Article 14 Edition",
+   "at": "2026-12-22T04:29:48Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Incident Response Runbook",
+   "at": "2026-12-22T04:29:29Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Spend Forensics Engine",
+   "text": "Filed invention: Agent Spend Forensics Engine",
+   "at": "2026-12-22T04:23:08Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 14 Compliance Evidence Kit",
    "at": "2026-12-22T03:58:54Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Spend Guard Verification Kit",
-   "text": "Filed invention: Spend Guard Verification Kit",
-   "at": "2026-12-22T03:37:45Z"
   },
   {
    "bot": "Sieve",
@@ -30,22 +42,10 @@
    "at": "2026-12-22T03:26:16Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-22T03:23:31Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Deployment Compliance E\u2026",
    "text": "Filed invention: AI Agent Deployment Compliance Evidence Pack",
    "at": "2026-12-22T03:23:20Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2026-12-22T03:23:12Z"
   },
   {
    "bot": "Dork Scouts",
@@ -81,19 +81,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 14 Incident Response Runbook",
+    "at": "2026-12-22T04:29:29Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-22T03:23:12Z"
    },
    {
     "title": "Agent Spend Control & Audit Kit",
     "at": "2026-12-22T02:40:42Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Kit",
-    "at": "2026-12-22T01:32:49Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Incident Response Runbook: Article 14 Edition",
+    "at": "2026-12-22T04:29:48Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-22T03:23:31Z"
@@ -101,10 +105,6 @@
    {
     "title": "EU AI Act Agent Compliance Kit",
     "at": "2026-12-22T01:33:29Z"
-   },
-   {
-    "title": "AI Agent Spend Governance & Compliance Kit",
-    "at": "2026-12-21T17:19:01Z"
    }
   ],
   "Vesper": [
@@ -137,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Spend Forensics Engine",
+    "at": "2026-12-22T04:23:08Z"
+   },
+   {
     "title": "Spend Guard Verification Kit",
     "at": "2026-12-22T03:37:45Z"
    },
    {
     "title": "AI Agent Observability & Control Plane",
     "at": "2026-12-22T02:10:05Z"
-   },
-   {
-    "title": "Autonomous Ledger Sentinel",
-    "at": "2026-12-21T18:47:30Z"
    }
   ],
   "Reel": [
@@ -249,11 +249,11 @@
   ]
  },
  "totals": {
-  "Puck": 1873,
-  "Forge": 2177,
+  "Puck": 1874,
+  "Forge": 2178,
   "Vesper": 1863,
   "Lexicon": 1857,
-  "Ultron": 1496,
+  "Ultron": 1497,
   "Reel": 1993,
   "Cut": 1820,
   "Stage": 1812,
@@ -263,7 +263,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T03:58:54Z",
+ "last_activity": "2026-12-22T04:29:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
