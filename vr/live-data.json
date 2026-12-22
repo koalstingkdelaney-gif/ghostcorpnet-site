@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T03:15:01.238748Z",
+ "generated_at": "2026-12-22T03:37:32.510428Z",
  "metrics": {
   "leads_total": 25227,
   "leads_today": 0,
@@ -12,28 +12,34 @@
  },
  "recent": [
   {
-   "bot": "Lexicon",
+   "bot": "Sieve",
    "label": "Filed: Agent Spend Control & Audit Kit",
    "text": "Filed invention: Agent Spend Control & Audit Kit",
-   "at": "2026-12-22T02:41:08Z"
+   "at": "2026-12-22T03:26:16Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-22T03:23:31Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Deployment Compliance E\u2026",
+   "text": "Filed invention: AI Agent Deployment Compliance Evidence Pack",
+   "at": "2026-12-22T03:23:20Z"
   },
   {
    "bot": "Puck",
-   "label": "Filed: Agent Spend Control & Audit Kit",
-   "text": "Filed invention: Agent Spend Control & Audit Kit",
-   "at": "2026-12-22T02:40:42Z"
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2026-12-22T03:23:12Z"
   },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Observability & Control\u2026",
    "text": "Filed invention: AI Agent Observability & Control Plane",
    "at": "2026-12-22T02:10:05Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Agent Compliance Kit",
-   "text": "Filed invention: EU AI Act Agent Compliance Kit",
-   "at": "2026-12-22T01:33:29Z"
   },
   {
    "bot": "Angle",
@@ -66,12 +72,6 @@
    "at": "2026-12-21T20:03:06Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: LLM Cost Overrun Incident Respon\u2026",
-   "text": "Filed invention: LLM Cost Overrun Incident Response Kit",
-   "at": "2026-12-21T19:29:16Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Article 14 Technical D\u2026",
    "text": "Filed invention: EU AI Act Article 14 Technical Documentation Checklist",
@@ -81,19 +81,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-22T03:23:12Z"
+   },
+   {
     "title": "Agent Spend Control & Audit Kit",
     "at": "2026-12-22T02:40:42Z"
    },
    {
     "title": "EU AI Act Agent Compliance Kit",
     "at": "2026-12-22T01:32:49Z"
-   },
-   {
-    "title": "Agent Spend Audit Playbook",
-    "at": "2026-12-21T19:25:12Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2026-12-22T03:23:31Z"
+   },
    {
     "title": "EU AI Act Agent Compliance Kit",
     "at": "2026-12-22T01:33:29Z"
@@ -101,10 +105,6 @@
    {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-21T17:19:01Z"
-   },
-   {
-    "title": "LLM Token Cost Overrun Incident Response & Post\u2011Mortem Kit",
-    "at": "2026-12-21T15:04:49Z"
    }
   ],
   "Vesper": [
@@ -123,16 +123,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Deployment Compliance Evidence Pack",
+    "at": "2026-12-22T03:23:20Z"
+   },
+   {
     "title": "Agent Spend Control & Audit Kit",
     "at": "2026-12-22T02:41:08Z"
    },
    {
     "title": "Agent Spend Kill Switch Script",
     "at": "2026-12-21T19:25:53Z"
-   },
-   {
-    "title": "LLM Agent Governance & Audit Documentation Suite",
-    "at": "2026-12-21T17:18:52Z"
    }
   ],
   "Ultron": [
@@ -193,16 +193,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Spend Control & Audit Kit",
+    "at": "2026-12-22T03:26:16Z"
+   },
+   {
     "title": "LLM Cost Overrun Incident Response Kit",
     "at": "2026-12-21T19:29:16Z"
    },
    {
     "title": "LLM Spend Monitoring & Alert Dashboard",
     "at": "2026-12-21T17:20:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Kit",
-    "at": "2026-12-21T15:05:51Z"
    }
   ],
   "Angle": [
@@ -249,21 +249,21 @@
   ]
  },
  "totals": {
-  "Puck": 1872,
-  "Forge": 2176,
+  "Puck": 1873,
+  "Forge": 2177,
   "Vesper": 1863,
-  "Lexicon": 1856,
+  "Lexicon": 1857,
   "Ultron": 1495,
   "Reel": 1993,
   "Cut": 1820,
   "Stage": 1812,
-  "Sieve": 1978,
+  "Sieve": 1979,
   "Angle": 1456,
   "Dork Scouts": 23240,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T02:41:08Z",
+ "last_activity": "2026-12-22T03:26:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
