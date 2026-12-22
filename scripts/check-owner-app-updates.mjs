@@ -42,7 +42,7 @@ if (fs.existsSync(swPath)) {
     'url.pathname.startsWith("/api/")',
     'url.pathname.startsWith("/auth/")',
     "owner-app-version.json",
-    "request.mode === \"navigate\"",
+    "request.mode===\"navigate\"",
     "self.skipWaiting()",
     "self.clients.claim()"
   ]) if (!sw.includes(marker)) fail("Service worker missing update/privacy marker: " + marker);
