@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T12:26:44.457333Z",
+ "generated_at": "2026-12-22T12:41:52.599480Z",
  "metrics": {
   "leads_total": 25270,
   "leads_today": 43,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Runtime (AAC\u2026",
+   "text": "Filed invention: AI Agent Compliance Runtime (AACR)",
+   "at": "2026-12-22T12:33:17Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident-Response & Runbook Automation Kit",
    "at": "2026-12-22T10:47:07Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous EU AI Act Article 14\u2026",
-   "text": "Filed invention: Autonomous EU AI Act Article 14 Runtime Kill-Switch",
-   "at": "2026-12-22T10:14:10Z"
   },
   {
    "bot": "Jarvis",
@@ -155,16 +155,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Runtime (AACR)",
+    "at": "2026-12-22T12:33:17Z"
+   },
+   {
     "title": "Autonomous EU AI Act Article 14 Runtime Kill-Switch",
     "at": "2026-12-22T10:14:10Z"
    },
    {
     "title": "Kit Certification Pipeline",
     "at": "2026-12-22T08:42:08Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Verification Engine",
-    "at": "2026-12-22T07:50:44Z"
    }
   ],
   "Reel": [
@@ -285,7 +285,7 @@
   "Forge": 2181,
   "Vesper": 1866,
   "Lexicon": 1861,
-  "Ultron": 1501,
+  "Ultron": 1502,
   "Reel": 1997,
   "Cut": 1824,
   "Stage": 1818,
@@ -295,7 +295,7 @@
   "Jarvis": 1290,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T12:13:37Z",
+ "last_activity": "2026-12-22T12:33:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
