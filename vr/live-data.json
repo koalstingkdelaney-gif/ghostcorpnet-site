@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T03:52:41.054674Z",
+ "generated_at": "2026-12-22T04:07:48.535740Z",
  "metrics": {
   "leads_total": 25227,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Evidence Kit",
+   "at": "2026-12-22T03:58:54Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Spend Guard Verification Kit",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Kit",
    "at": "2026-12-22T03:23:12Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Kill Switch Kit",
-   "text": "Filed invention: AI Agent Spend Kill Switch Kit",
-   "at": "2026-12-22T01:02:21Z"
   },
   {
    "bot": "Dork Scouts",
@@ -207,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Compliance Evidence Kit",
+    "at": "2026-12-22T03:58:54Z"
+   },
+   {
     "title": "AI Agent Spend Kill Switch Kit",
     "at": "2026-12-22T01:02:21Z"
    },
    {
     "title": "LLM Emergency API Spend Circuit Breaker & Post-Mortem Playb\u2026",
     "at": "2026-12-21T15:38:56Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Circuit Breaker Toolkit",
-    "at": "2026-12-21T14:34:22Z"
    }
   ],
   "Dork Scouts": [
@@ -258,12 +258,12 @@
   "Cut": 1820,
   "Stage": 1812,
   "Sieve": 1979,
-  "Angle": 1456,
+  "Angle": 1457,
   "Dork Scouts": 23240,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T03:37:45Z",
+ "last_activity": "2026-12-22T03:58:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
