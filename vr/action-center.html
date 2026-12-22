@@ -16,7 +16,8 @@ h1{font-size:clamp(1.7rem,4vw,2.6rem);margin:4px 0}h2{font-size:1.1rem;margin:0 
 button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radius:9px;padding:9px 13px;font:inherit;font-weight:700;cursor:pointer;margin:4px 6px 0 0}button:hover{border-color:var(--cyan)}button:disabled{opacity:.5}
 .item{border-top:1px solid var(--line);padding:13px 0}.item:first-of-type{border-top:0}.item p{white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0}.tag{font-size:.75rem;color:var(--cyan);letter-spacing:.08em}
 #gate{padding:28px;text-align:center}#message{white-space:pre-wrap;color:var(--muted);min-height:1.5em}
-.danger{color:var(--red)}.success{color:var(--green)}\n.update-row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.update-actions{display:flex;gap:7px;flex-wrap:wrap}.update-actions button{margin:0}.update-meta{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}.update-panel{border-color:#2f6679;background:linear-gradient(135deg,#102d40,#0b1a29)}
+.danger{color:var(--red)}.success{color:var(--green)}
+.update-row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.update-actions{display:flex;gap:7px;flex-wrap:wrap}.update-actions button{margin:0}.update-meta{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}.update-panel{border-color:#2f6679;background:linear-gradient(135deg,#102d40,#0b1a29)}
 @media(max-width:560px){header{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
@@ -24,7 +25,8 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
 <header><div class="brand">GHOSTCORP / OWNER OPERATIONS</div><nav><a href="./index.html">VR WORLD</a> · <a href="/">PUBLIC SITE</a></nav></header>
 <main>
   <div class="tag">PRIVATE CONTROL PLANE</div><h1>Owner Action Center</h1>
-  <p class="muted">One place to review customer problems, research, products, dream proposals and system health. Only authenticated owner sessions can load business records.</p>\n  <section id="appUpdate" class="panel update-panel" aria-live="polite"><div class="update-row"><div><h2>Owner app · repository updates</h2><p id="appUpdateStatus" class="small">Connecting to the GhostCorp repository release channel…</p><p id="appBuild" class="update-meta">Source folder: <a href="https://github.com/koalstingkdelaney-gif/ghostcorpnet-site/tree/main/vr" target="_blank" rel="noopener noreferrer">ghostcorpnet-site / vr</a></p></div><div class="update-actions"><button id="installOwnerApp" type="button">INSTALL APP</button><button id="checkOwnerUpdate" type="button">CHECK NOW</button><button id="applyOwnerUpdate" type="button" hidden>RELOAD TO UPDATE</button></div></div></section>
+  <p class="muted">One place to review customer problems, research, products, dream proposals and system health. Only authenticated owner sessions can load business records.</p>
+  <section id="appUpdate" class="panel update-panel" aria-live="polite"><div class="update-row"><div><h2>Owner app · repository updates</h2><p id="appUpdateStatus" class="small">Connecting to the GhostCorp repository release channel…</p><p id="appBuild" class="update-meta">Source folder: <a href="https://github.com/koalstingkdelaney-gif/ghostcorpnet-site/tree/main/vr" target="_blank" rel="noopener noreferrer">ghostcorpnet-site / vr</a></p></div><div class="update-actions"><button id="installOwnerApp" type="button">INSTALL APP</button><button id="checkOwnerUpdate" type="button">CHECK NOW</button><button id="applyOwnerUpdate" type="button" hidden>RELOAD TO UPDATE</button></div></div></section>
   <section id="gate" class="panel"><h2>Owner sign-in</h2><p id="gateText" class="muted">Checking secure owner session…</p><a id="signIn" href="https://api.ghostcorpnet.com/auth/github/start" hidden><button>Sign in with authorized GitHub account</button></a></section>
   <div id="dashboard" hidden>
     <div class="row"><span id="ownerLabel" class="small"></span><button id="refresh">Refresh</button><button id="logout">Sign out</button></div>
@@ -184,7 +186,8 @@ $('#productDraftForm').addEventListener('submit',async event=>{
    solution:$('#productSolution').value,description:$('#productDescription').value,
    format:$('#productFormat').value,proposed_price_cents:Number($('#productPrice').value||0)
   })});
-  status.textContent='Draft #'+result.id+' saved. No product was published.';\n  window.ghostcorpOwnerAppMarkClean?.();
+  status.textContent='Draft #'+result.id+' saved. No product was published.';
+  window.ghostcorpOwnerAppMarkClean?.();
   $('#productDraftForm').reset();$('#productSourceId').value='0';await loadDashboard();
  }catch(e){status.textContent=e.message;}finally{button.disabled=false;}
 });
@@ -197,7 +200,8 @@ $('#prospectDiscoveryForm').addEventListener('submit',async event=>{
    city:$('#prospectCity').value.trim(),state:$('#prospectState').value.trim(),limit:Number($('#prospectLimit').value)
   })});
   const counts=result.import?.counts||{};
-  status.textContent='Search complete: '+(counts.added||0)+' new, '+(counts.duplicate||0)+' already known, '+(counts.suppressed||0)+' suppressed, '+(counts.rejected||0)+' rejected. '+result.attribution+'. No outreach was sent.';\n  window.ghostcorpOwnerAppMarkClean?.();
+  status.textContent='Search complete: '+(counts.added||0)+' new, '+(counts.duplicate||0)+' already known, '+(counts.suppressed||0)+' suppressed, '+(counts.rejected||0)+' rejected. '+result.attribution+'. No outreach was sent.';
+  window.ghostcorpOwnerAppMarkClean?.();
   await loadProspects();
  }catch(e){status.textContent=e.message;}
  finally{button.disabled=false;}
@@ -260,11 +264,9 @@ init();
     }
   }
 
-  if('beforeinstallprompt' in window){
-    window.addEventListener('beforeinstallprompt',event=>{
-      event.preventDefault();installPrompt=event;installButton.textContent='INSTALL OWNER APP';
-    });
-  }
+  window.addEventListener('beforeinstallprompt',event=>{
+    event.preventDefault();installPrompt=event;installButton.textContent='INSTALL OWNER APP';
+  });
   window.addEventListener('appinstalled',()=>{
     installPrompt=null;installButton.textContent='APP INSTALLED';
     setStatus('GhostCorp Owner Operations is installed. Repository updates will be checked automatically.');
