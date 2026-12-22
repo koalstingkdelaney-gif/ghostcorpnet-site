@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T06:52:04.347568Z",
+ "generated_at": "2026-12-22T07:07:16.603393Z",
  "metrics": {
   "leads_total": 25245,
   "leads_today": 18,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Incident Response Runbook",
+   "at": "2026-12-22T07:05:41Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: IndyGreen",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook: Article 14 Edition",
    "at": "2026-12-22T04:29:48Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Compliance Evidence Kit",
-   "at": "2026-12-22T03:58:54Z"
   },
   {
    "bot": "Sieve",
@@ -207,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Incident Response Runbook",
+    "at": "2026-12-22T07:05:41Z"
+   },
+   {
     "title": "EU AI Act Article 14 Compliance Evidence Kit",
     "at": "2026-12-22T03:58:54Z"
    },
    {
     "title": "AI Agent Spend Kill Switch Kit",
     "at": "2026-12-22T01:02:21Z"
-   },
-   {
-    "title": "LLM Emergency API Spend Circuit Breaker & Post-Mortem Playb\u2026",
-    "at": "2026-12-21T15:38:56Z"
    }
   ],
   "Dork Scouts": [
@@ -258,12 +258,12 @@
   "Cut": 1821,
   "Stage": 1812,
   "Sieve": 1979,
-  "Angle": 1457,
+  "Angle": 1458,
   "Dork Scouts": 23252,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T05:27:41Z",
+ "last_activity": "2026-12-22T07:05:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
