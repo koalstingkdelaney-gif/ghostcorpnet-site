@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T01:28:49.096019Z",
+ "generated_at": "2026-12-22T01:43:58.231930Z",
  "metrics": {
   "leads_total": 25227,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent Compliance Kit",
+   "text": "Filed invention: EU AI Act Agent Compliance Kit",
+   "at": "2026-12-22T01:33:29Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Agent Compliance Kit",
+   "text": "Filed invention: EU AI Act Agent Compliance Kit",
+   "at": "2026-12-22T01:32:49Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend Kill Switch Kit",
@@ -54,12 +66,6 @@
    "at": "2026-12-21T19:25:53Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Audit Playbook",
-   "text": "Filed invention: Agent Spend Audit Playbook",
-   "at": "2026-12-21T19:25:12Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous Ledger Sentinel",
    "text": "Filed invention: Autonomous Ledger Sentinel",
@@ -72,12 +78,6 @@
    "at": "2026-12-21T17:19:05Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend Governance & Comp\u2026",
-   "text": "Filed invention: AI Agent Spend Governance & Compliance Kit",
-   "at": "2026-12-21T17:19:01Z"
-  },
-  {
    "bot": "Jarvis",
    "label": "Sent pitch to aivalley.ai",
    "text": "Sent pitch to aivalley.ai",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Agent Compliance Kit",
+    "at": "2026-12-22T01:32:49Z"
+   },
+   {
     "title": "Agent Spend Audit Playbook",
     "at": "2026-12-21T19:25:12Z"
    },
    {
     "title": "Multi-Agent LLM Budget Sandbox & Simulation Kit",
     "at": "2026-12-21T14:04:20Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budget & Rate-Limit Guard Kit",
-    "at": "2026-12-21T12:01:01Z"
    }
   ],
   "Forge": [
+   {
+    "title": "EU AI Act Agent Compliance Kit",
+    "at": "2026-12-22T01:33:29Z"
+   },
    {
     "title": "AI Agent Spend Governance & Compliance Kit",
     "at": "2026-12-21T17:19:01Z"
@@ -107,10 +111,6 @@
    {
     "title": "LLM Token Cost Overrun Incident Response & Post\u2011Mortem Kit",
     "at": "2026-12-21T15:04:49Z"
-   },
-   {
-    "title": "LLM Automated Circuit-Breaker & Cost Quarantine Kit",
-    "at": "2026-12-21T14:04:48Z"
    }
   ],
   "Vesper": [
@@ -255,8 +255,8 @@
   ]
  },
  "totals": {
-  "Puck": 1870,
-  "Forge": 2175,
+  "Puck": 1871,
+  "Forge": 2176,
   "Vesper": 1863,
   "Lexicon": 1855,
   "Ultron": 1494,
@@ -269,7 +269,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T01:02:21Z",
+ "last_activity": "2026-12-22T01:33:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
