@@ -16,9 +16,9 @@
       ],
       "verification": {
         "vr_static_smoke": "passed",
-        "repository_integrity": "initially_blocked_by_missing_manifest; manifest added in this PR",
+        "repository_integrity": "passed_after_manifest_added",
         "production_deployment": "not_performed",
-        "end_to_end_backend": "pending"
+        "end_to_end_backend": "pending_backend_deployment_and_owner_session"
       },
       "safety_boundaries": [
         "owner session and CSRF protected API",
