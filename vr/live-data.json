@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T23:31:00.240310Z",
+ "generated_at": "2026-12-22T23:36:37.467033Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 14 Runtime Evi\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Runtime Evidence SDK",
+   "at": "2026-12-22T23:32:03Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Audit Trail Exporter",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Article 14 Compliance\u2026",
    "text": "Filed invention: EU AI Act Article 14 Compliance Kit for Mid-Market SaaS",
    "at": "2026-12-22T22:36:08Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Runtime Compliance Eng\u2026",
-   "text": "Filed invention: EU AI Act Runtime Compliance Engine",
-   "at": "2026-12-22T22:01:29Z"
   },
   {
    "bot": "Forge",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 14 Runtime Evidence SDK",
+    "at": "2026-12-22T23:32:03Z"
+   },
+   {
     "title": "EU AI Act Runtime Compliance Engine",
     "at": "2026-12-22T22:01:29Z"
    },
    {
     "title": "AI Model Registry & Lifecycle Governance Platform",
     "at": "2026-12-22T19:54:40Z"
-   },
-   {
-    "title": "Agent Policy Runtime Enforcer",
-    "at": "2026-12-22T19:13:01Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2184,
   "Vesper": 1872,
   "Lexicon": 1866,
-  "Ultron": 1511,
+  "Ultron": 1512,
   "Reel": 2004,
   "Cut": 1831,
   "Stage": 1824,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T23:06:53Z",
+ "last_activity": "2026-12-22T23:32:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
