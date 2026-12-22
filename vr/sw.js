@@ -11,7 +11,6 @@ const PRECACHE=[
   "./project-board.html",
   "./manifest.webmanifest",
   "./owner-app.webmanifest",
-  "./owner-app-version.json",
   "./icon.svg"
 ];
 
