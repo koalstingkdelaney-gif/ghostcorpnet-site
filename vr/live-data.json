@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T05:08:29.047459Z",
+ "generated_at": "2026-12-22T05:20:19.773403Z",
  "metrics": {
   "leads_total": 25233,
   "leads_today": 6,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook \u2013 Article\u202f4 Edition",
+   "at": "2026-12-22T05:19:23Z"
+  },
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-22T05:09:08.618Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Pricing & Verifica\u2026",
@@ -34,12 +46,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook: Article 14 Edition",
    "at": "2026-12-22T04:29:48Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Incident Response Runbook",
-   "at": "2026-12-22T04:29:29Z"
   },
   {
    "bot": "Angle",
@@ -70,16 +76,14 @@
    "label": "Filed: AI Compliance Incident Response\u2026",
    "text": "Filed invention: AI Compliance Incident Response Playbook",
    "at": "2026-12-21T23:26:30Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 14 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Technical Documentation Checklist",
-   "at": "2026-12-21T17:19:05Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Incident Response Playbook \u2013 Article 4 Edition",
+    "at": "2026-12-22T05:19:23Z"
+   },
    {
     "title": "EU AI Act Article 14 Incident Response Runbook",
     "at": "2026-12-22T04:29:29Z"
@@ -87,10 +91,6 @@
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2026-12-22T03:23:12Z"
-   },
-   {
-    "title": "Agent Spend Control & Audit Kit",
-    "at": "2026-12-22T02:40:42Z"
    }
   ],
   "Forge": [
@@ -249,7 +249,7 @@
   ]
  },
  "totals": {
-  "Puck": 1874,
+  "Puck": 1875,
   "Forge": 2178,
   "Vesper": 1863,
   "Lexicon": 1857,
@@ -263,7 +263,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T05:05:08Z",
+ "last_activity": "2026-12-22T05:19:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
