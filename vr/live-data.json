@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T17:59:18.792847Z",
+ "generated_at": "2026-12-22T18:14:26.958326Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Evidence Generator",
+   "at": "2026-12-22T18:05:42Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Gumroad AI Agent Playbook Pricin\u2026",
+   "text": "Filed invention: Gumroad AI Agent Playbook Pricing Intelligence",
+   "at": "2026-12-22T18:05:27Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend & Token Anomaly Inve\u2026",
+   "text": "Filed invention: Agent Spend & Token Anomaly Investigation Playbook",
+   "at": "2026-12-22T18:03:01Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AgentSpend Sentinel",
@@ -42,28 +60,10 @@
    "at": "2026-12-22T17:29:16Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Token Budget & Incident\u2026",
-   "text": "Filed invention: AI Agent Token Budget & Incident Severity Calculator",
-   "at": "2026-12-22T17:11:39Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Multi-Agent API Cost Allocation\u2026",
    "text": "Filed invention: Multi-Agent API Cost Allocation & Departmental Showback Ledger",
    "at": "2026-12-22T17:10:58Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend Governance & Inci\u2026",
-   "text": "Filed invention: AI Agent Spend Governance & Incident Response Bundle",
-   "at": "2026-12-22T17:10:42Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Per-Agent LLM Budget Governor &\u2026",
-   "text": "Filed invention: Per-Agent LLM Budget Governor & Audit Log",
-   "at": "2026-12-22T16:08:13Z"
   },
   {
    "bot": "Forge",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend & Token Anomaly Investigation Playbook",
+    "at": "2026-12-22T18:03:01Z"
+   },
+   {
     "title": "AI Agent Spend Governance & Incident Response Bundle",
     "at": "2026-12-22T17:10:42Z"
    },
    {
     "title": "Autonomous API Spend Throttler & Token Leak Circuit Breaker",
     "at": "2026-12-22T16:06:49Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Compliance Kit for Ent\u2026",
-    "at": "2026-12-22T15:02:09Z"
    }
   ],
   "Forge": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Gumroad AI Agent Playbook Pricing Intelligence",
+    "at": "2026-12-22T18:05:27Z"
+   },
+   {
     "title": "AI Agent Token Budget & Incident Severity Calculator",
     "at": "2026-12-22T17:11:39Z"
    },
    {
     "title": "Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
     "at": "2026-12-22T15:02:53Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Compliance Kit for Ent\u2026",
-    "at": "2026-12-22T13:59:21Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 14 Compliance Evidence Generator",
+    "at": "2026-12-22T18:05:42Z"
+   },
    {
     "title": "Per-Agent LLM Budget Governor & Audit Log",
     "at": "2026-12-22T16:08:13Z"
@@ -211,10 +215,6 @@
    {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
     "at": "2026-12-22T15:03:07Z"
-   },
-   {
-    "title": "Autonomous AI Agent Security Incident Runbook",
-    "at": "2026-12-22T13:59:23Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1883,
+  "Puck": 1884,
   "Forge": 2183,
   "Vesper": 1870,
   "Lexicon": 1864,
   "Ultron": 1508,
   "Reel": 2003,
   "Cut": 1830,
-  "Stage": 1822,
-  "Sieve": 1989,
+  "Stage": 1823,
+  "Sieve": 1990,
   "Angle": 1469,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T17:44:22Z",
+ "last_activity": "2026-12-22T18:05:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
