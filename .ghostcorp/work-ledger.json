@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "repository": "ghostcorpnet-site",
+  "entries": [
+    {
+      "work_item": "GHOSTMIND owner Action Center capture and Hive dispatch panel",
+      "branch": "feature/ghostmind-owner-console",
+      "pull_request": 66,
+      "state": "in_review",
+      "scope": [
+        "typed idea capture",
+        "explicit-consent voice transcript capture",
+        "private idea history",
+        "research queue dispatch",
+        "queue status and result display"
+      ],
+      "verification": {
+        "vr_static_smoke": "passed",
+        "repository_integrity": "initially_blocked_by_missing_manifest; manifest added in this PR",
+        "production_deployment": "not_performed",
+        "end_to_end_backend": "pending"
+      },
+      "safety_boundaries": [
+        "owner session and CSRF protected API",
+        "no microphone or always-on audio capture",
+        "no raw EEG capture or arbitrary thought decoding",
+        "no code execution, spending, publication, or external contact"
+      ]
+    }
+  ]
+}
