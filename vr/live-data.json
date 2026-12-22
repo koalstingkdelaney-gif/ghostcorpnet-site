@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T12:41:52.599480Z",
+ "generated_at": "2026-12-22T12:57:02.560942Z",
  "metrics": {
   "leads_total": 25270,
   "leads_today": 43,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Playbook for AI Engineering Leads",
+   "at": "2026-12-22T12:44:18Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Playbook",
+   "at": "2026-12-22T12:44:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend-Guard Implementat\u2026",
+   "text": "Filed invention: AI Agent Spend-Guard Implementation Guide",
+   "at": "2026-12-22T12:44:06Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Compliance Runtime (AAC\u2026",
@@ -54,28 +72,10 @@
    "at": "2026-12-22T12:12:55Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Middleware",
-   "at": "2026-12-22T11:42:48Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Audit & Inci\u2026",
-   "text": "Filed invention: Autonomous AI Agent Audit & Incident Response Kit",
-   "at": "2026-12-22T11:42:39Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: E-J Sebas Lawn Care & Lands\u2026",
    "text": "Filed lead: E-J Sebas Lawn Care & Landscaping",
    "at": "2026-12-22T11:29:00Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident-Response & Runbook Automation Kit",
-   "at": "2026-12-22T10:47:07Z"
   },
   {
    "bot": "Jarvis",
@@ -169,19 +169,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend-Guard Implementation Guide",
+    "at": "2026-12-22T12:44:06Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident-Response & Runbook Automation\u2026",
     "at": "2026-12-22T10:47:07Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
     "at": "2026-12-22T09:45:28Z"
-   },
-   {
-    "title": "Agent Incident Response Playbook: EU AI Act Edition",
-    "at": "2026-12-22T08:56:05Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker Playbook",
+    "at": "2026-12-22T12:44:08Z"
+   },
    {
     "title": "Autonomous AI Agent Audit & Incident Response Kit",
     "at": "2026-12-22T11:42:39Z"
@@ -189,10 +193,6 @@
    {
     "title": "AI Agent Spend-Cap Calculator",
     "at": "2026-12-22T10:47:10Z"
-   },
-   {
-    "title": "Autonomous AI Agent Audit Log & Retention Kit",
-    "at": "2026-12-22T08:56:08Z"
    }
   ],
   "Stage": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Compliance Playbook for AI Engineering\u2026",
+    "at": "2026-12-22T12:44:18Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker Middleware",
     "at": "2026-12-22T11:42:48Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Compliance Toolkit",
     "at": "2026-12-22T10:47:18Z"
-   },
-   {
-    "title": "EU AI Act Article 14: Human-in-the-Loop Agent Override Prot\u2026",
-    "at": "2026-12-22T09:45:51Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +286,16 @@
   "Vesper": 1866,
   "Lexicon": 1861,
   "Ultron": 1502,
-  "Reel": 1997,
-  "Cut": 1824,
+  "Reel": 1998,
+  "Cut": 1825,
   "Stage": 1818,
   "Sieve": 1985,
-  "Angle": 1462,
+  "Angle": 1463,
   "Dork Scouts": 23264,
   "Jarvis": 1290,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T12:33:17Z",
+ "last_activity": "2026-12-22T12:44:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
