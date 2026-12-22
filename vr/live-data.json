@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T23:36:37.467033Z",
+ "generated_at": "2026-12-22T23:51:46.049103Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 14 Evidence Pa\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Evidence Pack for AI Team Leads",
+   "at": "2026-12-22T23:39:05Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 14 Runtime Evi\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous Agent Kill-Switch Dep\u2026",
    "text": "Filed invention: Autonomous Agent Kill-Switch Deployment Kit",
    "at": "2026-12-22T18:36:35Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Permission Boundary Audit\u2026",
-   "text": "Filed invention: Agent Permission Boundary Audit Checklist",
-   "at": "2026-12-22T18:36:28Z"
   },
   {
    "bot": "Sieve",
@@ -163,16 +163,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 14 Evidence Pack for AI Team Leads",
+    "at": "2026-12-22T23:39:05Z"
+   },
+   {
     "title": "Agent Permission Boundary Audit Checklist",
     "at": "2026-12-22T18:36:28Z"
    },
    {
     "title": "Agent Spend Incident Response Playbook & Runbooks",
     "at": "2026-12-22T17:31:28Z"
-   },
-   {
-    "title": "AI Agent Token Spend & Anomaly Incident Response Playbook",
-    "at": "2026-12-22T16:39:34Z"
    }
   ],
   "Cut": [
@@ -280,7 +280,7 @@
   "Vesper": 1872,
   "Lexicon": 1866,
   "Ultron": 1512,
-  "Reel": 2004,
+  "Reel": 2005,
   "Cut": 1831,
   "Stage": 1824,
   "Sieve": 1990,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T23:32:03Z",
+ "last_activity": "2026-12-22T23:39:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
