@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T00:54:29.526220Z",
+ "generated_at": "2026-12-22T01:13:37.455629Z",
  "metrics": {
   "leads_total": 25227,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend Kill Switch Kit",
+   "text": "Filed invention: AI Agent Spend Kill Switch Kit",
+   "at": "2026-12-22T01:02:21Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: The Spa Boise",
@@ -70,12 +76,6 @@
    "label": "Filed: AI Agent Spend Governance & Comp\u2026",
    "text": "Filed invention: AI Agent Spend Governance & Compliance Kit",
    "at": "2026-12-21T17:19:01Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Emergency API Spend Circuit\u2026",
-   "text": "Filed invention: LLM Emergency API Spend Circuit Breaker & Post-Mortem Playbook",
-   "at": "2026-12-21T15:38:56Z"
   },
   {
    "bot": "Jarvis",
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend Kill Switch Kit",
+    "at": "2026-12-22T01:02:21Z"
+   },
+   {
     "title": "LLM Emergency API Spend Circuit Breaker & Post-Mortem Playb\u2026",
     "at": "2026-12-21T15:38:56Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Circuit Breaker Toolkit",
     "at": "2026-12-21T14:34:22Z"
-   },
-   {
-    "title": "LLM Production Cost Spike Emergency Runbook",
-    "at": "2026-12-21T13:34:04Z"
    }
   ],
   "Dork Scouts": [
@@ -264,12 +264,12 @@
   "Cut": 1820,
   "Stage": 1812,
   "Sieve": 1978,
-  "Angle": 1455,
+  "Angle": 1456,
   "Dork Scouts": 23240,
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-21T23:27:17Z",
+ "last_activity": "2026-12-22T01:02:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
