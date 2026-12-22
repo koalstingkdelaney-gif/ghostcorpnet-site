@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T11:10:50.649292Z",
+ "generated_at": "2026-12-22T11:25:59.608581Z",
  "metrics": {
   "leads_total": 25258,
   "leads_today": 31,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Audit Trail Package",
+   "at": "2026-12-22T11:12:04Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident-Response Runbook Bundle",
+   "at": "2026-12-22T11:11:56Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend and Token-Burst R\u2026",
+   "text": "Filed invention: AI Agent Spend and Token-Burst Risk Matrix",
+   "at": "2026-12-22T11:11:48Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 14: Human-in-t\u2026",
+   "text": "Filed invention: EU AI Act Article 14: Human-in-the-Loop Implementation Framework",
+   "at": "2026-12-22T11:11:33Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -30,28 +54,10 @@
    "at": "2026-12-22T10:47:07Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Token-Burst Circ\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token-Burst Circuit Breaker & Cost Governor",
-   "at": "2026-12-22T10:16:33Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Compliance & Audit-Tra\u2026",
-   "text": "Filed invention: EU AI Act Compliance & Audit-Trail Playbook for AI Engineering Leads",
-   "at": "2026-12-22T10:16:30Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Spend Guardrail & Audit Co\u2026",
    "text": "Filed invention: Agent-Spend Guardrail & Audit Compliance Suite",
    "at": "2026-12-22T10:16:17Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Governance &\u2026",
-   "text": "Filed invention: Autonomous AI Agent Governance & Audit-Trail Playbook",
-   "at": "2026-12-22T10:16:08Z"
   },
   {
    "bot": "Puck",
@@ -76,12 +82,6 @@
    "label": "Filed brief LD-20261222-015",
    "text": "Filed lead brief LD-20261222-015",
    "at": "2026-12-22T09:16:58.631480Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Spend Guard & C\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Guard & Circuit Breaker Kit",
-   "at": "2026-12-22T09:14:34Z"
   },
   {
    "bot": "Dork Scouts",
@@ -127,19 +127,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend and Token-Burst Risk Matrix",
+    "at": "2026-12-22T11:11:48Z"
+   },
+   {
     "title": "Autonomous Agent Spend Guard & Circuit Breaker Kit",
     "at": "2026-12-22T09:14:34Z"
    },
    {
     "title": "EU AI Act Article 14 Technical Documentation Checklist",
     "at": "2026-12-21T17:19:05Z"
-   },
-   {
-    "title": "EU AI Act High-Risk System Documentation Kit",
-    "at": "2026-12-21T15:05:05Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 14: Human-in-the-Loop Implementation Fram\u2026",
+    "at": "2026-12-22T11:11:33Z"
+   },
    {
     "title": "Autonomous AI Agent Governance & Audit-Trail Playbook",
     "at": "2026-12-22T10:16:08Z"
@@ -147,10 +151,6 @@
    {
     "title": "Autonomous Agent Compliance Audit Suite: EU AI Act Edition",
     "at": "2026-12-22T09:14:20Z"
-   },
-   {
-    "title": "AI Agent Deployment Compliance Evidence Pack",
-    "at": "2026-12-22T03:23:20Z"
    }
   ],
   "Ultron": [
@@ -197,19 +197,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Incident-Response Runbook Bundle",
+    "at": "2026-12-22T11:11:56Z"
+   },
+   {
     "title": "EU AI Act Compliance & Audit-Trail Playbook for AI Engineer\u2026",
     "at": "2026-12-22T10:16:30Z"
    },
    {
     "title": "Autonomous Agent Latency & Cost Monitor: EU AI Act Edition",
     "at": "2026-12-22T09:14:43Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Implementation Kit",
-    "at": "2026-12-22T08:25:29Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 14 Audit Trail Package",
+    "at": "2026-12-22T11:12:04Z"
+   },
    {
     "title": "Multi-Agent LLM Token-Burst Circuit Breaker & Cost Governor",
     "at": "2026-12-22T10:16:33Z"
@@ -217,10 +221,6 @@
    {
     "title": "EU AI Act Article 14: Human-in-the-Loop Agent Override Prot\u2026",
     "at": "2026-12-22T09:14:52Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook",
-    "at": "2026-12-22T08:25:32Z"
    }
   ],
   "Angle": [
@@ -283,19 +283,19 @@
  "totals": {
   "Puck": 1877,
   "Forge": 2180,
-  "Vesper": 1864,
-  "Lexicon": 1859,
+  "Vesper": 1865,
+  "Lexicon": 1860,
   "Ultron": 1501,
   "Reel": 1997,
   "Cut": 1823,
-  "Stage": 1816,
-  "Sieve": 1983,
+  "Stage": 1817,
+  "Sieve": 1984,
   "Angle": 1461,
   "Dork Scouts": 23252,
   "Jarvis": 1290,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T10:47:18Z",
+ "last_activity": "2026-12-22T11:12:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
