@@ -57,14 +57,16 @@
         "The UI calls only owner-authenticated GhostCorp API endpoints; no Skiv key is exposed to the browser.",
         "The panel is read-only and does not upload, edit, delete, publish, share, or change asset visibility.",
         "Live account access requires SKIV_API_KEY in the backend deployment secret manager; no key was provided or configured.",
-        "Added on-demand owner transcript viewing for individual videos; transcript text is not persisted to GhostCorp."
+        "Added on-demand owner transcript viewing for individual videos; transcript text is not persisted to GhostCorp.",
+        "Added direct owner links to Skiv video pages for assets with standalone pages; hidden videos do not receive standalone links."
       ],
-      "verification": "Website VR smoke run 2266 and repository integrity run 58 passed after adding the on-demand transcript viewer. Backend adapter CI passed before transcript endpoint addition (484 tests, 2 skipped); the transcript endpoint revision still awaits backend CI. Live Skiv account verification and deployment remain pending.",
+      "verification": "Video navigation UI and corresponding backend watch-link rules added after previous successful checks; rerun website and backend CI for this revision. Live Skiv account verification and deployment remain pending.",
       "commits": [
         "72a7ff05e9926ce197641affca98b15cf7fa6fe2",
         "c995afaea72842a25a83aaf73c375de38dc542f8",
         "9d8e52b0dcbc77056a06e9b7c11de622dd246342",
-        "5d1ae1b352aedaedf4225d26dcc7d1970a599b24"
+        "5d1ae1b352aedaedf4225d26dcc7d1970a599b24",
+        "51508c81d854346ca90c512f70ff87094c0544f1"
       ]
     }
   ]
