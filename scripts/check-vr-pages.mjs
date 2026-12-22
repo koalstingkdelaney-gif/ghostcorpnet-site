@@ -42,7 +42,9 @@ const expected = {
     "/api/vr/conversations",
     "openMemoryArchive",
     "gcImportChatExport",
-    "memoryOpen"
+    "memoryOpen",
+    "serviceHealthBadge",
+    "service-health.js"
   ],
   "vr/project-board.html": [
     "ghostcorp-project-board-v1",
@@ -164,6 +166,20 @@ try {
     if (bridge.includes("localStorage.setItem") || bridge.includes("localStorage.getItem")) fail("Quest bridge must not persist feed snapshots in browser storage");
     if (!bridge.includes("ageMin > 30")) fail("Quest bridge must reject stale public feed snapshots");
     if (!bridge.includes("inFlight")) fail("Quest bridge must prevent overlapping feed requests");
+  }
+
+  const serviceHealthPath = path.join(root, "vr/service-health.js");
+  if (!fs.existsSync(serviceHealthPath)) fail("Missing Quest service health bridge: vr/service-health.js");
+  else {
+    const serviceHealth = fs.readFileSync(serviceHealthPath, "utf8");
+    const serviceHealthFile = path.join(temp, "service-health.mjs");
+    fs.writeFileSync(serviceHealthFile, serviceHealth);
+    const serviceHealthCheck = spawnSync(process.execPath, ["--check", serviceHealthFile], { encoding: "utf8" });
+    if (serviceHealthCheck.status !== 0) fail("vr/service-health.js syntax error:\\n" + (serviceHealthCheck.stderr || serviceHealthCheck.stdout));
+    else console.log("PASS: vr/service-health.js");
+    for (const token of ["HEALTH_URL", "ghostcorp-service-health.ghostcorpnet.workers.dev", "SERVERS", "AbortSignal.timeout", "pagehide"]) {
+      if (!serviceHealth.includes(token)) fail("Quest service health bridge missing expected marker: " + token);
+    }
   }
 
   const worker = fs.readFileSync(path.join(root, "vr/ai/worker.js"), "utf8");
