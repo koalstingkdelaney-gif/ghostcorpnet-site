@@ -197,6 +197,11 @@ async function loadSkiv(){
     finally{transcriptButton.disabled=false;}
    });
    item.append(transcriptButton);
+   if(video.watch_url){
+    const openLink=node('a','','Open video in Skiv');
+    openLink.href=video.watch_url;openLink.target='_blank';openLink.rel='noopener noreferrer';
+    item.append(openLink);
+   }
   }
   if(!groups.length)collections.append(node('p','muted','No collections returned by Skiv.'));
   for(const group of groups) sectionItem(collections,group.name,(group.video_count||0)+' videos',group.visibility);
