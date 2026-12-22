@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T18:59:55.061287Z",
+ "generated_at": "2026-12-22T19:15:04.075448Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Policy Runtime Enforcer",
+   "text": "Filed invention: Agent Policy Runtime Enforcer",
+   "at": "2026-12-22T19:13:01Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Permission Boundary Audit\u2026",
+   "text": "Filed invention: Agent Permission Boundary Audit Pack",
+   "at": "2026-12-22T19:08:39Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12/14 Complian\u2026",
+   "text": "Filed invention: EU AI Act Article 12/14 Compliance Evidence Pack",
+   "at": "2026-12-22T19:08:08Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook",
+   "at": "2026-12-22T19:07:54Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Autonomous Agent Kill-Switch Dep\u2026",
@@ -36,18 +60,6 @@
    "at": "2026-12-22T18:05:27Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend & Token Anomaly Inve\u2026",
-   "text": "Filed invention: Agent Spend & Token Anomaly Investigation Playbook",
-   "at": "2026-12-22T18:03:01Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AgentSpend Sentinel",
-   "text": "Filed invention: AgentSpend Sentinel",
-   "at": "2026-12-22T17:44:22Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: AgentSpend Firewall",
    "text": "Filed invention: AgentSpend Firewall",
@@ -60,22 +72,10 @@
    "at": "2026-12-22T17:29:16Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent API Cost Allocation\u2026",
-   "text": "Filed invention: Multi-Agent API Cost Allocation & Departmental Showback Ledger",
-   "at": "2026-12-22T17:10:58Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Production AI Agent Kill-Switch\u2026",
    "text": "Filed invention: Production AI Agent Kill-Switch & Hard Spend Limit Middleware",
    "at": "2026-12-22T16:07:16Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Multi-Agent LLM Token Leak & PII\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
-   "at": "2026-12-22T15:02:12Z"
   },
   {
    "bot": "Jarvis",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Runbook",
+    "at": "2026-12-22T19:07:54Z"
+   },
+   {
     "title": "Agent Spend & Token Anomaly Investigation Playbook",
     "at": "2026-12-22T18:03:01Z"
    },
    {
     "title": "AI Agent Spend Governance & Incident Response Bundle",
     "at": "2026-12-22T17:10:42Z"
-   },
-   {
-    "title": "Autonomous API Spend Throttler & Token Leak Circuit Breaker",
-    "at": "2026-12-22T16:06:49Z"
    }
   ],
   "Forge": [
@@ -121,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Permission Boundary Audit Pack",
+    "at": "2026-12-22T19:08:39Z"
+   },
+   {
     "title": "Multi-Agent API Cost Allocation & Departmental Showback Led\u2026",
     "at": "2026-12-22T17:10:58Z"
    },
    {
     "title": "LLM Agent Spend Governor: Hard-Cap Middleware & Incident Ru\u2026",
     "at": "2026-12-22T16:07:34Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
-    "at": "2026-12-22T15:02:35Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Article 12/14 Compliance Evidence Pack",
+    "at": "2026-12-22T19:08:08Z"
+   },
    {
     "title": "Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
     "at": "2026-12-22T15:02:12Z"
@@ -141,13 +145,13 @@
    {
     "title": "Agent-Ops Incident Response & Compliance Framework",
     "at": "2026-12-22T13:58:59Z"
-   },
-   {
-    "title": "Agent-Ops SOC-2 Audit Readiness Bundle",
-    "at": "2026-12-22T13:14:28Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Agent Policy Runtime Enforcer",
+    "at": "2026-12-22T19:13:01Z"
+   },
    {
     "title": "AgentSpend Sentinel",
     "at": "2026-12-22T17:44:22Z"
@@ -155,10 +159,6 @@
    {
     "title": "AgentSpend Firewall",
     "at": "2026-12-22T16:58:24Z"
-   },
-   {
-    "title": "AgentToken Ledger",
-    "at": "2026-12-22T16:17:31Z"
    }
   ],
   "Reel": [
@@ -275,11 +275,11 @@
   ]
  },
  "totals": {
-  "Puck": 1884,
+  "Puck": 1885,
   "Forge": 2183,
-  "Vesper": 1870,
-  "Lexicon": 1864,
-  "Ultron": 1508,
+  "Vesper": 1871,
+  "Lexicon": 1865,
+  "Ultron": 1509,
   "Reel": 2004,
   "Cut": 1831,
   "Stage": 1823,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T18:36:35Z",
+ "last_activity": "2026-12-22T19:13:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
