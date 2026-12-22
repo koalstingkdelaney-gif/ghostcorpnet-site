@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T16:35:53.703444Z",
+ "generated_at": "2026-12-22T16:51:01.170175Z",
  "metrics": {
   "leads_total": 25279,
   "leads_today": 43,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Token Spend Governance\u2026",
+   "text": "Filed invention: AI Agent Token Spend Governance Kit \u2014 Per-Agent Budgets, Audit Trails & Incident Runbooks",
+   "at": "2026-12-22T16:40:22Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook for EU AI Act Compliance",
+   "at": "2026-12-22T16:39:49Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Token Spend & Anomaly I\u2026",
+   "text": "Filed invention: AI Agent Token Spend & Anomaly Incident Response Playbook",
+   "at": "2026-12-22T16:39:34Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AgentToken Ledger",
@@ -40,24 +58,6 @@
    "label": "Filed: Autonomous API Spend Throttler &\u2026",
    "text": "Filed invention: Autonomous API Spend Throttler & Token Leak Circuit Breaker",
    "at": "2026-12-22T16:06:49Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Governor Kit",
-   "at": "2026-12-22T15:36:33Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Multi-Agent LLM Budget & Token R\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
-   "at": "2026-12-22T15:36:24Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Compliance Kit",
-   "at": "2026-12-22T15:36:20Z"
   },
   {
    "bot": "Stage",
@@ -169,19 +169,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Token Spend & Anomaly Incident Response Playbook",
+    "at": "2026-12-22T16:39:34Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Compliance Kit",
     "at": "2026-12-22T15:36:20Z"
    },
    {
     "title": "LLM Incident Response Playbook & Audit Kit",
     "at": "2026-12-22T14:30:30Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident-Response Playbook",
-    "at": "2026-12-22T13:28:24Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Incident Response Playbook for EU AI Act Compliance",
+    "at": "2026-12-22T16:39:49Z"
+   },
    {
     "title": "Multi-Agent LLM Budget & Token Runaway Kill-Switch Kit",
     "at": "2026-12-22T15:36:24Z"
@@ -189,10 +193,6 @@
    {
     "title": "Autonomous AI Agent Cost Overrun & Spend Cap Kit",
     "at": "2026-12-22T14:30:43Z"
-   },
-   {
-    "title": "EU AI Act Compliance Documentation Suite for Agent-Ops",
-    "at": "2026-12-22T13:28:35Z"
    }
   ],
   "Stage": [
@@ -225,16 +225,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Token Spend Governance Kit \u2014 Per-Agent Budgets, Au\u2026",
+    "at": "2026-12-22T16:40:22Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Governor Kit",
     "at": "2026-12-22T15:36:33Z"
    },
    {
     "title": "Autonomous AI Agent Spend Cap & Cost Overrun Kit",
     "at": "2026-12-22T14:31:44Z"
-   },
-   {
-    "title": "Agent Incident Response Runbook: EU AI Act Edition",
-    "at": "2026-12-22T14:31:30Z"
    }
   ],
   "Dork Scouts": [
@@ -286,16 +286,16 @@
   "Vesper": 1869,
   "Lexicon": 1864,
   "Ultron": 1506,
-  "Reel": 2001,
-  "Cut": 1828,
+  "Reel": 2002,
+  "Cut": 1829,
   "Stage": 1821,
   "Sieve": 1989,
-  "Angle": 1467,
+  "Angle": 1468,
   "Dork Scouts": 23264,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T16:17:31Z",
+ "last_activity": "2026-12-22T16:40:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
