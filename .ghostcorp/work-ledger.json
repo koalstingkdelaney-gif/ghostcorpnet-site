@@ -60,7 +60,7 @@
         "Added on-demand owner transcript viewing for individual videos; transcript text is not persisted to GhostCorp.",
         "Added direct owner links to Skiv video pages for assets with standalone pages; hidden videos do not receive standalone links."
       ],
-      "verification": "Video navigation UI and corresponding backend watch-link rules added after previous successful checks; rerun website and backend CI for this revision. Live Skiv account verification and deployment remain pending.",
+      "verification": "Passed: website VR smoke run 2269 and repository integrity run 61 completed successfully. Backend PR workflow run 844 passed 487 tests (2 skipped, 1 warning), Ruff, dependency audit, Meshtastic contract, container build and persistent-data smoke test; backend integrity run 124 passed. Live Skiv account verification and deployment remain pending.",
       "commits": [
         "72a7ff05e9926ce197641affca98b15cf7fa6fe2",
         "c995afaea72842a25a83aaf73c375de38dc542f8",
