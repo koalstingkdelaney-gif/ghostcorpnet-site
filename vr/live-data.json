@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T09:05:52.238031Z",
+ "generated_at": "2026-12-22T09:28:48.373111Z",
  "metrics": {
   "leads_total": 25245,
   "leads_today": 18,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261222-015",
+   "text": "Filed lead brief LD-20261222-015",
+   "at": "2026-12-22T09:16:58.631480Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14: Human-in-t\u2026",
+   "text": "Filed invention: EU AI Act Article 14: Human-in-the-Loop Agent Override Protocol",
+   "at": "2026-12-22T09:14:52Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Latency & Cost\u2026",
+   "text": "Filed invention: Autonomous Agent Latency & Cost Monitor: EU AI Act Edition",
+   "at": "2026-12-22T09:14:43Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Spend Guard & C\u2026",
+   "text": "Filed invention: Autonomous Agent Spend Guard & Circuit Breaker Kit",
+   "at": "2026-12-22T09:14:34Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Compliance Audi\u2026",
+   "text": "Filed invention: Autonomous Agent Compliance Audit Suite: EU AI Act Edition",
+   "at": "2026-12-22T09:14:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Oversight:\u2026",
@@ -36,18 +66,6 @@
    "at": "2026-12-22T08:42:08Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
-   "at": "2026-12-22T08:25:32Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Implementation Kit",
-   "at": "2026-12-22T08:25:29Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-to-Human Escalation Protoc\u2026",
    "text": "Filed invention: Agent-to-Human Escalation Protocol Kit",
@@ -70,12 +88,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-22T05:09:08.618Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Deployment Compliance E\u2026",
-   "text": "Filed invention: AI Agent Deployment Compliance Evidence Pack",
-   "at": "2026-12-22T03:23:20Z"
   }
  ],
  "outputs": {
@@ -109,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Spend Guard & Circuit Breaker Kit",
+    "at": "2026-12-22T09:14:34Z"
+   },
+   {
     "title": "EU AI Act Article 14 Technical Documentation Checklist",
     "at": "2026-12-21T17:19:05Z"
    },
    {
     "title": "EU AI Act High-Risk System Documentation Kit",
     "at": "2026-12-21T15:05:05Z"
-   },
-   {
-    "title": "LLM Cost Overrun Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-21T14:05:06Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous Agent Compliance Audit Suite: EU AI Act Edition",
+    "at": "2026-12-22T09:14:20Z"
+   },
    {
     "title": "AI Agent Deployment Compliance Evidence Pack",
     "at": "2026-12-22T03:23:20Z"
@@ -129,10 +145,6 @@
    {
     "title": "Agent Spend Control & Audit Kit",
     "at": "2026-12-22T02:41:08Z"
-   },
-   {
-    "title": "Agent Spend Kill Switch Script",
-    "at": "2026-12-21T19:25:53Z"
    }
   ],
   "Ultron": [
@@ -179,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Latency & Cost Monitor: EU AI Act Edition",
+    "at": "2026-12-22T09:14:43Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Implementation Kit",
     "at": "2026-12-22T08:25:29Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Log Kit",
     "at": "2026-12-22T07:22:39Z"
-   },
-   {
-    "title": "AI Compliance Incident Response Playbook",
-    "at": "2026-12-21T23:26:30Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 14: Human-in-the-Loop Agent Override Prot\u2026",
+    "at": "2026-12-22T09:14:52Z"
+   },
    {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-22T08:25:32Z"
@@ -199,10 +215,6 @@
    {
     "title": "EU AI Act Article 14 Human Oversight Log Kit",
     "at": "2026-12-22T07:22:47Z"
-   },
-   {
-    "title": "Agent Spend Control & Audit Kit",
-    "at": "2026-12-22T03:26:16Z"
    }
   ],
   "Angle": [
@@ -246,24 +258,38 @@
     "title": "Pitch to freelancebusiness.eu",
     "at": "2026-12-21T14:41:25.161545Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261222-015",
+    "at": "2026-12-22T09:16:58.631480Z"
+   },
+   {
+    "title": "Brief LD-20261222-014",
+    "at": "2026-12-22T09:16:58.631480Z"
+   },
+   {
+    "title": "Brief LD-20261222-013",
+    "at": "2026-12-22T09:16:58.631480Z"
+   }
   ]
  },
  "totals": {
   "Puck": 1876,
   "Forge": 2179,
-  "Vesper": 1863,
-  "Lexicon": 1857,
+  "Vesper": 1864,
+  "Lexicon": 1858,
   "Ultron": 1500,
   "Reel": 1995,
   "Cut": 1822,
-  "Stage": 1814,
-  "Sieve": 1981,
+  "Stage": 1815,
+  "Sieve": 1982,
   "Angle": 1459,
   "Dork Scouts": 23252,
   "Jarvis": 1288,
-  "Google Geek Crew": 1536
+  "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T08:56:17Z",
+ "last_activity": "2026-12-22T09:16:58.631480Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
