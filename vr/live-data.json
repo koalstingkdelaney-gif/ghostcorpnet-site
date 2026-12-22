@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T11:25:59.608581Z",
+ "generated_at": "2026-12-22T11:41:17.042569Z",
  "metrics": {
-  "leads_total": 25258,
-  "leads_today": 31,
+  "leads_total": 25270,
+  "leads_today": 43,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1290,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: E-J Sebas Lawn Care & Lands\u2026",
+   "text": "Filed lead: E-J Sebas Lawn Care & Landscaping",
+   "at": "2026-12-22T11:29:00Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
@@ -82,12 +88,6 @@
    "label": "Filed brief LD-20261222-015",
    "text": "Filed lead brief LD-20261222-015",
    "at": "2026-12-22T09:16:58.631480Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: IndyGreen",
-   "text": "Filed lead: IndyGreen",
-   "at": "2026-12-22T05:27:41Z"
   },
   {
    "bot": "ChatGPT",
@@ -239,16 +239,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Larkin Landscape and Design",
-    "at": "2026-12-22T05:27:41Z"
+    "title": "Lead: Bozeman Site Services",
+    "at": "2026-12-22T11:29:00Z"
    },
    {
-    "title": "Lead: Green Thumb Outdoor Solutions",
-    "at": "2026-12-22T05:27:41Z"
+    "title": "Lead: Alpine Aesthetic Landscapes",
+    "at": "2026-12-22T11:29:00Z"
    },
    {
-    "title": "Lead: Andy's Neighborhood Lawncare",
-    "at": "2026-12-22T05:27:41Z"
+    "title": "Lead: MGI Landscapes & Outdoor Living",
+    "at": "2026-12-22T11:29:00Z"
    }
   ],
   "Jarvis": [
@@ -291,11 +291,11 @@
   "Stage": 1817,
   "Sieve": 1984,
   "Angle": 1461,
-  "Dork Scouts": 23252,
+  "Dork Scouts": 23264,
   "Jarvis": 1290,
   "Google Geek Crew": 1552
  },
- "last_activity": "2026-12-22T11:12:04Z",
+ "last_activity": "2026-12-22T11:29:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
