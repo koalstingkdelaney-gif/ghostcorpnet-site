@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T03:37:32.510428Z",
+ "generated_at": "2026-12-22T03:52:41.054674Z",
  "metrics": {
   "leads_total": 25227,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Spend Guard Verification Kit",
+   "text": "Filed invention: Spend Guard Verification Kit",
+   "at": "2026-12-22T03:37:45Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Spend Control & Audit Kit",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Kit",
    "at": "2026-12-22T03:23:12Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Observability & Control\u2026",
-   "text": "Filed invention: AI Agent Observability & Control Plane",
-   "at": "2026-12-22T02:10:05Z"
   },
   {
    "bot": "Angle",
@@ -137,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "Spend Guard Verification Kit",
+    "at": "2026-12-22T03:37:45Z"
+   },
+   {
     "title": "AI Agent Observability & Control Plane",
     "at": "2026-12-22T02:10:05Z"
    },
    {
     "title": "Autonomous Ledger Sentinel",
     "at": "2026-12-21T18:47:30Z"
-   },
-   {
-    "title": "AI Spend Guard & Hard Kill\u2011Switch SDK",
-    "at": "2026-12-21T06:02:23Z"
    }
   ],
   "Reel": [
@@ -253,7 +253,7 @@
   "Forge": 2177,
   "Vesper": 1863,
   "Lexicon": 1857,
-  "Ultron": 1495,
+  "Ultron": 1496,
   "Reel": 1993,
   "Cut": 1820,
   "Stage": 1812,
@@ -263,7 +263,7 @@
   "Jarvis": 1288,
   "Google Geek Crew": 1536
  },
- "last_activity": "2026-12-22T03:26:16Z",
+ "last_activity": "2026-12-22T03:37:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
