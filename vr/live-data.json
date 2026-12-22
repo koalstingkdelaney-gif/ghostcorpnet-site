@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T19:44:03.230956Z",
+ "generated_at": "2026-12-22T19:59:13.406676Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 56,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Ultron",
-   "label": "Filed: Agent Policy Runtime Enforcer",
-   "text": "Filed invention: Agent Policy Runtime Enforcer",
-   "at": "2026-12-22T19:13:01Z"
+   "label": "Filed: AI Model Registry & Lifecycle Go\u2026",
+   "text": "Filed invention: AI Model Registry & Lifecycle Governance Platform",
+   "at": "2026-12-22T19:54:40Z"
   },
   {
    "bot": "Vesper",
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Model Registry & Lifecycle Governance Platform",
+    "at": "2026-12-22T19:54:40Z"
+   },
+   {
     "title": "Agent Policy Runtime Enforcer",
     "at": "2026-12-22T19:13:01Z"
    },
    {
     "title": "AgentSpend Sentinel",
     "at": "2026-12-22T17:44:22Z"
-   },
-   {
-    "title": "AgentSpend Firewall",
-    "at": "2026-12-22T16:58:24Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2183,
   "Vesper": 1871,
   "Lexicon": 1865,
-  "Ultron": 1509,
+  "Ultron": 1510,
   "Reel": 2004,
   "Cut": 1831,
   "Stage": 1823,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-22T19:13:01Z",
+ "last_activity": "2026-12-22T19:54:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
