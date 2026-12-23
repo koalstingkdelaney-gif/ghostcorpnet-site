@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T12:21:06.549949Z",
+ "generated_at": "2026-12-23T12:36:14.732243Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Spend & Rate\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Rate-Limit Guard Kit",
+   "at": "2026-12-23T12:23:09Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Dead-Letter Queue Kit",
+   "at": "2026-12-23T12:22:53Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Multi-Agent Token Usage Forensic\u2026",
+   "text": "Filed invention: Multi-Agent Token Usage Forensic Analyzer",
+   "at": "2026-12-23T12:22:51Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent-API Cost-Cap & Circuit Bre\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: Agent-Oracle Financial Arbitrage\u2026",
    "text": "Filed invention: Agent-Oracle Financial Arbitrage Suite",
    "at": "2026-12-23T11:49:57Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent-State Persistence & Recove\u2026",
-   "text": "Filed invention: Agent-State Persistence & Recovery Middleware",
-   "at": "2026-12-23T11:21:30Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
-   "at": "2026-12-23T11:21:20Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response Playbook",
-   "at": "2026-12-23T11:21:15Z"
   },
   {
    "bot": "Vesper",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Multi-Agent Token Usage Forensic Analyzer",
+    "at": "2026-12-23T12:22:51Z"
+   },
+   {
     "title": "Autonomous Agent Incident Response Playbook",
     "at": "2026-12-23T11:21:15Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-23T10:20:17Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Audit Pack",
-    "at": "2026-12-23T09:30:58Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Failover & Dead-Letter Queue Kit",
+    "at": "2026-12-23T12:22:53Z"
+   },
    {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-23T11:21:20Z"
@@ -165,10 +169,6 @@
    {
     "title": "Agent-State Recovery Middleware for Circuit Breakers",
     "at": "2026-12-23T10:20:19Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Audit Pack",
-    "at": "2026-12-23T09:31:01Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Spend & Rate-Limit Guard Kit",
+    "at": "2026-12-23T12:23:09Z"
+   },
+   {
     "title": "Agent-State Persistence & Recovery Middleware",
     "at": "2026-12-23T11:21:30Z"
    },
    {
     "title": "EU AI Act Compliance Middleware for Autonomous Agents",
     "at": "2026-12-23T10:20:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-23T09:31:09Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1877,
   "Lexicon": 1871,
   "Ultron": 1522,
-  "Reel": 2011,
-  "Cut": 1837,
+  "Reel": 2012,
+  "Cut": 1838,
   "Stage": 1828,
   "Sieve": 1993,
-  "Angle": 1477,
+  "Angle": 1478,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T11:52:23Z",
+ "last_activity": "2026-12-23T12:23:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
