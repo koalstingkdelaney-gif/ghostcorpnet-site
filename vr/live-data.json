@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T14:42:25.799890Z",
+ "generated_at": "2026-12-23T14:57:32.865741Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
+   "at": "2026-12-23T14:45:00Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: LLM Agent Compliance Gap Analyzer",
+   "text": "Filed invention: LLM Agent Compliance Gap Analyzer",
+   "at": "2026-12-23T14:44:50Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
+   "at": "2026-12-23T14:44:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent Spend Guard: The Finite Bu\u2026",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
    "at": "2026-12-23T13:54:25Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Kit",
-   "at": "2026-12-23T12:53:34Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Kit",
-   "at": "2026-12-23T12:53:27Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Compliance Readiness A\u2026",
-   "text": "Filed invention: EU AI Act Compliance Readiness Audit Kit",
-   "at": "2026-12-23T12:53:18Z"
   },
   {
    "bot": "Reel",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "LLM Agent Compliance Gap Analyzer",
+    "at": "2026-12-23T14:44:50Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-23T12:53:27Z"
    },
    {
     "title": "Agent-Transaction Atomic Rollback Library",
     "at": "2026-12-23T10:50:42Z"
-   },
-   {
-    "title": "Agent Spend Threshold & Anomaly Alert System",
-    "at": "2026-12-23T09:00:30Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
+    "at": "2026-12-23T14:44:40Z"
+   },
    {
     "title": "EU AI Act Compliance Readiness Audit Kit",
     "at": "2026-12-23T12:53:18Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent-Oracle Financial Arbitrage Suite",
     "at": "2026-12-23T11:51:57Z"
-   },
-   {
-    "title": "Atomic Agent Circuit-Breaker with State Checkpointing",
-    "at": "2026-12-23T10:50:36Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
+    "at": "2026-12-23T14:45:00Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-23T12:53:34Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Rate-Limit Guard Kit",
     "at": "2026-12-23T11:52:20Z"
-   },
-   {
-    "title": "Agent-Transaction Atomic Rollback Library",
-    "at": "2026-12-23T10:50:48Z"
    }
   ],
   "Sieve": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1891,
   "Forge": 2191,
-  "Vesper": 1878,
-  "Lexicon": 1872,
+  "Vesper": 1879,
+  "Lexicon": 1873,
   "Ultron": 1523,
   "Reel": 2012,
   "Cut": 1840,
-  "Stage": 1829,
+  "Stage": 1830,
   "Sieve": 1995,
   "Angle": 1480,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T14:14:19Z",
+ "last_activity": "2026-12-23T14:45:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
