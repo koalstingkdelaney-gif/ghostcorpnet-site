@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T23:36:19.390939Z",
+ "generated_at": "2026-12-23T23:46:03.321509Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
+   "text": "Filed invention: Agent Incident Post-Mortem Generator",
+   "at": "2026-12-23T23:44:37Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Legal Liability Shield",
+   "text": "Filed invention: AI Agent Legal Liability Shield",
+   "at": "2026-12-23T23:37:13Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Spend Control Dashboard",
@@ -54,26 +66,18 @@
    "at": "2026-12-23T20:49:41Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent API Cost Leak Audito\u2026",
-   "text": "Filed invention: Multi-Agent API Cost Leak Auditor & Alerting Template",
-   "at": "2026-12-23T19:46:03Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
    "at": "2026-12-23T19:14:51Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Firewall",
-   "at": "2026-12-23T14:13:18Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent Incident Post-Mortem Generator",
+    "at": "2026-12-23T23:44:37Z"
+   },
    {
     "title": "Multi-Agent API Cost Leak Auditor & Alerting Template",
     "at": "2026-12-23T19:46:03Z"
@@ -81,10 +85,6 @@
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
     "at": "2026-12-23T18:43:06Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
-    "at": "2026-12-23T17:47:29Z"
    }
   ],
   "Forge": [
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Legal Liability Shield",
+    "at": "2026-12-23T23:37:13Z"
+   },
+   {
     "title": "Autonomous AI Agent Prompt-Injection Firewall",
     "at": "2026-12-23T14:13:18Z"
    },
    {
     "title": "Agent-Oracle Financial Arbitrage Suite",
     "at": "2026-12-23T11:49:57Z"
-   },
-   {
-    "title": "Agent Spend Governance Gateway",
-    "at": "2026-12-23T11:11:17Z"
    }
   ],
   "Reel": [
@@ -243,11 +243,11 @@
   ]
  },
  "totals": {
-  "Puck": 1895,
+  "Puck": 1896,
   "Forge": 2196,
   "Vesper": 1883,
   "Lexicon": 1876,
-  "Ultron": 1523,
+  "Ultron": 1524,
   "Reel": 2020,
   "Cut": 1846,
   "Stage": 1833,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T23:12:57Z",
+ "last_activity": "2026-12-23T23:44:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
