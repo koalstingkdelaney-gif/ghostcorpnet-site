@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T07:55:04.909008Z",
+ "generated_at": "2026-12-23T08:11:02.937822Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 14/17/23 Livin\u2026",
+   "text": "Filed invention: EU AI Act Article 14/17/23 Living Audit Engine",
+   "at": "2026-12-23T07:57:31Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Audit Toolkit",
+   "at": "2026-12-23T07:57:14Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Article 14/17/23 CI/CD\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-23T05:55:55Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 14 Impact Asse\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Impact Assessment Generator",
-   "at": "2026-12-23T05:55:20Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Audit Trail Kit",
    "text": "Filed invention: AI Agent Incident Audit Trail Kit",
@@ -58,16 +64,14 @@
    "label": "Filed: AI Agent Kill-Switch & Incident\u2026",
    "text": "Filed invention: AI Agent Kill-Switch & Incident Runbook",
    "at": "2026-12-23T03:56:28Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend & Permission Trac\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Tracker Toolkit",
-   "at": "2026-12-22T23:06:37Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Spend & Permission Audit Toolkit",
+    "at": "2026-12-23T07:57:14Z"
+   },
    {
     "title": "EU AI Act Article 14 Impact Assessment Generator",
     "at": "2026-12-23T05:55:20Z"
@@ -75,10 +79,6 @@
    {
     "title": "AI Agent Spend & Permission Tracker CLI",
     "at": "2026-12-23T00:10:08Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook",
-    "at": "2026-12-22T19:07:54Z"
    }
   ],
   "Forge": [
@@ -111,16 +111,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 14/17/23 Living Audit Engine",
+    "at": "2026-12-23T07:57:31Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Tracker Toolkit",
     "at": "2026-12-22T23:06:37Z"
    },
    {
     "title": "EU AI Act Article 12/14 Compliance Evidence Pack",
     "at": "2026-12-22T19:08:08Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leak & PII Exfiltration Audit Kit",
-    "at": "2026-12-22T15:02:12Z"
    }
   ],
   "Ultron": [
@@ -237,10 +237,10 @@
   ]
  },
  "totals": {
-  "Puck": 1887,
+  "Puck": 1888,
   "Forge": 2187,
   "Vesper": 1875,
-  "Lexicon": 1866,
+  "Lexicon": 1867,
   "Ultron": 1518,
   "Reel": 2007,
   "Cut": 1833,
@@ -251,7 +251,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T07:25:35Z",
+ "last_activity": "2026-12-23T07:57:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
