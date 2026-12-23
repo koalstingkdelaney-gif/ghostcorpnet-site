@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T08:11:02.937822Z",
+ "generated_at": "2026-12-23T08:26:11.906905Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Cost Guardrails \u2014 Real-\u2026",
+   "text": "Filed invention: AI Agent Cost Guardrails \u2014 Real-Time Token Budget Enforcement",
+   "at": "2026-12-23T08:11:21Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Article 14/17/23 Livin\u2026",
    "text": "Filed invention: EU AI Act Article 14/17/23 Living Audit Engine",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Spend & Permission Audi\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Audit Toolkit",
    "at": "2026-12-23T07:57:14Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 14/17/23 CI/CD\u2026",
-   "text": "Filed invention: EU AI Act Article 14/17/23 CI/CD Evidence Engine",
-   "at": "2026-12-23T07:25:35Z"
   },
   {
    "bot": "Cut",
@@ -125,16 +125,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Cost Guardrails \u2014 Real-Time Token Budget Enforceme\u2026",
+    "at": "2026-12-23T08:11:21Z"
+   },
+   {
     "title": "EU AI Act Article 14/17/23 CI/CD Evidence Engine",
     "at": "2026-12-23T07:25:35Z"
    },
    {
     "title": "AI Agent Compliance Autopilot",
     "at": "2026-12-23T05:55:02Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Verification Engine",
-    "at": "2026-12-23T04:33:43Z"
    }
   ],
   "Reel": [
@@ -241,7 +241,7 @@
   "Forge": 2187,
   "Vesper": 1875,
   "Lexicon": 1867,
-  "Ultron": 1518,
+  "Ultron": 1519,
   "Reel": 2007,
   "Cut": 1833,
   "Stage": 1825,
@@ -251,7 +251,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T07:57:31Z",
+ "last_activity": "2026-12-23T08:11:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
