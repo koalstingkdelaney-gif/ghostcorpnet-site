@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T10:48:53.731362Z",
+ "generated_at": "2026-12-23T11:04:00.861590Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Audit & Recovery\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit & Recovery Playbook",
+   "at": "2026-12-23T10:50:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Transaction Atomic Rollbac\u2026",
+   "text": "Filed invention: Agent-Transaction Atomic Rollback Library",
+   "at": "2026-12-23T10:50:48Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Transaction Atomic Rollbac\u2026",
+   "text": "Filed invention: Agent-Transaction Atomic Rollback Library",
+   "at": "2026-12-23T10:50:42Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Atomic Agent Circuit-Breaker wit\u2026",
+   "text": "Filed invention: Atomic Agent Circuit-Breaker with State Checkpointing",
+   "at": "2026-12-23T10:50:36Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Compliance Middleware\u2026",
@@ -30,22 +54,10 @@
    "at": "2026-12-23T10:20:17Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent API Spend Governor &\u2026",
-   "text": "Filed invention: Multi-Agent API Spend Governor & Circuit-Breaker Kit",
-   "at": "2026-12-23T09:49:59Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Spend Threshold Guardrail\u2026",
    "text": "Filed invention: Agent-Spend Threshold Guardrail Middleware",
    "at": "2026-12-23T09:49:42Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 14 Log-Integri\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Log-Integrity Suite",
-   "at": "2026-12-23T09:49:38Z"
   },
   {
    "bot": "Puck",
@@ -58,18 +70,6 @@
    "label": "Filed: Article 14 Continuous Evidence E\u2026",
    "text": "Filed invention: Article 14 Continuous Evidence Engine",
    "at": "2026-12-23T09:39:00Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Spend Incident Response Kit",
-   "text": "Filed invention: Agent Spend Incident Response Kit",
-   "at": "2026-12-23T09:00:35Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Spend Threshold & Anomaly\u2026",
-   "text": "Filed invention: Agent Spend Threshold & Anomaly Alert System",
-   "at": "2026-12-23T09:00:30Z"
   }
  ],
  "outputs": {
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent-Transaction Atomic Rollback Library",
+    "at": "2026-12-23T10:50:42Z"
+   },
+   {
     "title": "Agent Spend Threshold & Anomaly Alert System",
     "at": "2026-12-23T09:00:30Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-23T04:05:22Z"
-   },
-   {
-    "title": "AI Agent Spend Anomaly Detector for OpenAI & Anthropic Bills",
-    "at": "2026-12-23T01:18:21Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Atomic Agent Circuit-Breaker with State Checkpointing",
+    "at": "2026-12-23T10:50:36Z"
+   },
    {
     "title": "EU AI Act Article 14 Log-Integrity Suite",
     "at": "2026-12-23T09:49:38Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent Compliance Risk Scanner",
     "at": "2026-12-23T09:00:23Z"
-   },
-   {
-    "title": "EU AI Act Article 14/17/23 Living Audit Engine",
-    "at": "2026-12-23T07:57:31Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Transaction Atomic Rollback Library",
+    "at": "2026-12-23T10:50:48Z"
+   },
+   {
     "title": "Agent Spend Incident Response Kit",
     "at": "2026-12-23T09:00:35Z"
    },
    {
     "title": "AI Agent Incident Audit Trail Kit",
     "at": "2026-12-23T05:12:11Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Incident-Response Runbook",
-    "at": "2026-12-22T20:08:05Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Agent Audit & Recovery Playbook",
+    "at": "2026-12-23T10:50:51Z"
+   },
    {
     "title": "Multi-Agent API Spend Governor & Circuit-Breaker Kit",
     "at": "2026-12-23T09:49:59Z"
@@ -193,10 +197,6 @@
    {
     "title": "EU AI Act Article 14 Compliance Evidence Generator",
     "at": "2026-12-22T18:05:42Z"
-   },
-   {
-    "title": "Per-Agent LLM Budget Governor & Audit Log",
-    "at": "2026-12-22T16:08:13Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1889,
   "Forge": 2189,
-  "Vesper": 1876,
-  "Lexicon": 1869,
+  "Vesper": 1877,
+  "Lexicon": 1870,
   "Ultron": 1520,
   "Reel": 2010,
   "Cut": 1836,
-  "Stage": 1826,
-  "Sieve": 1991,
+  "Stage": 1827,
+  "Sieve": 1992,
   "Angle": 1476,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T10:20:27Z",
+ "last_activity": "2026-12-23T10:50:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
