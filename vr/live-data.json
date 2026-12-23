@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T16:44:09.385777Z",
+ "generated_at": "2026-12-23T16:59:16.043370Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,36 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Production AI Agent Cost-Cap and\u2026",
+   "text": "Filed invention: Production AI Agent Cost-Cap and Budget Governance Kit",
+   "at": "2026-12-23T16:46:17Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent LLM Token Quota & Co\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Quota & Cost Governance SDK",
+   "at": "2026-12-23T16:46:14Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
+   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
+   "at": "2026-12-23T16:46:08Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Cost-Cap and\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap and Budget Guardrails Kit",
+   "at": "2026-12-23T16:46:01Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Incident Response\u2026",
+   "text": "Filed invention: Autonomous AI Incident Response Playbook for CTOs",
+   "at": "2026-12-23T16:45:59Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Production AI Spend Guardrails K\u2026",
    "text": "Filed invention: Production AI Spend Guardrails Kit: Python Rate-Limiting & Cost Cap Middleware",
@@ -22,12 +52,6 @@
    "label": "Filed: AI Agent Prompt-Injection & Guar\u2026",
    "text": "Filed invention: AI Agent Prompt-Injection & Guardrail Verification Suite",
    "at": "2026-12-23T16:15:29Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Compliance L\u2026",
-   "text": "Filed invention: Autonomous AI Agent Compliance Log Auditor",
-   "at": "2026-12-23T15:46:47Z"
   },
   {
    "bot": "Forge",
@@ -42,38 +66,18 @@
    "at": "2026-12-23T15:15:44Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
-   "at": "2026-12-23T14:45:00Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Agent Compliance Gap Analyzer",
-   "text": "Filed invention: LLM Agent Compliance Gap Analyzer",
-   "at": "2026-12-23T14:44:50Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
-   "at": "2026-12-23T14:44:40Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt-Injection Firewall",
    "at": "2026-12-23T14:13:18Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
-   "at": "2026-12-23T13:54:25Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Incident Response Playbook for CTOs",
+    "at": "2026-12-23T16:45:59Z"
+   },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
     "at": "2026-12-23T13:54:25Z"
@@ -81,10 +85,6 @@
    {
     "title": "Agent-LLM Cost-Optimizer Middleware",
     "at": "2026-12-23T11:51:50Z"
-   },
-   {
-    "title": "Agent-to-Human Handoff Protocol Kit",
-    "at": "2026-12-23T09:49:30Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend-Exposure Calculator",
+    "at": "2026-12-23T16:46:08Z"
+   },
+   {
     "title": "LLM Agent Compliance Gap Analyzer",
     "at": "2026-12-23T14:44:50Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-23T12:53:27Z"
-   },
-   {
-    "title": "Agent-Transaction Atomic Rollback Library",
-    "at": "2026-12-23T10:50:42Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Cost-Cap and Budget Guardrails Kit",
+    "at": "2026-12-23T16:46:01Z"
+   },
    {
     "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
     "at": "2026-12-23T14:44:40Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Compliance Readiness Audit Kit",
     "at": "2026-12-23T12:53:18Z"
-   },
-   {
-    "title": "Agent-Oracle Financial Arbitrage Suite",
-    "at": "2026-12-23T11:51:57Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent LLM Token Quota & Cost Governance SDK",
+    "at": "2026-12-23T16:46:14Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
     "at": "2026-12-23T14:45:00Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-23T12:53:34Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Rate-Limit Guard Kit",
-    "at": "2026-12-23T11:52:20Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Production AI Agent Cost-Cap and Budget Governance Kit",
+    "at": "2026-12-23T16:46:17Z"
+   },
    {
     "title": "Autonomous AI Agent Compliance Log Auditor",
     "at": "2026-12-23T15:46:47Z"
@@ -193,10 +197,6 @@
    {
     "title": "Autonomous AI Agent Guardrail & Redaction Middleware",
     "at": "2026-12-23T13:54:54Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Allocation & Variance Report Kit",
-    "at": "2026-12-23T12:53:38Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1891,
+  "Puck": 1892,
   "Forge": 2192,
-  "Vesper": 1879,
-  "Lexicon": 1873,
+  "Vesper": 1880,
+  "Lexicon": 1874,
   "Ultron": 1523,
   "Reel": 2013,
   "Cut": 1842,
-  "Stage": 1830,
-  "Sieve": 1996,
+  "Stage": 1831,
+  "Sieve": 1997,
   "Angle": 1481,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T16:15:40Z",
+ "last_activity": "2026-12-23T16:46:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
