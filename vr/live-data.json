@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T19:11:32.435227Z",
+ "generated_at": "2026-12-23T19:26:39.861583Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
+   "at": "2026-12-23T19:14:51Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Cost & Rate-\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
+   "at": "2026-12-23T19:14:36Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Cost & Compl\u2026",
@@ -42,22 +54,10 @@
    "at": "2026-12-23T18:12:38Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
-   "at": "2026-12-23T18:12:35Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Enterprise LLM Token Anomaly Det\u2026",
    "text": "Filed invention: Enterprise LLM Token Anomaly Detection and Circuit-Breaker Toolkit",
    "at": "2026-12-23T17:47:37Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Risk Assessment & Comp\u2026",
-   "text": "Filed invention: EU AI Act Risk Assessment & Compliance Checklist for CTOs",
-   "at": "2026-12-23T17:17:11Z"
   },
   {
    "bot": "Lexicon",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
+    "at": "2026-12-23T19:14:36Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
     "at": "2026-12-23T18:12:35Z"
    },
    {
     "title": "Production AI Agent Cost-Cap and Budget Governance Kit",
     "at": "2026-12-23T17:16:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
-    "at": "2026-12-23T15:15:44Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
+    "at": "2026-12-23T19:14:51Z"
+   },
+   {
     "title": "EU AI Act Risk Assessment & Compliance Checklist for CTOs",
     "at": "2026-12-23T17:17:11Z"
    },
    {
     "title": "Production AI Spend Guardrails Kit: Python Rate-Limiting &\u2026",
     "at": "2026-12-23T16:15:40Z"
-   },
-   {
-    "title": "Agent Spend Guard: The Finite Budget Middleware for LLMs",
-    "at": "2026-12-23T14:14:19Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1881,
   "Lexicon": 1874,
   "Ultron": 1523,
-  "Reel": 2015,
+  "Reel": 2016,
   "Cut": 1843,
   "Stage": 1832,
   "Sieve": 1999,
-  "Angle": 1482,
+  "Angle": 1483,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T18:43:58Z",
+ "last_activity": "2026-12-23T19:14:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
