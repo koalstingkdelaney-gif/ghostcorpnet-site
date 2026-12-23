@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T19:41:52.184846Z",
+ "generated_at": "2026-12-23T20:00:02.452759Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent LLM Token Leak & Bud\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leak & Budget Guardrail Toolkit",
+   "at": "2026-12-23T19:46:42Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Kit",
+   "at": "2026-12-23T19:46:24Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent API Cost Leak Audito\u2026",
+   "text": "Filed invention: Multi-Agent API Cost Leak Auditor & Alerting Template",
+   "at": "2026-12-23T19:46:03Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
@@ -22,12 +40,6 @@
    "label": "Filed: Autonomous AI Agent Cost & Rate-\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
    "at": "2026-12-23T19:14:36Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Cost & Compl\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost & Compliance Governor Kit",
-   "at": "2026-12-23T18:43:58Z"
   },
   {
    "bot": "Stage",
@@ -42,22 +54,10 @@
    "at": "2026-12-23T18:43:35Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
-   "at": "2026-12-23T18:43:06Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous Multi-Agent Audit Tra\u2026",
    "text": "Filed invention: Autonomous Multi-Agent Audit Trail & Compliance Kit",
    "at": "2026-12-23T18:12:38Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Enterprise LLM Token Anomaly Det\u2026",
-   "text": "Filed invention: Enterprise LLM Token Anomaly Detection and Circuit-Breaker Toolkit",
-   "at": "2026-12-23T17:47:37Z"
   },
   {
    "bot": "Lexicon",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Multi-Agent API Cost Leak Auditor & Alerting Template",
+    "at": "2026-12-23T19:46:03Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
     "at": "2026-12-23T18:43:06Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
     "at": "2026-12-23T17:47:29Z"
-   },
-   {
-    "title": "Autonomous AI Incident Response Playbook for CTOs",
-    "at": "2026-12-23T16:45:59Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Failover & Circuit Breaker Kit",
+    "at": "2026-12-23T19:46:24Z"
+   },
    {
     "title": "Enterprise LLM Token Anomaly Detection and Circuit-Breaker\u2026",
     "at": "2026-12-23T17:47:37Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous AI Agent Secret-Leak Circuit Breaker",
     "at": "2026-12-23T15:46:22Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret-Leak & Credential Sanitizer",
-    "at": "2026-12-23T13:54:36Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Multi-Agent LLM Token Leak & Budget Guardrail Toolkit",
+    "at": "2026-12-23T19:46:42Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost & Compliance Governor Kit",
     "at": "2026-12-23T18:43:58Z"
    },
    {
     "title": "Autonomous Agent Token Spill Containment Kit",
     "at": "2026-12-23T17:48:04Z"
-   },
-   {
-    "title": "Production AI Agent Cost-Cap and Budget Governance Kit",
-    "at": "2026-12-23T16:46:17Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1894,
-  "Forge": 2193,
+  "Puck": 1895,
+  "Forge": 2194,
   "Vesper": 1881,
   "Lexicon": 1874,
   "Ultron": 1523,
   "Reel": 2016,
   "Cut": 1843,
   "Stage": 1832,
-  "Sieve": 1999,
+  "Sieve": 2000,
   "Angle": 1483,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T19:14:51Z",
+ "last_activity": "2026-12-23T19:46:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
