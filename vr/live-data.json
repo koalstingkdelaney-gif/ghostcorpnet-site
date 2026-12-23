@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T21:15:48.754383Z",
+ "generated_at": "2026-12-23T21:30:56.163702Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Cost Control & Token Bu\u2026",
+   "text": "Filed invention: AI Agent Cost Control & Token Budget Governor Kit",
+   "at": "2026-12-23T21:20:56Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Agent Cost Control\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Rate Limiting Kit",
    "at": "2026-12-23T20:17:15Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Kit",
-   "at": "2026-12-23T20:17:13Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Cost Control & Token Budget Governor Kit",
+    "at": "2026-12-23T21:20:56Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Circuit Breaker Kit",
     "at": "2026-12-23T20:17:13Z"
    },
    {
     "title": "Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
     "at": "2026-12-23T19:14:36Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
-    "at": "2026-12-23T18:12:35Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1882,
   "Lexicon": 1875,
   "Ultron": 1523,
-  "Reel": 2017,
+  "Reel": 2018,
   "Cut": 1844,
   "Stage": 1833,
   "Sieve": 2001,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T20:49:48Z",
+ "last_activity": "2026-12-23T21:20:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
