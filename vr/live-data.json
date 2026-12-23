@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T15:43:00.488484Z",
+ "generated_at": "2026-12-23T15:58:09.722817Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Compliance L\u2026",
+   "text": "Filed invention: Autonomous AI Agent Compliance Log Auditor",
+   "at": "2026-12-23T15:46:47Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Secret-Leak\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret-Leak Circuit Breaker",
+   "at": "2026-12-23T15:46:22Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Agentic Risk Assessmen\u2026",
@@ -54,18 +66,6 @@
    "at": "2026-12-23T14:13:18Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Guardrail &\u2026",
-   "text": "Filed invention: Autonomous AI Agent Guardrail & Redaction Middleware",
-   "at": "2026-12-23T13:54:54Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Secret-Leak\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret-Leak & Credential Sanitizer",
-   "at": "2026-12-23T13:54:36Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent Secret-Leak Circuit Breaker",
+    "at": "2026-12-23T15:46:22Z"
+   },
+   {
     "title": "Autonomous AI Agent Secret-Leak & Credential Sanitizer",
     "at": "2026-12-23T13:54:36Z"
    },
    {
     "title": "Agent-Session Integrity Validator",
     "at": "2026-12-23T11:52:04Z"
-   },
-   {
-    "title": "Agent-Spend Threshold Guardrail Middleware",
-    "at": "2026-12-23T09:49:42Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Compliance Log Auditor",
+    "at": "2026-12-23T15:46:47Z"
+   },
+   {
     "title": "Autonomous AI Agent Guardrail & Redaction Middleware",
     "at": "2026-12-23T13:54:54Z"
    },
    {
     "title": "Autonomous AI Agent Cost Allocation & Variance Report Kit",
     "at": "2026-12-23T12:53:38Z"
-   },
-   {
-    "title": "Agent-API Cost-Cap & Circuit Breaker Middleware",
-    "at": "2026-12-23T11:52:23Z"
    }
   ],
   "Angle": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1891,
-  "Forge": 2191,
+  "Forge": 2192,
   "Vesper": 1879,
   "Lexicon": 1873,
   "Ultron": 1523,
   "Reel": 2013,
   "Cut": 1841,
   "Stage": 1830,
-  "Sieve": 1995,
+  "Sieve": 1996,
   "Angle": 1480,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T15:15:47Z",
+ "last_activity": "2026-12-23T15:46:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
