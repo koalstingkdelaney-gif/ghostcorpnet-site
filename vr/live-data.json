@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T08:56:29.376055Z",
+ "generated_at": "2026-12-23T09:11:36.272210Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Spend Incident Response Kit",
+   "text": "Filed invention: Agent Spend Incident Response Kit",
+   "at": "2026-12-23T09:00:35Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Spend Threshold & Anomaly\u2026",
+   "text": "Filed invention: Agent Spend Threshold & Anomaly Alert System",
+   "at": "2026-12-23T09:00:30Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Audit Pack",
+   "at": "2026-12-23T09:00:28Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Compliance Risk Scanner",
+   "text": "Filed invention: Agent Compliance Risk Scanner",
+   "at": "2026-12-23T09:00:23Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human-in-th\u2026",
@@ -36,34 +60,10 @@
    "at": "2026-12-23T08:11:21Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 14/17/23 Livin\u2026",
-   "text": "Filed invention: EU AI Act Article 14/17/23 Living Audit Engine",
-   "at": "2026-12-23T07:57:31Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Spend & Permission Audi\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Audit Toolkit",
    "at": "2026-12-23T07:57:14Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Token Spend & Budget Ci\u2026",
-   "text": "Filed invention: AI Agent Token Spend & Budget Circuit Breaker Kit",
-   "at": "2026-12-23T05:55:55Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Audit Trail Kit",
-   "text": "Filed invention: AI Agent Incident Audit Trail Kit",
-   "at": "2026-12-23T05:12:11Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-23T04:05:22Z"
   }
  ],
  "outputs": {
@@ -83,19 +83,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 14 Compliance Audit Pack",
+    "at": "2026-12-23T09:00:28Z"
+   },
+   {
     "title": "AI Agent Token Spend & Budget Circuit Breaker Kit",
     "at": "2026-12-23T05:55:55Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Kit \u2013 $49",
     "at": "2026-12-23T01:18:19Z"
-   },
-   {
-    "title": "AI Agent Incident Response Runbook Pack \u2014 $49",
-    "at": "2026-12-23T00:10:40Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent Spend Threshold & Anomaly Alert System",
+    "at": "2026-12-23T09:00:30Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-23T04:05:22Z"
@@ -103,13 +107,13 @@
    {
     "title": "AI Agent Spend Anomaly Detector for OpenAI & Anthropic Bills",
     "at": "2026-12-23T01:18:21Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Kit \u2014 Gumroad Listing Audit",
-    "at": "2026-12-23T00:11:32Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent Compliance Risk Scanner",
+    "at": "2026-12-23T09:00:23Z"
+   },
    {
     "title": "EU AI Act Article 14/17/23 Living Audit Engine",
     "at": "2026-12-23T07:57:31Z"
@@ -117,10 +121,6 @@
    {
     "title": "AI Agent Spend & Permission Tracker Toolkit",
     "at": "2026-12-22T23:06:37Z"
-   },
-   {
-    "title": "EU AI Act Article 12/14 Compliance Evidence Pack",
-    "at": "2026-12-22T19:08:08Z"
    }
   ],
   "Ultron": [
@@ -167,16 +167,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent Spend Incident Response Kit",
+    "at": "2026-12-23T09:00:35Z"
+   },
+   {
     "title": "AI Agent Incident Audit Trail Kit",
     "at": "2026-12-23T05:12:11Z"
    },
    {
     "title": "EU AI Act Article 14 Incident-Response Runbook",
     "at": "2026-12-22T20:08:05Z"
-   },
-   {
-    "title": "Gumroad AI Agent Playbook Pricing Intelligence",
-    "at": "2026-12-22T18:05:27Z"
    }
   ],
   "Sieve": [
@@ -238,20 +238,20 @@
  },
  "totals": {
   "Puck": 1888,
-  "Forge": 2187,
-  "Vesper": 1875,
-  "Lexicon": 1867,
+  "Forge": 2188,
+  "Vesper": 1876,
+  "Lexicon": 1868,
   "Ultron": 1519,
   "Reel": 2008,
   "Cut": 1834,
-  "Stage": 1825,
+  "Stage": 1826,
   "Sieve": 1990,
   "Angle": 1474,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T08:30:15Z",
+ "last_activity": "2026-12-23T09:00:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
