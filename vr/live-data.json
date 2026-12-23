@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T03:09:33.493119Z",
+ "generated_at": "2026-12-23T03:24:40.655578Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Evidence Pip\u2026",
+   "text": "Filed invention: AI Agent Compliance Evidence Pipeline",
+   "at": "2026-12-23T03:10:20Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Spend & Permission Trac\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Tracker CLI",
    "at": "2026-12-23T00:10:08Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Evidence Logger",
-   "at": "2026-12-23T00:08:17Z"
   },
   {
    "bot": "Lexicon",
@@ -137,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Evidence Pipeline",
+    "at": "2026-12-23T03:10:20Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Evidence Logger",
     "at": "2026-12-23T00:08:17Z"
    },
    {
     "title": "EU AI Act Article 14 Runtime Evidence SDK",
     "at": "2026-12-22T23:32:03Z"
-   },
-   {
-    "title": "EU AI Act Runtime Compliance Engine",
-    "at": "2026-12-22T22:01:29Z"
    }
   ],
   "Reel": [
@@ -253,7 +253,7 @@
   "Forge": 2186,
   "Vesper": 1874,
   "Lexicon": 1866,
-  "Ultron": 1513,
+  "Ultron": 1514,
   "Reel": 2006,
   "Cut": 1832,
   "Stage": 1824,
@@ -263,7 +263,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T02:48:53Z",
+ "last_activity": "2026-12-23T03:10:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
