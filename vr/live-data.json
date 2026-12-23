@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T03:54:54.649567Z",
+ "generated_at": "2026-12-23T04:02:29.545030Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Kill-Switch & Incident\u2026",
+   "text": "Filed invention: AI Agent Kill-Switch & Incident Runbook",
+   "at": "2026-12-23T03:56:28Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Compliance Operations C\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Kit \u2013 $49",
    "at": "2026-12-23T01:18:19Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Template Kit",
-   "at": "2026-12-23T00:46:34Z"
   },
   {
    "bot": "Reel",
@@ -207,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Kill-Switch & Incident Runbook",
+    "at": "2026-12-23T03:56:28Z"
+   },
+   {
     "title": "EU AI Act Article 14 Human Oversight Template Kit",
     "at": "2026-12-23T00:46:34Z"
    },
    {
     "title": "EU AI Act Article 14 Compliance Kit for Mid-Market SaaS",
     "at": "2026-12-22T22:36:08Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Incident-Response Runbook for AI Agent\u2026",
-    "at": "2026-12-22T20:43:10Z"
    }
   ],
   "Dork Scouts": [
@@ -258,12 +258,12 @@
   "Cut": 1832,
   "Stage": 1824,
   "Sieve": 1990,
-  "Angle": 1472,
+  "Angle": 1473,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T03:52:16Z",
+ "last_activity": "2026-12-23T03:56:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
