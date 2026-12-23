@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T11:19:10.957462Z",
+ "generated_at": "2026-12-23T11:34:18.353646Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent-State Persistence & Recove\u2026",
+   "text": "Filed invention: Agent-State Persistence & Recovery Middleware",
+   "at": "2026-12-23T11:21:30Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
+   "at": "2026-12-23T11:21:20Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response Playbook",
+   "at": "2026-12-23T11:21:15Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Agent Spend Governance Gateway",
@@ -40,24 +58,6 @@
    "label": "Filed: Atomic Agent Circuit-Breaker wit\u2026",
    "text": "Filed invention: Atomic Agent Circuit-Breaker with State Checkpointing",
    "at": "2026-12-23T10:50:36Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Compliance Middleware\u2026",
-   "text": "Filed invention: EU AI Act Compliance Middleware for Autonomous Agents",
-   "at": "2026-12-23T10:20:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent-State Recovery Middleware\u2026",
-   "text": "Filed invention: Agent-State Recovery Middleware for Circuit Breakers",
-   "at": "2026-12-23T10:20:19Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-23T10:20:17Z"
   },
   {
    "bot": "Forge",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Incident Response Playbook",
+    "at": "2026-12-23T11:21:15Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-23T10:20:17Z"
    },
    {
     "title": "EU AI Act Article 14 Compliance Audit Pack",
     "at": "2026-12-23T09:30:58Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Audit Pipeline Kit",
-    "at": "2026-12-23T08:30:07Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Incident Response Playbook",
+    "at": "2026-12-23T11:21:20Z"
+   },
    {
     "title": "Agent-State Recovery Middleware for Circuit Breakers",
     "at": "2026-12-23T10:20:19Z"
@@ -165,10 +169,6 @@
    {
     "title": "EU AI Act Article 14 Compliance Audit Pack",
     "at": "2026-12-23T09:31:01Z"
-   },
-   {
-    "title": "Agent Incident Response Runbook & Audit Template",
-    "at": "2026-12-23T08:30:08Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent-State Persistence & Recovery Middleware",
+    "at": "2026-12-23T11:21:30Z"
+   },
+   {
     "title": "EU AI Act Compliance Middleware for Autonomous Agents",
     "at": "2026-12-23T10:20:27Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-23T09:31:09Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human-in-the-Loop Log Generator",
-    "at": "2026-12-23T08:30:15Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1877,
   "Lexicon": 1870,
   "Ultron": 1521,
-  "Reel": 2010,
-  "Cut": 1836,
+  "Reel": 2011,
+  "Cut": 1837,
   "Stage": 1827,
   "Sieve": 1992,
-  "Angle": 1476,
+  "Angle": 1477,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T11:11:17Z",
+ "last_activity": "2026-12-23T11:21:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
