@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T21:46:07.075265Z",
+ "generated_at": "2026-12-23T22:01:15.196393Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Permission & Consent Ve\u2026",
+   "text": "Filed invention: AI Agent Permission & Consent Verification Toolkit",
+   "at": "2026-12-23T21:52:46Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Incident Response Playbook Pa\u2026",
+   "text": "Filed invention: AI Incident Response Playbook Pack",
+   "at": "2026-12-23T21:51:53Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: AI Agent Cost Control & Token Bu\u2026",
    "text": "Filed invention: AI Agent Cost Control & Token Budget Governor Kit",
    "at": "2026-12-23T21:20:56Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Cost Control\u2026",
-   "text": "Filed invention: Enterprise AI Agent Cost Control & Token Budget Governor Kit",
-   "at": "2026-12-23T20:49:48Z"
   },
   {
    "bot": "Stage",
@@ -46,12 +52,6 @@
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Rate Limiting Kit",
    "at": "2026-12-23T20:17:15Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Kit",
-   "at": "2026-12-23T19:46:24Z"
   },
   {
    "bot": "Puck",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Incident Response Playbook Pack",
+    "at": "2026-12-23T21:51:53Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Circuit Breaker Kit",
     "at": "2026-12-23T19:46:24Z"
    },
    {
     "title": "Enterprise LLM Token Anomaly Detection and Circuit-Breaker\u2026",
     "at": "2026-12-23T17:47:37Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret-Leak Circuit Breaker",
-    "at": "2026-12-23T15:46:22Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Permission & Consent Verification Toolkit",
+    "at": "2026-12-23T21:52:46Z"
+   },
+   {
     "title": "Enterprise AI Agent Cost Control & Token Budget Governor Kit",
     "at": "2026-12-23T20:49:48Z"
    },
    {
     "title": "Multi-Agent LLM Token Leak & Budget Guardrail Toolkit",
     "at": "2026-12-23T19:46:42Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Compliance Governor Kit",
-    "at": "2026-12-23T18:43:58Z"
    }
   ],
   "Angle": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1895,
-  "Forge": 2194,
+  "Forge": 2195,
   "Vesper": 1882,
   "Lexicon": 1875,
   "Ultron": 1523,
   "Reel": 2018,
   "Cut": 1844,
   "Stage": 1833,
-  "Sieve": 2001,
+  "Sieve": 2002,
   "Angle": 1483,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T21:20:56Z",
+ "last_activity": "2026-12-23T21:52:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
