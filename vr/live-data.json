@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T12:51:26.101036Z",
+ "generated_at": "2026-12-23T13:06:37.585725Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Cost Allocat\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Allocation & Variance Report Kit",
+   "at": "2026-12-23T12:53:38Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Kit",
+   "at": "2026-12-23T12:53:34Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Kit",
+   "at": "2026-12-23T12:53:27Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Compliance Readiness A\u2026",
+   "text": "Filed invention: EU AI Act Compliance Readiness Audit Kit",
+   "at": "2026-12-23T12:53:18Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Spend & Rate\u2026",
@@ -30,28 +54,10 @@
    "at": "2026-12-23T12:22:51Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-API Cost-Cap & Circuit Bre\u2026",
-   "text": "Filed invention: Agent-API Cost-Cap & Circuit Breaker Middleware",
-   "at": "2026-12-23T11:52:23Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Spend & Rate\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Rate-Limit Guard Kit",
-   "at": "2026-12-23T11:52:20Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Session Integrity Validator",
    "text": "Filed invention: Agent-Session Integrity Validator",
    "at": "2026-12-23T11:52:04Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent-Oracle Financial Arbitrage\u2026",
-   "text": "Filed invention: Agent-Oracle Financial Arbitrage Suite",
-   "at": "2026-12-23T11:51:57Z"
   },
   {
    "bot": "Puck",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Oracle Financial Arbitrage\u2026",
    "text": "Filed invention: Agent-Oracle Financial Arbitrage Suite",
    "at": "2026-12-23T11:49:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent-Transaction Atomic Rollbac\u2026",
-   "text": "Filed invention: Agent-Transaction Atomic Rollback Library",
-   "at": "2026-12-23T10:50:42Z"
   }
  ],
  "outputs": {
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
+    "at": "2026-12-23T12:53:27Z"
+   },
+   {
     "title": "Agent-Transaction Atomic Rollback Library",
     "at": "2026-12-23T10:50:42Z"
    },
    {
     "title": "Agent Spend Threshold & Anomaly Alert System",
     "at": "2026-12-23T09:00:30Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-23T04:05:22Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Compliance Readiness Audit Kit",
+    "at": "2026-12-23T12:53:18Z"
+   },
    {
     "title": "Agent-Oracle Financial Arbitrage Suite",
     "at": "2026-12-23T11:51:57Z"
@@ -123,10 +127,6 @@
    {
     "title": "Atomic Agent Circuit-Breaker with State Checkpointing",
     "at": "2026-12-23T10:50:36Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Log-Integrity Suite",
-    "at": "2026-12-23T09:49:38Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
+    "at": "2026-12-23T12:53:34Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Rate-Limit Guard Kit",
     "at": "2026-12-23T11:52:20Z"
    },
    {
     "title": "Agent-Transaction Atomic Rollback Library",
     "at": "2026-12-23T10:50:48Z"
-   },
-   {
-    "title": "Agent Spend Incident Response Kit",
-    "at": "2026-12-23T09:00:35Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Cost Allocation & Variance Report Kit",
+    "at": "2026-12-23T12:53:38Z"
+   },
    {
     "title": "Agent-API Cost-Cap & Circuit Breaker Middleware",
     "at": "2026-12-23T11:52:23Z"
@@ -193,10 +197,6 @@
    {
     "title": "EU AI Act Agent Audit & Recovery Playbook",
     "at": "2026-12-23T10:50:51Z"
-   },
-   {
-    "title": "Multi-Agent API Spend Governor & Circuit-Breaker Kit",
-    "at": "2026-12-23T09:49:59Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1890,
   "Forge": 2190,
-  "Vesper": 1877,
-  "Lexicon": 1871,
+  "Vesper": 1878,
+  "Lexicon": 1872,
   "Ultron": 1522,
   "Reel": 2012,
   "Cut": 1838,
-  "Stage": 1828,
-  "Sieve": 1993,
+  "Stage": 1829,
+  "Sieve": 1994,
   "Angle": 1478,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T12:23:09Z",
+ "last_activity": "2026-12-23T12:53:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
