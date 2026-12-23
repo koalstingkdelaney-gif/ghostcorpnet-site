@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T11:49:26.079255Z",
+ "generated_at": "2026-12-23T11:50:45.160415Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent-Oracle Financial Arbitrage\u2026",
+   "text": "Filed invention: Agent-Oracle Financial Arbitrage Suite",
+   "at": "2026-12-23T11:49:57Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-State Persistence & Recove\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: Autonomous Agent Incident Respon\u2026",
    "text": "Filed invention: Autonomous Agent Incident Response Playbook",
    "at": "2026-12-23T11:21:15Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent Spend Governance Gateway",
-   "text": "Filed invention: Agent Spend Governance Gateway",
-   "at": "2026-12-23T11:11:17Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent-Oracle Financial Arbitrage Suite",
+    "at": "2026-12-23T11:49:57Z"
+   },
+   {
     "title": "Agent Spend Governance Gateway",
     "at": "2026-12-23T11:11:17Z"
    },
    {
     "title": "Article 14 Continuous Evidence Engine",
     "at": "2026-12-23T09:39:00Z"
-   },
-   {
-    "title": "AI Agent Cost Guardrails \u2014 Real-Time Token Budget Enforceme\u2026",
-    "at": "2026-12-23T08:11:21Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2189,
   "Vesper": 1877,
   "Lexicon": 1870,
-  "Ultron": 1521,
+  "Ultron": 1522,
   "Reel": 2011,
   "Cut": 1837,
   "Stage": 1827,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T11:21:30Z",
+ "last_activity": "2026-12-23T11:49:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
