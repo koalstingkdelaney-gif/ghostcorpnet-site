@@ -1,13 +1,13 @@
 {
  "ok": true,
- "generated_at": "2026-12-22T23:51:46.049103Z",
+ "generated_at": "2026-12-23T00:06:55.454328Z",
  "metrics": {
   "leads_total": 25292,
-  "leads_today": 56,
+  "leads_today": 0,
   "ideas_built": 452,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
-  "outreach_sent_today": 28,
+  "outreach_sent_today": 0,
   "micro_drafts_total": 1577
  },
  "recent": [
@@ -82,12 +82,6 @@
    "label": "Sent pitch to lonelyoctopus.com",
    "text": "Sent pitch to lonelyoctopus.com",
    "at": "2026-12-22T14:41:54.775678Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261222-027",
-   "text": "Filed lead brief LD-20261222-027",
-   "at": "2026-12-22T14:19:31.590936Z"
   }
  ],
  "outputs": {
@@ -257,20 +251,6 @@
    {
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261222-027",
-    "at": "2026-12-22T14:19:31.590936Z"
-   },
-   {
-    "title": "Brief LD-20261222-026",
-    "at": "2026-12-22T14:19:31.590936Z"
-   },
-   {
-    "title": "Brief LD-20261222-025",
-    "at": "2026-12-22T14:19:31.590936Z"
    }
   ]
  },
