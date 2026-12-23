@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T04:32:51.002802Z",
+ "generated_at": "2026-12-23T04:48:03.666479Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Verification Engine",
+   "at": "2026-12-23T04:33:43Z"
+  },
+  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Kill-Switch & Incident\u2026",
    "text": "Filed invention: AI Agent Kill-Switch & Incident Runbook",
    "at": "2026-12-23T03:56:28Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Operations C\u2026",
-   "text": "Filed invention: AI Agent Compliance Operations Center (COC)",
-   "at": "2026-12-23T03:52:16Z"
   },
   {
    "bot": "Cut",
@@ -137,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 14 Compliance Verification Engine",
+    "at": "2026-12-23T04:33:43Z"
+   },
+   {
     "title": "AI Agent Compliance Operations Center (COC)",
     "at": "2026-12-23T03:52:16Z"
    },
    {
     "title": "AI Agent Compliance Evidence Pipeline",
     "at": "2026-12-23T03:10:20Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Human Oversight Evidence Logger",
-    "at": "2026-12-23T00:08:17Z"
    }
   ],
   "Reel": [
@@ -253,7 +253,7 @@
   "Forge": 2186,
   "Vesper": 1875,
   "Lexicon": 1866,
-  "Ultron": 1515,
+  "Ultron": 1516,
   "Reel": 2006,
   "Cut": 1832,
   "Stage": 1824,
@@ -263,7 +263,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T04:05:22Z",
+ "last_activity": "2026-12-23T04:33:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
