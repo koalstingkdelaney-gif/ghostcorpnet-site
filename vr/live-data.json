@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T23:06:01.065392Z",
+ "generated_at": "2026-12-23T23:21:10.345401Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Spend Control Dashboard",
+   "text": "Filed invention: AI Spend Control Dashboard",
+   "at": "2026-12-23T23:12:57Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Control Dashboard",
+   "text": "Filed invention: Agent Spend Control Dashboard",
+   "at": "2026-12-23T23:12:30Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Audit Log Formatter",
@@ -34,18 +46,6 @@
    "label": "Filed: AI Spend Control Dashboard",
    "text": "Filed invention: AI Spend Control Dashboard",
    "at": "2026-12-23T22:38:55Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit Breaker Toolkit",
-   "at": "2026-12-23T22:08:06Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Audit Log Formatter",
-   "text": "Filed invention: AI Agent Audit Log Formatter",
-   "at": "2026-12-23T22:08:04Z"
   },
   {
    "bot": "Stage",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Control Dashboard",
+    "at": "2026-12-23T23:12:30Z"
+   },
+   {
     "title": "AI Agent Audit Log Formatter",
     "at": "2026-12-23T22:08:04Z"
    },
    {
     "title": "AI Agent Cost Control & Token Budget Governor Kit",
     "at": "2026-12-23T21:20:56Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Circuit Breaker Kit",
-    "at": "2026-12-23T20:17:13Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Spend Control Dashboard",
+    "at": "2026-12-23T23:12:57Z"
+   },
    {
     "title": "Autonomous Agent Kill-Switch & Circuit Breaker Toolkit",
     "at": "2026-12-23T22:08:06Z"
@@ -165,10 +169,6 @@
    {
     "title": "Autonomous AI Agent Circuit Breaker & Rate Limiting Kit",
     "at": "2026-12-23T20:17:15Z"
-   },
-   {
-    "title": "Autonomous Multi-Agent Audit Trail & Compliance Kit",
-    "at": "2026-12-23T18:12:38Z"
    }
   ],
   "Stage": [
@@ -248,8 +248,8 @@
   "Vesper": 1883,
   "Lexicon": 1876,
   "Ultron": 1523,
-  "Reel": 2019,
-  "Cut": 1845,
+  "Reel": 2020,
+  "Cut": 1846,
   "Stage": 1833,
   "Sieve": 2003,
   "Angle": 1483,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T22:41:29Z",
+ "last_activity": "2026-12-23T23:12:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
