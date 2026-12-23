@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T13:52:03.968801Z",
+ "generated_at": "2026-12-23T14:07:14.471628Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Guardrail &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Guardrail & Redaction Middleware",
+   "at": "2026-12-23T13:54:54Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Secret-Leak\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret-Leak & Credential Sanitizer",
+   "at": "2026-12-23T13:54:36Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
+   "at": "2026-12-23T13:54:25Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Guard Simulator",
    "text": "Filed invention: AI Agent Spend-Guard Simulator",
@@ -22,12 +40,6 @@
    "label": "Filed: EU AI Act Compliance & Automated\u2026",
    "text": "Filed invention: EU AI Act Compliance & Automated Audit Trail Kit",
    "at": "2026-12-23T13:24:11Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Cost Allocat\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Allocation & Variance Report Kit",
-   "at": "2026-12-23T12:53:38Z"
   },
   {
    "bot": "Stage",
@@ -54,18 +66,6 @@
    "at": "2026-12-23T12:22:51Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Agent-Session Integrity Validator",
-   "text": "Filed invention: Agent-Session Integrity Validator",
-   "at": "2026-12-23T11:52:04Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-LLM Cost-Optimizer Middlew\u2026",
-   "text": "Filed invention: Agent-LLM Cost-Optimizer Middleware",
-   "at": "2026-12-23T11:51:50Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Agent-Oracle Financial Arbitrage\u2026",
    "text": "Filed invention: Agent-Oracle Financial Arbitrage Suite",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
+    "at": "2026-12-23T13:54:25Z"
+   },
+   {
     "title": "Agent-LLM Cost-Optimizer Middleware",
     "at": "2026-12-23T11:51:50Z"
    },
    {
     "title": "Agent-to-Human Handoff Protocol Kit",
     "at": "2026-12-23T09:49:30Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Audit Toolkit",
-    "at": "2026-12-23T07:57:14Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Secret-Leak & Credential Sanitizer",
+    "at": "2026-12-23T13:54:36Z"
+   },
    {
     "title": "Agent-Session Integrity Validator",
     "at": "2026-12-23T11:52:04Z"
@@ -95,10 +99,6 @@
    {
     "title": "Agent-Spend Threshold Guardrail Middleware",
     "at": "2026-12-23T09:49:42Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Audit Pack",
-    "at": "2026-12-23T09:00:28Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous AI Agent Guardrail & Redaction Middleware",
+    "at": "2026-12-23T13:54:54Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost Allocation & Variance Report Kit",
     "at": "2026-12-23T12:53:38Z"
    },
    {
     "title": "Agent-API Cost-Cap & Circuit Breaker Middleware",
     "at": "2026-12-23T11:52:23Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit & Recovery Playbook",
-    "at": "2026-12-23T10:50:51Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1890,
-  "Forge": 2190,
+  "Puck": 1891,
+  "Forge": 2191,
   "Vesper": 1878,
   "Lexicon": 1872,
   "Ultron": 1522,
   "Reel": 2012,
   "Cut": 1839,
   "Stage": 1829,
-  "Sieve": 1994,
+  "Sieve": 1995,
   "Angle": 1479,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T13:24:18Z",
+ "last_activity": "2026-12-23T13:54:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
