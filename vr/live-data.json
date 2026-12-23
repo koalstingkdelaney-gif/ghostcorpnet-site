@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T20:15:13.007653Z",
+ "generated_at": "2026-12-23T20:30:21.416114Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Rate Limiting Kit",
+   "at": "2026-12-23T20:17:15Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Kit",
+   "at": "2026-12-23T20:17:13Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Agent LLM Token Leak & Bud\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-23T19:14:51Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Cost & Rate-\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
-   "at": "2026-12-23T19:14:36Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent Cost & Rate-\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Compliance Documentati\u2026",
    "text": "Filed invention: EU AI Act Compliance Documentation Generator",
    "at": "2026-12-23T18:43:35Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Multi-Agent Audit Tra\u2026",
-   "text": "Filed invention: Autonomous Multi-Agent Audit Trail & Compliance Kit",
-   "at": "2026-12-23T18:12:38Z"
   },
   {
    "bot": "Lexicon",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Failover & Circuit Breaker Kit",
+    "at": "2026-12-23T20:17:13Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
     "at": "2026-12-23T19:14:36Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
     "at": "2026-12-23T18:12:35Z"
-   },
-   {
-    "title": "Production AI Agent Cost-Cap and Budget Governance Kit",
-    "at": "2026-12-23T17:16:59Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Circuit Breaker & Rate Limiting Kit",
+    "at": "2026-12-23T20:17:15Z"
+   },
    {
     "title": "Autonomous Multi-Agent Audit Trail & Compliance Kit",
     "at": "2026-12-23T18:12:38Z"
@@ -165,10 +169,6 @@
    {
     "title": "AI Agent Prompt-Injection & Guardrail Verification Suite",
     "at": "2026-12-23T16:15:29Z"
-   },
-   {
-    "title": "EU AI Act Agentic Risk Assessment Toolkit",
-    "at": "2026-12-23T15:15:47Z"
    }
   ],
   "Stage": [
@@ -248,8 +248,8 @@
   "Vesper": 1881,
   "Lexicon": 1874,
   "Ultron": 1523,
-  "Reel": 2016,
-  "Cut": 1843,
+  "Reel": 2017,
+  "Cut": 1844,
   "Stage": 1832,
   "Sieve": 2000,
   "Angle": 1483,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T19:46:42Z",
+ "last_activity": "2026-12-23T20:17:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
