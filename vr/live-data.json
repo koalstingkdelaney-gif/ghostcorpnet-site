@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T11:04:00.861590Z",
+ "generated_at": "2026-12-23T11:19:10.957462Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Agent Spend Governance Gateway",
+   "text": "Filed invention: Agent Spend Governance Gateway",
+   "at": "2026-12-23T11:11:17Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Audit & Recovery\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-to-Human Handoff Protocol\u2026",
    "text": "Filed invention: Agent-to-Human Handoff Protocol Kit",
    "at": "2026-12-23T09:49:30Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Article 14 Continuous Evidence E\u2026",
-   "text": "Filed invention: Article 14 Continuous Evidence Engine",
-   "at": "2026-12-23T09:39:00Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Agent Spend Governance Gateway",
+    "at": "2026-12-23T11:11:17Z"
+   },
+   {
     "title": "Article 14 Continuous Evidence Engine",
     "at": "2026-12-23T09:39:00Z"
    },
    {
     "title": "AI Agent Cost Guardrails \u2014 Real-Time Token Budget Enforceme\u2026",
     "at": "2026-12-23T08:11:21Z"
-   },
-   {
-    "title": "EU AI Act Article 14/17/23 CI/CD Evidence Engine",
-    "at": "2026-12-23T07:25:35Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2189,
   "Vesper": 1877,
   "Lexicon": 1870,
-  "Ultron": 1520,
+  "Ultron": 1521,
   "Reel": 2010,
   "Cut": 1836,
   "Stage": 1827,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T10:50:51Z",
+ "last_activity": "2026-12-23T11:11:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
