@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T16:13:51.086258Z",
+ "generated_at": "2026-12-23T16:28:59.052758Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: Production AI Spend Guardrails K\u2026",
+   "text": "Filed invention: Production AI Spend Guardrails Kit: Python Rate-Limiting & Cost Cap Middleware",
+   "at": "2026-12-23T16:15:40Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Prompt-Injection & Guar\u2026",
+   "text": "Filed invention: AI Agent Prompt-Injection & Guardrail Verification Suite",
+   "at": "2026-12-23T16:15:29Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Compliance L\u2026",
    "text": "Filed invention: Autonomous AI Agent Compliance Log Auditor",
@@ -22,12 +34,6 @@
    "label": "Filed: Autonomous AI Agent Secret-Leak\u2026",
    "text": "Filed invention: Autonomous AI Agent Secret-Leak Circuit Breaker",
    "at": "2026-12-23T15:46:22Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agentic Risk Assessmen\u2026",
-   "text": "Filed invention: EU AI Act Agentic Risk Assessment Toolkit",
-   "at": "2026-12-23T15:15:47Z"
   },
   {
    "bot": "Reel",
@@ -52,12 +58,6 @@
    "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
    "at": "2026-12-23T14:44:40Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent Spend Guard: The Finite Bu\u2026",
-   "text": "Filed invention: Agent Spend Guard: The Finite Budget Middleware for LLMs",
-   "at": "2026-12-23T14:14:19Z"
   },
   {
    "bot": "Ultron",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Prompt-Injection & Guardrail Verification Suite",
+    "at": "2026-12-23T16:15:29Z"
+   },
+   {
     "title": "EU AI Act Agentic Risk Assessment Toolkit",
     "at": "2026-12-23T15:15:47Z"
    },
    {
     "title": "Autonomous AI Agent Audit & Forensic Log Parser",
     "at": "2026-12-23T14:13:34Z"
-   },
-   {
-    "title": "EU AI Act Compliance & Automated Audit Trail Kit",
-    "at": "2026-12-23T13:24:11Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Production AI Spend Guardrails Kit: Python Rate-Limiting &\u2026",
+    "at": "2026-12-23T16:15:40Z"
+   },
+   {
     "title": "Agent Spend Guard: The Finite Budget Middleware for LLMs",
     "at": "2026-12-23T14:14:19Z"
    },
    {
     "title": "AI Agent Spend-Guard Simulator",
     "at": "2026-12-23T13:24:18Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Rate-Limit Guard Kit",
-    "at": "2026-12-23T12:23:09Z"
    }
   ],
   "Dork Scouts": [
@@ -249,15 +249,15 @@
   "Lexicon": 1873,
   "Ultron": 1523,
   "Reel": 2013,
-  "Cut": 1841,
+  "Cut": 1842,
   "Stage": 1830,
   "Sieve": 1996,
-  "Angle": 1480,
+  "Angle": 1481,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T15:46:47Z",
+ "last_activity": "2026-12-23T16:15:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
