@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T15:12:41.102246Z",
+ "generated_at": "2026-12-23T15:27:48.861255Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agentic Risk Assessmen\u2026",
+   "text": "Filed invention: EU AI Act Agentic Risk Assessment Toolkit",
+   "at": "2026-12-23T15:15:47Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
+   "at": "2026-12-23T15:15:44Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent \"Human-in-th\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-23T14:14:19Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Audit & Fore\u2026",
-   "text": "Filed invention: Autonomous AI Agent Audit & Forensic Log Parser",
-   "at": "2026-12-23T14:13:34Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
    "text": "Filed invention: Autonomous AI Agent Prompt-Injection Firewall",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
    "at": "2026-12-23T13:54:25Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Multi-Agent Token Usage Forensic\u2026",
-   "text": "Filed invention: Multi-Agent Token Usage Forensic Analyzer",
-   "at": "2026-12-23T12:22:51Z"
   }
  ],
  "outputs": {
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
+    "at": "2026-12-23T15:15:44Z"
+   },
+   {
     "title": "Multi-Agent Token Usage Forensic Analyzer",
     "at": "2026-12-23T12:22:51Z"
    },
    {
     "title": "Autonomous Agent Incident Response Playbook",
     "at": "2026-12-23T11:21:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-23T10:20:17Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Agentic Risk Assessment Toolkit",
+    "at": "2026-12-23T15:15:47Z"
+   },
    {
     "title": "Autonomous AI Agent Audit & Forensic Log Parser",
     "at": "2026-12-23T14:13:34Z"
@@ -165,10 +169,6 @@
    {
     "title": "EU AI Act Compliance & Automated Audit Trail Kit",
     "at": "2026-12-23T13:24:11Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Dead-Letter Queue Kit",
-    "at": "2026-12-23T12:22:53Z"
    }
   ],
   "Stage": [
@@ -248,8 +248,8 @@
   "Vesper": 1879,
   "Lexicon": 1873,
   "Ultron": 1523,
-  "Reel": 2012,
-  "Cut": 1840,
+  "Reel": 2013,
+  "Cut": 1841,
   "Stage": 1830,
   "Sieve": 1995,
   "Angle": 1480,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T14:45:00Z",
+ "last_activity": "2026-12-23T15:15:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
