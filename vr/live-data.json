@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T08:26:11.906905Z",
+ "generated_at": "2026-12-23T08:41:20.589987Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Human-in-th\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Human-in-the-Loop Log Generator",
+   "at": "2026-12-23T08:30:15Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Incident Response Runbook\u2026",
+   "text": "Filed invention: Agent Incident Response Runbook & Audit Template",
+   "at": "2026-12-23T08:30:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 14 Audit Pipel\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Audit Pipeline Kit",
+   "at": "2026-12-23T08:30:07Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Cost Guardrails \u2014 Real-\u2026",
@@ -30,18 +48,6 @@
    "at": "2026-12-23T07:57:14Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Human Oversight Evidence Kit",
-   "at": "2026-12-23T06:29:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Compliance Incident Res\u2026",
-   "text": "Filed invention: AI Agent Compliance Incident Response Kit",
-   "at": "2026-12-23T06:28:59Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Token Spend & Budget Ci\u2026",
    "text": "Filed invention: AI Agent Token Spend & Budget Circuit Breaker Kit",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-23T04:05:22Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Kill-Switch & Incident\u2026",
-   "text": "Filed invention: AI Agent Kill-Switch & Incident Runbook",
-   "at": "2026-12-23T03:56:28Z"
   }
  ],
  "outputs": {
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 14 Audit Pipeline Kit",
+    "at": "2026-12-23T08:30:07Z"
+   },
+   {
     "title": "AI Agent Compliance Incident Response Kit",
     "at": "2026-12-23T06:28:59Z"
    },
    {
     "title": "AI Agent Incident Response Runbook Pack \u2014 $49",
     "at": "2026-12-23T00:44:40Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Evidence Pack for AI Team Leads",
-    "at": "2026-12-22T23:39:05Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Agent Incident Response Runbook & Audit Template",
+    "at": "2026-12-23T08:30:08Z"
+   },
    {
     "title": "EU AI Act Article 14 Human Oversight Evidence Kit",
     "at": "2026-12-23T06:29:08Z"
@@ -159,10 +163,6 @@
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-23T02:48:53Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch Deployment Kit",
-    "at": "2026-12-22T18:36:35Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Human-in-the-Loop Log Generator",
+    "at": "2026-12-23T08:30:15Z"
+   },
+   {
     "title": "AI Agent Kill-Switch & Incident Runbook",
     "at": "2026-12-23T03:56:28Z"
    },
    {
     "title": "EU AI Act Article 14 Human Oversight Template Kit",
     "at": "2026-12-23T00:46:34Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Kit for Mid-Market SaaS",
-    "at": "2026-12-22T22:36:08Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1875,
   "Lexicon": 1867,
   "Ultron": 1519,
-  "Reel": 2007,
-  "Cut": 1833,
+  "Reel": 2008,
+  "Cut": 1834,
   "Stage": 1825,
   "Sieve": 1990,
-  "Angle": 1473,
+  "Angle": 1474,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T08:11:21Z",
+ "last_activity": "2026-12-23T08:30:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
