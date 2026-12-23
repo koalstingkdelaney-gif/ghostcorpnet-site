@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T18:11:02.465080Z",
+ "generated_at": "2026-12-23T18:26:09.336193Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Multi-Agent Audit Tra\u2026",
+   "text": "Filed invention: Autonomous Multi-Agent Audit Trail & Compliance Kit",
+   "at": "2026-12-23T18:12:38Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
+   "at": "2026-12-23T18:12:35Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Token Spill Con\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-23T17:17:11Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Cost-Cap and\u2026",
-   "text": "Filed invention: Production AI Agent Cost-Cap and Budget Governance Kit",
-   "at": "2026-12-23T17:16:59Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Multi-Agent LLM Token Quota & Co\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Quota & Cost Governance SDK",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous AI Agent Cost-Cap and\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost-Cap and Budget Guardrails Kit",
    "at": "2026-12-23T16:46:01Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Prompt-Injection & Guar\u2026",
-   "text": "Filed invention: AI Agent Prompt-Injection & Guardrail Verification Suite",
-   "at": "2026-12-23T16:15:29Z"
   },
   {
    "bot": "Ultron",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
+    "at": "2026-12-23T18:12:35Z"
+   },
+   {
     "title": "Production AI Agent Cost-Cap and Budget Governance Kit",
     "at": "2026-12-23T17:16:59Z"
    },
    {
     "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
     "at": "2026-12-23T15:15:44Z"
-   },
-   {
-    "title": "Multi-Agent Token Usage Forensic Analyzer",
-    "at": "2026-12-23T12:22:51Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous Multi-Agent Audit Trail & Compliance Kit",
+    "at": "2026-12-23T18:12:38Z"
+   },
    {
     "title": "AI Agent Prompt-Injection & Guardrail Verification Suite",
     "at": "2026-12-23T16:15:29Z"
@@ -165,10 +169,6 @@
    {
     "title": "EU AI Act Agentic Risk Assessment Toolkit",
     "at": "2026-12-23T15:15:47Z"
-   },
-   {
-    "title": "Autonomous AI Agent Audit & Forensic Log Parser",
-    "at": "2026-12-23T14:13:34Z"
    }
   ],
   "Stage": [
@@ -248,8 +248,8 @@
   "Vesper": 1880,
   "Lexicon": 1874,
   "Ultron": 1523,
-  "Reel": 2014,
-  "Cut": 1842,
+  "Reel": 2015,
+  "Cut": 1843,
   "Stage": 1831,
   "Sieve": 1998,
   "Angle": 1482,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T17:48:04Z",
+ "last_activity": "2026-12-23T18:12:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
