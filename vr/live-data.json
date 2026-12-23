@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T01:07:31.237925Z",
+ "generated_at": "2026-12-23T01:22:38.126628Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
-  "ideas_built": 453,
+  "ideas_built": 454,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend Anomaly Detector\u2026",
+   "text": "Filed invention: AI Agent Spend Anomaly Detector for OpenAI & Anthropic Bills",
+   "at": "2026-12-23T01:18:21Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit \u2013 $49",
+   "at": "2026-12-23T01:18:19Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -22,18 +34,6 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook Pack \u2014 $49",
    "at": "2026-12-23T00:44:40Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Incident Response Kit\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Kit \u2014 Gumroad Listing Audit",
-   "at": "2026-12-23T00:11:32Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Runbo\u2026",
-   "text": "Filed invention: AI Agent Incident Response Runbook Pack \u2014 $49",
-   "at": "2026-12-23T00:10:40Z"
   },
   {
    "bot": "Puck",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Playbook Kit \u2013 $49",
+    "at": "2026-12-23T01:18:19Z"
+   },
+   {
     "title": "AI Agent Incident Response Runbook Pack \u2014 $49",
     "at": "2026-12-23T00:10:40Z"
    },
    {
     "title": "AI Agent Incident Response Playbook \u2013 EU AI Act Edition",
     "at": "2026-12-22T21:16:07Z"
-   },
-   {
-    "title": "Production AI Agent Kill-Switch & Hard Spend Limit Middlewa\u2026",
-    "at": "2026-12-22T16:07:16Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Spend Anomaly Detector for OpenAI & Anthropic Bills",
+    "at": "2026-12-23T01:18:21Z"
+   },
    {
     "title": "EU AI Act Incident Response Kit \u2014 Gumroad Listing Audit",
     "at": "2026-12-23T00:11:32Z"
@@ -121,10 +125,6 @@
    {
     "title": "AI Agent Audit Trail Exporter",
     "at": "2026-12-22T23:06:53Z"
-   },
-   {
-    "title": "Agent Permission Boundary Audit Pack",
-    "at": "2026-12-22T19:08:39Z"
    }
   ],
   "Lexicon": [
@@ -256,8 +256,8 @@
  },
  "totals": {
   "Puck": 1886,
-  "Forge": 2185,
-  "Vesper": 1873,
+  "Forge": 2186,
+  "Vesper": 1874,
   "Lexicon": 1866,
   "Ultron": 1513,
   "Reel": 2006,
@@ -269,7 +269,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T00:46:34Z",
+ "last_activity": "2026-12-23T01:18:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
