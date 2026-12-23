@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T07:24:47.927373Z",
+ "generated_at": "2026-12-23T07:39:55.033121Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 14/17/23 CI/CD\u2026",
+   "text": "Filed invention: EU AI Act Article 14/17/23 CI/CD Evidence Engine",
+   "at": "2026-12-23T07:25:35Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Article 14 Impact Asse\u2026",
    "text": "Filed invention: EU AI Act Article 14 Impact Assessment Generator",
    "at": "2026-12-23T05:55:20Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Autopilot",
-   "text": "Filed invention: AI Agent Compliance Autopilot",
-   "at": "2026-12-23T05:55:02Z"
   },
   {
    "bot": "Stage",
@@ -125,16 +125,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Article 14/17/23 CI/CD Evidence Engine",
+    "at": "2026-12-23T07:25:35Z"
+   },
+   {
     "title": "AI Agent Compliance Autopilot",
     "at": "2026-12-23T05:55:02Z"
    },
    {
     "title": "EU AI Act Article 14 Compliance Verification Engine",
     "at": "2026-12-23T04:33:43Z"
-   },
-   {
-    "title": "AI Agent Compliance Operations Center (COC)",
-    "at": "2026-12-23T03:52:16Z"
    }
   ],
   "Reel": [
@@ -241,7 +241,7 @@
   "Forge": 2187,
   "Vesper": 1875,
   "Lexicon": 1866,
-  "Ultron": 1517,
+  "Ultron": 1518,
   "Reel": 2007,
   "Cut": 1833,
   "Stage": 1825,
@@ -251,7 +251,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T06:29:08Z",
+ "last_activity": "2026-12-23T07:25:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
