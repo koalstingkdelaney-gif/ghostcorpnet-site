@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T17:44:44.639851Z",
+ "generated_at": "2026-12-23T17:59:53.478468Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Token Spill Con\u2026",
+   "text": "Filed invention: Autonomous Agent Token Spill Containment Kit",
+   "at": "2026-12-23T17:48:04Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Enterprise LLM Token Anomaly Det\u2026",
+   "text": "Filed invention: Enterprise LLM Token Anomaly Detection and Circuit-Breaker Toolkit",
+   "at": "2026-12-23T17:47:37Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
+   "at": "2026-12-23T17:47:29Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Risk Assessment & Comp\u2026",
    "text": "Filed invention: EU AI Act Risk Assessment & Compliance Checklist for CTOs",
@@ -22,12 +40,6 @@
    "label": "Filed: Production AI Agent Cost-Cap and\u2026",
    "text": "Filed invention: Production AI Agent Cost-Cap and Budget Governance Kit",
    "at": "2026-12-23T17:16:59Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Production AI Agent Cost-Cap and\u2026",
-   "text": "Filed invention: Production AI Agent Cost-Cap and Budget Governance Kit",
-   "at": "2026-12-23T16:46:17Z"
   },
   {
    "bot": "Stage",
@@ -48,22 +60,10 @@
    "at": "2026-12-23T16:46:01Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Incident Response\u2026",
-   "text": "Filed invention: Autonomous AI Incident Response Playbook for CTOs",
-   "at": "2026-12-23T16:45:59Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Agent Prompt-Injection & Guar\u2026",
    "text": "Filed invention: AI Agent Prompt-Injection & Guardrail Verification Suite",
    "at": "2026-12-23T16:15:29Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Secret-Leak\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret-Leak Circuit Breaker",
-   "at": "2026-12-23T15:46:22Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Failover & Dead-Letter Queue Playbook",
+    "at": "2026-12-23T17:47:29Z"
+   },
+   {
     "title": "Autonomous AI Incident Response Playbook for CTOs",
     "at": "2026-12-23T16:45:59Z"
    },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
     "at": "2026-12-23T13:54:25Z"
-   },
-   {
-    "title": "Agent-LLM Cost-Optimizer Middleware",
-    "at": "2026-12-23T11:51:50Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Enterprise LLM Token Anomaly Detection and Circuit-Breaker\u2026",
+    "at": "2026-12-23T17:47:37Z"
+   },
    {
     "title": "Autonomous AI Agent Secret-Leak Circuit Breaker",
     "at": "2026-12-23T15:46:22Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous AI Agent Secret-Leak & Credential Sanitizer",
     "at": "2026-12-23T13:54:36Z"
-   },
-   {
-    "title": "Agent-Session Integrity Validator",
-    "at": "2026-12-23T11:52:04Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent Token Spill Containment Kit",
+    "at": "2026-12-23T17:48:04Z"
+   },
+   {
     "title": "Production AI Agent Cost-Cap and Budget Governance Kit",
     "at": "2026-12-23T16:46:17Z"
    },
    {
     "title": "Autonomous AI Agent Compliance Log Auditor",
     "at": "2026-12-23T15:46:47Z"
-   },
-   {
-    "title": "Autonomous AI Agent Guardrail & Redaction Middleware",
-    "at": "2026-12-23T13:54:54Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1892,
-  "Forge": 2192,
+  "Puck": 1893,
+  "Forge": 2193,
   "Vesper": 1880,
   "Lexicon": 1874,
   "Ultron": 1523,
   "Reel": 2014,
   "Cut": 1842,
   "Stage": 1831,
-  "Sieve": 1997,
+  "Sieve": 1998,
   "Angle": 1482,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T17:17:11Z",
+ "last_activity": "2026-12-23T17:48:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
