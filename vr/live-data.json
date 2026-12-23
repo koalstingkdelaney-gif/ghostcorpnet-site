@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T20:45:30.765237Z",
+ "generated_at": "2026-12-23T21:00:40.408670Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Agent Cost Control\u2026",
+   "text": "Filed invention: Enterprise AI Agent Cost Control & Token Budget Governor Kit",
+   "at": "2026-12-23T20:49:48Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent API Spend Governor K\u2026",
+   "text": "Filed invention: Multi-Agent API Spend Governor Kit",
+   "at": "2026-12-23T20:49:41Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Incident Response Playbook Pa\u2026",
+   "text": "Filed invention: AI Incident Response Playbook Pack",
+   "at": "2026-12-23T20:47:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Incident Response Playbook Pa\u2026",
+   "text": "Filed invention: AI Incident Response Playbook Pack",
+   "at": "2026-12-23T20:47:36Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Rate Limiting Kit",
@@ -22,12 +46,6 @@
    "label": "Filed: Autonomous AI Agent Failover & C\u2026",
    "text": "Filed invention: Autonomous AI Agent Failover & Circuit Breaker Kit",
    "at": "2026-12-23T20:17:13Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Token Leak & Bud\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leak & Budget Guardrail Toolkit",
-   "at": "2026-12-23T19:46:42Z"
   },
   {
    "bot": "Forge",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
    "at": "2026-12-23T19:14:51Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Cost & Rate-\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
-   "at": "2026-12-23T18:43:48Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Compliance Documentati\u2026",
-   "text": "Filed invention: EU AI Act Compliance Documentation Generator",
-   "at": "2026-12-23T18:43:35Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Cost-Cap and\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap and Budget Guardrails Kit",
-   "at": "2026-12-23T16:46:01Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Incident Response Playbook Pack",
+    "at": "2026-12-23T20:47:59Z"
+   },
+   {
     "title": "EU AI Act Compliance Documentation Generator",
     "at": "2026-12-23T18:43:35Z"
    },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-23T16:46:08Z"
-   },
-   {
-    "title": "LLM Agent Compliance Gap Analyzer",
-    "at": "2026-12-23T14:44:50Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Incident Response Playbook Pack",
+    "at": "2026-12-23T20:47:36Z"
+   },
    {
     "title": "Autonomous AI Agent Cost-Cap and Budget Guardrails Kit",
     "at": "2026-12-23T16:46:01Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
     "at": "2026-12-23T14:44:40Z"
-   },
-   {
-    "title": "EU AI Act Compliance Readiness Audit Kit",
-    "at": "2026-12-23T12:53:18Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent API Spend Governor Kit",
+    "at": "2026-12-23T20:49:41Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
     "at": "2026-12-23T18:43:48Z"
    },
    {
     "title": "Multi-Agent LLM Token Quota & Cost Governance SDK",
     "at": "2026-12-23T16:46:14Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
-    "at": "2026-12-23T14:45:00Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Enterprise AI Agent Cost Control & Token Budget Governor Kit",
+    "at": "2026-12-23T20:49:48Z"
+   },
    {
     "title": "Multi-Agent LLM Token Leak & Budget Guardrail Toolkit",
     "at": "2026-12-23T19:46:42Z"
@@ -193,10 +197,6 @@
    {
     "title": "Autonomous AI Agent Cost & Compliance Governor Kit",
     "at": "2026-12-23T18:43:58Z"
-   },
-   {
-    "title": "Autonomous Agent Token Spill Containment Kit",
-    "at": "2026-12-23T17:48:04Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1895,
   "Forge": 2194,
-  "Vesper": 1881,
-  "Lexicon": 1874,
+  "Vesper": 1882,
+  "Lexicon": 1875,
   "Ultron": 1523,
   "Reel": 2017,
   "Cut": 1844,
-  "Stage": 1832,
-  "Sieve": 2000,
+  "Stage": 1833,
+  "Sieve": 2001,
   "Angle": 1483,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T20:17:15Z",
+ "last_activity": "2026-12-23T20:49:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
