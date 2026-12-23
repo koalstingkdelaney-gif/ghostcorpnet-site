@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T14:07:14.471628Z",
+ "generated_at": "2026-12-23T14:27:16.984269Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent Spend Guard: The Finite Bu\u2026",
+   "text": "Filed invention: Agent Spend Guard: The Finite Budget Middleware for LLMs",
+   "at": "2026-12-23T14:14:19Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Audit & Fore\u2026",
+   "text": "Filed invention: Autonomous AI Agent Audit & Forensic Log Parser",
+   "at": "2026-12-23T14:13:34Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Prompt-Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt-Injection Firewall",
+   "at": "2026-12-23T14:13:18Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Guardrail &\u2026",
@@ -28,18 +46,6 @@
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Circuit Breaker",
    "at": "2026-12-23T13:54:25Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend-Guard Simulator",
-   "text": "Filed invention: AI Agent Spend-Guard Simulator",
-   "at": "2026-12-23T13:24:18Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Compliance & Automated\u2026",
-   "text": "Filed invention: EU AI Act Compliance & Automated Audit Trail Kit",
-   "at": "2026-12-23T13:24:11Z"
   },
   {
    "bot": "Stage",
@@ -64,12 +70,6 @@
    "label": "Filed: Multi-Agent Token Usage Forensic\u2026",
    "text": "Filed invention: Multi-Agent Token Usage Forensic Analyzer",
    "at": "2026-12-23T12:22:51Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Agent-Oracle Financial Arbitrage\u2026",
-   "text": "Filed invention: Agent-Oracle Financial Arbitrage Suite",
-   "at": "2026-12-23T11:49:57Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Prompt-Injection Firewall",
+    "at": "2026-12-23T14:13:18Z"
+   },
+   {
     "title": "Agent-Oracle Financial Arbitrage Suite",
     "at": "2026-12-23T11:49:57Z"
    },
    {
     "title": "Agent Spend Governance Gateway",
     "at": "2026-12-23T11:11:17Z"
-   },
-   {
-    "title": "Article 14 Continuous Evidence Engine",
-    "at": "2026-12-23T09:39:00Z"
    }
   ],
   "Reel": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Audit & Forensic Log Parser",
+    "at": "2026-12-23T14:13:34Z"
+   },
+   {
     "title": "EU AI Act Compliance & Automated Audit Trail Kit",
     "at": "2026-12-23T13:24:11Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Dead-Letter Queue Kit",
     "at": "2026-12-23T12:22:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook",
-    "at": "2026-12-23T11:21:20Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent Spend Guard: The Finite Budget Middleware for LLMs",
+    "at": "2026-12-23T14:14:19Z"
+   },
+   {
     "title": "AI Agent Spend-Guard Simulator",
     "at": "2026-12-23T13:24:18Z"
    },
    {
     "title": "Autonomous AI Agent Spend & Rate-Limit Guard Kit",
     "at": "2026-12-23T12:23:09Z"
-   },
-   {
-    "title": "Agent-State Persistence & Recovery Middleware",
-    "at": "2026-12-23T11:21:30Z"
    }
   ],
   "Dork Scouts": [
@@ -247,17 +247,17 @@
   "Forge": 2191,
   "Vesper": 1878,
   "Lexicon": 1872,
-  "Ultron": 1522,
+  "Ultron": 1523,
   "Reel": 2012,
-  "Cut": 1839,
+  "Cut": 1840,
   "Stage": 1829,
   "Sieve": 1995,
-  "Angle": 1479,
+  "Angle": 1480,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T13:54:54Z",
+ "last_activity": "2026-12-23T14:14:19Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
