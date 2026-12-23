@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T13:21:46.480958Z",
+ "generated_at": "2026-12-23T13:36:55.239347Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-Guard Simulator",
+   "text": "Filed invention: AI Agent Spend-Guard Simulator",
+   "at": "2026-12-23T13:24:18Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance & Automated\u2026",
+   "text": "Filed invention: EU AI Act Compliance & Automated Audit Trail Kit",
+   "at": "2026-12-23T13:24:11Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Cost Allocat\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: EU AI Act Compliance Readiness A\u2026",
    "text": "Filed invention: EU AI Act Compliance Readiness Audit Kit",
    "at": "2026-12-23T12:53:18Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Spend & Rate\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Rate-Limit Guard Kit",
-   "at": "2026-12-23T12:23:09Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Dead-Letter Queue Kit",
-   "at": "2026-12-23T12:22:53Z"
   },
   {
    "bot": "Reel",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Compliance & Automated Audit Trail Kit",
+    "at": "2026-12-23T13:24:11Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Dead-Letter Queue Kit",
     "at": "2026-12-23T12:22:53Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-23T11:21:20Z"
-   },
-   {
-    "title": "Agent-State Recovery Middleware for Circuit Breakers",
-    "at": "2026-12-23T10:20:19Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-Guard Simulator",
+    "at": "2026-12-23T13:24:18Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Rate-Limit Guard Kit",
     "at": "2026-12-23T12:23:09Z"
    },
    {
     "title": "Agent-State Persistence & Recovery Middleware",
     "at": "2026-12-23T11:21:30Z"
-   },
-   {
-    "title": "EU AI Act Compliance Middleware for Autonomous Agents",
-    "at": "2026-12-23T10:20:27Z"
    }
   ],
   "Dork Scouts": [
@@ -249,15 +249,15 @@
   "Lexicon": 1872,
   "Ultron": 1522,
   "Reel": 2012,
-  "Cut": 1838,
+  "Cut": 1839,
   "Stage": 1829,
   "Sieve": 1994,
-  "Angle": 1478,
+  "Angle": 1479,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T12:53:38Z",
+ "last_activity": "2026-12-23T13:24:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
