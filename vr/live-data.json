@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T22:35:40.212963Z",
+ "generated_at": "2026-12-23T22:50:46.956010Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Audit Log Formatter",
+   "text": "Filed invention: AI Agent Audit Log Formatter",
+   "at": "2026-12-23T22:41:29Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
+   "at": "2026-12-23T22:40:07Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Spend Control Dashboard",
+   "text": "Filed invention: AI Spend Control Dashboard",
+   "at": "2026-12-23T22:39:45Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Spend Control Dashboard",
+   "text": "Filed invention: AI Spend Control Dashboard",
+   "at": "2026-12-23T22:38:55Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
@@ -24,34 +48,10 @@
    "at": "2026-12-23T22:08:04Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Permission & Consent Ve\u2026",
-   "text": "Filed invention: AI Agent Permission & Consent Verification Toolkit",
-   "at": "2026-12-23T21:52:46Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Incident Response Playbook Pa\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Pack",
-   "at": "2026-12-23T21:51:53Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Multi-Agent API Spend Governor K\u2026",
    "text": "Filed invention: Multi-Agent API Spend Governor Kit",
    "at": "2026-12-23T20:49:41Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Incident Response Playbook Pa\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Pack",
-   "at": "2026-12-23T20:47:59Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Incident Response Playbook Pa\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Pack",
-   "at": "2026-12-23T20:47:36Z"
   },
   {
    "bot": "Puck",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Spend Control Dashboard",
+    "at": "2026-12-23T22:39:45Z"
+   },
+   {
     "title": "AI Incident Response Playbook Pack",
     "at": "2026-12-23T21:51:53Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Circuit Breaker Kit",
     "at": "2026-12-23T19:46:24Z"
-   },
-   {
-    "title": "Enterprise LLM Token Anomaly Detection and Circuit-Breaker\u2026",
-    "at": "2026-12-23T17:47:37Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Incident Response Playbook Bundle",
+    "at": "2026-12-23T22:40:07Z"
+   },
    {
     "title": "AI Incident Response Playbook Pack",
     "at": "2026-12-23T20:47:59Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Compliance Documentation Generator",
     "at": "2026-12-23T18:43:35Z"
-   },
-   {
-    "title": "AI Agent Spend-Exposure Calculator",
-    "at": "2026-12-23T16:46:08Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Spend Control Dashboard",
+    "at": "2026-12-23T22:38:55Z"
+   },
    {
     "title": "AI Incident Response Playbook Pack",
     "at": "2026-12-23T20:47:36Z"
@@ -123,10 +127,6 @@
    {
     "title": "Autonomous AI Agent Cost-Cap and Budget Guardrails Kit",
     "at": "2026-12-23T16:46:01Z"
-   },
-   {
-    "title": "Autonomous AI Agent \"Human-in-the-Loop\" Approval Proxy",
-    "at": "2026-12-23T14:44:40Z"
    }
   ],
   "Ultron": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Audit Log Formatter",
+    "at": "2026-12-23T22:41:29Z"
+   },
+   {
     "title": "AI Agent Permission & Consent Verification Toolkit",
     "at": "2026-12-23T21:52:46Z"
    },
    {
     "title": "Enterprise AI Agent Cost Control & Token Budget Governor Kit",
     "at": "2026-12-23T20:49:48Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leak & Budget Guardrail Toolkit",
-    "at": "2026-12-23T19:46:42Z"
    }
   ],
   "Angle": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1895,
-  "Forge": 2195,
-  "Vesper": 1882,
-  "Lexicon": 1875,
+  "Forge": 2196,
+  "Vesper": 1883,
+  "Lexicon": 1876,
   "Ultron": 1523,
   "Reel": 2019,
   "Cut": 1845,
   "Stage": 1833,
-  "Sieve": 2002,
+  "Sieve": 2003,
   "Angle": 1483,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T22:08:06Z",
+ "last_activity": "2026-12-23T22:41:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
