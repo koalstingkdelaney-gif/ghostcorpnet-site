@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T17:20:48.326022Z",
+ "generated_at": "2026-12-24T17:35:55.472542Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Framework for AI Agents",
+   "at": "2026-12-24T17:25:25Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Provider AI Token Cost All\u2026",
+   "text": "Filed invention: Multi-Provider AI Token Cost Allocation Matrix ($99 Gumroad)",
+   "at": "2026-12-24T17:25:20Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Guard Financial Perimeter\u2026",
+   "text": "Filed invention: Agent-Guard Financial Perimeter SDK",
+   "at": "2026-12-24T17:25:04Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Spend Incident Response Ki\u2026",
+   "text": "Filed invention: Agent Spend Incident Response Kit ($149 Gumroad)",
+   "at": "2026-12-24T17:24:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Enterprise AI Agent Spend Perime\u2026",
@@ -30,12 +54,6 @@
    "at": "2026-12-24T16:54:17Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise LLM Cost-Allocation &\u2026",
-   "text": "Filed invention: Enterprise LLM Cost-Allocation & Attribution Engine ($299 Gumroad)",
-   "at": "2026-12-24T16:23:36Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Guard Financial Perimeter\u2026",
    "text": "Filed invention: Agent-Guard Financial Perimeter SDK ($249 Gumroad)",
@@ -46,24 +64,6 @@
    "label": "Filed: Multi-Agent Token Circuit-Breake\u2026",
    "text": "Filed invention: Multi-Agent Token Circuit-Breaker & Cost Guard ($199 Gumroad)",
    "at": "2026-12-24T16:22:44Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-to-Compliance Aud\u2026",
-   "text": "Filed invention: AI Agent Spend-to-Compliance Auditor",
-   "at": "2026-12-24T15:28:51Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
-   "at": "2026-12-24T15:28:44Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Recovery Python SDK",
-   "at": "2026-12-24T13:33:01Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent-Guard Financial Perimeter SDK",
+    "at": "2026-12-24T17:25:04Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
     "at": "2026-12-24T15:28:44Z"
    },
    {
     "title": "Autonomous Agent Audit-Trail & Compliance Exporter",
     "at": "2026-12-24T13:33:08Z"
-   },
-   {
-    "title": "Agent-Mesh Incident Response Playbook: EU AI Act Edition",
-    "at": "2026-12-24T11:31:34Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent Spend Incident Response Kit ($149 Gumroad)",
+    "at": "2026-12-24T17:24:48Z"
+   },
    {
     "title": "Autonomous Agent Incident-Response & Recovery Python SDK",
     "at": "2026-12-24T13:33:01Z"
@@ -123,10 +127,6 @@
    {
     "title": "EU AI Act Compliance Risk-Scanner",
     "at": "2026-12-24T11:31:27Z"
-   },
-   {
-    "title": "EU AI Act Agent Governance & Circuit-Breaker Kit",
-    "at": "2026-12-24T10:30:14Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Provider AI Token Cost Allocation Matrix ($99 Gumroad)",
+    "at": "2026-12-24T17:25:20Z"
+   },
+   {
     "title": "AI Agent Spend-to-Compliance Auditor",
     "at": "2026-12-24T15:28:51Z"
    },
    {
     "title": "EU AI Act Article 14: Agentic Audit & Compliance Kit",
     "at": "2026-12-24T14:27:39Z"
-   },
-   {
-    "title": "Autonomous Agent Circuit-Breaker & Cost-Cap SDK",
-    "at": "2026-12-24T13:33:13Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 14 Compliance Framework for AI Agents",
+    "at": "2026-12-24T17:25:25Z"
+   },
    {
     "title": "Enterprise LLM Cost-Allocation & Attribution Engine ($299 G\u2026",
     "at": "2026-12-24T16:23:36Z"
@@ -193,10 +197,6 @@
    {
     "title": "EU AI Act Article 14: Runtime Audit & Evidence Collector",
     "at": "2026-12-24T15:28:54Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Automated Compliance Gateway",
-    "at": "2026-12-24T13:33:16Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1902,
   "Forge": 2203,
-  "Vesper": 1889,
-  "Lexicon": 1881,
+  "Vesper": 1890,
+  "Lexicon": 1882,
   "Ultron": 1525,
   "Reel": 2031,
   "Cut": 1856,
-  "Stage": 1840,
-  "Sieve": 2013,
+  "Stage": 1841,
+  "Sieve": 2014,
   "Angle": 1493,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T16:54:31Z",
+ "last_activity": "2026-12-24T17:25:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
