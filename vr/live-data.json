@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T19:52:15.782934Z",
+ "generated_at": "2026-12-24T20:07:23.947194Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response & Kill-Switch Playbook ($199 Gumroad)",
+   "at": "2026-12-24T19:54:06Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Audit Log Parser\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Log Parser & Regulator-Ready Report Generator",
+   "at": "2026-12-24T19:53:52Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Agent Sandbox Isol\u2026",
@@ -34,18 +46,6 @@
    "label": "Filed: Enterprise AI Agent Security Aud\u2026",
    "text": "Filed invention: Enterprise AI Agent Security Audit & Red-Teaming Toolkit ($199 Gumroad)",
    "at": "2026-12-24T19:24:53Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Enterprise AI Agent Token Quota\u2026",
-   "text": "Filed invention: Enterprise AI Agent Token Quota & Rate-Limit Enforcement Suite ($199 Gumroad)",
-   "at": "2026-12-24T18:54:37Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Enterprise AI Agent Rate-Limit &\u2026",
-   "text": "Filed invention: Enterprise AI Agent Rate-Limit & Token Quota Enforcement Suite ($199 Gumroad)",
-   "at": "2026-12-24T18:54:16Z"
   },
   {
    "bot": "Reel",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Audit Log Parser & Regulator-Ready Report G\u2026",
+    "at": "2026-12-24T19:53:52Z"
+   },
+   {
     "title": "Enterprise AI Agent Rate-Limit & Token Quota Enforcement Su\u2026",
     "at": "2026-12-24T18:54:16Z"
    },
    {
     "title": "Agent-Audit Compliance Ledger ($199 Gumroad)",
     "at": "2026-12-24T16:54:20Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Runtime Audit Kit",
-    "at": "2026-12-24T15:51:45Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Incident Response & Kill-Switch Playboo\u2026",
+    "at": "2026-12-24T19:54:06Z"
+   },
+   {
     "title": "Enterprise AI Agent Token Quota & Rate-Limit Enforcement Su\u2026",
     "at": "2026-12-24T18:54:37Z"
    },
    {
     "title": "AI Agent Permission Matrix & Policy Engine",
     "at": "2026-12-24T17:56:26Z"
-   },
-   {
-    "title": "Enterprise AI Agent Spend Perimeter Kit ($199 Gumroad)",
-    "at": "2026-12-24T16:54:31Z"
    }
   ],
   "Dork Scouts": [
@@ -249,15 +249,15 @@
   "Lexicon": 1883,
   "Ultron": 1525,
   "Reel": 2033,
-  "Cut": 1857,
+  "Cut": 1858,
   "Stage": 1842,
   "Sieve": 2016,
-  "Angle": 1495,
+  "Angle": 1496,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T19:25:23Z",
+ "last_activity": "2026-12-24T19:54:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
