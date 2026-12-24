@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T22:45:18.755897Z",
+ "generated_at": "2026-12-24T23:00:25.745891Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent Audit Bridge",
+   "text": "Filed invention: EU AI Act Agent Audit Bridge",
+   "at": "2026-12-24T22:50:33Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Control Playbook ($4\u2026",
+   "text": "Filed invention: Agent Spend Control Playbook ($49)",
+   "at": "2026-12-24T22:49:37Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Audit Bridge",
@@ -42,22 +54,10 @@
    "at": "2026-12-24T21:28:19Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Cost Circuit\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Circuit-Breaker Kit ($199 Gumroad)",
-   "at": "2026-12-24T20:57:34Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Multi-Agent LLM Budget & Token R\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget & Token Runaway Circuit-Breaker Kit ($199 Gumroad)",
    "at": "2026-12-24T20:57:23Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Secret Leaka\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret Leakage Prevention & Token Redaction Proxy ($199 Gumroad)",
-   "at": "2026-12-24T20:57:21Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Control Playbook ($49)",
+    "at": "2026-12-24T22:49:37Z"
+   },
+   {
     "title": "Autonomous AI Agent Secret Leakage Prevention & Token Redac\u2026",
     "at": "2026-12-24T20:57:21Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Kit ($199 Gumroad)",
     "at": "2026-12-24T18:54:13Z"
-   },
-   {
-    "title": "Autonomous Agent Spend Circuit Breaker Kit ($199 Gumroad)",
-    "at": "2026-12-24T17:56:14Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agent Audit Bridge",
+    "at": "2026-12-24T22:50:33Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost Circuit-Breaker Kit ($199 Gumroad)",
     "at": "2026-12-24T20:57:34Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response & Kill-Switch Playboo\u2026",
     "at": "2026-12-24T19:54:06Z"
-   },
-   {
-    "title": "Enterprise AI Agent Token Quota & Rate-Limit Enforcement Su\u2026",
-    "at": "2026-12-24T18:54:37Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1892,
   "Lexicon": 1884,
   "Ultron": 1525,
-  "Reel": 2034,
+  "Reel": 2035,
   "Cut": 1859,
   "Stage": 1844,
   "Sieve": 2018,
-  "Angle": 1497,
+  "Angle": 1498,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T22:18:01Z",
+ "last_activity": "2026-12-24T22:50:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
