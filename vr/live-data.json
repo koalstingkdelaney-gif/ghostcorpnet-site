@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T21:23:07.824544Z",
+ "generated_at": "2026-12-24T21:38:14.606844Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
+   "text": "Filed invention: Multi-Agent LLM Incident Response Playbook ($99 Gumroad)",
+   "at": "2026-12-24T21:29:24Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend & Audit Guard Kit",
+   "text": "Filed invention: AI Agent Spend & Audit Guard Kit",
+   "at": "2026-12-24T21:29:15Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act High-Risk System Audit\u2026",
+   "text": "Filed invention: EU AI Act High-Risk System Audit Log Generator & Validator ($199)",
+   "at": "2026-12-24T21:28:19Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend Circuit-Breaker &\u2026",
+   "text": "Filed invention: AI Agent Spend Circuit-Breaker & Audit Log Kit ($199)",
+   "at": "2026-12-24T21:28:03Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Cost Circuit\u2026",
@@ -42,30 +66,6 @@
    "at": "2026-12-24T20:24:44Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Cost-Anomaly\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Anomaly Alert & Spend Cap Engine ($199 Gumroad)",
-   "at": "2026-12-24T20:24:32Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Enterprise AI Agent Sandbox Isol\u2026",
-   "text": "Filed invention: Enterprise AI Agent Sandbox Isolation & Container Security Kit ($199 Gumroad)",
-   "at": "2026-12-24T19:25:19Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Enterprise AI Agent Compliance &\u2026",
-   "text": "Filed invention: Enterprise AI Agent Compliance & Audit Trail Toolkit ($199 Gumroad)",
-   "at": "2026-12-24T19:25:04Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Enterprise AI Agent Security Aud\u2026",
-   "text": "Filed invention: Enterprise AI Agent Security Audit & Red-Teaming Toolkit ($199 Gumroad)",
-   "at": "2026-12-24T19:24:53Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous Agent Circuit-Breaker\u2026",
    "text": "Filed invention: Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend Circuit-Breaker & Audit Log Kit ($199)",
+    "at": "2026-12-24T21:28:03Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Anomaly Alert & Spend Cap Engine (\u2026",
     "at": "2026-12-24T20:24:32Z"
    },
    {
     "title": "Autonomous AI Agent Red-Team Attack Playbook ($149 Gumroad)",
     "at": "2026-12-24T18:22:59Z"
-   },
-   {
-    "title": "Multi-Agent Token Circuit-Breaker & Cost Guard ($199 Gumroa\u2026",
-    "at": "2026-12-24T16:22:44Z"
    }
   ],
   "Forge": [
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend & Audit Guard Kit",
+    "at": "2026-12-24T21:29:15Z"
+   },
+   {
     "title": "Enterprise AI Agent Compliance & Audit Trail Toolkit ($199\u2026",
     "at": "2026-12-24T19:25:04Z"
    },
    {
     "title": "Agent-Guard Financial Perimeter SDK",
     "at": "2026-12-24T17:25:04Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
-    "at": "2026-12-24T15:28:44Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act High-Risk System Audit Log Generator & Validator\u2026",
+    "at": "2026-12-24T21:28:19Z"
+   },
    {
     "title": "Enterprise AI Agent Security Audit & Red-Teaming Toolkit ($\u2026",
     "at": "2026-12-24T19:24:53Z"
@@ -123,10 +127,6 @@
    {
     "title": "Agent Spend Incident Response Kit ($149 Gumroad)",
     "at": "2026-12-24T17:24:48Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response & Recovery Python SDK",
-    "at": "2026-12-24T13:33:01Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent LLM Incident Response Playbook ($99 Gumroad)",
+    "at": "2026-12-24T21:29:24Z"
+   },
+   {
     "title": "Enterprise AI Agent Sandbox Isolation & Container Security\u2026",
     "at": "2026-12-24T19:25:19Z"
    },
    {
     "title": "Multi-Provider AI Token Cost Allocation Matrix ($99 Gumroad)",
     "at": "2026-12-24T17:25:20Z"
-   },
-   {
-    "title": "AI Agent Spend-to-Compliance Auditor",
-    "at": "2026-12-24T15:28:51Z"
    }
   ],
   "Sieve": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1904,
+  "Puck": 1905,
   "Forge": 2205,
-  "Vesper": 1891,
-  "Lexicon": 1883,
+  "Vesper": 1892,
+  "Lexicon": 1884,
   "Ultron": 1525,
   "Reel": 2034,
   "Cut": 1859,
-  "Stage": 1842,
+  "Stage": 1843,
   "Sieve": 2017,
   "Angle": 1497,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T20:57:34Z",
+ "last_activity": "2026-12-24T21:29:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
