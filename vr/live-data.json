@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T15:25:51.772174Z",
+ "generated_at": "2026-12-24T15:41:00.567700Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14: Runtime Au\u2026",
+   "text": "Filed invention: EU AI Act Article 14: Runtime Audit & Evidence Collector",
+   "at": "2026-12-24T15:28:54Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend-to-Compliance Aud\u2026",
+   "text": "Filed invention: AI Agent Spend-to-Compliance Auditor",
+   "at": "2026-12-24T15:28:51Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
+   "at": "2026-12-24T15:28:44Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Runtime Aud\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-24T14:58:08Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 14: Agentic Au\u2026",
-   "text": "Filed invention: EU AI Act Article 14: Agentic Audit & Compliance Kit",
-   "at": "2026-12-24T14:27:39Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent Guardrail Policy Generator\u2026",
    "text": "Filed invention: Agent Guardrail Policy Generator & Validator",
@@ -46,18 +58,6 @@
    "label": "Filed: Multi-Tenant Agent Cost Allocati\u2026",
    "text": "Filed invention: Multi-Tenant Agent Cost Allocation & Cross-Department Chargeback Ledger",
    "at": "2026-12-24T14:27:09Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 14 Automated C\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Automated Compliance Gateway",
-   "at": "2026-12-24T13:33:16Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Audit-Trail & C\u2026",
-   "text": "Filed invention: Autonomous Agent Audit-Trail & Compliance Exporter",
-   "at": "2026-12-24T13:33:08Z"
   },
   {
    "bot": "Lexicon",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
+    "at": "2026-12-24T15:28:44Z"
+   },
+   {
     "title": "Autonomous Agent Audit-Trail & Compliance Exporter",
     "at": "2026-12-24T13:33:08Z"
    },
    {
     "title": "Agent-Mesh Incident Response Playbook: EU AI Act Edition",
     "at": "2026-12-24T11:31:34Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap & Audit Middleware Kit",
-    "at": "2026-12-24T09:36:22Z"
    }
   ],
   "Lexicon": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend-to-Compliance Auditor",
+    "at": "2026-12-24T15:28:51Z"
+   },
+   {
     "title": "EU AI Act Article 14: Agentic Audit & Compliance Kit",
     "at": "2026-12-24T14:27:39Z"
    },
    {
     "title": "Autonomous Agent Circuit-Breaker & Cost-Cap SDK",
     "at": "2026-12-24T13:33:13Z"
-   },
-   {
-    "title": "Autonomous Agent Audit-Trail Generator",
-    "at": "2026-12-24T11:31:39Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Article 14: Runtime Audit & Evidence Collector",
+    "at": "2026-12-24T15:28:54Z"
+   },
    {
     "title": "EU AI Act Article 14 Automated Compliance Gateway",
     "at": "2026-12-24T13:33:16Z"
@@ -193,10 +197,6 @@
    {
     "title": "Autonomous Agent Spend & Rate-Limit Guard Suite",
     "at": "2026-12-24T12:32:27Z"
-   },
-   {
-    "title": "Autonomous Agent Audit-Trail & Compliance Log Module",
-    "at": "2026-12-24T11:31:43Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1901,
   "Forge": 2202,
-  "Vesper": 1888,
+  "Vesper": 1889,
   "Lexicon": 1881,
   "Ultron": 1525,
   "Reel": 2029,
   "Cut": 1854,
-  "Stage": 1839,
-  "Sieve": 2011,
+  "Stage": 1840,
+  "Sieve": 2012,
   "Angle": 1491,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T14:58:20Z",
+ "last_activity": "2026-12-24T15:28:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
