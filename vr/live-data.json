@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T18:21:53.074703Z",
+ "generated_at": "2026-12-24T18:37:04.223299Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent LLM Cost Allocation\u2026",
+   "text": "Filed invention: Multi-Agent LLM Cost Allocation & Chargeback Engine ($249 Gumroad)",
+   "at": "2026-12-24T18:23:38Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Disaster Recovery Playbook ($149 Gumroad)",
+   "at": "2026-12-24T18:23:13Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Red-Team Att\u2026",
+   "text": "Filed invention: Autonomous AI Agent Red-Team Attack Playbook ($149 Gumroad)",
+   "at": "2026-12-24T18:22:59Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: AI Agent Permission Matrix & Pol\u2026",
    "text": "Filed invention: AI Agent Permission Matrix & Policy Engine",
@@ -22,12 +40,6 @@
    "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
    "text": "Filed invention: Autonomous Agent Spend Circuit Breaker Kit ($199 Gumroad)",
    "at": "2026-12-24T17:56:14Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Compliance Framework for AI Agents",
-   "at": "2026-12-24T17:25:25Z"
   },
   {
    "bot": "Stage",
@@ -54,18 +66,6 @@
    "at": "2026-12-24T16:54:20Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Agent-Guard Financial Perimeter\u2026",
-   "text": "Filed invention: Agent-Guard Financial Perimeter SDK ($249 Gumroad)",
-   "at": "2026-12-24T16:23:06Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Agent Token Circuit-Breake\u2026",
-   "text": "Filed invention: Multi-Agent Token Circuit-Breaker & Cost Guard ($199 Gumroad)",
-   "at": "2026-12-24T16:22:44Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous Agent Circuit-Breaker\u2026",
    "text": "Filed invention: Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Red-Team Attack Playbook ($149 Gumroad)",
+    "at": "2026-12-24T18:22:59Z"
+   },
+   {
     "title": "Multi-Agent Token Circuit-Breaker & Cost Guard ($199 Gumroa\u2026",
     "at": "2026-12-24T16:22:44Z"
    },
    {
     "title": "Multi-Tenant Agent Cost Allocation & Cross-Department Charg\u2026",
     "at": "2026-12-24T14:27:09Z"
-   },
-   {
-    "title": "Agent-Mesh EU AI Act Article 14 Self-Audit Checklist",
-    "at": "2026-12-24T12:32:06Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Failover & Disaster Recovery Playbook (\u2026",
+    "at": "2026-12-24T18:23:13Z"
+   },
    {
     "title": "Agent-Guard Financial Perimeter SDK ($249 Gumroad)",
     "at": "2026-12-24T16:23:06Z"
@@ -95,10 +99,6 @@
    {
     "title": "Agent Guardrail Policy Generator & Validator",
     "at": "2026-12-24T14:27:23Z"
-   },
-   {
-    "title": "Agent-Mesh SHA-256 Signing Middleware",
-    "at": "2026-12-24T12:32:12Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Multi-Agent LLM Cost Allocation & Chargeback Engine ($249 G\u2026",
+    "at": "2026-12-24T18:23:38Z"
+   },
+   {
     "title": "EU AI Act Article 14 Compliance Framework for AI Agents",
     "at": "2026-12-24T17:25:25Z"
    },
    {
     "title": "Enterprise LLM Cost-Allocation & Attribution Engine ($299 G\u2026",
     "at": "2026-12-24T16:23:36Z"
-   },
-   {
-    "title": "EU AI Act Article 14: Runtime Audit & Evidence Collector",
-    "at": "2026-12-24T15:28:54Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1902,
-  "Forge": 2203,
+  "Puck": 1903,
+  "Forge": 2204,
   "Vesper": 1890,
   "Lexicon": 1882,
   "Ultron": 1525,
   "Reel": 2032,
   "Cut": 1856,
   "Stage": 1841,
-  "Sieve": 2014,
+  "Sieve": 2015,
   "Angle": 1494,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T17:56:26Z",
+ "last_activity": "2026-12-24T18:23:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
