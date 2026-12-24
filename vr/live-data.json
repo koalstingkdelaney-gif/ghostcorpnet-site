@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T09:34:25.225488Z",
+ "generated_at": "2026-12-24T09:49:34.232721Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Compliance & Risk-Tier\u2026",
+   "text": "Filed invention: EU AI Act Compliance & Risk-Tier Auditor",
+   "at": "2026-12-24T09:36:35Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Risk-Tier Self-Assessm\u2026",
+   "text": "Filed invention: EU AI Act Risk-Tier Self-Assessment Tool",
+   "at": "2026-12-24T09:36:31Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend-Cap & Audit Middl\u2026",
+   "text": "Filed invention: AI Agent Spend-Cap & Audit Middleware Kit",
+   "at": "2026-12-24T09:36:22Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Production Cost-Audit & Comp\u2026",
+   "text": "Filed invention: LLM Production Cost-Audit & Compliance Reporting Suite",
+   "at": "2026-12-24T09:36:12Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Production Budget Guardrails\u2026",
@@ -30,40 +54,16 @@
    "at": "2026-12-24T09:05:45Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Production Incident Re\u2026",
-   "text": "Filed invention: LLM Agent Production Incident Response Playbook",
-   "at": "2026-12-24T08:35:17Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: LLM Agent Incident Response & Re\u2026",
    "text": "Filed invention: LLM Agent Incident Response & Recovery Playbook",
    "at": "2026-12-24T08:34:57Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Conformity Asses\u2026",
-   "text": "Filed invention: EU AI Act Agent Conformity Assessment & Technical Documentation Kit",
-   "at": "2026-12-24T08:34:54Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: LLM Agent EU AI Act Risk-Level C\u2026",
    "text": "Filed invention: LLM Agent EU AI Act Risk-Level Calculator",
    "at": "2026-12-24T08:34:50Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Spend Enforcement API",
-   "text": "Filed invention: Agent Spend Enforcement API",
-   "at": "2026-12-24T07:28:30Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Spend Control Dashboard",
-   "text": "Filed invention: Agent Spend Control Dashboard",
-   "at": "2026-12-23T23:48:42Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend-Cap & Audit Middleware Kit",
+    "at": "2026-12-24T09:36:22Z"
+   },
+   {
     "title": "Agent Spend Enforcement API",
     "at": "2026-12-24T07:28:30Z"
    },
    {
     "title": "Agent Permission Audit Pack",
     "at": "2026-12-24T03:01:57Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Bundle",
-    "at": "2026-12-23T22:40:07Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Production Cost-Audit & Compliance Reporting Suite",
+    "at": "2026-12-24T09:36:12Z"
+   },
    {
     "title": "EU AI Act Agent Conformity Assessment & Technical Documenta\u2026",
     "at": "2026-12-24T08:34:54Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Spend Control Dashboard",
     "at": "2026-12-23T22:38:55Z"
-   },
-   {
-    "title": "AI Incident Response Playbook Pack",
-    "at": "2026-12-23T20:47:36Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Risk-Tier Self-Assessment Tool",
+    "at": "2026-12-24T09:36:31Z"
+   },
+   {
     "title": "Agent Spend Control Dashboard",
     "at": "2026-12-23T23:48:42Z"
    },
    {
     "title": "Multi-Agent API Spend Governor Kit",
     "at": "2026-12-23T20:49:41Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
-    "at": "2026-12-23T18:43:48Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Compliance & Risk-Tier Auditor",
+    "at": "2026-12-24T09:36:35Z"
+   },
    {
     "title": "LLM Agent Production Incident Response Playbook",
     "at": "2026-12-24T08:35:17Z"
@@ -193,10 +197,6 @@
    {
     "title": "AI Agent Permission Auditing Dashboard",
     "at": "2026-12-24T06:21:24Z"
-   },
-   {
-    "title": "Agent Incident Post-Mortem Generator",
-    "at": "2026-12-23T23:48:44Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1898,
   "Forge": 2199,
-  "Vesper": 1885,
-  "Lexicon": 1877,
+  "Vesper": 1886,
+  "Lexicon": 1878,
   "Ultron": 1524,
   "Reel": 2023,
   "Cut": 1848,
-  "Stage": 1834,
-  "Sieve": 2006,
+  "Stage": 1835,
+  "Sieve": 2007,
   "Angle": 1486,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T09:05:54Z",
+ "last_activity": "2026-12-24T09:36:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
