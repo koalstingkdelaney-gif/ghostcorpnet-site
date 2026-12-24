@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T13:00:45.380615Z",
+ "generated_at": "2026-12-24T13:15:54.381999Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response Runbook & Playbook Kit",
+   "at": "2026-12-24T13:02:45Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Token Spend & R\u2026",
+   "text": "Filed invention: Autonomous Agent Token Spend & Rate-Limit Enforcement Middleware",
+   "at": "2026-12-24T13:02:43Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Agent Circuit-Breaker\u2026",
+   "text": "Filed invention: Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
+   "at": "2026-12-24T13:01:08Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Spend & Rate-Li\u2026",
@@ -34,18 +52,6 @@
    "label": "Filed: Autonomous Agent Cryptographic A\u2026",
    "text": "Filed invention: Autonomous Agent Cryptographic Audit-Log Module",
    "at": "2026-12-24T12:01:57Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Audit-Trail Depl\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit-Trail Deployment Kit",
-   "at": "2026-12-24T12:01:38Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent EU AI Act Compl\u2026",
-   "text": "Filed invention: Autonomous Agent EU AI Act Compliance Documentation Kit",
-   "at": "2026-12-24T12:01:30Z"
   },
   {
    "bot": "Stage",
@@ -125,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
+    "at": "2026-12-24T13:01:08Z"
+   },
+   {
     "title": "AI Agent Legal Liability Shield",
     "at": "2026-12-23T23:37:13Z"
    },
    {
     "title": "Autonomous AI Agent Prompt-Injection Firewall",
     "at": "2026-12-23T14:13:18Z"
-   },
-   {
-    "title": "Agent-Oracle Financial Arbitrage Suite",
-    "at": "2026-12-23T11:49:57Z"
    }
   ],
   "Reel": [
+   {
+    "title": "Autonomous Agent Token Spend & Rate-Limit Enforcement Middl\u2026",
+    "at": "2026-12-24T13:02:43Z"
+   },
    {
     "title": "Autonomous Agent EU AI Act Compliance Documentation Kit",
     "at": "2026-12-24T12:01:30Z"
@@ -145,13 +155,13 @@
    {
     "title": "AI Agent Spend Control & EU AI Act Compliance Bundle",
     "at": "2026-12-24T11:01:03Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook & Runbook Kit",
-    "at": "2026-12-24T09:59:25Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous Agent Incident-Response Runbook & Playbook Kit",
+    "at": "2026-12-24T13:02:45Z"
+   },
    {
     "title": "EU AI Act Agent Audit-Trail Deployment Kit",
     "at": "2026-12-24T12:01:38Z"
@@ -159,10 +169,6 @@
    {
     "title": "Multi-Agent LLM Budgeting & Rate-Limiting Toolkit",
     "at": "2026-12-24T11:01:05Z"
-   },
-   {
-    "title": "Agent Guardrail & Compliance Playbook",
-    "at": "2026-12-24T09:59:29Z"
    }
   ],
   "Stage": [
@@ -241,9 +247,9 @@
   "Forge": 2201,
   "Vesper": 1887,
   "Lexicon": 1880,
-  "Ultron": 1524,
-  "Reel": 2026,
-  "Cut": 1851,
+  "Ultron": 1525,
+  "Reel": 2027,
+  "Cut": 1852,
   "Stage": 1837,
   "Sieve": 2010,
   "Angle": 1489,
@@ -251,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T12:32:27Z",
+ "last_activity": "2026-12-24T13:02:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
