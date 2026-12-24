@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-23T23:46:03.321509Z",
+ "generated_at": "2026-12-24T00:01:16.774889Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
+   "text": "Filed invention: Agent Incident Post-Mortem Generator",
+   "at": "2026-12-23T23:48:44Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Spend Control Dashboard",
+   "text": "Filed invention: Agent Spend Control Dashboard",
+   "at": "2026-12-23T23:48:42Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-23T23:12:30Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Audit Log Formatter",
-   "text": "Filed invention: AI Agent Audit Log Formatter",
-   "at": "2026-12-23T22:41:29Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Spend Control Dashboard",
    "text": "Filed invention: AI Spend Control Dashboard",
    "at": "2026-12-23T22:38:55Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent API Spend Governor K\u2026",
-   "text": "Filed invention: Multi-Agent API Spend Governor Kit",
-   "at": "2026-12-23T20:49:41Z"
   },
   {
    "bot": "Angle",
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent Spend Control Dashboard",
+    "at": "2026-12-23T23:48:42Z"
+   },
+   {
     "title": "Multi-Agent API Spend Governor Kit",
     "at": "2026-12-23T20:49:41Z"
    },
    {
     "title": "Autonomous AI Agent Cost & Rate-Limit Governor Toolkit",
     "at": "2026-12-23T18:43:48Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Quota & Cost Governance SDK",
-    "at": "2026-12-23T16:46:14Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Agent Incident Post-Mortem Generator",
+    "at": "2026-12-23T23:48:44Z"
+   },
    {
     "title": "AI Agent Audit Log Formatter",
     "at": "2026-12-23T22:41:29Z"
@@ -193,10 +197,6 @@
    {
     "title": "AI Agent Permission & Consent Verification Toolkit",
     "at": "2026-12-23T21:52:46Z"
-   },
-   {
-    "title": "Enterprise AI Agent Cost Control & Token Budget Governor Kit",
-    "at": "2026-12-23T20:49:48Z"
    }
   ],
   "Angle": [
@@ -250,14 +250,14 @@
   "Ultron": 1524,
   "Reel": 2020,
   "Cut": 1846,
-  "Stage": 1833,
-  "Sieve": 2003,
+  "Stage": 1834,
+  "Sieve": 2004,
   "Angle": 1483,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T23:44:37Z",
+ "last_activity": "2026-12-23T23:48:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
