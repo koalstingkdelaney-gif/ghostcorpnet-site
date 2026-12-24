@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T00:16:25.801523Z",
+ "generated_at": "2026-12-24T00:31:34.221858Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
+   "text": "Filed invention: Agent Incident Post-Mortem Generator",
+   "at": "2026-12-24T00:21:16Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Spend Control Dashboard",
    "text": "Filed invention: AI Spend Control Dashboard",
    "at": "2026-12-23T23:12:57Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Spend Control Dashboard",
-   "text": "Filed invention: Agent Spend Control Dashboard",
-   "at": "2026-12-23T23:12:30Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Incident Post-Mortem Generator",
+    "at": "2026-12-24T00:21:16Z"
+   },
+   {
     "title": "Agent Spend Control Dashboard",
     "at": "2026-12-23T23:12:30Z"
    },
    {
     "title": "AI Agent Audit Log Formatter",
     "at": "2026-12-23T22:08:04Z"
-   },
-   {
-    "title": "AI Agent Cost Control & Token Budget Governor Kit",
-    "at": "2026-12-23T21:20:56Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1883,
   "Lexicon": 1876,
   "Ultron": 1524,
-  "Reel": 2020,
+  "Reel": 2021,
   "Cut": 1846,
   "Stage": 1834,
   "Sieve": 2004,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-23T23:48:44Z",
+ "last_activity": "2026-12-24T00:21:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
