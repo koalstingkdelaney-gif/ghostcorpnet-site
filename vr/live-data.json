@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T16:20:11.338321Z",
+ "generated_at": "2026-12-24T16:35:21.373331Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise LLM Cost-Allocation &\u2026",
+   "text": "Filed invention: Enterprise LLM Cost-Allocation & Attribution Engine ($299 Gumroad)",
+   "at": "2026-12-24T16:23:36Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Guard Financial Perimeter\u2026",
+   "text": "Filed invention: Agent-Guard Financial Perimeter SDK ($249 Gumroad)",
+   "at": "2026-12-24T16:23:06Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent Token Circuit-Breake\u2026",
+   "text": "Filed invention: Multi-Agent Token Circuit-Breaker & Cost Guard ($199 Gumroad)",
+   "at": "2026-12-24T16:22:44Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-24T15:51:36Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 14: Runtime Au\u2026",
-   "text": "Filed invention: EU AI Act Article 14: Runtime Audit & Evidence Collector",
-   "at": "2026-12-24T15:28:54Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend-to-Compliance Aud\u2026",
    "text": "Filed invention: AI Agent Spend-to-Compliance Auditor",
@@ -46,18 +58,6 @@
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
    "at": "2026-12-24T15:28:44Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Guardrail Policy Generator\u2026",
-   "text": "Filed invention: Agent Guardrail Policy Generator & Validator",
-   "at": "2026-12-24T14:27:23Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Multi-Tenant Agent Cost Allocati\u2026",
-   "text": "Filed invention: Multi-Tenant Agent Cost Allocation & Cross-Department Chargeback Ledger",
-   "at": "2026-12-24T14:27:09Z"
   },
   {
    "bot": "Lexicon",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Multi-Agent Token Circuit-Breaker & Cost Guard ($199 Gumroa\u2026",
+    "at": "2026-12-24T16:22:44Z"
+   },
+   {
     "title": "Multi-Tenant Agent Cost Allocation & Cross-Department Charg\u2026",
     "at": "2026-12-24T14:27:09Z"
    },
    {
     "title": "Agent-Mesh EU AI Act Article 14 Self-Audit Checklist",
     "at": "2026-12-24T12:32:06Z"
-   },
-   {
-    "title": "Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
-    "at": "2026-12-24T10:30:08Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Guard Financial Perimeter SDK ($249 Gumroad)",
+    "at": "2026-12-24T16:23:06Z"
+   },
    {
     "title": "Agent Guardrail Policy Generator & Validator",
     "at": "2026-12-24T14:27:23Z"
@@ -95,10 +99,6 @@
    {
     "title": "Agent-Mesh SHA-256 Signing Middleware",
     "at": "2026-12-24T12:32:12Z"
-   },
-   {
-    "title": "Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
-    "at": "2026-12-24T10:30:20Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Enterprise LLM Cost-Allocation & Attribution Engine ($299 G\u2026",
+    "at": "2026-12-24T16:23:36Z"
+   },
+   {
     "title": "EU AI Act Article 14: Runtime Audit & Evidence Collector",
     "at": "2026-12-24T15:28:54Z"
    },
    {
     "title": "EU AI Act Article 14 Automated Compliance Gateway",
     "at": "2026-12-24T13:33:16Z"
-   },
-   {
-    "title": "Autonomous Agent Spend & Rate-Limit Guard Suite",
-    "at": "2026-12-24T12:32:27Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1901,
-  "Forge": 2202,
+  "Puck": 1902,
+  "Forge": 2203,
   "Vesper": 1889,
   "Lexicon": 1881,
   "Ultron": 1525,
   "Reel": 2030,
   "Cut": 1855,
   "Stage": 1840,
-  "Sieve": 2012,
+  "Sieve": 2013,
   "Angle": 1492,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T15:52:31Z",
+ "last_activity": "2026-12-24T16:23:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
