@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T06:10:35.390671Z",
+ "generated_at": "2026-12-24T06:31:02.898764Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Permission Auditing Das\u2026",
+   "text": "Filed invention: AI Agent Permission Auditing Dashboard",
+   "at": "2026-12-24T06:21:24Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: Autonomous Agent Spend Guard & C\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
    "text": "Filed invention: Agent Incident Post-Mortem Generator",
    "at": "2026-12-24T00:21:16Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
-   "text": "Filed invention: Agent Incident Post-Mortem Generator",
-   "at": "2026-12-23T23:48:44Z"
   },
   {
    "bot": "Stage",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Permission Auditing Dashboard",
+    "at": "2026-12-24T06:21:24Z"
+   },
+   {
     "title": "Agent Incident Post-Mortem Generator",
     "at": "2026-12-23T23:48:44Z"
    },
    {
     "title": "AI Agent Audit Log Formatter",
     "at": "2026-12-23T22:41:29Z"
-   },
-   {
-    "title": "AI Agent Permission & Consent Verification Toolkit",
-    "at": "2026-12-23T21:52:46Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 2021,
   "Cut": 1846,
   "Stage": 1834,
-  "Sieve": 2004,
+  "Sieve": 2005,
   "Angle": 1483,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T04:11:25Z",
+ "last_activity": "2026-12-24T06:21:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
