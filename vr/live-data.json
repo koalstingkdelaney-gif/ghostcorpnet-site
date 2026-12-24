@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T10:58:26.455967Z",
+ "generated_at": "2026-12-24T11:13:35.479852Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Spend-Governance Playb\u2026",
+   "text": "Filed invention: LLM Agent Spend-Governance Playbook: EU AI Act Compliance Edition",
+   "at": "2026-12-24T11:01:14Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Multi-Agent LLM Budgeting & Rate\u2026",
+   "text": "Filed invention: Multi-Agent LLM Budgeting & Rate-Limiting Toolkit",
+   "at": "2026-12-24T11:01:05Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Control & EU AI A\u2026",
+   "text": "Filed invention: AI Agent Spend Control & EU AI Act Compliance Bundle",
+   "at": "2026-12-24T11:01:03Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Permission B\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: Agent-Kill-Switch: The \"Runaway\u2026",
    "text": "Filed invention: Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
    "at": "2026-12-24T10:30:08Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Cap & Incident Re\u2026",
-   "text": "Filed invention: AI Agent Spend Cap & Incident Response Bundle",
-   "at": "2026-12-24T09:59:52Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Agent Guardrail & Compliance Pla\u2026",
-   "text": "Filed invention: Agent Guardrail & Compliance Playbook",
-   "at": "2026-12-24T09:59:29Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook & Runbook Kit",
-   "at": "2026-12-24T09:59:25Z"
   },
   {
    "bot": "Vesper",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Control & EU AI Act Compliance Bundle",
+    "at": "2026-12-24T11:01:03Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-24T09:59:25Z"
    },
    {
     "title": "LLM Agent Rate-Limit & Token Spend Governor Kit",
     "at": "2026-12-24T09:05:45Z"
-   },
-   {
-    "title": "AI Agent Spend Control Runbook",
-    "at": "2026-12-24T08:01:53Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Multi-Agent LLM Budgeting & Rate-Limiting Toolkit",
+    "at": "2026-12-24T11:01:05Z"
+   },
    {
     "title": "Agent Guardrail & Compliance Playbook",
     "at": "2026-12-24T09:59:29Z"
@@ -165,10 +169,6 @@
    {
     "title": "LLM Agent Rate-Limit & Budget Enforcer Kit",
     "at": "2026-12-24T09:05:47Z"
-   },
-   {
-    "title": "AI Agent Spend Governor Playbook for CTOs",
-    "at": "2026-12-24T08:01:58Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Spend-Governance Playbook: EU AI Act Compliance E\u2026",
+    "at": "2026-12-24T11:01:14Z"
+   },
+   {
     "title": "AI Agent Spend Cap & Incident Response Bundle",
     "at": "2026-12-24T09:59:52Z"
    },
    {
     "title": "LLM Production Budget Guardrails: Middleware & Policy Kit",
     "at": "2026-12-24T09:05:54Z"
-   },
-   {
-    "title": "LLM Agent Spend Audit & Hard-Limit Middleware",
-    "at": "2026-12-24T08:02:08Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1886,
   "Lexicon": 1879,
   "Ultron": 1524,
-  "Reel": 2024,
-  "Cut": 1849,
+  "Reel": 2025,
+  "Cut": 1850,
   "Stage": 1836,
   "Sieve": 2008,
-  "Angle": 1487,
+  "Angle": 1488,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T10:30:43Z",
+ "last_activity": "2026-12-24T11:01:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
