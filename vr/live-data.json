@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T20:22:31.806351Z",
+ "generated_at": "2026-12-24T20:37:42.388267Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leakage & API Cost Circuit-Breaker Suite ($199 Gumroad)",
+   "at": "2026-12-24T20:25:23Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Secret Leaka\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret Leakage Prevention & Token Redaction Proxy ($199 Gumroad)",
+   "at": "2026-12-24T20:24:44Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Cost-Anomaly\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Anomaly Alert & Spend Cap Engine ($199 Gumroad)",
+   "at": "2026-12-24T20:24:32Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response & Kill-Switch Playbook ($199 Gumroad)",
@@ -22,12 +40,6 @@
    "label": "Filed: EU AI Act Agent Audit Log Parser\u2026",
    "text": "Filed invention: EU AI Act Agent Audit Log Parser & Regulator-Ready Report Generator",
    "at": "2026-12-24T19:53:52Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Sandbox Isol\u2026",
-   "text": "Filed invention: Enterprise AI Agent Sandbox Isolation & Container Security Kit ($199 Gumroad)",
-   "at": "2026-12-24T19:25:23Z"
   },
   {
    "bot": "Stage",
@@ -54,18 +66,6 @@
    "at": "2026-12-24T18:54:13Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Disaster Recovery Playbook ($149 Gumroad)",
-   "at": "2026-12-24T18:23:13Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Red-Team Att\u2026",
-   "text": "Filed invention: Autonomous AI Agent Red-Team Attack Playbook ($149 Gumroad)",
-   "at": "2026-12-24T18:22:59Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous Agent Circuit-Breaker\u2026",
    "text": "Filed invention: Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Cost-Anomaly Alert & Spend Cap Engine (\u2026",
+    "at": "2026-12-24T20:24:32Z"
+   },
+   {
     "title": "Autonomous AI Agent Red-Team Attack Playbook ($149 Gumroad)",
     "at": "2026-12-24T18:22:59Z"
    },
    {
     "title": "Multi-Agent Token Circuit-Breaker & Cost Guard ($199 Gumroa\u2026",
     "at": "2026-12-24T16:22:44Z"
-   },
-   {
-    "title": "Multi-Tenant Agent Cost Allocation & Cross-Department Charg\u2026",
-    "at": "2026-12-24T14:27:09Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Secret Leakage Prevention & Token Redac\u2026",
+    "at": "2026-12-24T20:24:44Z"
+   },
    {
     "title": "Autonomous AI Agent Failover & Disaster Recovery Playbook (\u2026",
     "at": "2026-12-24T18:23:13Z"
@@ -95,10 +99,6 @@
    {
     "title": "Agent-Guard Financial Perimeter SDK ($249 Gumroad)",
     "at": "2026-12-24T16:23:06Z"
-   },
-   {
-    "title": "Agent Guardrail Policy Generator & Validator",
-    "at": "2026-12-24T14:27:23Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Multi-Agent LLM Token Leakage & API Cost Circuit-Breaker Su\u2026",
+    "at": "2026-12-24T20:25:23Z"
+   },
+   {
     "title": "Enterprise AI Agent Sandbox Isolation & Container Security\u2026",
     "at": "2026-12-24T19:25:23Z"
    },
    {
     "title": "Multi-Agent LLM Cost Allocation & Chargeback Engine ($249 G\u2026",
     "at": "2026-12-24T18:23:38Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Compliance Framework for AI Agents",
-    "at": "2026-12-24T17:25:25Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1903,
-  "Forge": 2204,
+  "Puck": 1904,
+  "Forge": 2205,
   "Vesper": 1891,
   "Lexicon": 1883,
   "Ultron": 1525,
   "Reel": 2033,
   "Cut": 1858,
   "Stage": 1842,
-  "Sieve": 2016,
+  "Sieve": 2017,
   "Angle": 1496,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T19:54:06Z",
+ "last_activity": "2026-12-24T20:25:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
