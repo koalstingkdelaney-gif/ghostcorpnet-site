@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T02:50:45.666013Z",
+ "generated_at": "2026-12-24T03:05:54.616974Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Permission Audit Pack",
+   "text": "Filed invention: Agent Permission Audit Pack",
+   "at": "2026-12-24T03:01:57Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Permission Auditing Too\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Spend Control Dashboard",
    "text": "Filed invention: AI Spend Control Dashboard",
    "at": "2026-12-23T23:12:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
-   "at": "2026-12-23T22:40:07Z"
   },
   {
    "bot": "Lexicon",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Permission Audit Pack",
+    "at": "2026-12-24T03:01:57Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Bundle",
     "at": "2026-12-23T22:40:07Z"
    },
    {
     "title": "AI Incident Response Playbook Pack",
     "at": "2026-12-23T20:47:59Z"
-   },
-   {
-    "title": "EU AI Act Compliance Documentation Generator",
-    "at": "2026-12-23T18:43:35Z"
    }
   ],
   "Lexicon": [
@@ -245,7 +245,7 @@
  "totals": {
   "Puck": 1896,
   "Forge": 2197,
-  "Vesper": 1883,
+  "Vesper": 1884,
   "Lexicon": 1876,
   "Ultron": 1524,
   "Reel": 2021,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T01:52:36Z",
+ "last_activity": "2026-12-24T03:01:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
