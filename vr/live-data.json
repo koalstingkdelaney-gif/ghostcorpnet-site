@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T11:59:05.428696Z",
+ "generated_at": "2026-12-24T12:15:19.433293Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Cryptographic A\u2026",
+   "text": "Filed invention: Autonomous Agent Cryptographic Audit-Log Module",
+   "at": "2026-12-24T12:01:57Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Audit-Trail Depl\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit-Trail Deployment Kit",
+   "at": "2026-12-24T12:01:38Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent EU AI Act Compl\u2026",
+   "text": "Filed invention: Autonomous Agent EU AI Act Compliance Documentation Kit",
+   "at": "2026-12-24T12:01:30Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Audit-Trail & C\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: EU AI Act Compliance Risk-Scanner",
    "text": "Filed invention: EU AI Act Compliance Risk-Scanner",
    "at": "2026-12-24T11:31:27Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Spend-Governance Playb\u2026",
-   "text": "Filed invention: LLM Agent Spend-Governance Playbook: EU AI Act Compliance Edition",
-   "at": "2026-12-24T11:01:14Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Multi-Agent LLM Budgeting & Rate\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budgeting & Rate-Limiting Toolkit",
-   "at": "2026-12-24T11:01:05Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Control & EU AI A\u2026",
-   "text": "Filed invention: AI Agent Spend Control & EU AI Act Compliance Bundle",
-   "at": "2026-12-24T11:01:03Z"
   },
   {
    "bot": "Forge",
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent EU AI Act Compliance Documentation Kit",
+    "at": "2026-12-24T12:01:30Z"
+   },
+   {
     "title": "AI Agent Spend Control & EU AI Act Compliance Bundle",
     "at": "2026-12-24T11:01:03Z"
    },
    {
     "title": "AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-24T09:59:25Z"
-   },
-   {
-    "title": "LLM Agent Rate-Limit & Token Spend Governor Kit",
-    "at": "2026-12-24T09:05:45Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Agent Audit-Trail Deployment Kit",
+    "at": "2026-12-24T12:01:38Z"
+   },
    {
     "title": "Multi-Agent LLM Budgeting & Rate-Limiting Toolkit",
     "at": "2026-12-24T11:01:05Z"
@@ -159,10 +163,6 @@
    {
     "title": "Agent Guardrail & Compliance Playbook",
     "at": "2026-12-24T09:59:29Z"
-   },
-   {
-    "title": "LLM Agent Rate-Limit & Budget Enforcer Kit",
-    "at": "2026-12-24T09:05:47Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Cryptographic Audit-Log Module",
+    "at": "2026-12-24T12:01:57Z"
+   },
+   {
     "title": "LLM Agent Spend-Governance Playbook: EU AI Act Compliance E\u2026",
     "at": "2026-12-24T11:01:14Z"
    },
    {
     "title": "AI Agent Spend Cap & Incident Response Bundle",
     "at": "2026-12-24T09:59:52Z"
-   },
-   {
-    "title": "LLM Production Budget Guardrails: Middleware & Policy Kit",
-    "at": "2026-12-24T09:05:54Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1887,
   "Lexicon": 1880,
   "Ultron": 1524,
-  "Reel": 2025,
-  "Cut": 1850,
+  "Reel": 2026,
+  "Cut": 1851,
   "Stage": 1837,
   "Sieve": 2009,
-  "Angle": 1488,
+  "Angle": 1489,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T11:31:43Z",
+ "last_activity": "2026-12-24T12:01:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
