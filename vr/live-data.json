@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T04:06:28.636372Z",
+ "generated_at": "2026-12-24T04:24:29.583519Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Spend Guard & C\u2026",
+   "text": "Filed invention: Autonomous Agent Spend Guard & Circuit Breaker Kit",
+   "at": "2026-12-24T04:11:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Kit",
+   "text": "Filed invention: AI Agent Incident Response Kit",
+   "at": "2026-12-24T04:10:34Z"
+  },
+  {
    "bot": "Vesper",
    "label": "Filed: Agent Permission Audit Pack",
    "text": "Filed invention: Agent Permission Audit Pack",
    "at": "2026-12-24T03:01:57Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Permission Auditing Too\u2026",
-   "text": "Filed invention: AI Agent Permission Auditing Toolkit",
-   "at": "2026-12-24T01:52:36Z"
   },
   {
    "bot": "Reel",
@@ -40,12 +46,6 @@
    "label": "Filed: Agent Spend Control Dashboard",
    "text": "Filed invention: Agent Spend Control Dashboard",
    "at": "2026-12-23T23:48:42Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Incident Post-Mortem Gener\u2026",
-   "text": "Filed invention: Agent Incident Post-Mortem Generator",
-   "at": "2026-12-23T23:44:37Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Kit",
+    "at": "2026-12-24T04:10:34Z"
+   },
+   {
     "title": "Agent Incident Post-Mortem Generator",
     "at": "2026-12-23T23:44:37Z"
    },
    {
     "title": "Multi-Agent API Cost Leak Auditor & Alerting Template",
     "at": "2026-12-23T19:46:03Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
-    "at": "2026-12-23T18:43:06Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Spend Guard & Circuit Breaker Kit",
+    "at": "2026-12-24T04:11:25Z"
+   },
    {
     "title": "AI Agent Permission Auditing Toolkit",
     "at": "2026-12-24T01:52:36Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Spend Control Dashboard",
     "at": "2026-12-23T22:39:45Z"
-   },
-   {
-    "title": "AI Incident Response Playbook Pack",
-    "at": "2026-12-23T21:51:53Z"
    }
   ],
   "Vesper": [
@@ -243,8 +243,8 @@
   ]
  },
  "totals": {
-  "Puck": 1896,
-  "Forge": 2197,
+  "Puck": 1897,
+  "Forge": 2198,
   "Vesper": 1884,
   "Lexicon": 1876,
   "Ultron": 1524,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T03:01:57Z",
+ "last_activity": "2026-12-24T04:11:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
