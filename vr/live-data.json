@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T15:41:00.567700Z",
+ "generated_at": "2026-12-24T16:05:01.332324Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Kill-Switch & C\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Circuit-Breaker Kit ($199 Gumroad)",
+   "at": "2026-12-24T15:52:31Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 14 Runtime Aud\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Runtime Audit Kit",
+   "at": "2026-12-24T15:51:45Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 14 Runtime Aud\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Runtime Audit Kit ($149 Gumroad)",
+   "at": "2026-12-24T15:51:36Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 14: Runtime Au\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
    "at": "2026-12-24T15:28:44Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Runtime Aud\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Runtime Audit Kit",
-   "at": "2026-12-24T14:58:20Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 14: Automated\u2026",
-   "text": "Filed invention: EU AI Act Article 14: Automated Logging & Evidence Collector",
-   "at": "2026-12-24T14:58:10Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 14 Audit & Com\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Audit & Compliance Kit",
-   "at": "2026-12-24T14:58:08Z"
   },
   {
    "bot": "Forge",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 14 Runtime Audit Kit ($149 Gumroad)",
+    "at": "2026-12-24T15:51:36Z"
+   },
+   {
     "title": "EU AI Act Article 14 Audit & Compliance Kit",
     "at": "2026-12-24T14:58:08Z"
    },
    {
     "title": "EU AI Act Article 14 Automated Compliance Gateway SDK",
     "at": "2026-12-24T13:56:21Z"
-   },
-   {
-    "title": "Autonomous Agent Token Spend & Rate-Limit Enforcement Middl\u2026",
-    "at": "2026-12-24T13:02:43Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Article 14 Runtime Audit Kit",
+    "at": "2026-12-24T15:51:45Z"
+   },
    {
     "title": "EU AI Act Article 14: Automated Logging & Evidence Collector",
     "at": "2026-12-24T14:58:10Z"
@@ -165,10 +169,6 @@
    {
     "title": "EU AI Act Article 14 Agentic Compliance Gateway SDK",
     "at": "2026-12-24T13:56:28Z"
-   },
-   {
-    "title": "Autonomous Agent Incident-Response Runbook & Playbook Kit",
-    "at": "2026-12-24T13:02:45Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Kill-Switch & Circuit-Breaker Kit ($199 Gu\u2026",
+    "at": "2026-12-24T15:52:31Z"
+   },
+   {
     "title": "EU AI Act Article 14 Runtime Audit Kit",
     "at": "2026-12-24T14:58:20Z"
    },
    {
     "title": "EU AI Act Article 14 Compliance Playbook & Audit Checklist",
     "at": "2026-12-24T13:56:39Z"
-   },
-   {
-    "title": "Autonomous Agent Cryptographic Audit-Log Module",
-    "at": "2026-12-24T12:01:57Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1889,
   "Lexicon": 1881,
   "Ultron": 1525,
-  "Reel": 2029,
-  "Cut": 1854,
+  "Reel": 2030,
+  "Cut": 1855,
   "Stage": 1840,
   "Sieve": 2012,
-  "Angle": 1491,
+  "Angle": 1492,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T15:28:54Z",
+ "last_activity": "2026-12-24T15:52:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
