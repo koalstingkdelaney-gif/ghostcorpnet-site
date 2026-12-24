@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T09:04:05.438872Z",
+ "generated_at": "2026-12-24T09:19:11.891556Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Production Budget Guardrails\u2026",
+   "text": "Filed invention: LLM Production Budget Guardrails: Middleware & Policy Kit",
+   "at": "2026-12-24T09:05:54Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Rate-Limit & Budget En\u2026",
+   "text": "Filed invention: LLM Agent Rate-Limit & Budget Enforcer Kit",
+   "at": "2026-12-24T09:05:47Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Rate-Limit & Token Spe\u2026",
+   "text": "Filed invention: LLM Agent Rate-Limit & Token Spend Governor Kit",
+   "at": "2026-12-24T09:05:45Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Production Incident Re\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: LLM Agent EU AI Act Risk-Level C\u2026",
    "text": "Filed invention: LLM Agent EU AI Act Risk-Level Calculator",
    "at": "2026-12-24T08:34:50Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Spend Audit & Hard-Lim\u2026",
-   "text": "Filed invention: LLM Agent Spend Audit & Hard-Limit Middleware",
-   "at": "2026-12-24T08:02:08Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend Governor Playbook\u2026",
-   "text": "Filed invention: AI Agent Spend Governor Playbook for CTOs",
-   "at": "2026-12-24T08:01:58Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Control Runbook",
-   "text": "Filed invention: AI Agent Spend Control Runbook",
-   "at": "2026-12-24T08:01:53Z"
   },
   {
    "bot": "Vesper",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Rate-Limit & Token Spend Governor Kit",
+    "at": "2026-12-24T09:05:45Z"
+   },
+   {
     "title": "AI Agent Spend Control Runbook",
     "at": "2026-12-24T08:01:53Z"
    },
    {
     "title": "Agent Incident Post-Mortem Generator",
     "at": "2026-12-24T00:21:16Z"
-   },
-   {
-    "title": "Agent Spend Control Dashboard",
-    "at": "2026-12-23T23:12:30Z"
    }
   ],
   "Cut": [
+   {
+    "title": "LLM Agent Rate-Limit & Budget Enforcer Kit",
+    "at": "2026-12-24T09:05:47Z"
+   },
    {
     "title": "AI Agent Spend Governor Playbook for CTOs",
     "at": "2026-12-24T08:01:58Z"
@@ -165,10 +169,6 @@
    {
     "title": "AI Spend Control Dashboard",
     "at": "2026-12-23T23:12:57Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch & Circuit Breaker Toolkit",
-    "at": "2026-12-23T22:08:06Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Production Budget Guardrails: Middleware & Policy Kit",
+    "at": "2026-12-24T09:05:54Z"
+   },
+   {
     "title": "LLM Agent Spend Audit & Hard-Limit Middleware",
     "at": "2026-12-24T08:02:08Z"
    },
    {
     "title": "EU AI Act Compliance Audit Pack for Engineering Leads",
     "at": "2026-12-24T06:56:29Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
-    "at": "2026-12-23T19:14:51Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1885,
   "Lexicon": 1877,
   "Ultron": 1524,
-  "Reel": 2022,
-  "Cut": 1847,
+  "Reel": 2023,
+  "Cut": 1848,
   "Stage": 1834,
   "Sieve": 2006,
-  "Angle": 1485,
+  "Angle": 1486,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T08:35:17Z",
+ "last_activity": "2026-12-24T09:05:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
