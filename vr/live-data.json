@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T13:46:09.370490Z",
+ "generated_at": "2026-12-24T14:09:48.023478Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Compliance Playbook & Audit Checklist",
+   "at": "2026-12-24T13:56:39Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 14 Agentic Com\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Agentic Compliance Gateway SDK",
+   "at": "2026-12-24T13:56:28Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 14 Automated C\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Automated Compliance Gateway SDK",
+   "at": "2026-12-24T13:56:21Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 14 Automated C\u2026",
@@ -36,18 +54,6 @@
    "at": "2026-12-24T13:33:01Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response Runbook & Playbook Kit",
-   "at": "2026-12-24T13:02:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Token Spend & R\u2026",
-   "text": "Filed invention: Autonomous Agent Token Spend & Rate-Limit Enforcement Middleware",
-   "at": "2026-12-24T13:02:43Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous Agent Circuit-Breaker\u2026",
    "text": "Filed invention: Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
@@ -64,12 +70,6 @@
    "label": "Filed: Agent-Mesh EU AI Act Article 14\u2026",
    "text": "Filed invention: Agent-Mesh EU AI Act Article 14 Self-Audit Checklist",
    "at": "2026-12-24T12:32:06Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Cryptographic A\u2026",
-   "text": "Filed invention: Autonomous Agent Cryptographic Audit-Log Module",
-   "at": "2026-12-24T12:01:57Z"
   }
  ],
  "outputs": {
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 14 Automated Compliance Gateway SDK",
+    "at": "2026-12-24T13:56:21Z"
+   },
+   {
     "title": "Autonomous Agent Token Spend & Rate-Limit Enforcement Middl\u2026",
     "at": "2026-12-24T13:02:43Z"
    },
    {
     "title": "Autonomous Agent EU AI Act Compliance Documentation Kit",
     "at": "2026-12-24T12:01:30Z"
-   },
-   {
-    "title": "AI Agent Spend Control & EU AI Act Compliance Bundle",
-    "at": "2026-12-24T11:01:03Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Article 14 Agentic Compliance Gateway SDK",
+    "at": "2026-12-24T13:56:28Z"
+   },
    {
     "title": "Autonomous Agent Incident-Response Runbook & Playbook Kit",
     "at": "2026-12-24T13:02:45Z"
@@ -165,10 +169,6 @@
    {
     "title": "EU AI Act Agent Audit-Trail Deployment Kit",
     "at": "2026-12-24T12:01:38Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budgeting & Rate-Limiting Toolkit",
-    "at": "2026-12-24T11:01:05Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Compliance Playbook & Audit Checklist",
+    "at": "2026-12-24T13:56:39Z"
+   },
+   {
     "title": "Autonomous Agent Cryptographic Audit-Log Module",
     "at": "2026-12-24T12:01:57Z"
    },
    {
     "title": "LLM Agent Spend-Governance Playbook: EU AI Act Compliance E\u2026",
     "at": "2026-12-24T11:01:14Z"
-   },
-   {
-    "title": "AI Agent Spend Cap & Incident Response Bundle",
-    "at": "2026-12-24T09:59:52Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1888,
   "Lexicon": 1881,
   "Ultron": 1525,
-  "Reel": 2027,
-  "Cut": 1852,
+  "Reel": 2028,
+  "Cut": 1853,
   "Stage": 1838,
   "Sieve": 2011,
-  "Angle": 1489,
+  "Angle": 1490,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T13:33:16Z",
+ "last_activity": "2026-12-24T13:56:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
