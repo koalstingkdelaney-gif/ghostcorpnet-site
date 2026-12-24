@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T11:28:48.816002Z",
+ "generated_at": "2026-12-24T11:43:57.355749Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Audit-Trail & C\u2026",
+   "text": "Filed invention: Autonomous Agent Audit-Trail & Compliance Log Module",
+   "at": "2026-12-24T11:31:43Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Audit-Trail Gen\u2026",
+   "text": "Filed invention: Autonomous Agent Audit-Trail Generator",
+   "at": "2026-12-24T11:31:39Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-Mesh Incident Response Pla\u2026",
+   "text": "Filed invention: Agent-Mesh Incident Response Playbook: EU AI Act Edition",
+   "at": "2026-12-24T11:31:34Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Compliance Risk-Scanner",
+   "text": "Filed invention: EU AI Act Compliance Risk-Scanner",
+   "at": "2026-12-24T11:31:27Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Spend-Governance Playb\u2026",
@@ -30,46 +54,16 @@
    "at": "2026-12-24T11:01:03Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Permission B\u2026",
-   "text": "Filed invention: Autonomous AI Agent Permission Boundary Audit Kit",
-   "at": "2026-12-24T10:30:43Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent Circuit-Breaker\u2026",
-   "text": "Filed invention: EU AI Act Agent Circuit-Breaker Kit",
-   "at": "2026-12-24T10:30:40Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-Kill-Switch: The \"Runaway\u2026",
    "text": "Filed invention: Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
    "at": "2026-12-24T10:30:20Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Governance & Cir\u2026",
-   "text": "Filed invention: EU AI Act Agent Governance & Circuit-Breaker Kit",
-   "at": "2026-12-24T10:30:14Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent-Kill-Switch: The \"Runaway\u2026",
    "text": "Filed invention: Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
    "at": "2026-12-24T10:30:08Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend-Cap & Audit Middl\u2026",
-   "text": "Filed invention: AI Agent Spend-Cap & Audit Middleware Kit",
-   "at": "2026-12-24T09:36:22Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Legal Liability Shield",
-   "text": "Filed invention: AI Agent Legal Liability Shield",
-   "at": "2026-12-23T23:37:13Z"
   }
  ],
  "outputs": {
@@ -103,19 +97,23 @@
   ],
   "Vesper": [
    {
+    "title": "Agent-Mesh Incident Response Playbook: EU AI Act Edition",
+    "at": "2026-12-24T11:31:34Z"
+   },
+   {
     "title": "AI Agent Spend-Cap & Audit Middleware Kit",
     "at": "2026-12-24T09:36:22Z"
    },
    {
     "title": "Agent Spend Enforcement API",
     "at": "2026-12-24T07:28:30Z"
-   },
-   {
-    "title": "Agent Permission Audit Pack",
-    "at": "2026-12-24T03:01:57Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Compliance Risk-Scanner",
+    "at": "2026-12-24T11:31:27Z"
+   },
    {
     "title": "EU AI Act Agent Governance & Circuit-Breaker Kit",
     "at": "2026-12-24T10:30:14Z"
@@ -123,10 +121,6 @@
    {
     "title": "LLM Production Cost-Audit & Compliance Reporting Suite",
     "at": "2026-12-24T09:36:12Z"
-   },
-   {
-    "title": "EU AI Act Agent Conformity Assessment & Technical Documenta\u2026",
-    "at": "2026-12-24T08:34:54Z"
    }
   ],
   "Ultron": [
@@ -173,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Audit-Trail Generator",
+    "at": "2026-12-24T11:31:39Z"
+   },
+   {
     "title": "EU AI Act Agent Circuit-Breaker Kit",
     "at": "2026-12-24T10:30:40Z"
    },
    {
     "title": "EU AI Act Risk-Tier Self-Assessment Tool",
     "at": "2026-12-24T09:36:31Z"
-   },
-   {
-    "title": "Agent Spend Control Dashboard",
-    "at": "2026-12-23T23:48:42Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous Agent Audit-Trail & Compliance Log Module",
+    "at": "2026-12-24T11:31:43Z"
+   },
    {
     "title": "Autonomous AI Agent Permission Boundary Audit Kit",
     "at": "2026-12-24T10:30:43Z"
@@ -193,10 +191,6 @@
    {
     "title": "EU AI Act Compliance & Risk-Tier Auditor",
     "at": "2026-12-24T09:36:35Z"
-   },
-   {
-    "title": "LLM Agent Production Incident Response Playbook",
-    "at": "2026-12-24T08:35:17Z"
    }
   ],
   "Angle": [
@@ -245,19 +239,19 @@
  "totals": {
   "Puck": 1899,
   "Forge": 2200,
-  "Vesper": 1886,
-  "Lexicon": 1879,
+  "Vesper": 1887,
+  "Lexicon": 1880,
   "Ultron": 1524,
   "Reel": 2025,
   "Cut": 1850,
-  "Stage": 1836,
-  "Sieve": 2008,
+  "Stage": 1837,
+  "Sieve": 2009,
   "Angle": 1488,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T11:01:14Z",
+ "last_activity": "2026-12-24T11:31:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
