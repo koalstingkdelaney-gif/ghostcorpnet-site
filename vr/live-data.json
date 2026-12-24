@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T12:30:26.830513Z",
+ "generated_at": "2026-12-24T12:45:34.389586Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Spend & Rate-Li\u2026",
+   "text": "Filed invention: Autonomous Agent Spend & Rate-Limit Guard Suite",
+   "at": "2026-12-24T12:32:27Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Mesh SHA-256 Signing Middl\u2026",
+   "text": "Filed invention: Agent-Mesh SHA-256 Signing Middleware",
+   "at": "2026-12-24T12:32:12Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Mesh EU AI Act Article 14\u2026",
+   "text": "Filed invention: Agent-Mesh EU AI Act Article 14 Self-Audit Checklist",
+   "at": "2026-12-24T12:32:06Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Cryptographic A\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-24T12:01:30Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Audit-Trail & C\u2026",
-   "text": "Filed invention: Autonomous Agent Audit-Trail & Compliance Log Module",
-   "at": "2026-12-24T11:31:43Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Audit-Trail Gen\u2026",
    "text": "Filed invention: Autonomous Agent Audit-Trail Generator",
@@ -52,22 +64,14 @@
    "label": "Filed: EU AI Act Compliance Risk-Scanner",
    "text": "Filed invention: EU AI Act Compliance Risk-Scanner",
    "at": "2026-12-24T11:31:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Kill-Switch: The \"Runaway\u2026",
-   "text": "Filed invention: Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
-   "at": "2026-12-24T10:30:20Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Kill-Switch: The \"Runaway\u2026",
-   "text": "Filed invention: Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
-   "at": "2026-12-24T10:30:08Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-Mesh EU AI Act Article 14 Self-Audit Checklist",
+    "at": "2026-12-24T12:32:06Z"
+   },
    {
     "title": "Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
     "at": "2026-12-24T10:30:08Z"
@@ -75,13 +79,13 @@
    {
     "title": "LLM Agent EU AI Act Risk-Level Calculator",
     "at": "2026-12-24T08:34:50Z"
-   },
-   {
-    "title": "AI Agent Incident Response Kit",
-    "at": "2026-12-24T04:10:34Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Mesh SHA-256 Signing Middleware",
+    "at": "2026-12-24T12:32:12Z"
+   },
    {
     "title": "Agent-Kill-Switch: The \"Runaway Loop\" Emergency Protocol",
     "at": "2026-12-24T10:30:20Z"
@@ -89,10 +93,6 @@
    {
     "title": "LLM Agent Incident Response & Recovery Playbook",
     "at": "2026-12-24T08:34:57Z"
-   },
-   {
-    "title": "Autonomous Agent Spend Guard & Circuit Breaker Kit",
-    "at": "2026-12-24T04:11:25Z"
    }
   ],
   "Vesper": [
@@ -181,16 +181,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent Spend & Rate-Limit Guard Suite",
+    "at": "2026-12-24T12:32:27Z"
+   },
+   {
     "title": "Autonomous Agent Audit-Trail & Compliance Log Module",
     "at": "2026-12-24T11:31:43Z"
    },
    {
     "title": "Autonomous AI Agent Permission Boundary Audit Kit",
     "at": "2026-12-24T10:30:43Z"
-   },
-   {
-    "title": "EU AI Act Compliance & Risk-Tier Auditor",
-    "at": "2026-12-24T09:36:35Z"
    }
   ],
   "Angle": [
@@ -237,21 +237,21 @@
   ]
  },
  "totals": {
-  "Puck": 1899,
-  "Forge": 2200,
+  "Puck": 1900,
+  "Forge": 2201,
   "Vesper": 1887,
   "Lexicon": 1880,
   "Ultron": 1524,
   "Reel": 2026,
   "Cut": 1851,
   "Stage": 1837,
-  "Sieve": 2009,
+  "Sieve": 2010,
   "Angle": 1489,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T12:01:57Z",
+ "last_activity": "2026-12-24T12:32:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
