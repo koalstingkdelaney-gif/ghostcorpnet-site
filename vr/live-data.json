@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T14:55:25.039628Z",
+ "generated_at": "2026-12-24T15:10:44.453310Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 14 Runtime Aud\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Runtime Audit Kit",
+   "at": "2026-12-24T14:58:20Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 14: Automated\u2026",
+   "text": "Filed invention: EU AI Act Article 14: Automated Logging & Evidence Collector",
+   "at": "2026-12-24T14:58:10Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 14 Audit & Com\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Audit & Compliance Kit",
+   "at": "2026-12-24T14:58:08Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Article 14: Agentic Au\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: Multi-Tenant Agent Cost Allocati\u2026",
    "text": "Filed invention: Multi-Tenant Agent Cost Allocation & Cross-Department Chargeback Ledger",
    "at": "2026-12-24T14:27:09Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 14 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Compliance Playbook & Audit Checklist",
-   "at": "2026-12-24T13:56:39Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Article 14 Agentic Com\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Agentic Compliance Gateway SDK",
-   "at": "2026-12-24T13:56:28Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 14 Automated C\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Automated Compliance Gateway SDK",
-   "at": "2026-12-24T13:56:21Z"
   },
   {
    "bot": "Sieve",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 14 Audit & Compliance Kit",
+    "at": "2026-12-24T14:58:08Z"
+   },
+   {
     "title": "EU AI Act Article 14 Automated Compliance Gateway SDK",
     "at": "2026-12-24T13:56:21Z"
    },
    {
     "title": "Autonomous Agent Token Spend & Rate-Limit Enforcement Middl\u2026",
     "at": "2026-12-24T13:02:43Z"
-   },
-   {
-    "title": "Autonomous Agent EU AI Act Compliance Documentation Kit",
-    "at": "2026-12-24T12:01:30Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Article 14: Automated Logging & Evidence Collector",
+    "at": "2026-12-24T14:58:10Z"
+   },
    {
     "title": "EU AI Act Article 14 Agentic Compliance Gateway SDK",
     "at": "2026-12-24T13:56:28Z"
@@ -165,10 +169,6 @@
    {
     "title": "Autonomous Agent Incident-Response Runbook & Playbook Kit",
     "at": "2026-12-24T13:02:45Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit-Trail Deployment Kit",
-    "at": "2026-12-24T12:01:38Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 14 Runtime Audit Kit",
+    "at": "2026-12-24T14:58:20Z"
+   },
+   {
     "title": "EU AI Act Article 14 Compliance Playbook & Audit Checklist",
     "at": "2026-12-24T13:56:39Z"
    },
    {
     "title": "Autonomous Agent Cryptographic Audit-Log Module",
     "at": "2026-12-24T12:01:57Z"
-   },
-   {
-    "title": "LLM Agent Spend-Governance Playbook: EU AI Act Compliance E\u2026",
-    "at": "2026-12-24T11:01:14Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1888,
   "Lexicon": 1881,
   "Ultron": 1525,
-  "Reel": 2028,
-  "Cut": 1853,
+  "Reel": 2029,
+  "Cut": 1854,
   "Stage": 1839,
   "Sieve": 2011,
-  "Angle": 1490,
+  "Angle": 1491,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T14:27:39Z",
+ "last_activity": "2026-12-24T14:58:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
