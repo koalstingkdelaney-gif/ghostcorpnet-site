@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T06:46:11.658408Z",
+ "generated_at": "2026-12-24T07:01:20.662447Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Compliance Audit Pack\u2026",
+   "text": "Filed invention: EU AI Act Compliance Audit Pack for Engineering Leads",
+   "at": "2026-12-24T06:56:29Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Permission Auditing Das\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Spend Control Dashboard",
    "text": "Filed invention: AI Spend Control Dashboard",
    "at": "2026-12-23T22:38:55Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook",
-   "at": "2026-12-23T19:14:51Z"
   }
  ],
  "outputs": {
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Compliance Audit Pack for Engineering Leads",
+    "at": "2026-12-24T06:56:29Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
     "at": "2026-12-23T19:14:51Z"
    },
    {
     "title": "EU AI Act Risk Assessment & Compliance Checklist for CTOs",
     "at": "2026-12-23T17:17:11Z"
-   },
-   {
-    "title": "Production AI Spend Guardrails Kit: Python Rate-Limiting &\u2026",
-    "at": "2026-12-23T16:15:40Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1846,
   "Stage": 1834,
   "Sieve": 2005,
-  "Angle": 1483,
+  "Angle": 1484,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T06:21:24Z",
+ "last_activity": "2026-12-24T06:56:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
