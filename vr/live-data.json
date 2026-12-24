@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T08:33:49.996387Z",
+ "generated_at": "2026-12-24T08:48:56.627343Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Production Incident Re\u2026",
+   "text": "Filed invention: LLM Agent Production Incident Response Playbook",
+   "at": "2026-12-24T08:35:17Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Agent Incident Response & Re\u2026",
+   "text": "Filed invention: LLM Agent Incident Response & Recovery Playbook",
+   "at": "2026-12-24T08:34:57Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent Conformity Asses\u2026",
+   "text": "Filed invention: EU AI Act Agent Conformity Assessment & Technical Documentation Kit",
+   "at": "2026-12-24T08:34:54Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Agent EU AI Act Risk-Level C\u2026",
+   "text": "Filed invention: LLM Agent EU AI Act Risk-Level Calculator",
+   "at": "2026-12-24T08:34:50Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Spend Audit & Hard-Lim\u2026",
@@ -36,24 +60,6 @@
    "at": "2026-12-24T07:28:30Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Permission Auditing Das\u2026",
-   "text": "Filed invention: AI Agent Permission Auditing Dashboard",
-   "at": "2026-12-24T06:21:24Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Agent Spend Guard & C\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Guard & Circuit Breaker Kit",
-   "at": "2026-12-24T04:11:25Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Kit",
-   "text": "Filed invention: AI Agent Incident Response Kit",
-   "at": "2026-12-24T04:10:34Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent Spend Control Dashboard",
    "text": "Filed invention: Agent Spend Control Dashboard",
@@ -64,16 +70,14 @@
    "label": "Filed: AI Agent Legal Liability Shield",
    "text": "Filed invention: AI Agent Legal Liability Shield",
    "at": "2026-12-23T23:37:13Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Spend Control Dashboard",
-   "text": "Filed invention: AI Spend Control Dashboard",
-   "at": "2026-12-23T22:38:55Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "LLM Agent EU AI Act Risk-Level Calculator",
+    "at": "2026-12-24T08:34:50Z"
+   },
    {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-24T04:10:34Z"
@@ -81,13 +85,13 @@
    {
     "title": "Agent Incident Post-Mortem Generator",
     "at": "2026-12-23T23:44:37Z"
-   },
-   {
-    "title": "Multi-Agent API Cost Leak Auditor & Alerting Template",
-    "at": "2026-12-23T19:46:03Z"
    }
   ],
   "Forge": [
+   {
+    "title": "LLM Agent Incident Response & Recovery Playbook",
+    "at": "2026-12-24T08:34:57Z"
+   },
    {
     "title": "Autonomous Agent Spend Guard & Circuit Breaker Kit",
     "at": "2026-12-24T04:11:25Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Agent Permission Auditing Toolkit",
     "at": "2026-12-24T01:52:36Z"
-   },
-   {
-    "title": "AI Spend Control Dashboard",
-    "at": "2026-12-23T22:39:45Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Agent Conformity Assessment & Technical Documenta\u2026",
+    "at": "2026-12-24T08:34:54Z"
+   },
+   {
     "title": "AI Spend Control Dashboard",
     "at": "2026-12-23T22:38:55Z"
    },
    {
     "title": "AI Incident Response Playbook Pack",
     "at": "2026-12-23T20:47:36Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap and Budget Guardrails Kit",
-    "at": "2026-12-23T16:46:01Z"
    }
   ],
   "Ultron": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Agent Production Incident Response Playbook",
+    "at": "2026-12-24T08:35:17Z"
+   },
+   {
     "title": "AI Agent Permission Auditing Dashboard",
     "at": "2026-12-24T06:21:24Z"
    },
    {
     "title": "Agent Incident Post-Mortem Generator",
     "at": "2026-12-23T23:48:44Z"
-   },
-   {
-    "title": "AI Agent Audit Log Formatter",
-    "at": "2026-12-23T22:41:29Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1897,
-  "Forge": 2198,
+  "Puck": 1898,
+  "Forge": 2199,
   "Vesper": 1885,
-  "Lexicon": 1876,
+  "Lexicon": 1877,
   "Ultron": 1524,
   "Reel": 2022,
   "Cut": 1847,
   "Stage": 1834,
-  "Sieve": 2005,
+  "Sieve": 2006,
   "Angle": 1485,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T08:02:08Z",
+ "last_activity": "2026-12-24T08:35:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
