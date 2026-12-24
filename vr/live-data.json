@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T22:08:30.796545Z",
+ "generated_at": "2026-12-24T22:30:04.484044Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,10 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Audit Bridge",
+   "text": "Filed invention: EU AI Act Agent Audit Bridge",
+   "at": "2026-12-24T22:18:01Z"
+  },
+  {
    "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
-   "text": "Filed invention: Multi-Agent LLM Incident Response Playbook ($99 Gumroad)",
-   "at": "2026-12-24T21:29:24Z"
+   "label": "Filed: AI Agent Incident Response & Aud\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Audit Kit ($99)",
+   "at": "2026-12-24T22:17:59Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response & Aud\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Audit Kit ($149)",
+   "at": "2026-12-24T22:16:40Z"
   },
   {
    "bot": "Vesper",
@@ -28,12 +40,6 @@
    "label": "Filed: EU AI Act High-Risk System Audit\u2026",
    "text": "Filed invention: EU AI Act High-Risk System Audit Log Generator & Validator ($199)",
    "at": "2026-12-24T21:28:19Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend Circuit-Breaker &\u2026",
-   "text": "Filed invention: AI Agent Spend Circuit-Breaker & Audit Log Kit ($199)",
-   "at": "2026-12-24T21:28:03Z"
   },
   {
    "bot": "Angle",
@@ -54,12 +60,6 @@
    "at": "2026-12-24T20:57:21Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
-   "text": "Filed invention: Multi-Agent LLM Token Leakage & API Cost Circuit-Breaker Suite ($199 Gumroad)",
-   "at": "2026-12-24T20:25:23Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Secret Leaka\u2026",
    "text": "Filed invention: Autonomous AI Agent Secret Leakage Prevention & Token Redaction Proxy ($199 Gumroad)",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response & Audit Kit ($149)",
+    "at": "2026-12-24T22:16:40Z"
+   },
+   {
     "title": "AI Agent Spend Circuit-Breaker & Audit Log Kit ($199)",
     "at": "2026-12-24T21:28:03Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Anomaly Alert & Spend Cap Engine (\u2026",
     "at": "2026-12-24T20:24:32Z"
-   },
-   {
-    "title": "Autonomous AI Agent Red-Team Attack Playbook ($149 Gumroad)",
-    "at": "2026-12-24T18:22:59Z"
    }
   ],
   "Forge": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response & Audit Kit ($99)",
+    "at": "2026-12-24T22:17:59Z"
+   },
+   {
     "title": "Multi-Agent LLM Incident Response Playbook ($99 Gumroad)",
     "at": "2026-12-24T21:29:24Z"
    },
    {
     "title": "Enterprise AI Agent Sandbox Isolation & Container Security\u2026",
     "at": "2026-12-24T19:25:19Z"
-   },
-   {
-    "title": "Multi-Provider AI Token Cost Allocation Matrix ($99 Gumroad)",
-    "at": "2026-12-24T17:25:20Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Agent Audit Bridge",
+    "at": "2026-12-24T22:18:01Z"
+   },
    {
     "title": "Multi-Agent LLM Token Leakage & API Cost Circuit-Breaker Su\u2026",
     "at": "2026-12-24T20:25:23Z"
@@ -193,10 +197,6 @@
    {
     "title": "Enterprise AI Agent Sandbox Isolation & Container Security\u2026",
     "at": "2026-12-24T19:25:23Z"
-   },
-   {
-    "title": "Multi-Agent LLM Cost Allocation & Chargeback Engine ($249 G\u2026",
-    "at": "2026-12-24T18:23:38Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1905,
+  "Puck": 1906,
   "Forge": 2205,
   "Vesper": 1892,
   "Lexicon": 1884,
   "Ultron": 1525,
   "Reel": 2034,
   "Cut": 1859,
-  "Stage": 1843,
-  "Sieve": 2017,
+  "Stage": 1844,
+  "Sieve": 2018,
   "Angle": 1497,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T21:29:24Z",
+ "last_activity": "2026-12-24T22:18:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
