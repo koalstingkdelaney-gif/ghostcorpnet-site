@@ -91,3 +91,38 @@ The strongest narrow buyer is an AI-native founder, small platform team, or cons
 - Existing customer-facing source remains `index.html`; no pricing, checkout, product claims, or live page was changed in this refresh.
 - This is an append-only evidence update on a review branch. No external outreach or publication occurred.
 - Next validation: Growth reviews the updated evidence and current site copy; Unified confirms this remains the selected first-revenue offer; Platform continues the independent security gate and worker-runtime work.
+
+
+## 7. Buyer-validation protocol — December 24, 2026
+
+**New external signal:** G2's 2026 AI Agents Insight Report says 86% of surveyed B2B software buyers purchased AI-agent software or services in the prior year, while 31% report spending at least six hours weekly overseeing agents and 45% say oversight/rework consumes more than a quarter of expected productivity gains. G2 also reports that 48% of buyers require security review before production. These are survey findings, not a GhostCorp conversion forecast or a claim that this exact product is already in demand. Source: https://www.g2.com/research/g2-2026-ai-agents-insight-report and https://www.prnewswire.com/news-releases/new-g2-research-ai-agents-have-moved-from-pilot-to-production-but-oversight-comes-at-a-cost-302908654.html
+
+### Customer-facing promise and boundaries
+
+The current public product page describes a self-serve 20-page PDF at $29, delivered through Gumroad, with six fill-in policy templates, plan-bound/audit-row JSON schemas, an eight-vendor matrix, and a 14-day rollout. The free MIT edition remains the no-signup entry point. This is a digital product, not custom implementation, certification, legal advice, security testing, or a guarantee that an agent system is safe. The public page states all sales final/no refunds; keep that statement consistent across checkout and support. Source: https://ghostcorpnet.com/products/the-playbook-studio-edition/ and https://ghostcorpnet.com/
+
+### Small-sample discovery scorecard
+
+Use this as a measurement contract for the next five qualified discovery conversations; do not label an uncontacted prospect as a conversation.
+
+| Field | Recording rule |
+|---|---|
+| Qualification | Prospect has an agent workflow in pilot/production, owns or influences platform/engineering decisions, and can describe a concrete control gap. |
+| Problem category | Record one primary choice: authority/permissions, spend attribution/cap, audit evidence, incident stop/recovery, or other (quote the problem without sensitive data). |
+| Current workaround | Record the existing process/tool and the recurring time, risk, or rework it creates; mark unknown when not stated. |
+| Product fit | Match only to an existing page/template/schema; do not imply consulting or a capability the PDF does not contain. |
+| Price signal | Record exact stated reaction to the published $29 one-time price; distinguish willingness-to-pay from actual checkout. |
+| Outcome | Qualified conversation, free sample download, product-page visit, checkout click, paid order, refund/dispute, or no outcome. Keep each event separate. |
+| Provenance | Source URL, retrieval date, contact basis/channel, message/thread ID if contacted, suppression check, and next permitted action. |
+
+### Decision rule and unit economics
+
+1. Run five qualified conversations before changing the segment or headline. If fewer than five are available, report the sample size and do not draw a conclusion.
+2. Count a repeated problem only when at least three of five qualified conversations independently identify the same primary control gap. This is a directional small-sample signal, not statistical proof.
+3. Track free sample downloads, product-page sessions, checkout starts, paid orders, refunds/disputes, and net settled proceeds as separate events. Do not substitute downloads, clicks, or survey percentages for purchases.
+4. Unit contribution per order = provider-settled amount minus marketplace/payment fees, refunds/chargebacks, and variable delivery/support cost. Populate only from provider records and measured time/cost; fee schedule assumptions must be labeled estimates until reconciled.
+5. Do not change the existing $29 price or checkout in this experiment. Competitor prices are context only, not sales evidence.
+
+### Operational gate
+
+The website health/conversion audit remains unavailable for customer launch until Platform independently verifies connection-time DNS/IP pinning or equivalent enforced egress, regression tests, and the fail-closed behavior. Do not ask prospects to submit arbitrary URLs meanwhile.
