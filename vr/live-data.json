@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T17:51:09.379699Z",
+ "generated_at": "2026-12-24T18:06:18.329177Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Permission Matrix & Pol\u2026",
+   "text": "Filed invention: AI Agent Permission Matrix & Policy Engine",
+   "at": "2026-12-24T17:56:26Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
+   "text": "Filed invention: Autonomous Agent Spend Circuit Breaker Kit ($199 Gumroad)",
+   "at": "2026-12-24T17:56:14Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 14 Compliance\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-24T17:24:48Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Enterprise AI Agent Spend Perime\u2026",
-   "text": "Filed invention: Enterprise AI Agent Spend Perimeter Kit ($199 Gumroad)",
-   "at": "2026-12-24T16:54:31Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Agent-Audit Compliance Ledger ($\u2026",
    "text": "Filed invention: Agent-Audit Compliance Ledger ($199 Gumroad)",
    "at": "2026-12-24T16:54:20Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 14 Runtime Aud\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Runtime Audit Kit ($199 Gumroad)",
-   "at": "2026-12-24T16:54:17Z"
   },
   {
    "bot": "Forge",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Spend Circuit Breaker Kit ($199 Gumroad)",
+    "at": "2026-12-24T17:56:14Z"
+   },
+   {
     "title": "EU AI Act Article 14 Runtime Audit Kit ($199 Gumroad)",
     "at": "2026-12-24T16:54:17Z"
    },
    {
     "title": "EU AI Act Article 14 Runtime Audit Kit ($149 Gumroad)",
     "at": "2026-12-24T15:51:36Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Audit & Compliance Kit",
-    "at": "2026-12-24T14:58:08Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Permission Matrix & Policy Engine",
+    "at": "2026-12-24T17:56:26Z"
+   },
+   {
     "title": "Enterprise AI Agent Spend Perimeter Kit ($199 Gumroad)",
     "at": "2026-12-24T16:54:31Z"
    },
    {
     "title": "Autonomous Agent Kill-Switch & Circuit-Breaker Kit ($199 Gu\u2026",
     "at": "2026-12-24T15:52:31Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Runtime Audit Kit",
-    "at": "2026-12-24T14:58:20Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1890,
   "Lexicon": 1882,
   "Ultron": 1525,
-  "Reel": 2031,
+  "Reel": 2032,
   "Cut": 1856,
   "Stage": 1841,
   "Sieve": 2014,
-  "Angle": 1493,
+  "Angle": 1494,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T17:25:25Z",
+ "last_activity": "2026-12-24T17:56:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
