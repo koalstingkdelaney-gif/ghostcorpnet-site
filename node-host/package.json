@@ -1,0 +1,9 @@
+{
+  "name": "@ghostcorp/volunteer-node-preview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Safety specification placeholder for the GhostCorp volunteer node program",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/index.js" }
+}
