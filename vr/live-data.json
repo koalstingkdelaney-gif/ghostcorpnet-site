@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-24T08:01:54.566500Z",
+ "generated_at": "2026-12-24T08:03:32.379838Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Spend Audit & Hard-Lim\u2026",
+   "text": "Filed invention: LLM Agent Spend Audit & Hard-Limit Middleware",
+   "at": "2026-12-24T08:02:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Governor Playbook\u2026",
+   "text": "Filed invention: AI Agent Spend Governor Playbook for CTOs",
+   "at": "2026-12-24T08:01:58Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: AI Agent Spend Control Runbook",
    "text": "Filed invention: AI Agent Spend Control Runbook",
@@ -22,12 +34,6 @@
    "label": "Filed: Agent Spend Enforcement API",
    "text": "Filed invention: Agent Spend Enforcement API",
    "at": "2026-12-24T07:28:30Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Compliance Audit Pack\u2026",
-   "text": "Filed invention: EU AI Act Compliance Audit Pack for Engineering Leads",
-   "at": "2026-12-24T06:56:29Z"
   },
   {
    "bot": "Sieve",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Legal Liability Shield",
    "text": "Filed invention: AI Agent Legal Liability Shield",
    "at": "2026-12-23T23:37:13Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Spend Control Dashboard",
-   "text": "Filed invention: AI Spend Control Dashboard",
-   "at": "2026-12-23T23:12:57Z"
   },
   {
    "bot": "Lexicon",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend Governor Playbook for CTOs",
+    "at": "2026-12-24T08:01:58Z"
+   },
+   {
     "title": "AI Spend Control Dashboard",
     "at": "2026-12-23T23:12:57Z"
    },
    {
     "title": "Autonomous Agent Kill-Switch & Circuit Breaker Toolkit",
     "at": "2026-12-23T22:08:06Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Rate Limiting Kit",
-    "at": "2026-12-23T20:17:15Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Spend Audit & Hard-Limit Middleware",
+    "at": "2026-12-24T08:02:08Z"
+   },
+   {
     "title": "EU AI Act Compliance Audit Pack for Engineering Leads",
     "at": "2026-12-24T06:56:29Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook",
     "at": "2026-12-23T19:14:51Z"
-   },
-   {
-    "title": "EU AI Act Risk Assessment & Compliance Checklist for CTOs",
-    "at": "2026-12-23T17:17:11Z"
    }
   ],
   "Dork Scouts": [
@@ -249,15 +249,15 @@
   "Lexicon": 1876,
   "Ultron": 1524,
   "Reel": 2022,
-  "Cut": 1846,
+  "Cut": 1847,
   "Stage": 1834,
   "Sieve": 2005,
-  "Angle": 1484,
+  "Angle": 1485,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T08:01:53Z",
+ "last_activity": "2026-12-24T08:02:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
