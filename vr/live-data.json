@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T04:48:47.631469Z",
+ "generated_at": "2026-12-25T05:03:54.524491Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for Ghostcorpnet Deployments",
+   "at": "2026-12-25T04:55:36Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Agent Spend Guard Kit\u2026",
    "text": "Filed invention: EU AI Act Agent Spend Guard Kit ($99)",
    "at": "2026-12-24T23:22:04Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Multi-Agent LLM Budget & Token R\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget & Token Runaway Circuit-Breaker Kit ($199 Gumroad)",
-   "at": "2026-12-24T20:57:23Z"
   },
   {
    "bot": "Forge",
@@ -153,16 +153,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
+    "at": "2026-12-25T04:55:36Z"
+   },
+   {
     "title": "Multi-Agent LLM Budget & Token Runaway Circuit-Breaker Kit\u2026",
     "at": "2026-12-24T20:57:23Z"
    },
    {
     "title": "EU AI Act Agent Audit Log Parser & Regulator-Ready Report G\u2026",
     "at": "2026-12-24T19:53:52Z"
-   },
-   {
-    "title": "Enterprise AI Agent Rate-Limit & Token Quota Enforcement Su\u2026",
-    "at": "2026-12-24T18:54:16Z"
    }
   ],
   "Stage": [
@@ -243,7 +243,7 @@
   "Lexicon": 1885,
   "Ultron": 1525,
   "Reel": 2036,
-  "Cut": 1859,
+  "Cut": 1860,
   "Stage": 1848,
   "Sieve": 2020,
   "Angle": 1499,
@@ -251,7 +251,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T04:22:58Z",
+ "last_activity": "2026-12-25T04:55:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
