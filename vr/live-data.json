@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T10:35:28.693197Z",
+ "generated_at": "2026-12-25T10:50:38.734141Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Kill-Switch & R\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Resource Limiter Kit",
+   "at": "2026-12-25T10:37:23Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Kill-Switch & R\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Resource Limiter Kit",
+   "at": "2026-12-25T10:37:16Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
+   "text": "Filed invention: Autonomous Agent Sandbox Escape & Kill-Switch Validator",
+   "at": "2026-12-25T10:37:14Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Risk Assessment & Comp\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
    "text": "Filed invention: Autonomous Agent Sandbox Escape & Kill-Switch Validator",
    "at": "2026-12-25T10:06:14Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Token Cost & Quota Governor\u2026",
-   "text": "Filed invention: LLM Token Cost & Quota Governor Playbook",
-   "at": "2026-12-25T09:50:51Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident-Response & Containment Kit",
-   "at": "2026-12-25T09:50:43Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Containment Kit",
-   "at": "2026-12-25T09:50:40Z"
   },
   {
    "bot": "Stage",
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Sandbox Escape & Kill-Switch Validator",
+    "at": "2026-12-25T10:37:14Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response & Containment Kit",
     "at": "2026-12-25T09:50:40Z"
    },
    {
     "title": "Enterprise AI Agent Cost Allocation & Budgeting Playbook",
     "at": "2026-12-25T08:49:25Z"
-   },
-   {
-    "title": "CTO AI Agent Compliance Audit Trail Pack",
-    "at": "2026-12-25T08:00:32Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
+    "at": "2026-12-25T10:37:16Z"
+   },
    {
     "title": "Autonomous AI Agent Incident-Response & Containment Kit",
     "at": "2026-12-25T09:50:43Z"
@@ -159,10 +163,6 @@
    {
     "title": "EU AI Act Compliance Gap-Analysis Toolkit",
     "at": "2026-12-25T08:49:26Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
-    "at": "2026-12-25T04:55:36Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
+    "at": "2026-12-25T10:37:23Z"
+   },
+   {
     "title": "LLM Token Cost & Quota Governor Playbook",
     "at": "2026-12-25T09:50:51Z"
    },
    {
     "title": "EU AI Act Incident Response & Audit Log Template",
     "at": "2026-12-25T08:49:38Z"
-   },
-   {
-    "title": "AI Agent Spend-Guard Policy Generator",
-    "at": "2026-12-25T08:00:48Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1895,
   "Lexicon": 1886,
   "Ultron": 1525,
-  "Reel": 2039,
-  "Cut": 1862,
+  "Reel": 2040,
+  "Cut": 1863,
   "Stage": 1850,
   "Sieve": 2024,
-  "Angle": 1503,
+  "Angle": 1504,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T10:06:55Z",
+ "last_activity": "2026-12-25T10:37:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
