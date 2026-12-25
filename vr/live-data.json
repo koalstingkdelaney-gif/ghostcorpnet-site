@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T00:27:12.741437Z",
+ "generated_at": "2026-12-25T00:42:29.348789Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Cost-Cap & R\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker ($149)",
+   "at": "2026-12-25T00:29:06Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Audit Bridge",
@@ -28,12 +34,6 @@
    "label": "Filed: EU AI Act Agent Spend Guard Kit\u2026",
    "text": "Filed invention: EU AI Act Agent Spend Guard Kit ($99)",
    "at": "2026-12-24T23:22:04Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Agent Audit Bridge",
-   "text": "Filed invention: EU AI Act Agent Audit Bridge",
-   "at": "2026-12-24T23:21:15Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
+    "at": "2026-12-25T00:29:06Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Bridge",
     "at": "2026-12-24T23:21:15Z"
    },
    {
     "title": "AI Agent Incident Response & Audit Kit ($149)",
     "at": "2026-12-24T22:16:40Z"
-   },
-   {
-    "title": "AI Agent Spend Circuit-Breaker & Audit Log Kit ($199)",
-    "at": "2026-12-24T21:28:03Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1907,
+  "Puck": 1908,
   "Forge": 2205,
   "Vesper": 1893,
   "Lexicon": 1884,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-24T23:23:43Z",
+ "last_activity": "2026-12-25T00:29:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
