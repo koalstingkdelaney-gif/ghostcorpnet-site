@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T10:03:09.930207Z",
+ "generated_at": "2026-12-25T10:20:18.694028Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Risk Assessment & Comp\u2026",
+   "text": "Filed invention: EU AI Act Risk Assessment & Compliance Generator",
+   "at": "2026-12-25T10:06:55Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Guardrail Middleware for Lan\u2026",
+   "text": "Filed invention: LLM Guardrail Middleware for LangChain & LlamaIndex",
+   "at": "2026-12-25T10:06:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
+   "text": "Filed invention: Autonomous Agent Sandbox Escape & Kill-Switch Validator",
+   "at": "2026-12-25T10:06:14Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Token Cost & Quota Governor\u2026",
@@ -30,12 +48,6 @@
    "at": "2026-12-25T09:50:40Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Technical Compliance &\u2026",
-   "text": "Filed invention: EU AI Act Technical Compliance & Documentation Suite",
-   "at": "2026-12-25T09:20:04Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Autonomous Agent Incident Respon\u2026",
    "text": "Filed invention: Autonomous Agent Incident Response Playbook & Post-Mortem Kit",
@@ -52,22 +64,14 @@
    "label": "Filed: Autonomous Agent Guardrail & Com\u2026",
    "text": "Filed invention: Autonomous Agent Guardrail & Compliance Policy Pack",
    "at": "2026-12-25T09:19:48Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Script",
-   "at": "2026-12-25T08:18:39Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Mesh Emergency Kill-Switch\u2026",
-   "text": "Filed invention: Agent-Mesh Emergency Kill-Switch Script",
-   "at": "2026-12-25T08:18:16Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous Agent Sandbox Escape & Kill-Switch Validator",
+    "at": "2026-12-25T10:06:14Z"
+   },
    {
     "title": "Agent-Mesh Emergency Kill-Switch Script",
     "at": "2026-12-25T08:18:16Z"
@@ -75,13 +79,13 @@
    {
     "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
     "at": "2026-12-25T00:29:06Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Bridge",
-    "at": "2026-12-24T23:21:15Z"
    }
   ],
   "Forge": [
+   {
+    "title": "LLM Guardrail Middleware for LangChain & LlamaIndex",
+    "at": "2026-12-25T10:06:25Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Script",
     "at": "2026-12-25T08:18:39Z"
@@ -89,10 +93,6 @@
    {
     "title": "Autonomous AI Agent Secret Leakage Prevention & Token Redac\u2026",
     "at": "2026-12-24T20:24:44Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Disaster Recovery Playbook (\u2026",
-    "at": "2026-12-24T18:23:13Z"
    }
   ],
   "Vesper": [
@@ -181,16 +181,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Risk Assessment & Compliance Generator",
+    "at": "2026-12-25T10:06:55Z"
+   },
+   {
     "title": "EU AI Act Technical Compliance & Documentation Suite",
     "at": "2026-12-25T09:20:04Z"
    },
    {
     "title": "Enterprise AI Agent Cost Allocation & Budgeting Playbook",
     "at": "2026-12-25T08:19:04Z"
-   },
-   {
-    "title": "CTO AI Spend Cap & Compliance Kit",
-    "at": "2026-12-25T07:29:38Z"
    }
   ],
   "Angle": [
@@ -237,21 +237,21 @@
   ]
  },
  "totals": {
-  "Puck": 1909,
-  "Forge": 2206,
+  "Puck": 1910,
+  "Forge": 2207,
   "Vesper": 1895,
   "Lexicon": 1886,
   "Ultron": 1525,
   "Reel": 2039,
   "Cut": 1862,
   "Stage": 1850,
-  "Sieve": 2023,
+  "Sieve": 2024,
   "Angle": 1503,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T09:50:51Z",
+ "last_activity": "2026-12-25T10:06:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
