@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T18:28:42.500303Z",
+ "generated_at": "2026-12-25T18:43:49.483227Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Enterprise AI Agent Token Budget\u2026",
+   "text": "Filed invention: Enterprise AI Agent Token Budget & Hard-Cap Kit",
+   "at": "2026-12-25T18:32:25Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Spend Hard-L\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware Kit",
+   "at": "2026-12-25T18:32:17Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Leak Auditor",
+   "text": "Filed invention: AI Agent Spend Leak Auditor",
+   "at": "2026-12-25T18:32:15Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Self-Healing\u2026",
+   "text": "Filed invention: Autonomous AI Agent Self-Healing Circuit-Breaker & Token-Lock Proxy",
+   "at": "2026-12-25T18:28:46Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Compliance & Risk-Asse\u2026",
@@ -36,28 +60,10 @@
    "at": "2026-12-25T18:00:59Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Spend Hard-L\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend Hard-Limit Middleware & Audit Logger",
-   "at": "2026-12-25T17:30:43Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident-Response Playbook & Log Parser",
-   "at": "2026-12-25T17:30:20Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
    "text": "Filed invention: Multi-Tenant Agent Permission Boundary Kit",
    "at": "2026-12-25T16:59:37Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Token Budget &\u2026",
-   "text": "Filed invention: Autonomous Agent Token Budget & Circuit-Breaker Middleware Kit",
-   "at": "2026-12-25T16:28:52Z"
   },
   {
    "bot": "Lexicon",
@@ -125,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Self-Healing Circuit-Breaker & Token-Lo\u2026",
+    "at": "2026-12-25T18:28:46Z"
+   },
+   {
     "title": "Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
     "at": "2026-12-24T13:01:08Z"
    },
    {
     "title": "AI Agent Legal Liability Shield",
     "at": "2026-12-23T23:37:13Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt-Injection Firewall",
-    "at": "2026-12-23T14:13:18Z"
    }
   ],
   "Reel": [
+   {
+    "title": "AI Agent Spend Leak Auditor",
+    "at": "2026-12-25T18:32:15Z"
+   },
    {
     "title": "Autonomous AI Agent Incident-Response Playbook & Log Parser",
     "at": "2026-12-25T17:30:20Z"
@@ -145,13 +155,13 @@
    {
     "title": "Autonomous AI Agent Spend Governance Playbook & Compliance\u2026",
     "at": "2026-12-25T16:28:50Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Velocity Ceiling Kit",
-    "at": "2026-12-25T15:32:57Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware\u2026",
+    "at": "2026-12-25T18:32:17Z"
+   },
    {
     "title": "Autonomous Agent Token Budget & Circuit-Breaker Middleware\u2026",
     "at": "2026-12-25T16:28:52Z"
@@ -159,10 +169,6 @@
    {
     "title": "Autonomous AI Agent Spend Governance & Circuit-Breaker Play\u2026",
     "at": "2026-12-25T15:33:12Z"
-   },
-   {
-    "title": "EU AI Act Agentic Compliance & Risk Logging Toolkit",
-    "at": "2026-12-25T14:31:58Z"
    }
   ],
   "Stage": [
@@ -195,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Enterprise AI Agent Token Budget & Hard-Cap Kit",
+    "at": "2026-12-25T18:32:25Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend Hard-Limit Middleware & Audit Log\u2026",
     "at": "2026-12-25T17:30:43Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Velocity Kit",
     "at": "2026-12-25T16:29:04Z"
-   },
-   {
-    "title": "Autonomous Agent Spend Velocity Audit & Hard-Cap Kit",
-    "at": "2026-12-25T15:33:18Z"
    }
   ],
   "Dork Scouts": [
@@ -241,17 +247,17 @@
   "Forge": 2211,
   "Vesper": 1901,
   "Lexicon": 1889,
-  "Ultron": 1525,
-  "Reel": 2046,
-  "Cut": 1869,
+  "Ultron": 1526,
+  "Reel": 2047,
+  "Cut": 1870,
   "Stage": 1855,
   "Sieve": 2032,
-  "Angle": 1511,
+  "Angle": 1512,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T18:01:51Z",
+ "last_activity": "2026-12-25T18:32:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
