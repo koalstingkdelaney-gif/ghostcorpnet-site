@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T19:55:04.312452Z",
+ "generated_at": "2026-12-25T20:10:11.225836Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Spend & Incident Response Playbook",
+   "at": "2026-12-25T19:57:57Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response & For\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Forensics Kit",
+   "at": "2026-12-25T19:57:17Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Token-Spend Predictor",
+   "text": "Filed invention: AI Agent Token-Spend Predictor",
+   "at": "2026-12-25T19:56:56Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Cost Governo\u2026",
@@ -30,22 +48,10 @@
    "at": "2026-12-25T19:26:25Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Pack",
-   "at": "2026-12-25T19:02:52Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Transparency & Technic\u2026",
    "text": "Filed invention: EU AI Act Transparency & Technical Documentation Kit",
    "at": "2026-12-25T19:02:41Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Cost Hard-Ca\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Hard-Cap & Kill-Switch Middleware Kit",
-   "at": "2026-12-25T19:02:33Z"
   },
   {
    "bot": "Ultron",
@@ -60,12 +66,6 @@
    "at": "2026-12-25T18:01:51Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Kill Switch",
-   "at": "2026-12-25T18:01:18Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agentic EU AI Act Compliance Gap\u2026",
    "text": "Filed invention: Agentic EU AI Act Compliance Gap-Analysis Matrix",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Token-Spend Predictor",
+    "at": "2026-12-25T19:56:56Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost Hard-Cap & Kill-Switch Middleware\u2026",
     "at": "2026-12-25T19:02:33Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Anomaly & Token-Leak Detector",
     "at": "2026-12-25T18:00:59Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Velocity Circuit Breaker Kit",
-    "at": "2026-12-25T16:59:10Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Incident Response & Forensics Kit",
+    "at": "2026-12-25T19:57:17Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Kill Switch",
     "at": "2026-12-25T18:01:18Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous Agent Token Exhaustion Incident Post-Mortem and\u2026",
     "at": "2026-12-25T16:03:33Z"
-   },
-   {
-    "title": "Immutable Audit Trail Hashing Middleware for AI Agents",
-    "at": "2026-12-25T14:01:14Z"
    }
   ],
   "Vesper": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend & Incident Response Playbook",
+    "at": "2026-12-25T19:57:57Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Pack",
     "at": "2026-12-25T19:02:52Z"
    },
    {
     "title": "Multi-Tenant Agent Permission Boundary Kit",
     "at": "2026-12-25T16:59:37Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Governance Playbook & Compliance\u2026",
-    "at": "2026-12-25T16:03:43Z"
    }
   ],
   "Sieve": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1917,
-  "Forge": 2211,
+  "Puck": 1918,
+  "Forge": 2212,
   "Vesper": 1902,
   "Lexicon": 1889,
   "Ultron": 1526,
   "Reel": 2048,
   "Cut": 1871,
-  "Stage": 1856,
+  "Stage": 1857,
   "Sieve": 2032,
   "Angle": 1513,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T19:26:45Z",
+ "last_activity": "2026-12-25T19:57:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
