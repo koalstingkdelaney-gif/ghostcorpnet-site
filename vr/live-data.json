@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T07:17:26.104175Z",
+ "generated_at": "2026-12-25T07:32:32.228799Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: CTO AI Spend Cap & Compliance Kit",
+   "text": "Filed invention: CTO AI Spend Cap & Compliance Kit",
+   "at": "2026-12-25T07:29:38Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Spend Auditor Pack for CTOs",
+   "text": "Filed invention: Agent Spend Auditor Pack for CTOs",
+   "at": "2026-12-25T07:29:04Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: SpendGuard for CTOs",
@@ -28,18 +40,6 @@
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for Ghostcorpnet Deployments",
    "at": "2026-12-25T04:55:36Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for Ghostcorpnet Deployments",
-   "at": "2026-12-25T04:22:58Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for Ghostcorpnet Deployments",
-   "at": "2026-12-25T04:22:47Z"
   },
   {
    "bot": "Lexicon",
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent Spend Auditor Pack for CTOs",
+    "at": "2026-12-25T07:29:04Z"
+   },
+   {
     "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
     "at": "2026-12-25T04:22:47Z"
    },
    {
     "title": "AI Agent Spend Control & Audit Kit",
     "at": "2026-12-25T03:42:18Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for Autonomous Agents ($149)",
-    "at": "2026-12-25T01:41:43Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "CTO AI Spend Cap & Compliance Kit",
+    "at": "2026-12-25T07:29:38Z"
+   },
    {
     "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
     "at": "2026-12-25T04:22:58Z"
@@ -187,10 +191,6 @@
    {
     "title": "EU AI Act Agent Audit Bridge",
     "at": "2026-12-24T23:23:43Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Bridge",
-    "at": "2026-12-24T22:18:01Z"
    }
   ],
   "Angle": [
@@ -244,14 +244,14 @@
   "Ultron": 1525,
   "Reel": 2036,
   "Cut": 1860,
-  "Stage": 1848,
-  "Sieve": 2020,
+  "Stage": 1849,
+  "Sieve": 2021,
   "Angle": 1500,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T06:55:42Z",
+ "last_activity": "2026-12-25T07:29:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
