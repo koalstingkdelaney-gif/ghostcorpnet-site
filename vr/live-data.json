@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T08:17:07.940481Z",
+ "generated_at": "2026-12-25T08:32:18.183775Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Agent Cost Allocat\u2026",
+   "text": "Filed invention: Enterprise AI Agent Cost Allocation & Budgeting Playbook",
+   "at": "2026-12-25T08:19:04Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Script",
+   "at": "2026-12-25T08:18:39Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Mesh Emergency Kill-Switch\u2026",
+   "text": "Filed invention: Agent-Mesh Emergency Kill-Switch Script",
+   "at": "2026-12-25T08:18:16Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Guard Policy Gene\u2026",
    "text": "Filed invention: AI Agent Spend-Guard Policy Generator",
@@ -22,12 +40,6 @@
    "label": "Filed: CTO AI Agent Compliance Audit Tr\u2026",
    "text": "Filed invention: CTO AI Agent Compliance Audit Trail Pack",
    "at": "2026-12-25T08:00:32Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: CTO AI Spend Cap & Compliance Kit",
-   "text": "Filed invention: CTO AI Spend Cap & Compliance Kit",
-   "at": "2026-12-25T07:29:38Z"
   },
   {
    "bot": "Stage",
@@ -52,22 +64,14 @@
    "label": "Filed: Multi-Agent Token Leak & Spend A\u2026",
    "text": "Filed invention: Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
    "at": "2026-12-25T01:39:40Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Cost-Cap & R\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker ($149)",
-   "at": "2026-12-25T00:29:06Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Secret Leaka\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret Leakage Prevention & Token Redaction Proxy ($199 Gumroad)",
-   "at": "2026-12-24T20:24:44Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Agent-Mesh Emergency Kill-Switch Script",
+    "at": "2026-12-25T08:18:16Z"
+   },
    {
     "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
     "at": "2026-12-25T00:29:06Z"
@@ -75,13 +79,13 @@
    {
     "title": "EU AI Act Agent Audit Bridge",
     "at": "2026-12-24T23:21:15Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Kit ($149)",
-    "at": "2026-12-24T22:16:40Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker Script",
+    "at": "2026-12-25T08:18:39Z"
+   },
    {
     "title": "Autonomous AI Agent Secret Leakage Prevention & Token Redac\u2026",
     "at": "2026-12-24T20:24:44Z"
@@ -89,10 +93,6 @@
    {
     "title": "Autonomous AI Agent Failover & Disaster Recovery Playbook (\u2026",
     "at": "2026-12-24T18:23:13Z"
-   },
-   {
-    "title": "Agent-Guard Financial Perimeter SDK ($249 Gumroad)",
-    "at": "2026-12-24T16:23:06Z"
    }
   ],
   "Vesper": [
@@ -181,16 +181,16 @@
   ],
   "Sieve": [
    {
+    "title": "Enterprise AI Agent Cost Allocation & Budgeting Playbook",
+    "at": "2026-12-25T08:19:04Z"
+   },
+   {
     "title": "CTO AI Spend Cap & Compliance Kit",
     "at": "2026-12-25T07:29:38Z"
    },
    {
     "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
     "at": "2026-12-25T04:22:58Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Bridge",
-    "at": "2026-12-24T23:23:43Z"
    }
   ],
   "Angle": [
@@ -237,21 +237,21 @@
   ]
  },
  "totals": {
-  "Puck": 1908,
-  "Forge": 2205,
+  "Puck": 1909,
+  "Forge": 2206,
   "Vesper": 1894,
   "Lexicon": 1885,
   "Ultron": 1525,
   "Reel": 2037,
   "Cut": 1860,
   "Stage": 1849,
-  "Sieve": 2021,
+  "Sieve": 2022,
   "Angle": 1501,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T08:00:48Z",
+ "last_activity": "2026-12-25T08:19:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
