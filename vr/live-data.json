@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T17:28:10.506170Z",
+ "generated_at": "2026-12-25T17:43:19.366553Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Spend Hard-L\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Hard-Limit Middleware & Audit Logger",
+   "at": "2026-12-25T17:30:43Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident-Response Playbook & Log Parser",
+   "at": "2026-12-25T17:30:20Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-25T16:59:10Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Velocity Kit",
-   "at": "2026-12-25T16:29:04Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: Autonomous Agent Token Budget &\u2026",
    "text": "Filed invention: Autonomous Agent Token Budget & Circuit-Breaker Middleware Kit",
    "at": "2026-12-25T16:28:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend Governance Playbook & Compliance Suite",
-   "at": "2026-12-25T16:28:50Z"
   },
   {
    "bot": "Forge",
@@ -139,16 +139,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Incident-Response Playbook & Log Parser",
+    "at": "2026-12-25T17:30:20Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend Governance Playbook & Compliance\u2026",
     "at": "2026-12-25T16:28:50Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Velocity Ceiling Kit",
     "at": "2026-12-25T15:32:57Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost & Token Circuit Breaker Kit",
-    "at": "2026-12-25T14:31:56Z"
    }
   ],
   "Cut": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Spend Hard-Limit Middleware & Audit Log\u2026",
+    "at": "2026-12-25T17:30:43Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Velocity Kit",
     "at": "2026-12-25T16:29:04Z"
    },
    {
     "title": "Autonomous Agent Spend Velocity Audit & Hard-Cap Kit",
     "at": "2026-12-25T15:33:18Z"
-   },
-   {
-    "title": "EU AI Act Agentic Risk Register & Audit Playbook",
-    "at": "2026-12-25T14:32:07Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1900,
   "Lexicon": 1889,
   "Ultron": 1525,
-  "Reel": 2045,
+  "Reel": 2046,
   "Cut": 1869,
   "Stage": 1855,
   "Sieve": 2031,
-  "Angle": 1510,
+  "Angle": 1511,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T16:59:44Z",
+ "last_activity": "2026-12-25T17:30:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
