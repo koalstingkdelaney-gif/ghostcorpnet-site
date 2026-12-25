@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T16:27:23.880085Z",
+ "generated_at": "2026-12-25T16:42:32.378636Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Velocity Kit",
+   "at": "2026-12-25T16:29:04Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Token Budget &\u2026",
+   "text": "Filed invention: Autonomous Agent Token Budget & Circuit-Breaker Middleware Kit",
+   "at": "2026-12-25T16:28:52Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Governance Playbook & Compliance Suite",
+   "at": "2026-12-25T16:28:50Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
    "text": "Filed invention: Multi-Tenant Agent Permission Boundary Kit",
    "at": "2026-12-25T16:03:25Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous Agent Spend Velocity\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Velocity Audit & Hard-Cap Kit",
-   "at": "2026-12-25T15:33:18Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend Governance & Circuit-Breaker Playbook",
-   "at": "2026-12-25T15:33:12Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Cost-Velocit\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Velocity Ceiling Kit",
-   "at": "2026-12-25T15:32:57Z"
   },
   {
    "bot": "Vesper",
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Spend Governance Playbook & Compliance\u2026",
+    "at": "2026-12-25T16:28:50Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Velocity Ceiling Kit",
     "at": "2026-12-25T15:32:57Z"
    },
    {
     "title": "Autonomous AI Agent Cost & Token Circuit Breaker Kit",
     "at": "2026-12-25T14:31:56Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook",
-    "at": "2026-12-25T13:42:55Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous Agent Token Budget & Circuit-Breaker Middleware\u2026",
+    "at": "2026-12-25T16:28:52Z"
+   },
    {
     "title": "Autonomous AI Agent Spend Governance & Circuit-Breaker Play\u2026",
     "at": "2026-12-25T15:33:12Z"
@@ -159,10 +163,6 @@
    {
     "title": "EU AI Act Agentic Compliance & Risk Logging Toolkit",
     "at": "2026-12-25T14:31:58Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Response Playbook: EU AI Act Comp\u2026",
-    "at": "2026-12-25T13:42:58Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Velocity Kit",
+    "at": "2026-12-25T16:29:04Z"
+   },
+   {
     "title": "Autonomous Agent Spend Velocity Audit & Hard-Cap Kit",
     "at": "2026-12-25T15:33:18Z"
    },
    {
     "title": "EU AI Act Agentic Risk Register & Audit Playbook",
     "at": "2026-12-25T14:32:07Z"
-   },
-   {
-    "title": "LLM Token Leakage & API Cost Circuit Breaker Kit",
-    "at": "2026-12-25T13:43:04Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1899,
   "Lexicon": 1889,
   "Ultron": 1525,
-  "Reel": 2044,
-  "Cut": 1868,
+  "Reel": 2045,
+  "Cut": 1869,
   "Stage": 1854,
   "Sieve": 2030,
-  "Angle": 1509,
+  "Angle": 1510,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T16:03:45Z",
+ "last_activity": "2026-12-25T16:29:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
