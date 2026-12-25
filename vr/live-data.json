@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T03:42:00.856628Z",
+ "generated_at": "2026-12-25T03:57:13.611353Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -13,9 +13,9 @@
  "recent": [
   {
    "bot": "Stage",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for Autonomous Agents ($149)",
-   "at": "2026-12-25T01:41:43Z"
+   "label": "Filed: AI Agent Spend Control & Audit K\u2026",
+   "text": "Filed invention: AI Agent Spend Control & Audit Kit",
+   "at": "2026-12-25T03:42:18Z"
   },
   {
    "bot": "Lexicon",
@@ -167,16 +167,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend Control & Audit Kit",
+    "at": "2026-12-25T03:42:18Z"
+   },
+   {
     "title": "AI Incident Response Playbook for Autonomous Agents ($149)",
     "at": "2026-12-25T01:41:43Z"
    },
    {
     "title": "AI Agent Incident Response & Audit Kit ($99)",
     "at": "2026-12-24T23:23:15Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Kit ($99)",
-    "at": "2026-12-24T22:17:59Z"
    }
   ],
   "Sieve": [
@@ -244,14 +244,14 @@
   "Ultron": 1525,
   "Reel": 2036,
   "Cut": 1859,
-  "Stage": 1846,
+  "Stage": 1847,
   "Sieve": 2019,
   "Angle": 1499,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T01:41:43Z",
+ "last_activity": "2026-12-25T03:42:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
