@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T21:25:53.855964Z",
+ "generated_at": "2026-12-25T21:31:32.143575Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous API Rate-Limit & Toke\u2026",
+   "text": "Filed invention: Autonomous API Rate-Limit & Token Leakage Shield",
+   "at": "2026-12-25T21:26:13Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend Guardrail Config\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Agent Incident Response & For\u2026",
    "text": "Filed invention: AI Agent Incident Response & Forensics Kit",
    "at": "2026-12-25T19:57:17Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Self-Healing\u2026",
-   "text": "Filed invention: Autonomous AI Agent Self-Healing Circuit-Breaker & Token-Lock Proxy",
-   "at": "2026-12-25T18:28:46Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous API Rate-Limit & Token Leakage Shield",
+    "at": "2026-12-25T21:26:13Z"
+   },
+   {
     "title": "Autonomous AI Agent Self-Healing Circuit-Breaker & Token-Lo\u2026",
     "at": "2026-12-25T18:28:46Z"
    },
    {
     "title": "Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
     "at": "2026-12-24T13:01:08Z"
-   },
-   {
-    "title": "AI Agent Legal Liability Shield",
-    "at": "2026-12-23T23:37:13Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2212,
   "Vesper": 1903,
   "Lexicon": 1889,
-  "Ultron": 1526,
+  "Ultron": 1527,
   "Reel": 2049,
   "Cut": 1872,
   "Stage": 1858,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T21:01:41Z",
+ "last_activity": "2026-12-25T21:26:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
