@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T12:06:28.853335Z",
+ "generated_at": "2026-12-25T12:10:10.233750Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Agent-to-Database Permission Sha\u2026",
+   "text": "Filed invention: Agent-to-Database Permission Sharding Kit",
+   "at": "2026-12-25T12:08:59Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-to-Database Permission Sha\u2026",
+   "text": "Filed invention: Agent-to-Database Permission Sharding Kit",
+   "at": "2026-12-25T12:08:39Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
+   "text": "Filed invention: Multi-Tenant Agent Permission Boundary Toolkit",
+   "at": "2026-12-25T12:08:31Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Spend Circuit-B\u2026",
    "text": "Filed invention: Autonomous Agent Spend Circuit-Breaker Kit",
@@ -22,12 +40,6 @@
    "label": "Filed: EU AI Act Compliance Audit Frame\u2026",
    "text": "Filed invention: EU AI Act Compliance Audit Framework for Enterprise CTOs",
    "at": "2026-12-25T11:38:20Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Governance & Audit Read\u2026",
-   "text": "Filed invention: AI Agent Governance & Audit Readiness Kit",
-   "at": "2026-12-25T11:07:49Z"
   },
   {
    "bot": "Stage",
@@ -52,22 +64,14 @@
    "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
    "text": "Filed invention: Autonomous Agent Sandbox Escape & Kill-Switch Validator",
    "at": "2026-12-25T10:37:14Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: LLM Guardrail Middleware for Lan\u2026",
-   "text": "Filed invention: LLM Guardrail Middleware for LangChain & LlamaIndex",
-   "at": "2026-12-25T10:06:25Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
-   "text": "Filed invention: Autonomous Agent Sandbox Escape & Kill-Switch Validator",
-   "at": "2026-12-25T10:06:14Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Multi-Tenant Agent Permission Boundary Toolkit",
+    "at": "2026-12-25T12:08:31Z"
+   },
    {
     "title": "Autonomous Agent Sandbox Escape & Kill-Switch Validator",
     "at": "2026-12-25T10:06:14Z"
@@ -75,13 +79,13 @@
    {
     "title": "Agent-Mesh Emergency Kill-Switch Script",
     "at": "2026-12-25T08:18:16Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
-    "at": "2026-12-25T00:29:06Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-to-Database Permission Sharding Kit",
+    "at": "2026-12-25T12:08:39Z"
+   },
    {
     "title": "LLM Guardrail Middleware for LangChain & LlamaIndex",
     "at": "2026-12-25T10:06:25Z"
@@ -89,10 +93,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker Script",
     "at": "2026-12-25T08:18:39Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret Leakage Prevention & Token Redac\u2026",
-    "at": "2026-12-24T20:24:44Z"
    }
   ],
   "Vesper": [
@@ -181,16 +181,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent-to-Database Permission Sharding Kit",
+    "at": "2026-12-25T12:08:59Z"
+   },
+   {
     "title": "AI Agent Governance & Audit Readiness Kit",
     "at": "2026-12-25T11:07:49Z"
    },
    {
     "title": "EU AI Act Risk Assessment & Compliance Generator",
     "at": "2026-12-25T10:06:55Z"
-   },
-   {
-    "title": "EU AI Act Technical Compliance & Documentation Suite",
-    "at": "2026-12-25T09:20:04Z"
    }
   ],
   "Angle": [
@@ -237,21 +237,21 @@
   ]
  },
  "totals": {
-  "Puck": 1910,
-  "Forge": 2207,
+  "Puck": 1911,
+  "Forge": 2208,
   "Vesper": 1896,
   "Lexicon": 1887,
   "Ultron": 1525,
   "Reel": 2040,
   "Cut": 1864,
   "Stage": 1851,
-  "Sieve": 2025,
+  "Sieve": 2026,
   "Angle": 1505,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T11:38:26Z",
+ "last_activity": "2026-12-25T12:08:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
