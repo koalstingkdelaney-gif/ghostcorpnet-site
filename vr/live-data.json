@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T22:32:17.150436Z",
+ "generated_at": "2026-12-25T22:47:26.869547Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
+   "at": "2026-12-25T22:38:57Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Transparency Log & Ris\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Compliance Documentati\u2026",
    "text": "Filed invention: EU AI Act Compliance Documentation & Readiness Kit for Engineering Leads",
    "at": "2026-12-25T20:30:08Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
-   "text": "Filed invention: AI Agent Spend & Incident Response Playbook",
-   "at": "2026-12-25T20:29:23Z"
   },
   {
    "bot": "Forge",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Agent Audit Trail Generator",
+    "at": "2026-12-25T22:38:57Z"
+   },
+   {
     "title": "AI Agent Spend & Incident Response Playbook",
     "at": "2026-12-25T20:29:23Z"
    },
    {
     "title": "AI Agent Spend Cap & Kill-Switch Compliance Kit",
     "at": "2026-12-25T19:26:30Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware\u2026",
-    "at": "2026-12-25T18:32:17Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1889,
   "Ultron": 1527,
   "Reel": 2050,
-  "Cut": 1872,
+  "Cut": 1873,
   "Stage": 1858,
   "Sieve": 2033,
   "Angle": 1514,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T22:06:57Z",
+ "last_activity": "2026-12-25T22:38:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
