@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T06:47:08.065379Z",
+ "generated_at": "2026-12-25T07:02:14.733058Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: SpendGuard for CTOs",
+   "text": "Filed invention: SpendGuard for CTOs",
+   "at": "2026-12-25T06:55:42Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: Agent Spend Auditor Pack",
@@ -40,12 +46,6 @@
    "label": "Filed: Multi-Agent Token Leak & Spend A\u2026",
    "text": "Filed invention: Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
    "at": "2026-12-25T01:39:40Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Cost-Cap & R\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker ($149)",
-   "at": "2026-12-25T01:07:52Z"
   },
   {
    "bot": "Reel",
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "SpendGuard for CTOs",
+    "at": "2026-12-25T06:55:42Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
     "at": "2026-12-25T01:07:52Z"
    },
    {
     "title": "EU AI Act Agent Audit Bridge",
     "at": "2026-12-24T22:50:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Circuit-Breaker Kit ($199 Gumroad)",
-    "at": "2026-12-24T20:57:34Z"
    }
   ],
   "Dork Scouts": [
@@ -246,12 +246,12 @@
   "Cut": 1860,
   "Stage": 1848,
   "Sieve": 2020,
-  "Angle": 1499,
+  "Angle": 1500,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T06:19:43Z",
+ "last_activity": "2026-12-25T06:55:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
