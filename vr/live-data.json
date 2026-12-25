@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T18:59:02.397638Z",
+ "generated_at": "2026-12-25T19:14:08.365818Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Pack",
+   "at": "2026-12-25T19:02:52Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Transparency & Technic\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Technical Documentation Kit",
+   "at": "2026-12-25T19:02:41Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Cost Hard-Ca\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Hard-Cap & Kill-Switch Middleware Kit",
+   "at": "2026-12-25T19:02:33Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Enterprise AI Agent Token Budget\u2026",
@@ -42,28 +60,10 @@
    "at": "2026-12-25T18:01:51Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous AI Agent Spend Hard-L\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware Kit",
-   "at": "2026-12-25T18:01:27Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Kill Switch",
    "at": "2026-12-25T18:01:18Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Cost-Anomaly\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Anomaly & Token-Leak Detector",
-   "at": "2026-12-25T18:00:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
-   "text": "Filed invention: Multi-Tenant Agent Permission Boundary Kit",
-   "at": "2026-12-25T16:59:37Z"
   },
   {
    "bot": "Lexicon",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Cost Hard-Cap & Kill-Switch Middleware\u2026",
+    "at": "2026-12-25T19:02:33Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Anomaly & Token-Leak Detector",
     "at": "2026-12-25T18:00:59Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Velocity Circuit Breaker Kit",
     "at": "2026-12-25T16:59:10Z"
-   },
-   {
-    "title": "Multi-Tenant Agent Permission Boundary Kit",
-    "at": "2026-12-25T16:03:25Z"
    }
   ],
   "Forge": [
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Transparency & Technical Documentation Kit",
+    "at": "2026-12-25T19:02:41Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware\u2026",
     "at": "2026-12-25T18:01:27Z"
    },
    {
     "title": "Autonomous AI Agent Spend Hard-Limit Middleware & Audit Log\u2026",
     "at": "2026-12-25T16:59:23Z"
-   },
-   {
-    "title": "Production-Grade LLM Gateway Circuit Breaker & Fallback Kit",
-    "at": "2026-12-25T15:02:24Z"
    }
   ],
   "Lexicon": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook Pack",
+    "at": "2026-12-25T19:02:52Z"
+   },
+   {
     "title": "Multi-Tenant Agent Permission Boundary Kit",
     "at": "2026-12-25T16:59:37Z"
    },
    {
     "title": "Autonomous AI Agent Spend Governance Playbook & Compliance\u2026",
     "at": "2026-12-25T16:03:43Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
-    "at": "2026-12-25T15:02:31Z"
    }
   ],
   "Sieve": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1916,
+  "Puck": 1917,
   "Forge": 2211,
-  "Vesper": 1901,
+  "Vesper": 1902,
   "Lexicon": 1889,
   "Ultron": 1526,
   "Reel": 2047,
   "Cut": 1870,
-  "Stage": 1855,
+  "Stage": 1856,
   "Sieve": 2032,
   "Angle": 1512,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T18:32:25Z",
+ "last_activity": "2026-12-25T19:02:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
