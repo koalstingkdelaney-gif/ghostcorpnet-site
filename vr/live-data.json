@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T14:30:05.348173Z",
+ "generated_at": "2026-12-25T14:45:11.753705Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agentic Risk Register\u2026",
+   "text": "Filed invention: EU AI Act Agentic Risk Register & Audit Playbook",
+   "at": "2026-12-25T14:32:07Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agentic Compliance & R\u2026",
+   "text": "Filed invention: EU AI Act Agentic Compliance & Risk Logging Toolkit",
+   "at": "2026-12-25T14:31:58Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Cost & Token\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost & Token Circuit Breaker Kit",
+   "at": "2026-12-25T14:31:56Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Cost & Token\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Python Middleware",
    "at": "2026-12-25T14:01:00Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Token Leakage & API Cost Cir\u2026",
-   "text": "Filed invention: LLM Token Leakage & API Cost Circuit Breaker Kit",
-   "at": "2026-12-25T13:43:04Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response Playbook: EU AI Act Compliance Edition",
-   "at": "2026-12-25T13:42:58Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
-   "at": "2026-12-25T13:42:55Z"
   },
   {
    "bot": "Stage",
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Cost & Token Circuit Breaker Kit",
+    "at": "2026-12-25T14:31:56Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-25T13:42:55Z"
    },
    {
     "title": "Multi-Agent Circuit Breaker & Spend Governor Kit",
     "at": "2026-12-25T12:41:33Z"
-   },
-   {
-    "title": "Autonomous Agent Sandbox Escape & Kill-Switch Validator",
-    "at": "2026-12-25T10:37:14Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Agentic Compliance & Risk Logging Toolkit",
+    "at": "2026-12-25T14:31:58Z"
+   },
    {
     "title": "Autonomous Agent Incident Response Playbook: EU AI Act Comp\u2026",
     "at": "2026-12-25T13:42:58Z"
@@ -159,10 +163,6 @@
    {
     "title": "Agent API Burn-Rate Forecaster & Governor",
     "at": "2026-12-25T12:41:35Z"
-   },
-   {
-    "title": "EU AI Act Compliance Audit Framework for Enterprise CTOs",
-    "at": "2026-12-25T11:38:20Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agentic Risk Register & Audit Playbook",
+    "at": "2026-12-25T14:32:07Z"
+   },
+   {
     "title": "LLM Token Leakage & API Cost Circuit Breaker Kit",
     "at": "2026-12-25T13:43:04Z"
    },
    {
     "title": "Autonomous Agent Spend Circuit Breaker Kit",
     "at": "2026-12-25T12:41:45Z"
-   },
-   {
-    "title": "Autonomous Agent Spend Circuit-Breaker Kit",
-    "at": "2026-12-25T11:38:26Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1898,
   "Lexicon": 1888,
   "Ultron": 1525,
-  "Reel": 2042,
-  "Cut": 1866,
+  "Reel": 2043,
+  "Cut": 1867,
   "Stage": 1852,
   "Sieve": 2028,
-  "Angle": 1507,
+  "Angle": 1508,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T14:01:33Z",
+ "last_activity": "2026-12-25T14:32:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
