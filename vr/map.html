@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111d">
+<title>GhostCorp Atlas | Live Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+:root{color-scheme:dark;--bg:#07111d;--panel:#0d1c2b;--line:#24445b;--text:#eaf5ff;--muted:#a8bfd1;--cyan:#6cecff;--gold:#ffbd79}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:absolute;z-index:1000;top:12px;left:12px;right:12px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+.panel{pointer-events:auto;background:rgba(7,17,29,.94);border:1px solid var(--line);border-radius:13px;padding:12px;box-shadow:0 12px 35px #0007;backdrop-filter:blur(12px)}
+.brand{min-width:160px}.brand strong{display:block;color:var(--cyan);letter-spacing:.15em;font-size:12px}.brand span{font-size:10px;color:var(--muted)}
+.controls{width:min(470px,calc(100vw - 24px));display:grid;grid-template-columns:1fr auto;gap:7px}\n.layers{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.layers button{font-size:11px;padding:8px}.layers button[aria-pressed="true"]{border-color:var(--cyan);background:#10435a}
+input,button{font:inherit;border-radius:9px;border:1px solid #34536a;background:#071522;color:var(--text);padding:10px;min-height:40px}
+input{min-width:0;width:100%}button{cursor:pointer;font-weight:700}button.primary{background:#075d78;border-color:var(--cyan)}button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.actions{display:flex;gap:7px;flex-wrap:wrap;grid-column:1/-1}.actions button{flex:1}
+#results{grid-column:1/-1;display:none;max-height:190px;overflow:auto}.result{display:block;width:100%;text-align:left;margin:4px 0;font-size:12px;font-weight:500}
+#status{grid-column:1/-1;color:var(--muted);font-size:11px;min-height:16px}
+#map{position:absolute;inset:0;background:#102131}
+.leaflet-container{background:#102131}.leaflet-control-attribution{font-size:10px!important}
+footer{position:absolute;z-index:900;bottom:12px;left:12px;max-width:min(650px,calc(100vw - 24px));font-size:10px;color:#c2d4e1;background:rgba(7,17,29,.92);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+a{color:var(--cyan)}
+@media(max-width:650px){header{display:block}.brand{display:inline-block;margin-bottom:8px}.controls{width:100%}footer{bottom:8px;font-size:9px}.leaflet-bottom{bottom:48px!important}}
+</style>
+</head>
+<body>
+<div id="map" role="application" aria-label="Interactive GhostCorp map"></div>
+<header>
+ <div class="panel brand"><strong>GHOSTCORP ATLAS</strong><span>Map foundation · source-labelled data</span></div>
+ <section class="panel controls" aria-label="Map search and routing">
+  <input id="search" type="search" maxlength="180" placeholder="Search a place or address" autocomplete="off" aria-label="Search a place or address">
+  <button id="searchBtn" class="primary">SEARCH</button>
+  <div id="results" aria-live="polite"></div>
+  <div class="layers" aria-label="Public data layers"><button id="businessLayer" aria-pressed="false">BUSINESSES · LOAD VIEW</button><button id="financeLayer" aria-pressed="false">MONEY PLACES · LOAD VIEW</button><button id="publicLayer" aria-pressed="false">PUBLIC ASSETS · LOAD VIEW</button><button id="clearLayers">CLEAR DATA LAYERS</button></div>\n  <div class="actions"><button id="locate">MY LOCATION</button><button id="route">ROUTE TO SELECTED</button><button id="clear">CLEAR</button><a href="/vr/" style="display:flex;align-items:center;padding:0 8px">VR HQ</a></div>
+  <div id="status" role="status">Map ready. Search a place or allow location access to begin.</div>
+ </section>
+</header>
+<footer>Map and public place layers © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Place search: Nominatim. Routes: OSRM demo. Business, financial-location and public-asset layers query OpenStreetMap via Overpass for the visible map area only. Public endpoints have usage limits; results are incomplete and not a census. Financial locations are not transaction, account-balance, ownership or revenue data. No live traffic, surveillance feeds or satellite imagery are represented.</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(() => {
+ "use strict";
+ const status=document.getElementById("status"), search=document.getElementById("search"), results=document.getElementById("results");
+ const map=L.map("map",{zoomControl:false}).setView([39.6417,-85.1411],7);
+ L.control.zoom({position:"bottomright"}).addTo(map);
+ const streets=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{
+  maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+ }).addTo(map);
+ L.control.layers({"OpenStreetMap":streets},{},{position:"bottomright"}).addTo(map);
+ let selected=null, origin=null, routeLine=null, originMarker=null, destinationMarker=null;
+ const businessLayer=L.layerGroup().addTo(map), financeLayer=L.layerGroup().addTo(map), publicLayer=L.layerGroup().addTo(map);
+ const layerState={business:false,finance:false,public:false};
+ const layerButtons={business:document.getElementById("businessLayer"),finance:document.getElementById("financeLayer"),public:document.getElementById("publicLayer")};
+ const overpassEndpoints=["https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter"];
+ const layerGroups={business:businessLayer,finance:financeLayer,public:publicLayer};
+ const layerQueries={
+  business:'nwr["shop"]({{bbox}});nwr["office"]({{bbox}});nwr["craft"]({{bbox}});nwr["tourism"="attraction"]({{bbox}});nwr["amenity"~"restaurant|cafe|bar|fast_food|marketplace"]({{bbox}});',
+  finance:'nwr["amenity"~"bank|atm|bureau_de_change"]({{bbox}});nwr["payment:cash"="yes"]({{bbox}});nwr["amenity"="post_office"]({{bbox}});',
+  public:'nwr["amenity"~"school|university|hospital|clinic|fire_station|police|library|community_centre"]({{bbox}});nwr["leisure"~"park|sports_centre|playground"]({{bbox}});nwr["public_transport"~"station|platform"]({{bbox}});'
+ };
+ function featurePoint(el){
+  if(Number.isFinite(el.lat)&&Number.isFinite(el.lon))return [el.lat,el.lon];
+  if(el.center&&Number.isFinite(el.center.lat)&&Number.isFinite(el.center.lon))return [el.center.lat,el.center.lon];
+  return null;
+ }
+ function featureName(tags){return safeText(tags.name||tags.brand||tags.operator||tags.amenity||tags.shop||tags.office||tags.craft||"Mapped feature");}
+ function makePopup(el,point){
+  const box=document.createElement("div"),title=document.createElement("strong"),detail=document.createElement("div"),source=document.createElement("small");
+  title.textContent=featureName(el.tags||{});detail.textContent=Object.entries(el.tags||{}).filter(([k])=>["amenity","shop","office","craft","brand","operator","cuisine","leisure"].includes(k)).map(([k,v])=>k+": "+v).join(" · ");
+  source.textContent="OpenStreetMap feature · OSM "+el.type+" "+el.id;
+  box.append(title,document.createElement("br"),detail,document.createElement("br"),source);
+  return box;
+ }
+ async function fetchOverpass(query){
+  const b=map.getBounds(),bbox=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(n=>n.toFixed(5)).join(",");
+  const body='[out:json][timeout:20];('+query.replaceAll("{{bbox}}",bbox)+');out center tags;';
+  let last;
+  for(const endpoint of overpassEndpoints){
+   try{const res=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded;charset=UTF-8"},body:"data="+encodeURIComponent(body)});
+    if(!res.ok)throw new Error("Public map data service returned "+res.status);
+    return await res.json();
+   }catch(e){last=e;}
+  }
+  throw last||new Error("Public map data service unavailable");
+ }
+ async function loadLayer(name){
+  const group=layerGroups[name],button=layerButtons[name];
+  if(layerState[name]){group.clearLayers();group.remove();layerState[name]=false;button.setAttribute("aria-pressed","false");setStatus(name+" layer hidden.");return;}
+  const bounds=map.getBounds();
+  if(bounds.getNorth()-bounds.getSouth()>1.5||bounds.getEast()-bounds.getWest()>1.5){setStatus("Zoom in closer before loading this data layer. Maximum view is about 1.5 degrees.");return;}
+  setStatus("Loading "+name+" features for the visible area from OpenStreetMap…");
+  button.disabled=true;
+  try{
+   const data=await fetchOverpass(layerQueries[name]);
+   group.clearLayers();
+   for(const el of (data.elements||[]).slice(0,500)){
+    const point=featurePoint(el);if(!point)continue;
+    const marker=L.circleMarker(point,{radius:5,weight:1,color:"#6cecff",fillColor:name==="finance"?"#ffbd79":name==="public"?"#85d6a4":"#6cecff",fillOpacity:.82});
+    marker.bindPopup(makePopup(el,point));marker.addTo(group);
+   }
+   group.addTo(map);layerState[name]=true;button.setAttribute("aria-pressed","true");
+   setStatus((data.elements||[]).length+" "+name+" source features returned for this view. Results may be incomplete; mapped does not mean verified or currently open.");
+  }catch(e){setStatus("Could not load "+name+" layer: "+e.message);}
+  finally{button.disabled=false;}
+ }
+ for(const name of Object.keys(layerButtons))layerButtons[name].addEventListener("click",()=>loadLayer(name));
+ document.getElementById("clearLayers").addEventListener("click",()=>{
+  for(const name of Object.keys(layerGroups)){layerGroups[name].clearLayers();map.removeLayer(layerGroups[name]);layerState[name]=false;layerButtons[name].setAttribute("aria-pressed","false");}
+  setStatus("Public data layers cleared.");
+ });
+
+ const setStatus=(s)=>status.textContent=s;
+ const safeText=(s)=>String(s||"").slice(0,240);
+ async function geocode(q){
+  const url="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=6&q="+encodeURIComponent(q);
+  const response=await fetch(url,{headers:{Accept:"application/json"}});
+  if(!response.ok) throw new Error("Place search is temporarily unavailable ("+response.status+").");
+  return response.json();
+ }
+ async function runSearch(){
+  const q=search.value.trim(); if(q.length<3){setStatus("Enter at least 3 characters.");return;}
+  results.style.display="block";results.replaceChildren();setStatus("Searching OpenStreetMap place data…");
+  try{
+   const items=await geocode(q);
+   if(!items.length){setStatus("No matching places found.");return;}
+   for(const item of items){
+    const b=document.createElement("button");b.className="result";
+    b.textContent=safeText(item.display_name);
+    b.addEventListener("click",()=>{
+     selected={lat:Number(item.lat),lon:Number(item.lon),label:safeText(item.display_name)};
+     if(destinationMarker)map.removeLayer(destinationMarker);
+     destinationMarker=L.marker([selected.lat,selected.lon]).addTo(map).bindPopup(selected.label).openPopup();
+     map.setView([selected.lat,selected.lon],14);results.style.display="none";
+     setStatus("Selected: "+selected.label);
+    });
+    results.appendChild(b);
+   }
+   setStatus(items.length+" result(s). Select a result to place it on the map.");
+  }catch(e){setStatus(e.message);}
+ }
+ document.getElementById("searchBtn").addEventListener("click",runSearch);
+ search.addEventListener("keydown",e=>{if(e.key==="Enter")runSearch();});
+ document.getElementById("locate").addEventListener("click",()=>{
+  if(!navigator.geolocation){setStatus("This browser does not provide location access.");return;}
+  setStatus("Waiting for your location permission…");
+  navigator.geolocation.getCurrentPosition(pos=>{
+   origin={lat:pos.coords.latitude,lon:pos.coords.longitude};
+   if(originMarker)map.removeLayer(originMarker);
+   originMarker=L.circleMarker([origin.lat,origin.lon],{radius:8,color:"#6cecff",fillColor:"#087f9b",fillOpacity:1}).addTo(map).bindPopup("Your device location");
+   map.setView([origin.lat,origin.lon],14);setStatus("Your location is shown on this device. It is not uploaded to GhostCorp.");
+  },err=>setStatus("Location unavailable: "+err.message),{enableHighAccuracy:true,timeout:12000,maximumAge:60000});
+ });
+ document.getElementById("route").addEventListener("click",async()=>{
+  if(!selected){setStatus("Search for and select a destination first.");return;}
+  if(!origin){setStatus("Use MY LOCATION first. Location access stays in this browser.");return;}
+  setStatus("Requesting a route from the public OSRM demo service…");
+  try{
+   const u="https://router.project-osrm.org/route/v1/driving/"+origin.lon+","+origin.lat+";"+selected.lon+","+selected.lat+"?overview=full&geometries=geojson&steps=false";
+   const response=await fetch(u,{headers:{Accept:"application/json"}});
+   if(!response.ok)throw new Error("Routing service unavailable ("+response.status+").");
+   const data=await response.json();if(data.code!=="Ok"||!data.routes?.length)throw new Error("No route returned for this journey.");
+   if(routeLine)map.removeLayer(routeLine);
+   routeLine=L.geoJSON(data.routes[0].geometry,{style:{color:"#22c9ed",weight:5,opacity:.9}}).addTo(map);
+   map.fitBounds(routeLine.getBounds(),{padding:[35,35]});
+   const km=(data.routes[0].distance/1000).toFixed(1),mins=Math.round(data.routes[0].duration/60);
+   setStatus("Demo route: "+km+" km · about "+mins+" min. Not live traffic or turn-by-turn navigation.");
+  }catch(e){setStatus(e.message);}
+ });
+ document.getElementById("clear").addEventListener("click",()=>{
+  if(routeLine)map.removeLayer(routeLine);if(originMarker)map.removeLayer(originMarker);if(destinationMarker)map.removeLayer(destinationMarker);
+  routeLine=originMarker=destinationMarker=null;origin=selected=null;results.replaceChildren();results.style.display="none";
+  setStatus("Map cleared. Your location and route markers were removed.");
+ });
+})();
+</script>
+</body>
+</html>
