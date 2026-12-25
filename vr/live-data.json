@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T04:12:22.598927Z",
+ "generated_at": "2026-12-25T04:33:33.600298Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,10 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for Ghostcorpnet Deployments",
+   "at": "2026-12-25T04:22:58Z"
+  },
+  {
    "bot": "Stage",
-   "label": "Filed: AI Agent Spend Control & Audit K\u2026",
-   "text": "Filed invention: AI Agent Spend Control & Audit Kit",
-   "at": "2026-12-25T03:42:18Z"
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for Ghostcorpnet Deployments",
+   "at": "2026-12-25T04:22:47Z"
   },
   {
    "bot": "Lexicon",
@@ -40,12 +46,6 @@
    "label": "Filed: Autonomous AI Agent Cost-Cap & R\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker ($149)",
    "at": "2026-12-25T00:29:06Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent Audit Bridge",
-   "text": "Filed invention: EU AI Act Agent Audit Bridge",
-   "at": "2026-12-24T23:23:43Z"
   },
   {
    "bot": "Vesper",
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
+    "at": "2026-12-25T04:22:47Z"
+   },
+   {
     "title": "AI Agent Spend Control & Audit Kit",
     "at": "2026-12-25T03:42:18Z"
    },
    {
     "title": "AI Incident Response Playbook for Autonomous Agents ($149)",
     "at": "2026-12-25T01:41:43Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Kit ($99)",
-    "at": "2026-12-24T23:23:15Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
+    "at": "2026-12-25T04:22:58Z"
+   },
    {
     "title": "EU AI Act Agent Audit Bridge",
     "at": "2026-12-24T23:23:43Z"
@@ -187,10 +191,6 @@
    {
     "title": "EU AI Act Agent Audit Bridge",
     "at": "2026-12-24T22:18:01Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leakage & API Cost Circuit-Breaker Su\u2026",
-    "at": "2026-12-24T20:25:23Z"
    }
   ],
   "Angle": [
@@ -244,14 +244,14 @@
   "Ultron": 1525,
   "Reel": 2036,
   "Cut": 1859,
-  "Stage": 1847,
-  "Sieve": 2019,
+  "Stage": 1848,
+  "Sieve": 2020,
   "Angle": 1499,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T03:42:18Z",
+ "last_activity": "2026-12-25T04:22:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
