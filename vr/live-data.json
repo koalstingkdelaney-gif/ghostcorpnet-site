@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T20:55:40.073974Z",
+ "generated_at": "2026-12-25T21:10:46.725092Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend Guardrail Config\u2026",
+   "text": "Filed invention: AI Agent Spend Guardrail Config Pack",
+   "at": "2026-12-25T21:01:41Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Incident Response & For\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Forensics Kit",
+   "at": "2026-12-25T21:01:16Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 14 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Technical Documentation & Risk Assessment Kit",
+   "at": "2026-12-25T21:00:28Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Compliance Documentati\u2026",
@@ -30,28 +48,10 @@
    "at": "2026-12-25T20:29:10Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
-   "text": "Filed invention: AI Agent Spend & Incident Response Playbook",
-   "at": "2026-12-25T19:57:57Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident Response & For\u2026",
    "text": "Filed invention: AI Agent Incident Response & Forensics Kit",
    "at": "2026-12-25T19:57:17Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Token-Spend Predictor",
-   "text": "Filed invention: AI Agent Token-Spend Predictor",
-   "at": "2026-12-25T19:56:56Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Transparency & Technic\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Technical Documentation Kit",
-   "at": "2026-12-25T19:02:41Z"
   },
   {
    "bot": "Ultron",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 14 Technical Documentation & Risk Assessm\u2026",
+    "at": "2026-12-25T21:00:28Z"
+   },
+   {
     "title": "AI Agent Token-Spend Predictor",
     "at": "2026-12-25T19:56:56Z"
    },
    {
     "title": "Autonomous AI Agent Cost Hard-Cap & Kill-Switch Middleware\u2026",
     "at": "2026-12-25T19:02:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Anomaly & Token-Leak Detector",
-    "at": "2026-12-25T18:00:59Z"
    }
   ],
   "Forge": [
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Incident Response & Forensics Kit",
+    "at": "2026-12-25T21:01:16Z"
+   },
+   {
     "title": "EU AI Act Transparency & Technical Documentation Kit",
     "at": "2026-12-25T19:02:41Z"
    },
    {
     "title": "Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware\u2026",
     "at": "2026-12-25T18:01:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Hard-Limit Middleware & Audit Log\u2026",
-    "at": "2026-12-25T16:59:23Z"
    }
   ],
   "Lexicon": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend Guardrail Config Pack",
+    "at": "2026-12-25T21:01:41Z"
+   },
+   {
     "title": "AI Agent Spend & Incident Response Playbook",
     "at": "2026-12-25T19:57:57Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Pack",
     "at": "2026-12-25T19:02:52Z"
-   },
-   {
-    "title": "Multi-Tenant Agent Permission Boundary Kit",
-    "at": "2026-12-25T16:59:37Z"
    }
   ],
   "Sieve": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1918,
+  "Puck": 1919,
   "Forge": 2212,
-  "Vesper": 1902,
+  "Vesper": 1903,
   "Lexicon": 1889,
   "Ultron": 1526,
   "Reel": 2049,
   "Cut": 1872,
-  "Stage": 1857,
+  "Stage": 1858,
   "Sieve": 2032,
   "Angle": 1514,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T20:30:08Z",
+ "last_activity": "2026-12-25T21:01:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
