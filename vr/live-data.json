@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T09:48:01.070568Z",
+ "generated_at": "2026-12-25T10:03:09.930207Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Token Cost & Quota Governor\u2026",
+   "text": "Filed invention: LLM Token Cost & Quota Governor Playbook",
+   "at": "2026-12-25T09:50:51Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Incident-Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident-Response & Containment Kit",
+   "at": "2026-12-25T09:50:43Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Containment Kit",
+   "at": "2026-12-25T09:50:40Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Technical Compliance &\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: Autonomous Agent Guardrail & Com\u2026",
    "text": "Filed invention: Autonomous Agent Guardrail & Compliance Policy Pack",
    "at": "2026-12-25T09:19:48Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Incident Response & Au\u2026",
-   "text": "Filed invention: EU AI Act Incident Response & Audit Log Template",
-   "at": "2026-12-25T08:49:38Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Compliance Gap-Analysi\u2026",
-   "text": "Filed invention: EU AI Act Compliance Gap-Analysis Toolkit",
-   "at": "2026-12-25T08:49:26Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Enterprise AI Agent Cost Allocat\u2026",
-   "text": "Filed invention: Enterprise AI Agent Cost Allocation & Budgeting Playbook",
-   "at": "2026-12-25T08:49:25Z"
   },
   {
    "bot": "Forge",
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Incident-Response & Containment Kit",
+    "at": "2026-12-25T09:50:40Z"
+   },
+   {
     "title": "Enterprise AI Agent Cost Allocation & Budgeting Playbook",
     "at": "2026-12-25T08:49:25Z"
    },
    {
     "title": "CTO AI Agent Compliance Audit Trail Pack",
     "at": "2026-12-25T08:00:32Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
-    "at": "2026-12-25T01:06:22Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Incident-Response & Containment Kit",
+    "at": "2026-12-25T09:50:43Z"
+   },
    {
     "title": "EU AI Act Compliance Gap-Analysis Toolkit",
     "at": "2026-12-25T08:49:26Z"
@@ -159,10 +163,6 @@
    {
     "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
     "at": "2026-12-25T04:55:36Z"
-   },
-   {
-    "title": "Multi-Agent LLM Budget & Token Runaway Circuit-Breaker Kit\u2026",
-    "at": "2026-12-24T20:57:23Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Token Cost & Quota Governor Playbook",
+    "at": "2026-12-25T09:50:51Z"
+   },
+   {
     "title": "EU AI Act Incident Response & Audit Log Template",
     "at": "2026-12-25T08:49:38Z"
    },
    {
     "title": "AI Agent Spend-Guard Policy Generator",
     "at": "2026-12-25T08:00:48Z"
-   },
-   {
-    "title": "SpendGuard for CTOs",
-    "at": "2026-12-25T06:55:42Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1895,
   "Lexicon": 1886,
   "Ultron": 1525,
-  "Reel": 2038,
-  "Cut": 1861,
+  "Reel": 2039,
+  "Cut": 1862,
   "Stage": 1850,
   "Sieve": 2023,
-  "Angle": 1502,
+  "Angle": 1503,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T09:20:04Z",
+ "last_activity": "2026-12-25T09:50:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
