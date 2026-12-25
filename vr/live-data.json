@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T06:16:50.652023Z",
+ "generated_at": "2026-12-25T06:31:59.329307Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Spend Auditor Pack",
+   "text": "Filed invention: Agent Spend Auditor Pack",
+   "at": "2026-12-25T06:19:43Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
@@ -54,12 +60,6 @@
    "at": "2026-12-25T00:29:06Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Agent Spend Guard Kit\u2026",
-   "text": "Filed invention: EU AI Act Agent Spend Guard Kit ($99)",
-   "at": "2026-12-24T23:22:04Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Secret Leaka\u2026",
    "text": "Filed invention: Autonomous AI Agent Secret Leakage Prevention & Token Redaction Proxy ($199 Gumroad)",
@@ -97,16 +97,16 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Spend Auditor Pack",
+    "at": "2026-12-25T06:19:43Z"
+   },
+   {
     "title": "EU AI Act Agent Spend Guard Kit ($99)",
     "at": "2026-12-24T23:22:04Z"
    },
    {
     "title": "AI Agent Spend & Audit Guard Kit",
     "at": "2026-12-24T21:29:15Z"
-   },
-   {
-    "title": "Enterprise AI Agent Compliance & Audit Trail Toolkit ($199\u2026",
-    "at": "2026-12-24T19:25:04Z"
    }
   ],
   "Lexicon": [
@@ -239,7 +239,7 @@
  "totals": {
   "Puck": 1908,
   "Forge": 2205,
-  "Vesper": 1893,
+  "Vesper": 1894,
   "Lexicon": 1885,
   "Ultron": 1525,
   "Reel": 2036,
@@ -251,7 +251,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T04:55:36Z",
+ "last_activity": "2026-12-25T06:19:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
