@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T07:47:44.079800Z",
+ "generated_at": "2026-12-25T08:02:52.828465Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-Guard Policy Gene\u2026",
+   "text": "Filed invention: AI Agent Spend-Guard Policy Generator",
+   "at": "2026-12-25T08:00:48Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: CTO AI Agent Compliance Audit Tr\u2026",
+   "text": "Filed invention: CTO AI Agent Compliance Audit Trail Pack",
+   "at": "2026-12-25T08:00:32Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: CTO AI Spend Cap & Compliance Kit",
    "text": "Filed invention: CTO AI Spend Cap & Compliance Kit",
@@ -22,12 +34,6 @@
    "label": "Filed: Agent Spend Auditor Pack for CTOs",
    "text": "Filed invention: Agent Spend Auditor Pack for CTOs",
    "at": "2026-12-25T07:29:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: SpendGuard for CTOs",
-   "text": "Filed invention: SpendGuard for CTOs",
-   "at": "2026-12-25T06:55:42Z"
   },
   {
    "bot": "Vesper",
@@ -46,12 +52,6 @@
    "label": "Filed: Multi-Agent Token Leak & Spend A\u2026",
    "text": "Filed invention: Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
    "at": "2026-12-25T01:39:40Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Cost-Cap & R\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker ($149)",
-   "at": "2026-12-25T01:06:22Z"
   },
   {
    "bot": "Puck",
@@ -139,16 +139,16 @@
   ],
   "Reel": [
    {
+    "title": "CTO AI Agent Compliance Audit Trail Pack",
+    "at": "2026-12-25T08:00:32Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
     "at": "2026-12-25T01:06:22Z"
    },
    {
     "title": "Agent Spend Control Playbook ($49)",
     "at": "2026-12-24T22:49:37Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret Leakage Prevention & Token Redac\u2026",
-    "at": "2026-12-24T20:57:21Z"
    }
   ],
   "Cut": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-Guard Policy Generator",
+    "at": "2026-12-25T08:00:48Z"
+   },
+   {
     "title": "SpendGuard for CTOs",
     "at": "2026-12-25T06:55:42Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
     "at": "2026-12-25T01:07:52Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Bridge",
-    "at": "2026-12-24T22:50:33Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1894,
   "Lexicon": 1885,
   "Ultron": 1525,
-  "Reel": 2036,
+  "Reel": 2037,
   "Cut": 1860,
   "Stage": 1849,
   "Sieve": 2021,
-  "Angle": 1500,
+  "Angle": 1501,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T07:29:38Z",
+ "last_activity": "2026-12-25T08:00:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
