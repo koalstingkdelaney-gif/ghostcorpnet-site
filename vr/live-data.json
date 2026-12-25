@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T16:00:57.631517Z",
+ "generated_at": "2026-12-25T16:16:06.585576Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
+   "text": "Filed invention: Multi-Tenant Agent Permission Boundary Kit",
+   "at": "2026-12-25T16:03:45Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Governance Playbook & Compliance Suite",
+   "at": "2026-12-25T16:03:43Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Token Exhaustio\u2026",
+   "text": "Filed invention: Autonomous Agent Token Exhaustion Incident Post-Mortem and Remediation Kit",
+   "at": "2026-12-25T16:03:33Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
+   "text": "Filed invention: Multi-Tenant Agent Permission Boundary Kit",
+   "at": "2026-12-25T16:03:25Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Spend Velocity\u2026",
@@ -30,18 +54,6 @@
    "at": "2026-12-25T15:32:57Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Spend-Cap & Cir\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Cap & Circuit-Breaker Middleware",
-   "at": "2026-12-25T15:02:34Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Kit",
-   "at": "2026-12-25T15:02:31Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Production-Grade LLM Gateway Cir\u2026",
    "text": "Filed invention: Production-Grade LLM Gateway Circuit Breaker & Fallback Kit",
@@ -52,22 +64,14 @@
    "label": "Filed: Agentic EU AI Act Compliance Gap\u2026",
    "text": "Filed invention: Agentic EU AI Act Compliance Gap-Analysis Matrix",
    "at": "2026-12-25T15:02:16Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent Spend Velocity\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Velocity & Rate-Limiting Engine",
-   "at": "2026-12-25T15:02:14Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Immutable Audit Trail Hashing Mi\u2026",
-   "text": "Filed invention: Immutable Audit Trail Hashing Middleware for AI Agents",
-   "at": "2026-12-25T14:01:14Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Multi-Tenant Agent Permission Boundary Kit",
+    "at": "2026-12-25T16:03:25Z"
+   },
    {
     "title": "Autonomous Agent Spend Velocity & Rate-Limiting Engine",
     "at": "2026-12-25T15:02:14Z"
@@ -75,13 +79,13 @@
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Python Middleware",
     "at": "2026-12-25T14:01:00Z"
-   },
-   {
-    "title": "Multi-Tenant Agent Permission Boundary Toolkit",
-    "at": "2026-12-25T12:08:31Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Token Exhaustion Incident Post-Mortem and\u2026",
+    "at": "2026-12-25T16:03:33Z"
+   },
    {
     "title": "Immutable Audit Trail Hashing Middleware for AI Agents",
     "at": "2026-12-25T14:01:14Z"
@@ -89,10 +93,6 @@
    {
     "title": "Agent-to-Database Permission Sharding Kit",
     "at": "2026-12-25T12:08:39Z"
-   },
-   {
-    "title": "LLM Guardrail Middleware for LangChain & LlamaIndex",
-    "at": "2026-12-25T10:06:25Z"
    }
   ],
   "Vesper": [
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Spend Governance Playbook & Compliance\u2026",
+    "at": "2026-12-25T16:03:43Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-25T15:02:31Z"
    },
    {
     "title": "AI Agent Spend-to-Risk Auditor",
     "at": "2026-12-25T13:12:18Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
-    "at": "2026-12-25T11:07:43Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Multi-Tenant Agent Permission Boundary Kit",
+    "at": "2026-12-25T16:03:45Z"
+   },
    {
     "title": "Autonomous Agent Spend-Cap & Circuit-Breaker Middleware",
     "at": "2026-12-25T15:02:34Z"
@@ -187,10 +191,6 @@
    {
     "title": "Autonomous AI Agent Cost & Token Circuit Breaker Kit",
     "at": "2026-12-25T14:01:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Governor Kit",
-    "at": "2026-12-25T13:12:24Z"
    }
   ],
   "Angle": [
@@ -237,21 +237,21 @@
   ]
  },
  "totals": {
-  "Puck": 1913,
-  "Forge": 2209,
+  "Puck": 1914,
+  "Forge": 2210,
   "Vesper": 1899,
   "Lexicon": 1889,
   "Ultron": 1525,
   "Reel": 2044,
   "Cut": 1868,
-  "Stage": 1853,
-  "Sieve": 2029,
+  "Stage": 1854,
+  "Sieve": 2030,
   "Angle": 1509,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T15:33:18Z",
+ "last_activity": "2026-12-25T16:03:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
