@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T08:47:26.199389Z",
+ "generated_at": "2026-12-25T09:02:34.030595Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Incident Response & Au\u2026",
+   "text": "Filed invention: EU AI Act Incident Response & Audit Log Template",
+   "at": "2026-12-25T08:49:38Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance Gap-Analysi\u2026",
+   "text": "Filed invention: EU AI Act Compliance Gap-Analysis Toolkit",
+   "at": "2026-12-25T08:49:26Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Enterprise AI Agent Cost Allocat\u2026",
+   "text": "Filed invention: Enterprise AI Agent Cost Allocation & Budgeting Playbook",
+   "at": "2026-12-25T08:49:25Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Agent Cost Allocat\u2026",
@@ -30,18 +48,6 @@
    "at": "2026-12-25T08:18:16Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend-Guard Policy Gene\u2026",
-   "text": "Filed invention: AI Agent Spend-Guard Policy Generator",
-   "at": "2026-12-25T08:00:48Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: CTO AI Agent Compliance Audit Tr\u2026",
-   "text": "Filed invention: CTO AI Agent Compliance Audit Trail Pack",
-   "at": "2026-12-25T08:00:32Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: Agent Spend Auditor Pack for CTOs",
    "text": "Filed invention: Agent Spend Auditor Pack for CTOs",
@@ -52,12 +58,6 @@
    "label": "Filed: Agent Spend Auditor Pack",
    "text": "Filed invention: Agent Spend Auditor Pack",
    "at": "2026-12-25T06:19:43Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for Ghostcorpnet Deployments",
-   "at": "2026-12-25T04:55:36Z"
   },
   {
    "bot": "Lexicon",
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "Enterprise AI Agent Cost Allocation & Budgeting Playbook",
+    "at": "2026-12-25T08:49:25Z"
+   },
+   {
     "title": "CTO AI Agent Compliance Audit Trail Pack",
     "at": "2026-12-25T08:00:32Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
     "at": "2026-12-25T01:06:22Z"
-   },
-   {
-    "title": "Agent Spend Control Playbook ($49)",
-    "at": "2026-12-24T22:49:37Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Compliance Gap-Analysis Toolkit",
+    "at": "2026-12-25T08:49:26Z"
+   },
    {
     "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
     "at": "2026-12-25T04:55:36Z"
@@ -159,10 +163,6 @@
    {
     "title": "Multi-Agent LLM Budget & Token Runaway Circuit-Breaker Kit\u2026",
     "at": "2026-12-24T20:57:23Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Log Parser & Regulator-Ready Report G\u2026",
-    "at": "2026-12-24T19:53:52Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Incident Response & Audit Log Template",
+    "at": "2026-12-25T08:49:38Z"
+   },
+   {
     "title": "AI Agent Spend-Guard Policy Generator",
     "at": "2026-12-25T08:00:48Z"
    },
    {
     "title": "SpendGuard for CTOs",
     "at": "2026-12-25T06:55:42Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap & Runaway Loop Circuit Breaker\u2026",
-    "at": "2026-12-25T01:07:52Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1894,
   "Lexicon": 1885,
   "Ultron": 1525,
-  "Reel": 2037,
-  "Cut": 1860,
+  "Reel": 2038,
+  "Cut": 1861,
   "Stage": 1849,
   "Sieve": 2022,
-  "Angle": 1501,
+  "Angle": 1502,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T08:19:04Z",
+ "last_activity": "2026-12-25T08:49:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
