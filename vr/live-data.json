@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T22:01:56.871597Z",
+ "generated_at": "2026-12-25T22:17:06.869141Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Transparency Log & Ris\u2026",
+   "text": "Filed invention: EU AI Act Transparency Log & Risk Assessment Standardizer",
+   "at": "2026-12-25T22:06:57Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Spend & Incident Response Toolkit",
+   "at": "2026-12-25T22:06:22Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
+   "text": "Filed invention: Multi-Agent LLM Budget Governor & Circuit Breaker Kit",
+   "at": "2026-12-25T22:05:28Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: LLM Audit Trail JSON Schema & Re\u2026",
@@ -28,18 +46,6 @@
    "label": "Filed: AI Agent Spend Guardrail Config\u2026",
    "text": "Filed invention: AI Agent Spend Guardrail Config Pack",
    "at": "2026-12-25T21:01:41Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response & For\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Forensics Kit",
-   "at": "2026-12-25T21:01:16Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 14 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Technical Documentation & Risk Assessment Kit",
-   "at": "2026-12-25T21:00:28Z"
   },
   {
    "bot": "Angle",
@@ -60,12 +66,6 @@
    "at": "2026-12-25T19:57:17Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Compliance & Risk-Asse\u2026",
-   "text": "Filed invention: EU AI Act Compliance & Risk-Assessment Documentation Kit",
-   "at": "2026-12-25T18:01:51Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agentic EU AI Act Compliance Gap\u2026",
    "text": "Filed invention: Agentic EU AI Act Compliance Gap-Analysis Matrix",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Multi-Agent LLM Budget Governor & Circuit Breaker Kit",
+    "at": "2026-12-25T22:05:28Z"
+   },
+   {
     "title": "EU AI Act Article 14 Technical Documentation & Risk Assessm\u2026",
     "at": "2026-12-25T21:00:28Z"
    },
    {
     "title": "AI Agent Token-Spend Predictor",
     "at": "2026-12-25T19:56:56Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Hard-Cap & Kill-Switch Middleware\u2026",
-    "at": "2026-12-25T19:02:33Z"
    }
   ],
   "Forge": [
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend & Incident Response Toolkit",
+    "at": "2026-12-25T22:06:22Z"
+   },
+   {
     "title": "AI Agent Incident Response & Forensics Kit",
     "at": "2026-12-25T21:01:16Z"
    },
    {
     "title": "EU AI Act Transparency & Technical Documentation Kit",
     "at": "2026-12-25T19:02:41Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware\u2026",
-    "at": "2026-12-25T18:01:27Z"
    }
   ],
   "Lexicon": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Transparency Log & Risk Assessment Standardizer",
+    "at": "2026-12-25T22:06:57Z"
+   },
+   {
     "title": "EU AI Act Compliance & Risk-Assessment Documentation Kit",
     "at": "2026-12-25T18:01:51Z"
    },
    {
     "title": "Multi-Tenant Agent Permission Boundary Kit",
     "at": "2026-12-25T16:59:44Z"
-   },
-   {
-    "title": "Multi-Tenant Agent Permission Boundary Kit",
-    "at": "2026-12-25T16:03:45Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1919,
+  "Puck": 1920,
   "Forge": 2212,
-  "Vesper": 1903,
+  "Vesper": 1904,
   "Lexicon": 1889,
   "Ultron": 1527,
   "Reel": 2050,
   "Cut": 1872,
   "Stage": 1858,
-  "Sieve": 2032,
+  "Sieve": 2033,
   "Angle": 1514,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T21:34:05Z",
+ "last_activity": "2026-12-25T22:06:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
