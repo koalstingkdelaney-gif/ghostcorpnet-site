@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T01:27:59.363892Z",
+ "generated_at": "2026-12-25T01:43:07.607439Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for Autonomous Agents ($149)",
+   "at": "2026-12-25T01:41:43Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Multi-Agent Token Leak & Spend A\u2026",
+   "text": "Filed invention: Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
+   "at": "2026-12-25T01:39:40Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Cost-Cap & R\u2026",
@@ -36,22 +48,10 @@
    "at": "2026-12-24T23:23:43Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response & Aud\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Audit Kit ($99)",
-   "at": "2026-12-24T23:23:15Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Agent Spend Guard Kit\u2026",
    "text": "Filed invention: EU AI Act Agent Spend Guard Kit ($99)",
    "at": "2026-12-24T23:22:04Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act High-Risk System Audit\u2026",
-   "text": "Filed invention: EU AI Act High-Risk System Audit Log Generator & Validator ($199)",
-   "at": "2026-12-24T21:28:19Z"
   },
   {
    "bot": "Cut",
@@ -111,16 +111,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
+    "at": "2026-12-25T01:39:40Z"
+   },
+   {
     "title": "EU AI Act High-Risk System Audit Log Generator & Validator\u2026",
     "at": "2026-12-24T21:28:19Z"
    },
    {
     "title": "Enterprise AI Agent Security Audit & Red-Teaming Toolkit ($\u2026",
     "at": "2026-12-24T19:24:53Z"
-   },
-   {
-    "title": "Agent Spend Incident Response Kit ($149 Gumroad)",
-    "at": "2026-12-24T17:24:48Z"
    }
   ],
   "Ultron": [
@@ -167,16 +167,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Incident Response Playbook for Autonomous Agents ($149)",
+    "at": "2026-12-25T01:41:43Z"
+   },
+   {
     "title": "AI Agent Incident Response & Audit Kit ($99)",
     "at": "2026-12-24T23:23:15Z"
    },
    {
     "title": "AI Agent Incident Response & Audit Kit ($99)",
     "at": "2026-12-24T22:17:59Z"
-   },
-   {
-    "title": "Multi-Agent LLM Incident Response Playbook ($99 Gumroad)",
-    "at": "2026-12-24T21:29:24Z"
    }
   ],
   "Sieve": [
@@ -240,18 +240,18 @@
   "Puck": 1908,
   "Forge": 2205,
   "Vesper": 1893,
-  "Lexicon": 1884,
+  "Lexicon": 1885,
   "Ultron": 1525,
   "Reel": 2036,
   "Cut": 1859,
-  "Stage": 1845,
+  "Stage": 1846,
   "Sieve": 2019,
   "Angle": 1499,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T01:07:52Z",
+ "last_activity": "2026-12-25T01:41:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
