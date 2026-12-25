@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T11:05:48.696866Z",
+ "generated_at": "2026-12-25T11:20:58.736054Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Governance & Audit Read\u2026",
+   "text": "Filed invention: AI Agent Governance & Audit Readiness Kit",
+   "at": "2026-12-25T11:07:49Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Kill-Switch & R\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Resource Limiter Kit",
+   "at": "2026-12-25T11:07:43Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Forensic Playbook",
+   "at": "2026-12-25T11:07:37Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Kill-Switch & R\u2026",
+   "text": "Filed invention: Autonomous Agent Kill-Switch & Resource Limiter Kit",
+   "at": "2026-12-25T11:07:29Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Kill-Switch & R\u2026",
@@ -30,12 +54,6 @@
    "at": "2026-12-25T10:37:14Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Risk Assessment & Comp\u2026",
-   "text": "Filed invention: EU AI Act Risk Assessment & Compliance Generator",
-   "at": "2026-12-25T10:06:55Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: LLM Guardrail Middleware for Lan\u2026",
    "text": "Filed invention: LLM Guardrail Middleware for LangChain & LlamaIndex",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous Agent Sandbox Escape\u2026",
    "text": "Filed invention: Autonomous Agent Sandbox Escape & Kill-Switch Validator",
    "at": "2026-12-25T10:06:14Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Post-Mortem Kit",
-   "at": "2026-12-25T09:20:01Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Multi-Agent API Rate-Limit & Tok\u2026",
-   "text": "Filed invention: Multi-Agent API Rate-Limit & Token Quota Governor",
-   "at": "2026-12-25T09:19:56Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Guardrail & Com\u2026",
-   "text": "Filed invention: Autonomous Agent Guardrail & Compliance Policy Pack",
-   "at": "2026-12-25T09:19:48Z"
   }
  ],
  "outputs": {
@@ -97,19 +97,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Incident-Response & Forensic Playbook",
+    "at": "2026-12-25T11:07:37Z"
+   },
+   {
     "title": "Multi-Agent API Rate-Limit & Token Quota Governor",
     "at": "2026-12-25T09:19:56Z"
    },
    {
     "title": "Agent Spend Auditor Pack",
     "at": "2026-12-25T06:19:43Z"
-   },
-   {
-    "title": "EU AI Act Agent Spend Guard Kit ($99)",
-    "at": "2026-12-24T23:22:04Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
+    "at": "2026-12-25T11:07:29Z"
+   },
    {
     "title": "Autonomous Agent Guardrail & Compliance Policy Pack",
     "at": "2026-12-25T09:19:48Z"
@@ -117,10 +121,6 @@
    {
     "title": "Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
     "at": "2026-12-25T01:39:40Z"
-   },
-   {
-    "title": "EU AI Act High-Risk System Audit Log Generator & Validator\u2026",
-    "at": "2026-12-24T21:28:19Z"
    }
   ],
   "Ultron": [
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
+    "at": "2026-12-25T11:07:43Z"
+   },
+   {
     "title": "Autonomous Agent Incident Response Playbook & Post-Mortem K\u2026",
     "at": "2026-12-25T09:20:01Z"
    },
    {
     "title": "Agent Spend Auditor Pack for CTOs",
     "at": "2026-12-25T07:29:04Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
-    "at": "2026-12-25T04:22:47Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Governance & Audit Readiness Kit",
+    "at": "2026-12-25T11:07:49Z"
+   },
    {
     "title": "EU AI Act Risk Assessment & Compliance Generator",
     "at": "2026-12-25T10:06:55Z"
@@ -187,10 +191,6 @@
    {
     "title": "EU AI Act Technical Compliance & Documentation Suite",
     "at": "2026-12-25T09:20:04Z"
-   },
-   {
-    "title": "Enterprise AI Agent Cost Allocation & Budgeting Playbook",
-    "at": "2026-12-25T08:19:04Z"
    }
   ],
   "Angle": [
@@ -239,19 +239,19 @@
  "totals": {
   "Puck": 1910,
   "Forge": 2207,
-  "Vesper": 1895,
-  "Lexicon": 1886,
+  "Vesper": 1896,
+  "Lexicon": 1887,
   "Ultron": 1525,
   "Reel": 2040,
   "Cut": 1863,
-  "Stage": 1850,
-  "Sieve": 2024,
+  "Stage": 1851,
+  "Sieve": 2025,
   "Angle": 1504,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T10:37:23Z",
+ "last_activity": "2026-12-25T11:07:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
