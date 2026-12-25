@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T23:02:36.875781Z",
+ "generated_at": "2026-12-25T23:20:05.786108Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
+   "at": "2026-12-25T23:08:20Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
    "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
    "at": "2026-12-25T22:38:57Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Transparency Log & Ris\u2026",
-   "text": "Filed invention: EU AI Act Transparency Log & Risk Assessment Standardizer",
-   "at": "2026-12-25T22:06:57Z"
   },
   {
    "bot": "Vesper",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Agent Audit Trail Generator",
+    "at": "2026-12-25T23:08:20Z"
+   },
+   {
     "title": "EU AI Act Transparency Log & Risk Assessment Standardizer",
     "at": "2026-12-25T22:06:57Z"
    },
    {
     "title": "EU AI Act Compliance & Risk-Assessment Documentation Kit",
     "at": "2026-12-25T18:01:51Z"
-   },
-   {
-    "title": "Multi-Tenant Agent Permission Boundary Kit",
-    "at": "2026-12-25T16:59:44Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 2050,
   "Cut": 1873,
   "Stage": 1858,
-  "Sieve": 2033,
+  "Sieve": 2034,
   "Angle": 1514,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T22:38:57Z",
+ "last_activity": "2026-12-25T23:08:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
