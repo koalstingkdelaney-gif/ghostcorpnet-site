@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T09:17:41.346815Z",
+ "generated_at": "2026-12-25T09:32:49.677583Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Technical Compliance &\u2026",
+   "text": "Filed invention: EU AI Act Technical Compliance & Documentation Suite",
+   "at": "2026-12-25T09:20:04Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Post-Mortem Kit",
+   "at": "2026-12-25T09:20:01Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Multi-Agent API Rate-Limit & Tok\u2026",
+   "text": "Filed invention: Multi-Agent API Rate-Limit & Token Quota Governor",
+   "at": "2026-12-25T09:19:56Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Guardrail & Com\u2026",
+   "text": "Filed invention: Autonomous Agent Guardrail & Compliance Policy Pack",
+   "at": "2026-12-25T09:19:48Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Incident Response & Au\u2026",
@@ -30,12 +54,6 @@
    "at": "2026-12-25T08:49:25Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Cost Allocat\u2026",
-   "text": "Filed invention: Enterprise AI Agent Cost Allocation & Budgeting Playbook",
-   "at": "2026-12-25T08:19:04Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Script",
@@ -46,24 +64,6 @@
    "label": "Filed: Agent-Mesh Emergency Kill-Switch\u2026",
    "text": "Filed invention: Agent-Mesh Emergency Kill-Switch Script",
    "at": "2026-12-25T08:18:16Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Spend Auditor Pack for CTOs",
-   "text": "Filed invention: Agent Spend Auditor Pack for CTOs",
-   "at": "2026-12-25T07:29:04Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Spend Auditor Pack",
-   "text": "Filed invention: Agent Spend Auditor Pack",
-   "at": "2026-12-25T06:19:43Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Multi-Agent Token Leak & Spend A\u2026",
-   "text": "Filed invention: Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
-   "at": "2026-12-25T01:39:40Z"
   }
  ],
  "outputs": {
@@ -97,19 +97,23 @@
   ],
   "Vesper": [
    {
+    "title": "Multi-Agent API Rate-Limit & Token Quota Governor",
+    "at": "2026-12-25T09:19:56Z"
+   },
+   {
     "title": "Agent Spend Auditor Pack",
     "at": "2026-12-25T06:19:43Z"
    },
    {
     "title": "EU AI Act Agent Spend Guard Kit ($99)",
     "at": "2026-12-24T23:22:04Z"
-   },
-   {
-    "title": "AI Agent Spend & Audit Guard Kit",
-    "at": "2026-12-24T21:29:15Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous Agent Guardrail & Compliance Policy Pack",
+    "at": "2026-12-25T09:19:48Z"
+   },
    {
     "title": "Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
     "at": "2026-12-25T01:39:40Z"
@@ -117,10 +121,6 @@
    {
     "title": "EU AI Act High-Risk System Audit Log Generator & Validator\u2026",
     "at": "2026-12-24T21:28:19Z"
-   },
-   {
-    "title": "Enterprise AI Agent Security Audit & Red-Teaming Toolkit ($\u2026",
-    "at": "2026-12-24T19:24:53Z"
    }
   ],
   "Ultron": [
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Incident Response Playbook & Post-Mortem K\u2026",
+    "at": "2026-12-25T09:20:01Z"
+   },
+   {
     "title": "Agent Spend Auditor Pack for CTOs",
     "at": "2026-12-25T07:29:04Z"
    },
    {
     "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
     "at": "2026-12-25T04:22:47Z"
-   },
-   {
-    "title": "AI Agent Spend Control & Audit Kit",
-    "at": "2026-12-25T03:42:18Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Technical Compliance & Documentation Suite",
+    "at": "2026-12-25T09:20:04Z"
+   },
    {
     "title": "Enterprise AI Agent Cost Allocation & Budgeting Playbook",
     "at": "2026-12-25T08:19:04Z"
@@ -187,10 +191,6 @@
    {
     "title": "CTO AI Spend Cap & Compliance Kit",
     "at": "2026-12-25T07:29:38Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for Ghostcorpnet Deployments",
-    "at": "2026-12-25T04:22:58Z"
    }
   ],
   "Angle": [
@@ -239,19 +239,19 @@
  "totals": {
   "Puck": 1909,
   "Forge": 2206,
-  "Vesper": 1894,
-  "Lexicon": 1885,
+  "Vesper": 1895,
+  "Lexicon": 1886,
   "Ultron": 1525,
   "Reel": 2038,
   "Cut": 1861,
-  "Stage": 1849,
-  "Sieve": 2022,
+  "Stage": 1850,
+  "Sieve": 2023,
   "Angle": 1502,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T08:49:38Z",
+ "last_activity": "2026-12-25T09:20:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
