@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T20:25:22.070469Z",
+ "generated_at": "2026-12-25T20:40:29.484379Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Compliance Documentati\u2026",
+   "text": "Filed invention: EU AI Act Compliance Documentation & Readiness Kit for Engineering Leads",
+   "at": "2026-12-25T20:30:08Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Spend & Incident Response Playbook",
+   "at": "2026-12-25T20:29:23Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Response & For\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Forensics Kit",
+   "at": "2026-12-25T20:29:10Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Spend & Incident Respon\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: AI Agent Token-Spend Predictor",
    "text": "Filed invention: AI Agent Token-Spend Predictor",
    "at": "2026-12-25T19:56:56Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Cost Governo\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Governor Kit",
-   "at": "2026-12-25T19:26:45Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend Cap & Kill-Switch\u2026",
-   "text": "Filed invention: AI Agent Spend Cap & Kill-Switch Compliance Kit",
-   "at": "2026-12-25T19:26:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Enterprise AI Agent Spend Audit\u2026",
-   "text": "Filed invention: Enterprise AI Agent Spend Audit Kit",
-   "at": "2026-12-25T19:26:25Z"
   },
   {
    "bot": "Vesper",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Response & Forensics Kit",
+    "at": "2026-12-25T20:29:10Z"
+   },
+   {
     "title": "Enterprise AI Agent Spend Audit Kit",
     "at": "2026-12-25T19:26:25Z"
    },
    {
     "title": "AI Agent Spend Leak Auditor",
     "at": "2026-12-25T18:32:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident-Response Playbook & Log Parser",
-    "at": "2026-12-25T17:30:20Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Spend & Incident Response Playbook",
+    "at": "2026-12-25T20:29:23Z"
+   },
    {
     "title": "AI Agent Spend Cap & Kill-Switch Compliance Kit",
     "at": "2026-12-25T19:26:30Z"
@@ -165,10 +169,6 @@
    {
     "title": "Autonomous AI Agent Spend Hard-Limit & Cost-Kill Middleware\u2026",
     "at": "2026-12-25T18:32:17Z"
-   },
-   {
-    "title": "Autonomous Agent Token Budget & Circuit-Breaker Middleware\u2026",
-    "at": "2026-12-25T16:28:52Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Compliance Documentation & Readiness Kit for Engi\u2026",
+    "at": "2026-12-25T20:30:08Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost Governor Kit",
     "at": "2026-12-25T19:26:45Z"
    },
    {
     "title": "Enterprise AI Agent Token Budget & Hard-Cap Kit",
     "at": "2026-12-25T18:32:25Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Hard-Limit Middleware & Audit Log\u2026",
-    "at": "2026-12-25T17:30:43Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1902,
   "Lexicon": 1889,
   "Ultron": 1526,
-  "Reel": 2048,
-  "Cut": 1871,
+  "Reel": 2049,
+  "Cut": 1872,
   "Stage": 1857,
   "Sieve": 2032,
-  "Angle": 1513,
+  "Angle": 1514,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T19:57:57Z",
+ "last_activity": "2026-12-25T20:30:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
