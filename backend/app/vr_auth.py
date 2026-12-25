@@ -170,9 +170,18 @@ def owner_archive_login(request: Request) -> str:
     return login
 
 
+def require_same_origin(request: Request) -> None:
+    if not PUBLIC_ORIGIN:
+        raise HTTPException(status_code=503, detail="Owner mutation origin is not configured")
+    origin = request.headers.get("origin", "").rstrip("/")
+    if not origin or not hmac.compare_digest(origin, PUBLIC_ORIGIN):
+        raise HTTPException(status_code=403, detail="Same-origin owner mutation required")
+
+
 @router.post("/api/vr/conversations", status_code=201)
 def import_conversation(body: ConversationImport, request: Request, response: Response):
     login = owner_archive_login(request)
+    require_same_origin(request)
     cipher = archive_cipher()
     if cipher is None:
         raise HTTPException(status_code=503, detail="Encrypted conversation archive is not configured")
@@ -287,6 +296,7 @@ def get_conversation(conversation_id: str, request: Request):
 @router.delete("/api/vr/conversations/{conversation_id}")
 def delete_conversation(conversation_id: str, request: Request):
     login = owner_archive_login(request)
+    require_same_origin(request)
     now = time.time()
     conn = db()
     try:
