@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-25T13:10:52.527350Z",
+ "generated_at": "2026-12-25T13:26:00.258376Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Cost Governo\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Governor Kit",
+   "at": "2026-12-25T13:12:24Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend-to-Risk Auditor",
+   "text": "Filed invention: AI Agent Spend-to-Risk Auditor",
+   "at": "2026-12-25T13:12:18Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Audit Trail & I\u2026",
+   "text": "Filed invention: Autonomous Agent Audit Trail & Incident Response Playbook",
+   "at": "2026-12-25T13:12:10Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Compliance Documentati\u2026",
+   "text": "Filed invention: EU AI Act Compliance Documentation Generator",
+   "at": "2026-12-25T13:12:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
@@ -30,12 +54,6 @@
    "at": "2026-12-25T12:41:33Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Agent-to-Database Permission Sha\u2026",
-   "text": "Filed invention: Agent-to-Database Permission Sharding Kit",
-   "at": "2026-12-25T12:08:59Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent-to-Database Permission Sha\u2026",
    "text": "Filed invention: Agent-to-Database Permission Sharding Kit",
@@ -46,24 +64,6 @@
    "label": "Filed: Multi-Tenant Agent Permission Bo\u2026",
    "text": "Filed invention: Multi-Tenant Agent Permission Boundary Toolkit",
    "at": "2026-12-25T12:08:31Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Kill-Switch & R\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch & Resource Limiter Kit",
-   "at": "2026-12-25T11:07:43Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response & Forensic Playbook",
-   "at": "2026-12-25T11:07:37Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Kill-Switch & R\u2026",
-   "text": "Filed invention: Autonomous Agent Kill-Switch & Resource Limiter Kit",
-   "at": "2026-12-25T11:07:29Z"
   }
  ],
  "outputs": {
@@ -97,19 +97,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Audit Trail & Incident Response Playbook",
+    "at": "2026-12-25T13:12:10Z"
+   },
+   {
     "title": "Autonomous Agent Incident-Response & Forensic Playbook",
     "at": "2026-12-25T11:07:37Z"
    },
    {
     "title": "Multi-Agent API Rate-Limit & Token Quota Governor",
     "at": "2026-12-25T09:19:56Z"
-   },
-   {
-    "title": "Agent Spend Auditor Pack",
-    "at": "2026-12-25T06:19:43Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Compliance Documentation Generator",
+    "at": "2026-12-25T13:12:01Z"
+   },
    {
     "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
     "at": "2026-12-25T11:07:29Z"
@@ -117,10 +121,6 @@
    {
     "title": "Autonomous Agent Guardrail & Compliance Policy Pack",
     "at": "2026-12-25T09:19:48Z"
-   },
-   {
-    "title": "Multi-Agent Token Leak & Spend Audit Toolkit ($149)",
-    "at": "2026-12-25T01:39:40Z"
    }
   ],
   "Ultron": [
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend-to-Risk Auditor",
+    "at": "2026-12-25T13:12:18Z"
+   },
+   {
     "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
     "at": "2026-12-25T11:07:43Z"
    },
    {
     "title": "Autonomous Agent Incident Response Playbook & Post-Mortem K\u2026",
     "at": "2026-12-25T09:20:01Z"
-   },
-   {
-    "title": "Agent Spend Auditor Pack for CTOs",
-    "at": "2026-12-25T07:29:04Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Cost Governor Kit",
+    "at": "2026-12-25T13:12:24Z"
+   },
    {
     "title": "Agent-to-Database Permission Sharding Kit",
     "at": "2026-12-25T12:08:59Z"
@@ -187,10 +191,6 @@
    {
     "title": "AI Agent Governance & Audit Readiness Kit",
     "at": "2026-12-25T11:07:49Z"
-   },
-   {
-    "title": "EU AI Act Risk Assessment & Compliance Generator",
-    "at": "2026-12-25T10:06:55Z"
    }
   ],
   "Angle": [
@@ -239,19 +239,19 @@
  "totals": {
   "Puck": 1911,
   "Forge": 2208,
-  "Vesper": 1896,
-  "Lexicon": 1887,
+  "Vesper": 1897,
+  "Lexicon": 1888,
   "Ultron": 1525,
   "Reel": 2041,
   "Cut": 1865,
-  "Stage": 1851,
-  "Sieve": 2026,
+  "Stage": 1852,
+  "Sieve": 2027,
   "Angle": 1506,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T12:41:45Z",
+ "last_activity": "2026-12-25T13:12:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
