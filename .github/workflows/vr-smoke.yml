@@ -29,3 +29,5 @@ jobs:
           node-version: "22"
       - name: Parse and smoke-check VR pages
         run: node scripts/check-vr-pages.mjs
+      - name: Validate owner app update pipeline
+        run: node scripts/check-owner-app-updates.mjs
