@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T11:02:10.498641Z",
+ "generated_at": "2026-12-26T11:17:19.482906Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Guardrail &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Guardrail & Compliance Kit",
+   "at": "2026-12-26T11:10:14Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Spend-Cap &\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Cap & Token Leakage Enforcement Engine",
+   "at": "2026-12-26T11:10:07Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Cost-Cap Imp\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap Implementation Kit",
+   "at": "2026-12-26T11:10:05Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
@@ -36,18 +54,6 @@
    "at": "2026-12-26T10:39:26Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
-   "at": "2026-12-26T10:09:20Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Spend-Guard\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend-Guard Middleware & Cost-Cap Kit",
-   "at": "2026-12-26T10:09:11Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Audit Log Sanitizer & C\u2026",
    "text": "Filed invention: AI Agent Audit Log Sanitizer & Compliance Mapper",
@@ -58,12 +64,6 @@
    "label": "Filed: Autonomous AI Agent Cost-Cap Mid\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost-Cap Middleware",
    "at": "2026-12-26T09:38:15Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Spend-Cap Po\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend-Cap Policy Suite",
-   "at": "2026-12-26T09:07:37Z"
   }
  ],
  "outputs": {
@@ -139,19 +139,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Cost-Cap Implementation Kit",
+    "at": "2026-12-26T11:10:05Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend-Guard Middleware & Cost-Cap Kit",
     "at": "2026-12-26T10:09:11Z"
    },
    {
     "title": "Autonomous AI Agent Incident Runbook & Post-Mortem Suite",
     "at": "2026-12-26T09:07:35Z"
-   },
-   {
-    "title": "AI Agent Spend Circuit Breaker Kit",
-    "at": "2026-12-26T08:06:12Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Spend-Cap & Token Leakage Enforcement E\u2026",
+    "at": "2026-12-26T11:10:07Z"
+   },
    {
     "title": "Autonomous AI Agent Spend-Cap Policy Suite",
     "at": "2026-12-26T09:07:37Z"
@@ -159,10 +163,6 @@
    {
     "title": "EU AI Act Agent Audit Trail Generator",
     "at": "2026-12-25T22:38:57Z"
-   },
-   {
-    "title": "AI Agent Spend & Incident Response Playbook",
-    "at": "2026-12-25T20:29:23Z"
    }
   ],
   "Stage": [
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Guardrail & Compliance Kit",
+    "at": "2026-12-26T11:10:14Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-26T10:09:20Z"
    },
    {
     "title": "EU AI Act Compliance Documentation & Audit Kit",
     "at": "2026-12-26T09:07:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend Governor Kit",
-    "at": "2026-12-26T08:06:21Z"
    }
   ],
   "Dork Scouts": [
@@ -242,16 +242,16 @@
   "Vesper": 1906,
   "Lexicon": 1892,
   "Ultron": 1527,
-  "Reel": 2055,
-  "Cut": 1874,
+  "Reel": 2056,
+  "Cut": 1875,
   "Stage": 1863,
   "Sieve": 2038,
-  "Angle": 1518,
+  "Angle": 1519,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T10:39:48Z",
+ "last_activity": "2026-12-26T11:10:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
