@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T09:16:07.481409Z",
+ "generated_at": "2026-12-26T09:31:17.477003Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -64,12 +64,6 @@
    "label": "Filed: Autonomous Agent Spend & Token C\u2026",
    "text": "Filed invention: Autonomous Agent Spend & Token Cap Playbook",
    "at": "2026-12-26T03:26:43Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous API Rate-Limit & Toke\u2026",
-   "text": "Filed invention: Autonomous API Rate-Limit & Token Leakage Shield",
-   "at": "2026-12-25T21:26:13Z"
   }
  ],
  "outputs": {
