@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T18:34:20.460207Z",
+ "generated_at": "2026-12-26T18:49:30.497761Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Agent Token Budget\u2026",
+   "text": "Filed invention: Enterprise AI Agent Token Budget Enforcement & Rate-Limiting Framework",
+   "at": "2026-12-26T18:36:58Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Enterprise AI Agent Cost Runaway\u2026",
+   "text": "Filed invention: Enterprise AI Agent Cost Runaway Incident Playbook & Mitigation Guide",
+   "at": "2026-12-26T18:36:53Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Enterprise AI Agent Token-Leak C\u2026",
+   "text": "Filed invention: Enterprise AI Agent Token-Leak Circuit-Breaker Kit",
+   "at": "2026-12-26T18:36:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Enterprise AI Agent Cost-Cap Con\u2026",
+   "text": "Filed invention: Enterprise AI Agent Cost-Cap Configuration & Enforcement Guide",
+   "at": "2026-12-26T18:36:27Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Enterprise AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Enterprise AI Agent Prompt Injection Incident Post-Mortem Playbook",
+   "at": "2026-12-26T18:36:21Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous API Cost Governor for\u2026",
+   "text": "Filed invention: Autonomous API Cost Governor for Multi-Tenant LLM Fleets",
+   "at": "2026-12-26T18:35:00Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Enterprise AI Agent Circuit-Brea\u2026",
@@ -30,50 +66,18 @@
    "at": "2026-12-26T18:06:00Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Cost Governa\u2026",
-   "text": "Filed invention: Enterprise AI Agent Cost Governance & Circuit-Breaker Integration Kit",
-   "at": "2026-12-26T17:35:22Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Enterprise AI Agent API Rate-Lim\u2026",
-   "text": "Filed invention: Enterprise AI Agent API Rate-Limiting & Cost-Control Gateway",
-   "at": "2026-12-26T17:35:16Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Integration Kit",
    "at": "2026-12-26T17:35:08Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Enterprise AI Agent Shadow-IT &\u2026",
-   "text": "Filed invention: Enterprise AI Agent Shadow-IT & Unauthorized API Discovery Kit",
-   "at": "2026-12-26T17:34:51Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Middleware",
-   "at": "2026-12-26T16:46:25Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Token-Throttling Middleware Package",
-   "at": "2026-12-26T16:46:13Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Circuit-Tax API",
-   "at": "2026-12-26T12:02:07Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Enterprise AI Agent Prompt Injection Incident Post-Mortem P\u2026",
+    "at": "2026-12-26T18:36:21Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Token-Throttling Midd\u2026",
     "at": "2026-12-26T16:46:13Z"
@@ -81,13 +85,13 @@
    {
     "title": "LLM Agent \"Dead-Man's Switch\" Incident Response Kit",
     "at": "2026-12-26T14:43:52Z"
-   },
-   {
-    "title": "Autonomous AI Agent Failover & Cost-Cap Playbook",
-    "at": "2026-12-26T12:41:26Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Enterprise AI Agent Token-Leak Circuit-Breaker Kit",
+    "at": "2026-12-26T18:36:33Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Middleware",
     "at": "2026-12-26T16:46:25Z"
@@ -95,10 +99,6 @@
    {
     "title": "LLM Agent Rate-Limit & Circuit Breaker SDK",
     "at": "2026-12-26T14:43:59Z"
-   },
-   {
-    "title": "Production-Ready AI Agent Spend-Cap & Middleware Implementa\u2026",
-    "at": "2026-12-26T12:41:40Z"
    }
   ],
   "Vesper": [
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "Enterprise AI Agent Cost-Cap Configuration & Enforcement Gu\u2026",
+    "at": "2026-12-26T18:36:27Z"
+   },
+   {
     "title": "Enterprise AI Agent Shadow-IT & Unauthorized API Discovery\u2026",
     "at": "2026-12-26T17:34:51Z"
    },
    {
     "title": "AI Agent Spend-Burn Calculator",
     "at": "2026-12-26T15:44:50Z"
-   },
-   {
-    "title": "LLM Agent API Spend-Guard & Kill-Switch Middleware",
-    "at": "2026-12-26T14:43:56Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Autonomous API Cost Governor for Multi-Tenant LLM Fleets",
+    "at": "2026-12-26T18:35:00Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Circuit-Tax API",
     "at": "2026-12-26T12:02:07Z"
@@ -137,10 +141,6 @@
    {
     "title": "Autonomous API Rate-Limit & Token Leakage Shield",
     "at": "2026-12-25T21:26:13Z"
-   },
-   {
-    "title": "Autonomous AI Agent Self-Healing Circuit-Breaker & Token-Lo\u2026",
-    "at": "2026-12-25T18:28:46Z"
    }
   ],
   "Reel": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Enterprise AI Agent Cost Runaway Incident Playbook & Mitiga\u2026",
+    "at": "2026-12-26T18:36:53Z"
+   },
+   {
     "title": "Enterprise AI Agent API Rate-Limiting & Cost-Control Gateway",
     "at": "2026-12-26T17:35:16Z"
    },
    {
     "title": "LLM Agent Cost-Control Audit & Remediation Kit",
     "at": "2026-12-26T15:45:06Z"
-   },
-   {
-    "title": "EU AI Act Compliance & Audit Trail Kit for AI Agents",
-    "at": "2026-12-26T14:44:10Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Enterprise AI Agent Token Budget Enforcement & Rate-Limitin\u2026",
+    "at": "2026-12-26T18:36:58Z"
+   },
    {
     "title": "Enterprise AI Agent Cost Governance & Circuit-Breaker Integ\u2026",
     "at": "2026-12-26T17:35:22Z"
@@ -193,10 +197,6 @@
    {
     "title": "LLM Agent Spend Runaway Protection Suite",
     "at": "2026-12-26T16:46:41Z"
-   },
-   {
-    "title": "Enterprise LLM Token Leakage & Spend-Cap Audit Toolkit",
-    "at": "2026-12-26T15:45:10Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1925,
-  "Forge": 2218,
+  "Puck": 1926,
+  "Forge": 2219,
   "Vesper": 1911,
-  "Lexicon": 1898,
-  "Ultron": 1528,
+  "Lexicon": 1899,
+  "Ultron": 1529,
   "Reel": 2063,
   "Cut": 1882,
-  "Stage": 1869,
-  "Sieve": 2044,
+  "Stage": 1870,
+  "Sieve": 2045,
   "Angle": 1526,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T18:06:14Z",
+ "last_activity": "2026-12-26T18:36:58Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
