@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T05:28:25.264614Z",
+ "generated_at": "2026-12-26T05:43:35.951509Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Spend & Permission Audit K\u2026",
+   "text": "Filed invention: Agent Spend & Permission Audit Kit",
+   "at": "2026-12-26T05:29:39Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Incident Response Playbook Kit",
@@ -111,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent Spend & Permission Audit Kit",
+    "at": "2026-12-26T05:29:39Z"
+   },
+   {
     "title": "Agentic EU AI Act Compliance Gap-Analysis Matrix",
     "at": "2026-12-25T15:02:16Z"
    },
    {
     "title": "EU AI Act Compliance Documentation Generator",
     "at": "2026-12-25T13:12:01Z"
-   },
-   {
-    "title": "Autonomous Agent Kill-Switch & Resource Limiter Kit",
-    "at": "2026-12-25T11:07:29Z"
    }
   ],
   "Ultron": [
@@ -240,7 +246,7 @@
   "Puck": 1920,
   "Forge": 2212,
   "Vesper": 1905,
-  "Lexicon": 1889,
+  "Lexicon": 1890,
   "Ultron": 1527,
   "Reel": 2051,
   "Cut": 1873,
@@ -251,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T05:14:39Z",
+ "last_activity": "2026-12-26T05:29:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
