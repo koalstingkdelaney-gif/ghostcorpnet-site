@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T07:29:51.766643Z",
+ "generated_at": "2026-12-26T07:45:01.087287Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Spend Circuit Breaker Conf\u2026",
+   "text": "Filed invention: Agent Spend Circuit Breaker Config Pack",
+   "at": "2026-12-26T07:32:27Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: Agent Spend Circuit Breaker Conf\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous API Rate-Limit & Toke\u2026",
    "text": "Filed invention: Autonomous API Rate-Limit & Token Leakage Shield",
    "at": "2026-12-25T21:26:13Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response & For\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Forensics Kit",
-   "at": "2026-12-25T19:57:17Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "Agent Spend Circuit Breaker Config Pack",
+    "at": "2026-12-26T07:32:27Z"
+   },
+   {
     "title": "AI Agent Incident Response & Forensics Kit",
     "at": "2026-12-25T19:57:17Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Kill Switch",
     "at": "2026-12-25T18:01:18Z"
-   },
-   {
-    "title": "Autonomous Agent Token Exhaustion Incident Post-Mortem and\u2026",
-    "at": "2026-12-25T16:03:33Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1920,
-  "Forge": 2212,
+  "Forge": 2213,
   "Vesper": 1905,
   "Lexicon": 1890,
   "Ultron": 1527,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T07:16:13Z",
+ "last_activity": "2026-12-26T07:32:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
