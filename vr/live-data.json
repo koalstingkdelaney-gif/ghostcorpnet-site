@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T15:04:42.617528Z",
+ "generated_at": "2026-12-26T15:19:51.559263Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Production AI Agent Governance &\u2026",
+   "text": "Filed invention: Production AI Agent Governance & Token-Cap Framework",
+   "at": "2026-12-26T15:14:38Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend-Burn Calculator",
+   "text": "Filed invention: AI Agent Spend-Burn Calculator",
+   "at": "2026-12-26T15:14:30Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Production AI Agent Token Budget\u2026",
+   "text": "Filed invention: Production AI Agent Token Budgeting & Governance Kit",
+   "at": "2026-12-26T15:14:28Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Infrastructure \"Post-M\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: LLM Agent \"Dead-Man's Switch\" In\u2026",
    "text": "Filed invention: LLM Agent \"Dead-Man's Switch\" Incident Response Kit",
    "at": "2026-12-26T14:43:52Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend-Burn Calculator",
-   "text": "Filed invention: AI Agent Spend-Burn Calculator",
-   "at": "2026-12-26T14:13:36Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent API Spend-Guard & Kill\u2026",
-   "text": "Filed invention: LLM Agent API Spend-Guard & Kill-Switch Kit",
-   "at": "2026-12-26T14:13:30Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Production AI Agent Token Budget\u2026",
-   "text": "Filed invention: Production AI Agent Token Budgeting & Governance Kit",
-   "at": "2026-12-26T14:13:27Z"
   },
   {
    "bot": "Vesper",
@@ -146,18 +146,22 @@
   "Reel": [
    {
     "title": "Production AI Agent Token Budgeting & Governance Kit",
+    "at": "2026-12-26T15:14:28Z"
+   },
+   {
+    "title": "Production AI Agent Token Budgeting & Governance Kit",
     "at": "2026-12-26T14:13:27Z"
    },
    {
     "title": "Production-Ready AI Agent Spend-Cap & Middleware Implementa\u2026",
     "at": "2026-12-26T13:12:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap Enforcement Kit",
-    "at": "2026-12-26T12:11:08Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Spend-Burn Calculator",
+    "at": "2026-12-26T15:14:30Z"
+   },
    {
     "title": "LLM Agent API Spend-Guard & Kill-Switch Kit",
     "at": "2026-12-26T14:13:30Z"
@@ -165,10 +169,6 @@
    {
     "title": "Autonomous AI Agent Token-Budgeting Middleware Kit",
     "at": "2026-12-26T13:12:28Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend-Cap & Token-Burst Incident Playbo\u2026",
-    "at": "2026-12-26T12:11:11Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Production AI Agent Governance & Token-Cap Framework",
+    "at": "2026-12-26T15:14:38Z"
+   },
+   {
     "title": "AI Agent Spend-Burn Calculator",
     "at": "2026-12-26T14:13:36Z"
    },
    {
     "title": "AI Agent Spend-Cap & Compliance Middleware Kit",
     "at": "2026-12-26T13:12:35Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap Compliance Kit",
-    "at": "2026-12-26T12:11:17Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1909,
   "Lexicon": 1896,
   "Ultron": 1528,
-  "Reel": 2059,
-  "Cut": 1878,
+  "Reel": 2060,
+  "Cut": 1879,
   "Stage": 1867,
   "Sieve": 2041,
-  "Angle": 1522,
+  "Angle": 1523,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T14:44:12Z",
+ "last_activity": "2026-12-26T15:14:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
