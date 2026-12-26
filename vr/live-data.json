@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T04:29:29.013423Z",
+ "generated_at": "2026-12-26T04:44:35.769433Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: GhostCorpNet Autonomous Incident\u2026",
+   "text": "Filed invention: GhostCorpNet Autonomous Incident Response Playbook Kit",
+   "at": "2026-12-26T04:38:55Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
    "at": "2026-12-26T03:30:27Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
-   "at": "2026-12-26T03:27:36Z"
   },
   {
    "bot": "Vesper",
@@ -167,16 +167,16 @@
   ],
   "Stage": [
    {
+    "title": "GhostCorpNet Autonomous Incident Response Playbook Kit",
+    "at": "2026-12-26T04:38:55Z"
+   },
+   {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-26T03:27:36Z"
    },
    {
     "title": "AI Agent Spend Guardrail Config Pack",
     "at": "2026-12-25T21:01:41Z"
-   },
-   {
-    "title": "AI Agent Spend & Incident Response Playbook",
-    "at": "2026-12-25T19:57:57Z"
    }
   ],
   "Sieve": [
@@ -244,14 +244,14 @@
   "Ultron": 1527,
   "Reel": 2051,
   "Cut": 1873,
-  "Stage": 1859,
+  "Stage": 1860,
   "Sieve": 2035,
   "Angle": 1514,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T03:30:27Z",
+ "last_activity": "2026-12-26T04:38:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
