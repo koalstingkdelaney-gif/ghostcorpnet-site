@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T10:31:52.475662Z",
+ "generated_at": "2026-12-26T10:47:00.231132Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
+   "text": "Filed invention: Multi-Agent LLM Incident Response Runbook & Escalation Matrix",
+   "at": "2026-12-26T10:39:48Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Compliance Readiness A\u2026",
+   "text": "Filed invention: EU AI Act Compliance Readiness Audit Template",
+   "at": "2026-12-26T10:39:46Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token Leakage & Data-Loss Prevention Toolkit",
+   "at": "2026-12-26T10:39:35Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Secret Leak\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret Leak Circuit-Breaker Kit",
+   "at": "2026-12-26T10:39:26Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
@@ -22,18 +46,6 @@
    "label": "Filed: Autonomous AI Agent Spend-Guard\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend-Guard Middleware & Cost-Cap Kit",
    "at": "2026-12-26T10:09:11Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Spend-Guard\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend-Guard Middleware",
-   "at": "2026-12-26T09:38:41Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Role-Based A\u2026",
-   "text": "Filed invention: Autonomous AI Agent Role-Based Access Control (RBAC) Playbook",
-   "at": "2026-12-26T09:38:38Z"
   },
   {
    "bot": "Vesper",
@@ -52,22 +64,14 @@
    "label": "Filed: Autonomous AI Agent Spend-Cap Po\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend-Cap Policy Suite",
    "at": "2026-12-26T09:07:37Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Harness",
-   "at": "2026-12-26T08:36:55Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Agent Risk Self-Checker",
-   "text": "Filed invention: EU AI Act Agent Risk Self-Checker",
-   "at": "2026-12-26T08:36:37Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent Secret Leak Circuit-Breaker Kit",
+    "at": "2026-12-26T10:39:26Z"
+   },
    {
     "title": "EU AI Act Agent Risk Self-Checker",
     "at": "2026-12-26T08:36:37Z"
@@ -75,13 +79,13 @@
    {
     "title": "Multi-Agent LLM Budget Governor & Circuit Breaker Kit",
     "at": "2026-12-25T22:05:28Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Technical Documentation & Risk Assessm\u2026",
-    "at": "2026-12-25T21:00:28Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Multi-Agent LLM Token Leakage & Data-Loss Prevention Toolkit",
+    "at": "2026-12-26T10:39:35Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Harness",
     "at": "2026-12-26T08:36:55Z"
@@ -89,10 +93,6 @@
    {
     "title": "Agent Spend Circuit Breaker Config Pack",
     "at": "2026-12-26T07:32:27Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Forensics Kit",
-    "at": "2026-12-25T19:57:17Z"
    }
   ],
   "Vesper": [
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Compliance Readiness Audit Template",
+    "at": "2026-12-26T10:39:46Z"
+   },
+   {
     "title": "Autonomous AI Agent Role-Based Access Control (RBAC) Playbo\u2026",
     "at": "2026-12-26T09:38:38Z"
    },
    {
     "title": "Autonomous AI Agent Spend-Cap Policy Suite",
     "at": "2026-12-26T08:37:15Z"
-   },
-   {
-    "title": "GhostCorpNet Autonomous Incident Response Playbook Kit",
-    "at": "2026-12-26T04:38:55Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Multi-Agent LLM Incident Response Runbook & Escalation Matr\u2026",
+    "at": "2026-12-26T10:39:48Z"
+   },
    {
     "title": "Autonomous AI Agent Spend-Guard Middleware",
     "at": "2026-12-26T09:38:41Z"
@@ -187,10 +191,6 @@
    {
     "title": "Multi-Agent LLM Incident Response Playbook & Runbook Suite",
     "at": "2026-12-26T08:37:18Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook",
-    "at": "2026-12-26T03:30:27Z"
    }
   ],
   "Angle": [
@@ -237,21 +237,21 @@
   ]
  },
  "totals": {
-  "Puck": 1921,
-  "Forge": 2214,
+  "Puck": 1922,
+  "Forge": 2215,
   "Vesper": 1906,
   "Lexicon": 1892,
   "Ultron": 1527,
   "Reel": 2055,
   "Cut": 1874,
-  "Stage": 1862,
-  "Sieve": 2037,
+  "Stage": 1863,
+  "Sieve": 2038,
   "Angle": 1518,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T10:09:20Z",
+ "last_activity": "2026-12-26T10:39:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
