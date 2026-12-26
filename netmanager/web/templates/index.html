@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost NetManager</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 1rem; max-width: 820px; margin-inline: auto; }
+  h1 { font-size: 1.3rem; }
+  .muted { opacity: .7; font-size: .85rem; }
+  button { padding: .55rem .9rem; border-radius: .5rem; border: 1px solid #8884; background: #4461; cursor: pointer; font-size: 1rem; }
+  button:active { transform: translateY(1px); }
+  .row { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: .5rem 0; }
+  .card { border: 1px solid #8883; border-radius: .6rem; padding: .7rem .8rem; margin: .5rem 0; }
+  .dev { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+  .pill { font-size: .72rem; padding: .1rem .45rem; border-radius: 1rem; border: 1px solid #8886; }
+  .sev-critical { color: #c0392b; font-weight: 700; }
+  .sev-high { color: #e67e22; font-weight: 700; }
+  .sev-medium { color: #d4ac0d; }
+  .sev-low, .sev-info { opacity: .8; }
+  input { padding: .45rem; border-radius: .4rem; border: 1px solid #8886; font-size: 1rem; }
+  .warn { background: #e74c3c22; border: 1px solid #e74c3c88; padding: .5rem .7rem; border-radius: .5rem; font-size: .85rem; }
+  code { background: #8882; padding: 0 .25rem; border-radius: .25rem; }
+</style>
+</head>
+<body>
+  <h1>Ghost NetManager</h1>
+  <p class="muted">Discover and manage devices on <b>your own</b> network. Audit and
+  auto-fix only touch devices you add to your authorized scope. Secret store:
+  <code>{{ backend }}</code>.</p>
+
+  <div class="warn">Only scan and test networks and devices you own or are
+  authorized to test. Doing otherwise can be illegal.</div>
+
+  <div class="row">
+    <button onclick="discover()">Scan my network</button>
+    <input id="sweep" placeholder="optional sweep CIDR e.g. 192.168.1.0/24" style="flex:1;min-width:200px">
+  </div>
+  <div id="devices"></div>
+
+  <h2 style="font-size:1.05rem">Authorized scope</h2>
+  <div class="row">
+    <input id="scopeTarget" placeholder="IP / CIDR / MAC you own">
+    <input id="scopeAuth" placeholder="why it's yours (e.g. I own it)">
+    <label class="muted"><input type="checkbox" id="scopeActive"> allow active tests / auto-fix</label>
+    <button onclick="addScope()">Add</button>
+  </div>
+  <div id="scope"></div>
+
+  <h2 style="font-size:1.05rem">Security audit</h2>
+  <div class="row">
+    <label class="muted"><input type="checkbox" id="credCheck"> check default passwords (own gear)</label>
+    <button onclick="audit()">Run audit</button>
+    <button onclick="fix(false)">Preview auto-fix</button>
+    <button onclick="fix(true)" style="border-color:#e74c3c88">Apply auto-fix</button>
+  </div>
+  <div id="audit"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+async function jpost(url, body){ const r = await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body||{})}); return r.json(); }
+async function jget(url){ const r = await fetch(url); return r.json(); }
+
+function devCard(d){
+  const svc = (d.services||[]).map(s=>`<span class="pill">${s.name}${s.port?(':'+s.port):''}</span>`).join(' ');
+  return `<div class="card"><div class="dev"><div><b>${d.ip}</b> <span class="muted">${d.vendor||d.device_type||''}</span><br>${svc||'<span class="muted">no services seen</span>'}</div>
+    <div class="muted">${d.mac||''}</div></div></div>`;
+}
+async function discover(){
+  $('#devices').innerHTML='<p class="muted">Scanning…</p>';
+  const d = await jpost('/api/discover',{sweep: $('#sweep').value||null});
+  $('#devices').innerHTML = d.length? d.map(devCard).join('') : '<p class="muted">No devices found.</p>';
+}
+async function loadScope(){
+  const s = await jget('/api/scope');
+  $('#scope').innerHTML = s.length? s.map(e=>`<div class="card">${e.target} <span class="muted">${e.label||''}</span> ${e.allow_default_cred_check?'<span class="pill">active OK</span>':''}<br><span class="muted">auth: ${e.authorization}</span></div>`).join('') : '<p class="muted">Scope is empty.</p>';
+}
+async function addScope(){
+  const r = await jpost('/api/scope',{target:$('#scopeTarget').value, authorization:$('#scopeAuth').value, allow_active: $('#scopeActive').checked});
+  if(r.error){ alert(r.error); return; }
+  $('#scopeTarget').value=''; $('#scopeAuth').value=''; loadScope();
+}
+function findings(obj){
+  let html='';
+  for(const [k,fs] of Object.entries(obj)){
+    html += `<div class="card"><b>${k}</b>`;
+    if(!fs.length){ html+=' <span class="muted">— no issues</span>'; }
+    for(const f of fs){ html += `<div style="margin-top:.4rem"><span class="sev-${f.severity}">[${f.severity}]</span> ${f.title}<br><span class="muted">${f.detail} → ${f.recommendation}</span></div>`; }
+    html += '</div>';
+  }
+  return html||'<p class="muted">Nothing in scope to audit.</p>';
+}
+async function audit(){
+  $('#audit').innerHTML='<p class="muted">Auditing in-scope devices…</p>';
+  const r = await jpost('/api/audit',{default_creds: $('#credCheck').checked});
+  $('#audit').innerHTML = findings(r);
+}
+async function fix(apply){
+  if(apply && !confirm('Apply changes to your in-scope devices? A change can lock a device.')) return;
+  const r = await jpost('/api/fix',{apply});
+  let html = `<div class="card"><b>Auto-fix (${r.mode})</b></div>`;
+  for(const [k,recs] of Object.entries(r.results||{})){
+    html += `<div class="card"><b>${k}</b>`;
+    for(const rec of recs){ html += `<div style="margin-top:.3rem">[${rec.result}] ${rec.description}<br><span class="muted">undo: ${rec.undo||'-'}</span></div>`; }
+    html += '</div>';
+  }
+  $('#audit').innerHTML = html;
+}
+loadScope();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.config/
+# Never commit local state or secrets
+inventory.json
+scope.json
+changes.log
+.env

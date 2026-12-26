@@ -1,0 +1,9 @@
+# Core
+zeroconf>=0.130      # mDNS / Bonjour discovery
+flask>=3.0           # local web dashboard
+requests>=2.31       # HTTP helpers
+
+# Optional (recommended): OS secret store for credentials.
+# If this isn't available (e.g. headless / Termux), the tool falls back to
+# environment variables and never writes secrets to disk.
+keyring>=24.0 ; platform_system != "Android"
