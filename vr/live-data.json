@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T21:08:15.486712Z",
+ "generated_at": "2026-12-26T21:23:24.686903Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Secret Rotat\u2026",
+   "text": "Filed invention: Autonomous AI Agent Secret Rotation & Leak Prevention Kit",
+   "at": "2026-12-26T21:13:10Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: EU AI Act Autonomous Agent Risk\u2026",
    "text": "Filed invention: EU AI Act Autonomous Agent Risk & Compliance Toolkit (v2.0)",
    "at": "2026-12-26T20:10:13Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend Cap & Audit Trail\u2026",
-   "text": "Filed invention: AI Agent Spend Cap & Audit Trail Compliance Kit (v2.0)",
-   "at": "2026-12-26T20:10:05Z"
   },
   {
    "bot": "Reel",
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Secret Rotation & Leak Prevention Kit",
+    "at": "2026-12-26T21:13:10Z"
+   },
+   {
     "title": "AI Agent Spend Cap & Audit Trail Compliance Kit (v2.0)",
     "at": "2026-12-26T20:10:05Z"
    },
    {
     "title": "Enterprise AI Agent EU AI Act Compliance & Audit Trail Tool\u2026",
     "at": "2026-12-26T19:07:24Z"
-   },
-   {
-    "title": "Enterprise AI Agent EU Compliance & Audit Readiness Toolkit",
-    "at": "2026-12-26T18:06:07Z"
    }
   ],
   "Stage": [
@@ -249,7 +249,7 @@
   "Lexicon": 1900,
   "Ultron": 1529,
   "Reel": 2065,
-  "Cut": 1884,
+  "Cut": 1885,
   "Stage": 1871,
   "Sieve": 2047,
   "Angle": 1527,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T20:41:39Z",
+ "last_activity": "2026-12-26T21:13:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
