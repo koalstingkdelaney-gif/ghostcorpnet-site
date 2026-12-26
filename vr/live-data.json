@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T23:00:40.371173Z",
+ "generated_at": "2026-12-26T23:15:46.844002Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
+   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
+   "at": "2026-12-26T23:07:21Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Article 14 Incident Po\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Incident Post-Mortem Generator",
+   "at": "2026-12-26T23:06:27Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
+   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
+   "at": "2026-12-26T23:06:13Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Continuous Compliance\u2026",
@@ -42,28 +60,10 @@
    "at": "2026-12-26T22:33:25Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
-   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
-   "at": "2026-12-26T22:03:17Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Cost Governor & Breaker\u2026",
-   "text": "Filed invention: AI Agent Cost Governor & Breaker Kit",
-   "at": "2026-12-26T22:02:21Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Cost Governor & Breaker\u2026",
    "text": "Filed invention: AI Agent Cost Governor & Breaker Kit",
    "at": "2026-12-26T21:44:05Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Secret Rotat\u2026",
-   "text": "Filed invention: Autonomous AI Agent Secret Rotation & Leak Prevention Kit",
-   "at": "2026-12-26T21:13:10Z"
   },
   {
    "bot": "Ultron",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Governor & Breaker Kit",
+    "at": "2026-12-26T23:06:13Z"
+   },
+   {
     "title": "AI Agent Cost Governor & Breaker Kit",
     "at": "2026-12-26T22:02:21Z"
    },
    {
     "title": "Enterprise AI Agent Guardrail & Spending Cap Audit Kit",
     "at": "2026-12-26T20:09:44Z"
-   },
-   {
-    "title": "Enterprise AI Agent API Key Rotation & Secret-Leak Scanner",
-    "at": "2026-12-26T19:07:22Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Article 14 Incident Post-Mortem Generator",
+    "at": "2026-12-26T23:06:27Z"
+   },
    {
     "title": "Autonomous AI Agent Secret Rotation & Leak Prevention Kit",
     "at": "2026-12-26T21:13:10Z"
@@ -165,10 +169,6 @@
    {
     "title": "AI Agent Spend Cap & Audit Trail Compliance Kit (v2.0)",
     "at": "2026-12-26T20:10:05Z"
-   },
-   {
-    "title": "Enterprise AI Agent EU AI Act Compliance & Audit Trail Tool\u2026",
-    "at": "2026-12-26T19:07:24Z"
    }
   ],
   "Stage": [
@@ -202,15 +202,15 @@
   "Angle": [
    {
     "title": "AI Agent Spend Governor & Breaker Kit",
+    "at": "2026-12-26T23:07:21Z"
+   },
+   {
+    "title": "AI Agent Spend Governor & Breaker Kit",
     "at": "2026-12-26T22:03:17Z"
    },
    {
     "title": "EU AI Act Autonomous Agent Risk & Compliance Toolkit (v2.0)",
     "at": "2026-12-26T20:10:13Z"
-   },
-   {
-    "title": "Enterprise AI Agent Circuit-Breaker Integration Kit",
-    "at": "2026-12-26T18:06:14Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1914,
   "Lexicon": 1902,
   "Ultron": 1529,
-  "Reel": 2066,
-  "Cut": 1885,
+  "Reel": 2067,
+  "Cut": 1886,
   "Stage": 1872,
   "Sieve": 2048,
-  "Angle": 1528,
+  "Angle": 1529,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T22:35:06Z",
+ "last_activity": "2026-12-26T23:07:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
