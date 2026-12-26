@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T08:00:17.686020Z",
+ "generated_at": "2026-12-26T08:15:29.481666Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,28 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend Governor Kit",
+   "at": "2026-12-26T08:06:21Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Circuit Breaker K\u2026",
+   "text": "Filed invention: AI Agent Spend Circuit Breaker Kit",
+   "at": "2026-12-26T08:06:12Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: Agent Spend Circuit Breaker Conf\u2026",
    "text": "Filed invention: Agent Spend Circuit Breaker Config Pack",
    "at": "2026-12-26T07:32:27Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: Agent Spend Circuit Breaker Conf\u2026",
-   "text": "Filed invention: Agent Spend Circuit Breaker Config Pack",
-   "at": "2026-12-26T07:16:13Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Agent Spend & Permission Audit K\u2026",
    "text": "Filed invention: Agent Spend & Permission Audit Kit",
    "at": "2026-12-26T05:29:39Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Incident Response Playbook Kit",
-   "text": "Filed invention: AI Incident Response Playbook Kit",
-   "at": "2026-12-26T05:14:39Z"
   },
   {
    "bot": "Stage",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Circuit Breaker Kit",
+    "at": "2026-12-26T08:06:12Z"
+   },
+   {
     "title": "Agent Spend Circuit Breaker Config Pack",
     "at": "2026-12-26T07:16:13Z"
    },
    {
     "title": "EU AI Act Agent Audit Trail Generator",
     "at": "2026-12-25T23:39:37Z"
-   },
-   {
-    "title": "LLM Audit Trail JSON Schema & Regex Validator",
-    "at": "2026-12-25T21:34:05Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Spend Governor Kit",
+    "at": "2026-12-26T08:06:21Z"
+   },
+   {
     "title": "AI Incident Response Playbook Kit",
     "at": "2026-12-26T05:14:39Z"
    },
    {
     "title": "EU AI Act Compliance Documentation & Readiness Kit for Engi\u2026",
     "at": "2026-12-25T20:30:08Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Governor Kit",
-    "at": "2026-12-25T19:26:45Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1905,
   "Lexicon": 1890,
   "Ultron": 1527,
-  "Reel": 2052,
+  "Reel": 2053,
   "Cut": 1873,
   "Stage": 1860,
   "Sieve": 2035,
-  "Angle": 1515,
+  "Angle": 1516,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T07:32:27Z",
+ "last_activity": "2026-12-26T08:06:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
