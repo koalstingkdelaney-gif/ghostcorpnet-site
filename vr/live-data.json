@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T19:04:40.457515Z",
+ "generated_at": "2026-12-26T19:19:50.449376Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: Enterprise AI Agent EU AI Act Co\u2026",
+   "text": "Filed invention: Enterprise AI Agent EU AI Act Compliance & Audit Trail Toolkit",
+   "at": "2026-12-26T19:07:24Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Enterprise AI Agent API Key Rota\u2026",
+   "text": "Filed invention: Enterprise AI Agent API Key Rotation & Secret-Leak Scanner",
+   "at": "2026-12-26T19:07:22Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Agent Token Budget\u2026",
@@ -52,18 +64,6 @@
    "label": "Filed: Enterprise AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Enterprise AI Agent Circuit-Breaker Integration Kit",
    "at": "2026-12-26T18:06:14Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Enterprise AI Agent EU Complianc\u2026",
-   "text": "Filed invention: Enterprise AI Agent EU Compliance & Audit Readiness Toolkit",
-   "at": "2026-12-26T18:06:07Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Enterprise AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Enterprise AI Agent Circuit-Breaker Integration Kit",
-   "at": "2026-12-26T18:06:00Z"
   },
   {
    "bot": "Vesper",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Enterprise AI Agent API Key Rotation & Secret-Leak Scanner",
+    "at": "2026-12-26T19:07:22Z"
+   },
+   {
     "title": "Enterprise AI Agent Circuit-Breaker Integration Kit",
     "at": "2026-12-26T18:06:00Z"
    },
    {
     "title": "LLM Agent Emergency Incident-Response Playbook",
     "at": "2026-12-26T17:17:16Z"
-   },
-   {
-    "title": "LLM Agent Emergency Incident Response & Containment Kit",
-    "at": "2026-12-26T16:15:38Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Enterprise AI Agent EU AI Act Compliance & Audit Trail Tool\u2026",
+    "at": "2026-12-26T19:07:24Z"
+   },
    {
     "title": "Enterprise AI Agent EU Compliance & Audit Readiness Toolkit",
     "at": "2026-12-26T18:06:07Z"
@@ -165,10 +169,6 @@
    {
     "title": "Enterprise AI Agent Compliance & Audit Readiness Toolkit",
     "at": "2026-12-26T17:17:20Z"
-   },
-   {
-    "title": "EU AI Act Compliance: Automated Agent Audit Log Template",
-    "at": "2026-12-26T16:15:42Z"
    }
   ],
   "Stage": [
@@ -248,8 +248,8 @@
   "Vesper": 1911,
   "Lexicon": 1899,
   "Ultron": 1529,
-  "Reel": 2063,
-  "Cut": 1882,
+  "Reel": 2064,
+  "Cut": 1883,
   "Stage": 1870,
   "Sieve": 2045,
   "Angle": 1526,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T18:36:58Z",
+ "last_activity": "2026-12-26T19:07:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
