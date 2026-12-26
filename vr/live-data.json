@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T20:07:39.587310Z",
+ "generated_at": "2026-12-26T20:22:48.482350Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Autonomous Agent Risk\u2026",
+   "text": "Filed invention: EU AI Act Autonomous Agent Risk & Compliance Toolkit (v2.0)",
+   "at": "2026-12-26T20:10:13Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Cap & Audit Trail\u2026",
+   "text": "Filed invention: AI Agent Spend Cap & Audit Trail Compliance Kit (v2.0)",
+   "at": "2026-12-26T20:10:05Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Enterprise AI Agent Guardrail &\u2026",
+   "text": "Filed invention: Enterprise AI Agent Guardrail & Spending Cap Audit Kit",
+   "at": "2026-12-26T20:09:44Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Agent API Key Leak\u2026",
@@ -36,18 +54,6 @@
    "at": "2026-12-26T19:38:36Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: Enterprise AI Agent EU AI Act Co\u2026",
-   "text": "Filed invention: Enterprise AI Agent EU AI Act Compliance & Audit Trail Toolkit",
-   "at": "2026-12-26T19:07:24Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Enterprise AI Agent API Key Rota\u2026",
-   "text": "Filed invention: Enterprise AI Agent API Key Rotation & Secret-Leak Scanner",
-   "at": "2026-12-26T19:07:22Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Enterprise AI Agent Token-Leak C\u2026",
    "text": "Filed invention: Enterprise AI Agent Token-Leak Circuit-Breaker Kit",
@@ -64,12 +70,6 @@
    "label": "Filed: Autonomous API Cost Governor for\u2026",
    "text": "Filed invention: Autonomous API Cost Governor for Multi-Tenant LLM Fleets",
    "at": "2026-12-26T18:35:00Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Enterprise AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Enterprise AI Agent Circuit-Breaker Integration Kit",
-   "at": "2026-12-26T18:06:14Z"
   }
  ],
  "outputs": {
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Enterprise AI Agent Guardrail & Spending Cap Audit Kit",
+    "at": "2026-12-26T20:09:44Z"
+   },
+   {
     "title": "Enterprise AI Agent API Key Rotation & Secret-Leak Scanner",
     "at": "2026-12-26T19:07:22Z"
    },
    {
     "title": "Enterprise AI Agent Circuit-Breaker Integration Kit",
     "at": "2026-12-26T18:06:00Z"
-   },
-   {
-    "title": "LLM Agent Emergency Incident-Response Playbook",
-    "at": "2026-12-26T17:17:16Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Spend Cap & Audit Trail Compliance Kit (v2.0)",
+    "at": "2026-12-26T20:10:05Z"
+   },
    {
     "title": "Enterprise AI Agent EU AI Act Compliance & Audit Trail Tool\u2026",
     "at": "2026-12-26T19:07:24Z"
@@ -165,10 +169,6 @@
    {
     "title": "Enterprise AI Agent EU Compliance & Audit Readiness Toolkit",
     "at": "2026-12-26T18:06:07Z"
-   },
-   {
-    "title": "Enterprise AI Agent Compliance & Audit Readiness Toolkit",
-    "at": "2026-12-26T17:17:20Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Autonomous Agent Risk & Compliance Toolkit (v2.0)",
+    "at": "2026-12-26T20:10:13Z"
+   },
+   {
     "title": "Enterprise AI Agent Circuit-Breaker Integration Kit",
     "at": "2026-12-26T18:06:14Z"
    },
    {
     "title": "Enterprise AI Agent Cost Containment & Token Runaway Playbo\u2026",
     "at": "2026-12-26T17:17:38Z"
-   },
-   {
-    "title": "LLM Agent Rate-Limit & Circuit-Breaker Policy Template Pack",
-    "at": "2026-12-26T16:15:49Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1912,
   "Lexicon": 1900,
   "Ultron": 1529,
-  "Reel": 2064,
-  "Cut": 1883,
+  "Reel": 2065,
+  "Cut": 1884,
   "Stage": 1871,
   "Sieve": 2046,
-  "Angle": 1526,
+  "Angle": 1527,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T19:38:54Z",
+ "last_activity": "2026-12-26T20:10:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
