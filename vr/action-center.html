@@ -43,6 +43,7 @@ button{background:#123b50;color:var(--text);border:1px solid #3b8198;border-radi
       </form><div id="products"></div></section>
     <section class="panel"><h2>Dream Realm review queue</h2><p class="small">Dream proposals cannot deploy, publish, contact customers or spend money on their own.</p><div id="dreams"></div></section>
     <section class="panel"><h2>Agent lifecycle and task queue</h2><div id="runtime"></div></section>
+    <section class="panel"><h2>Unified platform connectivity</h2><p class="small">Live server-reported component manifest. A listed component is not proof that its client or provider is connected.</p><div id="platformManifest"><p class="muted">Loading platform manifest…</p></div></section>
     <section class="panel"><h2>Website service requests</h2><p class="small">Customer-approved workflow: audit, proposal, one-time approval link, verified Gumroad payment, then manual delivery. No customer emails are sent automatically.</p><div id="serviceRequests"></div></section>
     <section class="panel"><h2>Prospect discovery and CRM</h2>
       <p class="small">Find public business listings for a city, review source evidence, qualify a service fit, and draft a fixed-price proposal. Public phone numbers and websites are not contact consent. Nothing is sent automatically.</p>
@@ -113,6 +114,23 @@ async function loadProspects(){
   status.textContent='CRM unavailable: '+e.message+'. The private backend must be deployed and routed to this website.';
  }
 }
+async function loadPlatformManifest(){
+ const box=$('#platformManifest');box.replaceChildren();
+ try{
+  const manifest=await api('/api/platform/manifest');
+  const meta=node('p','small','Manifest '+(manifest.manifest_version||'unknown')+' · '+(manifest.platform||'GhostCorp'));
+  box.append(meta);
+  for(const [key,value] of Object.entries(manifest.components||{})){
+   const state=typeof value==='object'?(value.state||'state unavailable'):String(value);
+   const details=typeof value==='object'?Object.entries(value).filter(([k])=>k!=='state').map(([k,v])=>k.replaceAll('_',' ')+': '+String(v)).join(' · '):'';
+   sectionItem(box,key.replaceAll('_',' '),details,state);
+  }
+  for(const note of (manifest.limits||[]))box.append(node('p','small','Limit: '+note));
+ }catch(error){
+  box.append(node('p','muted','The shared platform manifest endpoint is not available on the configured backend yet. Client integration will become live after the backend change is merged and deployed. Existing owner functions remain available.'));
+  box.append(node('p','small','Manifest check: '+error.message));
+ }
+}
 async function loadDashboard(){
  $('#message').textContent='Loading private owner data…';
  const d=await api('/api/owner/action-center');
@@ -172,6 +190,7 @@ async function loadDashboard(){
  for(const task of tasks){const result=task.result||{};const item=sectionItem(research,task.task_key+' · '+task.status,result.content||result.reason||'No model result recorded.',task.division_slug+' · attempts '+task.attempt_count);}
  $('#capabilities').replaceChildren();
  for(const [k,v] of Object.entries(d.capability_status||{}))$('#capabilities').append(node('p','small',k.replaceAll('_',' ')+': '+v));
+ await loadPlatformManifest();
  await loadProspects();
  $('#message').textContent='Private data refreshed. No production actions were triggered.';
 }
