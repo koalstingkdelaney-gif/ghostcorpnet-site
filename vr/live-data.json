@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T21:53:42.981399Z",
+ "generated_at": "2026-12-26T22:15:20.167513Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
+   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
+   "at": "2026-12-26T22:03:17Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Cost Governor & Breaker\u2026",
+   "text": "Filed invention: AI Agent Cost Governor & Breaker Kit",
+   "at": "2026-12-26T22:02:21Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Risk Assessment & Mode\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Agent Spend & Permission Audi\u2026",
    "text": "Filed invention: AI Agent Spend & Permission Audit Kit",
    "at": "2026-12-26T20:40:43Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Autonomous Agent Risk\u2026",
-   "text": "Filed invention: EU AI Act Autonomous Agent Risk & Compliance Toolkit (v2.0)",
-   "at": "2026-12-26T20:10:13Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Enterprise AI Agent Guardrail &\u2026",
-   "text": "Filed invention: Enterprise AI Agent Guardrail & Spending Cap Audit Kit",
-   "at": "2026-12-26T20:09:44Z"
   },
   {
    "bot": "Stage",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Cost Governor & Breaker Kit",
+    "at": "2026-12-26T22:02:21Z"
+   },
+   {
     "title": "Enterprise AI Agent Guardrail & Spending Cap Audit Kit",
     "at": "2026-12-26T20:09:44Z"
    },
    {
     "title": "Enterprise AI Agent API Key Rotation & Secret-Leak Scanner",
     "at": "2026-12-26T19:07:22Z"
-   },
-   {
-    "title": "Enterprise AI Agent Circuit-Breaker Integration Kit",
-    "at": "2026-12-26T18:06:00Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend Governor & Breaker Kit",
+    "at": "2026-12-26T22:03:17Z"
+   },
+   {
     "title": "EU AI Act Autonomous Agent Risk & Compliance Toolkit (v2.0)",
     "at": "2026-12-26T20:10:13Z"
    },
    {
     "title": "Enterprise AI Agent Circuit-Breaker Integration Kit",
     "at": "2026-12-26T18:06:14Z"
-   },
-   {
-    "title": "Enterprise AI Agent Cost Containment & Token Runaway Playbo\u2026",
-    "at": "2026-12-26T17:17:38Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1913,
   "Lexicon": 1901,
   "Ultron": 1529,
-  "Reel": 2065,
+  "Reel": 2066,
   "Cut": 1885,
   "Stage": 1871,
   "Sieve": 2047,
-  "Angle": 1527,
+  "Angle": 1528,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T21:44:10Z",
+ "last_activity": "2026-12-26T22:03:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
