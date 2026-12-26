@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T09:31:17.477003Z",
+ "generated_at": "2026-12-26T09:46:24.746546Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Spend-Guard\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Guard Middleware",
+   "at": "2026-12-26T09:38:41Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Role-Based A\u2026",
+   "text": "Filed invention: Autonomous AI Agent Role-Based Access Control (RBAC) Playbook",
+   "at": "2026-12-26T09:38:38Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Audit Log Sanitizer & C\u2026",
+   "text": "Filed invention: AI Agent Audit Log Sanitizer & Compliance Mapper",
+   "at": "2026-12-26T09:38:32Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Cost-Cap Mid\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap Middleware",
+   "at": "2026-12-26T09:38:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Compliance Documentati\u2026",
@@ -30,40 +54,16 @@
    "at": "2026-12-26T09:07:35Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
-   "text": "Filed invention: Multi-Agent LLM Incident Response Playbook & Runbook Suite",
-   "at": "2026-12-26T08:37:18Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Spend-Cap Po\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend-Cap Policy Suite",
-   "at": "2026-12-26T08:37:15Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Harness",
    "at": "2026-12-26T08:36:55Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Spend-Cap Polic\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Cap Policy Suite",
-   "at": "2026-12-26T08:36:50Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Agent Risk Self-Checker",
    "text": "Filed invention: EU AI Act Agent Risk Self-Checker",
    "at": "2026-12-26T08:36:37Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Spend & Token C\u2026",
-   "text": "Filed invention: Autonomous Agent Spend & Token Cap Playbook",
-   "at": "2026-12-26T03:26:43Z"
   }
  ],
  "outputs": {
@@ -97,19 +97,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Audit Log Sanitizer & Compliance Mapper",
+    "at": "2026-12-26T09:38:32Z"
+   },
+   {
     "title": "Autonomous Agent Spend & Token Cap Playbook",
     "at": "2026-12-26T03:26:43Z"
    },
    {
     "title": "AI Agent Spend & Incident Response Toolkit",
     "at": "2026-12-25T22:06:22Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Forensics Kit",
-    "at": "2026-12-25T21:01:16Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Cost-Cap Middleware",
+    "at": "2026-12-26T09:38:15Z"
+   },
    {
     "title": "Autonomous Agent Spend-Cap Policy Suite",
     "at": "2026-12-26T08:36:50Z"
@@ -117,10 +121,6 @@
    {
     "title": "Agent Spend & Permission Audit Kit",
     "at": "2026-12-26T05:29:39Z"
-   },
-   {
-    "title": "Agentic EU AI Act Compliance Gap-Analysis Matrix",
-    "at": "2026-12-25T15:02:16Z"
    }
   ],
   "Ultron": [
@@ -167,19 +167,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Role-Based Access Control (RBAC) Playbo\u2026",
+    "at": "2026-12-26T09:38:38Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend-Cap Policy Suite",
     "at": "2026-12-26T08:37:15Z"
    },
    {
     "title": "GhostCorpNet Autonomous Incident Response Playbook Kit",
     "at": "2026-12-26T04:38:55Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook",
-    "at": "2026-12-26T03:27:36Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Spend-Guard Middleware",
+    "at": "2026-12-26T09:38:41Z"
+   },
    {
     "title": "Multi-Agent LLM Incident Response Playbook & Runbook Suite",
     "at": "2026-12-26T08:37:18Z"
@@ -187,10 +191,6 @@
    {
     "title": "Autonomous AI Agent Incident Response Playbook",
     "at": "2026-12-26T03:30:27Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Trail Generator",
-    "at": "2026-12-25T23:08:20Z"
    }
   ],
   "Angle": [
@@ -239,19 +239,19 @@
  "totals": {
   "Puck": 1921,
   "Forge": 2214,
-  "Vesper": 1905,
-  "Lexicon": 1891,
+  "Vesper": 1906,
+  "Lexicon": 1892,
   "Ultron": 1527,
   "Reel": 2054,
   "Cut": 1874,
-  "Stage": 1861,
-  "Sieve": 2036,
+  "Stage": 1862,
+  "Sieve": 2037,
   "Angle": 1517,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T09:07:53Z",
+ "last_activity": "2026-12-26T09:38:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
