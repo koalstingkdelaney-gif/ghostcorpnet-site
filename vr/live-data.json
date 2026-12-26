@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T09:00:59.542679Z",
+ "generated_at": "2026-12-26T09:16:07.481409Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Compliance Documentati\u2026",
+   "text": "Filed invention: EU AI Act Compliance Documentation & Audit Kit",
+   "at": "2026-12-26T09:07:53Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Spend-Cap Po\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Cap Policy Suite",
+   "at": "2026-12-26T09:07:37Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Incident Run\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Runbook & Post-Mortem Suite",
+   "at": "2026-12-26T09:07:35Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
@@ -42,28 +60,10 @@
    "at": "2026-12-26T08:36:37Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Spend Govern\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend Governor Kit",
-   "at": "2026-12-26T08:06:21Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend Circuit Breaker K\u2026",
-   "text": "Filed invention: AI Agent Spend Circuit Breaker Kit",
-   "at": "2026-12-26T08:06:12Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous Agent Spend & Token C\u2026",
    "text": "Filed invention: Autonomous Agent Spend & Token Cap Playbook",
    "at": "2026-12-26T03:26:43Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
-   "at": "2026-12-25T22:38:57Z"
   },
   {
    "bot": "Ultron",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Incident Runbook & Post-Mortem Suite",
+    "at": "2026-12-26T09:07:35Z"
+   },
+   {
     "title": "AI Agent Spend Circuit Breaker Kit",
     "at": "2026-12-26T08:06:12Z"
    },
    {
     "title": "Agent Spend Circuit Breaker Config Pack",
     "at": "2026-12-26T07:16:13Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Trail Generator",
-    "at": "2026-12-25T23:39:37Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Spend-Cap Policy Suite",
+    "at": "2026-12-26T09:07:37Z"
+   },
    {
     "title": "EU AI Act Agent Audit Trail Generator",
     "at": "2026-12-25T22:38:57Z"
@@ -165,10 +169,6 @@
    {
     "title": "AI Agent Spend & Incident Response Playbook",
     "at": "2026-12-25T20:29:23Z"
-   },
-   {
-    "title": "AI Agent Spend Cap & Kill-Switch Compliance Kit",
-    "at": "2026-12-25T19:26:30Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Compliance Documentation & Audit Kit",
+    "at": "2026-12-26T09:07:53Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend Governor Kit",
     "at": "2026-12-26T08:06:21Z"
    },
    {
     "title": "AI Incident Response Playbook Kit",
     "at": "2026-12-26T05:14:39Z"
-   },
-   {
-    "title": "EU AI Act Compliance Documentation & Readiness Kit for Engi\u2026",
-    "at": "2026-12-25T20:30:08Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1905,
   "Lexicon": 1891,
   "Ultron": 1527,
-  "Reel": 2053,
-  "Cut": 1873,
+  "Reel": 2054,
+  "Cut": 1874,
   "Stage": 1861,
   "Sieve": 2036,
-  "Angle": 1516,
+  "Angle": 1517,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T08:37:18Z",
+ "last_activity": "2026-12-26T09:07:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
