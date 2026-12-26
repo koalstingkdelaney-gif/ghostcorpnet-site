@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T04:59:47.773894Z",
+ "generated_at": "2026-12-26T05:14:54.164816Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Incident Response Playbook Kit",
+   "text": "Filed invention: AI Incident Response Playbook Kit",
+   "at": "2026-12-26T05:14:39Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: GhostCorpNet Autonomous Incident\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Autonomous API Rate-Limit & Toke\u2026",
    "text": "Filed invention: Autonomous API Rate-Limit & Token Leakage Shield",
    "at": "2026-12-25T21:26:13Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Compliance Documentati\u2026",
-   "text": "Filed invention: EU AI Act Compliance Documentation & Readiness Kit for Engineering Leads",
-   "at": "2026-12-25T20:30:08Z"
   },
   {
    "bot": "Forge",
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Incident Response Playbook Kit",
+    "at": "2026-12-26T05:14:39Z"
+   },
+   {
     "title": "EU AI Act Compliance Documentation & Readiness Kit for Engi\u2026",
     "at": "2026-12-25T20:30:08Z"
    },
    {
     "title": "Autonomous AI Agent Cost Governor Kit",
     "at": "2026-12-25T19:26:45Z"
-   },
-   {
-    "title": "Enterprise AI Agent Token Budget & Hard-Cap Kit",
-    "at": "2026-12-25T18:32:25Z"
    }
   ],
   "Dork Scouts": [
@@ -246,12 +246,12 @@
   "Cut": 1873,
   "Stage": 1860,
   "Sieve": 2035,
-  "Angle": 1514,
+  "Angle": 1515,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T04:38:55Z",
+ "last_activity": "2026-12-26T05:14:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
