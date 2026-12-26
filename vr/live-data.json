@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T17:33:40.494506Z",
+ "generated_at": "2026-12-26T17:48:50.466430Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Agent Cost Governa\u2026",
+   "text": "Filed invention: Enterprise AI Agent Cost Governance & Circuit-Breaker Integration Kit",
+   "at": "2026-12-26T17:35:22Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Enterprise AI Agent API Rate-Lim\u2026",
+   "text": "Filed invention: Enterprise AI Agent API Rate-Limiting & Cost-Control Gateway",
+   "at": "2026-12-26T17:35:16Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Integration Kit",
+   "at": "2026-12-26T17:35:08Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Enterprise AI Agent Shadow-IT &\u2026",
+   "text": "Filed invention: Enterprise AI Agent Shadow-IT & Unauthorized API Discovery Kit",
+   "at": "2026-12-26T17:34:51Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Enterprise AI Agent Cost Contain\u2026",
@@ -30,12 +54,6 @@
    "at": "2026-12-26T17:17:16Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent Spend Runaway Protecti\u2026",
-   "text": "Filed invention: LLM Agent Spend Runaway Protection Suite",
-   "at": "2026-12-26T16:46:41Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Middleware",
@@ -46,24 +64,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Token-Throttling Middleware Package",
    "at": "2026-12-26T16:46:13Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Cost-Control Audit & R\u2026",
-   "text": "Filed invention: LLM Agent Cost-Control Audit & Remediation Kit",
-   "at": "2026-12-26T15:45:06Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Production AI Agent Prompt Injection & Jailbreak Prevention Playbook",
-   "at": "2026-12-26T15:44:57Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend-Burn Calculator",
-   "text": "Filed invention: AI Agent Spend-Burn Calculator",
-   "at": "2026-12-26T15:44:50Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker Integration Kit",
+    "at": "2026-12-26T17:35:08Z"
+   },
+   {
     "title": "Production AI Agent Prompt Injection & Jailbreak Prevention\u2026",
     "at": "2026-12-26T15:44:57Z"
    },
    {
     "title": "Autonomous AI Agent Spend Limit & Kill-Switch Toolkit",
     "at": "2026-12-26T13:42:49Z"
-   },
-   {
-    "title": "Autonomous AI Agent Financial Governance & Compliance Audit\u2026",
-    "at": "2026-12-26T12:41:46Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Enterprise AI Agent Shadow-IT & Unauthorized API Discovery\u2026",
+    "at": "2026-12-26T17:34:51Z"
+   },
    {
     "title": "AI Agent Spend-Burn Calculator",
     "at": "2026-12-26T15:44:50Z"
@@ -123,10 +127,6 @@
    {
     "title": "LLM Agent API Spend-Guard & Kill-Switch Middleware",
     "at": "2026-12-26T14:43:56Z"
-   },
-   {
-    "title": "LLM Agent Cost-Anomaly Alerting & Shutoff Script",
-    "at": "2026-12-26T13:42:44Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Enterprise AI Agent API Rate-Limiting & Cost-Control Gateway",
+    "at": "2026-12-26T17:35:16Z"
+   },
+   {
     "title": "LLM Agent Cost-Control Audit & Remediation Kit",
     "at": "2026-12-26T15:45:06Z"
    },
    {
     "title": "EU AI Act Compliance & Audit Trail Kit for AI Agents",
     "at": "2026-12-26T14:44:10Z"
-   },
-   {
-    "title": "Production AI Agent Token Budgeting & Governance Kit",
-    "at": "2026-12-26T13:42:55Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Enterprise AI Agent Cost Governance & Circuit-Breaker Integ\u2026",
+    "at": "2026-12-26T17:35:22Z"
+   },
    {
     "title": "LLM Agent Spend Runaway Protection Suite",
     "at": "2026-12-26T16:46:41Z"
@@ -193,10 +197,6 @@
    {
     "title": "Enterprise LLM Token Leakage & Spend-Cap Audit Toolkit",
     "at": "2026-12-26T15:45:10Z"
-   },
-   {
-    "title": "LLM Agent Infrastructure \"Post-Mortem\" Incident Response Pl\u2026",
-    "at": "2026-12-26T14:44:12Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1925,
   "Forge": 2218,
-  "Vesper": 1910,
-  "Lexicon": 1897,
+  "Vesper": 1911,
+  "Lexicon": 1898,
   "Ultron": 1528,
   "Reel": 2062,
   "Cut": 1881,
-  "Stage": 1868,
-  "Sieve": 2043,
+  "Stage": 1869,
+  "Sieve": 2044,
   "Angle": 1525,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T17:17:38Z",
+ "last_activity": "2026-12-26T17:35:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
