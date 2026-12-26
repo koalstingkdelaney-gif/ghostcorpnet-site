@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T23:39:11.494953Z",
+ "generated_at": "2026-12-26T23:54:19.050054Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 14 Incident Po\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Incident Post-Mortem Generator",
+   "at": "2026-12-26T23:42:11Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Spend Governor & Breake\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Continuous Compliance\u2026",
    "text": "Filed invention: EU AI Act Continuous Compliance & Audit Kit",
    "at": "2026-12-26T22:35:06Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Cost Governo\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Governor & Breaker Kit",
-   "at": "2026-12-26T22:35:04Z"
   },
   {
    "bot": "Vesper",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 14 Incident Post-Mortem Generator",
+    "at": "2026-12-26T23:42:11Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost Governor & Breaker Kit",
     "at": "2026-12-26T22:35:04Z"
    },
    {
     "title": "Enterprise AI Agent Shadow-LLM Discovery Script",
     "at": "2026-12-26T19:38:51Z"
-   },
-   {
-    "title": "Enterprise AI Agent Cost Runaway Incident Playbook & Mitiga\u2026",
-    "at": "2026-12-26T18:36:53Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1529,
   "Reel": 2067,
   "Cut": 1886,
-  "Stage": 1872,
+  "Stage": 1873,
   "Sieve": 2048,
   "Angle": 1529,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T23:37:28Z",
+ "last_activity": "2026-12-26T23:42:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
