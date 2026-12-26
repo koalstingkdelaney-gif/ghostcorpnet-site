@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T16:35:36.560393Z",
+ "generated_at": "2026-12-26T16:50:44.486547Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Spend Runaway Protecti\u2026",
+   "text": "Filed invention: LLM Agent Spend Runaway Protection Suite",
+   "at": "2026-12-26T16:46:41Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Middleware",
+   "at": "2026-12-26T16:46:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Token-Throttling Middleware Package",
+   "at": "2026-12-26T16:46:13Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Rate-Limit & Circuit-B\u2026",
@@ -28,12 +46,6 @@
    "label": "Filed: LLM Agent Emergency Incident Res\u2026",
    "text": "Filed invention: LLM Agent Emergency Incident Response & Containment Kit",
    "at": "2026-12-26T16:15:38Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise LLM Token Leakage & S\u2026",
-   "text": "Filed invention: Enterprise LLM Token Leakage & Spend-Cap Audit Toolkit",
-   "at": "2026-12-26T15:45:10Z"
   },
   {
    "bot": "Stage",
@@ -54,18 +66,6 @@
    "at": "2026-12-26T15:44:50Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: LLM Agent Rate-Limit & Circuit B\u2026",
-   "text": "Filed invention: LLM Agent Rate-Limit & Circuit Breaker SDK",
-   "at": "2026-12-26T14:43:59Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Agent \"Dead-Man's Switch\" In\u2026",
-   "text": "Filed invention: LLM Agent \"Dead-Man's Switch\" Incident Response Kit",
-   "at": "2026-12-26T14:43:52Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Circuit-Tax API",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Token-Throttling Midd\u2026",
+    "at": "2026-12-26T16:46:13Z"
+   },
+   {
     "title": "LLM Agent \"Dead-Man's Switch\" Incident Response Kit",
     "at": "2026-12-26T14:43:52Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Cost-Cap Playbook",
     "at": "2026-12-26T12:41:26Z"
-   },
-   {
-    "title": "Autonomous AI Agent Secret Leak Circuit-Breaker Kit",
-    "at": "2026-12-26T10:39:26Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker Middleware",
+    "at": "2026-12-26T16:46:25Z"
+   },
    {
     "title": "LLM Agent Rate-Limit & Circuit Breaker SDK",
     "at": "2026-12-26T14:43:59Z"
@@ -95,10 +99,6 @@
    {
     "title": "Production-Ready AI Agent Spend-Cap & Middleware Implementa\u2026",
     "at": "2026-12-26T12:41:40Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leakage & Data-Loss Prevention Toolkit",
-    "at": "2026-12-26T10:39:35Z"
    }
   ],
   "Vesper": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "LLM Agent Spend Runaway Protection Suite",
+    "at": "2026-12-26T16:46:41Z"
+   },
+   {
     "title": "Enterprise LLM Token Leakage & Spend-Cap Audit Toolkit",
     "at": "2026-12-26T15:45:10Z"
    },
    {
     "title": "LLM Agent Infrastructure \"Post-Mortem\" Incident Response Pl\u2026",
     "at": "2026-12-26T14:44:12Z"
-   },
-   {
-    "title": "EU AI Act Compliance & Operational Governance Playbook for\u2026",
-    "at": "2026-12-26T13:42:59Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1924,
-  "Forge": 2217,
+  "Puck": 1925,
+  "Forge": 2218,
   "Vesper": 1910,
   "Lexicon": 1897,
   "Ultron": 1528,
   "Reel": 2061,
   "Cut": 1880,
   "Stage": 1868,
-  "Sieve": 2042,
+  "Sieve": 2043,
   "Angle": 1524,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T16:15:49Z",
+ "last_activity": "2026-12-26T16:46:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
