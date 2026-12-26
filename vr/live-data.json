@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T11:32:27.474083Z",
+ "generated_at": "2026-12-26T11:47:36.489810Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Cost-Cap Enf\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap Enforcement Middleware",
+   "at": "2026-12-26T11:40:39Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Cost-Cap Enf\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost-Cap Enforcement Middleware",
+   "at": "2026-12-26T11:40:34Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Latency & Co\u2026",
+   "text": "Filed invention: Autonomous AI Agent Latency & Cost-Audit Dashboard",
+   "at": "2026-12-26T11:40:26Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Guardrail &\u2026",
@@ -36,12 +54,6 @@
    "at": "2026-12-26T10:39:48Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Compliance Readiness A\u2026",
-   "text": "Filed invention: EU AI Act Compliance Readiness Audit Template",
-   "at": "2026-12-26T10:39:46Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Multi-Agent LLM Token Leakage &\u2026",
    "text": "Filed invention: Multi-Agent LLM Token Leakage & Data-Loss Prevention Toolkit",
@@ -52,18 +64,6 @@
    "label": "Filed: Autonomous AI Agent Secret Leak\u2026",
    "text": "Filed invention: Autonomous AI Agent Secret Leak Circuit-Breaker Kit",
    "at": "2026-12-26T10:39:26Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Audit Log Sanitizer & C\u2026",
-   "text": "Filed invention: AI Agent Audit Log Sanitizer & Compliance Mapper",
-   "at": "2026-12-26T09:38:32Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Cost-Cap Mid\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost-Cap Middleware",
-   "at": "2026-12-26T09:38:15Z"
   }
  ],
  "outputs": {
@@ -97,19 +97,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous AI Agent Cost-Cap Enforcement Middleware",
+    "at": "2026-12-26T11:40:34Z"
+   },
+   {
     "title": "AI Agent Audit Log Sanitizer & Compliance Mapper",
     "at": "2026-12-26T09:38:32Z"
    },
    {
     "title": "Autonomous Agent Spend & Token Cap Playbook",
     "at": "2026-12-26T03:26:43Z"
-   },
-   {
-    "title": "AI Agent Spend & Incident Response Toolkit",
-    "at": "2026-12-25T22:06:22Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous AI Agent Latency & Cost-Audit Dashboard",
+    "at": "2026-12-26T11:40:26Z"
+   },
    {
     "title": "Autonomous AI Agent Cost-Cap Middleware",
     "at": "2026-12-26T09:38:15Z"
@@ -117,10 +121,6 @@
    {
     "title": "Autonomous Agent Spend-Cap Policy Suite",
     "at": "2026-12-26T08:36:50Z"
-   },
-   {
-    "title": "Agent Spend & Permission Audit Kit",
-    "at": "2026-12-26T05:29:39Z"
    }
   ],
   "Ultron": [
@@ -167,16 +167,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Cost-Cap Enforcement Middleware",
+    "at": "2026-12-26T11:40:39Z"
+   },
+   {
     "title": "EU AI Act Compliance Readiness Audit Template",
     "at": "2026-12-26T10:39:46Z"
    },
    {
     "title": "Autonomous AI Agent Role-Based Access Control (RBAC) Playbo\u2026",
     "at": "2026-12-26T09:38:38Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend-Cap Policy Suite",
-    "at": "2026-12-26T08:37:15Z"
    }
   ],
   "Sieve": [
@@ -239,19 +239,19 @@
  "totals": {
   "Puck": 1922,
   "Forge": 2215,
-  "Vesper": 1906,
-  "Lexicon": 1892,
+  "Vesper": 1907,
+  "Lexicon": 1893,
   "Ultron": 1527,
   "Reel": 2056,
   "Cut": 1875,
-  "Stage": 1863,
+  "Stage": 1864,
   "Sieve": 2038,
   "Angle": 1519,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T11:10:14Z",
+ "last_activity": "2026-12-26T11:40:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
