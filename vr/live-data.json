@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T23:30:52.752316Z",
+ "generated_at": "2026-12-26T23:39:11.494953Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
+   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
+   "at": "2026-12-26T23:37:28Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend Governor & Breake\u2026",
@@ -54,12 +60,6 @@
    "at": "2026-12-26T22:33:29Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Incident Escalatio\u2026",
-   "text": "Filed invention: Autonomous AI Incident Escalation & PagerDuty Bridge",
-   "at": "2026-12-26T22:33:25Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Agent Cost Governor & Breaker\u2026",
    "text": "Filed invention: AI Agent Cost Governor & Breaker Kit",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend Governor & Breaker Kit",
+    "at": "2026-12-26T23:37:28Z"
+   },
+   {
     "title": "Autonomous AI Incident Escalation & PagerDuty Bridge",
     "at": "2026-12-26T22:33:25Z"
    },
    {
     "title": "AI Agent Spend & Permission Audit Kit",
     "at": "2026-12-26T20:40:43Z"
-   },
-   {
-    "title": "Enterprise AI Agent Prompt Injection Incident Post-Mortem P\u2026",
-    "at": "2026-12-26T18:36:21Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1928,
+  "Puck": 1929,
   "Forge": 2221,
   "Vesper": 1914,
   "Lexicon": 1902,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T23:07:21Z",
+ "last_activity": "2026-12-26T23:37:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
