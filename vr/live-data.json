@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T17:05:53.891064Z",
+ "generated_at": "2026-12-26T17:21:03.108501Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Enterprise AI Agent Cost Contain\u2026",
+   "text": "Filed invention: Enterprise AI Agent Cost Containment & Token Runaway Playbook",
+   "at": "2026-12-26T17:17:38Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Enterprise AI Agent Compliance &\u2026",
+   "text": "Filed invention: Enterprise AI Agent Compliance & Audit Readiness Toolkit",
+   "at": "2026-12-26T17:17:20Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Emergency Incident-Res\u2026",
+   "text": "Filed invention: LLM Agent Emergency Incident-Response Playbook",
+   "at": "2026-12-26T17:17:16Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Spend Runaway Protecti\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Token-Throttling Middleware Package",
    "at": "2026-12-26T16:46:13Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Rate-Limit & Circuit-B\u2026",
-   "text": "Filed invention: LLM Agent Rate-Limit & Circuit-Breaker Policy Template Pack",
-   "at": "2026-12-26T16:15:49Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Compliance: Automated\u2026",
-   "text": "Filed invention: EU AI Act Compliance: Automated Agent Audit Log Template",
-   "at": "2026-12-26T16:15:42Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Emergency Incident Res\u2026",
-   "text": "Filed invention: LLM Agent Emergency Incident Response & Containment Kit",
-   "at": "2026-12-26T16:15:38Z"
   },
   {
    "bot": "Stage",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Emergency Incident-Response Playbook",
+    "at": "2026-12-26T17:17:16Z"
+   },
+   {
     "title": "LLM Agent Emergency Incident Response & Containment Kit",
     "at": "2026-12-26T16:15:38Z"
    },
    {
     "title": "Production AI Agent Token Budgeting & Governance Kit",
     "at": "2026-12-26T15:14:28Z"
-   },
-   {
-    "title": "Production AI Agent Token Budgeting & Governance Kit",
-    "at": "2026-12-26T14:13:27Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Enterprise AI Agent Compliance & Audit Readiness Toolkit",
+    "at": "2026-12-26T17:17:20Z"
+   },
    {
     "title": "EU AI Act Compliance: Automated Agent Audit Log Template",
     "at": "2026-12-26T16:15:42Z"
@@ -165,10 +169,6 @@
    {
     "title": "AI Agent Spend-Burn Calculator",
     "at": "2026-12-26T15:14:30Z"
-   },
-   {
-    "title": "LLM Agent API Spend-Guard & Kill-Switch Kit",
-    "at": "2026-12-26T14:13:30Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Enterprise AI Agent Cost Containment & Token Runaway Playbo\u2026",
+    "at": "2026-12-26T17:17:38Z"
+   },
+   {
     "title": "LLM Agent Rate-Limit & Circuit-Breaker Policy Template Pack",
     "at": "2026-12-26T16:15:49Z"
    },
    {
     "title": "Production AI Agent Governance & Token-Cap Framework",
     "at": "2026-12-26T15:14:38Z"
-   },
-   {
-    "title": "AI Agent Spend-Burn Calculator",
-    "at": "2026-12-26T14:13:36Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1910,
   "Lexicon": 1897,
   "Ultron": 1528,
-  "Reel": 2061,
-  "Cut": 1880,
+  "Reel": 2062,
+  "Cut": 1881,
   "Stage": 1868,
   "Sieve": 2043,
-  "Angle": 1524,
+  "Angle": 1525,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T16:46:41Z",
+ "last_activity": "2026-12-26T17:17:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
