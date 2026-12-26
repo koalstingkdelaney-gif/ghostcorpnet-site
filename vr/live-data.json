@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T14:34:23.881405Z",
+ "generated_at": "2026-12-26T14:49:33.559833Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Infrastructure \"Post-M\u2026",
+   "text": "Filed invention: LLM Agent Infrastructure \"Post-Mortem\" Incident Response Playbook",
+   "at": "2026-12-26T14:44:12Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Compliance & Audit Tra\u2026",
+   "text": "Filed invention: EU AI Act Compliance & Audit Trail Kit for AI Agents",
+   "at": "2026-12-26T14:44:10Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Agent Rate-Limit & Circuit B\u2026",
+   "text": "Filed invention: LLM Agent Rate-Limit & Circuit Breaker SDK",
+   "at": "2026-12-26T14:43:59Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent API Spend-Guard & Kill\u2026",
+   "text": "Filed invention: LLM Agent API Spend-Guard & Kill-Switch Middleware",
+   "at": "2026-12-26T14:43:56Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Agent \"Dead-Man's Switch\" In\u2026",
+   "text": "Filed invention: LLM Agent \"Dead-Man's Switch\" Incident Response Kit",
+   "at": "2026-12-26T14:43:52Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Burn Calculator",
@@ -30,40 +60,10 @@
    "at": "2026-12-26T14:13:27Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Compliance & Operation\u2026",
-   "text": "Filed invention: EU AI Act Compliance & Operational Governance Playbook for AI Engineering Leads",
-   "at": "2026-12-26T13:42:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Production AI Agent Token Budget\u2026",
-   "text": "Filed invention: Production AI Agent Token Budgeting & Governance Kit",
-   "at": "2026-12-26T13:42:55Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous AI Agent Spend Limit\u2026",
    "text": "Filed invention: Autonomous AI Agent Spend Limit & Kill-Switch Toolkit",
    "at": "2026-12-26T13:42:49Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Agent Cost-Anomaly Alerting\u2026",
-   "text": "Filed invention: LLM Agent Cost-Anomaly Alerting & Shutoff Script",
-   "at": "2026-12-26T13:42:44Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production-Ready AI Agent Spend-\u2026",
-   "text": "Filed invention: Production-Ready AI Agent Spend-Cap & Middleware Implementation Kit",
-   "at": "2026-12-26T12:41:40Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Failover & C\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Cost-Cap Playbook",
-   "at": "2026-12-26T12:41:26Z"
   },
   {
    "bot": "Ultron",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Agent \"Dead-Man's Switch\" Incident Response Kit",
+    "at": "2026-12-26T14:43:52Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Cost-Cap Playbook",
     "at": "2026-12-26T12:41:26Z"
    },
    {
     "title": "Autonomous AI Agent Secret Leak Circuit-Breaker Kit",
     "at": "2026-12-26T10:39:26Z"
-   },
-   {
-    "title": "EU AI Act Agent Risk Self-Checker",
-    "at": "2026-12-26T08:36:37Z"
    }
   ],
   "Forge": [
+   {
+    "title": "LLM Agent Rate-Limit & Circuit Breaker SDK",
+    "at": "2026-12-26T14:43:59Z"
+   },
    {
     "title": "Production-Ready AI Agent Spend-Cap & Middleware Implementa\u2026",
     "at": "2026-12-26T12:41:40Z"
@@ -95,10 +99,6 @@
    {
     "title": "Multi-Agent LLM Token Leakage & Data-Loss Prevention Toolkit",
     "at": "2026-12-26T10:39:35Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Harness",
-    "at": "2026-12-26T08:36:55Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "LLM Agent API Spend-Guard & Kill-Switch Middleware",
+    "at": "2026-12-26T14:43:56Z"
+   },
+   {
     "title": "LLM Agent Cost-Anomaly Alerting & Shutoff Script",
     "at": "2026-12-26T13:42:44Z"
    },
    {
     "title": "Autonomous AI Agent Spend Governance & Incident Response Kit",
     "at": "2026-12-26T12:41:34Z"
-   },
-   {
-    "title": "Autonomous AI Agent Latency & Cost-Audit Dashboard",
-    "at": "2026-12-26T11:40:26Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Compliance & Audit Trail Kit for AI Agents",
+    "at": "2026-12-26T14:44:10Z"
+   },
+   {
     "title": "Production AI Agent Token Budgeting & Governance Kit",
     "at": "2026-12-26T13:42:55Z"
    },
    {
     "title": "Production AI Agent Token Budgeting & Governance Kit",
     "at": "2026-12-26T12:41:56Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap Enforcement Middleware",
-    "at": "2026-12-26T11:40:39Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Infrastructure \"Post-Mortem\" Incident Response Pl\u2026",
+    "at": "2026-12-26T14:44:12Z"
+   },
    {
     "title": "EU AI Act Compliance & Operational Governance Playbook for\u2026",
     "at": "2026-12-26T13:42:59Z"
@@ -193,10 +197,6 @@
    {
     "title": "EU AI Act Compliance Readiness Audit Kit",
     "at": "2026-12-26T12:41:58Z"
-   },
-   {
-    "title": "Multi-Agent LLM Incident Response Runbook & Escalation Matr\u2026",
-    "at": "2026-12-26T10:39:48Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1923,
-  "Forge": 2216,
+  "Puck": 1924,
+  "Forge": 2217,
   "Vesper": 1909,
-  "Lexicon": 1895,
+  "Lexicon": 1896,
   "Ultron": 1528,
   "Reel": 2059,
   "Cut": 1878,
-  "Stage": 1866,
-  "Sieve": 2040,
+  "Stage": 1867,
+  "Sieve": 2041,
   "Angle": 1522,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T14:13:36Z",
+ "last_activity": "2026-12-26T14:44:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
