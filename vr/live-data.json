@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T11:47:36.489810Z",
+ "generated_at": "2026-12-26T12:02:45.479805Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Circuit-Tax API",
+   "at": "2026-12-26T12:02:07Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Autonomous AI Agent Cost-Cap Enf\u2026",
@@ -125,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Circuit-Tax API",
+    "at": "2026-12-26T12:02:07Z"
+   },
+   {
     "title": "Autonomous API Rate-Limit & Token Leakage Shield",
     "at": "2026-12-25T21:26:13Z"
    },
    {
     "title": "Autonomous AI Agent Self-Healing Circuit-Breaker & Token-Lo\u2026",
     "at": "2026-12-25T18:28:46Z"
-   },
-   {
-    "title": "Autonomous Agent Circuit-Breaker & Cost-Cap Middleware",
-    "at": "2026-12-24T13:01:08Z"
    }
   ],
   "Reel": [
@@ -241,7 +247,7 @@
   "Forge": 2215,
   "Vesper": 1907,
   "Lexicon": 1893,
-  "Ultron": 1527,
+  "Ultron": 1528,
   "Reel": 2056,
   "Cut": 1875,
   "Stage": 1864,
@@ -251,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T11:40:39Z",
+ "last_activity": "2026-12-26T12:02:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
