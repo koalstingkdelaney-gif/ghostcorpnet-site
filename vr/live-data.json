@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T03:24:12.819690Z",
+ "generated_at": "2026-12-26T03:28:47.861706Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook",
+   "at": "2026-12-26T03:27:36Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Spend & Token C\u2026",
+   "text": "Filed invention: Autonomous Agent Spend & Token Cap Playbook",
+   "at": "2026-12-26T03:26:43Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-25T22:38:57Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend & Incident Respon\u2026",
-   "text": "Filed invention: AI Agent Spend & Incident Response Toolkit",
-   "at": "2026-12-25T22:06:22Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
    "text": "Filed invention: Multi-Agent LLM Budget Governor & Circuit Breaker Kit",
@@ -46,12 +52,6 @@
    "label": "Filed: Autonomous API Rate-Limit & Toke\u2026",
    "text": "Filed invention: Autonomous API Rate-Limit & Token Leakage Shield",
    "at": "2026-12-25T21:26:13Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend Guardrail Config\u2026",
-   "text": "Filed invention: AI Agent Spend Guardrail Config Pack",
-   "at": "2026-12-25T21:01:41Z"
   },
   {
    "bot": "Angle",
@@ -97,16 +97,16 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Spend & Token Cap Playbook",
+    "at": "2026-12-26T03:26:43Z"
+   },
+   {
     "title": "AI Agent Spend & Incident Response Toolkit",
     "at": "2026-12-25T22:06:22Z"
    },
    {
     "title": "AI Agent Incident Response & Forensics Kit",
     "at": "2026-12-25T21:01:16Z"
-   },
-   {
-    "title": "EU AI Act Transparency & Technical Documentation Kit",
-    "at": "2026-12-25T19:02:41Z"
    }
   ],
   "Lexicon": [
@@ -167,16 +167,16 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook",
+    "at": "2026-12-26T03:27:36Z"
+   },
+   {
     "title": "AI Agent Spend Guardrail Config Pack",
     "at": "2026-12-25T21:01:41Z"
    },
    {
     "title": "AI Agent Spend & Incident Response Playbook",
     "at": "2026-12-25T19:57:57Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Pack",
-    "at": "2026-12-25T19:02:52Z"
    }
   ],
   "Sieve": [
@@ -239,19 +239,19 @@
  "totals": {
   "Puck": 1920,
   "Forge": 2212,
-  "Vesper": 1904,
+  "Vesper": 1905,
   "Lexicon": 1889,
   "Ultron": 1527,
   "Reel": 2051,
   "Cut": 1873,
-  "Stage": 1858,
+  "Stage": 1859,
   "Sieve": 2034,
   "Angle": 1514,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-25T23:39:37Z",
+ "last_activity": "2026-12-26T03:27:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
