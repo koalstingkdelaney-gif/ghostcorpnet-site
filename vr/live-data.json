@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-26T07:14:51.209935Z",
+ "generated_at": "2026-12-26T07:29:51.766643Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Circuit Breaker Conf\u2026",
+   "text": "Filed invention: Agent Spend Circuit Breaker Config Pack",
+   "at": "2026-12-26T07:16:13Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: Agent Spend & Permission Audit K\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Autonomous Agent Spend & Token C\u2026",
    "text": "Filed invention: Autonomous Agent Spend & Token Cap Playbook",
    "at": "2026-12-26T03:26:43Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent Audit Trail Gene\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit Trail Generator",
-   "at": "2026-12-25T23:39:37Z"
   },
   {
    "bot": "Cut",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Circuit Breaker Config Pack",
+    "at": "2026-12-26T07:16:13Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Trail Generator",
     "at": "2026-12-25T23:39:37Z"
    },
    {
     "title": "LLM Audit Trail JSON Schema & Regex Validator",
     "at": "2026-12-25T21:34:05Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Forensics Kit",
-    "at": "2026-12-25T20:29:10Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1905,
   "Lexicon": 1890,
   "Ultron": 1527,
-  "Reel": 2051,
+  "Reel": 2052,
   "Cut": 1873,
   "Stage": 1860,
   "Sieve": 2035,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-26T05:29:39Z",
+ "last_activity": "2026-12-26T07:16:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
