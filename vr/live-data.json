@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T18:47:00.323794Z",
+ "generated_at": "2026-12-27T19:02:07.056260Z",
  "metrics": {
   "leads_total": 25304,
   "leads_today": 12,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent Spend Autopsy: The $0 to $\u2026",
+   "text": "Filed invention: Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
+   "at": "2026-12-27T18:54:03Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Cost-Cap Middleware &\u2026",
+   "text": "Filed invention: LLM Agent Cost-Cap Middleware & Spend Control Kit",
+   "at": "2026-12-27T18:53:43Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: TokenGuard Pro: LLM Agent Spend\u2026",
+   "text": "Filed invention: TokenGuard Pro: LLM Agent Spend Control & Audit Kit",
+   "at": "2026-12-27T18:53:13Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent EU AI Act Compliance &\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
    "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
    "at": "2026-12-27T18:22:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
-   "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
-   "at": "2026-12-27T17:51:52Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
-   "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
-   "at": "2026-12-27T17:51:43Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Cost-Cap Middleware Kit",
-   "text": "Filed invention: LLM Agent Cost-Cap Middleware Kit",
-   "at": "2026-12-27T17:51:40Z"
   },
   {
    "bot": "Dork Scouts",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "TokenGuard Pro: LLM Agent Spend Control & Audit Kit",
+    "at": "2026-12-27T18:53:13Z"
+   },
+   {
     "title": "LLM Agent Cost-Cap Middleware Kit",
     "at": "2026-12-27T17:51:40Z"
    },
    {
     "title": "LLM Agent Production Incident Response Runbook Kit",
     "at": "2026-12-27T16:50:01Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap Middleware Kit",
-    "at": "2026-12-27T15:48:47Z"
    }
   ],
   "Cut": [
+   {
+    "title": "LLM Agent Cost-Cap Middleware & Spend Control Kit",
+    "at": "2026-12-27T18:53:43Z"
+   },
    {
     "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
     "at": "2026-12-27T17:51:43Z"
@@ -183,10 +187,6 @@
    {
     "title": "Autonomous Agent Incident Response & RCA Playbook Kit",
     "at": "2026-12-27T16:50:05Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Budget Enforcement Kit",
-    "at": "2026-12-27T15:48:52Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
+    "at": "2026-12-27T18:54:03Z"
+   },
+   {
     "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
     "at": "2026-12-27T17:51:52Z"
    },
    {
     "title": "LLM Agent Spend Runaway Protection & Cost-Cap Kit",
     "at": "2026-12-27T16:50:12Z"
-   },
-   {
-    "title": "AgentGuard Spend-Control Middleware Kit",
-    "at": "2026-12-27T15:48:58Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1921,
   "Lexicon": 1911,
   "Ultron": 1531,
-  "Reel": 2077,
-  "Cut": 1896,
+  "Reel": 2078,
+  "Cut": 1897,
   "Stage": 1885,
   "Sieve": 2060,
-  "Angle": 1540,
+  "Angle": 1541,
   "Dork Scouts": 23289,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T18:22:24Z",
+ "last_activity": "2026-12-27T18:54:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
