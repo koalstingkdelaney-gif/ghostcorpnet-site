@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T21:45:30.207030Z",
+ "generated_at": "2026-12-27T22:00:37.532443Z",
  "metrics": {
   "leads_total": 25304,
   "leads_today": 12,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Automation Suite",
+   "text": "Filed invention: AI Compliance Automation Suite",
+   "at": "2026-12-27T21:46:26Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -82,12 +88,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-27T16:38:43.578Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous Compliance Sentry: LL\u2026",
-   "text": "Filed invention: Autonomous Compliance Sentry: LLM Policy Guardrail",
-   "at": "2026-12-27T15:14:52Z"
   }
  ],
  "outputs": {
@@ -149,16 +149,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Automation Suite",
+    "at": "2026-12-27T21:46:26Z"
+   },
+   {
     "title": "Autonomous Compliance Sentry: LLM Policy Guardrail",
     "at": "2026-12-27T15:14:52Z"
    },
    {
     "title": "Compliance Kill-Chain",
     "at": "2026-12-27T06:22:45Z"
-   },
-   {
-    "title": "Autonomous API Cost Governor for Multi-Tenant LLM Fleets",
-    "at": "2026-12-26T18:35:00Z"
    }
   ],
   "Reel": [
@@ -279,7 +279,7 @@
   "Forge": 2227,
   "Vesper": 1922,
   "Lexicon": 1911,
-  "Ultron": 1531,
+  "Ultron": 1532,
   "Reel": 2079,
   "Cut": 1898,
   "Stage": 1885,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T21:28:31Z",
+ "last_activity": "2026-12-27T21:46:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
