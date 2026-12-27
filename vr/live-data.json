@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T17:46:32.070718Z",
+ "generated_at": "2026-12-27T18:01:42.631818Z",
  "metrics": {
   "leads_total": 25304,
   "leads_today": 12,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
+   "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
+   "at": "2026-12-27T17:51:52Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
+   "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
+   "at": "2026-12-27T17:51:43Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Cost-Cap Middleware Kit",
+   "text": "Filed invention: LLM Agent Cost-Cap Middleware Kit",
+   "at": "2026-12-27T17:51:40Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Pup Pastry",
@@ -46,24 +64,6 @@
    "label": "Filed: LLM Agent \"Kill-Switch\" Protocol\u2026",
    "text": "Filed invention: LLM Agent \"Kill-Switch\" Protocol & Emergency Shutdown Playbook",
    "at": "2026-12-27T17:20:46Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Agent Spend Runaway Protecti\u2026",
-   "text": "Filed invention: LLM Agent Spend Runaway Protection & Cost-Cap Kit",
-   "at": "2026-12-27T16:50:12Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Incident Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Response & RCA Playbook Kit",
-   "at": "2026-12-27T16:50:05Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: LLM Agent Production Incident Re\u2026",
-   "text": "Filed invention: LLM Agent Production Incident Response Runbook Kit",
-   "at": "2026-12-27T16:50:01Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Cost-Cap Middleware Kit",
+    "at": "2026-12-27T17:51:40Z"
+   },
+   {
     "title": "LLM Agent Production Incident Response Runbook Kit",
     "at": "2026-12-27T16:50:01Z"
    },
    {
     "title": "AI Agent Spend-Cap Middleware Kit",
     "at": "2026-12-27T15:48:47Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
-    "at": "2026-12-27T14:47:44Z"
    }
   ],
   "Cut": [
+   {
+    "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
+    "at": "2026-12-27T17:51:43Z"
+   },
    {
     "title": "Autonomous Agent Incident Response & RCA Playbook Kit",
     "at": "2026-12-27T16:50:05Z"
@@ -183,10 +187,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Budget Enforcement Kit",
     "at": "2026-12-27T15:48:52Z"
-   },
-   {
-    "title": "Autonomous AI Incident Response Playbook & Runbook Kit",
-    "at": "2026-12-27T14:47:47Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
+    "at": "2026-12-27T17:51:52Z"
+   },
+   {
     "title": "LLM Agent Spend Runaway Protection & Cost-Cap Kit",
     "at": "2026-12-27T16:50:12Z"
    },
    {
     "title": "AgentGuard Spend-Control Middleware Kit",
     "at": "2026-12-27T15:48:58Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-27T14:47:53Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1920,
   "Lexicon": 1910,
   "Ultron": 1531,
-  "Reel": 2076,
-  "Cut": 1895,
+  "Reel": 2077,
+  "Cut": 1896,
   "Stage": 1884,
   "Sieve": 2059,
-  "Angle": 1539,
+  "Angle": 1540,
   "Dork Scouts": 23289,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T17:26:05Z",
+ "last_activity": "2026-12-27T17:51:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
