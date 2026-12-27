@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T15:15:16.311163Z",
+ "generated_at": "2026-12-27T15:30:29.313256Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Transparency & Technic\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Technical Documentation Kit",
+   "at": "2026-12-27T15:18:31Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production-Grade LLM Rate-Limit\u2026",
+   "text": "Filed invention: Production-Grade LLM Rate-Limit & Circuit-Breaker Middleware Bundle",
+   "at": "2026-12-27T15:18:12Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Spend-Cap Mi\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Cap Middleware & Audit Kit",
+   "at": "2026-12-27T15:18:10Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Permission a\u2026",
+   "text": "Filed invention: Autonomous AI Agent Permission and Boundary Audit Kit",
+   "at": "2026-12-27T15:18:08Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: Autonomous Compliance Sentry: LL\u2026",
@@ -36,12 +60,6 @@
    "at": "2026-12-27T14:47:44Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Multi-Agent API Spend Cap & Rate\u2026",
-   "text": "Filed invention: Multi-Agent API Spend Cap & Rate-Limit Blueprint",
-   "at": "2026-12-27T14:17:17Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: EU AI Act Compliance Documentati\u2026",
    "text": "Filed invention: EU AI Act Compliance Documentation Generator for LLM Deployments",
@@ -52,28 +70,14 @@
    "label": "Filed: AI Agent Operational Risk Calcul\u2026",
    "text": "Filed invention: AI Agent Operational Risk Calculator",
    "at": "2026-12-27T14:17:09Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Ceiling Middleware",
-   "at": "2026-12-27T14:16:55Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Ops Incident Response Play\u2026",
-   "text": "Filed invention: Agent-Ops Incident Response Playbook: AI Hallucination & Data Leakage",
-   "at": "2026-12-27T13:16:09Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-27T13:16:04Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "Autonomous AI Agent Permission and Boundary Audit Kit",
+    "at": "2026-12-27T15:18:08Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Ceiling Middlewa\u2026",
     "at": "2026-12-27T14:16:55Z"
@@ -81,13 +85,13 @@
    {
     "title": "EU AI Act Agent Compliance Audit Template",
     "at": "2026-12-27T13:16:02Z"
-   },
-   {
-    "title": "EU AI Act Risk Assessment Heatmap",
-    "at": "2026-12-27T11:23:25Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production-Grade LLM Rate-Limit & Circuit-Breaker Middlewar\u2026",
+    "at": "2026-12-27T15:18:12Z"
+   },
    {
     "title": "Agent-Ops Incident Response Playbook: AI Hallucination & Da\u2026",
     "at": "2026-12-27T13:16:09Z"
@@ -95,10 +99,6 @@
    {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Kit",
     "at": "2026-12-27T11:23:32Z"
-   },
-   {
-    "title": "Production AI Agent Circuit Breaker & Token Cap Suite",
-    "at": "2026-12-27T09:24:21Z"
    }
   ],
   "Vesper": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous AI Agent Spend-Cap Middleware & Audit Kit",
+    "at": "2026-12-27T15:18:10Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-27T13:16:04Z"
    },
    {
     "title": "AI Agent Spend-Limit Config Generator",
     "at": "2026-12-27T12:15:04Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit & Compliance Kit",
-    "at": "2026-12-27T11:23:28Z"
    }
   ],
   "Ultron": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Transparency & Technical Documentation Kit",
+    "at": "2026-12-27T15:18:31Z"
+   },
+   {
     "title": "Multi-Agent API Spend Cap & Rate-Limit Blueprint",
     "at": "2026-12-27T14:17:17Z"
    },
    {
     "title": "Autonomous AI Agent Incident-Response & Runaway Cost Playbo\u2026",
     "at": "2026-12-27T13:16:21Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Circuit-Breaker Governance Pack",
-    "at": "2026-12-27T12:15:18Z"
    }
   ],
   "Angle": [
@@ -243,21 +243,21 @@
   ]
  },
  "totals": {
-  "Puck": 1935,
-  "Forge": 2224,
+  "Puck": 1936,
+  "Forge": 2225,
   "Vesper": 1919,
-  "Lexicon": 1907,
+  "Lexicon": 1908,
   "Ultron": 1531,
   "Reel": 2074,
   "Cut": 1893,
   "Stage": 1882,
-  "Sieve": 2056,
+  "Sieve": 2057,
   "Angle": 1537,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T15:14:52Z",
+ "last_activity": "2026-12-27T15:18:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
