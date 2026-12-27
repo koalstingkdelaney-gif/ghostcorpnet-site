@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T16:31:00.305859Z",
+ "generated_at": "2026-12-27T16:46:05.588972Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261227-015",
+   "text": "Filed lead brief LD-20261227-015",
+   "at": "2026-12-27T16:42:42.472915Z"
+  },
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-27T16:38:43.578Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Budget-Cap &\u2026",
@@ -240,6 +252,20 @@
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261227-015",
+    "at": "2026-12-27T16:42:42.472915Z"
+   },
+   {
+    "title": "Brief LD-20261227-014",
+    "at": "2026-12-27T16:42:42.472915Z"
+   },
+   {
+    "title": "Brief LD-20261227-013",
+    "at": "2026-12-27T16:42:42.472915Z"
+   }
   ]
  },
  "totals": {
@@ -255,9 +281,9 @@
   "Angle": 1538,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
-  "Google Geek Crew": 1565
+  "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T16:19:27Z",
+ "last_activity": "2026-12-27T16:42:42.472915Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
