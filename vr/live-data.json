@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T18:16:48.057475Z",
+ "generated_at": "2026-12-27T18:31:54.443272Z",
  "metrics": {
   "leads_total": 25304,
   "leads_today": 12,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent EU AI Act Compliance &\u2026",
+   "text": "Filed invention: LLM Agent EU AI Act Compliance & Audit Trail Pack",
+   "at": "2026-12-27T18:22:24Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Agent Security Audit & Red-T\u2026",
+   "text": "Filed invention: LLM Agent Security Audit & Red-Teaming Playbook",
+   "at": "2026-12-27T18:22:20Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Production LLM Agent Incident Re\u2026",
+   "text": "Filed invention: Production LLM Agent Incident Response & Post-Mortem Playbook",
+   "at": "2026-12-27T18:22:14Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
+   "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
+   "at": "2026-12-27T18:22:04Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
@@ -36,28 +60,10 @@
    "at": "2026-12-27T17:26:05Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
-   "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Defense Playbook",
-   "at": "2026-12-27T17:21:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Production AI Agent Incident Res\u2026",
-   "text": "Filed invention: Production AI Agent Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-27T17:21:17Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: LLM Agent IAM & Least-Privilege\u2026",
    "text": "Filed invention: LLM Agent IAM & Least-Privilege Policy Kit",
    "at": "2026-12-27T17:20:58Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 11 Automated C\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Automated Compliance Audit Kit",
-   "at": "2026-12-27T17:20:50Z"
   },
   {
    "bot": "Puck",
@@ -76,12 +82,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-27T16:38:43.578Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM Agent Drift & Compliance Aud\u2026",
-   "text": "Filed invention: LLM Agent Drift & Compliance Audit Log Kit",
-   "at": "2026-12-27T16:19:15Z"
   },
   {
    "bot": "Ultron",
@@ -121,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "Production LLM Agent Incident Response & Post-Mortem Playbo\u2026",
+    "at": "2026-12-27T18:22:14Z"
+   },
+   {
     "title": "LLM Agent Drift & Compliance Audit Log Kit",
     "at": "2026-12-27T16:19:15Z"
    },
    {
     "title": "AI Agent Operational Risk Calculator",
     "at": "2026-12-27T14:17:09Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Implementation Kit",
-    "at": "2026-12-27T12:15:10Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
+    "at": "2026-12-27T18:22:04Z"
+   },
    {
     "title": "EU AI Act Article 11 Automated Compliance Audit Kit",
     "at": "2026-12-27T17:20:50Z"
@@ -141,10 +145,6 @@
    {
     "title": "Multi-Agent LLM Incident Response Playbook & Runbook Kit",
     "at": "2026-12-27T16:19:10Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend-Cap Middleware & Audit Kit",
-    "at": "2026-12-27T15:18:10Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "LLM Agent Security Audit & Red-Teaming Playbook",
+    "at": "2026-12-27T18:22:20Z"
+   },
+   {
     "title": "Production AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-27T17:21:17Z"
    },
    {
     "title": "LLM Agent Production Incident Post-Mortem and RCA Kit",
     "at": "2026-12-27T16:19:24Z"
-   },
-   {
-    "title": "EU AI Act Compliance Documentation Generator for LLM Deploy\u2026",
-    "at": "2026-12-27T14:17:14Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent EU AI Act Compliance & Audit Trail Pack",
+    "at": "2026-12-27T18:22:24Z"
+   },
    {
     "title": "Autonomous AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
     "at": "2026-12-27T17:21:19Z"
@@ -211,10 +215,6 @@
    {
     "title": "Autonomous AI Agent Budget-Cap & Circuit-Breaker Middleware\u2026",
     "at": "2026-12-27T16:19:27Z"
-   },
-   {
-    "title": "EU AI Act Transparency & Technical Documentation Kit",
-    "at": "2026-12-27T15:18:31Z"
    }
   ],
   "Angle": [
@@ -277,19 +277,19 @@
  "totals": {
   "Puck": 1938,
   "Forge": 2226,
-  "Vesper": 1920,
-  "Lexicon": 1910,
+  "Vesper": 1921,
+  "Lexicon": 1911,
   "Ultron": 1531,
   "Reel": 2077,
   "Cut": 1896,
-  "Stage": 1884,
-  "Sieve": 2059,
+  "Stage": 1885,
+  "Sieve": 2060,
   "Angle": 1540,
   "Dork Scouts": 23289,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T17:51:52Z",
+ "last_activity": "2026-12-27T18:22:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
