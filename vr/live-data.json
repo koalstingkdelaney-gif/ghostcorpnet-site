@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T23:11:37.121197Z",
+ "generated_at": "2026-12-27T23:26:44.162775Z",
  "metrics": {
   "leads_total": 25310,
   "leads_today": 12,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-27T23:24:18Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-27T23:23:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -28,12 +40,6 @@
    "label": "Filed: AI Compliance Automation Suite",
    "text": "Filed invention: AI Compliance Automation Suite",
    "at": "2026-12-27T21:46:26Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-27T21:28:31Z"
   },
   {
    "bot": "Puck",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent Permission Matrix & Least-\u2026",
    "text": "Filed invention: Agent Permission Matrix & Least-Privilege Config Kit",
    "at": "2026-12-27T19:24:33Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Security Audit & Red-T\u2026",
-   "text": "Filed invention: LLM Agent Security Audit & Red-Teaming Playbook",
-   "at": "2026-12-27T18:22:20Z"
   },
   {
    "bot": "Lexicon",
@@ -122,15 +122,15 @@
   "Vesper": [
    {
     "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-27T23:23:15Z"
+   },
+   {
+    "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-27T21:28:31Z"
    },
    {
     "title": "Production LLM Agent Incident Response & Post-Mortem Playbo\u2026",
     "at": "2026-12-27T18:22:14Z"
-   },
-   {
-    "title": "LLM Agent Drift & Compliance Audit Log Kit",
-    "at": "2026-12-27T16:19:15Z"
    }
   ],
   "Lexicon": [
@@ -191,16 +191,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-27T23:24:18Z"
+   },
+   {
     "title": "LLM Agent Security Audit & Red-Teaming Playbook",
     "at": "2026-12-27T18:22:20Z"
    },
    {
     "title": "Production AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-27T17:21:17Z"
-   },
-   {
-    "title": "LLM Agent Production Incident Post-Mortem and RCA Kit",
-    "at": "2026-12-27T16:19:24Z"
    }
   ],
   "Sieve": [
@@ -277,19 +277,19 @@
  "totals": {
   "Puck": 1940,
   "Forge": 2227,
-  "Vesper": 1922,
+  "Vesper": 1923,
   "Lexicon": 1911,
   "Ultron": 1532,
   "Reel": 2080,
   "Cut": 1898,
-  "Stage": 1885,
+  "Stage": 1886,
   "Sieve": 2061,
   "Angle": 1543,
   "Dork Scouts": 23289,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T22:04:09Z",
+ "last_activity": "2026-12-27T23:24:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
