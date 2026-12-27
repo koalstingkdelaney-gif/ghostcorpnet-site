@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T17:16:16.658953Z",
+ "generated_at": "2026-12-27T17:31:25.641861Z",
  "metrics": {
-  "leads_total": 25292,
-  "leads_today": 0,
+  "leads_total": 25304,
+  "leads_today": 12,
   "ideas_built": 459,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Pup Pastry",
+   "text": "Filed lead: Pup Pastry",
+   "at": "2026-12-27T17:26:05Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Prompt Injec\u2026",
+   "text": "Filed invention: Autonomous AI Agent Prompt Injection & Jailbreak Defense Playbook",
+   "at": "2026-12-27T17:21:19Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Production AI Agent Incident Res\u2026",
+   "text": "Filed invention: Production AI Agent Incident Response & Post-Mortem Playbook",
+   "at": "2026-12-27T17:21:17Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: LLM Agent IAM & Least-Privilege\u2026",
+   "text": "Filed invention: LLM Agent IAM & Least-Privilege Policy Kit",
+   "at": "2026-12-27T17:20:58Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 11 Automated C\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Automated Compliance Audit Kit",
+   "at": "2026-12-27T17:20:50Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Agent \"Kill-Switch\" Protocol\u2026",
+   "text": "Filed invention: LLM Agent \"Kill-Switch\" Protocol & Emergency Shutdown Playbook",
+   "at": "2026-12-27T17:20:46Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: LLM Agent Spend Runaway Protecti\u2026",
@@ -42,40 +78,10 @@
    "at": "2026-12-27T16:38:43.578Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Budget-Cap &\u2026",
-   "text": "Filed invention: Autonomous AI Agent Budget-Cap & Circuit-Breaker Middleware Kit",
-   "at": "2026-12-27T16:19:27Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Production Incident Po\u2026",
-   "text": "Filed invention: LLM Agent Production Incident Post-Mortem and RCA Kit",
-   "at": "2026-12-27T16:19:24Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: LLM Agent Drift & Compliance Aud\u2026",
    "text": "Filed invention: LLM Agent Drift & Compliance Audit Log Kit",
    "at": "2026-12-27T16:19:15Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Multi-Agent LLM Incident Respons\u2026",
-   "text": "Filed invention: Multi-Agent LLM Incident Response Playbook & Runbook Kit",
-   "at": "2026-12-27T16:19:10Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 50 Watermarkin\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Watermarking & Disclosure Kit",
-   "at": "2026-12-27T16:19:08Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production-Grade LLM Rate-Limit\u2026",
-   "text": "Filed invention: Production-Grade LLM Rate-Limit & Circuit-Breaker Middleware Bundle",
-   "at": "2026-12-27T15:18:12Z"
   },
   {
    "bot": "Ultron",
@@ -87,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Agent \"Kill-Switch\" Protocol & Emergency Shutdown Playb\u2026",
+    "at": "2026-12-27T17:20:46Z"
+   },
+   {
     "title": "EU AI Act Article 50 Watermarking & Disclosure Kit",
     "at": "2026-12-27T16:19:08Z"
    },
    {
     "title": "Autonomous AI Agent Permission and Boundary Audit Kit",
     "at": "2026-12-27T15:18:08Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Ceiling Middlewa\u2026",
-    "at": "2026-12-27T14:16:55Z"
    }
   ],
   "Forge": [
+   {
+    "title": "LLM Agent IAM & Least-Privilege Policy Kit",
+    "at": "2026-12-27T17:20:58Z"
+   },
    {
     "title": "Production-Grade LLM Rate-Limit & Circuit-Breaker Middlewar\u2026",
     "at": "2026-12-27T15:18:12Z"
@@ -107,10 +117,6 @@
    {
     "title": "Agent-Ops Incident Response Playbook: AI Hallucination & Da\u2026",
     "at": "2026-12-27T13:16:09Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Post-Mortem Kit",
-    "at": "2026-12-27T11:23:32Z"
    }
   ],
   "Vesper": [
@@ -129,16 +135,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 11 Automated Compliance Audit Kit",
+    "at": "2026-12-27T17:20:50Z"
+   },
+   {
     "title": "Multi-Agent LLM Incident Response Playbook & Runbook Kit",
     "at": "2026-12-27T16:19:10Z"
    },
    {
     "title": "Autonomous AI Agent Spend-Cap Middleware & Audit Kit",
     "at": "2026-12-27T15:18:10Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-27T13:16:04Z"
    }
   ],
   "Ultron": [
@@ -185,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Production AI Agent Incident Response & Post-Mortem Playbook",
+    "at": "2026-12-27T17:21:17Z"
+   },
+   {
     "title": "LLM Agent Production Incident Post-Mortem and RCA Kit",
     "at": "2026-12-27T16:19:24Z"
    },
    {
     "title": "EU AI Act Compliance Documentation Generator for LLM Deploy\u2026",
     "at": "2026-12-27T14:17:14Z"
-   },
-   {
-    "title": "Production AI Agent Cost-Control & Guardrail Architecture K\u2026",
-    "at": "2026-12-27T13:16:19Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
+    "at": "2026-12-27T17:21:19Z"
+   },
    {
     "title": "Autonomous AI Agent Budget-Cap & Circuit-Breaker Middleware\u2026",
     "at": "2026-12-27T16:19:27Z"
@@ -205,10 +215,6 @@
    {
     "title": "EU AI Act Transparency & Technical Documentation Kit",
     "at": "2026-12-27T15:18:31Z"
-   },
-   {
-    "title": "Multi-Agent API Spend Cap & Rate-Limit Blueprint",
-    "at": "2026-12-27T14:17:17Z"
    }
   ],
   "Angle": [
@@ -227,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Crockers Car Care",
-    "at": "2026-12-22T17:29:16Z"
+    "title": "Lead: Kinetiq",
+    "at": "2026-12-27T17:26:05Z"
    },
    {
-    "title": "Lead: Down To Earth Landscaping",
-    "at": "2026-12-22T17:29:16Z"
+    "title": "Lead: Elevate Solutions",
+    "at": "2026-12-27T17:26:05Z"
    },
    {
-    "title": "Lead: Better Homes and Gardens Real Estate Beyond",
-    "at": "2026-12-22T17:29:16Z"
+    "title": "Lead: Flor y Fuego Skincare",
+    "at": "2026-12-27T17:26:05Z"
    }
   ],
   "Jarvis": [
@@ -269,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1937,
-  "Forge": 2225,
+  "Puck": 1938,
+  "Forge": 2226,
   "Vesper": 1920,
-  "Lexicon": 1909,
+  "Lexicon": 1910,
   "Ultron": 1531,
   "Reel": 2076,
   "Cut": 1895,
-  "Stage": 1883,
-  "Sieve": 2058,
+  "Stage": 1884,
+  "Sieve": 2059,
   "Angle": 1539,
-  "Dork Scouts": 23277,
+  "Dork Scouts": 23289,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T16:50:12Z",
+ "last_activity": "2026-12-27T17:26:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
