@@ -30,6 +30,12 @@ This file records the system's operating assumption. It is not a legal or tax de
 
 When the founder says the LLC/trust work is ready to resume, prepare a professional checklist for review with qualified counsel and tax professionals. Do not automatically submit forms or select a trust/entity structure. The checklist should cover business entity options, ownership of intellectual property, tax treatment, contracts, liability, estate planning, beneficiary protections, trustee/executor roles, and provider transfer rules.
 
+## Idea intake and production change control
+
+All ideas affecting the website, VR experience, customer journey, revenue operations, agents, integrations, or shared infrastructure must follow the canonical [GhostCorp Idea-to-Production Standard](https://github.com/koalstingkdelaney-gif/Ghostcorp/blob/main/docs/IDEA-TO-PRODUCTION.md). This is the shared policy source; do not fork a conflicting copy in this repository.
+
+Before a change is implemented, record its evidence, disposition, lead/partner hives, dependencies, risk and consent review, budget ceiling, acceptance tests, rollback plan, and success metric. A website change is not complete merely because a page renders or a pull request merges. Verify its interaction with the backend, authentication, permissions, customer data, checkout/fulfillment, and deployment wherever those paths are affected. Report any unavailable integration or external verification as a blocker, not as success.
+
 ## Change control
 
 Only the founder or a properly verified legally authorized successor may change this operating mode. Any change must be recorded with the date, approver, reason, and supporting legal/business decision. Agents may recommend a change but cannot make it.
