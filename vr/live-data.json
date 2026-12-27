@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T12:13:44.590123Z",
+ "generated_at": "2026-12-27T12:28:51.302964Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Governance Pack",
+   "at": "2026-12-27T12:15:18Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Production AI Agent Audit Trail\u2026",
+   "text": "Filed invention: Production AI Agent Audit Trail & Compliance Kit",
+   "at": "2026-12-27T12:15:15Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Implementation Kit",
+   "at": "2026-12-27T12:15:10Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend-Limit Config Gene\u2026",
+   "text": "Filed invention: AI Agent Spend-Limit Config Generator",
+   "at": "2026-12-27T12:15:04Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Audit Trail\u2026",
@@ -30,40 +54,16 @@
    "at": "2026-12-27T11:44:47Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Token Budget &\u2026",
-   "text": "Filed invention: Autonomous Agent Token Budget & Circuit-Breaker Playbook",
-   "at": "2026-12-27T11:23:44Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent Audit & Incident\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit & Incident Response Playbook Suite",
-   "at": "2026-12-27T11:23:42Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Kit",
    "at": "2026-12-27T11:23:32Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Audit & Complian\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit & Compliance Kit",
-   "at": "2026-12-27T11:23:28Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Risk Assessment Heatmap",
    "text": "Filed invention: EU AI Act Risk Assessment Heatmap",
    "at": "2026-12-27T11:23:25Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Log Integrity Verifier",
-   "text": "Filed invention: AI Agent Log Integrity Verifier",
-   "at": "2026-12-27T10:22:25Z"
   },
   {
    "bot": "Ultron",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker Implementation Kit",
+    "at": "2026-12-27T12:15:10Z"
+   },
+   {
     "title": "AI Agent Log Integrity Verifier",
     "at": "2026-12-27T10:22:25Z"
    },
    {
     "title": "Agent-Mesh API Budgeting & Permissions Template",
     "at": "2026-12-27T08:23:24Z"
-   },
-   {
-    "title": "EU AI Act Agent Permission Matrix",
-    "at": "2026-12-27T06:07:33Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Spend-Limit Config Generator",
+    "at": "2026-12-27T12:15:04Z"
+   },
    {
     "title": "EU AI Act Agent Audit & Compliance Kit",
     "at": "2026-12-27T11:23:28Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Spend-Limit Calculator",
     "at": "2026-12-27T10:22:18Z"
-   },
-   {
-    "title": "AI Agent Spend-Control & Permissions Audit Kit",
-    "at": "2026-12-27T08:23:18Z"
    }
   ],
   "Ultron": [
@@ -173,19 +173,23 @@
   ],
   "Stage": [
    {
+    "title": "Production AI Agent Audit Trail & Compliance Kit",
+    "at": "2026-12-27T12:15:15Z"
+   },
+   {
     "title": "EU AI Act Agent Audit & Incident Response Playbook Suite",
     "at": "2026-12-27T11:23:42Z"
    },
    {
     "title": "EU AI Act Compliance Readiness Kit for Enterprise Agents",
     "at": "2026-12-27T10:22:33Z"
-   },
-   {
-    "title": "AI Agent Governance & Compliance Audit-Pack",
-    "at": "2026-12-27T09:24:32Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Spend & Circuit-Breaker Governance Pack",
+    "at": "2026-12-27T12:15:18Z"
+   },
    {
     "title": "Autonomous Agent Token Budget & Circuit-Breaker Playbook",
     "at": "2026-12-27T11:23:44Z"
@@ -193,10 +197,6 @@
    {
     "title": "EU AI Act Technical Compliance & Audit Readiness Kit",
     "at": "2026-12-27T10:22:47Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-27T09:24:34Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1933,
   "Forge": 2223,
-  "Vesper": 1917,
-  "Lexicon": 1905,
+  "Vesper": 1918,
+  "Lexicon": 1906,
   "Ultron": 1530,
   "Reel": 2071,
   "Cut": 1890,
-  "Stage": 1879,
-  "Sieve": 2053,
+  "Stage": 1880,
+  "Sieve": 2054,
   "Angle": 1534,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T11:44:55Z",
+ "last_activity": "2026-12-27T12:15:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
