@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T04:50:55.854150Z",
+ "generated_at": "2026-12-27T05:06:03.224316Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: \"AI Agent Audit Trail Starter Ki\u2026",
+   "text": "Filed invention: \"AI Agent Audit Trail Starter Kit\"",
+   "at": "2026-12-27T04:59:54Z"
+  },
+  {
    "bot": "Puck",
    "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
    "text": "Filed invention: Autonomous Agent Spend Circuit Breaker Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Incident Response Kit",
    "text": "Filed invention: AI Agent Incident Response Kit",
    "at": "2026-12-27T01:59:11Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Article 14 Incident Po\u2026",
-   "text": "Filed invention: EU AI Act Article 14 Incident Post-Mortem Generator",
-   "at": "2026-12-26T23:42:11Z"
   },
   {
    "bot": "Angle",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "\"AI Agent Audit Trail Starter Kit\"",
+    "at": "2026-12-27T04:59:54Z"
+   },
+   {
     "title": "EU AI Act Article 14 Incident Post-Mortem Generator",
     "at": "2026-12-26T23:42:11Z"
    },
    {
     "title": "Autonomous AI Agent Cost Governor & Breaker Kit",
     "at": "2026-12-26T22:35:04Z"
-   },
-   {
-    "title": "Enterprise AI Agent Shadow-LLM Discovery Script",
-    "at": "2026-12-26T19:38:51Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1529,
   "Reel": 2067,
   "Cut": 1886,
-  "Stage": 1873,
+  "Stage": 1874,
   "Sieve": 2049,
   "Angle": 1529,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T03:01:46Z",
+ "last_activity": "2026-12-27T04:59:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
