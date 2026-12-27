@@ -1,0 +1,33 @@
+name: GhostCorp Infinite web checks
+
+on:
+  pull_request:
+    paths:
+      - "infinite/**"
+      - "index.html"
+      - "sitemap.xml"
+      - "scripts/check-infinite.mjs"
+      - ".github/workflows/infinite-checks.yml"
+  push:
+    branches: [main]
+    paths:
+      - "infinite/**"
+      - "index.html"
+      - "sitemap.xml"
+      - "scripts/check-infinite.mjs"
+      - ".github/workflows/infinite-checks.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate public intake and navigation contract
+        run: node scripts/check-infinite.mjs
