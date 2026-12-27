@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T10:51:23.673401Z",
+ "generated_at": "2026-12-27T11:06:30.417553Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
+   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Post-Mortem Runbook",
+   "at": "2026-12-27T10:53:20Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Spend Guard: Enterprise To\u2026",
+   "text": "Filed invention: Agent Spend Guard: Enterprise Token Forecast & Cap Kit",
+   "at": "2026-12-27T10:53:13Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Guard: Monthly Burn\u2026",
+   "text": "Filed invention: Agent Spend Guard: Monthly Burn Rate Tracker",
+   "at": "2026-12-27T10:53:09Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Technical Compliance &\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: AI Agent Spend-Limit Calculator",
    "text": "Filed invention: AI Agent Spend-Limit Calculator",
    "at": "2026-12-27T10:22:18Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Production AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Production AI Agent Circuit Breaker & Redis Persistence Suite",
-   "at": "2026-12-27T09:52:09Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Production AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Production AI Agent Circuit Breaker & Redis Persistence Suite",
-   "at": "2026-12-27T09:52:02Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Incident Response\u2026",
-   "text": "Filed invention: Autonomous AI Incident Response Playbook",
-   "at": "2026-12-27T09:51:59Z"
   },
   {
    "bot": "Forge",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Guard: Monthly Burn Rate Tracker",
+    "at": "2026-12-27T10:53:09Z"
+   },
+   {
     "title": "Autonomous AI Incident Response Playbook",
     "at": "2026-12-27T09:51:59Z"
    },
    {
     "title": "AI Agent Runaway Cost Circuit Breaker Kit",
     "at": "2026-12-27T08:53:58Z"
-   },
-   {
-    "title": "AI Agent Spend Governor & Breaker Kit",
-    "at": "2026-12-26T23:06:13Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Agent Spend Guard: Enterprise Token Forecast & Cap Kit",
+    "at": "2026-12-27T10:53:13Z"
+   },
    {
     "title": "Production AI Agent Circuit Breaker & Redis Persistence Sui\u2026",
     "at": "2026-12-27T09:52:02Z"
@@ -165,10 +169,6 @@
    {
     "title": "Production AI Agent Guardrail & Budget Enforcer Kit",
     "at": "2026-12-27T08:54:01Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Incident Post-Mortem Generator",
-    "at": "2026-12-26T23:06:27Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Incident Response Playbook & Post-Morte\u2026",
+    "at": "2026-12-27T10:53:20Z"
+   },
+   {
     "title": "Production AI Agent Circuit Breaker & Redis Persistence Sui\u2026",
     "at": "2026-12-27T09:52:09Z"
    },
    {
     "title": "AI Agent Spend-Guard Middleware & API Circuit Breaker",
     "at": "2026-12-27T08:54:07Z"
-   },
-   {
-    "title": "EU AI Agent Compliance Checklist for CTOs",
-    "at": "2026-12-27T07:52:37Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1917,
   "Lexicon": 1904,
   "Ultron": 1530,
-  "Reel": 2069,
-  "Cut": 1888,
+  "Reel": 2070,
+  "Cut": 1889,
   "Stage": 1878,
   "Sieve": 2052,
-  "Angle": 1532,
+  "Angle": 1533,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T10:22:47Z",
+ "last_activity": "2026-12-27T10:53:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
