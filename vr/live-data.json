@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T02:56:58.535587Z",
+ "generated_at": "2026-12-27T03:12:09.400985Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent Spend Circuit B\u2026",
+   "text": "Filed invention: Autonomous Agent Spend Circuit Breaker Kit",
+   "at": "2026-12-27T03:01:46Z"
+  },
+  {
    "bot": "Sieve",
    "label": "Filed: AI Agent Incident Response Kit",
    "text": "Filed invention: AI Agent Incident Response Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: EU AI Act Article 14 Incident Po\u2026",
    "text": "Filed invention: EU AI Act Article 14 Incident Post-Mortem Generator",
    "at": "2026-12-26T23:42:11Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
-   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
-   "at": "2026-12-26T23:37:28Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent Spend Circuit Breaker Kit",
+    "at": "2026-12-27T03:01:46Z"
+   },
+   {
     "title": "AI Agent Spend Governor & Breaker Kit",
     "at": "2026-12-26T23:37:28Z"
    },
    {
     "title": "Autonomous AI Incident Escalation & PagerDuty Bridge",
     "at": "2026-12-26T22:33:25Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Audit Kit",
-    "at": "2026-12-26T20:40:43Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1929,
+  "Puck": 1930,
   "Forge": 2221,
   "Vesper": 1914,
   "Lexicon": 1902,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T01:59:11Z",
+ "last_activity": "2026-12-27T03:01:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
