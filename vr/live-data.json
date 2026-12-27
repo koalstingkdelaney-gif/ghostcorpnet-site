@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T19:17:12.806671Z",
+ "generated_at": "2026-12-27T19:32:20.310482Z",
  "metrics": {
   "leads_total": 25304,
   "leads_today": 12,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent Spend Autopsy: The $0 to $\u2026",
+   "text": "Filed invention: Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
+   "at": "2026-12-27T19:25:57Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Permission Matrix & Least-\u2026",
+   "text": "Filed invention: Agent Permission Matrix & Least-Privilege Config Kit",
+   "at": "2026-12-27T19:24:33Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: LLM Agent Webhook Circuit Breake\u2026",
+   "text": "Filed invention: LLM Agent Webhook Circuit Breaker & Dead-Letter Queue Kit",
+   "at": "2026-12-27T19:24:10Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent Spend Autopsy: The $0 to $\u2026",
@@ -28,12 +46,6 @@
    "label": "Filed: TokenGuard Pro: LLM Agent Spend\u2026",
    "text": "Filed invention: TokenGuard Pro: LLM Agent Spend Control & Audit Kit",
    "at": "2026-12-27T18:53:13Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: LLM Agent EU AI Act Compliance &\u2026",
-   "text": "Filed invention: LLM Agent EU AI Act Compliance & Audit Trail Pack",
-   "at": "2026-12-27T18:22:24Z"
   },
   {
    "bot": "Stage",
@@ -60,18 +72,6 @@
    "at": "2026-12-27T17:26:05Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: LLM Agent IAM & Least-Privilege\u2026",
-   "text": "Filed invention: LLM Agent IAM & Least-Privilege Policy Kit",
-   "at": "2026-12-27T17:20:58Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: LLM Agent \"Kill-Switch\" Protocol\u2026",
-   "text": "Filed invention: LLM Agent \"Kill-Switch\" Protocol & Emergency Shutdown Playbook",
-   "at": "2026-12-27T17:20:46Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261227-015",
    "text": "Filed lead brief LD-20261227-015",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "LLM Agent Webhook Circuit Breaker & Dead-Letter Queue Kit",
+    "at": "2026-12-27T19:24:10Z"
+   },
+   {
     "title": "LLM Agent \"Kill-Switch\" Protocol & Emergency Shutdown Playb\u2026",
     "at": "2026-12-27T17:20:46Z"
    },
    {
     "title": "EU AI Act Article 50 Watermarking & Disclosure Kit",
     "at": "2026-12-27T16:19:08Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission and Boundary Audit Kit",
-    "at": "2026-12-27T15:18:08Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent Permission Matrix & Least-Privilege Config Kit",
+    "at": "2026-12-27T19:24:33Z"
+   },
    {
     "title": "LLM Agent IAM & Least-Privilege Policy Kit",
     "at": "2026-12-27T17:20:58Z"
@@ -113,10 +117,6 @@
    {
     "title": "Production-Grade LLM Rate-Limit & Circuit-Breaker Middlewar\u2026",
     "at": "2026-12-27T15:18:12Z"
-   },
-   {
-    "title": "Agent-Ops Incident Response Playbook: AI Hallucination & Da\u2026",
-    "at": "2026-12-27T13:16:09Z"
    }
   ],
   "Vesper": [
@@ -205,16 +205,16 @@
   ],
   "Sieve": [
    {
+    "title": "Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
+    "at": "2026-12-27T19:25:57Z"
+   },
+   {
     "title": "LLM Agent EU AI Act Compliance & Audit Trail Pack",
     "at": "2026-12-27T18:22:24Z"
    },
    {
     "title": "Autonomous AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
     "at": "2026-12-27T17:21:19Z"
-   },
-   {
-    "title": "Autonomous AI Agent Budget-Cap & Circuit-Breaker Middleware\u2026",
-    "at": "2026-12-27T16:19:27Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1938,
-  "Forge": 2226,
+  "Puck": 1939,
+  "Forge": 2227,
   "Vesper": 1921,
   "Lexicon": 1911,
   "Ultron": 1531,
   "Reel": 2078,
   "Cut": 1897,
   "Stage": 1885,
-  "Sieve": 2060,
+  "Sieve": 2061,
   "Angle": 1541,
   "Dork Scouts": 23289,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T18:54:03Z",
+ "last_activity": "2026-12-27T19:25:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
