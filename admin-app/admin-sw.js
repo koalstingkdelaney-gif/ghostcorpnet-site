@@ -1,43 +1,37 @@
-/* ghostcorpnet admin app — minimal service worker (app shell cache-first). */
-var CACHE = "ghostcorpnet-admin-v2";
-var SHELL = [
-  "./index.html",
-  "./manifest.webmanifest",
-  "./assets/admin-icon-192.png",
-  "./assets/admin-icon-512.png"
-];
+/* GhostCorp admin PWA shell. Never cache authenticated or cross-origin traffic. */
+"use strict";
+var CACHE="ghostcorp-admin-shell-v3";
+var SHELL=["./index.html","./manifest.webmanifest","./assets/admin-icon-192.png","./assets/admin-icon-512.png"];
 
-self.addEventListener("install", function (e) {
-  e.waitUntil(
-    caches.open(CACHE).then(function (c) { return c.addAll(SHELL); })
-      .then(function () { return self.skipWaiting(); })
-  );
+self.addEventListener("install",function(event){
+  event.waitUntil(caches.open(CACHE).then(function(cache){return cache.addAll(SHELL);}).then(function(){return self.skipWaiting();}));
 });
-
-self.addEventListener("activate", function (e) {
-  e.waitUntil(
-    caches.keys().then(function (keys) {
-      return Promise.all(keys.map(function (k) {
-        if (k !== CACHE) return caches.delete(k);
-      }));
-    }).then(function () { return self.clients.claim(); })
-  );
+self.addEventListener("activate",function(event){
+  event.waitUntil(caches.keys().then(function(keys){
+    return Promise.all(keys.map(function(key){return key!==CACHE?caches.delete(key):Promise.resolve();}));
+  }).then(function(){return self.clients.claim();}));
 });
-
-self.addEventListener("fetch", function (e) {
-  if (e.request.method !== "GET") return;
-  var url = new URL(e.request.url);
-  if (url.origin !== self.location.origin) return; // never cache the worker admin API
-  e.respondWith(
-    caches.match(e.request).then(function (hit) {
-      if (hit) return hit;
-      return fetch(e.request).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
-        return res;
-      }).catch(function () {
-        return caches.match("./index.html");
+self.addEventListener("fetch",function(event){
+  var request=event.request;
+  if(request.method!=="GET")return;
+  var url=new URL(request.url);
+  if(url.origin!==self.location.origin)return;
+  if(url.search)return;
+  if(request.mode==="navigate"){
+    event.respondWith(fetch(request).then(function(response){
+      if(response.ok){var copy=response.clone();caches.open(CACHE).then(function(cache){cache.put("./index.html",copy);});}
+      return response;
+    }).catch(function(){return caches.match("./index.html");}));
+    return;
+  }
+  var relative=url.pathname.split("/admin-app/")[1];
+  if(relative&&SHELL.indexOf("./"+relative)!==-1){
+    event.respondWith(caches.match(request).then(function(cached){
+      var network=fetch(request).then(function(response){
+        if(response.ok){var copy=response.clone();caches.open(CACHE).then(function(cache){cache.put(request,copy);});}
+        return response;
       });
-    })
-  );
+      return cached||network;
+    }));
+  }
 });
