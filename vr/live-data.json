@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T16:46:05.588972Z",
+ "generated_at": "2026-12-27T17:01:10.810249Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Agent Spend Runaway Protecti\u2026",
+   "text": "Filed invention: LLM Agent Spend Runaway Protection & Cost-Cap Kit",
+   "at": "2026-12-27T16:50:12Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response & RCA Playbook Kit",
+   "at": "2026-12-27T16:50:05Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: LLM Agent Production Incident Re\u2026",
+   "text": "Filed invention: LLM Agent Production Incident Response Runbook Kit",
+   "at": "2026-12-27T16:50:01Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261227-015",
@@ -52,24 +70,6 @@
    "label": "Filed: EU AI Act Article 50 Watermarkin\u2026",
    "text": "Filed invention: EU AI Act Article 50 Watermarking & Disclosure Kit",
    "at": "2026-12-27T16:19:08Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AgentGuard Spend-Control Middlew\u2026",
-   "text": "Filed invention: AgentGuard Spend-Control Middleware Kit",
-   "at": "2026-12-27T15:48:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Budget Enforcement Kit",
-   "at": "2026-12-27T15:48:52Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend-Cap Middleware Kit",
-   "text": "Filed invention: AI Agent Spend-Cap Middleware Kit",
-   "at": "2026-12-27T15:48:47Z"
   },
   {
    "bot": "Forge",
@@ -157,19 +157,23 @@
   ],
   "Reel": [
    {
+    "title": "LLM Agent Production Incident Response Runbook Kit",
+    "at": "2026-12-27T16:50:01Z"
+   },
+   {
     "title": "AI Agent Spend-Cap Middleware Kit",
     "at": "2026-12-27T15:48:47Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Kit",
     "at": "2026-12-27T14:47:44Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leakage Auditor",
-    "at": "2026-12-27T13:46:39Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous Agent Incident Response & RCA Playbook Kit",
+    "at": "2026-12-27T16:50:05Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Budget Enforcement Kit",
     "at": "2026-12-27T15:48:52Z"
@@ -177,10 +181,6 @@
    {
     "title": "Autonomous AI Incident Response Playbook & Runbook Kit",
     "at": "2026-12-27T14:47:47Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Leakage Auditor",
-    "at": "2026-12-27T13:46:40Z"
    }
   ],
   "Stage": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Agent Spend Runaway Protection & Cost-Cap Kit",
+    "at": "2026-12-27T16:50:12Z"
+   },
+   {
     "title": "AgentGuard Spend-Control Middleware Kit",
     "at": "2026-12-27T15:48:58Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-27T14:47:53Z"
-   },
-   {
-    "title": "AI Agent Spend Control & Rate-Limit Blueprint",
-    "at": "2026-12-27T13:46:46Z"
    }
   ],
   "Dork Scouts": [
@@ -274,16 +274,16 @@
   "Vesper": 1920,
   "Lexicon": 1909,
   "Ultron": 1531,
-  "Reel": 2075,
-  "Cut": 1894,
+  "Reel": 2076,
+  "Cut": 1895,
   "Stage": 1883,
   "Sieve": 2058,
-  "Angle": 1538,
+  "Angle": 1539,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T16:42:42.472915Z",
+ "last_activity": "2026-12-27T16:50:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
