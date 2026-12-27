@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T07:48:31.444412Z",
+ "generated_at": "2026-12-27T08:03:40.276672Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Agent Compliance Checklist\u2026",
+   "text": "Filed invention: EU AI Agent Compliance Checklist for CTOs",
+   "at": "2026-12-27T07:52:37Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Agent Compliance Playbook",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Incident Response Kit",
    "text": "Filed invention: AI Agent Incident Response Kit",
    "at": "2026-12-27T01:59:11Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
-   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
-   "at": "2026-12-26T23:07:21Z"
   },
   {
    "bot": "Cut",
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Agent Compliance Checklist for CTOs",
+    "at": "2026-12-27T07:52:37Z"
+   },
+   {
     "title": "AI Agent Spend Governor & Breaker Kit",
     "at": "2026-12-26T23:07:21Z"
    },
    {
     "title": "AI Agent Spend Governor & Breaker Kit",
     "at": "2026-12-26T22:03:17Z"
-   },
-   {
-    "title": "EU AI Act Autonomous Agent Risk & Compliance Toolkit (v2.0)",
-    "at": "2026-12-26T20:10:13Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1886,
   "Stage": 1875,
   "Sieve": 2049,
-  "Angle": 1529,
+  "Angle": 1530,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T07:18:04Z",
+ "last_activity": "2026-12-27T07:52:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
