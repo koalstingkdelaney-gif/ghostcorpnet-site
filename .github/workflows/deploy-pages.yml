@@ -25,6 +25,9 @@ jobs:
       - name: Validate the VR experience
         run: node scripts/check-vr-pages.mjs
 
+      - name: Validate owner app install and update pipeline
+        run: node scripts/check-owner-app-updates.mjs
+
       - name: Prepare public website artifact
         run: |
           mkdir -p _site
@@ -50,9 +53,21 @@ jobs:
             --exclude='SYSTEM_ARCHITECTURE.md' \
             --exclude='*.md' \
             ./ _site/
+          # Public build metadata lets installed owner apps detect a new deployment.
+          # It contains no user, session, secret, or business-record data.
+          printf '{"build":"%s","branch":"%s","deployedAt":"%s","source":"ghostcorpnet-site/vr"}\n' \
+            "$GITHUB_SHA" "$GITHUB_REF_NAME" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+            > _site/vr/owner-app-version.json
+          # A unique worker/cache version forces every installed app to fetch the
+          # newly deployed app shell and static assets after a repository deployment.
+          sed -i "s/const VERSION=\"ghostcorp-vr-dev\";/const VERSION=\"ghostcorp-vr-${GITHUB_SHA}\";/" _site/vr/sw.js
+          grep -q "$GITHUB_SHA" _site/vr/sw.js
           touch _site/.nojekyll
           test -s _site/index.html
           test -s _site/vr/index.html
+          test -s _site/vr/action-center.html
+          test -s _site/vr/owner-app.webmanifest
+          test -s _site/vr/owner-app-version.json
           test -s _site/CNAME
           echo "Public artifact prepared:"
           find _site -maxdepth 2 -type f | sort | head -100

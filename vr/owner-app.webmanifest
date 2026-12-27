@@ -1,0 +1,22 @@
+{
+  "id": "/vr/action-center.html",
+  "name": "GhostCorp Owner Operations",
+  "short_name": "GhostCorp Owner",
+  "description": "Private owner control center for GhostCorp business operations.",
+  "start_url": "/vr/action-center.html",
+  "scope": "/vr/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#07111d",
+  "theme_color": "#07111d",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
