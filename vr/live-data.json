@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T21:15:13.778805Z",
+ "generated_at": "2026-12-27T21:30:20.816167Z",
  "metrics": {
   "leads_total": 25304,
   "leads_today": 12,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-27T21:28:31Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Kit",
+   "text": "Filed invention: AI Agent Incident Response Kit",
+   "at": "2026-12-27T21:26:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent Spend Autopsy: $0\u2011$10k Tok\u2026",
@@ -42,22 +54,10 @@
    "at": "2026-12-27T19:24:33Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: LLM Agent Webhook Circuit Breake\u2026",
-   "text": "Filed invention: LLM Agent Webhook Circuit Breaker & Dead-Letter Queue Kit",
-   "at": "2026-12-27T19:24:10Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: LLM Agent Security Audit & Red-T\u2026",
    "text": "Filed invention: LLM Agent Security Audit & Red-Teaming Playbook",
    "at": "2026-12-27T18:22:20Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Production LLM Agent Incident Re\u2026",
-   "text": "Filed invention: Production LLM Agent Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-27T18:22:14Z"
   },
   {
    "bot": "Lexicon",
@@ -93,16 +93,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Kit",
+    "at": "2026-12-27T21:26:20Z"
+   },
+   {
     "title": "LLM Agent Webhook Circuit Breaker & Dead-Letter Queue Kit",
     "at": "2026-12-27T19:24:10Z"
    },
    {
     "title": "LLM Agent \"Kill-Switch\" Protocol & Emergency Shutdown Playb\u2026",
     "at": "2026-12-27T17:20:46Z"
-   },
-   {
-    "title": "EU AI Act Article 50 Watermarking & Disclosure Kit",
-    "at": "2026-12-27T16:19:08Z"
    }
   ],
   "Forge": [
@@ -121,16 +121,16 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-27T21:28:31Z"
+   },
+   {
     "title": "Production LLM Agent Incident Response & Post-Mortem Playbo\u2026",
     "at": "2026-12-27T18:22:14Z"
    },
    {
     "title": "LLM Agent Drift & Compliance Audit Log Kit",
     "at": "2026-12-27T16:19:15Z"
-   },
-   {
-    "title": "AI Agent Operational Risk Calculator",
-    "at": "2026-12-27T14:17:09Z"
    }
   ],
   "Lexicon": [
@@ -275,9 +275,9 @@
   ]
  },
  "totals": {
-  "Puck": 1939,
+  "Puck": 1940,
   "Forge": 2227,
-  "Vesper": 1921,
+  "Vesper": 1922,
   "Lexicon": 1911,
   "Ultron": 1531,
   "Reel": 2079,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T19:47:21Z",
+ "last_activity": "2026-12-27T21:28:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
