@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T06:06:42.917827Z",
+ "generated_at": "2026-12-27T06:21:53.823147Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Agent Permission Matrix",
+   "text": "Filed invention: EU AI Act Agent Permission Matrix",
+   "at": "2026-12-27T06:07:33Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: \"AI Agent Audit Trail Starter Ki\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Spend Governor & Breake\u2026",
    "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
    "at": "2026-12-26T23:06:13Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Governor & Breake\u2026",
-   "text": "Filed invention: AI Agent Spend Governor & Breaker Kit",
-   "at": "2026-12-26T22:34:02Z"
   },
   {
    "bot": "Lexicon",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Agent Permission Matrix",
+    "at": "2026-12-27T06:07:33Z"
+   },
+   {
     "title": "AI Agent Spend Governor & Breaker Kit",
     "at": "2026-12-26T22:34:02Z"
    },
    {
     "title": "EU AI Act Risk Assessment & Model Audit Kit",
     "at": "2026-12-26T21:44:10Z"
-   },
-   {
-    "title": "Enterprise AI Agent API Key Leakage & Secret Rotation Playb\u2026",
-    "at": "2026-12-26T19:38:44Z"
    }
   ],
   "Lexicon": [
@@ -245,7 +245,7 @@
  "totals": {
   "Puck": 1930,
   "Forge": 2221,
-  "Vesper": 1914,
+  "Vesper": 1915,
   "Lexicon": 1902,
   "Ultron": 1529,
   "Reel": 2067,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T04:59:54Z",
+ "last_activity": "2026-12-27T06:07:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
