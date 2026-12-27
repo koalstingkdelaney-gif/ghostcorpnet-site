@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T23:26:44.162775Z",
+ "generated_at": "2026-12-27T23:41:50.926375Z",
  "metrics": {
-  "leads_total": 25310,
-  "leads_today": 12,
+  "leads_total": 25322,
+  "leads_today": 24,
   "ideas_built": 459,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Ortiz Lawn Care and Landsca\u2026",
+   "text": "Filed lead: Ortiz Lawn Care and Landscaping",
+   "at": "2026-12-27T23:28:47Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
    "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
    "at": "2026-12-27T18:22:04Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Pup Pastry",
-   "text": "Filed lead: Pup Pastry",
-   "at": "2026-12-27T17:26:05Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -233,16 +233,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Kinetiq",
-    "at": "2026-12-27T17:26:05Z"
+    "title": "Lead: Detail Landscaping and Lawn Care",
+    "at": "2026-12-27T23:28:47Z"
    },
    {
-    "title": "Lead: Elevate Solutions",
-    "at": "2026-12-27T17:26:05Z"
+    "title": "Lead: Smiles of Anderson",
+    "at": "2026-12-27T23:28:47Z"
    },
    {
-    "title": "Lead: Flor y Fuego Skincare",
-    "at": "2026-12-27T17:26:05Z"
+    "title": "Lead: Fort Wayne Direct Primary Care - Indiana Weight Loss &\u2026",
+    "at": "2026-12-27T23:28:47Z"
    }
   ],
   "Jarvis": [
@@ -285,11 +285,11 @@
   "Stage": 1886,
   "Sieve": 2061,
   "Angle": 1543,
-  "Dork Scouts": 23289,
+  "Dork Scouts": 23301,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T23:24:18Z",
+ "last_activity": "2026-12-27T23:28:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
