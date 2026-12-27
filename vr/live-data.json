@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T06:21:53.823147Z",
+ "generated_at": "2026-12-27T06:37:01.754684Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Compliance Kill-Chain",
+   "text": "Filed invention: Compliance Kill-Chain",
+   "at": "2026-12-27T06:22:45Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Agent Permission Matrix",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Cost Governor & Breaker\u2026",
    "text": "Filed invention: AI Agent Cost Governor & Breaker Kit",
    "at": "2026-12-26T21:44:05Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous API Cost Governor for\u2026",
-   "text": "Filed invention: Autonomous API Cost Governor for Multi-Tenant LLM Fleets",
-   "at": "2026-12-26T18:35:00Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "Compliance Kill-Chain",
+    "at": "2026-12-27T06:22:45Z"
+   },
+   {
     "title": "Autonomous API Cost Governor for Multi-Tenant LLM Fleets",
     "at": "2026-12-26T18:35:00Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Circuit-Tax API",
     "at": "2026-12-26T12:02:07Z"
-   },
-   {
-    "title": "Autonomous API Rate-Limit & Token Leakage Shield",
-    "at": "2026-12-25T21:26:13Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2221,
   "Vesper": 1915,
   "Lexicon": 1902,
-  "Ultron": 1529,
+  "Ultron": 1530,
   "Reel": 2067,
   "Cut": 1886,
   "Stage": 1874,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T06:07:33Z",
+ "last_activity": "2026-12-27T06:22:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
