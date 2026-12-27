@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T12:43:58.536171Z",
+ "generated_at": "2026-12-27T12:59:04.493957Z",
  "metrics": {
   "leads_total": 25292,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Plugin",
+   "at": "2026-12-27T12:45:56Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Spend-Guard\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend-Guard Kit",
+   "at": "2026-12-27T12:45:50Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
+   "at": "2026-12-27T12:45:42Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: AI Agent Spend-Limit Config Gene\u2026",
    "text": "Filed invention: AI Agent Spend-Limit Config Generator",
    "at": "2026-12-27T12:15:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Audit Trail\u2026",
-   "text": "Filed invention: Autonomous AI Agent Audit Trail & Log Parser Kit",
-   "at": "2026-12-27T11:44:55Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Kit",
-   "at": "2026-12-27T11:44:48Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent Spend Circuit-B\u2026",
-   "text": "Filed invention: Autonomous Agent Spend Circuit-Breaker Config Kit",
-   "at": "2026-12-27T11:44:47Z"
   },
   {
    "bot": "Forge",
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker Kit",
+    "at": "2026-12-27T12:45:42Z"
+   },
+   {
     "title": "Autonomous Agent Spend Circuit-Breaker Config Kit",
     "at": "2026-12-27T11:44:47Z"
    },
    {
     "title": "Agent Spend Guard: Monthly Burn Rate Tracker",
     "at": "2026-12-27T10:53:09Z"
-   },
-   {
-    "title": "Autonomous AI Incident Response Playbook",
-    "at": "2026-12-27T09:51:59Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Spend-Guard Kit",
+    "at": "2026-12-27T12:45:50Z"
+   },
    {
     "title": "Autonomous AI Agent Incident Response & Post-Mortem Kit",
     "at": "2026-12-27T11:44:48Z"
@@ -165,10 +169,6 @@
    {
     "title": "Agent Spend Guard: Enterprise Token Forecast & Cap Kit",
     "at": "2026-12-27T10:53:13Z"
-   },
-   {
-    "title": "Production AI Agent Circuit Breaker & Redis Persistence Sui\u2026",
-    "at": "2026-12-27T09:52:02Z"
    }
   ],
   "Stage": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker Plugin",
+    "at": "2026-12-27T12:45:56Z"
+   },
+   {
     "title": "Autonomous AI Agent Audit Trail & Log Parser Kit",
     "at": "2026-12-27T11:44:55Z"
    },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Post-Morte\u2026",
     "at": "2026-12-27T10:53:20Z"
-   },
-   {
-    "title": "Production AI Agent Circuit Breaker & Redis Persistence Sui\u2026",
-    "at": "2026-12-27T09:52:09Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1918,
   "Lexicon": 1906,
   "Ultron": 1530,
-  "Reel": 2071,
-  "Cut": 1890,
+  "Reel": 2072,
+  "Cut": 1891,
   "Stage": 1880,
   "Sieve": 2054,
-  "Angle": 1534,
+  "Angle": 1535,
   "Dork Scouts": 23277,
   "Jarvis": 1316,
   "Google Geek Crew": 1565
  },
- "last_activity": "2026-12-27T12:15:18Z",
+ "last_activity": "2026-12-27T12:45:56Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
