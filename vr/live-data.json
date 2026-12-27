@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T19:44:26.827583Z",
+ "generated_at": "2026-12-27T19:59:33.766933Z",
  "metrics": {
   "leads_total": 25304,
   "leads_today": 12,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1577
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Agent Spend Autopsy: $0\u2011$10k Tok\u2026",
+   "text": "Filed invention: Agent Spend Autopsy: $0\u2011$10k Token Burn Forensic Kit",
+   "at": "2026-12-27T19:47:21Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Audit Trail Comp\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit Trail Compliance Kit",
+   "at": "2026-12-27T19:46:48Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response & Log Quarantine Kit",
+   "at": "2026-12-27T19:46:26Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Agent Spend Autopsy: The $0 to $\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: LLM Agent Webhook Circuit Breake\u2026",
    "text": "Filed invention: LLM Agent Webhook Circuit Breaker & Dead-Letter Queue Kit",
    "at": "2026-12-27T19:24:10Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent Spend Autopsy: The $0 to $\u2026",
-   "text": "Filed invention: Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
-   "at": "2026-12-27T18:54:03Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Agent Cost-Cap Middleware &\u2026",
-   "text": "Filed invention: LLM Agent Cost-Cap Middleware & Spend Control Kit",
-   "at": "2026-12-27T18:53:43Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: TokenGuard Pro: LLM Agent Spend\u2026",
-   "text": "Filed invention: TokenGuard Pro: LLM Agent Spend Control & Audit Kit",
-   "at": "2026-12-27T18:53:13Z"
   },
   {
    "bot": "Stage",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Incident Response & Log Quarantine Kit",
+    "at": "2026-12-27T19:46:26Z"
+   },
+   {
     "title": "TokenGuard Pro: LLM Agent Spend Control & Audit Kit",
     "at": "2026-12-27T18:53:13Z"
    },
    {
     "title": "LLM Agent Cost-Cap Middleware Kit",
     "at": "2026-12-27T17:51:40Z"
-   },
-   {
-    "title": "LLM Agent Production Incident Response Runbook Kit",
-    "at": "2026-12-27T16:50:01Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Agent Audit Trail Compliance Kit",
+    "at": "2026-12-27T19:46:48Z"
+   },
    {
     "title": "LLM Agent Cost-Cap Middleware & Spend Control Kit",
     "at": "2026-12-27T18:53:43Z"
@@ -183,10 +187,6 @@
    {
     "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
     "at": "2026-12-27T17:51:43Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Response & RCA Playbook Kit",
-    "at": "2026-12-27T16:50:05Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Agent Spend Autopsy: $0\u2011$10k Token Burn Forensic Kit",
+    "at": "2026-12-27T19:47:21Z"
+   },
+   {
     "title": "Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
     "at": "2026-12-27T18:54:03Z"
    },
    {
     "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
     "at": "2026-12-27T17:51:52Z"
-   },
-   {
-    "title": "LLM Agent Spend Runaway Protection & Cost-Cap Kit",
-    "at": "2026-12-27T16:50:12Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1921,
   "Lexicon": 1911,
   "Ultron": 1531,
-  "Reel": 2078,
-  "Cut": 1897,
+  "Reel": 2079,
+  "Cut": 1898,
   "Stage": 1885,
   "Sieve": 2061,
-  "Angle": 1541,
+  "Angle": 1542,
   "Dork Scouts": 23289,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T19:25:57Z",
+ "last_activity": "2026-12-27T19:47:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
