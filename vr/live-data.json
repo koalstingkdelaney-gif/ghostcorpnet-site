@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T17:04:18.812502Z",
+ "generated_at": "2026-12-28T17:19:25.483342Z",
  "metrics": {
   "leads_total": 25369,
   "leads_today": 47,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Agent Compliance Check\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Checklist",
+   "at": "2026-12-28T17:10:49Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Agent Compliance Check\u2026",
+   "text": "Filed invention: EU AI Act Agent Compliance Checklist",
+   "at": "2026-12-28T17:10:37Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response & EU\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: LLM Security Gateway Incident-Re\u2026",
    "text": "Filed invention: LLM Security Gateway Incident-Response Runbook & Audit Pack",
    "at": "2026-12-28T16:37:58Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: LLM Prompt Injection Defense SDK",
-   "text": "Filed invention: LLM Prompt Injection Defense SDK",
-   "at": "2026-12-28T16:07:08Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
-   "at": "2026-12-28T16:07:05Z"
   },
   {
    "bot": "Sieve",
@@ -82,12 +82,6 @@
    "label": "Filed: Autonomous Incident Response Pla\u2026",
    "text": "Filed invention: Autonomous Incident Response Playbook with Real\u2011Time Audit\u2011Trail Generator",
    "at": "2026-12-28T07:10:10Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-28T05:08:37.957Z"
   }
  ],
  "outputs": {
@@ -163,19 +157,23 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Agent Compliance Checklist",
+    "at": "2026-12-28T17:10:37Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
     "at": "2026-12-28T16:07:05Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
     "at": "2026-12-28T15:04:53Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-28T14:23:57Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Agent Compliance Checklist",
+    "at": "2026-12-28T17:10:49Z"
+   },
    {
     "title": "LLM Prompt Injection Defense SDK",
     "at": "2026-12-28T16:07:08Z"
@@ -183,10 +181,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
     "at": "2026-12-28T15:05:01Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit",
-    "at": "2026-12-28T14:24:12Z"
    }
   ],
   "Stage": [
@@ -280,8 +274,8 @@
   "Vesper": 1931,
   "Lexicon": 1919,
   "Ultron": 1534,
-  "Reel": 2089,
-  "Cut": 1908,
+  "Reel": 2090,
+  "Cut": 1909,
   "Stage": 1897,
   "Sieve": 2072,
   "Angle": 1552,
@@ -289,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T16:39:03Z",
+ "last_activity": "2026-12-28T17:10:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
