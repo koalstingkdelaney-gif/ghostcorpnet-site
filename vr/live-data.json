@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T14:06:07.226914Z",
+ "generated_at": "2026-12-28T14:21:17.201796Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261228-033",
+   "text": "Filed lead brief LD-20261228-033",
+   "at": "2026-12-28T14:20:30.623695Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Incident Response & Pos\u2026",
    "text": "Filed invention: AI Agent Incident Response & Post-Mortem Playbook",
    "at": "2026-12-28T13:21:51Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261228-018",
-   "text": "Filed lead brief LD-20261228-018",
-   "at": "2026-12-28T13:09:04.108662Z"
   },
   {
    "bot": "Dork Scouts",
@@ -261,16 +261,16 @@
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261228-018",
-    "at": "2026-12-28T13:09:04.108662Z"
+    "title": "Brief LD-20261228-033",
+    "at": "2026-12-28T14:20:30.623695Z"
    },
    {
-    "title": "Brief LD-20261228-017",
-    "at": "2026-12-28T13:09:04.108662Z"
+    "title": "Brief LD-20261228-032",
+    "at": "2026-12-28T14:20:30.623695Z"
    },
    {
-    "title": "Brief LD-20261228-016",
-    "at": "2026-12-28T13:09:04.108662Z"
+    "title": "Brief LD-20261228-031",
+    "at": "2026-12-28T14:20:30.623695Z"
    }
   ]
  },
@@ -287,9 +287,9 @@
   "Angle": 1550,
   "Dork Scouts": 23325,
   "Jarvis": 1316,
-  "Google Geek Crew": 1600
+  "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T13:53:16Z",
+ "last_activity": "2026-12-28T14:20:30.623695Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
