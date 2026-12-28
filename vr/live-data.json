@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T09:25:20.024388Z",
+ "generated_at": "2026-12-28T09:47:18.049874Z",
  "metrics": {
   "leads_total": 25340,
   "leads_today": 18,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-Limit Calculator",
+   "text": "Filed invention: AI Agent Spend-Limit Calculator",
+   "at": "2026-12-28T09:33:41Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production AI Agent Token Budget\u2026",
+   "text": "Filed invention: Production AI Agent Token Budget Governor & Circuit-Breaker CLI",
+   "at": "2026-12-28T09:33:36Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
+   "at": "2026-12-28T09:33:31Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
    "at": "2026-12-28T09:18:58Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Autonomous AI Agent Cost Circuit\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Circuit-Breaker & Budget Governor CLI",
-   "at": "2026-12-28T08:48:49Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Production Multi-Agent Kill-Swit\u2026",
-   "text": "Filed invention: Production Multi-Agent Kill-Switch & Cost Circuit-Breaker CLI",
-   "at": "2026-12-28T08:48:42Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Multi-Agent LLM Spend Cap & Circ\u2026",
-   "text": "Filed invention: Multi-Agent LLM Spend Cap & Circuit-Breaker CLI",
-   "at": "2026-12-28T08:48:40Z"
   },
   {
    "bot": "Vesper",
@@ -157,19 +157,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
+    "at": "2026-12-28T09:33:31Z"
+   },
+   {
     "title": "Multi-Agent LLM Spend Cap & Circuit-Breaker CLI",
     "at": "2026-12-28T08:48:40Z"
    },
    {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-27T22:02:35Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Response & Log Quarantine Kit",
-    "at": "2026-12-27T19:46:26Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Production AI Agent Token Budget Governor & Circuit-Breaker\u2026",
+    "at": "2026-12-28T09:33:36Z"
+   },
    {
     "title": "Production Multi-Agent Kill-Switch & Cost Circuit-Breaker C\u2026",
     "at": "2026-12-28T08:48:42Z"
@@ -177,10 +181,6 @@
    {
     "title": "EU AI Act Agent Audit Trail Compliance Kit",
     "at": "2026-12-27T19:46:48Z"
-   },
-   {
-    "title": "LLM Agent Cost-Cap Middleware & Spend Control Kit",
-    "at": "2026-12-27T18:53:43Z"
    }
   ],
   "Stage": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-Limit Calculator",
+    "at": "2026-12-28T09:33:41Z"
+   },
+   {
     "title": "Autonomous AI Agent Cost Circuit-Breaker & Budget Governor\u2026",
     "at": "2026-12-28T08:48:49Z"
    },
    {
     "title": "AI Incident Response Playbook for SaaS Startups",
     "at": "2026-12-28T01:09:13Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-27T22:04:09Z"
    }
   ],
   "Dork Scouts": [
@@ -260,16 +260,16 @@
   "Vesper": 1924,
   "Lexicon": 1914,
   "Ultron": 1534,
-  "Reel": 2081,
-  "Cut": 1899,
+  "Reel": 2082,
+  "Cut": 1900,
   "Stage": 1888,
   "Sieve": 2065,
-  "Angle": 1545,
+  "Angle": 1546,
   "Dork Scouts": 23313,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T09:19:13Z",
+ "last_activity": "2026-12-28T09:33:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
