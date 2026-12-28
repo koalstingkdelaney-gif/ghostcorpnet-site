@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T13:06:17.997270Z",
+ "generated_at": "2026-12-28T13:20:32.209430Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Enterprise AI Agent Audit & Comp\u2026",
+   "text": "Filed invention: Enterprise AI Agent Audit & Compliance Ledger",
+   "at": "2026-12-28T13:09:08Z"
+  },
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261228-018",
+   "text": "Filed lead brief LD-20261228-018",
+   "at": "2026-12-28T13:09:04.108662Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Agent LLM Shadow-IT Audit\u2026",
+   "text": "Filed invention: Multi-Agent LLM Shadow-IT Audit & Discovery Kit",
+   "at": "2026-12-28T13:08:59Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
+   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
+   "at": "2026-12-28T13:08:52Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act: Automated Conformity\u2026",
+   "text": "Filed invention: EU AI Act: Automated Conformity Assessment & Gap-Analysis Toolkit",
+   "at": "2026-12-28T13:08:45Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Spend-Limit\u2026",
@@ -30,18 +60,6 @@
    "at": "2026-12-28T12:38:20Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Shadow-IT Discovery & R\u2026",
-   "text": "Filed invention: AI Agent Shadow-IT Discovery & Risk Audit Kit",
-   "at": "2026-12-28T12:07:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Operational Governance\u2026",
-   "text": "Filed invention: AI Agent Operational Governance & Budget Controller",
-   "at": "2026-12-28T12:07:55Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Autonomous AI Agent \"Dead Man's\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Dead Man's Switch\" Deployment Kit",
@@ -58,18 +76,6 @@
    "label": "Filed lead: Dieterlen Dental",
    "text": "Filed lead: Dieterlen Dental",
    "at": "2026-12-28T11:26:57Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Audit Readiness Self-Ch\u2026",
-   "text": "Filed invention: AI Agent Audit Readiness Self-Checker",
-   "at": "2026-12-28T11:06:30Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Agent Incident Response & Re\u2026",
-   "text": "Filed invention: LLM Agent Incident Response & Recovery Runbook",
-   "at": "2026-12-28T11:06:21Z"
   },
   {
    "bot": "Ultron",
@@ -115,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "AI Agent Spend-Exposure Calculator",
+    "at": "2026-12-28T13:08:52Z"
+   },
+   {
     "title": "AI Agent Audit Readiness Self-Checker",
     "at": "2026-12-28T11:06:30Z"
    },
    {
     "title": "EU AI Act Agent-Compliance Audit Kit",
     "at": "2026-12-28T10:04:09Z"
-   },
-   {
-    "title": "EU AI Act Compliance Audit & Evidence Kit for AI Team Leads",
-    "at": "2026-12-28T08:18:13Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act: Automated Conformity Assessment & Gap-Analysis T\u2026",
+    "at": "2026-12-28T13:08:45Z"
+   },
    {
     "title": "LLM Agent Incident Response & Recovery Runbook",
     "at": "2026-12-28T11:06:21Z"
@@ -135,10 +145,6 @@
    {
     "title": "AI Agent Autonomous Failover & Incident Response Protocol",
     "at": "2026-12-28T10:04:02Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
-    "at": "2026-12-28T09:18:58Z"
    }
   ],
   "Ultron": [
@@ -185,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Agent LLM Shadow-IT Audit & Discovery Kit",
+    "at": "2026-12-28T13:08:59Z"
+   },
+   {
     "title": "AI Agent Operational Governance & Budget Controller",
     "at": "2026-12-28T12:07:55Z"
    },
    {
     "title": "Agent-Mesh Governance & Audit Trail Playbook",
     "at": "2026-12-28T11:06:38Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Token Governor CLI",
-    "at": "2026-12-28T10:04:15Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Enterprise AI Agent Audit & Compliance Ledger",
+    "at": "2026-12-28T13:09:08Z"
+   },
    {
     "title": "AI Agent Shadow-IT Discovery & Risk Audit Kit",
     "at": "2026-12-28T12:07:59Z"
@@ -205,10 +215,6 @@
    {
     "title": "Enterprise AI Agent Governance & Audit Trail Kit",
     "at": "2026-12-28T11:06:43Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Anomalies & Token Runaway Guard Kit",
-    "at": "2026-12-28T10:04:17Z"
    }
   ],
   "Angle": [
@@ -252,24 +258,38 @@
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261228-018",
+    "at": "2026-12-28T13:09:04.108662Z"
+   },
+   {
+    "title": "Brief LD-20261228-017",
+    "at": "2026-12-28T13:09:04.108662Z"
+   },
+   {
+    "title": "Brief LD-20261228-016",
+    "at": "2026-12-28T13:09:04.108662Z"
+   }
   ]
  },
  "totals": {
   "Puck": 1945,
   "Forge": 2233,
-  "Vesper": 1926,
-  "Lexicon": 1916,
+  "Vesper": 1927,
+  "Lexicon": 1917,
   "Ultron": 1534,
   "Reel": 2085,
   "Cut": 1903,
-  "Stage": 1891,
-  "Sieve": 2068,
+  "Stage": 1892,
+  "Sieve": 2069,
   "Angle": 1549,
   "Dork Scouts": 23325,
   "Jarvis": 1316,
-  "Google Geek Crew": 1581
+  "Google Geek Crew": 1600
  },
- "last_activity": "2026-12-28T12:38:32Z",
+ "last_activity": "2026-12-28T13:09:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
