@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T11:20:07.653971Z",
+ "generated_at": "2026-12-28T11:35:22.790702Z",
  "metrics": {
-  "leads_total": 25353,
-  "leads_today": 31,
+  "leads_total": 25365,
+  "leads_today": 43,
   "ideas_built": 467,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Dieterlen Dental",
+   "text": "Filed lead: Dieterlen Dental",
+   "at": "2026-12-28T11:26:57Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Enterprise AI Agent Governance &\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: Autonomous Incident Response Pla\u2026",
    "text": "Filed invention: Autonomous Incident Response Playbook with Real\u2011Time Audit\u2011Trail Generator",
    "at": "2026-12-28T07:10:10Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Portillo Construction",
-   "text": "Filed lead: Portillo Construction",
-   "at": "2026-12-28T05:28:36Z"
   },
   {
    "bot": "ChatGPT",
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: AirTec Heating & Cooling",
-    "at": "2026-12-28T05:28:36Z"
+    "title": "Lead: Auto Machine Specialties",
+    "at": "2026-12-28T11:26:57Z"
    },
    {
-    "title": "Lead: Cedar Rapids Pipe Works",
-    "at": "2026-12-28T05:28:36Z"
+    "title": "Lead: 208.properties Real Estate Group",
+    "at": "2026-12-28T11:26:57Z"
    },
    {
-    "title": "Lead: ARE Outdoor",
-    "at": "2026-12-28T05:28:36Z"
+    "title": "Lead: Elevate Health & Body",
+    "at": "2026-12-28T11:26:57Z"
    }
   ],
   "Jarvis": [
@@ -265,11 +265,11 @@
   "Stage": 1890,
   "Sieve": 2067,
   "Angle": 1547,
-  "Dork Scouts": 23313,
+  "Dork Scouts": 23325,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T11:06:43Z",
+ "last_activity": "2026-12-28T11:26:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
