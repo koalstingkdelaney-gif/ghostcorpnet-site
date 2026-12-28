@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T13:50:57.233560Z",
+ "generated_at": "2026-12-28T14:06:07.226914Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Implementation Guide & Module",
+   "at": "2026-12-28T13:53:16Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Runaway Loop Cost Calcu\u2026",
+   "text": "Filed invention: AI Agent Runaway Loop Cost Calculator & Circuit-Breaker Kit",
+   "at": "2026-12-28T13:53:13Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Compliance Readiness Au\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Audit Kit",
+   "at": "2026-12-28T13:52:55Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production AI Agent \"Hard-Stop\"\u2026",
+   "text": "Filed invention: Production AI Agent \"Hard-Stop\" Incident Response Library",
+   "at": "2026-12-28T13:52:51Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Governance Compliance Auditor",
+   "text": "Filed invention: AI Governance Compliance Auditor",
+   "at": "2026-12-28T13:52:44Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Emergency \"Kill-Chain\" Res\u2026",
+   "text": "Filed invention: Agent-Emergency \"Kill-Chain\" Response Automation",
+   "at": "2026-12-28T13:52:41Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Token-Leak & Spend Expo\u2026",
@@ -30,46 +66,10 @@
    "at": "2026-12-28T13:21:51Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Audit & Comp\u2026",
-   "text": "Filed invention: Enterprise AI Agent Audit & Compliance Ledger",
-   "at": "2026-12-28T13:09:08Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261228-018",
    "text": "Filed lead brief LD-20261228-018",
    "at": "2026-12-28T13:09:04.108662Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Multi-Agent LLM Shadow-IT Audit\u2026",
-   "text": "Filed invention: Multi-Agent LLM Shadow-IT Audit & Discovery Kit",
-   "at": "2026-12-28T13:08:59Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
-   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
-   "at": "2026-12-28T13:08:52Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act: Automated Conformity\u2026",
-   "text": "Filed invention: EU AI Act: Automated Conformity Assessment & Gap-Analysis Toolkit",
-   "at": "2026-12-28T13:08:45Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent \"Dead Man's\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Dead Man's Switch\" Deployment Kit",
-   "at": "2026-12-28T12:07:41Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
-   "at": "2026-12-28T12:07:31Z"
   },
   {
    "bot": "Dork Scouts",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Emergency \"Kill-Chain\" Response Automation",
+    "at": "2026-12-28T13:52:41Z"
+   },
+   {
     "title": "Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
     "at": "2026-12-28T12:07:31Z"
    },
    {
     "title": "Autonomous AI Agent Failover & Disaster Recovery Kit",
     "at": "2026-12-28T10:03:59Z"
-   },
-   {
-    "title": "EU AI Act Agent-Compliance Self-Assessment Kit",
-    "at": "2026-12-28T08:18:04Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production AI Agent \"Hard-Stop\" Incident Response Library",
+    "at": "2026-12-28T13:52:51Z"
+   },
    {
     "title": "Autonomous AI Agent \"Dead Man's Switch\" Deployment Kit",
     "at": "2026-12-28T12:07:41Z"
@@ -113,13 +117,13 @@
    {
     "title": "AI Agent Spend Control & Compliance Dashboard Kit",
     "at": "2026-12-28T11:06:27Z"
-   },
-   {
-    "title": "Hard-Stop Token Governor & Audit Log Utility",
-    "at": "2026-12-28T10:04:06Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Compliance Readiness Audit Kit",
+    "at": "2026-12-28T13:52:55Z"
+   },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-28T13:08:52Z"
@@ -127,13 +131,13 @@
    {
     "title": "AI Agent Audit Readiness Self-Checker",
     "at": "2026-12-28T11:06:30Z"
-   },
-   {
-    "title": "EU AI Act Agent-Compliance Audit Kit",
-    "at": "2026-12-28T10:04:09Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Governance Compliance Auditor",
+    "at": "2026-12-28T13:52:44Z"
+   },
    {
     "title": "EU AI Act: Automated Conformity Assessment & Gap-Analysis T\u2026",
     "at": "2026-12-28T13:08:45Z"
@@ -141,10 +145,6 @@
    {
     "title": "LLM Agent Incident Response & Recovery Runbook",
     "at": "2026-12-28T11:06:21Z"
-   },
-   {
-    "title": "AI Agent Autonomous Failover & Incident Response Protocol",
-    "at": "2026-12-28T10:04:02Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Runaway Loop Cost Calculator & Circuit-Breaker Kit",
+    "at": "2026-12-28T13:53:13Z"
+   },
+   {
     "title": "Multi-Agent LLM Shadow-IT Audit & Discovery Kit",
     "at": "2026-12-28T13:08:59Z"
    },
    {
     "title": "AI Agent Operational Governance & Budget Controller",
     "at": "2026-12-28T12:07:55Z"
-   },
-   {
-    "title": "Agent-Mesh Governance & Audit Trail Playbook",
-    "at": "2026-12-28T11:06:38Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent \"Kill-Switch\" Implementation Guide & Mo\u2026",
+    "at": "2026-12-28T13:53:16Z"
+   },
    {
     "title": "Enterprise AI Agent Audit & Compliance Ledger",
     "at": "2026-12-28T13:09:08Z"
@@ -211,10 +215,6 @@
    {
     "title": "AI Agent Shadow-IT Discovery & Risk Audit Kit",
     "at": "2026-12-28T12:07:59Z"
-   },
-   {
-    "title": "Enterprise AI Agent Governance & Audit Trail Kit",
-    "at": "2026-12-28T11:06:43Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1945,
-  "Forge": 2233,
-  "Vesper": 1927,
-  "Lexicon": 1917,
+  "Puck": 1946,
+  "Forge": 2234,
+  "Vesper": 1928,
+  "Lexicon": 1918,
   "Ultron": 1534,
   "Reel": 2086,
   "Cut": 1904,
-  "Stage": 1892,
-  "Sieve": 2069,
+  "Stage": 1893,
+  "Sieve": 2070,
   "Angle": 1550,
   "Dork Scouts": 23325,
   "Jarvis": 1316,
   "Google Geek Crew": 1600
  },
- "last_activity": "2026-12-28T13:22:36Z",
+ "last_activity": "2026-12-28T13:53:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
