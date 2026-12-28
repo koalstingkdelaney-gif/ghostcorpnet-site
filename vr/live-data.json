@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T21:43:47.908940Z",
+ "generated_at": "2026-12-28T21:58:59.288196Z",
  "metrics": {
   "leads_total": 25381,
   "leads_today": 59,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Governance Dashbo\u2026",
+   "text": "Filed invention: AI Agent Spend Governance Dashboard",
+   "at": "2026-12-28T21:47:21Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: Agent Kill-Switch & Token Burn A\u2026",
    "text": "Filed invention: Agent Kill-Switch & Token Burn Auditor",
    "at": "2026-12-28T18:31:44Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Risk Scoring Rub\u2026",
-   "text": "Filed invention: EU AI Act Agent Risk Scoring Rubric",
-   "at": "2026-12-28T17:59:47Z"
   },
   {
    "bot": "Dork Scouts",
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend Governance Dashboard",
+    "at": "2026-12-28T21:47:21Z"
+   },
+   {
     "title": "EU AI Act Agent Risk Scoring Rubric",
     "at": "2026-12-28T17:59:47Z"
    },
    {
     "title": "EU AI Act Agent Compliance Checklist",
     "at": "2026-12-28T17:10:49Z"
-   },
-   {
-    "title": "LLM Prompt Injection Defense SDK",
-    "at": "2026-12-28T16:07:08Z"
    }
   ],
   "Stage": [
@@ -275,7 +275,7 @@
   "Lexicon": 1920,
   "Ultron": 1536,
   "Reel": 2092,
-  "Cut": 1910,
+  "Cut": 1911,
   "Stage": 1899,
   "Sieve": 2075,
   "Angle": 1552,
@@ -283,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T21:39:02Z",
+ "last_activity": "2026-12-28T21:47:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
