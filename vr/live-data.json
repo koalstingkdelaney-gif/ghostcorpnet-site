@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T20:57:02.500596Z",
+ "generated_at": "2026-12-28T21:13:50.512522Z",
  "metrics": {
   "leads_total": 25381,
   "leads_today": 59,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1627
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-28T21:01:59Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Agent Risk Scoring Rub\u2026",
    "text": "Filed invention: EU AI Act Agent Risk Scoring Rubric",
    "at": "2026-12-28T17:59:47Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent Audit-Trail Gene\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit-Trail Generator",
-   "at": "2026-12-28T17:59:13Z"
   },
   {
    "bot": "Stage",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-28T21:01:59Z"
+   },
+   {
     "title": "EU AI Act Agent Audit-Trail Generator",
     "at": "2026-12-28T17:59:13Z"
    },
    {
     "title": "EU AI Act Agent Compliance Checklist",
     "at": "2026-12-28T17:10:37Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
-    "at": "2026-12-28T16:07:05Z"
    }
   ],
   "Cut": [
@@ -274,7 +274,7 @@
   "Vesper": 1932,
   "Lexicon": 1920,
   "Ultron": 1536,
-  "Reel": 2091,
+  "Reel": 2092,
   "Cut": 1910,
   "Stage": 1898,
   "Sieve": 2074,
@@ -283,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T20:42:16Z",
+ "last_activity": "2026-12-28T21:01:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
