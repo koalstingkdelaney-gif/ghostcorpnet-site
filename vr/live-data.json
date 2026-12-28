@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T05:07:41.359232Z",
+ "generated_at": "2026-12-28T05:22:49.338597Z",
  "metrics": {
   "leads_total": 25328,
   "leads_today": 6,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-28T05:08:37.957Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -263,7 +269,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T05:04:50Z",
+ "last_activity": "2026-12-28T05:08:37.957Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
