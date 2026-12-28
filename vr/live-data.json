@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T12:05:41.094485Z",
+ "generated_at": "2026-12-28T12:20:50.258183Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Shadow-IT Discovery & R\u2026",
+   "text": "Filed invention: AI Agent Shadow-IT Discovery & Risk Audit Kit",
+   "at": "2026-12-28T12:07:59Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Operational Governance\u2026",
+   "text": "Filed invention: AI Agent Operational Governance & Budget Controller",
+   "at": "2026-12-28T12:07:55Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent \"Dead Man's\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Dead Man's Switch\" Deployment Kit",
+   "at": "2026-12-28T12:07:41Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
+   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
+   "at": "2026-12-28T12:07:31Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Cost & Token Governor K\u2026",
@@ -36,40 +60,16 @@
    "at": "2026-12-28T11:26:57Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Governance &\u2026",
-   "text": "Filed invention: Enterprise AI Agent Governance & Audit Trail Kit",
-   "at": "2026-12-28T11:06:43Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Mesh Governance & Audit Tr\u2026",
-   "text": "Filed invention: Agent-Mesh Governance & Audit Trail Playbook",
-   "at": "2026-12-28T11:06:38Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Audit Readiness Self-Ch\u2026",
    "text": "Filed invention: AI Agent Audit Readiness Self-Checker",
    "at": "2026-12-28T11:06:30Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Spend Control & Complia\u2026",
-   "text": "Filed invention: AI Agent Spend Control & Compliance Dashboard Kit",
-   "at": "2026-12-28T11:06:27Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: LLM Agent Incident Response & Re\u2026",
    "text": "Filed invention: LLM Agent Incident Response & Recovery Runbook",
    "at": "2026-12-28T11:06:21Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
-   "text": "Filed invention: Autonomous AI Agent Failover & Disaster Recovery Kit",
-   "at": "2026-12-28T10:03:59Z"
   },
   {
    "bot": "Ultron",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent \"Kill-Switch\" Protocol & Recovery Kit",
+    "at": "2026-12-28T12:07:31Z"
+   },
+   {
     "title": "Autonomous AI Agent Failover & Disaster Recovery Kit",
     "at": "2026-12-28T10:03:59Z"
    },
    {
     "title": "EU AI Act Agent-Compliance Self-Assessment Kit",
     "at": "2026-12-28T08:18:04Z"
-   },
-   {
-    "title": "AI Incident Response Playbook Kit",
-    "at": "2026-12-28T02:47:23Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent \"Dead Man's Switch\" Deployment Kit",
+    "at": "2026-12-28T12:07:41Z"
+   },
    {
     "title": "AI Agent Spend Control & Compliance Dashboard Kit",
     "at": "2026-12-28T11:06:27Z"
@@ -107,10 +111,6 @@
    {
     "title": "Hard-Stop Token Governor & Audit Log Utility",
     "at": "2026-12-28T10:04:06Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost Circuit-Breaker CLI",
-    "at": "2026-12-28T09:19:02Z"
    }
   ],
   "Vesper": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Operational Governance & Budget Controller",
+    "at": "2026-12-28T12:07:55Z"
+   },
+   {
     "title": "Agent-Mesh Governance & Audit Trail Playbook",
     "at": "2026-12-28T11:06:38Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Token Governor CLI",
     "at": "2026-12-28T10:04:15Z"
-   },
-   {
-    "title": "AI Agent Compliance Readiness Auditor",
-    "at": "2026-12-28T09:19:10Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Shadow-IT Discovery & Risk Audit Kit",
+    "at": "2026-12-28T12:07:59Z"
+   },
    {
     "title": "Enterprise AI Agent Governance & Audit Trail Kit",
     "at": "2026-12-28T11:06:43Z"
@@ -205,10 +209,6 @@
    {
     "title": "Autonomous AI Agent Cost Anomalies & Token Runaway Guard Kit",
     "at": "2026-12-28T10:04:17Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Circuit-Breaker Playbook",
-    "at": "2026-12-28T09:19:13Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1944,
-  "Forge": 2232,
+  "Puck": 1945,
+  "Forge": 2233,
   "Vesper": 1926,
   "Lexicon": 1916,
   "Ultron": 1534,
   "Reel": 2084,
   "Cut": 1902,
-  "Stage": 1890,
-  "Sieve": 2067,
+  "Stage": 1891,
+  "Sieve": 2068,
   "Angle": 1548,
   "Dork Scouts": 23325,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T11:37:24Z",
+ "last_activity": "2026-12-28T12:07:59Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
