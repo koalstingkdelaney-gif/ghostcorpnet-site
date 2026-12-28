@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T15:03:08.474733Z",
+ "generated_at": "2026-12-28T15:18:17.345685Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: LLM Token Leak & Financial Expos\u2026",
+   "text": "Filed invention: LLM Token Leak & Financial Exposure Calculator",
+   "at": "2026-12-28T15:05:11Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+   "at": "2026-12-28T15:05:01Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+   "at": "2026-12-28T15:04:53Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: LLM Agent Runaway Cost Kill-Swit\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: Multi-Agent LLM Token-Runaway Co\u2026",
    "text": "Filed invention: Multi-Agent LLM Token-Runaway Containment Suite",
    "at": "2026-12-28T14:54:51Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: CTO AI Cost-Control & Hard-Stop\u2026",
-   "text": "Filed invention: CTO AI Cost-Control & Hard-Stop Playbook",
-   "at": "2026-12-28T14:24:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-28T14:24:12Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
-   "at": "2026-12-28T14:23:57Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+    "at": "2026-12-28T15:04:53Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-28T14:23:57Z"
    },
    {
     "title": "AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-28T13:21:51Z"
-   },
-   {
-    "title": "AI Agent Token Cost & Rate-Limit Predictor Kit",
-    "at": "2026-12-28T12:38:20Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+    "at": "2026-12-28T15:05:01Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-28T14:24:12Z"
@@ -183,10 +187,6 @@
    {
     "title": "AI Agent Audit-Trail & Incident-Response Kit",
     "at": "2026-12-28T14:24:11Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend & Permission Governance Kit",
-    "at": "2026-12-28T13:21:57Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "LLM Token Leak & Financial Exposure Calculator",
+    "at": "2026-12-28T15:05:11Z"
+   },
+   {
     "title": "CTO AI Cost-Control & Hard-Stop Playbook",
     "at": "2026-12-28T14:24:27Z"
    },
    {
     "title": "AI Agent Token-Leak & Spend Exposure Calculator",
     "at": "2026-12-28T13:22:36Z"
-   },
-   {
-    "title": "Autonomous AI Agent Spend-Limit Guardrail & Audit Logger",
-    "at": "2026-12-28T12:38:32Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1929,
   "Lexicon": 1919,
   "Ultron": 1534,
-  "Reel": 2087,
-  "Cut": 1906,
+  "Reel": 2088,
+  "Cut": 1907,
   "Stage": 1895,
   "Sieve": 2071,
-  "Angle": 1551,
+  "Angle": 1552,
   "Dork Scouts": 23325,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T14:55:26Z",
+ "last_activity": "2026-12-28T15:05:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
