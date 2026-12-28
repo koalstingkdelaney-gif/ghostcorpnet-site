@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-27T23:56:57.447786Z",
+ "generated_at": "2026-12-28T00:12:07.649181Z",
  "metrics": {
   "leads_total": 25322,
-  "leads_today": 24,
+  "leads_today": 0,
   "ideas_built": 459,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -76,12 +76,6 @@
    "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
    "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
    "at": "2026-12-27T18:22:04Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261227-015",
-   "text": "Filed lead brief LD-20261227-015",
-   "at": "2026-12-27T16:42:42.472915Z"
   },
   {
    "bot": "ChatGPT",
@@ -257,20 +251,6 @@
    {
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261227-015",
-    "at": "2026-12-27T16:42:42.472915Z"
-   },
-   {
-    "title": "Brief LD-20261227-014",
-    "at": "2026-12-27T16:42:42.472915Z"
-   },
-   {
-    "title": "Brief LD-20261227-013",
-    "at": "2026-12-27T16:42:42.472915Z"
    }
   ]
  },
