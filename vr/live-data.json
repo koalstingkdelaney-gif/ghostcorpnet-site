@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T14:51:36.230526Z",
+ "generated_at": "2026-12-28T15:03:08.474733Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -12,16 +12,40 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: LLM Agent Runaway Cost Kill-Swit\u2026",
+   "text": "Filed invention: LLM Agent Runaway Cost Kill-Switch Kit",
+   "at": "2026-12-28T14:55:26Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Multi-Tenant AI Agent Access Con\u2026",
+   "text": "Filed invention: Multi-Tenant AI Agent Access Control & Permission Matrix",
+   "at": "2026-12-28T14:55:14Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Compliance Risk-Assess\u2026",
+   "text": "Filed invention: EU AI Act Compliance Risk-Assessment & Mitigation Matrix",
+   "at": "2026-12-28T14:55:08Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+   "at": "2026-12-28T14:55:03Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Multi-Agent LLM Token-Runaway Co\u2026",
+   "text": "Filed invention: Multi-Agent LLM Token-Runaway Containment Suite",
+   "at": "2026-12-28T14:54:51Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: CTO AI Cost-Control & Hard-Stop\u2026",
    "text": "Filed invention: CTO AI Cost-Control & Hard-Stop Playbook",
    "at": "2026-12-28T14:24:27Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Kit",
-   "at": "2026-12-28T14:24:16Z"
   },
   {
    "bot": "Cut",
@@ -40,30 +64,6 @@
    "label": "Filed brief LD-20261228-033",
    "text": "Filed lead brief LD-20261228-033",
    "at": "2026-12-28T14:20:30.623695Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Implementation Guide & Module",
-   "at": "2026-12-28T13:53:16Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Compliance Readiness Au\u2026",
-   "text": "Filed invention: AI Agent Compliance Readiness Audit Kit",
-   "at": "2026-12-28T13:52:55Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Production AI Agent \"Hard-Stop\"\u2026",
-   "text": "Filed invention: Production AI Agent \"Hard-Stop\" Incident Response Library",
-   "at": "2026-12-28T13:52:51Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Governance Compliance Auditor",
-   "text": "Filed invention: AI Governance Compliance Auditor",
-   "at": "2026-12-28T13:52:44Z"
   },
   {
    "bot": "Puck",
@@ -107,19 +107,23 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+    "at": "2026-12-28T14:55:03Z"
+   },
+   {
     "title": "Production AI Agent \"Hard-Stop\" Incident Response Library",
     "at": "2026-12-28T13:52:51Z"
    },
    {
     "title": "Autonomous AI Agent \"Dead Man's Switch\" Deployment Kit",
     "at": "2026-12-28T12:07:41Z"
-   },
-   {
-    "title": "AI Agent Spend Control & Compliance Dashboard Kit",
-    "at": "2026-12-28T11:06:27Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Compliance Risk-Assessment & Mitigation Matrix",
+    "at": "2026-12-28T14:55:08Z"
+   },
    {
     "title": "AI Agent Compliance Readiness Audit Kit",
     "at": "2026-12-28T13:52:55Z"
@@ -127,13 +131,13 @@
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-28T13:08:52Z"
-   },
-   {
-    "title": "AI Agent Audit Readiness Self-Checker",
-    "at": "2026-12-28T11:06:30Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Multi-Agent LLM Token-Runaway Containment Suite",
+    "at": "2026-12-28T14:54:51Z"
+   },
    {
     "title": "AI Governance Compliance Auditor",
     "at": "2026-12-28T13:52:44Z"
@@ -141,10 +145,6 @@
    {
     "title": "EU AI Act: Automated Conformity Assessment & Gap-Analysis T\u2026",
     "at": "2026-12-28T13:08:45Z"
-   },
-   {
-    "title": "LLM Agent Incident Response & Recovery Runbook",
-    "at": "2026-12-28T11:06:21Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Multi-Tenant AI Agent Access Control & Permission Matrix",
+    "at": "2026-12-28T14:55:14Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
     "at": "2026-12-28T14:24:16Z"
    },
    {
     "title": "AI Agent Runaway Loop Cost Calculator & Circuit-Breaker Kit",
     "at": "2026-12-28T13:53:13Z"
-   },
-   {
-    "title": "Multi-Agent LLM Shadow-IT Audit & Discovery Kit",
-    "at": "2026-12-28T13:08:59Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "LLM Agent Runaway Cost Kill-Switch Kit",
+    "at": "2026-12-28T14:55:26Z"
+   },
    {
     "title": "Autonomous AI Agent \"Kill-Switch\" Implementation Guide & Mo\u2026",
     "at": "2026-12-28T13:53:16Z"
@@ -211,10 +215,6 @@
    {
     "title": "Enterprise AI Agent Audit & Compliance Ledger",
     "at": "2026-12-28T13:09:08Z"
-   },
-   {
-    "title": "AI Agent Shadow-IT Discovery & Risk Audit Kit",
-    "at": "2026-12-28T12:07:59Z"
    }
   ],
   "Angle": [
@@ -276,20 +276,20 @@
  },
  "totals": {
   "Puck": 1946,
-  "Forge": 2234,
-  "Vesper": 1928,
-  "Lexicon": 1918,
+  "Forge": 2235,
+  "Vesper": 1929,
+  "Lexicon": 1919,
   "Ultron": 1534,
   "Reel": 2087,
   "Cut": 1906,
-  "Stage": 1894,
-  "Sieve": 2070,
+  "Stage": 1895,
+  "Sieve": 2071,
   "Angle": 1551,
   "Dork Scouts": 23325,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T14:24:27Z",
+ "last_activity": "2026-12-28T14:55:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
