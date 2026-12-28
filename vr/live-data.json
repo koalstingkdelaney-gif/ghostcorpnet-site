@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T05:02:02.925645Z",
+ "generated_at": "2026-12-28T05:07:41.359232Z",
  "metrics": {
   "leads_total": 25328,
   "leads_today": 6,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook for SaaS AI Teams",
+   "at": "2026-12-28T05:04:50Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
@@ -70,12 +76,6 @@
    "label": "Filed: EU AI Act Agent Audit Trail Comp\u2026",
    "text": "Filed invention: EU AI Act Agent Audit Trail Compliance Kit",
    "at": "2026-12-27T19:46:48Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
-   "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
-   "at": "2026-12-27T18:22:04Z"
   }
  ],
  "outputs": {
@@ -123,16 +123,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Incident Response Playbook for SaaS AI Teams",
+    "at": "2026-12-28T05:04:50Z"
+   },
+   {
     "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
     "at": "2026-12-27T18:22:04Z"
    },
    {
     "title": "EU AI Act Article 11 Automated Compliance Audit Kit",
     "at": "2026-12-27T17:20:50Z"
-   },
-   {
-    "title": "Multi-Agent LLM Incident Response Playbook & Runbook Kit",
-    "at": "2026-12-27T16:19:10Z"
    }
   ],
   "Ultron": [
@@ -252,7 +252,7 @@
   "Puck": 1942,
   "Forge": 2228,
   "Vesper": 1923,
-  "Lexicon": 1911,
+  "Lexicon": 1912,
   "Ultron": 1533,
   "Reel": 2080,
   "Cut": 1898,
@@ -263,7 +263,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T03:59:14Z",
+ "last_activity": "2026-12-28T05:04:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
