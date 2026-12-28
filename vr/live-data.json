@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T08:39:58.948203Z",
+ "generated_at": "2026-12-28T08:55:06.961533Z",
  "metrics": {
   "leads_total": 25340,
   "leads_today": 18,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous AI Agent Cost Circuit\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Circuit-Breaker & Budget Governor CLI",
+   "at": "2026-12-28T08:48:49Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Production Multi-Agent Kill-Swit\u2026",
+   "text": "Filed invention: Production Multi-Agent Kill-Switch & Cost Circuit-Breaker CLI",
+   "at": "2026-12-28T08:48:42Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Multi-Agent LLM Spend Cap & Circ\u2026",
+   "text": "Filed invention: Multi-Agent LLM Spend Cap & Circuit-Breaker CLI",
+   "at": "2026-12-28T08:48:40Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Budget and T\u2026",
@@ -64,18 +82,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-28T05:08:37.957Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for SaaS Startups",
-   "at": "2026-12-28T01:09:13Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response Kit",
-   "text": "Filed invention: AI Agent Incident Response Kit",
-   "at": "2026-12-27T22:02:35Z"
   }
  ],
  "outputs": {
@@ -151,19 +157,23 @@
   ],
   "Reel": [
    {
+    "title": "Multi-Agent LLM Spend Cap & Circuit-Breaker CLI",
+    "at": "2026-12-28T08:48:40Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-27T22:02:35Z"
    },
    {
     "title": "Autonomous Agent Incident Response & Log Quarantine Kit",
     "at": "2026-12-27T19:46:26Z"
-   },
-   {
-    "title": "TokenGuard Pro: LLM Agent Spend Control & Audit Kit",
-    "at": "2026-12-27T18:53:13Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Production Multi-Agent Kill-Switch & Cost Circuit-Breaker C\u2026",
+    "at": "2026-12-28T08:48:42Z"
+   },
    {
     "title": "EU AI Act Agent Audit Trail Compliance Kit",
     "at": "2026-12-27T19:46:48Z"
@@ -171,10 +181,6 @@
    {
     "title": "LLM Agent Cost-Cap Middleware & Spend Control Kit",
     "at": "2026-12-27T18:53:43Z"
-   },
-   {
-    "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
-    "at": "2026-12-27T17:51:43Z"
    }
   ],
   "Stage": [
@@ -207,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous AI Agent Cost Circuit-Breaker & Budget Governor\u2026",
+    "at": "2026-12-28T08:48:49Z"
+   },
+   {
     "title": "AI Incident Response Playbook for SaaS Startups",
     "at": "2026-12-28T01:09:13Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-27T22:04:09Z"
-   },
-   {
-    "title": "Agent Spend Autopsy: $0\u2011$10k Token Burn Forensic Kit",
-    "at": "2026-12-27T19:47:21Z"
    }
   ],
   "Dork Scouts": [
@@ -254,16 +260,16 @@
   "Vesper": 1924,
   "Lexicon": 1913,
   "Ultron": 1534,
-  "Reel": 2080,
-  "Cut": 1898,
+  "Reel": 2081,
+  "Cut": 1899,
   "Stage": 1887,
   "Sieve": 2064,
-  "Angle": 1544,
+  "Angle": 1545,
   "Dork Scouts": 23313,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T08:18:22Z",
+ "last_activity": "2026-12-28T08:48:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
