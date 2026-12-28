@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T16:03:41.746008Z",
+ "generated_at": "2026-12-28T16:18:52.321082Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: LLM Prompt Injection Defense SDK",
+   "text": "Filed invention: LLM Prompt Injection Defense SDK",
+   "at": "2026-12-28T16:07:08Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+   "at": "2026-12-28T16:07:05Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Runaway Cost Kill\u2011Switc\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: LLM Token Leak & Financial Expos\u2026",
    "text": "Filed invention: LLM Token Leak & Financial Exposure Calculator",
    "at": "2026-12-28T15:05:11Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
-   "at": "2026-12-28T15:05:01Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
-   "at": "2026-12-28T15:04:53Z"
   },
   {
    "bot": "Lexicon",
@@ -164,18 +164,22 @@
   "Reel": [
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
+    "at": "2026-12-28T16:07:05Z"
+   },
+   {
+    "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
     "at": "2026-12-28T15:04:53Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-28T14:23:57Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Post-Mortem Playbook",
-    "at": "2026-12-28T13:21:51Z"
    }
   ],
   "Cut": [
+   {
+    "title": "LLM Prompt Injection Defense SDK",
+    "at": "2026-12-28T16:07:08Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Cost-Hard-Stop Kit",
     "at": "2026-12-28T15:05:01Z"
@@ -183,10 +187,6 @@
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit",
     "at": "2026-12-28T14:24:12Z"
-   },
-   {
-    "title": "AI Agent Audit-Trail & Incident-Response Kit",
-    "at": "2026-12-28T14:24:11Z"
    }
   ],
   "Stage": [
@@ -280,8 +280,8 @@
   "Vesper": 1930,
   "Lexicon": 1919,
   "Ultron": 1534,
-  "Reel": 2088,
-  "Cut": 1907,
+  "Reel": 2089,
+  "Cut": 1908,
   "Stage": 1896,
   "Sieve": 2072,
   "Angle": 1552,
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T15:36:27Z",
+ "last_activity": "2026-12-28T16:07:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
