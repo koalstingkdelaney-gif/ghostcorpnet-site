@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T04:31:48.038683Z",
+ "generated_at": "2026-12-28T04:46:56.540374Z",
  "metrics": {
   "leads_total": 25328,
   "leads_today": 6,
@@ -76,12 +76,6 @@
    "label": "Filed: LLM Agent Production Cost-Cap Mi\u2026",
    "text": "Filed invention: LLM Agent Production Cost-Cap Middleware & Budget Enforcement Kit",
    "at": "2026-12-27T18:22:04Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-27T16:38:43.578Z"
   }
  ],
  "outputs": {
