@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T10:02:26.969154Z",
+ "generated_at": "2026-12-28T10:17:35.589452Z",
  "metrics": {
   "leads_total": 25340,
   "leads_today": 18,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Cost Anomali\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Anomalies & Token Runaway Guard Kit",
+   "at": "2026-12-28T10:04:17Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Token Governor CLI",
+   "at": "2026-12-28T10:04:15Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Agent-Compliance Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent-Compliance Audit Kit",
+   "at": "2026-12-28T10:04:09Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Hard-Stop Token Governor & Audit\u2026",
+   "text": "Filed invention: Hard-Stop Token Governor & Audit Log Utility",
+   "at": "2026-12-28T10:04:06Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Autonomous Failover & I\u2026",
+   "text": "Filed invention: AI Agent Autonomous Failover & Incident Response Protocol",
+   "at": "2026-12-28T10:04:02Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Failover & D\u2026",
+   "text": "Filed invention: Autonomous AI Agent Failover & Disaster Recovery Kit",
+   "at": "2026-12-28T10:03:59Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Limit Calculator",
@@ -28,42 +64,6 @@
    "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
    "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
    "at": "2026-12-28T09:33:31Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Playbook",
-   "at": "2026-12-28T09:19:13Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Compliance Readiness Au\u2026",
-   "text": "Filed invention: AI Agent Compliance Readiness Auditor",
-   "at": "2026-12-28T09:19:10Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Cost Circuit\u2026",
-   "text": "Filed invention: Autonomous AI Agent Cost Circuit-Breaker CLI",
-   "at": "2026-12-28T09:19:02Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
-   "at": "2026-12-28T09:18:58Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Compliance Audit & Evi\u2026",
-   "text": "Filed invention: EU AI Act Compliance Audit & Evidence Kit for AI Team Leads",
-   "at": "2026-12-28T08:18:13Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Agent-Compliance Self-\u2026",
-   "text": "Filed invention: EU AI Act Agent-Compliance Self-Assessment Kit",
-   "at": "2026-12-28T08:18:04Z"
   },
   {
    "bot": "Ultron",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Failover & Disaster Recovery Kit",
+    "at": "2026-12-28T10:03:59Z"
+   },
+   {
     "title": "EU AI Act Agent-Compliance Self-Assessment Kit",
     "at": "2026-12-28T08:18:04Z"
    },
    {
     "title": "AI Incident Response Playbook Kit",
     "at": "2026-12-28T02:47:23Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Audit Playbook",
-    "at": "2026-12-28T01:40:15Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Hard-Stop Token Governor & Audit Log Utility",
+    "at": "2026-12-28T10:04:06Z"
+   },
    {
     "title": "Autonomous AI Agent Cost Circuit-Breaker CLI",
     "at": "2026-12-28T09:19:02Z"
@@ -107,13 +111,13 @@
    {
     "title": "Multi-Agent LLM Budget Governor & Spend Cap CLI",
     "at": "2026-12-28T08:18:10Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for SaaS Startups",
-    "at": "2026-12-28T01:41:22Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Agent-Compliance Audit Kit",
+    "at": "2026-12-28T10:04:09Z"
+   },
    {
     "title": "EU AI Act Compliance Audit & Evidence Kit for AI Team Leads",
     "at": "2026-12-28T08:18:13Z"
@@ -121,13 +125,13 @@
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-27T23:23:15Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-27T21:28:31Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Autonomous Failover & Incident Response Protocol",
+    "at": "2026-12-28T10:04:02Z"
+   },
    {
     "title": "Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
     "at": "2026-12-28T09:18:58Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Agent-Compliance Self-Assessment Kit",
     "at": "2026-12-28T08:18:08Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook for SaaS AI Teams",
-    "at": "2026-12-28T05:04:50Z"
    }
   ],
   "Ultron": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Token Governor CLI",
+    "at": "2026-12-28T10:04:15Z"
+   },
+   {
     "title": "AI Agent Compliance Readiness Auditor",
     "at": "2026-12-28T09:19:10Z"
    },
    {
     "title": "EU AI Act Agent-Compliance Evidence Vault",
     "at": "2026-12-28T08:18:20Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-27T23:24:18Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Cost Anomalies & Token Runaway Guard Kit",
+    "at": "2026-12-28T10:04:17Z"
+   },
    {
     "title": "Autonomous AI Agent Spend & Circuit-Breaker Playbook",
     "at": "2026-12-28T09:19:13Z"
@@ -205,10 +209,6 @@
    {
     "title": "Autonomous AI Agent Budget and Token Governor CLI",
     "at": "2026-12-28T08:18:22Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for AI Agent Deployments",
-    "at": "2026-12-28T03:59:14Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1943,
-  "Forge": 2230,
-  "Vesper": 1924,
-  "Lexicon": 1914,
+  "Puck": 1944,
+  "Forge": 2231,
+  "Vesper": 1925,
+  "Lexicon": 1915,
   "Ultron": 1534,
   "Reel": 2082,
   "Cut": 1900,
-  "Stage": 1888,
-  "Sieve": 2065,
+  "Stage": 1889,
+  "Sieve": 2066,
   "Angle": 1546,
   "Dork Scouts": 23313,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T09:33:41Z",
+ "last_activity": "2026-12-28T10:04:17Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
