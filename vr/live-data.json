@@ -1,10 +1,10 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T02:43:21.580156Z",
+ "generated_at": "2026-12-28T03:01:01.530860Z",
  "metrics": {
   "leads_total": 25322,
   "leads_today": 0,
-  "ideas_built": 464,
+  "ideas_built": 465,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
   "outreach_sent_today": 0,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Puck",
+   "label": "Filed: AI Incident Response Playbook Kit",
+   "text": "Filed invention: AI Incident Response Playbook Kit",
+   "at": "2026-12-28T02:47:23Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: RiskPredict AI",
+   "text": "Filed invention: RiskPredict AI",
+   "at": "2026-12-28T02:47:17Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for SaaS Startups",
    "at": "2026-12-28T01:41:22Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response & Aud\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Audit Playbook",
-   "at": "2026-12-28T01:40:15Z"
   },
   {
    "bot": "Angle",
@@ -60,12 +66,6 @@
    "at": "2026-12-27T22:02:35Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Automation Suite",
-   "text": "Filed invention: AI Compliance Automation Suite",
-   "at": "2026-12-27T21:46:26Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: EU AI Act Agent Audit Trail Comp\u2026",
    "text": "Filed invention: EU AI Act Agent Audit Trail Compliance Kit",
@@ -87,16 +87,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Incident Response Playbook Kit",
+    "at": "2026-12-28T02:47:23Z"
+   },
+   {
     "title": "AI Agent Incident Response & Audit Playbook",
     "at": "2026-12-28T01:40:15Z"
    },
    {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-27T21:26:20Z"
-   },
-   {
-    "title": "LLM Agent Webhook Circuit Breaker & Dead-Letter Queue Kit",
-    "at": "2026-12-27T19:24:10Z"
    }
   ],
   "Forge": [
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "RiskPredict AI",
+    "at": "2026-12-28T02:47:17Z"
+   },
+   {
     "title": "AI Compliance Automation Suite",
     "at": "2026-12-27T21:46:26Z"
    },
    {
     "title": "Autonomous Compliance Sentry: LLM Policy Guardrail",
     "at": "2026-12-27T15:14:52Z"
-   },
-   {
-    "title": "Compliance Kill-Chain",
-    "at": "2026-12-27T06:22:45Z"
    }
   ],
   "Reel": [
@@ -255,11 +255,11 @@
   ]
  },
  "totals": {
-  "Puck": 1941,
+  "Puck": 1942,
   "Forge": 2228,
   "Vesper": 1923,
   "Lexicon": 1911,
-  "Ultron": 1532,
+  "Ultron": 1533,
   "Reel": 2080,
   "Cut": 1898,
   "Stage": 1886,
@@ -269,7 +269,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T01:41:22Z",
+ "last_activity": "2026-12-28T02:47:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
