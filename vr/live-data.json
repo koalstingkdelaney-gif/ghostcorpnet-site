@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T18:25:15.436383Z",
+ "generated_at": "2026-12-28T18:40:24.182751Z",
  "metrics": {
   "leads_total": 25381,
   "leads_today": 59,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Incident Forensics Kit: Po\u2026",
+   "text": "Filed invention: Agent Incident Forensics Kit: Post-Mortem Templates & Legal Evidence Retriever",
+   "at": "2026-12-28T18:33:10Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent-Compliance Audit\u2026",
+   "text": "Filed invention: EU AI Act Agent-Compliance Audit Kit",
+   "at": "2026-12-28T18:32:47Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Kill-Switch & Token Burn A\u2026",
+   "text": "Filed invention: Agent Kill-Switch & Token Burn Auditor",
+   "at": "2026-12-28T18:31:44Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Agent Risk Scoring Rub\u2026",
@@ -42,34 +60,16 @@
    "at": "2026-12-28T17:27:15Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: Multi-Agent LLM Spend & Token-Sp\u2026",
-   "text": "Filed invention: Multi-Agent LLM Spend & Token-Spike Circuit Breaker Kit",
-   "at": "2026-12-28T17:26:32Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Agent Audit-Trail Gene\u2026",
    "text": "Filed invention: EU AI Act Agent Audit-Trail Generator",
    "at": "2026-12-28T17:26:24Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Sandbox Jail\u2026",
-   "text": "Filed invention: Autonomous AI Agent Sandbox Jailbreak & Prompt Injection Audit Kit",
-   "at": "2026-12-28T17:25:52Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous AI Red-Teaming API Wr\u2026",
    "text": "Filed invention: Autonomous AI Red-Teaming API Wrapper",
    "at": "2026-12-28T17:25:47Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: LLM API Token Exfiltration Audit\u2026",
-   "text": "Filed invention: LLM API Token Exfiltration Audit Toolkit",
-   "at": "2026-12-28T16:38:08Z"
   },
   {
    "bot": "Angle",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Kill-Switch & Token Burn Auditor",
+    "at": "2026-12-28T18:31:44Z"
+   },
+   {
     "title": "Autonomous AI Agent Sandbox Jailbreak & Prompt Injection Au\u2026",
     "at": "2026-12-28T17:25:52Z"
    },
    {
     "title": "LLM Agent Spend Tracker & Alert Kit",
     "at": "2026-12-28T15:35:17Z"
-   },
-   {
-    "title": "Agent-Emergency \"Kill-Chain\" Response Automation",
-    "at": "2026-12-28T13:52:41Z"
    }
   ],
   "Forge": [
+   {
+    "title": "EU AI Act Agent-Compliance Audit Kit",
+    "at": "2026-12-28T18:32:47Z"
+   },
    {
     "title": "Multi-Agent LLM Spend & Token-Spike Circuit Breaker Kit",
     "at": "2026-12-28T17:26:32Z"
@@ -107,13 +111,13 @@
    {
     "title": "LLM Security Gateway Incident-Response Runbook & Audit Pack",
     "at": "2026-12-28T16:37:58Z"
-   },
-   {
-    "title": "Production AI Agent Guardrail & Telemetry Core",
-    "at": "2026-12-28T15:35:35Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent Incident Forensics Kit: Post-Mortem Templates & Legal\u2026",
+    "at": "2026-12-28T18:33:10Z"
+   },
    {
     "title": "LLM API Token Exfiltration Audit Toolkit",
     "at": "2026-12-28T16:38:08Z"
@@ -121,10 +125,6 @@
    {
     "title": "EU AI Act Compliance & Agent Audit-Trail Kit",
     "at": "2026-12-28T15:35:41Z"
-   },
-   {
-    "title": "EU AI Act Compliance Risk-Assessment & Mitigation Matrix",
-    "at": "2026-12-28T14:55:08Z"
    }
   ],
   "Lexicon": [
@@ -269,9 +269,9 @@
   ]
  },
  "totals": {
-  "Puck": 1948,
-  "Forge": 2238,
-  "Vesper": 1931,
+  "Puck": 1949,
+  "Forge": 2239,
+  "Vesper": 1932,
   "Lexicon": 1920,
   "Ultron": 1535,
   "Reel": 2091,
@@ -283,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T17:59:47Z",
+ "last_activity": "2026-12-28T18:33:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
