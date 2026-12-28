@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T23:23:57.309668Z",
+ "generated_at": "2026-12-28T23:39:07.049716Z",
  "metrics": {
-  "leads_total": 25385,
-  "leads_today": 63,
+  "leads_total": 25397,
+  "leads_today": 75,
   "ideas_built": 467,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -12,10 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Perfection Heating, Air Con\u2026",
+   "text": "Filed lead: Perfection Heating, Air Conditioning, and Refrigeration LLC",
+   "at": "2026-12-28T23:27:40Z"
+  },
+  {
    "bot": "Ultron",
-   "label": "Filed: Predictive Spend Guard Dashboard",
-   "text": "Filed invention: Predictive Spend Guard Dashboard",
-   "at": "2026-12-28T22:45:22Z"
+   "label": "Filed: Enterprise AI Predictive Spend G\u2026",
+   "text": "Filed invention: Enterprise AI Predictive Spend Guard Dashboard",
+   "at": "2026-12-28T23:25:24Z"
   },
   {
    "bot": "Cut",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent Kill-Switch & Token Burn A\u2026",
    "text": "Filed invention: Agent Kill-Switch & Token Burn Auditor",
    "at": "2026-12-28T18:31:44Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Capitol Builders LLC",
-   "text": "Filed lead: Capitol Builders LLC",
-   "at": "2026-12-28T17:27:15Z"
   },
   {
    "bot": "Lexicon",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "Enterprise AI Predictive Spend Guard Dashboard",
+    "at": "2026-12-28T23:25:24Z"
+   },
+   {
     "title": "Predictive Spend Guard Dashboard",
     "at": "2026-12-28T22:45:22Z"
    },
    {
     "title": "EU AI Act Compliance Automation Suite",
     "at": "2026-12-28T18:56:14Z"
-   },
-   {
-    "title": "Autonomous AI Red-Teaming API Wrapper",
-    "at": "2026-12-28T17:25:47Z"
    }
   ],
   "Reel": [
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Evergreen Regenerative Aesthetics",
-    "at": "2026-12-28T17:27:15Z"
+    "title": "Lead: CFR Aesthetics",
+    "at": "2026-12-28T23:27:40Z"
    },
    {
-    "title": "Lead: Eagle Plumbing Northwest Inc",
-    "at": "2026-12-28T17:27:15Z"
+    "title": "Lead: All Ways Plumbing LLC",
+    "at": "2026-12-28T23:27:40Z"
    },
    {
-    "title": "Lead: Ridgeline Heating and Cooling",
-    "at": "2026-12-28T17:27:15Z"
+    "title": "Lead: Highpoint Roofing and Construction, LLC",
+    "at": "2026-12-28T23:27:40Z"
    }
   ],
   "Jarvis": [
@@ -273,17 +273,17 @@
   "Forge": 2240,
   "Vesper": 1932,
   "Lexicon": 1920,
-  "Ultron": 1537,
+  "Ultron": 1538,
   "Reel": 2092,
   "Cut": 1911,
   "Stage": 1899,
   "Sieve": 2075,
   "Angle": 1552,
-  "Dork Scouts": 23337,
+  "Dork Scouts": 23349,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T22:45:22Z",
+ "last_activity": "2026-12-28T23:27:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
