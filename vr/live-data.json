@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T07:08:50.379971Z",
+ "generated_at": "2026-12-28T07:23:59.541091Z",
  "metrics": {
   "leads_total": 25340,
   "leads_today": 18,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous Incident Response Pla\u2026",
+   "text": "Filed invention: Autonomous Incident Response Playbook with Real\u2011Time Audit\u2011Trail Generator",
+   "at": "2026-12-28T07:10:10Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Portillo Construction",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Incident Response Playbook Kit",
    "text": "Filed invention: AI Incident Response Playbook Kit",
    "at": "2026-12-28T02:47:23Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: RiskPredict AI",
-   "text": "Filed invention: RiskPredict AI",
-   "at": "2026-12-28T02:47:17Z"
   },
   {
    "bot": "Forge",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "Autonomous Incident Response Playbook with Real\u2011Time Audit\u2011\u2026",
+    "at": "2026-12-28T07:10:10Z"
+   },
+   {
     "title": "RiskPredict AI",
     "at": "2026-12-28T02:47:17Z"
    },
    {
     "title": "AI Compliance Automation Suite",
     "at": "2026-12-27T21:46:26Z"
-   },
-   {
-    "title": "Autonomous Compliance Sentry: LLM Policy Guardrail",
-    "at": "2026-12-27T15:14:52Z"
    }
   ],
   "Reel": [
@@ -259,7 +259,7 @@
   "Forge": 2228,
   "Vesper": 1923,
   "Lexicon": 1912,
-  "Ultron": 1533,
+  "Ultron": 1534,
   "Reel": 2080,
   "Cut": 1898,
   "Stage": 1886,
@@ -269,7 +269,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T05:28:36Z",
+ "last_activity": "2026-12-28T07:10:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
