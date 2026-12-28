@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T18:55:32.982640Z",
+ "generated_at": "2026-12-28T19:10:41.924237Z",
  "metrics": {
   "leads_total": 25381,
   "leads_today": 59,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Compliance Automation\u2026",
+   "text": "Filed invention: EU AI Act Compliance Automation Suite",
+   "at": "2026-12-28T18:56:14Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: Agent Incident Forensics Kit: Po\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Agent Audit-Trail Gene\u2026",
    "text": "Filed invention: EU AI Act Agent Audit-Trail Generator",
    "at": "2026-12-28T17:26:24Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: Autonomous AI Red-Teaming API Wr\u2026",
-   "text": "Filed invention: Autonomous AI Red-Teaming API Wrapper",
-   "at": "2026-12-28T17:25:47Z"
   },
   {
    "bot": "Angle",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Compliance Automation Suite",
+    "at": "2026-12-28T18:56:14Z"
+   },
+   {
     "title": "Autonomous AI Red-Teaming API Wrapper",
     "at": "2026-12-28T17:25:47Z"
    },
    {
     "title": "Autonomous Incident Response Playbook with Real\u2011Time Audit\u2011\u2026",
     "at": "2026-12-28T07:10:10Z"
-   },
-   {
-    "title": "RiskPredict AI",
-    "at": "2026-12-28T02:47:17Z"
    }
   ],
   "Reel": [
@@ -273,7 +273,7 @@
   "Forge": 2239,
   "Vesper": 1932,
   "Lexicon": 1920,
-  "Ultron": 1535,
+  "Ultron": 1536,
   "Reel": 2091,
   "Cut": 1910,
   "Stage": 1898,
@@ -283,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T18:33:10Z",
+ "last_activity": "2026-12-28T18:56:14Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
