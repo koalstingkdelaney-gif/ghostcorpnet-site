@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T21:29:00.549981Z",
+ "generated_at": "2026-12-28T21:43:47.908940Z",
  "metrics": {
   "leads_total": 25381,
   "leads_today": 59,
@@ -8,20 +8,26 @@
   "ideas_total": 613,
   "outreach_sent_total": 1316,
   "outreach_sent_today": 0,
-  "micro_drafts_total": 1629
+  "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-28T21:39:02Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-28T21:38:45Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook",
    "at": "2026-12-28T21:01:59Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook",
-   "at": "2026-12-28T20:42:16Z"
   },
   {
    "bot": "Forge",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Agent Risk Scoring Rub\u2026",
    "text": "Filed invention: EU AI Act Agent Risk Scoring Rubric",
    "at": "2026-12-28T17:59:47Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent Permission & Aud\u2026",
-   "text": "Filed invention: EU AI Act Agent Permission & Audit Trail Compliance Kit",
-   "at": "2026-12-28T17:27:36Z"
   },
   {
    "bot": "Dork Scouts",
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-28T21:38:45Z"
+   },
+   {
     "title": "EU AI Act Agent Permission & Audit Trail Compliance Kit",
     "at": "2026-12-28T17:27:36Z"
    },
    {
     "title": "AI Agent Incident Response & EU AI Act Audit Pack",
     "at": "2026-12-28T16:39:03Z"
-   },
-   {
-    "title": "Production AI Agent Cost Governor & Circuit-Breaker Kit",
-    "at": "2026-12-28T15:36:14Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-28T21:39:02Z"
+   },
    {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-28T20:42:16Z"
@@ -205,10 +209,6 @@
    {
     "title": "Enterprise AI Agent Token-Spike & Budget Circuit Breaker Kit",
     "at": "2026-12-28T17:27:42Z"
-   },
-   {
-    "title": "AI Agent Runaway Cost Kill\u2011Switch Suite",
-    "at": "2026-12-28T15:36:27Z"
    }
   ],
   "Angle": [
@@ -276,14 +276,14 @@
   "Ultron": 1536,
   "Reel": 2092,
   "Cut": 1910,
-  "Stage": 1898,
-  "Sieve": 2074,
+  "Stage": 1899,
+  "Sieve": 2075,
   "Angle": 1552,
   "Dork Scouts": 23337,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T21:01:59Z",
+ "last_activity": "2026-12-28T21:39:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
