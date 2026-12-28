@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T09:10:13.218808Z",
+ "generated_at": "2026-12-28T09:25:20.024388Z",
  "metrics": {
   "leads_total": 25340,
   "leads_today": 18,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Playbook",
+   "at": "2026-12-28T09:19:13Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Compliance Readiness Au\u2026",
+   "text": "Filed invention: AI Agent Compliance Readiness Auditor",
+   "at": "2026-12-28T09:19:10Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Cost Circuit\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost Circuit-Breaker CLI",
+   "at": "2026-12-28T09:19:02Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
+   "at": "2026-12-28T09:18:58Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous AI Agent Cost Circuit\u2026",
@@ -30,34 +54,10 @@
    "at": "2026-12-28T08:48:40Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Budget and T\u2026",
-   "text": "Filed invention: Autonomous AI Agent Budget and Token Governor CLI",
-   "at": "2026-12-28T08:18:22Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent-Compliance Evide\u2026",
-   "text": "Filed invention: EU AI Act Agent-Compliance Evidence Vault",
-   "at": "2026-12-28T08:18:20Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Compliance Audit & Evi\u2026",
    "text": "Filed invention: EU AI Act Compliance Audit & Evidence Kit for AI Team Leads",
    "at": "2026-12-28T08:18:13Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Multi-Agent LLM Budget Governor\u2026",
-   "text": "Filed invention: Multi-Agent LLM Budget Governor & Spend Cap CLI",
-   "at": "2026-12-28T08:18:10Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent-Compliance Self-\u2026",
-   "text": "Filed invention: EU AI Act Agent-Compliance Self-Assessment Kit",
-   "at": "2026-12-28T08:18:08Z"
   },
   {
    "bot": "Puck",
@@ -101,16 +101,16 @@
   ],
   "Forge": [
    {
+    "title": "Autonomous AI Agent Cost Circuit-Breaker CLI",
+    "at": "2026-12-28T09:19:02Z"
+   },
+   {
     "title": "Multi-Agent LLM Budget Governor & Spend Cap CLI",
     "at": "2026-12-28T08:18:10Z"
    },
    {
     "title": "AI Incident Response Playbook for SaaS Startups",
     "at": "2026-12-28T01:41:22Z"
-   },
-   {
-    "title": "Agent Permission Matrix & Least-Privilege Config Kit",
-    "at": "2026-12-27T19:24:33Z"
    }
   ],
   "Vesper": [
@@ -129,16 +129,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker & Budget Governor CLI",
+    "at": "2026-12-28T09:18:58Z"
+   },
+   {
     "title": "EU AI Act Agent-Compliance Self-Assessment Kit",
     "at": "2026-12-28T08:18:08Z"
    },
    {
     "title": "AI Agent Incident Response Playbook for SaaS AI Teams",
     "at": "2026-12-28T05:04:50Z"
-   },
-   {
-    "title": "LLM Agent Production Cost-Cap Middleware & Budget Enforceme\u2026",
-    "at": "2026-12-27T18:22:04Z"
    }
   ],
   "Ultron": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Compliance Readiness Auditor",
+    "at": "2026-12-28T09:19:10Z"
+   },
+   {
     "title": "EU AI Act Agent-Compliance Evidence Vault",
     "at": "2026-12-28T08:18:20Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-27T23:24:18Z"
-   },
-   {
-    "title": "LLM Agent Security Audit & Red-Teaming Playbook",
-    "at": "2026-12-27T18:22:20Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Spend & Circuit-Breaker Playbook",
+    "at": "2026-12-28T09:19:13Z"
+   },
    {
     "title": "Autonomous AI Agent Budget and Token Governor CLI",
     "at": "2026-12-28T08:18:22Z"
@@ -205,10 +209,6 @@
    {
     "title": "AI Incident Response Playbook for AI Agent Deployments",
     "at": "2026-12-28T03:59:14Z"
-   },
-   {
-    "title": "EU AI Agent Compliance Playbook for CTOs",
-    "at": "2026-12-28T00:35:16Z"
    }
   ],
   "Angle": [
@@ -256,20 +256,20 @@
  },
  "totals": {
   "Puck": 1943,
-  "Forge": 2229,
+  "Forge": 2230,
   "Vesper": 1924,
-  "Lexicon": 1913,
+  "Lexicon": 1914,
   "Ultron": 1534,
   "Reel": 2081,
   "Cut": 1899,
-  "Stage": 1887,
-  "Sieve": 2064,
+  "Stage": 1888,
+  "Sieve": 2065,
   "Angle": 1545,
   "Dork Scouts": 23313,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T08:48:49Z",
+ "last_activity": "2026-12-28T09:19:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
