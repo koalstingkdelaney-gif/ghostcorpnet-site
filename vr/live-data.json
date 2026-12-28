@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T01:27:47.690802Z",
+ "generated_at": "2026-12-28T01:42:54.442289Z",
  "metrics": {
   "leads_total": 25322,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for SaaS Startups",
+   "at": "2026-12-28T01:41:22Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response & Aud\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Audit Playbook",
+   "at": "2026-12-28T01:40:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
@@ -54,22 +66,10 @@
    "at": "2026-12-27T21:46:26Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Kit",
-   "text": "Filed invention: AI Agent Incident Response Kit",
-   "at": "2026-12-27T21:26:20Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: EU AI Act Agent Audit Trail Comp\u2026",
    "text": "Filed invention: EU AI Act Agent Audit Trail Compliance Kit",
    "at": "2026-12-27T19:46:48Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Permission Matrix & Least-\u2026",
-   "text": "Filed invention: Agent Permission Matrix & Least-Privilege Config Kit",
-   "at": "2026-12-27T19:24:33Z"
   },
   {
    "bot": "Lexicon",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response & Audit Playbook",
+    "at": "2026-12-28T01:40:15Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit",
     "at": "2026-12-27T21:26:20Z"
    },
    {
     "title": "LLM Agent Webhook Circuit Breaker & Dead-Letter Queue Kit",
     "at": "2026-12-27T19:24:10Z"
-   },
-   {
-    "title": "LLM Agent \"Kill-Switch\" Protocol & Emergency Shutdown Playb\u2026",
-    "at": "2026-12-27T17:20:46Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Incident Response Playbook for SaaS Startups",
+    "at": "2026-12-28T01:41:22Z"
+   },
    {
     "title": "Agent Permission Matrix & Least-Privilege Config Kit",
     "at": "2026-12-27T19:24:33Z"
@@ -107,10 +111,6 @@
    {
     "title": "LLM Agent IAM & Least-Privilege Policy Kit",
     "at": "2026-12-27T17:20:58Z"
-   },
-   {
-    "title": "Production-Grade LLM Rate-Limit & Circuit-Breaker Middlewar\u2026",
-    "at": "2026-12-27T15:18:12Z"
    }
   ],
   "Vesper": [
@@ -255,8 +255,8 @@
   ]
  },
  "totals": {
-  "Puck": 1940,
-  "Forge": 2227,
+  "Puck": 1941,
+  "Forge": 2228,
   "Vesper": 1923,
   "Lexicon": 1911,
   "Ultron": 1532,
@@ -269,7 +269,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T01:09:13Z",
+ "last_activity": "2026-12-28T01:41:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
