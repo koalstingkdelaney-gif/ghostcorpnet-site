@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T14:21:17.201796Z",
+ "generated_at": "2026-12-28T14:36:23.463063Z",
  "metrics": {
   "leads_total": 25365,
   "leads_today": 43,
@@ -12,6 +12,30 @@
  },
  "recent": [
   {
+   "bot": "Angle",
+   "label": "Filed: CTO AI Cost-Control & Hard-Stop\u2026",
+   "text": "Filed invention: CTO AI Cost-Control & Hard-Stop Playbook",
+   "at": "2026-12-28T14:24:27Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Spend & Circ\u2026",
+   "text": "Filed invention: Autonomous AI Agent Spend & Circuit-Breaker Kit",
+   "at": "2026-12-28T14:24:16Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
+   "at": "2026-12-28T14:24:12Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Circuit-Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit-Breaker Kit",
+   "at": "2026-12-28T14:23:57Z"
+  },
+  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261228-033",
    "text": "Filed lead brief LD-20261228-033",
@@ -22,12 +46,6 @@
    "label": "Filed: Autonomous AI Agent \"Kill-Switch\u2026",
    "text": "Filed invention: Autonomous AI Agent \"Kill-Switch\" Implementation Guide & Module",
    "at": "2026-12-28T13:53:16Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Runaway Loop Cost Calcu\u2026",
-   "text": "Filed invention: AI Agent Runaway Loop Cost Calculator & Circuit-Breaker Kit",
-   "at": "2026-12-28T13:53:13Z"
   },
   {
    "bot": "Vesper",
@@ -52,24 +70,6 @@
    "label": "Filed: Agent-Emergency \"Kill-Chain\" Res\u2026",
    "text": "Filed invention: Agent-Emergency \"Kill-Chain\" Response Automation",
    "at": "2026-12-28T13:52:41Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Token-Leak & Spend Expo\u2026",
-   "text": "Filed invention: AI Agent Token-Leak & Spend Exposure Calculator",
-   "at": "2026-12-28T13:22:36Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous AI Agent Spend & Perm\u2026",
-   "text": "Filed invention: Autonomous AI Agent Spend & Permission Governance Kit",
-   "at": "2026-12-28T13:21:57Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Response & Pos\u2026",
-   "text": "Filed invention: AI Agent Incident Response & Post-Mortem Playbook",
-   "at": "2026-12-28T13:21:51Z"
   },
   {
    "bot": "Dork Scouts",
@@ -163,33 +163,37 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker Kit",
+    "at": "2026-12-28T14:23:57Z"
+   },
+   {
     "title": "AI Agent Incident Response & Post-Mortem Playbook",
     "at": "2026-12-28T13:21:51Z"
    },
    {
     "title": "AI Agent Token Cost & Rate-Limit Predictor Kit",
     "at": "2026-12-28T12:38:20Z"
-   },
-   {
-    "title": "AI Agent Token Spend Control & Compliance Kit",
-    "at": "2026-12-28T11:37:11Z"
    }
   ],
   "Cut": [
    {
+    "title": "Autonomous AI Agent Circuit-Breaker Kit",
+    "at": "2026-12-28T14:24:12Z"
+   },
+   {
+    "title": "AI Agent Audit-Trail & Incident-Response Kit",
+    "at": "2026-12-28T14:24:11Z"
+   },
+   {
     "title": "Autonomous AI Agent Spend & Permission Governance Kit",
     "at": "2026-12-28T13:21:57Z"
-   },
-   {
-    "title": "AI Agent Spend-Limit Guardrail & Auto-Kill Switch",
-    "at": "2026-12-28T12:38:22Z"
-   },
-   {
-    "title": "EU AI Act Agent Compliance Documentation Kit",
-    "at": "2026-12-28T11:37:15Z"
    }
   ],
   "Stage": [
+   {
+    "title": "Autonomous AI Agent Spend & Circuit-Breaker Kit",
+    "at": "2026-12-28T14:24:16Z"
+   },
    {
     "title": "AI Agent Runaway Loop Cost Calculator & Circuit-Breaker Kit",
     "at": "2026-12-28T13:53:13Z"
@@ -197,10 +201,6 @@
    {
     "title": "Multi-Agent LLM Shadow-IT Audit & Discovery Kit",
     "at": "2026-12-28T13:08:59Z"
-   },
-   {
-    "title": "AI Agent Operational Governance & Budget Controller",
-    "at": "2026-12-28T12:07:55Z"
    }
   ],
   "Sieve": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "CTO AI Cost-Control & Hard-Stop Playbook",
+    "at": "2026-12-28T14:24:27Z"
+   },
+   {
     "title": "AI Agent Token-Leak & Spend Exposure Calculator",
     "at": "2026-12-28T13:22:36Z"
    },
    {
     "title": "Autonomous AI Agent Spend-Limit Guardrail & Audit Logger",
     "at": "2026-12-28T12:38:32Z"
-   },
-   {
-    "title": "AI Agent Cost & Token Governor Kit",
-    "at": "2026-12-28T11:37:24Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1928,
   "Lexicon": 1918,
   "Ultron": 1534,
-  "Reel": 2086,
-  "Cut": 1904,
-  "Stage": 1893,
+  "Reel": 2087,
+  "Cut": 1906,
+  "Stage": 1894,
   "Sieve": 2070,
-  "Angle": 1550,
+  "Angle": 1551,
   "Dork Scouts": 23325,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T14:20:30.623695Z",
+ "last_activity": "2026-12-28T14:24:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
