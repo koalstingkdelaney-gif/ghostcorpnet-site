@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T05:22:49.338597Z",
+ "generated_at": "2026-12-28T05:37:58.483057Z",
  "metrics": {
-  "leads_total": 25328,
-  "leads_today": 6,
+  "leads_total": 25340,
+  "leads_today": 18,
   "ideas_built": 467,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Portillo Construction",
+   "text": "Filed lead: Portillo Construction",
+   "at": "2026-12-28T05:28:36Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for SaaS Startups",
    "at": "2026-12-28T01:09:13Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Ortiz Lawn Care and Landsca\u2026",
-   "text": "Filed lead: Ortiz Lawn Care and Landscaping",
-   "at": "2026-12-27T23:28:47Z"
   },
   {
    "bot": "Stage",
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Detail Landscaping and Lawn Care",
-    "at": "2026-12-27T23:28:47Z"
+    "title": "Lead: AirTec Heating & Cooling",
+    "at": "2026-12-28T05:28:36Z"
    },
    {
-    "title": "Lead: Smiles of Anderson",
-    "at": "2026-12-27T23:28:47Z"
+    "title": "Lead: Cedar Rapids Pipe Works",
+    "at": "2026-12-28T05:28:36Z"
    },
    {
-    "title": "Lead: Fort Wayne Direct Primary Care - Indiana Weight Loss &\u2026",
-    "at": "2026-12-27T23:28:47Z"
+    "title": "Lead: ARE Outdoor",
+    "at": "2026-12-28T05:28:36Z"
    }
   ],
   "Jarvis": [
@@ -265,11 +265,11 @@
   "Stage": 1886,
   "Sieve": 2063,
   "Angle": 1544,
-  "Dork Scouts": 23301,
+  "Dork Scouts": 23313,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T05:08:37.957Z",
+ "last_activity": "2026-12-28T05:28:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
