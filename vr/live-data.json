@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T22:44:25.438960Z",
+ "generated_at": "2026-12-28T22:53:38.551695Z",
  "metrics": {
   "leads_total": 25385,
   "leads_today": 63,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: Predictive Spend Guard Dashboard",
+   "text": "Filed invention: Predictive Spend Guard Dashboard",
+   "at": "2026-12-28T22:45:22Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Governance Dashbo\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Compliance Checklist",
    "text": "Filed invention: EU AI Act Compliance Checklist",
    "at": "2026-12-28T19:29:38Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Compliance Automation\u2026",
-   "text": "Filed invention: EU AI Act Compliance Automation Suite",
-   "at": "2026-12-28T18:56:14Z"
   },
   {
    "bot": "Vesper",
@@ -143,16 +143,16 @@
   ],
   "Ultron": [
    {
+    "title": "Predictive Spend Guard Dashboard",
+    "at": "2026-12-28T22:45:22Z"
+   },
+   {
     "title": "EU AI Act Compliance Automation Suite",
     "at": "2026-12-28T18:56:14Z"
    },
    {
     "title": "Autonomous AI Red-Teaming API Wrapper",
     "at": "2026-12-28T17:25:47Z"
-   },
-   {
-    "title": "Autonomous Incident Response Playbook with Real\u2011Time Audit\u2011\u2026",
-    "at": "2026-12-28T07:10:10Z"
    }
   ],
   "Reel": [
@@ -273,7 +273,7 @@
   "Forge": 2240,
   "Vesper": 1932,
   "Lexicon": 1920,
-  "Ultron": 1536,
+  "Ultron": 1537,
   "Reel": 2092,
   "Cut": 1911,
   "Stage": 1899,
@@ -283,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T21:47:21Z",
+ "last_activity": "2026-12-28T22:45:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
