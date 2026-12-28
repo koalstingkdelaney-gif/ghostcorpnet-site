@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T00:57:32.959754Z",
+ "generated_at": "2026-12-28T01:12:41.040927Z",
  "metrics": {
   "leads_total": 25322,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for SaaS Startups",
+   "at": "2026-12-28T01:09:13Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Agent Compliance Playbook\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2026-12-27T23:23:15Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-27T22:04:09Z"
   },
   {
    "bot": "Reel",
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Incident Response Playbook for SaaS Startups",
+    "at": "2026-12-28T01:09:13Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-27T22:04:09Z"
    },
    {
     "title": "Agent Spend Autopsy: $0\u2011$10k Token Burn Forensic Kit",
     "at": "2026-12-27T19:47:21Z"
-   },
-   {
-    "title": "Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
-    "at": "2026-12-27T18:54:03Z"
    }
   ],
   "Dork Scouts": [
@@ -264,12 +264,12 @@
   "Cut": 1898,
   "Stage": 1886,
   "Sieve": 2062,
-  "Angle": 1543,
+  "Angle": 1544,
   "Dork Scouts": 23301,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-28T00:35:16Z",
+ "last_activity": "2026-12-28T01:09:13Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
