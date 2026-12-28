@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T00:27:14.475426Z",
+ "generated_at": "2026-12-28T00:42:25.501280Z",
  "metrics": {
   "leads_total": 25322,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1621
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Agent Compliance Playbook\u2026",
+   "text": "Filed invention: EU AI Agent Compliance Playbook for CTOs",
+   "at": "2026-12-28T00:35:16Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Ortiz Lawn Care and Landsca\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Agent Audit Trail Comp\u2026",
    "text": "Filed invention: EU AI Act Agent Audit Trail Compliance Kit",
    "at": "2026-12-27T19:46:48Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Agent Spend Autopsy: The $0 to $\u2026",
-   "text": "Filed invention: Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
-   "at": "2026-12-27T19:25:57Z"
   },
   {
    "bot": "Forge",
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Agent Compliance Playbook for CTOs",
+    "at": "2026-12-28T00:35:16Z"
+   },
+   {
     "title": "Agent Spend Autopsy: The $0 to $10k Token Burn Forensic Kit",
     "at": "2026-12-27T19:25:57Z"
    },
    {
     "title": "LLM Agent EU AI Act Compliance & Audit Trail Pack",
     "at": "2026-12-27T18:22:24Z"
-   },
-   {
-    "title": "Autonomous AI Agent Prompt Injection & Jailbreak Defense Pl\u2026",
-    "at": "2026-12-27T17:21:19Z"
    }
   ],
   "Angle": [
@@ -263,13 +263,13 @@
   "Reel": 2080,
   "Cut": 1898,
   "Stage": 1886,
-  "Sieve": 2061,
+  "Sieve": 2062,
   "Angle": 1543,
   "Dork Scouts": 23301,
   "Jarvis": 1316,
   "Google Geek Crew": 1581
  },
- "last_activity": "2026-12-27T23:28:47Z",
+ "last_activity": "2026-12-28T00:35:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
