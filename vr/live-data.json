@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T20:41:50.907908Z",
+ "generated_at": "2026-12-28T20:57:02.500596Z",
  "metrics": {
   "leads_total": 25381,
   "leads_today": 59,
@@ -8,9 +8,15 @@
   "ideas_total": 613,
   "outreach_sent_total": 1316,
   "outreach_sent_today": 0,
-  "micro_drafts_total": 1624
+  "micro_drafts_total": 1627
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-28T20:42:16Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: EU AI Act Compliance Checklist",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Agent Audit-Trail Gene\u2026",
    "text": "Filed invention: EU AI Act Agent Audit-Trail Generator",
    "at": "2026-12-28T17:59:13Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Enterprise AI Agent Token-Spike\u2026",
-   "text": "Filed invention: Enterprise AI Agent Token-Spike & Budget Circuit Breaker Kit",
-   "at": "2026-12-28T17:27:42Z"
   },
   {
    "bot": "Stage",
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-28T20:42:16Z"
+   },
+   {
     "title": "Enterprise AI Agent Token-Spike & Budget Circuit Breaker Kit",
     "at": "2026-12-28T17:27:42Z"
    },
    {
     "title": "AI Agent Runaway Cost Kill\u2011Switch Suite",
     "at": "2026-12-28T15:36:27Z"
-   },
-   {
-    "title": "LLM Agent Runaway Cost Kill-Switch Kit",
-    "at": "2026-12-28T14:55:26Z"
    }
   ],
   "Angle": [
@@ -277,13 +277,13 @@
   "Reel": 2091,
   "Cut": 1910,
   "Stage": 1898,
-  "Sieve": 2073,
+  "Sieve": 2074,
   "Angle": 1552,
   "Dork Scouts": 23337,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T19:29:38Z",
+ "last_activity": "2026-12-28T20:42:16Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
