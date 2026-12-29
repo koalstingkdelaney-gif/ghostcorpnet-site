@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T05:17:16.934251Z",
+ "generated_at": "2026-12-29T05:32:28.967444Z",
  "metrics": {
-  "leads_total": 25403,
-  "leads_today": 6,
+  "leads_total": 25415,
+  "leads_today": 18,
   "ideas_built": 468,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Walden Design",
+   "text": "Filed lead: Walden Design",
+   "at": "2026-12-29T05:28:06Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -34,12 +40,6 @@
    "label": "Filed: Token-Leak Pricing & Capping Das\u2026",
    "text": "Filed invention: Token-Leak Pricing & Capping Dashboard",
    "at": "2026-12-29T00:08:41Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Perfection Heating, Air Con\u2026",
-   "text": "Filed lead: Perfection Heating, Air Conditioning, and Refrigeration LLC",
-   "at": "2026-12-28T23:27:40Z"
   },
   {
    "bot": "Ultron",
@@ -76,12 +76,6 @@
    "label": "Filed: Agent Kill-Switch & Token Burn A\u2026",
    "text": "Filed invention: Agent Kill-Switch & Token Burn Auditor",
    "at": "2026-12-28T18:31:44Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Audit-Trail Gene\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit-Trail Generator",
-   "at": "2026-12-28T17:26:24Z"
   }
  ],
  "outputs": {
@@ -227,16 +221,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: CFR Aesthetics",
-    "at": "2026-12-28T23:27:40Z"
+    "title": "Lead: Central Mississippi Oral & Maxillofacial Surgery",
+    "at": "2026-12-29T05:28:06Z"
    },
    {
-    "title": "Lead: All Ways Plumbing LLC",
-    "at": "2026-12-28T23:27:40Z"
+    "title": "Lead: Cougill Roofing",
+    "at": "2026-12-29T05:28:06Z"
    },
    {
-    "title": "Lead: Highpoint Roofing and Construction, LLC",
-    "at": "2026-12-28T23:27:40Z"
+    "title": "Lead: Brayton & Team at eXp Realty",
+    "at": "2026-12-29T05:28:06Z"
    }
   ],
   "Jarvis": [
@@ -265,11 +259,11 @@
   "Stage": 1899,
   "Sieve": 2075,
   "Angle": 1553,
-  "Dork Scouts": 23349,
+  "Dork Scouts": 23361,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-29T05:08:35.193Z",
+ "last_activity": "2026-12-29T05:28:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
