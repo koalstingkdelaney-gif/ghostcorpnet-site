@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T15:00:17.345363Z",
+ "generated_at": "2026-12-29T15:13:51.823370Z",
  "metrics": {
   "leads_total": 25447,
   "leads_today": 47,
@@ -11,12 +11,6 @@
   "micro_drafts_total": 1633
  },
  "recent": [
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Agent Compliance Playbook:\u2026",
-   "text": "Filed invention: EU AI Agent Compliance Playbook: Incident Response & Audit Trail Kit",
-   "at": "2026-12-29T14:55:49Z"
-  },
   {
    "bot": "Cut",
    "label": "Filed: AI Incident Response Playbook Pa\u2026",
@@ -52,6 +46,12 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-29T13:18:38.456Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
+   "at": "2026-12-29T11:39:02Z"
   },
   {
    "bot": "Dork Scouts",
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
-    "title": "EU AI Agent Compliance Playbook: Incident Response & Audit\u2026",
-    "at": "2026-12-29T14:55:49Z"
-   },
-   {
     "title": "EU AI Act Article 14 Audit Trail Generator",
     "at": "2026-12-29T11:39:02Z"
    },
    {
     "title": "AI Agent Spend Breach Incident Response Kit",
     "at": "2026-12-29T08:21:47Z"
+   },
+   {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-28T21:39:02Z"
    }
   ],
   "Angle": [
@@ -277,13 +277,13 @@
   "Reel": 2093,
   "Cut": 1914,
   "Stage": 1900,
-  "Sieve": 2078,
+  "Sieve": 2077,
   "Angle": 1554,
   "Dork Scouts": 23374,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T14:55:49Z",
+ "last_activity": "2026-12-29T14:52:27Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
