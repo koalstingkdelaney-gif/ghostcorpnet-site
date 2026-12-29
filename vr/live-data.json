@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T14:14:48.306971Z",
+ "generated_at": "2026-12-29T14:29:54.513741Z",
  "metrics": {
   "leads_total": 25447,
   "leads_today": 47,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261229-031",
+   "text": "Filed lead brief LD-20261229-031",
+   "at": "2026-12-29T14:20:02.833170Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
    "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
    "at": "2026-12-29T10:18:53Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261229-016",
-   "text": "Filed lead brief LD-20261229-016",
-   "at": "2026-12-29T09:37:55.388671Z"
   },
   {
    "bot": "Forge",
@@ -249,16 +249,16 @@
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261229-016",
-    "at": "2026-12-29T09:37:55.388671Z"
+    "title": "Brief LD-20261229-031",
+    "at": "2026-12-29T14:20:02.833170Z"
    },
    {
-    "title": "Brief LD-20261229-015",
-    "at": "2026-12-29T09:37:55.388671Z"
+    "title": "Brief LD-20261229-030",
+    "at": "2026-12-29T14:20:02.833170Z"
    },
    {
-    "title": "Brief LD-20261229-014",
-    "at": "2026-12-29T09:37:55.388671Z"
+    "title": "Brief LD-20261229-029",
+    "at": "2026-12-29T14:20:02.833170Z"
    }
   ]
  },
@@ -275,9 +275,9 @@
   "Angle": 1554,
   "Dork Scouts": 23374,
   "Jarvis": 1316,
-  "Google Geek Crew": 1633
+  "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T13:37:49Z",
+ "last_activity": "2026-12-29T14:20:02.833170Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
