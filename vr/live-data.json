@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T06:17:55.217799Z",
+ "generated_at": "2026-12-29T06:33:04.312796Z",
  "metrics": {
   "leads_total": 25415,
   "leads_today": 18,
@@ -70,12 +70,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook",
    "at": "2026-12-28T21:01:59Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Kill-Switch & Token Burn A\u2026",
-   "text": "Filed invention: Agent Kill-Switch & Token Burn Auditor",
-   "at": "2026-12-28T18:31:44Z"
   }
  ],
  "outputs": {
