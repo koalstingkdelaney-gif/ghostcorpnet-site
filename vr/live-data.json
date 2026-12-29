@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T23:19:40.120596Z",
+ "generated_at": "2026-12-29T23:34:46.226941Z",
  "metrics": {
-  "leads_total": 25464,
-  "leads_today": 64,
+  "leads_total": 25475,
+  "leads_today": 75,
   "ideas_built": 468,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Dental Solutions of Avon",
+   "text": "Filed lead: Dental Solutions of Avon",
+   "at": "2026-12-29T23:27:42Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: Immutable Audit Trail Generator\u2026",
    "text": "Filed invention: Immutable Audit Trail Generator for EU AI Act Article 14",
    "at": "2026-12-29T18:32:29Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Invigorate Spa",
-   "text": "Filed lead: Invigorate Spa",
-   "at": "2026-12-29T17:26:24Z"
   },
   {
    "bot": "Cut",
@@ -215,16 +215,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Grewal's Automotive",
-    "at": "2026-12-29T17:26:24Z"
+    "title": "Lead: Water Heater Medic",
+    "at": "2026-12-29T23:27:42Z"
    },
    {
-    "title": "Lead: Indy Auto Repairs",
-    "at": "2026-12-29T17:26:24Z"
+    "title": "Lead: TMJ & Sleep Therapy Centre Indiana",
+    "at": "2026-12-29T23:27:42Z"
    },
    {
-    "title": "Lead: Virgin Landscape",
-    "at": "2026-12-29T17:26:24Z"
+    "title": "Lead: Vessels Plumbing Heating & Cooling",
+    "at": "2026-12-29T23:27:42Z"
    }
   ],
   "Jarvis": [
@@ -267,11 +267,11 @@
   "Stage": 1902,
   "Sieve": 2079,
   "Angle": 1554,
-  "Dork Scouts": 23385,
+  "Dork Scouts": 23396,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T22:48:23Z",
+ "last_activity": "2026-12-29T23:27:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
