@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T19:31:14.953870Z",
+ "generated_at": "2026-12-29T19:46:25.391883Z",
  "metrics": {
   "leads_total": 25462,
   "leads_today": 62,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
+   "at": "2026-12-29T19:31:54Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Incident Response Playbook",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
    "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
    "at": "2026-12-29T11:39:02Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-29T08:21:21Z"
   },
   {
    "bot": "Vesper",
@@ -179,16 +179,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 14 Audit Trail Generator",
+    "at": "2026-12-29T19:31:54Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-29T08:21:21Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-28T21:38:45Z"
-   },
-   {
-    "title": "EU AI Act Agent Permission & Audit Trail Compliance Kit",
-    "at": "2026-12-28T17:27:36Z"
    }
   ],
   "Sieve": [
@@ -270,14 +270,14 @@
   "Ultron": 1539,
   "Reel": 2094,
   "Cut": 1914,
-  "Stage": 1900,
+  "Stage": 1901,
   "Sieve": 2077,
   "Angle": 1554,
   "Dork Scouts": 23385,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T18:51:07Z",
+ "last_activity": "2026-12-29T19:31:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
