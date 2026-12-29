@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T20:16:41.499828Z",
+ "generated_at": "2026-12-29T20:31:52.342522Z",
  "metrics": {
   "leads_total": 25462,
   "leads_today": 62,
@@ -70,12 +70,6 @@
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
    "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
    "at": "2026-12-29T11:39:02Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-29T08:20:39Z"
   }
  ],
  "outputs": {
