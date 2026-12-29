@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T18:45:40.824653Z",
+ "generated_at": "2026-12-29T19:00:49.720635Z",
  "metrics": {
   "leads_total": 25462,
   "leads_today": 62,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Incident Response Playbook",
+   "text": "Filed invention: AI Incident Response Playbook",
+   "at": "2026-12-29T18:51:07Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: Immutable Audit Trail Generator\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Incident Response Playbook Pa\u2026",
    "text": "Filed invention: AI Incident Response Playbook Pack",
    "at": "2026-12-29T14:52:27Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent Audit Trail Kit",
-   "text": "Filed invention: Agent Audit Trail Kit",
-   "at": "2026-12-29T14:51:41Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -151,16 +151,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Incident Response Playbook",
+    "at": "2026-12-29T18:51:07Z"
+   },
+   {
     "title": "Agent Audit Trail Kit",
     "at": "2026-12-29T14:51:41Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-28T21:01:59Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit-Trail Generator",
-    "at": "2026-12-28T17:59:13Z"
    }
   ],
   "Cut": [
@@ -268,7 +268,7 @@
   "Vesper": 1934,
   "Lexicon": 1920,
   "Ultron": 1539,
-  "Reel": 2093,
+  "Reel": 2094,
   "Cut": 1914,
   "Stage": 1900,
   "Sieve": 2077,
@@ -277,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T18:34:55Z",
+ "last_activity": "2026-12-29T18:51:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
