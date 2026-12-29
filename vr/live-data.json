@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T12:58:40.255336Z",
+ "generated_at": "2026-12-29T13:13:47.287717Z",
  "metrics": {
   "leads_total": 25447,
   "leads_today": 47,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-29T13:09:08.530Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: The Ledger Sentinel",
    "text": "Filed invention: The Ledger Sentinel",
    "at": "2026-12-29T05:33:21Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-29T05:08:35.193Z"
   }
  ],
  "outputs": {
@@ -271,7 +271,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1633
  },
- "last_activity": "2026-12-29T11:39:02Z",
+ "last_activity": "2026-12-29T13:09:08.530Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
