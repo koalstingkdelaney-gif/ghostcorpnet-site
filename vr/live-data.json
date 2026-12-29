@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T13:13:47.287717Z",
+ "generated_at": "2026-12-29T13:29:15.957847Z",
  "metrics": {
   "leads_total": 25447,
   "leads_today": 47,
@@ -15,7 +15,7 @@
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
-   "at": "2026-12-29T13:09:08.530Z"
+   "at": "2026-12-29T13:18:38.456Z"
   },
   {
    "bot": "Sieve",
@@ -271,7 +271,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1633
  },
- "last_activity": "2026-12-29T13:09:08.530Z",
+ "last_activity": "2026-12-29T13:18:38.456Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
