@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T09:03:50.315425Z",
+ "generated_at": "2026-12-29T09:18:57.284887Z",
  "metrics": {
   "leads_total": 25418,
   "leads_today": 18,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-29T09:06:50Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend Breach Incident R\u2026",
@@ -48,12 +54,6 @@
    "at": "2026-12-29T05:08:35.193Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook",
-   "at": "2026-12-29T01:38:47Z"
-  },
-  {
    "bot": "Angle",
    "label": "Filed: Token-Leak Pricing & Capping Das\u2026",
    "text": "Filed invention: Token-Leak Pricing & Capping Dashboard",
@@ -83,16 +83,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-29T09:06:50Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-29T01:38:47Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-29T00:41:10Z"
-   },
-   {
-    "title": "EU AI Act Compliance Checklist",
-    "at": "2026-12-28T19:29:38Z"
    }
   ],
   "Vesper": [
@@ -238,7 +238,7 @@
  },
  "totals": {
   "Puck": 1949,
-  "Forge": 2242,
+  "Forge": 2243,
   "Vesper": 1934,
   "Lexicon": 1920,
   "Ultron": 1539,
@@ -251,7 +251,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-29T08:21:47Z",
+ "last_activity": "2026-12-29T09:06:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
