@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T17:15:37.514571Z",
+ "generated_at": "2026-12-29T17:30:43.784853Z",
  "metrics": {
-  "leads_total": 25451,
-  "leads_today": 51,
+  "leads_total": 25462,
+  "leads_today": 62,
   "ideas_built": 468,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Invigorate Spa",
+   "text": "Filed lead: Invigorate Spa",
+   "at": "2026-12-29T17:26:24Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
    "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
    "at": "2026-12-29T11:39:02Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Weisenberger Dental",
-   "text": "Filed lead: Weisenberger Dental",
-   "at": "2026-12-29T11:27:04Z"
   },
   {
    "bot": "Stage",
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Wabash Valley Septic and Drain",
-    "at": "2026-12-29T11:27:04Z"
+    "title": "Lead: Grewal's Automotive",
+    "at": "2026-12-29T17:26:24Z"
    },
    {
-    "title": "Lead: BlueRed Restoration",
-    "at": "2026-12-29T11:27:04Z"
+    "title": "Lead: Indy Auto Repairs",
+    "at": "2026-12-29T17:26:24Z"
    },
    {
-    "title": "Lead: Wes-Tech Services LLC",
-    "at": "2026-12-29T11:27:04Z"
+    "title": "Lead: Virgin Landscape",
+    "at": "2026-12-29T17:26:24Z"
    }
   ],
   "Jarvis": [
@@ -279,11 +279,11 @@
   "Stage": 1900,
   "Sieve": 2077,
   "Angle": 1554,
-  "Dork Scouts": 23374,
+  "Dork Scouts": 23385,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T16:31:05Z",
+ "last_activity": "2026-12-29T17:26:24Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
