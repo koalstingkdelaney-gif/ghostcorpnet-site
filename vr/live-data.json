@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T00:39:42.716010Z",
+ "generated_at": "2026-12-29T00:54:50.457275Z",
  "metrics": {
   "leads_total": 25397,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-29T00:41:10Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Token-Leak Pricing & Capping Das\u2026",
@@ -54,12 +60,6 @@
    "at": "2026-12-28T21:01:59Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Compliance Checklist",
-   "text": "Filed invention: EU AI Act Compliance Checklist",
-   "at": "2026-12-28T19:29:38Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent Incident Forensics Kit: Po\u2026",
    "text": "Filed invention: Agent Incident Forensics Kit: Post-Mortem Templates & Legal Evidence Retriever",
@@ -95,16 +95,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-29T00:41:10Z"
+   },
+   {
     "title": "EU AI Act Compliance Checklist",
     "at": "2026-12-28T19:29:38Z"
    },
    {
     "title": "EU AI Act Agent-Compliance Audit Kit",
     "at": "2026-12-28T18:32:47Z"
-   },
-   {
-    "title": "Multi-Agent LLM Spend & Token-Spike Circuit Breaker Kit",
-    "at": "2026-12-28T17:26:32Z"
    }
   ],
   "Vesper": [
@@ -250,7 +250,7 @@
  },
  "totals": {
   "Puck": 1949,
-  "Forge": 2240,
+  "Forge": 2241,
   "Vesper": 1932,
   "Lexicon": 1920,
   "Ultron": 1538,
@@ -263,7 +263,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-29T00:08:41Z",
+ "last_activity": "2026-12-29T00:41:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
