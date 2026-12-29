@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T13:29:15.957847Z",
+ "generated_at": "2026-12-29T13:44:24.524287Z",
  "metrics": {
   "leads_total": 25447,
   "leads_today": 47,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Pack",
+   "at": "2026-12-29T13:37:49Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Pack",
+   "at": "2026-12-29T13:34:58Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -34,12 +46,6 @@
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
    "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
    "at": "2026-12-29T10:18:53Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Incident Response Playbook: M\u2026",
-   "text": "Filed invention: AI Incident Response Playbook: Millisecond Spend\u2011Cap Abort Demo",
-   "at": "2026-12-29T09:46:05Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -159,16 +165,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Incident Response Playbook Pack",
+    "at": "2026-12-29T13:34:58Z"
+   },
+   {
     "title": "AI Incident Response Playbook: Millisecond Spend\u2011Cap Abort\u2026",
     "at": "2026-12-29T09:46:05Z"
    },
    {
     "title": "AI Agent Spend Governance Dashboard",
     "at": "2026-12-28T21:47:21Z"
-   },
-   {
-    "title": "EU AI Act Agent Risk Scoring Rubric",
-    "at": "2026-12-28T17:59:47Z"
    }
   ],
   "Stage": [
@@ -201,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Incident Response Playbook Pack",
+    "at": "2026-12-29T13:37:49Z"
+   },
+   {
     "title": "Token-Leak Pricing & Capping Dashboard",
     "at": "2026-12-29T00:08:41Z"
    },
    {
     "title": "LLM Token Leak & Financial Exposure Calculator",
     "at": "2026-12-28T15:05:11Z"
-   },
-   {
-    "title": "CTO AI Cost-Control & Hard-Stop Playbook",
-    "at": "2026-12-28T14:24:27Z"
    }
   ],
   "Dork Scouts": [
@@ -263,15 +269,15 @@
   "Lexicon": 1920,
   "Ultron": 1539,
   "Reel": 2092,
-  "Cut": 1912,
+  "Cut": 1913,
   "Stage": 1900,
   "Sieve": 2077,
-  "Angle": 1553,
+  "Angle": 1554,
   "Dork Scouts": 23374,
   "Jarvis": 1316,
   "Google Geek Crew": 1633
  },
- "last_activity": "2026-12-29T13:18:38.456Z",
+ "last_activity": "2026-12-29T13:37:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
