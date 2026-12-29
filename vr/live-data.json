@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T11:25:25.638528Z",
+ "generated_at": "2026-12-29T11:40:32.614536Z",
  "metrics": {
-  "leads_total": 25434,
-  "leads_today": 34,
+  "leads_total": 25447,
+  "leads_today": 47,
   "ideas_built": 468,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
+   "at": "2026-12-29T11:39:02Z"
+  },
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Weisenberger Dental",
+   "text": "Filed lead: Weisenberger Dental",
+   "at": "2026-12-29T11:27:04Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-29T09:06:50Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend Breach Incident R\u2026",
-   "text": "Filed invention: AI Agent Spend Breach Incident Response Kit",
-   "at": "2026-12-29T08:21:47Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
@@ -58,12 +64,6 @@
    "label": "Filed: The Ledger Sentinel",
    "text": "Filed invention: The Ledger Sentinel",
    "at": "2026-12-29T05:33:21Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Walden Design",
-   "text": "Filed lead: Walden Design",
-   "at": "2026-12-29T05:28:06Z"
   },
   {
    "bot": "ChatGPT",
@@ -193,16 +193,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Article 14 Audit Trail Generator",
+    "at": "2026-12-29T11:39:02Z"
+   },
+   {
     "title": "AI Agent Spend Breach Incident Response Kit",
     "at": "2026-12-29T08:21:47Z"
    },
    {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-28T21:39:02Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook",
-    "at": "2026-12-28T20:42:16Z"
    }
   ],
   "Angle": [
@@ -221,16 +221,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Central Mississippi Oral & Maxillofacial Surgery",
-    "at": "2026-12-29T05:28:06Z"
+    "title": "Lead: Wabash Valley Septic and Drain",
+    "at": "2026-12-29T11:27:04Z"
    },
    {
-    "title": "Lead: Cougill Roofing",
-    "at": "2026-12-29T05:28:06Z"
+    "title": "Lead: BlueRed Restoration",
+    "at": "2026-12-29T11:27:04Z"
    },
    {
-    "title": "Lead: Brayton & Team at eXp Realty",
-    "at": "2026-12-29T05:28:06Z"
+    "title": "Lead: Wes-Tech Services LLC",
+    "at": "2026-12-29T11:27:04Z"
    }
   ],
   "Jarvis": [
@@ -271,13 +271,13 @@
   "Reel": 2092,
   "Cut": 1912,
   "Stage": 1900,
-  "Sieve": 2076,
+  "Sieve": 2077,
   "Angle": 1553,
-  "Dork Scouts": 23361,
+  "Dork Scouts": 23374,
   "Jarvis": 1316,
   "Google Geek Crew": 1633
  },
- "last_activity": "2026-12-29T10:18:53Z",
+ "last_activity": "2026-12-29T11:39:02Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
