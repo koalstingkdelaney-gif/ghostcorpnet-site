@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T18:31:18.148071Z",
+ "generated_at": "2026-12-29T18:45:40.824653Z",
  "metrics": {
   "leads_total": 25462,
   "leads_today": 62,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: Immutable Audit Trail Generator\u2026",
+   "text": "Filed invention: Immutable Audit Trail Generator for EU AI Act Article\u202f14",
+   "at": "2026-12-29T18:34:55Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Immutable Audit Trail Generator\u2026",
+   "text": "Filed invention: Immutable Audit Trail Generator for EU AI Act Article 14",
+   "at": "2026-12-29T18:32:29Z"
+  },
+  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Invigorate Spa",
    "text": "Filed lead: Invigorate Spa",
    "at": "2026-12-29T17:26:24Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook for LLM Ops",
-   "at": "2026-12-29T16:31:05Z"
   },
   {
    "bot": "Cut",
@@ -34,12 +40,6 @@
    "label": "Filed: Agent Audit Trail Kit",
    "text": "Filed invention: Agent Audit Trail Kit",
    "at": "2026-12-29T14:51:41Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Audit Trail Whisperer: Real\u2011Time\u2026",
-   "text": "Filed invention: Audit Trail Whisperer: Real\u2011Time Incident Response Playbook",
-   "at": "2026-12-29T14:48:08Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -81,19 +81,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Immutable Audit Trail Generator for EU AI Act Article 14",
+    "at": "2026-12-29T18:32:29Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook for LLM Ops",
     "at": "2026-12-29T16:31:05Z"
    },
    {
     "title": "EU AI Act Article 14 Audit Trail Generator",
     "at": "2026-12-29T10:18:53Z"
-   },
-   {
-    "title": "Agent Kill-Switch & Token Burn Auditor",
-    "at": "2026-12-28T18:31:44Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Immutable Audit Trail Generator for EU AI Act Article 14",
+    "at": "2026-12-29T18:34:55Z"
+   },
    {
     "title": "Audit Trail Whisperer: Real\u2011Time Incident Response Playbook",
     "at": "2026-12-29T14:48:08Z"
@@ -101,10 +105,6 @@
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-29T09:06:50Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook",
-    "at": "2026-12-29T01:38:47Z"
    }
   ],
   "Vesper": [
@@ -263,8 +263,8 @@
   ]
  },
  "totals": {
-  "Puck": 1951,
-  "Forge": 2244,
+  "Puck": 1952,
+  "Forge": 2245,
   "Vesper": 1934,
   "Lexicon": 1920,
   "Ultron": 1539,
@@ -277,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T17:26:24Z",
+ "last_activity": "2026-12-29T18:34:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
