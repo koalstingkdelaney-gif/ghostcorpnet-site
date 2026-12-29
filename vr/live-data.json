@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T10:04:30.058114Z",
+ "generated_at": "2026-12-29T10:19:36.554583Z",
  "metrics": {
-  "leads_total": 25418,
-  "leads_today": 18,
+  "leads_total": 25424,
+  "leads_today": 24,
   "ideas_built": 468,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 14 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Audit Trail Generator",
+   "at": "2026-12-29T10:18:53Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Incident Response Playbook: M\u2026",
@@ -75,16 +81,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 14 Audit Trail Generator",
+    "at": "2026-12-29T10:18:53Z"
+   },
+   {
     "title": "Agent Kill-Switch & Token Burn Auditor",
     "at": "2026-12-28T18:31:44Z"
    },
    {
     "title": "Autonomous AI Agent Sandbox Jailbreak & Prompt Injection Au\u2026",
     "at": "2026-12-28T17:25:52Z"
-   },
-   {
-    "title": "LLM Agent Spend Tracker & Alert Kit",
-    "at": "2026-12-28T15:35:17Z"
    }
   ],
   "Forge": [
@@ -257,7 +263,7 @@
   ]
  },
  "totals": {
-  "Puck": 1949,
+  "Puck": 1950,
   "Forge": 2243,
   "Vesper": 1934,
   "Lexicon": 1920,
@@ -271,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1633
  },
- "last_activity": "2026-12-29T09:46:05Z",
+ "last_activity": "2026-12-29T10:18:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
