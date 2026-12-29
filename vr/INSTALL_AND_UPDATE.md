@@ -31,3 +31,15 @@ The service worker precaches the local VR pages and icon and caches same-origin 
 ## Deployment verification
 
 A Git commit is not proof of deployment. Confirm the Pages workflow succeeded, open the deployed manifest and service worker over HTTPS, then test the updated experience on the actual Quest headset. Confirm WebXR entry, controller inputs, comfort, rendering performance, service-worker update, and offline shell behavior.
+
+
+## Android client
+
+The native Android source now lives in `android-app/` in this same repository.
+It wraps the existing `vr/` experience using Capacitor; it is not a replacement
+for the Quest WebXR client. See [android-app/README.md](../android-app/README.md)
+for prerequisites, build output, signing boundaries and current limitations.
+
+A GitHub Actions workflow builds a debug APK when Android or VR source changes.
+A successful workflow artifact is the first installable test candidate; it is
+not a signed production release and still needs installation and device testing.

@@ -1,0 +1,67 @@
+name: GhostCorp Android client
+
+on:
+  push:
+    branches: [main, feat/ghostcorp-android-client]
+    paths:
+      - 'android-app/**'
+      - 'vr/**'
+      - '.github/workflows/android-client.yml'
+  pull_request:
+    paths:
+      - 'android-app/**'
+      - 'vr/**'
+      - '.github/workflows/android-client.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-debug-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.2.1'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-34 build-tools;34.0.0'
+
+      - name: Install JavaScript dependencies
+        working-directory: android-app
+        run: npm install --no-audit --no-fund
+
+      - name: Generate Capacitor Android project files
+        working-directory: android-app
+        run: npx cap sync android
+
+      - name: Build debug APK
+        working-directory: android-app/android
+        run: |
+          gradle --no-daemon assembleDebug
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: ghostcorp-android-debug
+          path: android-app/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
