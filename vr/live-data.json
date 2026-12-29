@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T23:54:16.316283Z",
+ "generated_at": "2026-12-29T00:09:25.554629Z",
  "metrics": {
   "leads_total": 25397,
-  "leads_today": 75,
+  "leads_today": 0,
   "ideas_built": 467,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1633
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Token-Leak Pricing & Capping Das\u2026",
+   "text": "Filed invention: Token-Leak Pricing & Capping Dashboard",
+   "at": "2026-12-29T00:08:41Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Perfection Heating, Air Con\u2026",
@@ -70,18 +76,6 @@
    "label": "Filed: EU AI Act Agent Audit-Trail Gene\u2026",
    "text": "Filed invention: EU AI Act Agent Audit-Trail Generator",
    "at": "2026-12-28T17:26:24Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: LLM Token Leak & Financial Expos\u2026",
-   "text": "Filed invention: LLM Token Leak & Financial Exposure Calculator",
-   "at": "2026-12-28T15:05:11Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261228-033",
-   "text": "Filed lead brief LD-20261228-033",
-   "at": "2026-12-28T14:20:30.623695Z"
   }
  ],
  "outputs": {
@@ -213,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "Token-Leak Pricing & Capping Dashboard",
+    "at": "2026-12-29T00:08:41Z"
+   },
+   {
     "title": "LLM Token Leak & Financial Exposure Calculator",
     "at": "2026-12-28T15:05:11Z"
    },
    {
     "title": "CTO AI Cost-Control & Hard-Stop Playbook",
     "at": "2026-12-28T14:24:27Z"
-   },
-   {
-    "title": "AI Agent Token-Leak & Spend Exposure Calculator",
-    "at": "2026-12-28T13:22:36Z"
    }
   ],
   "Dork Scouts": [
@@ -252,20 +246,6 @@
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
    }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261228-033",
-    "at": "2026-12-28T14:20:30.623695Z"
-   },
-   {
-    "title": "Brief LD-20261228-032",
-    "at": "2026-12-28T14:20:30.623695Z"
-   },
-   {
-    "title": "Brief LD-20261228-031",
-    "at": "2026-12-28T14:20:30.623695Z"
-   }
   ]
  },
  "totals": {
@@ -278,12 +258,12 @@
   "Cut": 1911,
   "Stage": 1899,
   "Sieve": 2075,
-  "Angle": 1552,
+  "Angle": 1553,
   "Dork Scouts": 23349,
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-28T23:27:40Z",
+ "last_activity": "2026-12-29T00:08:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
