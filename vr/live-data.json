@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T01:29:58.294992Z",
+ "generated_at": "2026-12-29T01:45:06.171564Z",
  "metrics": {
   "leads_total": 25397,
   "leads_today": 0,
@@ -12,10 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-29T01:39:18Z"
+  },
+  {
    "bot": "Forge",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook",
-   "at": "2026-12-29T00:41:10Z"
+   "at": "2026-12-29T01:38:47Z"
   },
   {
    "bot": "Angle",
@@ -60,12 +66,6 @@
    "at": "2026-12-28T21:01:59Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Agent Incident Forensics Kit: Po\u2026",
-   "text": "Filed invention: Agent Incident Forensics Kit: Post-Mortem Templates & Legal Evidence Retriever",
-   "at": "2026-12-28T18:33:10Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: Agent Kill-Switch & Token Burn A\u2026",
    "text": "Filed invention: Agent Kill-Switch & Token Burn Auditor",
@@ -96,18 +96,22 @@
   "Forge": [
    {
     "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-29T01:38:47Z"
+   },
+   {
+    "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-29T00:41:10Z"
    },
    {
     "title": "EU AI Act Compliance Checklist",
     "at": "2026-12-28T19:29:38Z"
-   },
-   {
-    "title": "EU AI Act Agent-Compliance Audit Kit",
-    "at": "2026-12-28T18:32:47Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-29T01:39:18Z"
+   },
    {
     "title": "Agent Incident Forensics Kit: Post-Mortem Templates & Legal\u2026",
     "at": "2026-12-28T18:33:10Z"
@@ -115,10 +119,6 @@
    {
     "title": "LLM API Token Exfiltration Audit Toolkit",
     "at": "2026-12-28T16:38:08Z"
-   },
-   {
-    "title": "EU AI Act Compliance & Agent Audit-Trail Kit",
-    "at": "2026-12-28T15:35:41Z"
    }
   ],
   "Lexicon": [
@@ -250,8 +250,8 @@
  },
  "totals": {
   "Puck": 1949,
-  "Forge": 2241,
-  "Vesper": 1932,
+  "Forge": 2242,
+  "Vesper": 1933,
   "Lexicon": 1920,
   "Ultron": 1538,
   "Reel": 2092,
@@ -263,7 +263,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1616
  },
- "last_activity": "2026-12-29T00:41:10Z",
+ "last_activity": "2026-12-29T01:39:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
