@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T13:16:16Z",
+ "generated_at": "2026-12-30T13:16:18Z",
  "stats": {
   "money_made_usd": 0.0,
   "orders": 0,
   "sales_today_usd": 0.0,
   "orders_today": 0,
   "free_downloads": 2,
-  "as_of": "2026-12-29T13:16:16Z",
+  "as_of": "2026-12-30T13:16:18Z",
   "source": "Verified sales ledger + Gumroad sales check"
  },
  "bots": [
@@ -174,6 +174,11 @@
    "name": "Catalog Builder (hive)",
    "job": "Keep the public site catalog in sync with the live Gumroad catalog after every publish: covers, product grid, product pages, sitemap.",
    "schedule": "On demand · hive"
+  },
+  {
+   "name": "ChatGPT work partner — bridge loop",
+   "job": "ChatGPT work partner — bridge loop",
+   "schedule": "Every 4 hr"
   },
   {
    "name": "Checklist Designer (hive)",
