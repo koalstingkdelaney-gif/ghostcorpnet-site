@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T03:53:43.768072Z",
+ "generated_at": "2026-12-30T04:08:50.366273Z",
  "metrics": {
   "leads_total": 25475,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
+   "at": "2026-12-30T03:55:45Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit & Remediation Suite",
+   "at": "2026-12-30T03:55:43Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
+   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
+   "at": "2026-12-30T03:55:29Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent Drift Compliance\u2026",
+   "text": "Filed invention: EU AI Act Agent Drift Compliance Monitor",
+   "at": "2026-12-30T03:55:20Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Transparency Log-Gener\u2026",
+   "text": "Filed invention: EU AI Act Transparency Log-Generator",
+   "at": "2026-12-30T03:55:16Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
@@ -30,40 +60,10 @@
    "at": "2026-12-30T03:25:00Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Agent Drift Compliance\u2026",
-   "text": "Filed invention: EU AI Act Agent Drift Compliance Kit",
-   "at": "2026-12-30T03:15:36Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Risk Profiler",
-   "text": "Filed invention: EU AI Act Risk Profiler",
-   "at": "2026-12-30T03:15:32Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-to-Audit EU AI Act Complia\u2026",
    "text": "Filed invention: Agent-to-Audit EU AI Act Compliance CLI",
    "at": "2026-12-30T03:15:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Agent Drift Monitor",
-   "text": "Filed invention: EU AI Act Agent Drift Monitor",
-   "at": "2026-12-30T03:15:24Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Enterprise AI Agent Governance &\u2026",
-   "text": "Filed invention: Enterprise AI Agent Governance & Compliance Audit Kit",
-   "at": "2026-12-30T02:14:05Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-to-Human Escalation Thresh\u2026",
-   "text": "Filed invention: Agent-to-Human Escalation Threshold Policy Kit",
-   "at": "2026-12-30T02:14:00Z"
   },
   {
    "bot": "Ultron",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Transparency Log-Generator",
+    "at": "2026-12-30T03:55:16Z"
+   },
+   {
     "title": "Agent-to-Human Escalation Threshold Policy Kit",
     "at": "2026-12-30T02:14:00Z"
    },
    {
     "title": "Autonomous AI Agent Permission Audit Script",
     "at": "2026-12-30T01:13:01Z"
-   },
-   {
-    "title": "Agent Permission Boundary Stress-Test Suite",
-    "at": "2026-12-29T23:57:20Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
+    "at": "2026-12-30T03:55:29Z"
+   },
    {
     "title": "EU AI Act Agent Drift Monitor",
     "at": "2026-12-30T03:15:24Z"
@@ -107,10 +111,6 @@
    {
     "title": "Agent-to-Human Escalation Threshold Policy Kit",
     "at": "2026-12-30T02:14:13Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission Audit Script",
-    "at": "2026-12-30T01:13:10Z"
    }
   ],
   "Vesper": [
@@ -129,16 +129,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Agent Drift Compliance Monitor",
+    "at": "2026-12-30T03:55:20Z"
+   },
+   {
     "title": "Enterprise AI Agent Governance & Compliance Audit Kit",
     "at": "2026-12-30T02:14:05Z"
    },
    {
     "title": "EU AI Act Compliance Readiness Workbook",
     "at": "2026-12-30T01:13:04Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit-Trail Generator",
-    "at": "2026-12-28T17:26:24Z"
    }
   ],
   "Ultron": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Agent Audit & Remediation Suite",
+    "at": "2026-12-30T03:55:43Z"
+   },
+   {
     "title": "EU AI Act Risk Profiler",
     "at": "2026-12-30T03:15:32Z"
    },
    {
     "title": "EU AI Act Compliance Readiness Kit for Agent Deployments",
     "at": "2026-12-30T02:14:27Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission Audit Script",
-    "at": "2026-12-30T01:13:18Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
+    "at": "2026-12-30T03:55:45Z"
+   },
    {
     "title": "EU AI Act Agent Drift Compliance Kit",
     "at": "2026-12-30T03:15:36Z"
@@ -205,10 +209,6 @@
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Pa\u2026",
     "at": "2026-12-30T02:14:29Z"
-   },
-   {
-    "title": "EU AI Act Agent Deployment Risk Register & Scoring Template",
-    "at": "2026-12-30T01:13:22Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1955,
-  "Forge": 2248,
+  "Puck": 1956,
+  "Forge": 2249,
   "Vesper": 1936,
-  "Lexicon": 1922,
+  "Lexicon": 1923,
   "Ultron": 1540,
   "Reel": 2097,
   "Cut": 1916,
-  "Stage": 1905,
-  "Sieve": 2082,
+  "Stage": 1906,
+  "Sieve": 2083,
   "Angle": 1558,
   "Dork Scouts": 23396,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-30T03:25:11Z",
+ "last_activity": "2026-12-30T03:55:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
