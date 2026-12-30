@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T23:12:54.204018Z",
+ "generated_at": "2026-12-30T23:28:02.208081Z",
  "metrics": {
-  "leads_total": 25537,
-  "leads_today": 62,
+  "leads_total": 25549,
+  "leads_today": 74,
   "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: White Rock Contracting LLC",
+   "text": "Filed lead: White Rock Contracting LLC",
+   "at": "2026-12-30T23:26:44Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Incident Response & Com\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend Incident Post-Mor\u2026",
    "text": "Filed invention: AI Agent Spend Incident Post-Mortem Kit ($149)",
    "at": "2026-12-30T18:59:38Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: MB Outdoors",
-   "text": "Filed lead: MB Outdoors",
-   "at": "2026-12-30T17:27:22Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -221,16 +221,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Clean Edge Lawn Care LLC",
-    "at": "2026-12-30T17:27:22Z"
+    "title": "Lead: Mulberry Roofing",
+    "at": "2026-12-30T23:26:44Z"
    },
    {
-    "title": "Lead: Fadley's Landscaping",
-    "at": "2026-12-30T17:27:22Z"
+    "title": "Lead: Custom Fence & Roofing LLC",
+    "at": "2026-12-30T23:26:44Z"
    },
    {
-    "title": "Lead: Toledo Lawns",
-    "at": "2026-12-30T17:27:22Z"
+    "title": "Lead: BZV Roofing",
+    "at": "2026-12-30T23:26:44Z"
    }
   ],
   "Jarvis": [
@@ -273,11 +273,11 @@
   "Stage": 1922,
   "Sieve": 2097,
   "Angle": 1576,
-  "Dork Scouts": 23429,
+  "Dork Scouts": 23441,
   "Jarvis": 1316,
   "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T22:13:00Z",
+ "last_activity": "2026-12-30T23:26:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
