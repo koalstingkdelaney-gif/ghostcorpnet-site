@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T04:54:17.875103Z",
+ "generated_at": "2026-12-30T05:09:27.893781Z",
  "metrics": {
   "leads_total": 25481,
   "leads_today": 6,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-30T05:08:36.942Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Incident Response & Recove\u2026",
+   "text": "Filed invention: Agent Incident Response & Recovery Playbook ($199)",
+   "at": "2026-12-30T04:56:50Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Risk Assessment Calcul\u2026",
+   "text": "Filed invention: EU AI Act Risk Assessment Calculator",
+   "at": "2026-12-30T04:56:35Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Transparency & Audit L\u2026",
+   "text": "Filed invention: EU AI Act Transparency & Audit Log Generator ($299)",
+   "at": "2026-12-30T04:56:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent Spend & Regulatory Boundar\u2026",
+   "text": "Filed invention: Agent Spend & Regulatory Boundary Playbook ($149)",
+   "at": "2026-12-30T04:56:28Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
@@ -36,46 +66,16 @@
    "at": "2026-12-30T03:55:45Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit & Remediation Suite",
-   "at": "2026-12-30T03:55:43Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
-   "at": "2026-12-30T03:55:29Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Drift Compliance\u2026",
-   "text": "Filed invention: EU AI Act Agent Drift Compliance Monitor",
-   "at": "2026-12-30T03:55:20Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: EU AI Act Transparency Log-Gener\u2026",
    "text": "Filed invention: EU AI Act Transparency Log-Generator",
    "at": "2026-12-30T03:55:16Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: Agent-to-Audit EU AI Act Complia\u2026",
-   "text": "Filed invention: Agent-to-Audit EU AI Act Compliance CLI",
-   "at": "2026-12-30T03:15:27Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous API Drift Sentinel",
    "text": "Filed invention: Autonomous API Drift Sentinel",
    "at": "2026-12-30T01:12:57Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-30T01:05:42.307Z"
   },
   {
    "bot": "Dork Scouts",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Transparency & Audit Log Generator ($299)",
+    "at": "2026-12-30T04:56:33Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
     "at": "2026-12-30T03:55:29Z"
    },
    {
     "title": "EU AI Act Agent Drift Monitor",
     "at": "2026-12-30T03:15:24Z"
-   },
-   {
-    "title": "Agent-to-Human Escalation Threshold Policy Kit",
-    "at": "2026-12-30T02:14:13Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Risk Assessment Calculator",
+    "at": "2026-12-30T04:56:35Z"
+   },
    {
     "title": "Agent-to-Audit EU AI Act Compliance CLI",
     "at": "2026-12-30T03:15:27Z"
@@ -121,13 +125,13 @@
    {
     "title": "Agent Governance Risk Assessment Template",
     "at": "2026-12-30T01:13:12Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-29T08:20:39Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Agent Spend & Regulatory Boundary Playbook ($149)",
+    "at": "2026-12-30T04:56:28Z"
+   },
    {
     "title": "EU AI Act Agent Drift Compliance Monitor",
     "at": "2026-12-30T03:55:20Z"
@@ -135,10 +139,6 @@
    {
     "title": "Enterprise AI Agent Governance & Compliance Audit Kit",
     "at": "2026-12-30T02:14:05Z"
-   },
-   {
-    "title": "EU AI Act Compliance Readiness Workbook",
-    "at": "2026-12-30T01:13:04Z"
    }
   ],
   "Ultron": [
@@ -185,16 +185,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent Incident Response & Recovery Playbook ($199)",
+    "at": "2026-12-30T04:56:50Z"
+   },
+   {
     "title": "EU AI Act Agent Audit & Remediation Suite",
     "at": "2026-12-30T03:55:43Z"
    },
    {
     "title": "EU AI Act Risk Profiler",
     "at": "2026-12-30T03:15:32Z"
-   },
-   {
-    "title": "EU AI Act Compliance Readiness Kit for Agent Deployments",
-    "at": "2026-12-30T02:14:27Z"
    }
   ],
   "Sieve": [
@@ -256,20 +256,20 @@
  },
  "totals": {
   "Puck": 1956,
-  "Forge": 2249,
-  "Vesper": 1936,
-  "Lexicon": 1923,
+  "Forge": 2250,
+  "Vesper": 1937,
+  "Lexicon": 1924,
   "Ultron": 1540,
   "Reel": 2098,
   "Cut": 1917,
-  "Stage": 1906,
+  "Stage": 1907,
   "Sieve": 2083,
   "Angle": 1559,
   "Dork Scouts": 23396,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-30T04:26:20Z",
+ "last_activity": "2026-12-30T05:08:36.942Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
