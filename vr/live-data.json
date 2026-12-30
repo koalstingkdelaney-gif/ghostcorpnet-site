@@ -1,16 +1,40 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T03:13:02.264082Z",
+ "generated_at": "2026-12-30T03:23:27.024805Z",
  "metrics": {
   "leads_total": 25475,
   "leads_today": 0,
-  "ideas_built": 473,
+  "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Drift Compliance\u2026",
+   "text": "Filed invention: EU AI Act Agent Drift Compliance Kit",
+   "at": "2026-12-30T03:15:36Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Risk Profiler",
+   "text": "Filed invention: EU AI Act Risk Profiler",
+   "at": "2026-12-30T03:15:32Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent-to-Audit EU AI Act Complia\u2026",
+   "text": "Filed invention: Agent-to-Audit EU AI Act Compliance CLI",
+   "at": "2026-12-30T03:15:27Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent Drift Monitor",
+   "text": "Filed invention: EU AI Act Agent Drift Monitor",
+   "at": "2026-12-30T03:15:24Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Agent-to-Audit EU AI Act Complia\u2026",
@@ -30,24 +54,6 @@
    "at": "2026-12-30T02:44:57Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Incident Res\u2026",
-   "text": "Filed invention: Autonomous AI Agent Incident Response Playbook & Runbook Pack",
-   "at": "2026-12-30T02:14:29Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Compliance Readiness K\u2026",
-   "text": "Filed invention: EU AI Act Compliance Readiness Kit for Agent Deployments",
-   "at": "2026-12-30T02:14:27Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-to-Human Escalation Thresh\u2026",
-   "text": "Filed invention: Agent-to-Human Escalation Threshold Policy Kit",
-   "at": "2026-12-30T02:14:13Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: Enterprise AI Agent Governance &\u2026",
    "text": "Filed invention: Enterprise AI Agent Governance & Compliance Audit Kit",
@@ -58,12 +64,6 @@
    "label": "Filed: Agent-to-Human Escalation Thresh\u2026",
    "text": "Filed invention: Agent-to-Human Escalation Threshold Policy Kit",
    "at": "2026-12-30T02:14:00Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Governance Risk Assessment\u2026",
-   "text": "Filed invention: Agent Governance Risk Assessment Template",
-   "at": "2026-12-30T01:13:12Z"
   },
   {
    "bot": "Ultron",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Agent Drift Monitor",
+    "at": "2026-12-30T03:15:24Z"
+   },
+   {
     "title": "Agent-to-Human Escalation Threshold Policy Kit",
     "at": "2026-12-30T02:14:13Z"
    },
    {
     "title": "Autonomous AI Agent Permission Audit Script",
     "at": "2026-12-30T01:13:10Z"
-   },
-   {
-    "title": "Immutable Audit Trail Generator for EU AI Act Article 14",
-    "at": "2026-12-29T18:34:55Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent-to-Audit EU AI Act Compliance CLI",
+    "at": "2026-12-30T03:15:27Z"
+   },
    {
     "title": "Agent Governance Risk Assessment Template",
     "at": "2026-12-30T01:13:12Z"
@@ -121,10 +125,6 @@
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-29T08:20:39Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook",
-    "at": "2026-12-29T01:39:18Z"
    }
   ],
   "Lexicon": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Risk Profiler",
+    "at": "2026-12-30T03:15:32Z"
+   },
+   {
     "title": "EU AI Act Compliance Readiness Kit for Agent Deployments",
     "at": "2026-12-30T02:14:27Z"
    },
    {
     "title": "Autonomous AI Agent Permission Audit Script",
     "at": "2026-12-30T01:13:18Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Bundle",
-    "at": "2026-12-29T22:48:23Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Agent Drift Compliance Kit",
+    "at": "2026-12-30T03:15:36Z"
+   },
    {
     "title": "Autonomous AI Agent Incident Response Playbook & Runbook Pa\u2026",
     "at": "2026-12-30T02:14:29Z"
@@ -205,10 +209,6 @@
    {
     "title": "EU AI Act Agent Deployment Risk Register & Scoring Template",
     "at": "2026-12-30T01:13:22Z"
-   },
-   {
-    "title": "EU AI Act High-Risk System Audit Template Pack",
-    "at": "2026-12-29T21:33:13Z"
    }
   ],
   "Angle": [
@@ -256,20 +256,20 @@
  },
  "totals": {
   "Puck": 1955,
-  "Forge": 2247,
-  "Vesper": 1935,
+  "Forge": 2248,
+  "Vesper": 1936,
   "Lexicon": 1922,
   "Ultron": 1540,
   "Reel": 2096,
   "Cut": 1915,
-  "Stage": 1904,
-  "Sieve": 2081,
+  "Stage": 1905,
+  "Sieve": 2082,
   "Angle": 1557,
   "Dork Scouts": 23396,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-30T02:45:06Z",
+ "last_activity": "2026-12-30T03:15:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
