@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T05:43:38.627434Z",
+ "generated_at": "2026-12-30T05:58:45.015719Z",
  "metrics": {
   "leads_total": 25491,
   "leads_today": 16,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Cost-Cap Python\u2026",
+   "text": "Filed invention: Autonomous Agent Cost-Cap Python Middleware ($199)",
+   "at": "2026-12-30T05:45:33Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Autonomous Agent Audit\u2026",
+   "text": "Filed invention: EU AI Act Autonomous Agent Audit Kit ($199)",
+   "at": "2026-12-30T05:45:22Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent Latency & Compliance Profi\u2026",
+   "text": "Filed invention: Agent Latency & Compliance Profiler ($199)",
+   "at": "2026-12-30T05:45:17Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent Transparency Log\u2026",
+   "text": "Filed invention: EU AI Act Agent Transparency Log-Generator ($299)",
+   "at": "2026-12-30T05:45:11Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent \"Kill-Switch\" C\u2026",
+   "text": "Filed invention: Autonomous Agent \"Kill-Switch\" Circuit Breaker Library ($249)",
+   "at": "2026-12-30T05:45:08Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Knot Just Decks",
@@ -48,36 +78,6 @@
    "at": "2026-12-30T04:56:50Z"
   },
   {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Risk Assessment Calcul\u2026",
-   "text": "Filed invention: EU AI Act Risk Assessment Calculator",
-   "at": "2026-12-30T04:56:35Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Transparency & Audit L\u2026",
-   "text": "Filed invention: EU AI Act Transparency & Audit Log Generator ($299)",
-   "at": "2026-12-30T04:56:33Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Agent Spend & Regulatory Boundar\u2026",
-   "text": "Filed invention: Agent Spend & Regulatory Boundary Playbook ($149)",
-   "at": "2026-12-30T04:56:28Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
-   "text": "Filed invention: Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
-   "at": "2026-12-30T03:55:45Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Transparency Log-Gener\u2026",
-   "text": "Filed invention: EU AI Act Transparency Log-Generator",
-   "at": "2026-12-30T03:55:16Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: Autonomous API Drift Sentinel",
    "text": "Filed invention: Autonomous API Drift Sentinel",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent \"Kill-Switch\" Circuit Breaker Library ($24\u2026",
+    "at": "2026-12-30T05:45:08Z"
+   },
+   {
     "title": "EU AI Act Transparency Log-Generator",
     "at": "2026-12-30T03:55:16Z"
    },
    {
     "title": "Agent-to-Human Escalation Threshold Policy Kit",
     "at": "2026-12-30T02:14:00Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission Audit Script",
-    "at": "2026-12-30T01:13:01Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent Latency & Compliance Profiler ($199)",
+    "at": "2026-12-30T05:45:17Z"
+   },
    {
     "title": "EU AI Act Transparency & Audit Log Generator ($299)",
     "at": "2026-12-30T04:56:33Z"
@@ -107,13 +111,13 @@
    {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
     "at": "2026-12-30T03:55:29Z"
-   },
-   {
-    "title": "EU AI Act Agent Drift Monitor",
-    "at": "2026-12-30T03:15:24Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Autonomous Agent Audit Kit ($199)",
+    "at": "2026-12-30T05:45:22Z"
+   },
    {
     "title": "EU AI Act Risk Assessment Calculator",
     "at": "2026-12-30T04:56:35Z"
@@ -121,13 +125,13 @@
    {
     "title": "Agent-to-Audit EU AI Act Compliance CLI",
     "at": "2026-12-30T03:15:27Z"
-   },
-   {
-    "title": "Agent Governance Risk Assessment Template",
-    "at": "2026-12-30T01:13:12Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Agent Transparency Log-Generator ($299)",
+    "at": "2026-12-30T05:45:11Z"
+   },
    {
     "title": "Agent Spend & Regulatory Boundary Playbook ($149)",
     "at": "2026-12-30T04:56:28Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Agent Drift Compliance Monitor",
     "at": "2026-12-30T03:55:20Z"
-   },
-   {
-    "title": "Enterprise AI Agent Governance & Compliance Audit Kit",
-    "at": "2026-12-30T02:14:05Z"
    }
   ],
   "Ultron": [
@@ -199,16 +199,16 @@
   ],
   "Sieve": [
    {
+    "title": "Autonomous Agent Cost-Cap Python Middleware ($199)",
+    "at": "2026-12-30T05:45:33Z"
+   },
+   {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
     "at": "2026-12-30T03:55:45Z"
    },
    {
     "title": "EU AI Act Agent Drift Compliance Kit",
     "at": "2026-12-30T03:15:36Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response Playbook & Runbook Pa\u2026",
-    "at": "2026-12-30T02:14:29Z"
    }
   ],
   "Angle": [
@@ -255,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1956,
-  "Forge": 2250,
-  "Vesper": 1937,
-  "Lexicon": 1924,
+  "Puck": 1957,
+  "Forge": 2251,
+  "Vesper": 1938,
+  "Lexicon": 1925,
   "Ultron": 1540,
   "Reel": 2099,
   "Cut": 1918,
   "Stage": 1907,
-  "Sieve": 2083,
+  "Sieve": 2084,
   "Angle": 1560,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-30T05:26:22Z",
+ "last_activity": "2026-12-30T05:45:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
