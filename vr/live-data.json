@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T14:06:35.109367Z",
+ "generated_at": "2026-12-30T14:21:43.504457Z",
  "metrics": {
   "leads_total": 25517,
   "leads_today": 42,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261230-028",
+   "text": "Filed lead brief LD-20261230-028",
+   "at": "2026-12-30T14:19:11.046459Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Audit & Complia\u2026",
@@ -76,12 +82,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-30T10:05:13.010Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261230-017",
-   "text": "Filed lead brief LD-20261230-017",
-   "at": "2026-12-30T06:08:10.470365Z"
   }
  ],
  "outputs": {
@@ -255,16 +255,16 @@
   ],
   "Google Geek Crew": [
    {
-    "title": "Brief LD-20261230-017",
-    "at": "2026-12-30T06:08:10.470365Z"
+    "title": "Brief LD-20261230-028",
+    "at": "2026-12-30T14:19:11.046459Z"
    },
    {
-    "title": "Brief LD-20261230-016",
-    "at": "2026-12-30T06:08:10.470365Z"
+    "title": "Brief LD-20261230-027",
+    "at": "2026-12-30T14:19:11.046459Z"
    },
    {
-    "title": "Brief LD-20261230-015",
-    "at": "2026-12-30T06:08:10.470365Z"
+    "title": "Brief LD-20261230-026",
+    "at": "2026-12-30T14:19:11.046459Z"
    }
   ]
  },
@@ -281,9 +281,9 @@
   "Angle": 1569,
   "Dork Scouts": 23418,
   "Jarvis": 1316,
-  "Google Geek Crew": 1667
+  "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T13:53:20Z",
+ "last_activity": "2026-12-30T14:19:11.046459Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
