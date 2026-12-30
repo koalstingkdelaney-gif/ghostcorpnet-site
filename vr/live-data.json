@@ -1,16 +1,58 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T01:11:50.220832Z",
+ "generated_at": "2026-12-30T01:26:56.705392Z",
  "metrics": {
   "leads_total": 25475,
   "leads_today": 0,
-  "ideas_built": 469,
+  "ideas_built": 470,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Agent Deployment Risk\u2026",
+   "text": "Filed invention: EU AI Act Agent Deployment Risk Register & Scoring Template",
+   "at": "2026-12-30T01:13:22Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous AI Agent Permission A\u2026",
+   "text": "Filed invention: Autonomous AI Agent Permission Audit Script",
+   "at": "2026-12-30T01:13:18Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Governance Risk Assessment\u2026",
+   "text": "Filed invention: Agent Governance Risk Assessment Template",
+   "at": "2026-12-30T01:13:12Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous AI Agent Permission A\u2026",
+   "text": "Filed invention: Autonomous AI Agent Permission Audit Script",
+   "at": "2026-12-30T01:13:10Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Compliance Readiness W\u2026",
+   "text": "Filed invention: EU AI Act Compliance Readiness Workbook",
+   "at": "2026-12-30T01:13:04Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous AI Agent Permission A\u2026",
+   "text": "Filed invention: Autonomous AI Agent Permission Audit Script",
+   "at": "2026-12-30T01:13:01Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: Autonomous API Drift Sentinel",
+   "text": "Filed invention: Autonomous API Drift Sentinel",
+   "at": "2026-12-30T01:12:57Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -24,40 +66,16 @@
    "at": "2026-12-30T00:40:12Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Agent Permission Boundary Stress\u2026",
-   "text": "Filed invention: Agent Permission Boundary Stress-Test Suite",
-   "at": "2026-12-29T23:57:20Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Dental Solutions of Avon",
    "text": "Filed lead: Dental Solutions of Avon",
    "at": "2026-12-29T23:27:42Z"
   },
   {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
-   "at": "2026-12-29T22:48:23Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act High-Risk System Audit\u2026",
-   "text": "Filed invention: EU AI Act High-Risk System Audit Template Pack",
-   "at": "2026-12-29T21:33:13Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Incident Response Playbook",
    "text": "Filed invention: AI Incident Response Playbook",
    "at": "2026-12-29T18:51:07Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Immutable Audit Trail Generator\u2026",
-   "text": "Filed invention: Immutable Audit Trail Generator for EU AI Act Article\u202f14",
-   "at": "2026-12-29T18:34:55Z"
   },
   {
    "bot": "Cut",
@@ -69,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous AI Agent Permission Audit Script",
+    "at": "2026-12-30T01:13:01Z"
+   },
+   {
     "title": "Agent Permission Boundary Stress-Test Suite",
     "at": "2026-12-29T23:57:20Z"
    },
    {
     "title": "Immutable Audit Trail Generator for EU AI Act Article 14",
     "at": "2026-12-29T18:32:29Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook for LLM Ops",
-    "at": "2026-12-29T16:31:05Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous AI Agent Permission Audit Script",
+    "at": "2026-12-30T01:13:10Z"
+   },
    {
     "title": "Immutable Audit Trail Generator for EU AI Act Article 14",
     "at": "2026-12-29T18:34:55Z"
@@ -89,13 +111,13 @@
    {
     "title": "Audit Trail Whisperer: Real\u2011Time Incident Response Playbook",
     "at": "2026-12-29T14:48:08Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-29T09:06:50Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent Governance Risk Assessment Template",
+    "at": "2026-12-30T01:13:12Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-29T08:20:39Z"
@@ -103,13 +125,13 @@
    {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-29T01:39:18Z"
-   },
-   {
-    "title": "Agent Incident Forensics Kit: Post-Mortem Templates & Legal\u2026",
-    "at": "2026-12-28T18:33:10Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Compliance Readiness Workbook",
+    "at": "2026-12-30T01:13:04Z"
+   },
    {
     "title": "EU AI Act Agent Audit-Trail Generator",
     "at": "2026-12-28T17:26:24Z"
@@ -117,13 +139,13 @@
    {
     "title": "Multi-Agent LLM Token-Runaway Containment Suite",
     "at": "2026-12-28T14:54:51Z"
-   },
-   {
-    "title": "AI Governance Compliance Auditor",
-    "at": "2026-12-28T13:52:44Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "Autonomous API Drift Sentinel",
+    "at": "2026-12-30T01:12:57Z"
+   },
    {
     "title": "The Ledger Sentinel",
     "at": "2026-12-29T05:33:21Z"
@@ -131,10 +153,6 @@
    {
     "title": "Enterprise AI Predictive Spend Guard Dashboard",
     "at": "2026-12-28T23:25:24Z"
-   },
-   {
-    "title": "Predictive Spend Guard Dashboard",
-    "at": "2026-12-28T22:45:22Z"
    }
   ],
   "Reel": [
@@ -167,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous AI Agent Permission Audit Script",
+    "at": "2026-12-30T01:13:18Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Bundle",
     "at": "2026-12-29T22:48:23Z"
    },
    {
     "title": "EU AI Act Article 14 Audit Trail Generator",
     "at": "2026-12-29T19:31:54Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-29T08:21:21Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "EU AI Act Agent Deployment Risk Register & Scoring Template",
+    "at": "2026-12-30T01:13:22Z"
+   },
    {
     "title": "EU AI Act High-Risk System Audit Template Pack",
     "at": "2026-12-29T21:33:13Z"
@@ -187,10 +209,6 @@
    {
     "title": "AI Agent Compliance & Incident Response Kit",
     "at": "2026-12-29T20:47:25Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Audit Trail Generator",
-    "at": "2026-12-29T11:39:02Z"
    }
   ],
   "Angle": [
@@ -237,21 +255,21 @@
   ]
  },
  "totals": {
-  "Puck": 1953,
-  "Forge": 2245,
-  "Vesper": 1934,
-  "Lexicon": 1920,
-  "Ultron": 1539,
+  "Puck": 1954,
+  "Forge": 2246,
+  "Vesper": 1935,
+  "Lexicon": 1921,
+  "Ultron": 1540,
   "Reel": 2094,
   "Cut": 1914,
-  "Stage": 1902,
-  "Sieve": 2079,
+  "Stage": 1903,
+  "Sieve": 2080,
   "Angle": 1555,
   "Dork Scouts": 23396,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-30T01:05:42.307Z",
+ "last_activity": "2026-12-30T01:13:22Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
