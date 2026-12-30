@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T06:13:56.668663Z",
+ "generated_at": "2026-12-30T06:29:04.040967Z",
  "metrics": {
   "leads_total": 25491,
   "leads_today": 16,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Compliance Readiness K\u2026",
+   "text": "Filed invention: EU AI Act Compliance Readiness Kit ($299)",
+   "at": "2026-12-30T06:16:05Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend-Cap Calculator",
+   "text": "Filed invention: AI Agent Spend-Cap Calculator",
+   "at": "2026-12-30T06:15:59Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent Spend Guardrail Kit ($199)",
+   "text": "Filed invention: Agent Spend Guardrail Kit ($199)",
+   "at": "2026-12-30T06:15:57Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261230-017",
@@ -52,24 +70,6 @@
    "label": "Filed lead: Knot Just Decks",
    "text": "Filed lead: Knot Just Decks",
    "at": "2026-12-30T05:26:22Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: Agent Guardrail Latency Benchmar\u2026",
-   "text": "Filed invention: Agent Guardrail Latency Benchmarking Suite ($99)",
-   "at": "2026-12-30T05:15:02Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit & Remediation Suite ($299)",
-   "at": "2026-12-30T05:14:55Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Compliance Documentati\u2026",
-   "text": "Filed invention: EU AI Act Compliance Documentation & Audit Kit ($149)",
-   "at": "2026-12-30T05:14:49Z"
   },
   {
    "bot": "ChatGPT",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "Agent Spend Guardrail Kit ($199)",
+    "at": "2026-12-30T06:15:57Z"
+   },
+   {
     "title": "EU AI Act Compliance Documentation & Audit Kit ($149)",
     "at": "2026-12-30T05:14:49Z"
    },
    {
     "title": "AI Agent Spend & Compliance Auditor",
     "at": "2026-12-30T04:26:11Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit & Remediation Kit",
-    "at": "2026-12-30T03:25:00Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Spend-Cap Calculator",
+    "at": "2026-12-30T06:15:59Z"
+   },
    {
     "title": "EU AI Act Agent Audit & Remediation Suite ($299)",
     "at": "2026-12-30T05:14:55Z"
@@ -183,10 +187,6 @@
    {
     "title": "Agent Guardrail & Compliance Ledger",
     "at": "2026-12-30T04:26:12Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit & Remediation Suite",
-    "at": "2026-12-30T03:25:04Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Compliance Readiness Kit ($299)",
+    "at": "2026-12-30T06:16:05Z"
+   },
+   {
     "title": "Agent Guardrail Latency Benchmarking Suite ($99)",
     "at": "2026-12-30T05:15:02Z"
    },
    {
     "title": "EU AI Act Agent Audit & Remediation Kit ($199)",
     "at": "2026-12-30T04:26:20Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit & Remediation Kit",
-    "at": "2026-12-30T03:25:11Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1938,
   "Lexicon": 1925,
   "Ultron": 1540,
-  "Reel": 2099,
-  "Cut": 1918,
+  "Reel": 2100,
+  "Cut": 1919,
   "Stage": 1907,
   "Sieve": 2084,
-  "Angle": 1560,
+  "Angle": 1561,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T06:08:10.470365Z",
+ "last_activity": "2026-12-30T06:16:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
