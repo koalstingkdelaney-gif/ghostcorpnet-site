@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T06:44:14.630980Z",
+ "generated_at": "2026-12-30T06:59:20.519271Z",
  "metrics": {
   "leads_total": 25491,
   "leads_today": 16,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Spend-Guardrail\u2026",
+   "text": "Filed invention: Autonomous Agent Spend-Guardrail Middleware ($199)",
+   "at": "2026-12-30T06:46:41Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Security Harden\u2026",
+   "text": "Filed invention: Autonomous Agent Security Hardening Checklist ($99)",
+   "at": "2026-12-30T06:46:37Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response Runbook ($149)",
+   "at": "2026-12-30T06:46:30Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Audit-Trail Gen\u2026",
+   "text": "Filed invention: Autonomous Agent Audit-Trail Generator ($149)",
+   "at": "2026-12-30T06:46:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Compliance Readiness K\u2026",
@@ -36,28 +60,10 @@
    "at": "2026-12-30T06:08:10.470365Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Cost-Cap Python\u2026",
-   "text": "Filed invention: Autonomous Agent Cost-Cap Python Middleware ($199)",
-   "at": "2026-12-30T05:45:33Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Autonomous Agent Audit\u2026",
-   "text": "Filed invention: EU AI Act Autonomous Agent Audit Kit ($199)",
-   "at": "2026-12-30T05:45:22Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: Agent Latency & Compliance Profi\u2026",
    "text": "Filed invention: Agent Latency & Compliance Profiler ($199)",
    "at": "2026-12-30T05:45:17Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Transparency Log\u2026",
-   "text": "Filed invention: EU AI Act Agent Transparency Log-Generator ($299)",
-   "at": "2026-12-30T05:45:11Z"
   },
   {
    "bot": "Puck",
@@ -76,12 +82,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-30T05:08:36.942Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Incident Response & Recove\u2026",
-   "text": "Filed invention: Agent Incident Response & Recovery Playbook ($199)",
-   "at": "2026-12-30T04:56:50Z"
   },
   {
    "bot": "Ultron",
@@ -121,19 +121,23 @@
   ],
   "Vesper": [
    {
+    "title": "Autonomous Agent Incident-Response Runbook ($149)",
+    "at": "2026-12-30T06:46:30Z"
+   },
+   {
     "title": "EU AI Act Autonomous Agent Audit Kit ($199)",
     "at": "2026-12-30T05:45:22Z"
    },
    {
     "title": "EU AI Act Risk Assessment Calculator",
     "at": "2026-12-30T04:56:35Z"
-   },
-   {
-    "title": "Agent-to-Audit EU AI Act Compliance CLI",
-    "at": "2026-12-30T03:15:27Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous Agent Audit-Trail Generator ($149)",
+    "at": "2026-12-30T06:46:20Z"
+   },
    {
     "title": "EU AI Act Agent Transparency Log-Generator ($299)",
     "at": "2026-12-30T05:45:11Z"
@@ -141,10 +145,6 @@
    {
     "title": "Agent Spend & Regulatory Boundary Playbook ($149)",
     "at": "2026-12-30T04:56:28Z"
-   },
-   {
-    "title": "EU AI Act Agent Drift Compliance Monitor",
-    "at": "2026-12-30T03:55:20Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Security Hardening Checklist ($99)",
+    "at": "2026-12-30T06:46:37Z"
+   },
+   {
     "title": "Agent Incident Response & Recovery Playbook ($199)",
     "at": "2026-12-30T04:56:50Z"
    },
    {
     "title": "EU AI Act Agent Audit & Remediation Suite",
     "at": "2026-12-30T03:55:43Z"
-   },
-   {
-    "title": "EU AI Act Risk Profiler",
-    "at": "2026-12-30T03:15:32Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous Agent Spend-Guardrail Middleware ($199)",
+    "at": "2026-12-30T06:46:41Z"
+   },
    {
     "title": "Autonomous Agent Cost-Cap Python Middleware ($199)",
     "at": "2026-12-30T05:45:33Z"
@@ -211,10 +215,6 @@
    {
     "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
     "at": "2026-12-30T03:55:45Z"
-   },
-   {
-    "title": "EU AI Act Agent Drift Compliance Kit",
-    "at": "2026-12-30T03:15:36Z"
    }
   ],
   "Angle": [
@@ -277,19 +277,19 @@
  "totals": {
   "Puck": 1957,
   "Forge": 2251,
-  "Vesper": 1938,
-  "Lexicon": 1925,
+  "Vesper": 1939,
+  "Lexicon": 1926,
   "Ultron": 1540,
   "Reel": 2100,
   "Cut": 1919,
-  "Stage": 1907,
-  "Sieve": 2084,
+  "Stage": 1908,
+  "Sieve": 2085,
   "Angle": 1561,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T06:16:05Z",
+ "last_activity": "2026-12-30T06:46:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
