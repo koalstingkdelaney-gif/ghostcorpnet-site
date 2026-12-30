@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T11:34:31.983686Z",
+ "generated_at": "2026-12-30T11:49:39.745452Z",
  "metrics": {
   "leads_total": 25517,
   "leads_today": 42,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Ops Token Budgeting & Thre\u2026",
+   "text": "Filed invention: Agent-Ops Token Budgeting & Threshold Validator ($149)",
+   "at": "2026-12-30T11:36:25Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response & Recovery Playbook ($199)",
+   "at": "2026-12-30T11:36:23Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Production-Grade Agent Circuit-B\u2026",
+   "text": "Filed invention: Production-Grade Agent Circuit-Breaker & Cost Guardrail SDK ($149)",
+   "at": "2026-12-30T11:36:09Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Governance & Co\u2026",
+   "text": "Filed invention: Autonomous Agent Governance & Compliance Audit Kit ($249)",
+   "at": "2026-12-30T11:36:01Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent-Ops \"Dead Man's Switch\" Re\u2026",
+   "text": "Filed invention: Agent-Ops \"Dead Man's Switch\" Recovery Module ($99)",
+   "at": "2026-12-30T11:35:58Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: RooterMan of Indiana",
@@ -36,46 +66,16 @@
    "at": "2026-12-30T11:05:41Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response Playbook: Breach & Latency Recovery",
-   "at": "2026-12-30T10:47:45Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Multi-Agent Incident\u2026",
-   "text": "Filed invention: Autonomous Multi-Agent Incident Response Playbook ($199)",
-   "at": "2026-12-30T10:47:41Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent Latency & Cost Impact Calc\u2026",
    "text": "Filed invention: Agent Latency & Cost Impact Calculator",
    "at": "2026-12-30T10:47:23Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Audit-Trail Gen\u2026",
-   "text": "Filed invention: Autonomous Agent Audit-Trail Generator ($199)",
-   "at": "2026-12-30T10:47:12Z"
-  },
-  {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-30T10:05:13.010Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Autonomous Multi-Agent Deadlock\u2026",
-   "text": "Filed invention: Autonomous Multi-Agent Deadlock & Infinite-Loop Terminator ($199)",
-   "at": "2026-12-30T09:46:00Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent-Mesh API Cost-Spike Alarm\u2026",
-   "text": "Filed invention: Agent-Mesh API Cost-Spike Alarm ($99)",
-   "at": "2026-12-30T09:45:53Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent-Ops \"Dead Man's Switch\" Recovery Module ($99)",
+    "at": "2026-12-30T11:35:58Z"
+   },
+   {
     "title": "Agent-Mesh API Cost-Spike Alarm ($99)",
     "at": "2026-12-30T09:45:53Z"
    },
    {
     "title": "Autonomous Agent \"Kill-Switch\" Emergency Response Kit ($149)",
     "at": "2026-12-30T07:40:20Z"
-   },
-   {
-    "title": "Autonomous Agent \"Kill-Switch\" Circuit Breaker Library ($24\u2026",
-    "at": "2026-12-30T05:45:08Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Production-Grade Agent Circuit-Breaker & Cost Guardrail SDK\u2026",
+    "at": "2026-12-30T11:36:09Z"
+   },
    {
     "title": "Autonomous Multi-Agent Deadlock & Infinite-Loop Terminator\u2026",
     "at": "2026-12-30T09:46:00Z"
@@ -113,10 +117,6 @@
    {
     "title": "Autonomous Agent Regulatory Impact Calculator ($149)",
     "at": "2026-12-30T07:40:34Z"
-   },
-   {
-    "title": "Agent Latency & Compliance Profiler ($199)",
-    "at": "2026-12-30T05:45:17Z"
    }
   ],
   "Vesper": [
@@ -135,16 +135,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Autonomous Agent Governance & Compliance Audit Kit ($249)",
+    "at": "2026-12-30T11:36:01Z"
+   },
+   {
     "title": "Autonomous Agent Audit-Trail Generator ($199)",
     "at": "2026-12-30T10:47:12Z"
    },
    {
     "title": "AI Agent Compliance & Audit Playbook for EU AI Act Readines\u2026",
     "at": "2026-12-30T09:45:57Z"
-   },
-   {
-    "title": "Agent-Log EU AI Act Compliance Validator ($299)",
-    "at": "2026-12-30T08:41:45Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Incident-Response & Recovery Playbook ($19\u2026",
+    "at": "2026-12-30T11:36:23Z"
+   },
+   {
     "title": "Autonomous Multi-Agent Incident Response Playbook ($199)",
     "at": "2026-12-30T10:47:41Z"
    },
    {
     "title": "Agent-Mesh Latency & Cost Benchmarking Suite ($199)",
     "at": "2026-12-30T08:41:57Z"
-   },
-   {
-    "title": "Autonomous Agent Token-Cap Enforcement Middleware ($199)",
-    "at": "2026-12-30T07:40:46Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Agent-Ops Token Budgeting & Threshold Validator ($149)",
+    "at": "2026-12-30T11:36:25Z"
+   },
    {
     "title": "Autonomous Agent Incident-Response Playbook: Breach & Laten\u2026",
     "at": "2026-12-30T10:47:45Z"
@@ -211,10 +215,6 @@
    {
     "title": "Autonomous AI Agent Circuit Breaker & Cost-Cap Toolkit ($14\u2026",
     "at": "2026-12-30T09:46:16Z"
-   },
-   {
-    "title": "Autonomous Agent Incident Response Playbook & Automation Ki\u2026",
-    "at": "2026-12-30T07:40:49Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1959,
-  "Forge": 2253,
+  "Puck": 1960,
+  "Forge": 2254,
   "Vesper": 1943,
-  "Lexicon": 1930,
+  "Lexicon": 1931,
   "Ultron": 1540,
   "Reel": 2105,
   "Cut": 1924,
-  "Stage": 1911,
-  "Sieve": 2088,
+  "Stage": 1912,
+  "Sieve": 2089,
   "Angle": 1566,
   "Dork Scouts": 23418,
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T11:26:43Z",
+ "last_activity": "2026-12-30T11:36:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
