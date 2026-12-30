@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T17:03:24.169823Z",
+ "generated_at": "2026-12-30T17:18:30.463547Z",
  "metrics": {
   "leads_total": 25521,
   "leads_today": 46,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Data-Leak Forensics Pla\u2026",
+   "text": "Filed invention: AI Agent Data-Leak Forensics Playbook ($149)",
+   "at": "2026-12-30T17:06:43Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Spend-Cap & Token-Ceili\u2026",
+   "text": "Filed invention: AI Agent Spend-Cap & Token-Ceiling SDK ($199)",
+   "at": "2026-12-30T17:06:41Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Cost-Ceiling Mi\u2026",
+   "text": "Filed invention: Autonomous Agent Cost-Ceiling Middleware ($199)",
+   "at": "2026-12-30T17:06:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act: Agent-Log Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act: Agent-Log Audit Trail Generator ($249)",
+   "at": "2026-12-30T17:06:12Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Spend-Guard SDK ($199)",
@@ -30,18 +54,6 @@
    "at": "2026-12-30T16:35:56Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous AI Agent Token Spend\u2026",
-   "text": "Filed invention: Autonomous AI Agent Token Spend Circuit Breaker Kit ($149)",
-   "at": "2026-12-30T16:05:14Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-Limit Calculator",
-   "text": "Filed invention: AI Agent Spend-Limit Calculator",
-   "at": "2026-12-30T16:05:09Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Agent-Guard: EU AI Act Documenta\u2026",
    "text": "Filed invention: Agent-Guard: EU AI Act Documentation & Audit-Log Template Suite ($199)",
@@ -52,18 +64,6 @@
    "label": "Filed: Autonomous AI Agent Incident Res\u2026",
    "text": "Filed invention: Autonomous AI Agent Incident Response & Post-Mortem Playbook ($149)",
    "at": "2026-12-30T16:04:53Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Agent-Readiness Assess\u2026",
-   "text": "Filed invention: EU AI Act Agent-Readiness Assessment & Audit Playbook ($99)",
-   "at": "2026-12-30T16:04:50Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent-Guard: Hard-Stop Middlewar\u2026",
-   "text": "Filed invention: Agent-Guard: Hard-Stop Middleware for OpenAI/Anthropic SDKs ($249)",
-   "at": "2026-12-30T15:03:30Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act: Agent-Log Audit Trail Generator ($249)",
+    "at": "2026-12-30T17:06:12Z"
+   },
+   {
     "title": "EU AI Act Agent-Readiness Assessment & Audit Playbook ($99)",
     "at": "2026-12-30T16:04:50Z"
    },
    {
     "title": "AI Agent Spend-Exposure Calculator",
     "at": "2026-12-30T15:03:20Z"
-   },
-   {
-    "title": "Autonomous AI Agent Kill-Switch & Circuit-Breaker Kit ($129)",
-    "at": "2026-12-30T13:22:11Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Cost-Ceiling Middleware ($199)",
+    "at": "2026-12-30T17:06:25Z"
+   },
    {
     "title": "Agent-Guard: Hard-Stop Middleware for OpenAI/Anthropic SDKs\u2026",
     "at": "2026-12-30T15:03:30Z"
@@ -107,10 +111,6 @@
    {
     "title": "Agentic Workflow Latency & Failure-Mode Auditor",
     "at": "2026-12-30T13:22:27Z"
-   },
-   {
-    "title": "Production-Grade Agent Circuit-Breaker & Cost Guardrail SDK\u2026",
-    "at": "2026-12-30T11:36:09Z"
    }
   ],
   "Vesper": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Spend-Cap & Token-Ceiling SDK ($199)",
+    "at": "2026-12-30T17:06:41Z"
+   },
+   {
     "title": "AI Agent Spend-Limit Calculator",
     "at": "2026-12-30T16:05:09Z"
    },
    {
     "title": "Agent-Guard: Enterprise Incident Response & Compliance Kit",
     "at": "2026-12-30T15:03:49Z"
-   },
-   {
-    "title": "Agent-Guard: Enterprise Audit Log Parser ($149)",
-    "at": "2026-12-30T14:24:59Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "AI Agent Data-Leak Forensics Playbook ($149)",
+    "at": "2026-12-30T17:06:43Z"
+   },
    {
     "title": "Autonomous AI Agent Token Spend Circuit Breaker Kit ($149)",
     "at": "2026-12-30T16:05:14Z"
@@ -205,10 +209,6 @@
    {
     "title": "Agent-Guard: Enterprise AI Incident Response Runbook ($199)",
     "at": "2026-12-30T15:03:51Z"
-   },
-   {
-    "title": "EU AI Act Compliance Audit Framework ($299)",
-    "at": "2026-12-30T14:25:08Z"
    }
   ],
   "Angle": [
@@ -269,21 +269,21 @@
   ]
  },
  "totals": {
-  "Puck": 1963,
-  "Forge": 2256,
+  "Puck": 1964,
+  "Forge": 2257,
   "Vesper": 1947,
   "Lexicon": 1935,
   "Ultron": 1540,
   "Reel": 2112,
   "Cut": 1930,
-  "Stage": 1917,
-  "Sieve": 2094,
+  "Stage": 1918,
+  "Sieve": 2095,
   "Angle": 1572,
   "Dork Scouts": 23418,
   "Jarvis": 1316,
   "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T16:36:07Z",
+ "last_activity": "2026-12-30T17:06:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
