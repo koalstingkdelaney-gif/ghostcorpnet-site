@@ -1,16 +1,28 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T01:42:06.443768Z",
+ "generated_at": "2026-12-30T01:57:13.193227Z",
  "metrics": {
   "leads_total": 25475,
   "leads_today": 0,
-  "ideas_built": 470,
+  "ideas_built": 471,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
   "outreach_sent_today": 0,
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Permission Exposure Vis\u2026",
+   "text": "Filed invention: AI Agent Permission Exposure Visualizer",
+   "at": "2026-12-30T01:43:54Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous AI Agent Permission A\u2026",
+   "text": "Filed invention: Autonomous AI Agent Permission Audit Script Pack",
+   "at": "2026-12-30T01:43:44Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Agent Deployment Risk\u2026",
@@ -60,22 +72,10 @@
    "at": "2026-12-30T01:05:42.307Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: Validated Incident Response Play\u2026",
-   "text": "Filed invention: Validated Incident Response Playbook Pack",
-   "at": "2026-12-30T00:40:12Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Dental Solutions of Avon",
    "text": "Filed lead: Dental Solutions of Avon",
    "at": "2026-12-29T23:27:42Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Incident Response Playbook",
-   "text": "Filed invention: AI Incident Response Playbook",
-   "at": "2026-12-29T18:51:07Z"
   },
   {
    "bot": "Cut",
@@ -157,16 +157,16 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous AI Agent Permission Audit Script Pack",
+    "at": "2026-12-30T01:43:44Z"
+   },
+   {
     "title": "AI Incident Response Playbook",
     "at": "2026-12-29T18:51:07Z"
    },
    {
     "title": "Agent Audit Trail Kit",
     "at": "2026-12-29T14:51:41Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook",
-    "at": "2026-12-28T21:01:59Z"
    }
   ],
   "Cut": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Permission Exposure Visualizer",
+    "at": "2026-12-30T01:43:54Z"
+   },
+   {
     "title": "Validated Incident Response Playbook Pack",
     "at": "2026-12-30T00:40:12Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Pack",
     "at": "2026-12-29T13:37:49Z"
-   },
-   {
-    "title": "Token-Leak Pricing & Capping Dashboard",
-    "at": "2026-12-29T00:08:41Z"
    }
   ],
   "Dork Scouts": [
@@ -260,16 +260,16 @@
   "Vesper": 1935,
   "Lexicon": 1921,
   "Ultron": 1540,
-  "Reel": 2094,
+  "Reel": 2095,
   "Cut": 1914,
   "Stage": 1903,
   "Sieve": 2080,
-  "Angle": 1555,
+  "Angle": 1556,
   "Dork Scouts": 23396,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-30T01:13:22Z",
+ "last_activity": "2026-12-30T01:43:54Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
