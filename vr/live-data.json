@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-29T23:49:56.645179Z",
+ "generated_at": "2026-12-30T00:05:04.004428Z",
  "metrics": {
   "leads_total": 25475,
-  "leads_today": 75,
+  "leads_today": 0,
   "ideas_built": 468,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Permission Boundary Stress\u2026",
+   "text": "Filed invention: Agent Permission Boundary Stress-Test Suite",
+   "at": "2026-12-29T23:57:20Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Dental Solutions of Avon",
@@ -42,22 +48,10 @@
    "at": "2026-12-29T18:34:55Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: Immutable Audit Trail Generator\u2026",
-   "text": "Filed invention: Immutable Audit Trail Generator for EU AI Act Article 14",
-   "at": "2026-12-29T18:32:29Z"
-  },
-  {
    "bot": "Cut",
    "label": "Filed: AI Incident Response Playbook Pa\u2026",
    "text": "Filed invention: AI Incident Response Playbook Pack",
    "at": "2026-12-29T14:52:27Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261229-031",
-   "text": "Filed lead brief LD-20261229-031",
-   "at": "2026-12-29T14:20:02.833170Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +69,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Permission Boundary Stress-Test Suite",
+    "at": "2026-12-29T23:57:20Z"
+   },
+   {
     "title": "Immutable Audit Trail Generator for EU AI Act Article 14",
     "at": "2026-12-29T18:32:29Z"
    },
    {
     "title": "AI Agent Incident Response Playbook for LLM Ops",
     "at": "2026-12-29T16:31:05Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Audit Trail Generator",
-    "at": "2026-12-29T10:18:53Z"
    }
   ],
   "Forge": [
@@ -240,24 +234,10 @@
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
    }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261229-031",
-    "at": "2026-12-29T14:20:02.833170Z"
-   },
-   {
-    "title": "Brief LD-20261229-030",
-    "at": "2026-12-29T14:20:02.833170Z"
-   },
-   {
-    "title": "Brief LD-20261229-029",
-    "at": "2026-12-29T14:20:02.833170Z"
-   }
   ]
  },
  "totals": {
-  "Puck": 1952,
+  "Puck": 1953,
   "Forge": 2245,
   "Vesper": 1934,
   "Lexicon": 1920,
@@ -271,7 +251,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-29T23:27:42Z",
+ "last_activity": "2026-12-29T23:57:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
