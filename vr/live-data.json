@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T09:59:54.818299Z",
+ "generated_at": "2026-12-30T10:15:03.433611Z",
  "metrics": {
   "leads_total": 25491,
   "leads_today": 16,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "ChatGPT",
+   "label": "Updated the Notion bridge",
+   "text": "Updated the Notion bridge page",
+   "at": "2026-12-30T10:05:13.010Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
@@ -76,12 +82,6 @@
    "label": "Filed lead: Knot Just Decks",
    "text": "Filed lead: Knot Just Decks",
    "at": "2026-12-30T05:26:22Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-30T05:08:36.942Z"
   },
   {
    "bot": "Ultron",
@@ -289,7 +289,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T09:46:16Z",
+ "last_activity": "2026-12-30T10:05:13.010Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
