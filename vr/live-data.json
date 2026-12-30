@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T05:58:45.015719Z",
+ "generated_at": "2026-12-30T06:13:56.668663Z",
  "metrics": {
   "leads_total": 25491,
   "leads_today": 16,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261230-017",
+   "text": "Filed lead brief LD-20261230-017",
+   "at": "2026-12-30T06:08:10.470365Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Cost-Cap Python\u2026",
@@ -252,6 +258,20 @@
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261230-017",
+    "at": "2026-12-30T06:08:10.470365Z"
+   },
+   {
+    "title": "Brief LD-20261230-016",
+    "at": "2026-12-30T06:08:10.470365Z"
+   },
+   {
+    "title": "Brief LD-20261230-015",
+    "at": "2026-12-30T06:08:10.470365Z"
+   }
   ]
  },
  "totals": {
@@ -267,9 +287,9 @@
   "Angle": 1560,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
-  "Google Geek Crew": 1649
+  "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T05:45:33Z",
+ "last_activity": "2026-12-30T06:08:10.470365Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
