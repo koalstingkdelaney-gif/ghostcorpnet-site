@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T07:38:47.969123Z",
+ "generated_at": "2026-12-30T07:53:55.885876Z",
  "metrics": {
   "leads_total": 25491,
   "leads_today": 16,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Autonomous Agent Incident Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Response Playbook & Automation Kit ($199)",
+   "at": "2026-12-30T07:40:49Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Autonomous Agent Token-Cap Enfor\u2026",
+   "text": "Filed invention: Autonomous Agent Token-Cap Enforcement Middleware ($199)",
+   "at": "2026-12-30T07:40:46Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Autonomous AI Agent Cost & Circu\u2026",
+   "text": "Filed invention: Autonomous AI Agent Cost & Circuit-Breaker Audit Kit ($199)",
+   "at": "2026-12-30T07:40:38Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Autonomous Agent Regulatory Impa\u2026",
+   "text": "Filed invention: Autonomous Agent Regulatory Impact Calculator ($149)",
+   "at": "2026-12-30T07:40:34Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Autonomous Agent Spend and Token\u2026",
+   "text": "Filed invention: Autonomous Agent Spend and Token-Cap Governance Toolkit ($199)",
+   "at": "2026-12-30T07:40:23Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Autonomous Agent \"Kill-Switch\" E\u2026",
+   "text": "Filed invention: Autonomous Agent \"Kill-Switch\" Emergency Response Kit ($149)",
+   "at": "2026-12-30T07:40:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Latency & Cost\u2026",
@@ -30,46 +66,10 @@
    "at": "2026-12-30T07:10:07Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: Autonomous Agent Spend-Guardrail\u2026",
-   "text": "Filed invention: Autonomous Agent Spend-Guardrail Middleware ($199)",
-   "at": "2026-12-30T06:46:41Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Autonomous Agent Security Harden\u2026",
-   "text": "Filed invention: Autonomous Agent Security Hardening Checklist ($99)",
-   "at": "2026-12-30T06:46:37Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
-   "text": "Filed invention: Autonomous Agent Incident-Response Runbook ($149)",
-   "at": "2026-12-30T06:46:30Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous Agent Audit-Trail Gen\u2026",
-   "text": "Filed invention: Autonomous Agent Audit-Trail Generator ($149)",
-   "at": "2026-12-30T06:46:20Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261230-017",
    "text": "Filed lead brief LD-20261230-017",
    "at": "2026-12-30T06:08:10.470365Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agent Latency & Compliance Profi\u2026",
-   "text": "Filed invention: Agent Latency & Compliance Profiler ($199)",
-   "at": "2026-12-30T05:45:17Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous Agent \"Kill-Switch\" C\u2026",
-   "text": "Filed invention: Autonomous Agent \"Kill-Switch\" Circuit Breaker Library ($249)",
-   "at": "2026-12-30T05:45:08Z"
   },
   {
    "bot": "Dork Scouts",
@@ -93,19 +93,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Autonomous Agent \"Kill-Switch\" Emergency Response Kit ($149)",
+    "at": "2026-12-30T07:40:20Z"
+   },
+   {
     "title": "Autonomous Agent \"Kill-Switch\" Circuit Breaker Library ($24\u2026",
     "at": "2026-12-30T05:45:08Z"
    },
    {
     "title": "EU AI Act Transparency Log-Generator",
     "at": "2026-12-30T03:55:16Z"
-   },
-   {
-    "title": "Agent-to-Human Escalation Threshold Policy Kit",
-    "at": "2026-12-30T02:14:00Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Autonomous Agent Regulatory Impact Calculator ($149)",
+    "at": "2026-12-30T07:40:34Z"
+   },
    {
     "title": "Agent Latency & Compliance Profiler ($199)",
     "at": "2026-12-30T05:45:17Z"
@@ -113,13 +117,13 @@
    {
     "title": "EU AI Act Transparency & Audit Log Generator ($299)",
     "at": "2026-12-30T04:56:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
-    "at": "2026-12-30T03:55:29Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Autonomous AI Agent Cost & Circuit-Breaker Audit Kit ($199)",
+    "at": "2026-12-30T07:40:38Z"
+   },
    {
     "title": "Autonomous Agent Incident-Response Runbook ($149)",
     "at": "2026-12-30T06:46:30Z"
@@ -127,13 +131,13 @@
    {
     "title": "EU AI Act Autonomous Agent Audit Kit ($199)",
     "at": "2026-12-30T05:45:22Z"
-   },
-   {
-    "title": "EU AI Act Risk Assessment Calculator",
-    "at": "2026-12-30T04:56:35Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "Autonomous Agent Spend and Token-Cap Governance Toolkit ($1\u2026",
+    "at": "2026-12-30T07:40:23Z"
+   },
    {
     "title": "Autonomous Agent Audit-Trail Generator ($149)",
     "at": "2026-12-30T06:46:20Z"
@@ -141,10 +145,6 @@
    {
     "title": "EU AI Act Agent Transparency Log-Generator ($299)",
     "at": "2026-12-30T05:45:11Z"
-   },
-   {
-    "title": "Agent Spend & Regulatory Boundary Playbook ($149)",
-    "at": "2026-12-30T04:56:28Z"
    }
   ],
   "Ultron": [
@@ -191,19 +191,23 @@
   ],
   "Stage": [
    {
+    "title": "Autonomous Agent Token-Cap Enforcement Middleware ($199)",
+    "at": "2026-12-30T07:40:46Z"
+   },
+   {
     "title": "Autonomous Agent Security Hardening Checklist ($99)",
     "at": "2026-12-30T06:46:37Z"
    },
    {
     "title": "Agent Incident Response & Recovery Playbook ($199)",
     "at": "2026-12-30T04:56:50Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit & Remediation Suite",
-    "at": "2026-12-30T03:55:43Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Autonomous Agent Incident Response Playbook & Automation Ki\u2026",
+    "at": "2026-12-30T07:40:49Z"
+   },
    {
     "title": "Autonomous Agent Spend-Guardrail Middleware ($199)",
     "at": "2026-12-30T06:46:41Z"
@@ -211,10 +215,6 @@
    {
     "title": "Autonomous Agent Cost-Cap Python Middleware ($199)",
     "at": "2026-12-30T05:45:33Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit Breaker & Spend Guard Suite",
-    "at": "2026-12-30T03:55:45Z"
    }
   ],
   "Angle": [
@@ -275,21 +275,21 @@
   ]
  },
  "totals": {
-  "Puck": 1957,
-  "Forge": 2251,
-  "Vesper": 1939,
-  "Lexicon": 1926,
+  "Puck": 1958,
+  "Forge": 2252,
+  "Vesper": 1940,
+  "Lexicon": 1927,
   "Ultron": 1540,
   "Reel": 2101,
   "Cut": 1920,
-  "Stage": 1908,
-  "Sieve": 2085,
+  "Stage": 1909,
+  "Sieve": 2086,
   "Angle": 1562,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T07:10:16Z",
+ "last_activity": "2026-12-30T07:40:49Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
