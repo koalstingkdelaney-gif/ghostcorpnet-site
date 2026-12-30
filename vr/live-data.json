@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T15:02:11.732155Z",
+ "generated_at": "2026-12-30T15:17:19.425252Z",
  "metrics": {
   "leads_total": 25517,
   "leads_today": 42,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: Agent-Guard: Enterprise AI Incid\u2026",
+   "text": "Filed invention: Agent-Guard: Enterprise AI Incident Response Runbook ($199)",
+   "at": "2026-12-30T15:03:51Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent-Guard: Enterprise Incident\u2026",
+   "text": "Filed invention: Agent-Guard: Enterprise Incident Response & Compliance Kit",
+   "at": "2026-12-30T15:03:49Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: Agent-Guard: Hard-Stop Middlewar\u2026",
+   "text": "Filed invention: Agent-Guard: Hard-Stop Middleware for OpenAI/Anthropic SDKs ($249)",
+   "at": "2026-12-30T15:03:30Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: Agent-Guard: EU AI Act Complianc\u2026",
+   "text": "Filed invention: Agent-Guard: EU AI Act Compliance & Spend-Cap Middleware",
+   "at": "2026-12-30T15:03:25Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Spend-Exposure Calculat\u2026",
+   "text": "Filed invention: AI Agent Spend-Exposure Calculator",
+   "at": "2026-12-30T15:03:20Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: Autonomous Agent Spend-Guard SDK\u2026",
@@ -30,46 +60,16 @@
    "at": "2026-12-30T14:55:54Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Compliance Audit Frame\u2026",
-   "text": "Filed invention: EU AI Act Compliance Audit Framework ($299)",
-   "at": "2026-12-30T14:25:08Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent-Guard: Enterprise Audit Lo\u2026",
-   "text": "Filed invention: Agent-Guard: Enterprise Audit Log Parser ($149)",
-   "at": "2026-12-30T14:24:59Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: Autonomous AI Agent Cost-Cap SDK\u2026",
    "text": "Filed invention: Autonomous AI Agent Cost-Cap SDK ($199)",
    "at": "2026-12-30T14:24:45Z"
   },
   {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Compliance Documentati\u2026",
-   "text": "Filed invention: EU AI Act Compliance Documentation Generator ($249)",
-   "at": "2026-12-30T14:24:04Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261230-028",
    "text": "Filed lead brief LD-20261230-028",
    "at": "2026-12-30T14:19:11.046459Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: Agentic Workflow Latency & Failu\u2026",
-   "text": "Filed invention: Agentic Workflow Latency & Failure-Mode Auditor",
-   "at": "2026-12-30T13:22:27Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Autonomous AI Agent Kill-Switch\u2026",
-   "text": "Filed invention: Autonomous AI Agent Kill-Switch & Circuit-Breaker Kit ($129)",
-   "at": "2026-12-30T13:22:11Z"
   },
   {
    "bot": "Dork Scouts",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Spend-Exposure Calculator",
+    "at": "2026-12-30T15:03:20Z"
+   },
+   {
     "title": "Autonomous AI Agent Kill-Switch & Circuit-Breaker Kit ($129)",
     "at": "2026-12-30T13:22:11Z"
    },
    {
     "title": "Agent-Ops \"Dead Man's Switch\" Recovery Module ($99)",
     "at": "2026-12-30T11:35:58Z"
-   },
-   {
-    "title": "Agent-Mesh API Cost-Spike Alarm ($99)",
-    "at": "2026-12-30T09:45:53Z"
    }
   ],
   "Forge": [
+   {
+    "title": "Agent-Guard: Hard-Stop Middleware for OpenAI/Anthropic SDKs\u2026",
+    "at": "2026-12-30T15:03:30Z"
+   },
    {
     "title": "Agentic Workflow Latency & Failure-Mode Auditor",
     "at": "2026-12-30T13:22:27Z"
@@ -107,10 +111,6 @@
    {
     "title": "Production-Grade Agent Circuit-Breaker & Cost Guardrail SDK\u2026",
     "at": "2026-12-30T11:36:09Z"
-   },
-   {
-    "title": "Autonomous Multi-Agent Deadlock & Infinite-Loop Terminator\u2026",
-    "at": "2026-12-30T09:46:00Z"
    }
   ],
   "Vesper": [
@@ -129,16 +129,16 @@
   ],
   "Lexicon": [
    {
+    "title": "Agent-Guard: EU AI Act Compliance & Spend-Cap Middleware",
+    "at": "2026-12-30T15:03:25Z"
+   },
+   {
     "title": "EU AI Act Compliance Documentation Generator ($249)",
     "at": "2026-12-30T14:24:04Z"
    },
    {
     "title": "Autonomous AI Agent Audit-Trail Generator ($99)",
     "at": "2026-12-30T12:37:11Z"
-   },
-   {
-    "title": "Autonomous Agent Governance & Compliance Audit Kit ($249)",
-    "at": "2026-12-30T11:36:01Z"
    }
   ],
   "Ultron": [
@@ -185,19 +185,23 @@
   ],
   "Stage": [
    {
+    "title": "Agent-Guard: Enterprise Incident Response & Compliance Kit",
+    "at": "2026-12-30T15:03:49Z"
+   },
+   {
     "title": "Agent-Guard: Enterprise Audit Log Parser ($149)",
     "at": "2026-12-30T14:24:59Z"
    },
    {
     "title": "AI Agent Governance & Compliance Audit Playbook ($199)",
     "at": "2026-12-30T13:22:44Z"
-   },
-   {
-    "title": "Multi-Agent LLM Token Quota & Budget Enforcement Proxy ($14\u2026",
-    "at": "2026-12-30T12:37:27Z"
    }
   ],
   "Sieve": [
+   {
+    "title": "Agent-Guard: Enterprise AI Incident Response Runbook ($199)",
+    "at": "2026-12-30T15:03:51Z"
+   },
    {
     "title": "EU AI Act Compliance Audit Framework ($299)",
     "at": "2026-12-30T14:25:08Z"
@@ -205,10 +209,6 @@
    {
     "title": "Autonomous Agent EU AI Act Compliance Documentation Kit ($1\u2026",
     "at": "2026-12-30T13:22:47Z"
-   },
-   {
-    "title": "EU AI Act Compliance Documentation Generator for Agentic Wo\u2026",
-    "at": "2026-12-30T12:37:30Z"
    }
   ],
   "Angle": [
@@ -269,21 +269,21 @@
   ]
  },
  "totals": {
-  "Puck": 1961,
-  "Forge": 2255,
+  "Puck": 1962,
+  "Forge": 2256,
   "Vesper": 1946,
-  "Lexicon": 1933,
+  "Lexicon": 1934,
   "Ultron": 1540,
   "Reel": 2110,
   "Cut": 1928,
-  "Stage": 1915,
-  "Sieve": 2092,
+  "Stage": 1916,
+  "Sieve": 2093,
   "Angle": 1570,
   "Dork Scouts": 23418,
   "Jarvis": 1316,
   "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T14:56:24Z",
+ "last_activity": "2026-12-30T15:03:51Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
