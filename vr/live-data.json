@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T19:57:18.625530Z",
+ "generated_at": "2026-12-30T20:12:25.255026Z",
  "metrics": {
   "leads_total": 25532,
   "leads_today": 57,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: LLM Agent Governance Policy Gene\u2026",
+   "text": "Filed invention: LLM Agent Governance Policy Generator ($99)",
+   "at": "2026-12-30T20:06:20Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 12 Log Auditor",
+   "text": "Filed invention: EU AI Act Article 12 Log Auditor",
+   "at": "2026-12-30T20:04:53Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Runaway Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Runaway Incident Response Kit ($199)",
+   "at": "2026-12-30T20:04:33Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook ($149)",
+   "at": "2026-12-30T20:04:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Agent Incident Log Val\u2026",
@@ -28,30 +52,6 @@
    "label": "Filed: AI Agent Spend Incident Post-Mor\u2026",
    "text": "Filed invention: AI Agent Spend Incident Post-Mortem Kit ($149)",
    "at": "2026-12-30T18:59:38Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Spend-Cap Configuration\u2026",
-   "text": "Filed invention: AI Agent Spend-Cap Configuration Kit ($49)",
-   "at": "2026-12-30T18:59:35Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend\u2011Cap Playbook ($79)",
-   "text": "Filed invention: AI Agent Spend\u2011Cap Playbook ($79)",
-   "at": "2026-12-30T18:58:48Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Guardrails Deployment K\u2026",
-   "text": "Filed invention: AI Agent Guardrails Deployment Kit ($149)",
-   "at": "2026-12-30T18:58:27Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: Autonomous AI Agent Compliance A\u2026",
-   "text": "Filed invention: Autonomous AI Agent Compliance Auditor",
-   "at": "2026-12-30T18:58:11Z"
   },
   {
    "bot": "Puck",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Runaway Incident Response Kit ($199)",
+    "at": "2026-12-30T20:04:33Z"
+   },
+   {
     "title": "AI Agent Guardrails Deployment Kit ($149)",
     "at": "2026-12-30T18:58:27Z"
    },
    {
     "title": "Autonomous Agent Cost-Ceiling Middleware ($199)",
     "at": "2026-12-30T17:06:25Z"
-   },
-   {
-    "title": "Agent-Guard: Hard-Stop Middleware for OpenAI/Anthropic SDKs\u2026",
-    "at": "2026-12-30T15:03:30Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Act Article 12 Log Auditor",
+    "at": "2026-12-30T20:04:53Z"
+   },
    {
     "title": "AI Agent Spend\u2011Cap Playbook ($79)",
     "at": "2026-12-30T18:58:48Z"
@@ -121,13 +125,13 @@
    {
     "title": "Enterprise AI Agent Audit Trail & Incident Response Kit ($1\u2026",
     "at": "2026-12-30T17:58:46Z"
-   },
-   {
-    "title": "Agent-Guard: EU AI Act Documentation & Audit-Log Template S\u2026",
-    "at": "2026-12-30T16:05:02Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Incident Response Playbook ($149)",
+    "at": "2026-12-30T20:04:15Z"
+   },
    {
     "title": "Autonomous AI Agent Compliance Auditor",
     "at": "2026-12-30T18:58:11Z"
@@ -135,10 +139,6 @@
    {
     "title": "EU AI Act Compliance Risk-Scanner",
     "at": "2026-12-30T17:58:34Z"
-   },
-   {
-    "title": "Autonomous AI Agent Incident Response & Post-Mortem Playboo\u2026",
-    "at": "2026-12-30T16:04:53Z"
    }
   ],
   "Ultron": [
@@ -185,16 +185,16 @@
   ],
   "Stage": [
    {
+    "title": "LLM Agent Governance Policy Generator ($99)",
+    "at": "2026-12-30T20:06:20Z"
+   },
+   {
     "title": "AI Agent Spend-Cap Configuration Kit ($49)",
     "at": "2026-12-30T18:59:35Z"
    },
    {
     "title": "Autonomous AI Agent Circuit-Breaker Kit ($149)",
     "at": "2026-12-30T17:58:54Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap & Token-Ceiling SDK ($199)",
-    "at": "2026-12-30T17:06:41Z"
    }
   ],
   "Sieve": [
@@ -270,20 +270,20 @@
  },
  "totals": {
   "Puck": 1965,
-  "Forge": 2258,
-  "Vesper": 1949,
-  "Lexicon": 1937,
+  "Forge": 2259,
+  "Vesper": 1950,
+  "Lexicon": 1938,
   "Ultron": 1540,
   "Reel": 2114,
   "Cut": 1933,
-  "Stage": 1920,
+  "Stage": 1921,
   "Sieve": 2097,
   "Angle": 1575,
   "Dork Scouts": 23429,
   "Jarvis": 1316,
   "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T19:34:03Z",
+ "last_activity": "2026-12-30T20:06:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
