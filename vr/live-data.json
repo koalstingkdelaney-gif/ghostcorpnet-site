@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T11:00:30.387023Z",
+ "generated_at": "2026-12-30T11:19:22.976051Z",
  "metrics": {
   "leads_total": 25505,
   "leads_today": 30,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: Autonomous Agent Spend & Rate-Li\u2026",
+   "text": "Filed invention: Autonomous Agent Spend & Rate-Limit Guardrail SDK ($149)",
+   "at": "2026-12-30T11:05:52Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance & Agent Gov\u2026",
+   "text": "Filed invention: EU AI Act Compliance & Agent Governance Playbook ($249)",
+   "at": "2026-12-30T11:05:45Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Autonomous Agent Incident-Respon\u2026",
+   "text": "Filed invention: Autonomous Agent Incident-Response Playbook ($199)",
+   "at": "2026-12-30T11:05:41Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous Agent Incident-Respon\u2026",
@@ -34,24 +52,6 @@
    "label": "Filed: Autonomous Agent Audit-Trail Gen\u2026",
    "text": "Filed invention: Autonomous Agent Audit-Trail Generator ($199)",
    "at": "2026-12-30T10:47:12Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend-Guardrail & Circu\u2026",
-   "text": "Filed invention: AI Agent Spend-Guardrail & Circuit Breaker Kit",
-   "at": "2026-12-30T10:16:55Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Compliance Readiness K\u2026",
-   "text": "Filed invention: EU AI Act Compliance Readiness Kit ($299)",
-   "at": "2026-12-30T10:16:46Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Spend-Guardrail & Circu\u2026",
-   "text": "Filed invention: AI Agent Spend-Guardrail & Circuit Breaker Kit ($149)",
-   "at": "2026-12-30T10:16:44Z"
   },
   {
    "bot": "ChatGPT",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "Autonomous Agent Incident-Response Playbook ($199)",
+    "at": "2026-12-30T11:05:41Z"
+   },
+   {
     "title": "AI Agent Spend-Guardrail & Circuit Breaker Kit ($149)",
     "at": "2026-12-30T10:16:44Z"
    },
    {
     "title": "Agent API Rate-Limit & Circuit-Breaker Kit ($149)",
     "at": "2026-12-30T09:12:36Z"
-   },
-   {
-    "title": "Autonomous Agent \"Runaway Loop\" Diagnostic Suite ($149)",
-    "at": "2026-12-30T08:11:18Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Compliance & Agent Governance Playbook ($249)",
+    "at": "2026-12-30T11:05:45Z"
+   },
    {
     "title": "EU AI Act Compliance Readiness Kit ($299)",
     "at": "2026-12-30T10:16:46Z"
@@ -183,10 +187,6 @@
    {
     "title": "Autonomous Agent Incident Containment Kit ($149)",
     "at": "2026-12-30T09:12:40Z"
-   },
-   {
-    "title": "Autonomous Agent Regulatory Compliance Auditor ($299)",
-    "at": "2026-12-30T08:11:20Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "Autonomous Agent Spend & Rate-Limit Guardrail SDK ($149)",
+    "at": "2026-12-30T11:05:52Z"
+   },
+   {
     "title": "AI Agent Spend-Guardrail & Circuit Breaker Kit",
     "at": "2026-12-30T10:16:55Z"
    },
    {
     "title": "AI Agent Spend-to-Audit Reconciliation Tool",
     "at": "2026-12-30T09:12:50Z"
-   },
-   {
-    "title": "EU AI Act Agent Log Compliance Audit Kit ($299)",
-    "at": "2026-12-30T08:11:27Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1943,
   "Lexicon": 1930,
   "Ultron": 1540,
-  "Reel": 2104,
-  "Cut": 1923,
+  "Reel": 2105,
+  "Cut": 1924,
   "Stage": 1911,
   "Sieve": 2088,
-  "Angle": 1565,
+  "Angle": 1566,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T10:47:45Z",
+ "last_activity": "2026-12-30T11:05:52Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
