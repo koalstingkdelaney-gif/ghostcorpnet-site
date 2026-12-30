@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T04:24:00.330093Z",
+ "generated_at": "2026-12-30T04:39:08.714495Z",
  "metrics": {
   "leads_total": 25481,
   "leads_today": 6,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
+   "text": "Filed invention: EU AI Act Agent Audit & Remediation Kit ($199)",
+   "at": "2026-12-30T04:26:20Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Agent Guardrail & Compliance Led\u2026",
+   "text": "Filed invention: Agent Guardrail & Compliance Ledger",
+   "at": "2026-12-30T04:26:12Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend & Compliance Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Compliance Auditor",
+   "at": "2026-12-30T04:26:11Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Autonomous AI Agent Circuit Brea\u2026",
@@ -40,24 +58,6 @@
    "label": "Filed: EU AI Act Transparency Log-Gener\u2026",
    "text": "Filed invention: EU AI Act Transparency Log-Generator",
    "at": "2026-12-30T03:55:16Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit & Remediation Kit",
-   "at": "2026-12-30T03:25:11Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit & Remediation Suite",
-   "at": "2026-12-30T03:25:04Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Agent Audit & Remediat\u2026",
-   "text": "Filed invention: EU AI Act Agent Audit & Remediation Kit",
-   "at": "2026-12-30T03:25:00Z"
   },
   {
    "bot": "Vesper",
@@ -157,19 +157,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend & Compliance Auditor",
+    "at": "2026-12-30T04:26:11Z"
+   },
+   {
     "title": "EU AI Act Agent Audit & Remediation Kit",
     "at": "2026-12-30T03:25:00Z"
    },
    {
     "title": "AI Agent Permission Exposure Scanner",
     "at": "2026-12-30T02:44:57Z"
-   },
-   {
-    "title": "Autonomous AI Agent Permission Audit Script Pack",
-    "at": "2026-12-30T01:43:44Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Agent Guardrail & Compliance Ledger",
+    "at": "2026-12-30T04:26:12Z"
+   },
    {
     "title": "EU AI Act Agent Audit & Remediation Suite",
     "at": "2026-12-30T03:25:04Z"
@@ -177,10 +181,6 @@
    {
     "title": "Agent-to-Audit Compliance Engine",
     "at": "2026-12-30T02:44:59Z"
-   },
-   {
-    "title": "AI Incident Response Playbook Pack",
-    "at": "2026-12-29T14:52:27Z"
    }
   ],
   "Stage": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agent Audit & Remediation Kit ($199)",
+    "at": "2026-12-30T04:26:20Z"
+   },
+   {
     "title": "EU AI Act Agent Audit & Remediation Kit",
     "at": "2026-12-30T03:25:11Z"
    },
    {
     "title": "Agent-to-Audit EU AI Act Compliance CLI",
     "at": "2026-12-30T02:45:06Z"
-   },
-   {
-    "title": "AI Agent Permission Exposure Visualizer",
-    "at": "2026-12-30T01:43:54Z"
    }
   ],
   "Dork Scouts": [
@@ -260,16 +260,16 @@
   "Vesper": 1936,
   "Lexicon": 1923,
   "Ultron": 1540,
-  "Reel": 2097,
-  "Cut": 1916,
+  "Reel": 2098,
+  "Cut": 1917,
   "Stage": 1906,
   "Sieve": 2083,
-  "Angle": 1558,
+  "Angle": 1559,
   "Dork Scouts": 23396,
   "Jarvis": 1316,
   "Google Geek Crew": 1649
  },
- "last_activity": "2026-12-30T03:55:45Z",
+ "last_activity": "2026-12-30T04:26:20Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
