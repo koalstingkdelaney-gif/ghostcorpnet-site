@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T21:57:52.176813Z",
+ "generated_at": "2026-12-30T22:12:59.880273Z",
  "metrics": {
   "leads_total": 25532,
   "leads_today": 57,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Incident Response & Com\u2026",
+   "text": "Filed invention: AI Agent Incident Response & Compliance Bundle",
+   "at": "2026-12-30T22:13:00Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Compliance Audit Starter",
+   "text": "Filed invention: AI Agent Compliance Audit Starter",
+   "at": "2026-12-30T22:11:13Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent EU Compliance Playbook\u2026",
+   "text": "Filed invention: AI Agent EU Compliance Playbook Kit",
+   "at": "2026-12-30T22:09:27Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Compliance Audit Starter",
@@ -24,28 +42,10 @@
    "at": "2026-12-30T21:36:40Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Validator",
-   "at": "2026-12-30T21:00:08Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Anomaly Detector",
-   "text": "Filed invention: Agent Spend Anomaly Detector",
-   "at": "2026-12-30T20:59:14Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for Enterprise Agents",
    "at": "2026-12-30T20:40:27Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: LLM Agent Governance Policy Gene\u2026",
-   "text": "Filed invention: LLM Agent Governance Policy Generator ($99)",
-   "at": "2026-12-30T20:06:20Z"
   },
   {
    "bot": "Vesper",
@@ -76,16 +76,14 @@
    "label": "Filed brief LD-20261230-028",
    "text": "Filed lead brief LD-20261230-028",
    "at": "2026-12-30T14:19:11.046459Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-30T10:05:13.010Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent EU Compliance Playbook Kit",
+    "at": "2026-12-30T22:09:27Z"
+   },
    {
     "title": "Agent Spend Anomaly Detector",
     "at": "2026-12-30T20:59:14Z"
@@ -93,13 +91,13 @@
    {
     "title": "EU AI Act Transparency Log Generator ($249)",
     "at": "2026-12-30T18:57:48Z"
-   },
-   {
-    "title": "EU AI Act: Agent-Log Audit Trail Generator ($249)",
-    "at": "2026-12-30T17:06:12Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Compliance Audit Starter",
+    "at": "2026-12-30T22:11:13Z"
+   },
    {
     "title": "EU AI Act Article 12 Log Validator",
     "at": "2026-12-30T21:00:08Z"
@@ -107,10 +105,6 @@
    {
     "title": "AI Agent Runaway Incident Response Kit ($199)",
     "at": "2026-12-30T20:04:33Z"
-   },
-   {
-    "title": "AI Agent Guardrails Deployment Kit ($149)",
-    "at": "2026-12-30T18:58:27Z"
    }
   ],
   "Vesper": [
@@ -185,16 +179,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Incident Response & Compliance Bundle",
+    "at": "2026-12-30T22:13:00Z"
+   },
+   {
     "title": "LLM Agent Governance Policy Generator ($99)",
     "at": "2026-12-30T20:06:20Z"
    },
    {
     "title": "AI Agent Spend-Cap Configuration Kit ($49)",
     "at": "2026-12-30T18:59:35Z"
-   },
-   {
-    "title": "Autonomous AI Agent Circuit-Breaker Kit ($149)",
-    "at": "2026-12-30T17:58:54Z"
    }
   ],
   "Sieve": [
@@ -269,21 +263,21 @@
   ]
  },
  "totals": {
-  "Puck": 1966,
-  "Forge": 2260,
+  "Puck": 1967,
+  "Forge": 2261,
   "Vesper": 1950,
   "Lexicon": 1938,
   "Ultron": 1540,
   "Reel": 2115,
   "Cut": 1935,
-  "Stage": 1921,
+  "Stage": 1922,
   "Sieve": 2097,
   "Angle": 1576,
   "Dork Scouts": 23429,
   "Jarvis": 1316,
   "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T21:38:30Z",
+ "last_activity": "2026-12-30T22:13:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
