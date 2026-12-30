@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T10:15:03.433611Z",
+ "generated_at": "2026-12-30T10:30:12.432393Z",
  "metrics": {
-  "leads_total": 25491,
-  "leads_today": 16,
+  "leads_total": 25497,
+  "leads_today": 22,
   "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-Guardrail & Circu\u2026",
+   "text": "Filed invention: AI Agent Spend-Guardrail & Circuit Breaker Kit",
+   "at": "2026-12-30T10:16:55Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance Readiness K\u2026",
+   "text": "Filed invention: EU AI Act Compliance Readiness Kit ($299)",
+   "at": "2026-12-30T10:16:46Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend-Guardrail & Circu\u2026",
+   "text": "Filed invention: AI Agent Spend-Guardrail & Circuit Breaker Kit ($149)",
+   "at": "2026-12-30T10:16:44Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -46,24 +64,6 @@
    "label": "Filed: Agent-Mesh API Cost-Spike Alarm\u2026",
    "text": "Filed invention: Agent-Mesh API Cost-Spike Alarm ($99)",
    "at": "2026-12-30T09:45:53Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Spend-to-Audit Reconcil\u2026",
-   "text": "Filed invention: AI Agent Spend-to-Audit Reconciliation Tool",
-   "at": "2026-12-30T09:12:50Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Incident Contai\u2026",
-   "text": "Filed invention: Autonomous Agent Incident Containment Kit ($149)",
-   "at": "2026-12-30T09:12:40Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Agent API Rate-Limit & Circuit-B\u2026",
-   "text": "Filed invention: Agent API Rate-Limit & Circuit-Breaker Kit ($149)",
-   "at": "2026-12-30T09:12:36Z"
   },
   {
    "bot": "Stage",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend-Guardrail & Circuit Breaker Kit ($149)",
+    "at": "2026-12-30T10:16:44Z"
+   },
+   {
     "title": "Agent API Rate-Limit & Circuit-Breaker Kit ($149)",
     "at": "2026-12-30T09:12:36Z"
    },
    {
     "title": "Autonomous Agent \"Runaway Loop\" Diagnostic Suite ($149)",
     "at": "2026-12-30T08:11:18Z"
-   },
-   {
-    "title": "Autonomous Agent Spend-Guardrail Toolkit ($199)",
-    "at": "2026-12-30T07:10:07Z"
    }
   ],
   "Cut": [
+   {
+    "title": "EU AI Act Compliance Readiness Kit ($299)",
+    "at": "2026-12-30T10:16:46Z"
+   },
    {
     "title": "Autonomous Agent Incident Containment Kit ($149)",
     "at": "2026-12-30T09:12:40Z"
@@ -183,10 +187,6 @@
    {
     "title": "Autonomous Agent Regulatory Compliance Auditor ($299)",
     "at": "2026-12-30T08:11:20Z"
-   },
-   {
-    "title": "Autonomous Agent Compliance & Audit Ledger ($249)",
-    "at": "2026-12-30T07:10:10Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-Guardrail & Circuit Breaker Kit",
+    "at": "2026-12-30T10:16:55Z"
+   },
+   {
     "title": "AI Agent Spend-to-Audit Reconciliation Tool",
     "at": "2026-12-30T09:12:50Z"
    },
    {
     "title": "EU AI Act Agent Log Compliance Audit Kit ($299)",
     "at": "2026-12-30T08:11:27Z"
-   },
-   {
-    "title": "Autonomous Agent Latency & Cost Benchmarking Suite ($199)",
-    "at": "2026-12-30T07:10:16Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1942,
   "Lexicon": 1929,
   "Ultron": 1540,
-  "Reel": 2103,
-  "Cut": 1922,
+  "Reel": 2104,
+  "Cut": 1923,
   "Stage": 1910,
   "Sieve": 2087,
-  "Angle": 1564,
+  "Angle": 1565,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T10:05:13.010Z",
+ "last_activity": "2026-12-30T10:16:55Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
