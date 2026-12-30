@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T09:09:51.390011Z",
+ "generated_at": "2026-12-30T09:14:23.724331Z",
  "metrics": {
   "leads_total": 25491,
   "leads_today": 16,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Spend-to-Audit Reconcil\u2026",
+   "text": "Filed invention: AI Agent Spend-to-Audit Reconciliation Tool",
+   "at": "2026-12-30T09:12:50Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: Autonomous Agent Incident Contai\u2026",
+   "text": "Filed invention: Autonomous Agent Incident Containment Kit ($149)",
+   "at": "2026-12-30T09:12:40Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: Agent API Rate-Limit & Circuit-B\u2026",
+   "text": "Filed invention: Agent API Rate-Limit & Circuit-Breaker Kit ($149)",
+   "at": "2026-12-30T09:12:36Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: Agent-Mesh Latency & Cost Benchm\u2026",
@@ -28,24 +46,6 @@
    "label": "Filed: Agent-Log EU AI Act Compliance V\u2026",
    "text": "Filed invention: Agent-Log EU AI Act Compliance Validator ($299)",
    "at": "2026-12-30T08:41:45Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Agent Log Compliance A\u2026",
-   "text": "Filed invention: EU AI Act Agent Log Compliance Audit Kit ($299)",
-   "at": "2026-12-30T08:11:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: Autonomous Agent Regulatory Comp\u2026",
-   "text": "Filed invention: Autonomous Agent Regulatory Compliance Auditor ($299)",
-   "at": "2026-12-30T08:11:20Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Autonomous Agent \"Runaway Loop\"\u2026",
-   "text": "Filed invention: Autonomous Agent \"Runaway Loop\" Diagnostic Suite ($149)",
-   "at": "2026-12-30T08:11:18Z"
   },
   {
    "bot": "Sieve",
@@ -163,19 +163,23 @@
   ],
   "Reel": [
    {
+    "title": "Agent API Rate-Limit & Circuit-Breaker Kit ($149)",
+    "at": "2026-12-30T09:12:36Z"
+   },
+   {
     "title": "Autonomous Agent \"Runaway Loop\" Diagnostic Suite ($149)",
     "at": "2026-12-30T08:11:18Z"
    },
    {
     "title": "Autonomous Agent Spend-Guardrail Toolkit ($199)",
     "at": "2026-12-30T07:10:07Z"
-   },
-   {
-    "title": "Agent Spend Guardrail Kit ($199)",
-    "at": "2026-12-30T06:15:57Z"
    }
   ],
   "Cut": [
+   {
+    "title": "Autonomous Agent Incident Containment Kit ($149)",
+    "at": "2026-12-30T09:12:40Z"
+   },
    {
     "title": "Autonomous Agent Regulatory Compliance Auditor ($299)",
     "at": "2026-12-30T08:11:20Z"
@@ -183,10 +187,6 @@
    {
     "title": "Autonomous Agent Compliance & Audit Ledger ($249)",
     "at": "2026-12-30T07:10:10Z"
-   },
-   {
-    "title": "AI Agent Spend-Cap Calculator",
-    "at": "2026-12-30T06:15:59Z"
    }
   ],
   "Stage": [
@@ -219,16 +219,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Spend-to-Audit Reconciliation Tool",
+    "at": "2026-12-30T09:12:50Z"
+   },
+   {
     "title": "EU AI Act Agent Log Compliance Audit Kit ($299)",
     "at": "2026-12-30T08:11:27Z"
    },
    {
     "title": "Autonomous Agent Latency & Cost Benchmarking Suite ($199)",
     "at": "2026-12-30T07:10:16Z"
-   },
-   {
-    "title": "EU AI Act Compliance Readiness Kit ($299)",
-    "at": "2026-12-30T06:16:05Z"
    }
   ],
   "Dork Scouts": [
@@ -280,16 +280,16 @@
   "Vesper": 1941,
   "Lexicon": 1928,
   "Ultron": 1540,
-  "Reel": 2102,
-  "Cut": 1921,
+  "Reel": 2103,
+  "Cut": 1922,
   "Stage": 1910,
   "Sieve": 2086,
-  "Angle": 1563,
+  "Angle": 1564,
   "Dork Scouts": 23406,
   "Jarvis": 1316,
   "Google Geek Crew": 1667
  },
- "last_activity": "2026-12-30T08:41:57Z",
+ "last_activity": "2026-12-30T09:12:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
