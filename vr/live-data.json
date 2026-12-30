@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T20:57:15.476372Z",
+ "generated_at": "2026-12-30T21:12:24.171996Z",
  "metrics": {
   "leads_total": 25532,
   "leads_today": 57,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Validator",
+   "at": "2026-12-30T21:00:08Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: Agent Spend Anomaly Detector",
+   "text": "Filed invention: Agent Spend Anomaly Detector",
+   "at": "2026-12-30T20:59:14Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU AI Act Incident Response Tool\u2026",
@@ -36,12 +48,6 @@
    "at": "2026-12-30T20:04:53Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Runaway Incident Respon\u2026",
-   "text": "Filed invention: AI Agent Runaway Incident Response Kit ($199)",
-   "at": "2026-12-30T20:04:33Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook ($149)",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Spend Incident Post-Mor\u2026",
    "text": "Filed invention: AI Agent Spend Incident Post-Mortem Kit ($149)",
    "at": "2026-12-30T18:59:38Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Transparency Log Gener\u2026",
-   "text": "Filed invention: EU AI Act Transparency Log Generator ($249)",
-   "at": "2026-12-30T18:57:48Z"
   },
   {
    "bot": "Dork Scouts",
@@ -87,19 +87,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "Agent Spend Anomaly Detector",
+    "at": "2026-12-30T20:59:14Z"
+   },
+   {
     "title": "EU AI Act Transparency Log Generator ($249)",
     "at": "2026-12-30T18:57:48Z"
    },
    {
     "title": "EU AI Act: Agent-Log Audit Trail Generator ($249)",
     "at": "2026-12-30T17:06:12Z"
-   },
-   {
-    "title": "EU AI Act Agent-Readiness Assessment & Audit Playbook ($99)",
-    "at": "2026-12-30T16:04:50Z"
    }
   ],
   "Forge": [
+   {
+    "title": "EU AI Act Article 12 Log Validator",
+    "at": "2026-12-30T21:00:08Z"
+   },
    {
     "title": "AI Agent Runaway Incident Response Kit ($199)",
     "at": "2026-12-30T20:04:33Z"
@@ -107,10 +111,6 @@
    {
     "title": "AI Agent Guardrails Deployment Kit ($149)",
     "at": "2026-12-30T18:58:27Z"
-   },
-   {
-    "title": "Autonomous Agent Cost-Ceiling Middleware ($199)",
-    "at": "2026-12-30T17:06:25Z"
    }
   ],
   "Vesper": [
@@ -269,8 +269,8 @@
   ]
  },
  "totals": {
-  "Puck": 1965,
-  "Forge": 2259,
+  "Puck": 1966,
+  "Forge": 2260,
   "Vesper": 1950,
   "Lexicon": 1938,
   "Ultron": 1540,
@@ -283,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T20:40:30Z",
+ "last_activity": "2026-12-30T21:00:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
