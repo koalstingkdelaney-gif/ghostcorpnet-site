@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T19:27:00.860495Z",
+ "generated_at": "2026-12-30T19:42:09.848690Z",
  "metrics": {
   "leads_total": 25532,
   "leads_today": 57,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1641
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Agent Incident Log Val\u2026",
+   "text": "Filed invention: EU AI Act Agent Incident Log Validator ($149)",
+   "at": "2026-12-30T19:34:03Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Runaway Incident Respon\u2026",
+   "text": "Filed invention: AI Agent Runaway Incident Response Kit ($199)",
+   "at": "2026-12-30T19:32:30Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend Incident Post-Mor\u2026",
@@ -46,18 +58,6 @@
    "label": "Filed: EU AI Act Transparency Log Gener\u2026",
    "text": "Filed invention: EU AI Act Transparency Log Generator ($249)",
    "at": "2026-12-30T18:57:48Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook ($199)",
-   "at": "2026-12-30T18:31:09Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend-Guard Middleware\u2026",
-   "text": "Filed invention: AI Agent Spend-Guard Middleware SDK",
-   "at": "2026-12-30T18:30:52Z"
   },
   {
    "bot": "Reel",
@@ -171,16 +171,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Runaway Incident Response Kit ($199)",
+    "at": "2026-12-30T19:32:30Z"
+   },
+   {
     "title": "AI Agent Spend-Guard Middleware SDK",
     "at": "2026-12-30T18:30:52Z"
    },
    {
     "title": "EU AI Act: Automated Conformity Assessment Suite ($299)",
     "at": "2026-12-30T17:26:53Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook & Audit Suite",
-    "at": "2026-12-30T16:35:59Z"
    }
   ],
   "Stage": [
@@ -213,16 +213,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Agent Incident Log Validator ($149)",
+    "at": "2026-12-30T19:34:03Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook ($199)",
     "at": "2026-12-30T18:31:09Z"
    },
    {
     "title": "EU AI Act: Automated Conformity Assessment Suite ($299)",
     "at": "2026-12-30T17:27:25Z"
-   },
-   {
-    "title": "AI Agent Spend-Guard SDK ($199)",
-    "at": "2026-12-30T16:36:07Z"
    }
   ],
   "Dork Scouts": [
@@ -275,15 +275,15 @@
   "Lexicon": 1937,
   "Ultron": 1540,
   "Reel": 2114,
-  "Cut": 1932,
+  "Cut": 1933,
   "Stage": 1920,
   "Sieve": 2097,
-  "Angle": 1574,
+  "Angle": 1575,
   "Dork Scouts": 23429,
   "Jarvis": 1316,
   "Google Geek Crew": 1679
  },
- "last_activity": "2026-12-30T18:59:38Z",
+ "last_activity": "2026-12-30T19:34:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
