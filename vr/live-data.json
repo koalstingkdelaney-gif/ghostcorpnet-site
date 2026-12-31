@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T02:35:46.460054Z",
+ "generated_at": "2026-12-31T02:50:54.338372Z",
  "metrics": {
   "leads_total": 25549,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Google Geek Crew",
+   "label": "Filed brief LD-20261231-019",
+   "text": "Filed lead brief LD-20261231-019",
+   "at": "2026-12-31T02:38:23.785726Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend Circuit Breaker f\u2026",
@@ -240,6 +246,20 @@
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
    }
+  ],
+  "Google Geek Crew": [
+   {
+    "title": "Brief LD-20261231-019",
+    "at": "2026-12-31T02:38:23.785726Z"
+   },
+   {
+    "title": "Brief LD-20261231-018",
+    "at": "2026-12-31T02:38:23.785726Z"
+   },
+   {
+    "title": "Brief LD-20261231-017",
+    "at": "2026-12-31T02:38:23.785726Z"
+   }
   ]
  },
  "totals": {
@@ -255,9 +275,9 @@
   "Angle": 1577,
   "Dork Scouts": 23441,
   "Jarvis": 1316,
-  "Google Geek Crew": 1679
+  "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T02:22:30Z",
+ "last_activity": "2026-12-31T02:38:23.785726Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
