@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T12:19:09.034962Z",
+ "generated_at": "2026-12-31T12:34:15.320779Z",
  "metrics": {
   "leads_total": 25599,
   "leads_today": 45,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU Incident-Response Kit for AI\u2026",
+   "text": "Filed invention: EU Incident-Response Kit for AI Agent Deployments",
+   "at": "2026-12-31T12:29:09Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: RoofPros",
@@ -58,12 +64,6 @@
    "label": "Filed brief LD-20261231-019",
    "text": "Filed lead brief LD-20261231-019",
    "at": "2026-12-31T02:38:23.785726Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Certified AI Incident Response P\u2026",
-   "text": "Filed invention: Certified AI Incident Response Playbook",
-   "at": "2026-12-31T00:23:19Z"
   }
  ],
  "outputs": {
@@ -167,16 +167,16 @@
   ],
   "Stage": [
    {
+    "title": "EU Incident-Response Kit for AI Agent Deployments",
+    "at": "2026-12-31T12:29:09Z"
+   },
+   {
     "title": "Certified AI Incident Response Playbook",
     "at": "2026-12-31T00:23:19Z"
    },
    {
     "title": "AI Agent Incident Response & Compliance Bundle",
     "at": "2026-12-30T22:13:00Z"
-   },
-   {
-    "title": "LLM Agent Governance Policy Generator ($99)",
-    "at": "2026-12-30T20:06:20Z"
    }
   ],
   "Sieve": [
@@ -258,14 +258,14 @@
   "Ultron": 1540,
   "Reel": 2115,
   "Cut": 1935,
-  "Stage": 1923,
+  "Stage": 1924,
   "Sieve": 2097,
   "Angle": 1580,
   "Dork Scouts": 23465,
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T11:26:45Z",
+ "last_activity": "2026-12-31T12:29:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
