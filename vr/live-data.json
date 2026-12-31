@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T20:51:26.358080Z",
+ "generated_at": "2026-12-31T21:12:29.571927Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 59,
@@ -13,9 +13,15 @@
  "recent": [
   {
    "bot": "Stage",
-   "label": "Filed: EU AI Act 72\u2011Hour Incident Respo\u2026",
-   "text": "Filed invention: EU AI Act 72\u2011Hour Incident Response Automation Kit",
-   "at": "2026-12-31T19:33:50Z"
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook",
+   "at": "2026-12-31T21:02:25Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Incident Response Dock\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Docker Kit",
+   "at": "2026-12-31T20:59:50Z"
   },
   {
    "bot": "Puck",
@@ -40,12 +46,6 @@
    "label": "Filed lead: Roof Angel",
    "text": "Filed lead: Roof Angel",
    "at": "2026-12-31T17:27:33Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Kit f\u2026",
-   "text": "Filed invention: AI Agent Incident Response Kit for EU AI Act Compliance",
-   "at": "2026-12-31T17:14:50Z"
   },
   {
    "bot": "Vesper",
@@ -95,16 +95,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Incident Response Docker Kit",
+    "at": "2026-12-31T20:59:50Z"
+   },
+   {
     "title": "AI Agent Incident Response Kit for EU AI Act Compliance",
     "at": "2026-12-31T17:14:50Z"
    },
    {
     "title": "EU AI Act Agent Incident Response Playbook",
     "at": "2026-12-31T15:57:42Z"
-   },
-   {
-    "title": "AI Compliance Incident Response Kit",
-    "at": "2026-12-31T08:51:01Z"
    }
   ],
   "Vesper": [
@@ -179,16 +179,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Incident Response Playbook",
+    "at": "2026-12-31T21:02:25Z"
+   },
+   {
     "title": "EU AI Act 72\u2011Hour Incident Response Automation Kit",
     "at": "2026-12-31T19:33:50Z"
    },
    {
     "title": "EU Incident-Response Kit for AI Agent Deployments",
     "at": "2026-12-31T12:29:09Z"
-   },
-   {
-    "title": "Certified AI Incident Response Playbook",
-    "at": "2026-12-31T00:23:19Z"
    }
   ],
   "Sieve": [
@@ -264,20 +264,20 @@
  },
  "totals": {
   "Puck": 1973,
-  "Forge": 2268,
+  "Forge": 2269,
   "Vesper": 1956,
   "Lexicon": 1942,
   "Ultron": 1541,
   "Reel": 2116,
   "Cut": 1937,
-  "Stage": 1925,
+  "Stage": 1926,
   "Sieve": 2097,
   "Angle": 1581,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T19:33:50Z",
+ "last_activity": "2026-12-31T21:02:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
