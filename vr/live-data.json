@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T13:04:36.027212Z",
+ "generated_at": "2026-12-31T13:19:46.035567Z",
  "metrics": {
   "leads_total": 25599,
   "leads_today": 45,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: EU Incident-Response Kit for AI\u2026",
+   "text": "Filed invention: EU Incident-Response Kit for AI Agent Deployments",
+   "at": "2026-12-31T13:06:18Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU Incident-Response Kit for AI\u2026",
@@ -153,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU Incident-Response Kit for AI Agent Deployments",
+    "at": "2026-12-31T13:06:18Z"
+   },
+   {
     "title": "AI Agent Compliance Audit Starter",
     "at": "2026-12-30T21:36:40Z"
    },
    {
     "title": "EU AI Act Incident Response Toolkit",
     "at": "2026-12-30T20:40:30Z"
-   },
-   {
-    "title": "AI Agent Runaway Incident Response Kit ($199)",
-    "at": "2026-12-30T19:32:30Z"
    }
   ],
   "Stage": [
@@ -257,7 +263,7 @@
   "Lexicon": 1940,
   "Ultron": 1540,
   "Reel": 2115,
-  "Cut": 1935,
+  "Cut": 1936,
   "Stage": 1924,
   "Sieve": 2097,
   "Angle": 1580,
@@ -265,7 +271,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T12:29:09Z",
+ "last_activity": "2026-12-31T13:06:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
