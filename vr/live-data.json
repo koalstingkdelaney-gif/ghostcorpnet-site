@@ -1,8 +1,8 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T14:38:38.055495Z",
+ "generated_at": "2026-12-31T14:53:46.037033Z",
  "metrics": {
-  "leads_total": 25599,
+  "leads_total": 25605,
   "leads_today": 45,
   "ideas_built": 474,
   "ideas_total": 613,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
+   "at": "2026-12-31T14:43:38Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Incident Response Playbook fo\u2026",
+   "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
+   "at": "2026-12-31T14:42:45Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Audit Trail Kit",
+   "text": "Filed invention: Agent Audit Trail Kit",
+   "at": "2026-12-31T14:41:39Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Incident Response Kitchen: A\u2026",
@@ -28,18 +46,6 @@
    "label": "Filed: EU AI Agent Incident Response Pl\u2026",
    "text": "Filed invention: EU AI Agent Incident Response Playbook with Live Compliance Checker",
    "at": "2026-12-31T13:29:30Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Agent Incident Response Pl\u2026",
-   "text": "Filed invention: EU AI Agent Incident Response Playbook with Live Compliance Checker",
-   "at": "2026-12-31T13:27:29Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: EU Incident-Response Kit for AI\u2026",
-   "text": "Filed invention: EU Incident-Response Kit for AI Agent Deployments",
-   "at": "2026-12-31T13:06:18Z"
   },
   {
    "bot": "Stage",
@@ -103,16 +109,16 @@
   ],
   "Vesper": [
    {
+    "title": "Agent Audit Trail Kit",
+    "at": "2026-12-31T14:41:39Z"
+   },
+   {
     "title": "EU AI Agent Incident Response Playbook with Live Compliance\u2026",
     "at": "2026-12-31T13:27:29Z"
    },
    {
     "title": "EU AI Agent Incident Response Playbook",
     "at": "2026-12-31T06:38:08Z"
-   },
-   {
-    "title": "AI Agent Spend Circuit Breaker for EU AI Act Compliance",
-    "at": "2026-12-31T02:22:30Z"
    }
   ],
   "Lexicon": [
@@ -145,19 +151,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Incident Response Playbook for EU AI Act Compliance",
+    "at": "2026-12-31T14:42:45Z"
+   },
+   {
     "title": "AI Incident Response Playbook for Enterprise Agents",
     "at": "2026-12-30T20:40:27Z"
    },
    {
     "title": "Autonomous AI Agent Cost-Cap SDK",
     "at": "2026-12-30T18:30:47Z"
-   },
-   {
-    "title": "Autonomous AI Agent Cost-Cap SDK ($199)",
-    "at": "2026-12-30T17:26:50Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Incident Response Playbook for EU AI Act Compliance",
+    "at": "2026-12-31T14:43:38Z"
+   },
    {
     "title": "EU Incident-Response Kit for AI Agent Deployments",
     "at": "2026-12-31T13:06:18Z"
@@ -165,10 +175,6 @@
    {
     "title": "AI Agent Compliance Audit Starter",
     "at": "2026-12-30T21:36:40Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Toolkit",
-    "at": "2026-12-30T20:40:30Z"
    }
   ],
   "Stage": [
@@ -259,11 +265,11 @@
  "totals": {
   "Puck": 1972,
   "Forge": 2266,
-  "Vesper": 1954,
+  "Vesper": 1955,
   "Lexicon": 1940,
   "Ultron": 1540,
-  "Reel": 2115,
-  "Cut": 1936,
+  "Reel": 2116,
+  "Cut": 1937,
   "Stage": 1924,
   "Sieve": 2097,
   "Angle": 1581,
@@ -271,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T14:36:42Z",
+ "last_activity": "2026-12-31T14:43:38Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
