@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T16:54:52.047108Z",
+ "generated_at": "2026-12-31T17:10:01.605604Z",
  "metrics": {
   "leads_total": 25607,
   "leads_today": 47,
@@ -70,12 +70,6 @@
    "label": "Filed lead: RoofPros",
    "text": "Filed lead: RoofPros",
    "at": "2026-12-31T11:26:45Z"
-  },
-  {
-   "bot": "ChatGPT",
-   "label": "Updated the Notion bridge",
-   "text": "Updated the Notion bridge page",
-   "at": "2026-12-31T05:09:01.473Z"
   }
  ],
  "outputs": {
