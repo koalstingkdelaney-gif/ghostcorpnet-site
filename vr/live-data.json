@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T03:23:24.737536Z",
+ "generated_at": "2026-12-31T03:38:33.312844Z",
  "metrics": {
   "leads_total": 25549,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: The EU AI Act Article 12 Log Val\u2026",
+   "text": "Filed invention: The EU AI Act Article 12 Log Validator",
+   "at": "2026-12-31T03:28:01Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Agent Spend Control Kit",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Spend Circuit Breaker f\u2026",
    "text": "Filed invention: AI Agent Spend Circuit Breaker for EU AI Act Compliance",
    "at": "2026-12-31T02:22:30Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: Agent Spend Circuit Breaker: EU\u2026",
-   "text": "Filed invention: Agent Spend Circuit Breaker: EU AI Act Compliant Spend Controls",
-   "at": "2026-12-31T02:20:42Z"
   },
   {
    "bot": "Stage",
@@ -81,16 +81,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "The EU AI Act Article 12 Log Validator",
+    "at": "2026-12-31T03:28:01Z"
+   },
+   {
     "title": "Agent Spend Circuit Breaker: EU AI Act Compliant Spend Cont\u2026",
     "at": "2026-12-31T02:20:42Z"
    },
    {
     "title": "Certified AI Incident Response Playbook",
     "at": "2026-12-31T00:20:20Z"
-   },
-   {
-    "title": "AI Agent EU Compliance Playbook Kit",
-    "at": "2026-12-30T22:09:27Z"
    }
   ],
   "Forge": [
@@ -263,7 +263,7 @@
   ]
  },
  "totals": {
-  "Puck": 1969,
+  "Puck": 1970,
   "Forge": 2262,
   "Vesper": 1952,
   "Lexicon": 1939,
@@ -277,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T02:57:07Z",
+ "last_activity": "2026-12-31T03:28:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
