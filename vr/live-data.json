@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T14:23:30.559835Z",
+ "generated_at": "2026-12-31T14:38:38.055495Z",
  "metrics": {
   "leads_total": 25599,
   "leads_today": 45,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Incident Response Kitchen: A\u2026",
+   "text": "Filed invention: AI Incident Response Kitchen: A Step\u2011by\u2011Step Playbook",
+   "at": "2026-12-31T14:36:42Z"
+  },
   {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261231-031",
@@ -60,12 +66,6 @@
    "at": "2026-12-31T07:47:38Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12 Log Audit C\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Audit CLI",
-   "at": "2026-12-31T07:47:34Z"
-  },
-  {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Incident Response Kitchen: A Step\u2011by\u2011Step Playbook",
+    "at": "2026-12-31T14:36:42Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log Audit CLI",
     "at": "2026-12-31T07:47:34Z"
    },
    {
     "title": "The EU AI Act Article 12 Log Validator",
     "at": "2026-12-31T03:28:01Z"
-   },
-   {
-    "title": "Agent Spend Circuit Breaker: EU AI Act Compliant Spend Cont\u2026",
-    "at": "2026-12-31T02:20:42Z"
    }
   ],
   "Forge": [
@@ -257,7 +257,7 @@
   ]
  },
  "totals": {
-  "Puck": 1971,
+  "Puck": 1972,
   "Forge": 2266,
   "Vesper": 1954,
   "Lexicon": 1940,
@@ -271,7 +271,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T14:19:28.974274Z",
+ "last_activity": "2026-12-31T14:36:42Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
