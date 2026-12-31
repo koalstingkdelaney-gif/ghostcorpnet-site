@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T15:54:21.602936Z",
+ "generated_at": "2026-12-31T16:09:31.550407Z",
  "metrics": {
   "leads_total": 25605,
   "leads_today": 45,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend Control Kit",
+   "text": "Filed invention: AI Agent Spend Control Kit",
+   "at": "2026-12-31T15:57:44Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
+   "text": "Filed invention: EU AI Act Agent Incident Response Playbook",
+   "at": "2026-12-31T15:57:42Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook",
+   "at": "2026-12-31T15:57:38Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
@@ -22,12 +40,6 @@
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
    "at": "2026-12-31T14:42:45Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: Agent Audit Trail Kit",
-   "text": "Filed invention: Agent Audit Trail Kit",
-   "at": "2026-12-31T14:41:39Z"
   },
   {
    "bot": "Puck",
@@ -60,18 +72,6 @@
    "at": "2026-12-31T11:26:45Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Compliance Incident Response\u2026",
-   "text": "Filed invention: AI Compliance Incident Response Kit",
-   "at": "2026-12-31T08:51:01Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Audit Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Audit Trail Generator",
-   "at": "2026-12-31T07:47:38Z"
-  },
-  {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
@@ -95,19 +95,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Agent Incident Response Playbook",
+    "at": "2026-12-31T15:57:42Z"
+   },
+   {
     "title": "AI Compliance Incident Response Kit",
     "at": "2026-12-31T08:51:01Z"
    },
    {
     "title": "AI Agent Spend & Permission Audit Kit",
     "at": "2026-12-31T07:47:41Z"
-   },
-   {
-    "title": "EU AI Agent Incident Response Template Pack",
-    "at": "2026-12-31T06:37:45Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Spend Control Kit",
+    "at": "2026-12-31T15:57:44Z"
+   },
    {
     "title": "Agent Audit Trail Kit",
     "at": "2026-12-31T14:41:39Z"
@@ -115,13 +119,13 @@
    {
     "title": "EU AI Agent Incident Response Playbook with Live Compliance\u2026",
     "at": "2026-12-31T13:27:29Z"
-   },
-   {
-    "title": "EU AI Agent Incident Response Playbook",
-    "at": "2026-12-31T06:38:08Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Incident Response Playbook",
+    "at": "2026-12-31T15:57:38Z"
+   },
    {
     "title": "EU AI Act Article 12 Audit Trail Generator",
     "at": "2026-12-31T07:47:38Z"
@@ -129,10 +133,6 @@
    {
     "title": "EU AI Act Agent Classification & Documentation Kit",
     "at": "2026-12-31T00:20:54Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook ($149)",
-    "at": "2026-12-30T20:04:15Z"
    }
   ],
   "Ultron": [
@@ -264,9 +264,9 @@
  },
  "totals": {
   "Puck": 1972,
-  "Forge": 2266,
-  "Vesper": 1955,
-  "Lexicon": 1940,
+  "Forge": 2267,
+  "Vesper": 1956,
+  "Lexicon": 1941,
   "Ultron": 1540,
   "Reel": 2116,
   "Cut": 1937,
@@ -277,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T14:43:38Z",
+ "last_activity": "2026-12-31T15:57:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
