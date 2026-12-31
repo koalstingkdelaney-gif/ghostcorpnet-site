@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T06:36:21.946599Z",
+ "generated_at": "2026-12-31T06:51:33.393178Z",
  "metrics": {
   "leads_total": 25567,
   "leads_today": 18,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Agent Incident Response Pl\u2026",
+   "text": "Filed invention: EU AI Agent Incident Response Playbook",
+   "at": "2026-12-31T06:38:08Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Agent Incident Response Te\u2026",
+   "text": "Filed invention: EU AI Agent Incident Response Template Pack",
+   "at": "2026-12-31T06:37:45Z"
+  },
+  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Purple Pearl Med Spa",
    "text": "Filed lead: Purple Pearl Med Spa",
    "at": "2026-12-31T05:27:18Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Agent Spend Audit Pack",
-   "text": "Filed invention: EU AI Agent Spend Audit Pack",
-   "at": "2026-12-31T05:24:02Z"
   },
   {
    "bot": "ChatGPT",
@@ -46,12 +52,6 @@
    "label": "Filed brief LD-20261231-019",
    "text": "Filed lead brief LD-20261231-019",
    "at": "2026-12-31T02:38:23.785726Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Circuit Breaker f\u2026",
-   "text": "Filed invention: AI Agent Spend Circuit Breaker for EU AI Act Compliance",
-   "at": "2026-12-31T02:22:30Z"
   },
   {
    "bot": "Stage",
@@ -101,19 +101,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Agent Incident Response Template Pack",
+    "at": "2026-12-31T06:37:45Z"
+   },
+   {
     "title": "EU AI Agent Spend Audit Pack",
     "at": "2026-12-31T05:24:02Z"
    },
    {
     "title": "EU AI Act Agent Classification & Incident Response Bundle",
     "at": "2026-12-31T00:21:11Z"
-   },
-   {
-    "title": "AI Agent Compliance Audit Starter",
-    "at": "2026-12-30T22:11:13Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "EU AI Agent Incident Response Playbook",
+    "at": "2026-12-31T06:38:08Z"
+   },
    {
     "title": "AI Agent Spend Circuit Breaker for EU AI Act Compliance",
     "at": "2026-12-31T02:22:30Z"
@@ -121,10 +125,6 @@
    {
     "title": "Certified AI Incident Response Playbook",
     "at": "2026-12-31T00:22:19Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Auditor",
-    "at": "2026-12-30T20:04:53Z"
    }
   ],
   "Lexicon": [
@@ -270,8 +270,8 @@
  },
  "totals": {
   "Puck": 1970,
-  "Forge": 2263,
-  "Vesper": 1952,
+  "Forge": 2264,
+  "Vesper": 1953,
   "Lexicon": 1939,
   "Ultron": 1540,
   "Reel": 2115,
@@ -283,7 +283,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T05:27:18Z",
+ "last_activity": "2026-12-31T06:38:08Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
