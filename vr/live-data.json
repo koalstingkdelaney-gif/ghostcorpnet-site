@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T07:37:00.579296Z",
+ "generated_at": "2026-12-31T07:52:09.723418Z",
  "metrics": {
   "leads_total": 25572,
   "leads_today": 18,
@@ -12,16 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Audit Kit",
+   "at": "2026-12-31T07:47:41Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 12 Audit Trail\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Audit Trail Generator",
+   "at": "2026-12-31T07:47:38Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Article 12 Log Audit C\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Audit CLI",
+   "at": "2026-12-31T07:47:34Z"
+  },
+  {
    "bot": "Vesper",
    "label": "Filed: EU AI Agent Incident Response Pl\u2026",
    "text": "Filed invention: EU AI Agent Incident Response Playbook",
    "at": "2026-12-31T06:38:08Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Agent Incident Response Te\u2026",
-   "text": "Filed invention: EU AI Agent Incident Response Template Pack",
-   "at": "2026-12-31T06:37:45Z"
   },
   {
    "bot": "Dork Scouts",
@@ -42,12 +54,6 @@
    "at": "2026-12-31T04:19:01Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: The EU AI Act Article 12 Log Val\u2026",
-   "text": "Filed invention: The EU AI Act Article 12 Log Validator",
-   "at": "2026-12-31T03:28:01Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261231-019",
    "text": "Filed lead brief LD-20261231-019",
@@ -58,12 +64,6 @@
    "label": "Filed: Certified AI Incident Response P\u2026",
    "text": "Filed invention: Certified AI Incident Response Playbook",
    "at": "2026-12-31T00:23:19Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Classification &\u2026",
-   "text": "Filed invention: EU AI Act Agent Classification & Documentation Kit",
-   "at": "2026-12-31T00:20:54Z"
   },
   {
    "bot": "Cut",
@@ -81,19 +81,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Article 12 Log Audit CLI",
+    "at": "2026-12-31T07:47:34Z"
+   },
+   {
     "title": "The EU AI Act Article 12 Log Validator",
     "at": "2026-12-31T03:28:01Z"
    },
    {
     "title": "Agent Spend Circuit Breaker: EU AI Act Compliant Spend Cont\u2026",
     "at": "2026-12-31T02:20:42Z"
-   },
-   {
-    "title": "Certified AI Incident Response Playbook",
-    "at": "2026-12-31T00:20:20Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Spend & Permission Audit Kit",
+    "at": "2026-12-31T07:47:41Z"
+   },
    {
     "title": "EU AI Agent Incident Response Template Pack",
     "at": "2026-12-31T06:37:45Z"
@@ -101,10 +105,6 @@
    {
     "title": "EU AI Agent Spend Audit Pack",
     "at": "2026-12-31T05:24:02Z"
-   },
-   {
-    "title": "EU AI Act Agent Classification & Incident Response Bundle",
-    "at": "2026-12-31T00:21:11Z"
    }
   ],
   "Vesper": [
@@ -123,16 +123,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 12 Audit Trail Generator",
+    "at": "2026-12-31T07:47:38Z"
+   },
+   {
     "title": "EU AI Act Agent Classification & Documentation Kit",
     "at": "2026-12-31T00:20:54Z"
    },
    {
     "title": "AI Agent Incident Response Playbook ($149)",
     "at": "2026-12-30T20:04:15Z"
-   },
-   {
-    "title": "Autonomous AI Agent Compliance Auditor",
-    "at": "2026-12-30T18:58:11Z"
    }
   ],
   "Ultron": [
@@ -263,10 +263,10 @@
   ]
  },
  "totals": {
-  "Puck": 1970,
-  "Forge": 2264,
+  "Puck": 1971,
+  "Forge": 2265,
   "Vesper": 1953,
-  "Lexicon": 1939,
+  "Lexicon": 1940,
   "Ultron": 1540,
   "Reel": 2115,
   "Cut": 1935,
@@ -277,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T06:38:08Z",
+ "last_activity": "2026-12-31T07:47:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
