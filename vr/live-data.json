@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T08:25:32.106194Z",
+ "generated_at": "2026-12-31T08:40:40.115608Z",
  "metrics": {
   "leads_total": 25572,
   "leads_today": 18,
@@ -70,12 +70,6 @@
    "label": "Filed: AI Agent Compliance Audit Starter",
    "text": "Filed invention: AI Agent Compliance Audit Starter",
    "at": "2026-12-30T21:36:40Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for Enterprise Agents",
-   "at": "2026-12-30T20:40:27Z"
   }
  ],
  "outputs": {
