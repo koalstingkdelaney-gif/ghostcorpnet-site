@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T11:18:28.036320Z",
+ "generated_at": "2026-12-31T11:33:35.065884Z",
  "metrics": {
-  "leads_total": 25587,
-  "leads_today": 33,
+  "leads_total": 25599,
+  "leads_today": 45,
   "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: RoofPros",
+   "text": "Filed lead: RoofPros",
+   "at": "2026-12-31T11:26:45Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Agent Incident Response Pl\u2026",
    "text": "Filed invention: EU AI Agent Incident Response Playbook",
    "at": "2026-12-31T06:38:08Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: Purple Pearl Med Spa",
-   "text": "Filed lead: Purple Pearl Med Spa",
-   "at": "2026-12-31T05:27:18Z"
   },
   {
    "bot": "ChatGPT",
@@ -209,16 +209,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: RWP Roofing",
-    "at": "2026-12-31T05:27:18Z"
+    "title": "Lead: Sanders Dentistry",
+    "at": "2026-12-31T11:26:45Z"
    },
    {
-    "title": "Lead: Westdale Dental",
-    "at": "2026-12-31T05:27:18Z"
+    "title": "Lead: East Indy Dental Care",
+    "at": "2026-12-31T11:26:45Z"
    },
    {
-    "title": "Lead: Commercial Roofing Davenport",
-    "at": "2026-12-31T05:27:18Z"
+    "title": "Lead: Crothers Land & Lawn LLC",
+    "at": "2026-12-31T11:26:45Z"
    }
   ],
   "Jarvis": [
@@ -261,11 +261,11 @@
   "Stage": 1923,
   "Sieve": 2097,
   "Angle": 1580,
-  "Dork Scouts": 23453,
+  "Dork Scouts": 23465,
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T10:03:34Z",
+ "last_activity": "2026-12-31T11:26:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
