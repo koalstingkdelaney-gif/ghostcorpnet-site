@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T17:10:01.605604Z",
+ "generated_at": "2026-12-31T17:28:41.074658Z",
  "metrics": {
-  "leads_total": 25607,
-  "leads_today": 47,
+  "leads_total": 25619,
+  "leads_today": 59,
   "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -12,16 +12,22 @@
  },
  "recent": [
   {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Roof Angel",
+   "text": "Filed lead: Roof Angel",
+   "at": "2026-12-31T17:27:33Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Kit f\u2026",
+   "text": "Filed invention: AI Agent Incident Response Kit for EU AI Act Compliance",
+   "at": "2026-12-31T17:14:50Z"
+  },
+  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend Control Kit",
    "text": "Filed invention: AI Agent Spend Control Kit",
    "at": "2026-12-31T15:57:44Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
-   "text": "Filed invention: EU AI Act Agent Incident Response Playbook",
-   "at": "2026-12-31T15:57:42Z"
   },
   {
    "bot": "Lexicon",
@@ -64,12 +70,6 @@
    "label": "Filed: EU Incident-Response Kit for AI\u2026",
    "text": "Filed invention: EU Incident-Response Kit for AI Agent Deployments",
    "at": "2026-12-31T12:29:09Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: RoofPros",
-   "text": "Filed lead: RoofPros",
-   "at": "2026-12-31T11:26:45Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Incident Response Kit for EU AI Act Compliance",
+    "at": "2026-12-31T17:14:50Z"
+   },
+   {
     "title": "EU AI Act Agent Incident Response Playbook",
     "at": "2026-12-31T15:57:42Z"
    },
    {
     "title": "AI Compliance Incident Response Kit",
     "at": "2026-12-31T08:51:01Z"
-   },
-   {
-    "title": "AI Agent Spend & Permission Audit Kit",
-    "at": "2026-12-31T07:47:41Z"
    }
   ],
   "Vesper": [
@@ -215,16 +215,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Sanders Dentistry",
-    "at": "2026-12-31T11:26:45Z"
+    "title": "Lead: Elite Service Heating and Cooling",
+    "at": "2026-12-31T17:27:33Z"
    },
    {
-    "title": "Lead: East Indy Dental Care",
-    "at": "2026-12-31T11:26:45Z"
+    "title": "Lead: Knoxville Dental Center",
+    "at": "2026-12-31T17:27:33Z"
    },
    {
-    "title": "Lead: Crothers Land & Lawn LLC",
-    "at": "2026-12-31T11:26:45Z"
+    "title": "Lead: TLC Dental Care",
+    "at": "2026-12-31T17:27:33Z"
    }
   ],
   "Jarvis": [
@@ -258,7 +258,7 @@
  },
  "totals": {
   "Puck": 1972,
-  "Forge": 2267,
+  "Forge": 2268,
   "Vesper": 1956,
   "Lexicon": 1941,
   "Ultron": 1540,
@@ -267,11 +267,11 @@
   "Stage": 1924,
   "Sieve": 2097,
   "Angle": 1581,
-  "Dork Scouts": 23465,
+  "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T15:57:44Z",
+ "last_activity": "2026-12-31T17:27:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
