@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T18:10:14.759118Z",
+ "generated_at": "2026-12-31T18:25:27.030030Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 59,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Audit Exporter",
+   "at": "2026-12-31T18:12:01Z"
+  },
   {
    "bot": "Dork Scouts",
    "label": "Filed lead: Roof Angel",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Spend Control Kit",
    "text": "Filed invention: AI Agent Spend Control Kit",
    "at": "2026-12-31T15:57:44Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook",
-   "at": "2026-12-31T15:57:38Z"
   },
   {
    "bot": "Cut",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Spend & Permission Audit Exporter",
+    "at": "2026-12-31T18:12:01Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-31T15:57:38Z"
    },
    {
     "title": "EU AI Act Article 12 Audit Trail Generator",
     "at": "2026-12-31T07:47:38Z"
-   },
-   {
-    "title": "EU AI Act Agent Classification & Documentation Kit",
-    "at": "2026-12-31T00:20:54Z"
    }
   ],
   "Ultron": [
@@ -260,7 +260,7 @@
   "Puck": 1972,
   "Forge": 2268,
   "Vesper": 1956,
-  "Lexicon": 1941,
+  "Lexicon": 1942,
   "Ultron": 1540,
   "Reel": 2116,
   "Cut": 1937,
@@ -271,7 +271,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T17:27:33Z",
+ "last_activity": "2026-12-31T18:12:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
