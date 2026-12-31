@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T13:19:46.035567Z",
+ "generated_at": "2026-12-31T13:38:03.566402Z",
  "metrics": {
   "leads_total": 25599,
   "leads_today": 45,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Agent Incident Response Pl\u2026",
+   "text": "Filed invention: EU AI Agent Incident Response Playbook with Live Compliance Checker",
+   "at": "2026-12-31T13:29:30Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Agent Incident Response Pl\u2026",
+   "text": "Filed invention: EU AI Agent Incident Response Playbook with Live Compliance Checker",
+   "at": "2026-12-31T13:27:29Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: EU Incident-Response Kit for AI\u2026",
@@ -30,12 +42,6 @@
    "at": "2026-12-31T11:26:45Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Log Validator",
-   "at": "2026-12-31T10:03:34Z"
-  },
-  {
    "bot": "Forge",
    "label": "Filed: AI Compliance Incident Response\u2026",
    "text": "Filed invention: AI Compliance Incident Response Kit",
@@ -52,12 +58,6 @@
    "label": "Filed: EU AI Act Article 12 Log Audit C\u2026",
    "text": "Filed invention: EU AI Act Article 12 Log Audit CLI",
    "at": "2026-12-31T07:47:34Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Agent Incident Response Pl\u2026",
-   "text": "Filed invention: EU AI Agent Incident Response Playbook",
-   "at": "2026-12-31T06:38:08Z"
   },
   {
    "bot": "ChatGPT",
@@ -103,16 +103,16 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Agent Incident Response Playbook with Live Compliance\u2026",
+    "at": "2026-12-31T13:27:29Z"
+   },
+   {
     "title": "EU AI Agent Incident Response Playbook",
     "at": "2026-12-31T06:38:08Z"
    },
    {
     "title": "AI Agent Spend Circuit Breaker for EU AI Act Compliance",
     "at": "2026-12-31T02:22:30Z"
-   },
-   {
-    "title": "Certified AI Incident Response Playbook",
-    "at": "2026-12-31T00:22:19Z"
    }
   ],
   "Lexicon": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Agent Incident Response Playbook with Live Compliance\u2026",
+    "at": "2026-12-31T13:29:30Z"
+   },
+   {
     "title": "EU AI Act Article 12 Log Validator",
     "at": "2026-12-31T10:03:34Z"
    },
    {
     "title": "EU AI Agent Spend Control Kit",
     "at": "2026-12-31T04:19:01Z"
-   },
-   {
-    "title": "EU AI Agent Spend Control Kit",
-    "at": "2026-12-31T02:57:07Z"
    }
   ],
   "Dork Scouts": [
@@ -259,19 +259,19 @@
  "totals": {
   "Puck": 1971,
   "Forge": 2266,
-  "Vesper": 1953,
+  "Vesper": 1954,
   "Lexicon": 1940,
   "Ultron": 1540,
   "Reel": 2115,
   "Cut": 1936,
   "Stage": 1924,
   "Sieve": 2097,
-  "Angle": 1580,
+  "Angle": 1581,
   "Dork Scouts": 23465,
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T13:06:18Z",
+ "last_activity": "2026-12-31T13:29:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
