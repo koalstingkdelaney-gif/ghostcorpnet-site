@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T19:10:53.180147Z",
+ "generated_at": "2026-12-31T19:26:03.547692Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 59,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Incident Response Comp\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Compliance Kit",
+   "at": "2026-12-31T19:12:21Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: AI Agent Spend & Permission Audi\u2026",
@@ -131,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "EU AI Act Incident Response Compliance Kit",
+    "at": "2026-12-31T19:12:21Z"
+   },
+   {
     "title": "Autonomous API Drift Sentinel",
     "at": "2026-12-30T01:12:57Z"
    },
    {
     "title": "The Ledger Sentinel",
     "at": "2026-12-29T05:33:21Z"
-   },
-   {
-    "title": "Enterprise AI Predictive Spend Guard Dashboard",
-    "at": "2026-12-28T23:25:24Z"
    }
   ],
   "Reel": [
@@ -261,7 +267,7 @@
   "Forge": 2268,
   "Vesper": 1956,
   "Lexicon": 1942,
-  "Ultron": 1540,
+  "Ultron": 1541,
   "Reel": 2116,
   "Cut": 1937,
   "Stage": 1924,
@@ -271,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T18:12:01Z",
+ "last_activity": "2026-12-31T19:12:21Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
