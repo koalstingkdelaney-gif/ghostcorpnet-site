@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-30T23:58:14.302911Z",
+ "generated_at": "2026-12-31T00:13:23.346456Z",
  "metrics": {
   "leads_total": 25549,
-  "leads_today": 74,
+  "leads_today": 0,
   "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -70,12 +70,6 @@
    "label": "Filed: AI Agent Spend Incident Post-Mor\u2026",
    "text": "Filed invention: AI Agent Spend Incident Post-Mortem Kit ($149)",
    "at": "2026-12-30T18:59:38Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261230-028",
-   "text": "Filed lead brief LD-20261230-028",
-   "at": "2026-12-30T14:19:11.046459Z"
   }
  ],
  "outputs": {
@@ -245,20 +239,6 @@
    {
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261230-028",
-    "at": "2026-12-30T14:19:11.046459Z"
-   },
-   {
-    "title": "Brief LD-20261230-027",
-    "at": "2026-12-30T14:19:11.046459Z"
-   },
-   {
-    "title": "Brief LD-20261230-026",
-    "at": "2026-12-30T14:19:11.046459Z"
    }
   ]
  },
