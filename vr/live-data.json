@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T19:26:03.547692Z",
+ "generated_at": "2026-12-31T19:35:42.592527Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 59,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act 72\u2011Hour Incident Respo\u2026",
+   "text": "Filed invention: EU AI Act 72\u2011Hour Incident Response Automation Kit",
+   "at": "2026-12-31T19:33:50Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: The Agent Kill-Switch Runbook",
+   "text": "Filed invention: The Agent Kill-Switch Runbook",
+   "at": "2026-12-31T19:27:45Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Incident Response Comp\u2026",
@@ -54,12 +66,6 @@
    "at": "2026-12-31T14:42:45Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: AI Incident Response Kitchen: A\u2026",
-   "text": "Filed invention: AI Incident Response Kitchen: A Step\u2011by\u2011Step Playbook",
-   "at": "2026-12-31T14:36:42Z"
-  },
-  {
    "bot": "Google Geek Crew",
    "label": "Filed brief LD-20261231-031",
    "text": "Filed lead brief LD-20261231-031",
@@ -70,16 +76,14 @@
    "label": "Filed: EU AI Agent Incident Response Pl\u2026",
    "text": "Filed invention: EU AI Agent Incident Response Playbook with Live Compliance Checker",
    "at": "2026-12-31T13:29:30Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU Incident-Response Kit for AI\u2026",
-   "text": "Filed invention: EU Incident-Response Kit for AI Agent Deployments",
-   "at": "2026-12-31T12:29:09Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "The Agent Kill-Switch Runbook",
+    "at": "2026-12-31T19:27:45Z"
+   },
    {
     "title": "AI Incident Response Kitchen: A Step\u2011by\u2011Step Playbook",
     "at": "2026-12-31T14:36:42Z"
@@ -87,10 +91,6 @@
    {
     "title": "EU AI Act Article 12 Log Audit CLI",
     "at": "2026-12-31T07:47:34Z"
-   },
-   {
-    "title": "The EU AI Act Article 12 Log Validator",
-    "at": "2026-12-31T03:28:01Z"
    }
   ],
   "Forge": [
@@ -179,16 +179,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act 72\u2011Hour Incident Response Automation Kit",
+    "at": "2026-12-31T19:33:50Z"
+   },
+   {
     "title": "EU Incident-Response Kit for AI Agent Deployments",
     "at": "2026-12-31T12:29:09Z"
    },
    {
     "title": "Certified AI Incident Response Playbook",
     "at": "2026-12-31T00:23:19Z"
-   },
-   {
-    "title": "AI Agent Incident Response & Compliance Bundle",
-    "at": "2026-12-30T22:13:00Z"
    }
   ],
   "Sieve": [
@@ -263,21 +263,21 @@
   ]
  },
  "totals": {
-  "Puck": 1972,
+  "Puck": 1973,
   "Forge": 2268,
   "Vesper": 1956,
   "Lexicon": 1942,
   "Ultron": 1541,
   "Reel": 2116,
   "Cut": 1937,
-  "Stage": 1924,
+  "Stage": 1925,
   "Sieve": 2097,
   "Angle": 1581,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T19:12:21Z",
+ "last_activity": "2026-12-31T19:33:50Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
