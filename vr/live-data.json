@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T05:11:09.662989Z",
+ "generated_at": "2026-12-31T05:35:48.370954Z",
  "metrics": {
-  "leads_total": 25555,
-  "leads_today": 6,
+  "leads_total": 25567,
+  "leads_today": 18,
   "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Dork Scouts",
+   "label": "Filed lead: Purple Pearl Med Spa",
+   "text": "Filed lead: Purple Pearl Med Spa",
+   "at": "2026-12-31T05:27:18Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Agent Spend Audit Pack",
+   "text": "Filed invention: EU AI Agent Spend Audit Pack",
+   "at": "2026-12-31T05:24:02Z"
+  },
   {
    "bot": "ChatGPT",
    "label": "Updated the Notion bridge",
@@ -48,22 +60,10 @@
    "at": "2026-12-31T00:23:19Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Agent Classification &\u2026",
-   "text": "Filed invention: EU AI Act Agent Classification & Incident Response Bundle",
-   "at": "2026-12-31T00:21:11Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Agent Classification &\u2026",
    "text": "Filed invention: EU AI Act Agent Classification & Documentation Kit",
    "at": "2026-12-31T00:20:54Z"
-  },
-  {
-   "bot": "Dork Scouts",
-   "label": "Filed lead: White Rock Contracting LLC",
-   "text": "Filed lead: White Rock Contracting LLC",
-   "at": "2026-12-30T23:26:44Z"
   },
   {
    "bot": "Cut",
@@ -101,16 +101,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Agent Spend Audit Pack",
+    "at": "2026-12-31T05:24:02Z"
+   },
+   {
     "title": "EU AI Act Agent Classification & Incident Response Bundle",
     "at": "2026-12-31T00:21:11Z"
    },
    {
     "title": "AI Agent Compliance Audit Starter",
     "at": "2026-12-30T22:11:13Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Validator",
-    "at": "2026-12-30T21:00:08Z"
    }
   ],
   "Vesper": [
@@ -227,16 +227,16 @@
   ],
   "Dork Scouts": [
    {
-    "title": "Lead: Mulberry Roofing",
-    "at": "2026-12-30T23:26:44Z"
+    "title": "Lead: RWP Roofing",
+    "at": "2026-12-31T05:27:18Z"
    },
    {
-    "title": "Lead: Custom Fence & Roofing LLC",
-    "at": "2026-12-30T23:26:44Z"
+    "title": "Lead: Westdale Dental",
+    "at": "2026-12-31T05:27:18Z"
    },
    {
-    "title": "Lead: BZV Roofing",
-    "at": "2026-12-30T23:26:44Z"
+    "title": "Lead: Commercial Roofing Davenport",
+    "at": "2026-12-31T05:27:18Z"
    }
   ],
   "Jarvis": [
@@ -270,7 +270,7 @@
  },
  "totals": {
   "Puck": 1970,
-  "Forge": 2262,
+  "Forge": 2263,
   "Vesper": 1952,
   "Lexicon": 1939,
   "Ultron": 1540,
@@ -279,11 +279,11 @@
   "Stage": 1923,
   "Sieve": 2097,
   "Angle": 1579,
-  "Dork Scouts": 23441,
+  "Dork Scouts": 23453,
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T05:09:01.473Z",
+ "last_activity": "2026-12-31T05:27:18Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
