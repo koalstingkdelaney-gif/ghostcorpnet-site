@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T21:57:59.485897Z",
+ "generated_at": "2026-12-31T22:13:06.055896Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 59,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act High-Risk Agent Audit\u2026",
+   "text": "Filed invention: EU AI Act High-Risk Agent Audit Trail Generator",
+   "at": "2026-12-31T22:08:44Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook & Validation Toolkit",
+   "at": "2026-12-31T22:08:42Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
@@ -24,22 +36,10 @@
    "at": "2026-12-31T20:59:50Z"
   },
   {
-   "bot": "Puck",
-   "label": "Filed: The Agent Kill-Switch Runbook",
-   "text": "Filed invention: The Agent Kill-Switch Runbook",
-   "at": "2026-12-31T19:27:45Z"
-  },
-  {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Incident Response Comp\u2026",
    "text": "Filed invention: EU AI Act Incident Response Compliance Kit",
    "at": "2026-12-31T19:12:21Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Spend & Permission Audi\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Audit Exporter",
-   "at": "2026-12-31T18:12:01Z"
   },
   {
    "bot": "Dork Scouts",
@@ -81,16 +81,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Incident Response Playbook & Validation Toolkit",
+    "at": "2026-12-31T22:08:42Z"
+   },
+   {
     "title": "The Agent Kill-Switch Runbook",
     "at": "2026-12-31T19:27:45Z"
    },
    {
     "title": "AI Incident Response Kitchen: A Step\u2011by\u2011Step Playbook",
     "at": "2026-12-31T14:36:42Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Log Audit CLI",
-    "at": "2026-12-31T07:47:34Z"
    }
   ],
   "Forge": [
@@ -123,16 +123,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act High-Risk Agent Audit Trail Generator",
+    "at": "2026-12-31T22:08:44Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Audit Exporter",
     "at": "2026-12-31T18:12:01Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2026-12-31T15:57:38Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Audit Trail Generator",
-    "at": "2026-12-31T07:47:38Z"
    }
   ],
   "Ultron": [
@@ -263,10 +263,10 @@
   ]
  },
  "totals": {
-  "Puck": 1973,
+  "Puck": 1974,
   "Forge": 2269,
   "Vesper": 1956,
-  "Lexicon": 1942,
+  "Lexicon": 1943,
   "Ultron": 1541,
   "Reel": 2116,
   "Cut": 1937,
@@ -277,7 +277,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T21:02:25Z",
+ "last_activity": "2026-12-31T22:08:44Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
