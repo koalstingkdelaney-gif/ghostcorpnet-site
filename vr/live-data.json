@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T10:02:47.042905Z",
+ "generated_at": "2026-12-31T10:17:54.678874Z",
  "metrics": {
   "leads_total": 25572,
   "leads_today": 18,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1686
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Validator",
+   "at": "2026-12-31T10:03:34Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Compliance Incident Response\u2026",
@@ -46,12 +52,6 @@
    "label": "Updated the Notion bridge",
    "text": "Updated the Notion bridge page",
    "at": "2026-12-31T05:09:01.473Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Agent Spend Control Kit",
-   "text": "Filed invention: EU AI Agent Spend Control Kit",
-   "at": "2026-12-31T04:19:01Z"
   },
   {
    "bot": "Google Geek Crew",
@@ -195,16 +195,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12 Log Validator",
+    "at": "2026-12-31T10:03:34Z"
+   },
+   {
     "title": "EU AI Agent Spend Control Kit",
     "at": "2026-12-31T04:19:01Z"
    },
    {
     "title": "EU AI Agent Spend Control Kit",
     "at": "2026-12-31T02:57:07Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for AI Deployments",
-    "at": "2026-12-31T01:49:30Z"
    }
   ],
   "Dork Scouts": [
@@ -260,12 +260,12 @@
   "Cut": 1935,
   "Stage": 1923,
   "Sieve": 2097,
-  "Angle": 1579,
+  "Angle": 1580,
   "Dork Scouts": 23453,
   "Jarvis": 1316,
   "Google Geek Crew": 1699
  },
- "last_activity": "2026-12-31T08:51:01Z",
+ "last_activity": "2026-12-31T10:03:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
