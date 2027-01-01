@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T20:41:59.145597Z",
+ "generated_at": "2027-01-01T20:57:08.667079Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Audit Pipeline \u2014 CI/CD-\u2026",
+   "text": "Filed invention: AI Agent Audit Pipeline \u2014 CI/CD-Native EU AI Act Article 12/17 Compliance Engine",
+   "at": "2027-01-01T20:52:15Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Agent Compliance Toolkit",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Log Normalizer",
    "text": "Filed invention: AI Agent Log Normalizer",
    "at": "2027-01-01T20:21:41Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Suite \u2014 Unif\u2026",
-   "text": "Filed invention: AI Agent Compliance Suite \u2014 Unified EU AI Act Evidence Platform",
-   "at": "2027-01-01T20:03:05Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Audit Pipeline \u2014 CI/CD-Native EU AI Act Article 12\u2026",
+    "at": "2027-01-01T20:52:15Z"
+   },
+   {
     "title": "AI Agent Compliance Suite \u2014 Unified EU AI Act Evidence Plat\u2026",
     "at": "2027-01-01T20:03:05Z"
    },
    {
     "title": "AI Agent Evidence Normalizer",
     "at": "2027-01-01T19:22:32Z"
-   },
-   {
-    "title": "AI Act Evidence Engine",
-    "at": "2027-01-01T18:00:09Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2285,
   "Vesper": 1968,
   "Lexicon": 1956,
-  "Ultron": 1560,
+  "Ultron": 1561,
   "Reel": 2124,
   "Cut": 1948,
   "Stage": 1938,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T20:31:00Z",
+ "last_activity": "2027-01-01T20:52:15Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
