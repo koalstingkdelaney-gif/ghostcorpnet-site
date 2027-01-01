@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T17:20:31.330703Z",
+ "generated_at": "2027-01-01T17:35:44.072999Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Compliance Toolkit",
+   "text": "Filed invention: EU AI Act Compliance Toolkit",
+   "at": "2027-01-01T17:23:11Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Compliance Dashboard",
+   "text": "Filed invention: EU AI Act Compliance Dashboard",
+   "at": "2027-01-01T17:23:06Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Fill-in Pack",
+   "at": "2027-01-01T17:22:50Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act High\u2011Risk System Techn\u2026",
+   "text": "Filed invention: EU AI Act High\u2011Risk System Technical Documentation Pack",
+   "at": "2027-01-01T17:22:23Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: EU AI Act Compliance Navigator",
@@ -28,30 +52,6 @@
    "label": "Filed: EU AI Act Compliance Checklist G\u2026",
    "text": "Filed invention: EU AI Act Compliance Checklist Generator",
    "at": "2027-01-01T16:47:08Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Compliance Playbook Generator\u2026",
-   "text": "Filed invention: AI Compliance Playbook Generator for EU AI Act",
-   "at": "2027-01-01T16:14:09Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Incident Response and Complia\u2026",
-   "text": "Filed invention: AI Incident Response and Compliance Toolkit for EU-Based Firms",
-   "at": "2027-01-01T15:08:48Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Compliance Navigator",
-   "text": "Filed invention: AI Compliance Navigator",
-   "at": "2027-01-01T15:08:41Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Incident Response Playbook Ge\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Generator for EU SMEs",
-   "at": "2027-01-01T14:07:17Z"
   },
   {
    "bot": "Forge",
@@ -103,19 +103,23 @@
   ],
   "Vesper": [
    {
+    "title": "EU AI Act Article 11 Technical Documentation Fill-in Pack",
+    "at": "2027-01-01T17:22:50Z"
+   },
+   {
     "title": "AI Incident Response Playbook Generator for EU SMEs",
     "at": "2027-01-01T14:07:17Z"
    },
    {
     "title": "AI Audit Trail and Incident Response Bundle for Healthcare\u2026",
     "at": "2027-01-01T13:01:43Z"
-   },
-   {
-    "title": "AI Compliance Toolkit for Healthcare SMEs Audit Trail Manag\u2026",
-    "at": "2027-01-01T12:14:03Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act High\u2011Risk System Technical Documentation Pack",
+    "at": "2027-01-01T17:22:23Z"
+   },
    {
     "title": "AI Compliance Playbook Generator for EU AI Act",
     "at": "2027-01-01T16:14:09Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Incident Dashboard & Audit Pack",
     "at": "2027-01-01T15:07:36Z"
-   },
-   {
-    "title": "AI Compliance Toolkit for EU-Based Firms",
-    "at": "2027-01-01T14:05:38Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Compliance Dashboard",
+    "at": "2027-01-01T17:23:06Z"
+   },
+   {
     "title": "AI Compliance Navigator",
     "at": "2027-01-01T15:08:41Z"
    },
    {
     "title": "AI Incident Response Toolkit for EU-Based Firms",
     "at": "2027-01-01T14:07:40Z"
-   },
-   {
-    "title": "AI Incident Response Toolkit for EU AI Act Compliance",
-    "at": "2027-01-01T13:01:51Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Compliance Toolkit",
+    "at": "2027-01-01T17:23:11Z"
+   },
+   {
     "title": "AI Incident Response and Compliance Toolkit for EU-Based Fi\u2026",
     "at": "2027-01-01T15:08:48Z"
    },
    {
     "title": "AI Incident Response and Compliance Toolkit for EU-Based Fi\u2026",
     "at": "2027-01-01T14:08:31Z"
-   },
-   {
-    "title": "AI Agent Spend & Permissions Tracker",
-    "at": "2027-01-01T13:02:02Z"
    }
   ],
   "Angle": [
@@ -245,19 +245,19 @@
  "totals": {
   "Puck": 1981,
   "Forge": 2283,
-  "Vesper": 1967,
-  "Lexicon": 1954,
+  "Vesper": 1968,
+  "Lexicon": 1955,
   "Ultron": 1557,
   "Reel": 2122,
-  "Cut": 1947,
+  "Cut": 1948,
   "Stage": 1936,
-  "Sieve": 2110,
+  "Sieve": 2111,
   "Angle": 1590,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T17:18:29Z",
+ "last_activity": "2027-01-01T17:23:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
