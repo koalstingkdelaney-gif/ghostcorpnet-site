@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T02:02:28.820260Z",
+ "generated_at": "2027-01-01T02:17:36.929129Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Spend Anomaly Detector",
+   "text": "Filed invention: AI Agent Spend Anomaly Detector",
+   "at": "2027-01-01T02:05:33Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Compliance Toolkit for EU AI\u2026",
+   "text": "Filed invention: AI Compliance Toolkit for EU AI Act",
+   "at": "2027-01-01T02:05:05Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Compliance Mastery Toolkit",
+   "text": "Filed invention: AI Compliance Mastery Toolkit",
+   "at": "2027-01-01T02:04:51Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Compliance Pro",
+   "text": "Filed invention: AI Compliance Pro",
+   "at": "2027-01-01T02:04:46Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Guardian",
@@ -48,30 +72,6 @@
    "at": "2027-01-01T01:19:49Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Compliance Toolkit for EU AI\u2026",
-   "text": "Filed invention: AI Compliance Toolkit for EU AI Act",
-   "at": "2027-01-01T01:19:31Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Incident Response Playbook &\u2026",
-   "text": "Filed invention: AI Incident Response Playbook & Audit Log Generator",
-   "at": "2027-01-01T01:19:16Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Incident Response Toolkit",
-   "text": "Filed invention: AI Incident Response Toolkit",
-   "at": "2027-01-01T00:16:27Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook & Validation Toolkit",
-   "at": "2026-12-31T22:08:42Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Roof Angel",
    "text": "Filed lead: Roof Angel",
@@ -81,19 +81,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Compliance Pro",
+    "at": "2027-01-01T02:04:46Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook & Validation Toolkit",
     "at": "2026-12-31T22:08:42Z"
    },
    {
     "title": "The Agent Kill-Switch Runbook",
     "at": "2026-12-31T19:27:45Z"
-   },
-   {
-    "title": "AI Incident Response Kitchen: A Step\u2011by\u2011Step Playbook",
-    "at": "2026-12-31T14:36:42Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Compliance Toolkit for EU AI Act",
+    "at": "2027-01-01T02:05:05Z"
+   },
    {
     "title": "AI Compliance Toolkit for EU AI Act",
     "at": "2027-01-01T01:19:31Z"
@@ -101,13 +105,13 @@
    {
     "title": "AI Compliance Audit Toolkit",
     "at": "2027-01-01T00:16:21Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Docker Kit",
-    "at": "2026-12-31T20:59:50Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Spend Anomaly Detector",
+    "at": "2027-01-01T02:05:33Z"
+   },
    {
     "title": "AI Incident Response Toolkit",
     "at": "2027-01-01T00:16:27Z"
@@ -115,13 +119,13 @@
    {
     "title": "AI Agent Spend Control Kit",
     "at": "2026-12-31T15:57:44Z"
-   },
-   {
-    "title": "Agent Audit Trail Kit",
-    "at": "2026-12-31T14:41:39Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Compliance Mastery Toolkit",
+    "at": "2027-01-01T02:04:51Z"
+   },
    {
     "title": "AI Incident Response Playbook & Audit Log Generator",
     "at": "2027-01-01T01:19:16Z"
@@ -129,10 +133,6 @@
    {
     "title": "EU AI Act Incident Response Playbook Docker Kit",
     "at": "2027-01-01T00:16:16Z"
-   },
-   {
-    "title": "EU AI Act High-Risk Agent Audit Trail Generator",
-    "at": "2026-12-31T22:08:44Z"
    }
   ],
   "Ultron": [
@@ -249,10 +249,10 @@
   ]
  },
  "totals": {
-  "Puck": 1974,
-  "Forge": 2271,
-  "Vesper": 1957,
-  "Lexicon": 1945,
+  "Puck": 1975,
+  "Forge": 2272,
+  "Vesper": 1958,
+  "Lexicon": 1946,
   "Ultron": 1544,
   "Reel": 2117,
   "Cut": 1939,
@@ -263,7 +263,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T01:57:39Z",
+ "last_activity": "2027-01-01T02:05:33Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
