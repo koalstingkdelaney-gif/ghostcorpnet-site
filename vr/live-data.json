@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T00:11:53.364770Z",
+ "generated_at": "2027-01-01T00:27:02.584871Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -12,28 +12,34 @@
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: AI Compliance Audit Toolkit",
+   "text": "Filed invention: AI Compliance Audit Toolkit",
+   "at": "2027-01-01T00:16:36Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Incident Response Toolkit",
+   "text": "Filed invention: AI Incident Response Toolkit",
+   "at": "2027-01-01T00:16:27Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Compliance Audit Toolkit",
+   "text": "Filed invention: AI Compliance Audit Toolkit",
+   "at": "2027-01-01T00:16:21Z"
+  },
+  {
    "bot": "Lexicon",
-   "label": "Filed: EU AI Act High-Risk Agent Audit\u2026",
-   "text": "Filed invention: EU AI Act High-Risk Agent Audit Trail Generator",
-   "at": "2026-12-31T22:08:44Z"
+   "label": "Filed: EU AI Act Incident Response Play\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Playbook Docker Kit",
+   "at": "2027-01-01T00:16:16Z"
   },
   {
    "bot": "Puck",
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook & Validation Toolkit",
    "at": "2026-12-31T22:08:42Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Incident Response Play\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Playbook",
-   "at": "2026-12-31T21:02:25Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Incident Response Dock\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Docker Kit",
-   "at": "2026-12-31T20:59:50Z"
   },
   {
    "bot": "Ultron",
@@ -46,12 +52,6 @@
    "label": "Filed lead: Roof Angel",
    "text": "Filed lead: Roof Angel",
    "at": "2026-12-31T17:27:33Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Spend Control Kit",
-   "text": "Filed invention: AI Agent Spend Control Kit",
-   "at": "2026-12-31T15:57:44Z"
   },
   {
    "bot": "Cut",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "AI Compliance Audit Toolkit",
+    "at": "2027-01-01T00:16:21Z"
+   },
+   {
     "title": "EU AI Act Incident Response Docker Kit",
     "at": "2026-12-31T20:59:50Z"
    },
    {
     "title": "AI Agent Incident Response Kit for EU AI Act Compliance",
     "at": "2026-12-31T17:14:50Z"
-   },
-   {
-    "title": "EU AI Act Agent Incident Response Playbook",
-    "at": "2026-12-31T15:57:42Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Incident Response Toolkit",
+    "at": "2027-01-01T00:16:27Z"
+   },
    {
     "title": "AI Agent Spend Control Kit",
     "at": "2026-12-31T15:57:44Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent Audit Trail Kit",
     "at": "2026-12-31T14:41:39Z"
-   },
-   {
-    "title": "EU AI Agent Incident Response Playbook with Live Compliance\u2026",
-    "at": "2026-12-31T13:27:29Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Incident Response Playbook Docker Kit",
+    "at": "2027-01-01T00:16:16Z"
+   },
    {
     "title": "EU AI Act High-Risk Agent Audit Trail Generator",
     "at": "2026-12-31T22:08:44Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Spend & Permission Audit Exporter",
     "at": "2026-12-31T18:12:01Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2026-12-31T15:57:38Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Compliance Audit Toolkit",
+    "at": "2027-01-01T00:16:36Z"
+   },
+   {
     "title": "EU AI Act Incident Response Playbook",
     "at": "2026-12-31T21:02:25Z"
    },
    {
     "title": "EU AI Act 72\u2011Hour Incident Response Automation Kit",
     "at": "2026-12-31T19:33:50Z"
-   },
-   {
-    "title": "EU Incident-Response Kit for AI Agent Deployments",
-    "at": "2026-12-31T12:29:09Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1974,
-  "Forge": 2269,
-  "Vesper": 1956,
-  "Lexicon": 1943,
+  "Forge": 2270,
+  "Vesper": 1957,
+  "Lexicon": 1944,
   "Ultron": 1541,
   "Reel": 2116,
   "Cut": 1937,
-  "Stage": 1926,
+  "Stage": 1927,
   "Sieve": 2097,
   "Angle": 1581,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2026-12-31T22:08:44Z",
+ "last_activity": "2027-01-01T00:16:36Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
