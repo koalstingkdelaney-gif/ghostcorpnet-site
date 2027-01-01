@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T21:42:34.217461Z",
+ "generated_at": "2027-01-01T22:00:09.847053Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Compliance Toolkit for\u2026",
+   "text": "Filed invention: AI Agent Compliance Toolkit for EU AI Act Article 12/17",
+   "at": "2027-01-01T21:47:09Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Compliance Toolkit for\u2026",
+   "text": "Filed invention: AI Agent Compliance Toolkit for EU AI Act Article 12/17",
+   "at": "2027-01-01T21:47:02Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
@@ -42,12 +54,6 @@
    "at": "2027-01-01T21:03:16Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Compliance Toolkit for\u2026",
-   "text": "Filed invention: AI Agent Compliance Toolkit for EU AI Act Article 12/17",
-   "at": "2027-01-01T21:02:43Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: Ghostcorpnet Gumroad Product Pro\u2026",
    "text": "Filed invention: Ghostcorpnet Gumroad Product Promoter",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2027-01-01T18:26:27Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Article 11 Technical D\u2026",
-   "text": "Filed invention: EU AI Act Article 11 Technical Documentation Fill-in Pack",
-   "at": "2027-01-01T17:22:50Z"
   },
   {
    "bot": "Puck",
@@ -90,18 +90,22 @@
   "Forge": [
    {
     "title": "AI Agent Compliance Toolkit for EU AI Act Article 12/17",
+    "at": "2027-01-01T21:47:02Z"
+   },
+   {
+    "title": "AI Agent Compliance Toolkit for EU AI Act Article 12/17",
     "at": "2027-01-01T21:02:43Z"
    },
    {
     "title": "AI Agent Log Normalizer",
     "at": "2027-01-01T20:21:41Z"
-   },
-   {
-    "title": "EU AI Act Article 11 Evidence Automation Kit",
-    "at": "2027-01-01T18:26:29Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Compliance Toolkit for EU AI Act Article 12/17",
+    "at": "2027-01-01T21:47:09Z"
+   },
    {
     "title": "EU AI Act Article 11 Technical Documentation Fill-in Pack",
     "at": "2027-01-01T17:22:50Z"
@@ -109,10 +113,6 @@
    {
     "title": "AI Incident Response Playbook Generator for EU SMEs",
     "at": "2027-01-01T14:07:17Z"
-   },
-   {
-    "title": "AI Audit Trail and Incident Response Bundle for Healthcare\u2026",
-    "at": "2027-01-01T13:01:43Z"
    }
   ],
   "Lexicon": [
@@ -244,8 +244,8 @@
  },
  "totals": {
   "Puck": 1981,
-  "Forge": 2286,
-  "Vesper": 1968,
+  "Forge": 2287,
+  "Vesper": 1969,
   "Lexicon": 1956,
   "Ultron": 1562,
   "Reel": 2124,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T21:35:39Z",
+ "last_activity": "2027-01-01T21:47:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
