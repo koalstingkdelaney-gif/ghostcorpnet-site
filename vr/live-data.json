@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T05:32:24.303010Z",
+ "generated_at": "2027-01-01T05:47:33.641736Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Navigator",
+   "text": "Filed invention: AI Compliance Navigator",
+   "at": "2027-01-01T05:43:03Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Compliance Toolkit",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Risk Classification Ma\u2026",
    "text": "Filed invention: EU AI Act Risk Classification Matrix",
    "at": "2027-01-01T03:22:19Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Navigator",
-   "text": "Filed invention: AI Agent Compliance Navigator",
-   "at": "2027-01-01T03:20:33Z"
   }
  ],
  "outputs": {
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Navigator",
+    "at": "2027-01-01T05:43:03Z"
+   },
+   {
     "title": "AI Agent Compliance Navigator",
     "at": "2027-01-01T03:20:33Z"
    },
    {
     "title": "AI Compliance Mastery Platform",
     "at": "2027-01-01T02:34:08Z"
-   },
-   {
-    "title": "AI Compliance Guardian",
-    "at": "2027-01-01T01:57:39Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2274,
   "Vesper": 1960,
   "Lexicon": 1948,
-  "Ultron": 1546,
+  "Ultron": 1547,
   "Reel": 2118,
   "Cut": 1942,
   "Stage": 1929,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T05:20:22Z",
+ "last_activity": "2027-01-01T05:43:03Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
