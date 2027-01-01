@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T06:17:51.125578Z",
+ "generated_at": "2027-01-01T06:33:00.142654Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Toolkit",
+   "text": "Filed invention: AI Compliance Toolkit",
+   "at": "2027-01-01T06:29:01Z"
+  },
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Compliance Toolkit",
+   "text": "Filed invention: EU AI Act Compliance Toolkit",
+   "at": "2027-01-01T06:22:34Z"
+  },
   {
    "bot": "Angle",
    "label": "Filed: AI Compliance Playbook Generator",
@@ -46,18 +58,6 @@
    "label": "Filed: AI Compliance Toolkit Pro",
    "text": "Filed invention: AI Compliance Toolkit Pro",
    "at": "2027-01-01T05:50:40Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Navigator",
-   "text": "Filed invention: AI Compliance Navigator",
-   "at": "2027-01-01T05:43:03Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Compliance Toolkit",
-   "text": "Filed invention: AI Compliance Toolkit",
-   "at": "2027-01-01T05:20:22Z"
   },
   {
    "bot": "Cut",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Toolkit",
+    "at": "2027-01-01T06:29:01Z"
+   },
+   {
     "title": "AI Compliance Navigator",
     "at": "2027-01-01T05:43:03Z"
    },
    {
     "title": "AI Agent Compliance Navigator",
     "at": "2027-01-01T03:20:33Z"
-   },
-   {
-    "title": "AI Compliance Mastery Platform",
-    "at": "2027-01-01T02:34:08Z"
    }
   ],
   "Reel": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Compliance Toolkit",
+    "at": "2027-01-01T06:22:34Z"
+   },
+   {
     "title": "AI Compliance Toolkit",
     "at": "2027-01-01T05:20:22Z"
    },
    {
     "title": "AI Agent Compliance Audit Trail Generator",
     "at": "2027-01-01T03:23:23Z"
-   },
-   {
-    "title": "AI Agent Compliance Bundle",
-    "at": "2027-01-01T02:39:00Z"
    }
   ],
   "Angle": [
@@ -247,17 +247,17 @@
   "Forge": 2275,
   "Vesper": 1961,
   "Lexicon": 1949,
-  "Ultron": 1547,
+  "Ultron": 1548,
   "Reel": 2118,
   "Cut": 1942,
   "Stage": 1930,
-  "Sieve": 2102,
+  "Sieve": 2103,
   "Angle": 1585,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T05:51:35Z",
+ "last_activity": "2027-01-01T06:29:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
