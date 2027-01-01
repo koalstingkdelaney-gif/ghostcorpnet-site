@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T20:22:23.196324Z",
+ "generated_at": "2027-01-01T20:26:53.511598Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: EU AI Act Audit Trail Compliance\u2026",
+   "text": "Filed invention: EU AI Act Audit Trail Compliance Toolkit",
+   "at": "2027-01-01T20:23:23Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Log Normalizer",
@@ -40,12 +46,6 @@
    "label": "Filed: Ghostcorpnet Gumroad Product Pro\u2026",
    "text": "Filed invention: Ghostcorpnet Gumroad Product Promoter",
    "at": "2027-01-01T19:46:43Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Article 9/11 Conformit\u2026",
-   "text": "Filed invention: EU AI Act Article 9/11 Conformity Evidence Pack",
-   "at": "2027-01-01T19:14:20Z"
   },
   {
    "bot": "Lexicon",
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "EU AI Act Audit Trail Compliance Toolkit",
+    "at": "2027-01-01T20:23:23Z"
+   },
+   {
     "title": "EU AI Act Article 9/11 Conformity Evidence Pack",
     "at": "2027-01-01T19:14:20Z"
    },
    {
     "title": "EU AI Act Compliance Toolkit",
     "at": "2027-01-01T17:23:11Z"
-   },
-   {
-    "title": "AI Incident Response and Compliance Toolkit for EU-Based Fi\u2026",
-    "at": "2027-01-01T15:08:48Z"
    }
   ],
   "Angle": [
@@ -251,13 +251,13 @@
   "Reel": 2124,
   "Cut": 1948,
   "Stage": 1938,
-  "Sieve": 2112,
+  "Sieve": 2113,
   "Angle": 1592,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T20:21:41Z",
+ "last_activity": "2027-01-01T20:23:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
