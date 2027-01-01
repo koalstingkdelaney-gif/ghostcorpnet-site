@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T07:35:51.173538Z",
+ "generated_at": "2027-01-01T07:51:01.161303Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,30 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Compliance Playbook Cus\u2026",
+   "text": "Filed invention: AI Agent Compliance Playbook Customizer",
+   "at": "2027-01-01T07:38:30Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Compliance Playbook Gen\u2026",
+   "text": "Filed invention: AI Agent Compliance Playbook Generator with Validation",
+   "at": "2027-01-01T07:38:19Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Agent Incident Respons\u2026",
+   "text": "Filed invention: EU AI Act Agent Incident Response Kit (v1.0)",
+   "at": "2027-01-01T07:38:12Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Compliance Playbook Val\u2026",
+   "text": "Filed invention: AI Agent Compliance Playbook Validator",
+   "at": "2027-01-01T07:38:09Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Playbook Gen\u2026",
@@ -30,12 +54,6 @@
    "at": "2027-01-01T07:07:15Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Generator",
-   "at": "2027-01-01T06:54:07Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Generator",
@@ -52,24 +70,6 @@
    "label": "Filed: AI Compliance Playbook Generator",
    "text": "Filed invention: AI Compliance Playbook Generator",
    "at": "2027-01-01T05:51:35Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Agent Compliance Blueprint",
-   "text": "Filed invention: AI Agent Compliance Blueprint",
-   "at": "2027-01-01T05:51:25Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Incident Response Playbook Ge\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Generator",
-   "at": "2027-01-01T05:51:13Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Audit Trail Generator",
-   "text": "Filed invention: AI Audit Trail Generator",
-   "at": "2027-01-01T05:50:44Z"
   }
  ],
  "outputs": {
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Agent Incident Response Kit (v1.0)",
+    "at": "2027-01-01T07:38:12Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Generator",
     "at": "2027-01-01T06:54:07Z"
    },
    {
     "title": "AI Incident Response Playbook Generator",
     "at": "2027-01-01T05:50:51Z"
-   },
-   {
-    "title": "AI Compliance Audit Trail Generator Pro",
-    "at": "2027-01-01T03:53:54Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Compliance Playbook Generator with Validation",
+    "at": "2027-01-01T07:38:19Z"
+   },
    {
     "title": "AI Incident Response Playbook Generator",
     "at": "2027-01-01T05:51:13Z"
@@ -109,13 +113,13 @@
    {
     "title": "Agent Spend Anomaly Detector",
     "at": "2027-01-01T03:54:00Z"
-   },
-   {
-    "title": "EU AI Act Compliance Automation Kit",
-    "at": "2027-01-01T02:51:26Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Compliance Playbook Validator",
+    "at": "2027-01-01T07:38:09Z"
+   },
    {
     "title": "AI Audit Trail Generator",
     "at": "2027-01-01T05:50:44Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2027-01-01T03:53:49Z"
-   },
-   {
-    "title": "EU AI Act Compliance Toolkit",
-    "at": "2027-01-01T02:50:42Z"
    }
   ],
   "Ultron": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Compliance Playbook Customizer",
+    "at": "2027-01-01T07:38:30Z"
+   },
+   {
     "title": "AI Agent Compliance Blueprint",
     "at": "2027-01-01T05:51:25Z"
    },
    {
     "title": "EU AI Act Article 17 Technical Documentation Generator",
     "at": "2027-01-01T03:54:27Z"
-   },
-   {
-    "title": "EU AI Act Annex IV Compliance Kit",
-    "at": "2027-01-01T01:19:49Z"
    }
   ],
   "Sieve": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1979,
-  "Forge": 2276,
-  "Vesper": 1961,
-  "Lexicon": 1949,
+  "Forge": 2277,
+  "Vesper": 1962,
+  "Lexicon": 1950,
   "Ultron": 1548,
   "Reel": 2119,
   "Cut": 1943,
-  "Stage": 1930,
+  "Stage": 1931,
   "Sieve": 2104,
   "Angle": 1585,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T07:07:31Z",
+ "last_activity": "2027-01-01T07:38:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
