@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T16:35:11.084607Z",
+ "generated_at": "2027-01-01T16:50:17.320800Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -12,16 +12,28 @@
  },
  "recent": [
   {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Compliance Kit",
+   "text": "Filed invention: EU AI Act Compliance Kit",
+   "at": "2027-01-01T16:49:32Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Compliance Checklist G\u2026",
+   "text": "Filed invention: EU AI Act Compliance Checklist Generator",
+   "at": "2027-01-01T16:47:08Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Act Compliance Hub",
+   "text": "Filed invention: AI Act Compliance Hub",
+   "at": "2027-01-01T16:35:49Z"
+  },
+  {
    "bot": "Lexicon",
    "label": "Filed: AI Compliance Playbook Generator\u2026",
    "text": "Filed invention: AI Compliance Playbook Generator for EU AI Act",
    "at": "2027-01-01T16:14:09Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Navigator",
-   "text": "Filed invention: AI Compliance Navigator",
-   "at": "2027-01-01T15:50:49Z"
   },
   {
    "bot": "Sieve",
@@ -34,12 +46,6 @@
    "label": "Filed: AI Compliance Navigator",
    "text": "Filed invention: AI Compliance Navigator",
    "at": "2027-01-01T15:08:41Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Evidence Pack CI/CD Plu\u2026",
-   "text": "Filed invention: AI Agent Evidence Pack CI/CD Plugin",
-   "at": "2027-01-01T14:36:12Z"
   },
   {
    "bot": "Vesper",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Incident Response Toolkit for\u2026",
    "text": "Filed invention: AI Incident Response Toolkit for EU AI Act Compliance",
    "at": "2027-01-01T13:34:25Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Compliance Audit Toolkit for\u2026",
-   "text": "Filed invention: AI Compliance Audit Toolkit for Healthcare SMEs",
-   "at": "2027-01-01T13:34:15Z"
   },
   {
    "bot": "Puck",
@@ -131,19 +131,23 @@
   ],
   "Ultron": [
    {
+    "title": "AI Act Compliance Hub",
+    "at": "2027-01-01T16:35:49Z"
+   },
+   {
     "title": "AI Compliance Navigator",
     "at": "2027-01-01T15:50:49Z"
    },
    {
     "title": "AI Compliance Evidence Pack Generator",
     "at": "2027-01-01T14:29:28Z"
-   },
-   {
-    "title": "AI Incident Response Playbook Generator for Healthcare AI",
-    "at": "2027-01-01T12:59:07Z"
    }
   ],
   "Reel": [
+   {
+    "title": "EU AI Act Compliance Checklist Generator",
+    "at": "2027-01-01T16:47:08Z"
+   },
    {
     "title": "AI Agent Evidence Pack CI/CD Plugin",
     "at": "2027-01-01T14:36:12Z"
@@ -151,10 +155,6 @@
    {
     "title": "AI Agent Compliance Playbook Validator",
     "at": "2027-01-01T09:06:48Z"
-   },
-   {
-    "title": "AI Agent Compliance Blueprint",
-    "at": "2027-01-01T07:07:15Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Compliance Kit",
+    "at": "2027-01-01T16:49:32Z"
+   },
+   {
     "title": "AI Compliance Audit Toolkit for Healthcare SMEs",
     "at": "2027-01-01T13:34:15Z"
    },
    {
     "title": "AI Compliance Toolkit for Small Healthcare Enterprises",
     "at": "2027-01-01T12:29:46Z"
-   },
-   {
-    "title": "AI Audit Trail Manager",
-    "at": "2027-01-01T11:42:31Z"
    }
   ],
   "Sieve": [
@@ -247,17 +247,17 @@
   "Forge": 2283,
   "Vesper": 1967,
   "Lexicon": 1954,
-  "Ultron": 1555,
-  "Reel": 2121,
+  "Ultron": 1556,
+  "Reel": 2122,
   "Cut": 1947,
-  "Stage": 1935,
+  "Stage": 1936,
   "Sieve": 2110,
   "Angle": 1590,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T16:14:09Z",
+ "last_activity": "2027-01-01T16:49:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
