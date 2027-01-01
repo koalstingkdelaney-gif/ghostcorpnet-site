@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T03:49:39.377632Z",
+ "generated_at": "2027-01-01T04:03:54.293423Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,42 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Compliance Toolkit",
+   "text": "Filed invention: AI Agent Compliance Toolkit",
+   "at": "2027-01-01T03:54:40Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Article 17 Technical D\u2026",
+   "text": "Filed invention: EU AI Act Article 17 Technical Documentation Generator",
+   "at": "2027-01-01T03:54:27Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: Agent Spend Anomaly Detector",
+   "text": "Filed invention: Agent Spend Anomaly Detector",
+   "at": "2027-01-01T03:54:00Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Compliance Audit Trail Genera\u2026",
+   "text": "Filed invention: AI Compliance Audit Trail Generator Pro",
+   "at": "2027-01-01T03:53:54Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2027-01-01T03:53:49Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Compliance Audit Trail Genera\u2026",
+   "text": "Filed invention: AI Compliance Audit Trail Generator Pro",
+   "at": "2027-01-01T03:53:47Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Audit Trail\u2026",
@@ -36,42 +72,6 @@
    "at": "2027-01-01T03:20:33Z"
   },
   {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Compliance Starter Kit",
-   "text": "Filed invention: AI Agent Compliance Starter Kit",
-   "at": "2027-01-01T02:51:46Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: EU AI Act Compliance Automation\u2026",
-   "text": "Filed invention: EU AI Act Compliance Automation Kit",
-   "at": "2027-01-01T02:51:26Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU AI Act Compliance Automation\u2026",
-   "text": "Filed invention: EU AI Act Compliance Automation Kit",
-   "at": "2027-01-01T02:50:52Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Compliance Toolkit",
-   "text": "Filed invention: EU AI Act Compliance Toolkit",
-   "at": "2027-01-01T02:50:42Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Audit Trail Generator",
-   "text": "Filed invention: AI Agent Audit Trail Generator",
-   "at": "2027-01-01T02:50:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Annex IV Compliance Kit",
-   "text": "Filed invention: EU AI Act Annex\u202fIV Compliance Kit",
-   "at": "2027-01-01T01:19:49Z"
-  },
-  {
    "bot": "Dork Scouts",
    "label": "Filed lead: Roof Angel",
    "text": "Filed lead: Roof Angel",
@@ -81,19 +81,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Compliance Audit Trail Generator Pro",
+    "at": "2027-01-01T03:53:47Z"
+   },
+   {
     "title": "AI Agent Audit Trail Generator",
     "at": "2027-01-01T02:50:19Z"
    },
    {
     "title": "AI Compliance Pro",
     "at": "2027-01-01T02:04:46Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook & Validation Toolkit",
-    "at": "2026-12-31T22:08:42Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Compliance Audit Trail Generator Pro",
+    "at": "2027-01-01T03:53:54Z"
+   },
    {
     "title": "EU AI Act Compliance Automation Kit",
     "at": "2027-01-01T02:50:52Z"
@@ -101,13 +105,13 @@
    {
     "title": "AI Compliance Toolkit for EU AI Act",
     "at": "2027-01-01T02:05:05Z"
-   },
-   {
-    "title": "AI Compliance Toolkit for EU AI Act",
-    "at": "2027-01-01T01:19:31Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "Agent Spend Anomaly Detector",
+    "at": "2027-01-01T03:54:00Z"
+   },
    {
     "title": "EU AI Act Compliance Automation Kit",
     "at": "2027-01-01T02:51:26Z"
@@ -115,13 +119,13 @@
    {
     "title": "AI Agent Spend Anomaly Detector",
     "at": "2027-01-01T02:05:33Z"
-   },
-   {
-    "title": "AI Incident Response Toolkit",
-    "at": "2027-01-01T00:16:27Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2027-01-01T03:53:49Z"
+   },
    {
     "title": "EU AI Act Compliance Toolkit",
     "at": "2027-01-01T02:50:42Z"
@@ -129,10 +133,6 @@
    {
     "title": "AI Compliance Mastery Toolkit",
     "at": "2027-01-01T02:04:51Z"
-   },
-   {
-    "title": "AI Incident Response Playbook & Audit Log Generator",
-    "at": "2027-01-01T01:19:16Z"
    }
   ],
   "Ultron": [
@@ -179,16 +179,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Article 17 Technical Documentation Generator",
+    "at": "2027-01-01T03:54:27Z"
+   },
+   {
     "title": "EU AI Act Annex IV Compliance Kit",
     "at": "2027-01-01T01:19:49Z"
    },
    {
     "title": "AI Compliance Audit Toolkit",
     "at": "2027-01-01T00:16:36Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Playbook",
-    "at": "2026-12-31T21:02:25Z"
    }
   ],
   "Sieve": [
@@ -207,16 +207,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Compliance Toolkit",
+    "at": "2027-01-01T03:54:40Z"
+   },
+   {
     "title": "AI Agent Compliance Starter Kit",
     "at": "2027-01-01T02:51:46Z"
    },
    {
     "title": "EU AI Act Article 12 Log Validator CLI",
     "at": "2027-01-01T01:20:03Z"
-   },
-   {
-    "title": "EU AI Agent Incident Response Playbook with Live Compliance\u2026",
-    "at": "2026-12-31T13:29:30Z"
    }
   ],
   "Dork Scouts": [
@@ -249,21 +249,21 @@
   ]
  },
  "totals": {
-  "Puck": 1976,
-  "Forge": 2273,
-  "Vesper": 1959,
-  "Lexicon": 1947,
+  "Puck": 1977,
+  "Forge": 2274,
+  "Vesper": 1960,
+  "Lexicon": 1948,
   "Ultron": 1546,
   "Reel": 2118,
   "Cut": 1941,
-  "Stage": 1928,
+  "Stage": 1929,
   "Sieve": 2101,
-  "Angle": 1583,
+  "Angle": 1584,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T03:23:23Z",
+ "last_activity": "2027-01-01T03:54:40Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
