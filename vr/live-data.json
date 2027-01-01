@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T14:28:22.695179Z",
+ "generated_at": "2027-01-01T14:33:54.083565Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Evidence Pack Gene\u2026",
+   "text": "Filed invention: AI Compliance Evidence Pack Generator",
+   "at": "2027-01-01T14:29:28Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Incident Response and Complia\u2026",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Compliance Audit Toolkit for\u2026",
    "text": "Filed invention: AI Compliance Audit Toolkit for Healthcare SMEs",
    "at": "2027-01-01T13:34:15Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Incident Response Playbook Ge\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Generator for Healthcare AI",
-   "at": "2027-01-01T12:59:07Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Evidence Pack Generator",
+    "at": "2027-01-01T14:29:28Z"
+   },
+   {
     "title": "AI Incident Response Playbook Generator for Healthcare AI",
     "at": "2027-01-01T12:59:07Z"
    },
    {
     "title": "AI Compliance Navigator",
     "at": "2027-01-01T10:18:04Z"
-   },
-   {
-    "title": "AI Regulatory Atlas",
-    "at": "2027-01-01T09:26:01Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2283,
   "Vesper": 1967,
   "Lexicon": 1952,
-  "Ultron": 1553,
+  "Ultron": 1554,
   "Reel": 2120,
   "Cut": 1946,
   "Stage": 1935,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T14:08:31Z",
+ "last_activity": "2027-01-01T14:29:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
