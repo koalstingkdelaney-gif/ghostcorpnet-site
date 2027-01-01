@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T00:27:02.584871Z",
+ "generated_at": "2027-01-01T00:42:11.564595Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Guardian",
+   "text": "Filed invention: AI Compliance Guardian",
+   "at": "2027-01-01T00:28:28Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Compliance Audit Toolkit",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Incident Response Play\u2026",
    "text": "Filed invention: EU AI Act Incident Response Playbook & Validation Toolkit",
    "at": "2026-12-31T22:08:42Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Incident Response Comp\u2026",
-   "text": "Filed invention: EU AI Act Incident Response Compliance Kit",
-   "at": "2026-12-31T19:12:21Z"
   },
   {
    "bot": "Dork Scouts",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Guardian",
+    "at": "2027-01-01T00:28:28Z"
+   },
+   {
     "title": "EU AI Act Incident Response Compliance Kit",
     "at": "2026-12-31T19:12:21Z"
    },
    {
     "title": "Autonomous API Drift Sentinel",
     "at": "2026-12-30T01:12:57Z"
-   },
-   {
-    "title": "The Ledger Sentinel",
-    "at": "2026-12-29T05:33:21Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2270,
   "Vesper": 1957,
   "Lexicon": 1944,
-  "Ultron": 1541,
+  "Ultron": 1542,
   "Reel": 2116,
   "Cut": 1937,
   "Stage": 1927,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T00:16:36Z",
+ "last_activity": "2027-01-01T00:28:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
