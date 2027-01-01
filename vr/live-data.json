@@ -1,9 +1,9 @@
 {
  "ok": true,
- "generated_at": "2026-12-31T23:56:44.550243Z",
+ "generated_at": "2027-01-01T00:11:53.364770Z",
  "metrics": {
   "leads_total": 25619,
-  "leads_today": 59,
+  "leads_today": 0,
   "ideas_built": 474,
   "ideas_total": 613,
   "outreach_sent_total": 1316,
@@ -64,12 +64,6 @@
    "label": "Filed: AI Incident Response Playbook fo\u2026",
    "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
    "at": "2026-12-31T14:42:45Z"
-  },
-  {
-   "bot": "Google Geek Crew",
-   "label": "Filed brief LD-20261231-031",
-   "text": "Filed lead brief LD-20261231-031",
-   "at": "2026-12-31T14:19:28.974274Z"
   },
   {
    "bot": "Angle",
@@ -245,20 +239,6 @@
    {
     "title": "Pitch to humanetech.com",
     "at": "2026-12-22T14:41:47.987303Z"
-   }
-  ],
-  "Google Geek Crew": [
-   {
-    "title": "Brief LD-20261231-031",
-    "at": "2026-12-31T14:19:28.974274Z"
-   },
-   {
-    "title": "Brief LD-20261231-030",
-    "at": "2026-12-31T14:19:28.974274Z"
-   },
-   {
-    "title": "Brief LD-20261231-029",
-    "at": "2026-12-31T14:19:28.974274Z"
    }
   ]
  },
