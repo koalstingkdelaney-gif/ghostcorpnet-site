@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T13:27:46.144680Z",
+ "generated_at": "2027-01-01T13:42:53.089332Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Incident Response Toolkit for\u2026",
+   "text": "Filed invention: AI Incident Response Toolkit for EU AI Act Compliance",
+   "at": "2027-01-01T13:34:25Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Compliance Audit Toolkit for\u2026",
+   "text": "Filed invention: AI Compliance Audit Toolkit for Healthcare SMEs",
+   "at": "2027-01-01T13:34:15Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Spend & Permissions Tra\u2026",
@@ -40,18 +52,6 @@
    "label": "Filed: AI Incident Response Playbook Ge\u2026",
    "text": "Filed invention: AI Incident Response Playbook Generator for Healthcare AI",
    "at": "2027-01-01T12:59:07Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Incident Response Toolkit for\u2026",
-   "text": "Filed invention: AI Incident Response Toolkit for EU AI Act Compliance",
-   "at": "2027-01-01T12:29:59Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Compliance Toolkit for Small\u2026",
-   "text": "Filed invention: AI Compliance Toolkit for Small Healthcare Enterprises",
-   "at": "2027-01-01T12:29:46Z"
   },
   {
    "bot": "Lexicon",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Compliance Audit Toolkit for Healthcare SMEs",
+    "at": "2027-01-01T13:34:15Z"
+   },
+   {
     "title": "AI Compliance Toolkit for Small Healthcare Enterprises",
     "at": "2027-01-01T12:29:46Z"
    },
    {
     "title": "AI Audit Trail Manager",
     "at": "2027-01-01T11:42:31Z"
-   },
-   {
-    "title": "AI Compliance Audit Trail Toolkit",
-    "at": "2027-01-01T09:41:11Z"
    }
   ],
   "Sieve": [
@@ -202,15 +202,15 @@
   "Angle": [
    {
     "title": "AI Incident Response Toolkit for EU AI Act Compliance",
+    "at": "2027-01-01T13:34:25Z"
+   },
+   {
+    "title": "AI Incident Response Toolkit for EU AI Act Compliance",
     "at": "2027-01-01T12:29:59Z"
    },
    {
     "title": "AI Compliance Audit Toolkit for Healthcare SMEs",
     "at": "2027-01-01T11:42:46Z"
-   },
-   {
-    "title": "AI Agent Compliance Playbook Validator",
-    "at": "2027-01-01T09:41:20Z"
    }
   ],
   "Dork Scouts": [
@@ -250,14 +250,14 @@
   "Ultron": 1553,
   "Reel": 2120,
   "Cut": 1945,
-  "Stage": 1934,
+  "Stage": 1935,
   "Sieve": 2108,
-  "Angle": 1589,
+  "Angle": 1590,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T13:02:02Z",
+ "last_activity": "2027-01-01T13:34:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
