@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T11:36:06.103393Z",
+ "generated_at": "2027-01-01T11:51:16.092784Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Compliance Audit Toolkit for\u2026",
+   "text": "Filed invention: AI Compliance Audit Toolkit for Healthcare SMEs",
+   "at": "2027-01-01T11:42:46Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Audit Trail Manager",
+   "text": "Filed invention: AI Audit Trail Manager",
+   "at": "2027-01-01T11:42:31Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Incident Response Playbook Ge\u2026",
@@ -28,18 +40,6 @@
    "label": "Filed: AI Compliance Navigator",
    "text": "Filed invention: AI Compliance Navigator",
    "at": "2027-01-01T10:18:04Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Compliance Playbook Val\u2026",
-   "text": "Filed invention: AI Agent Compliance Playbook Validator",
-   "at": "2027-01-01T09:41:20Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Compliance Audit Trail Toolkit",
-   "text": "Filed invention: AI Compliance Audit Trail Toolkit",
-   "at": "2027-01-01T09:41:11Z"
   },
   {
    "bot": "Sieve",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Audit Trail Manager",
+    "at": "2027-01-01T11:42:31Z"
+   },
+   {
     "title": "AI Compliance Audit Trail Toolkit",
     "at": "2027-01-01T09:41:11Z"
    },
    {
     "title": "AI Agent Compliance Playbook Customizer",
     "at": "2027-01-01T07:38:30Z"
-   },
-   {
-    "title": "AI Agent Compliance Blueprint",
-    "at": "2027-01-01T05:51:25Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Compliance Audit Toolkit for Healthcare SMEs",
+    "at": "2027-01-01T11:42:46Z"
+   },
+   {
     "title": "AI Agent Compliance Playbook Validator",
     "at": "2027-01-01T09:41:20Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Generator",
     "at": "2027-01-01T08:34:34Z"
-   },
-   {
-    "title": "AI Compliance Playbook Generator",
-    "at": "2027-01-01T05:51:35Z"
    }
   ],
   "Dork Scouts": [
@@ -250,14 +250,14 @@
   "Ultron": 1552,
   "Reel": 2120,
   "Cut": 1944,
-  "Stage": 1932,
+  "Stage": 1933,
   "Sieve": 2106,
-  "Angle": 1587,
+  "Angle": 1588,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T11:08:10Z",
+ "last_activity": "2027-01-01T11:42:46Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
