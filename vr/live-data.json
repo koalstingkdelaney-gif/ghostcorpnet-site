@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T06:48:09.370576Z",
+ "generated_at": "2027-01-01T07:03:18.488868Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Generator",
+   "at": "2027-01-01T06:54:07Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Generator",
+   "at": "2027-01-01T06:52:51Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Toolkit",
@@ -42,22 +54,10 @@
    "at": "2027-01-01T05:51:13Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Incident Response Playbook Ge\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Generator",
-   "at": "2027-01-01T05:50:51Z"
-  },
-  {
    "bot": "Lexicon",
    "label": "Filed: AI Audit Trail Generator",
    "text": "Filed invention: AI Audit Trail Generator",
    "at": "2027-01-01T05:50:44Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Compliance Toolkit Pro",
-   "text": "Filed invention: AI Compliance Toolkit Pro",
-   "at": "2027-01-01T05:50:40Z"
   },
   {
    "bot": "Cut",
@@ -75,19 +75,23 @@
  "outputs": {
   "Puck": [
    {
+    "title": "AI Agent Incident Response Playbook Generator",
+    "at": "2027-01-01T06:52:51Z"
+   },
+   {
     "title": "AI Compliance Toolkit Pro",
     "at": "2027-01-01T05:50:40Z"
    },
    {
     "title": "AI Compliance Audit Trail Generator Pro",
     "at": "2027-01-01T03:53:47Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Generator",
-    "at": "2027-01-01T02:50:19Z"
    }
   ],
   "Forge": [
+   {
+    "title": "AI Agent Incident Response Playbook Generator",
+    "at": "2027-01-01T06:54:07Z"
+   },
    {
     "title": "AI Incident Response Playbook Generator",
     "at": "2027-01-01T05:50:51Z"
@@ -95,10 +99,6 @@
    {
     "title": "AI Compliance Audit Trail Generator Pro",
     "at": "2027-01-01T03:53:54Z"
-   },
-   {
-    "title": "EU AI Act Compliance Automation Kit",
-    "at": "2027-01-01T02:50:52Z"
    }
   ],
   "Vesper": [
@@ -243,8 +243,8 @@
   ]
  },
  "totals": {
-  "Puck": 1978,
-  "Forge": 2275,
+  "Puck": 1979,
+  "Forge": 2276,
   "Vesper": 1961,
   "Lexicon": 1949,
   "Ultron": 1548,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T06:29:01Z",
+ "last_activity": "2027-01-01T06:54:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
