@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T01:47:19.829580Z",
+ "generated_at": "2027-01-01T02:02:28.820260Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Guardian",
+   "text": "Filed invention: AI Compliance Guardian",
+   "at": "2027-01-01T01:57:39Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Bundle Plus",
@@ -52,12 +58,6 @@
    "label": "Filed: AI Incident Response Playbook &\u2026",
    "text": "Filed invention: AI Incident Response Playbook & Audit Log Generator",
    "at": "2027-01-01T01:19:16Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Guardian Pro",
-   "text": "Filed invention: AI Compliance Guardian Pro",
-   "at": "2027-01-01T01:13:01Z"
   },
   {
    "bot": "Vesper",
@@ -137,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Guardian",
+    "at": "2027-01-01T01:57:39Z"
+   },
+   {
     "title": "AI Compliance Guardian Pro",
     "at": "2027-01-01T01:13:01Z"
    },
    {
     "title": "AI Compliance Guardian",
     "at": "2027-01-01T00:28:28Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Compliance Kit",
-    "at": "2026-12-31T19:12:21Z"
    }
   ],
   "Reel": [
@@ -253,7 +253,7 @@
   "Forge": 2271,
   "Vesper": 1957,
   "Lexicon": 1945,
-  "Ultron": 1543,
+  "Ultron": 1544,
   "Reel": 2117,
   "Cut": 1939,
   "Stage": 1928,
@@ -263,7 +263,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T01:34:27Z",
+ "last_activity": "2027-01-01T01:57:39Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
