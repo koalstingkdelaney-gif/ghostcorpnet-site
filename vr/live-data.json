@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T20:26:53.511598Z",
+ "generated_at": "2027-01-01T20:41:59.145597Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Compliance Toolkit",
+   "text": "Filed invention: AI Agent Compliance Toolkit",
+   "at": "2027-01-01T20:31:00Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Audit Trail Compliance\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Compliance Suite \u2014 Unif\u2026",
    "text": "Filed invention: AI Agent Compliance Suite \u2014 Unified EU AI Act Evidence Platform",
    "at": "2027-01-01T20:03:05Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Agent Compliance Toolkit",
-   "text": "Filed invention: AI Agent Compliance Toolkit",
-   "at": "2027-01-01T19:48:24Z"
   },
   {
    "bot": "Stage",
@@ -202,15 +202,15 @@
   "Angle": [
    {
     "title": "AI Agent Compliance Toolkit",
+    "at": "2027-01-01T20:31:00Z"
+   },
+   {
+    "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-01T19:48:24Z"
    },
    {
     "title": "AI Compliance Navigator",
     "at": "2027-01-01T17:55:19Z"
-   },
-   {
-    "title": "AI Incident Response Toolkit for EU AI Act Compliance",
-    "at": "2027-01-01T13:34:25Z"
    }
   ],
   "Dork Scouts": [
@@ -252,12 +252,12 @@
   "Cut": 1948,
   "Stage": 1938,
   "Sieve": 2113,
-  "Angle": 1592,
+  "Angle": 1593,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T20:23:23Z",
+ "last_activity": "2027-01-01T20:31:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
