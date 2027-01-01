@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T15:04:14.089355Z",
+ "generated_at": "2027-01-01T15:19:24.072044Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Incident Response and Complia\u2026",
+   "text": "Filed invention: AI Incident Response and Compliance Toolkit for EU-Based Firms",
+   "at": "2027-01-01T15:08:48Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Compliance Navigator",
+   "text": "Filed invention: AI Compliance Navigator",
+   "at": "2027-01-01T15:08:41Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Dashboard & Au\u2026",
+   "text": "Filed invention: AI Agent Incident Dashboard & Audit Pack",
+   "at": "2027-01-01T15:07:36Z"
+  },
   {
    "bot": "Reel",
    "label": "Filed: AI Agent Evidence Pack CI/CD Plu\u2026",
@@ -24,18 +42,6 @@
    "at": "2027-01-01T14:29:28Z"
   },
   {
-   "bot": "Sieve",
-   "label": "Filed: AI Incident Response and Complia\u2026",
-   "text": "Filed invention: AI Incident Response and Compliance Toolkit for EU-Based Firms",
-   "at": "2027-01-01T14:08:31Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Incident Response Toolkit for\u2026",
-   "text": "Filed invention: AI Incident Response Toolkit for EU-Based Firms",
-   "at": "2027-01-01T14:07:40Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Incident Response Playbook Ge\u2026",
    "text": "Filed invention: AI Incident Response Playbook Generator for EU SMEs",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Compliance Bundle",
    "text": "Filed invention: AI Agent Compliance Bundle",
    "at": "2027-01-01T14:05:44Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Compliance Toolkit for EU-Bas\u2026",
-   "text": "Filed invention: AI Compliance Toolkit for EU-Based Firms",
-   "at": "2027-01-01T14:05:38Z"
   },
   {
    "bot": "Angle",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Incident Dashboard & Audit Pack",
+    "at": "2027-01-01T15:07:36Z"
+   },
+   {
     "title": "AI Compliance Toolkit for EU-Based Firms",
     "at": "2027-01-01T14:05:38Z"
    },
    {
     "title": "AI Compliance Toolkit for EU AI Act",
     "at": "2027-01-01T12:13:51Z"
-   },
-   {
-    "title": "AI Agent Compliance Playbook Validator",
-    "at": "2027-01-01T07:38:09Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Compliance Navigator",
+    "at": "2027-01-01T15:08:41Z"
+   },
+   {
     "title": "AI Incident Response Toolkit for EU-Based Firms",
     "at": "2027-01-01T14:07:40Z"
    },
    {
     "title": "AI Incident Response Toolkit for EU AI Act Compliance",
     "at": "2027-01-01T13:01:51Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Generator",
-    "at": "2027-01-01T09:06:52Z"
    }
   ],
   "Stage": [
@@ -188,15 +188,15 @@
   "Sieve": [
    {
     "title": "AI Incident Response and Compliance Toolkit for EU-Based Fi\u2026",
+    "at": "2027-01-01T15:08:48Z"
+   },
+   {
+    "title": "AI Incident Response and Compliance Toolkit for EU-Based Fi\u2026",
     "at": "2027-01-01T14:08:31Z"
    },
    {
     "title": "AI Agent Spend & Permissions Tracker",
     "at": "2027-01-01T13:02:02Z"
-   },
-   {
-    "title": "Healthcare AI Audit Trail & Incident Response Toolkit",
-    "at": "2027-01-01T12:15:09Z"
    }
   ],
   "Angle": [
@@ -246,18 +246,18 @@
   "Puck": 1981,
   "Forge": 2283,
   "Vesper": 1967,
-  "Lexicon": 1952,
+  "Lexicon": 1953,
   "Ultron": 1554,
   "Reel": 2121,
-  "Cut": 1946,
+  "Cut": 1947,
   "Stage": 1935,
-  "Sieve": 2109,
+  "Sieve": 2110,
   "Angle": 1590,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T14:36:12Z",
+ "last_activity": "2027-01-01T15:08:48Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
