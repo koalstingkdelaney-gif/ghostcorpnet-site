@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T08:21:19.163700Z",
+ "generated_at": "2027-01-01T08:44:24.317661Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Generator",
+   "at": "2027-01-01T08:34:34Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Compliance Playbook Val\u2026",
+   "text": "Filed invention: AI Agent Compliance Playbook Validator",
+   "at": "2027-01-01T08:30:32Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Toolkit",
@@ -58,22 +70,14 @@
    "label": "Filed: AI Agent Compliance Blueprint",
    "text": "Filed invention: AI Agent Compliance Blueprint",
    "at": "2027-01-01T07:07:15Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Generator",
-   "at": "2027-01-01T06:52:51Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Compliance Playbook Generator",
-   "text": "Filed invention: AI Compliance Playbook Generator",
-   "at": "2027-01-01T05:51:35Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Compliance Playbook Validator",
+    "at": "2027-01-01T08:30:32Z"
+   },
    {
     "title": "AI Agent Incident Response Playbook Generator",
     "at": "2027-01-01T06:52:51Z"
@@ -81,10 +85,6 @@
    {
     "title": "AI Compliance Toolkit Pro",
     "at": "2027-01-01T05:50:40Z"
-   },
-   {
-    "title": "AI Compliance Audit Trail Generator Pro",
-    "at": "2027-01-01T03:53:47Z"
    }
   ],
   "Forge": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Agent Incident Response Playbook Generator",
+    "at": "2027-01-01T08:34:34Z"
+   },
+   {
     "title": "AI Compliance Playbook Generator",
     "at": "2027-01-01T05:51:35Z"
    },
    {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-01T03:54:40Z"
-   },
-   {
-    "title": "AI Agent Compliance Starter Kit",
-    "at": "2027-01-01T02:51:46Z"
    }
   ],
   "Dork Scouts": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1979,
+  "Puck": 1980,
   "Forge": 2277,
   "Vesper": 1962,
   "Lexicon": 1950,
@@ -252,12 +252,12 @@
   "Cut": 1943,
   "Stage": 1931,
   "Sieve": 2105,
-  "Angle": 1585,
+  "Angle": 1586,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T08:10:43Z",
+ "last_activity": "2027-01-01T08:34:34Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
