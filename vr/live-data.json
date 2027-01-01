@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T07:51:01.161303Z",
+ "generated_at": "2027-01-01T08:06:10.158042Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Compliance Auditor Pro",
+   "text": "Filed invention: AI Agent Compliance Auditor Pro",
+   "at": "2027-01-01T07:51:41Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Agent Compliance Playbook Cus\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Generator",
    "at": "2027-01-01T06:52:51Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Toolkit",
-   "text": "Filed invention: AI Compliance Toolkit",
-   "at": "2027-01-01T06:29:01Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Compliance Auditor Pro",
+    "at": "2027-01-01T07:51:41Z"
+   },
+   {
     "title": "AI Compliance Toolkit",
     "at": "2027-01-01T06:29:01Z"
    },
    {
     "title": "AI Compliance Navigator",
     "at": "2027-01-01T05:43:03Z"
-   },
-   {
-    "title": "AI Agent Compliance Navigator",
-    "at": "2027-01-01T03:20:33Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2277,
   "Vesper": 1962,
   "Lexicon": 1950,
-  "Ultron": 1548,
+  "Ultron": 1549,
   "Reel": 2119,
   "Cut": 1943,
   "Stage": 1931,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T07:38:30Z",
+ "last_activity": "2027-01-01T07:51:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
