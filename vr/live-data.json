@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T14:33:54.083565Z",
+ "generated_at": "2027-01-01T14:49:04.089797Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Evidence Pack CI/CD Plu\u2026",
+   "text": "Filed invention: AI Agent Evidence Pack CI/CD Plugin",
+   "at": "2027-01-01T14:36:12Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Evidence Pack Gene\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Permission Matrix Build\u2026",
    "text": "Filed invention: AI Agent Permission Matrix Builder",
    "at": "2027-01-01T12:13:47Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Compliance Playbook Val\u2026",
-   "text": "Filed invention: AI Agent Compliance Playbook Validator",
-   "at": "2027-01-01T09:06:48Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Evidence Pack CI/CD Plugin",
+    "at": "2027-01-01T14:36:12Z"
+   },
+   {
     "title": "AI Agent Compliance Playbook Validator",
     "at": "2027-01-01T09:06:48Z"
    },
    {
     "title": "AI Agent Compliance Blueprint",
     "at": "2027-01-01T07:07:15Z"
-   },
-   {
-    "title": "EU AI Act Risk Classification Matrix",
-    "at": "2027-01-01T03:22:19Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1967,
   "Lexicon": 1952,
   "Ultron": 1554,
-  "Reel": 2120,
+  "Reel": 2121,
   "Cut": 1946,
   "Stage": 1935,
   "Sieve": 2109,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T14:29:28Z",
+ "last_activity": "2027-01-01T14:36:12Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
