@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T07:03:18.488868Z",
+ "generated_at": "2027-01-01T07:20:41.163708Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Compliance Playbook Gen\u2026",
+   "text": "Filed invention: AI Agent Compliance Playbook Generator",
+   "at": "2027-01-01T07:07:31Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Compliance Toolkit",
+   "text": "Filed invention: AI Agent Compliance Toolkit",
+   "at": "2027-01-01T07:07:21Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Compliance Blueprint",
+   "text": "Filed invention: AI Agent Compliance Blueprint",
+   "at": "2027-01-01T07:07:15Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -28,12 +46,6 @@
    "label": "Filed: AI Compliance Toolkit",
    "text": "Filed invention: AI Compliance Toolkit",
    "at": "2027-01-01T06:29:01Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: EU AI Act Compliance Toolkit",
-   "text": "Filed invention: EU AI Act Compliance Toolkit",
-   "at": "2027-01-01T06:22:34Z"
   },
   {
    "bot": "Angle",
@@ -58,18 +70,6 @@
    "label": "Filed: AI Audit Trail Generator",
    "text": "Filed invention: AI Audit Trail Generator",
    "at": "2027-01-01T05:50:44Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Incident Response Playbook Ge\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Generator",
-   "at": "2027-01-01T05:19:31Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Risk Classification Ma\u2026",
-   "text": "Filed invention: EU AI Act Risk Classification Matrix",
-   "at": "2027-01-01T03:22:19Z"
   }
  ],
  "outputs": {
@@ -145,19 +145,23 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Compliance Blueprint",
+    "at": "2027-01-01T07:07:15Z"
+   },
+   {
     "title": "EU AI Act Risk Classification Matrix",
     "at": "2027-01-01T03:22:19Z"
    },
    {
     "title": "AI Agent Permission Audit Checklist",
     "at": "2027-01-01T01:34:13Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for EU AI Act Compliance",
-    "at": "2026-12-31T14:42:45Z"
    }
   ],
   "Cut": [
+   {
+    "title": "AI Agent Compliance Toolkit",
+    "at": "2027-01-01T07:07:21Z"
+   },
    {
     "title": "AI Incident Response Playbook Generator",
     "at": "2027-01-01T05:19:31Z"
@@ -165,10 +169,6 @@
    {
     "title": "Agent Permission Boundary Audit Kit",
     "at": "2027-01-01T03:22:33Z"
-   },
-   {
-    "title": "EU AI Act Incident Response Checklist Pack",
-    "at": "2027-01-01T02:38:41Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Compliance Playbook Generator",
+    "at": "2027-01-01T07:07:31Z"
+   },
+   {
     "title": "EU AI Act Compliance Toolkit",
     "at": "2027-01-01T06:22:34Z"
    },
    {
     "title": "AI Compliance Toolkit",
     "at": "2027-01-01T05:20:22Z"
-   },
-   {
-    "title": "AI Agent Compliance Audit Trail Generator",
-    "at": "2027-01-01T03:23:23Z"
    }
   ],
   "Angle": [
@@ -248,16 +248,16 @@
   "Vesper": 1961,
   "Lexicon": 1949,
   "Ultron": 1548,
-  "Reel": 2118,
-  "Cut": 1942,
+  "Reel": 2119,
+  "Cut": 1943,
   "Stage": 1930,
-  "Sieve": 2103,
+  "Sieve": 2104,
   "Angle": 1585,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T06:54:07Z",
+ "last_activity": "2027-01-01T07:07:31Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
