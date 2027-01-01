@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T19:21:50.478210Z",
+ "generated_at": "2027-01-01T19:36:57.639757Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Evidence Normalizer",
+   "text": "Filed invention: AI Agent Evidence Normalizer",
+   "at": "2027-01-01T19:22:32Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 9/11 Conformit\u2026",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook",
    "at": "2027-01-01T18:26:27Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Act Evidence Engine",
-   "text": "Filed invention: AI Act Evidence Engine",
-   "at": "2027-01-01T18:00:09Z"
   },
   {
    "bot": "Angle",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Evidence Normalizer",
+    "at": "2027-01-01T19:22:32Z"
+   },
+   {
     "title": "AI Act Evidence Engine",
     "at": "2027-01-01T18:00:09Z"
    },
    {
     "title": "EU AI Act Compliance Navigator",
     "at": "2027-01-01T17:18:29Z"
-   },
-   {
-    "title": "AI Act Compliance Hub",
-    "at": "2027-01-01T16:35:49Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2284,
   "Vesper": 1968,
   "Lexicon": 1956,
-  "Ultron": 1558,
+  "Ultron": 1559,
   "Reel": 2123,
   "Cut": 1948,
   "Stage": 1937,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T19:14:20Z",
+ "last_activity": "2027-01-01T19:22:32Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
