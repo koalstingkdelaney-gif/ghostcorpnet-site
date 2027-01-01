@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T00:42:11.564595Z",
+ "generated_at": "2027-01-01T00:57:20.560628Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Compliance Automation Toolkit",
+   "text": "Filed invention: AI Compliance Automation Toolkit",
+   "at": "2027-01-01T00:48:26Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Compliance Audit Toolkit",
+   "text": "Filed invention: AI Compliance Audit Toolkit",
+   "at": "2027-01-01T00:48:07Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Compliance Guardian",
@@ -52,12 +64,6 @@
    "label": "Filed lead: Roof Angel",
    "text": "Filed lead: Roof Angel",
    "at": "2026-12-31T17:27:33Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Incident Response Playbook fo\u2026",
-   "text": "Filed invention: AI Incident Response Playbook for EU AI Act Compliance",
-   "at": "2026-12-31T14:43:38Z"
   },
   {
    "bot": "Reel",
@@ -159,16 +165,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Compliance Audit Toolkit",
+    "at": "2027-01-01T00:48:07Z"
+   },
+   {
     "title": "AI Incident Response Playbook for EU AI Act Compliance",
     "at": "2026-12-31T14:43:38Z"
    },
    {
     "title": "EU Incident-Response Kit for AI Agent Deployments",
     "at": "2026-12-31T13:06:18Z"
-   },
-   {
-    "title": "AI Agent Compliance Audit Starter",
-    "at": "2026-12-30T21:36:40Z"
    }
   ],
   "Stage": [
@@ -187,16 +193,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Compliance Automation Toolkit",
+    "at": "2027-01-01T00:48:26Z"
+   },
+   {
     "title": "AI Agent Spend Incident Post-Mortem Kit ($149)",
     "at": "2026-12-30T18:59:38Z"
    },
    {
     "title": "EU AI Act: Automated Risk-Classification Scanner ($299)",
     "at": "2026-12-30T17:59:08Z"
-   },
-   {
-    "title": "AI Agent Data-Leak Forensics Playbook ($149)",
-    "at": "2026-12-30T17:06:43Z"
    }
   ],
   "Angle": [
@@ -249,15 +255,15 @@
   "Lexicon": 1944,
   "Ultron": 1542,
   "Reel": 2116,
-  "Cut": 1937,
+  "Cut": 1938,
   "Stage": 1927,
-  "Sieve": 2097,
+  "Sieve": 2098,
   "Angle": 1581,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T00:28:28Z",
+ "last_activity": "2027-01-01T00:48:26Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
