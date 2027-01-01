@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T02:32:46.831893Z",
+ "generated_at": "2027-01-01T02:47:54.927891Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Compliance Bundle",
+   "text": "Filed invention: AI Agent Compliance Bundle",
+   "at": "2027-01-01T02:39:00Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: EU AI Act Incident Response Chec\u2026",
+   "text": "Filed invention: EU AI Act Incident Response Checklist Pack",
+   "at": "2027-01-01T02:38:41Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Compliance Mastery Platform",
+   "text": "Filed invention: AI Compliance Mastery Platform",
+   "at": "2027-01-01T02:34:08Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Spend Anomaly Detector",
@@ -34,24 +52,6 @@
    "label": "Filed: AI Compliance Pro",
    "text": "Filed invention: AI Compliance Pro",
    "at": "2027-01-01T02:04:46Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Guardian",
-   "text": "Filed invention: AI Compliance Guardian",
-   "at": "2027-01-01T01:57:39Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Compliance Bundle Plus",
-   "text": "Filed invention: AI Agent Compliance Bundle Plus",
-   "at": "2027-01-01T01:34:27Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Compliance Toolkit",
-   "text": "Filed invention: AI Agent Compliance Toolkit",
-   "at": "2027-01-01T01:34:20Z"
   },
   {
    "bot": "Reel",
@@ -137,16 +137,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Compliance Mastery Platform",
+    "at": "2027-01-01T02:34:08Z"
+   },
+   {
     "title": "AI Compliance Guardian",
     "at": "2027-01-01T01:57:39Z"
    },
    {
     "title": "AI Compliance Guardian Pro",
     "at": "2027-01-01T01:13:01Z"
-   },
-   {
-    "title": "AI Compliance Guardian",
-    "at": "2027-01-01T00:28:28Z"
    }
   ],
   "Reel": [
@@ -165,16 +165,16 @@
   ],
   "Cut": [
    {
+    "title": "EU AI Act Incident Response Checklist Pack",
+    "at": "2027-01-01T02:38:41Z"
+   },
+   {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-01T01:34:20Z"
    },
    {
     "title": "AI Compliance Audit Toolkit",
     "at": "2027-01-01T00:48:07Z"
-   },
-   {
-    "title": "AI Incident Response Playbook for EU AI Act Compliance",
-    "at": "2026-12-31T14:43:38Z"
    }
   ],
   "Stage": [
@@ -193,16 +193,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Compliance Bundle",
+    "at": "2027-01-01T02:39:00Z"
+   },
+   {
     "title": "AI Agent Compliance Bundle Plus",
     "at": "2027-01-01T01:34:27Z"
    },
    {
     "title": "AI Compliance Automation Toolkit",
     "at": "2027-01-01T00:48:26Z"
-   },
-   {
-    "title": "AI Agent Spend Incident Post-Mortem Kit ($149)",
-    "at": "2026-12-30T18:59:38Z"
    }
   ],
   "Angle": [
@@ -253,17 +253,17 @@
   "Forge": 2272,
   "Vesper": 1958,
   "Lexicon": 1946,
-  "Ultron": 1544,
+  "Ultron": 1545,
   "Reel": 2117,
-  "Cut": 1939,
+  "Cut": 1940,
   "Stage": 1928,
-  "Sieve": 2099,
+  "Sieve": 2100,
   "Angle": 1582,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T02:05:33Z",
+ "last_activity": "2027-01-01T02:39:00Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
