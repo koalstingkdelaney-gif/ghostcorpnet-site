@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T17:50:54.086747Z",
+ "generated_at": "2027-01-01T18:06:04.081884Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,24 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Act Evidence Engine",
+   "text": "Filed invention: AI Act Evidence Engine",
+   "at": "2027-01-01T18:00:09Z"
+  },
+  {
+   "bot": "Angle",
+   "label": "Filed: AI Compliance Navigator",
+   "text": "Filed invention: AI Compliance Navigator",
+   "at": "2027-01-01T17:55:19Z"
+  },
+  {
+   "bot": "Stage",
+   "label": "Filed: EU AI Act Compliance Risk Assess\u2026",
+   "text": "Filed invention: EU AI Act Compliance Risk Assessment Toolkit",
+   "at": "2027-01-01T17:55:10Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Compliance Toolkit",
@@ -36,18 +54,6 @@
    "at": "2027-01-01T17:22:23Z"
   },
   {
-   "bot": "Ultron",
-   "label": "Filed: EU AI Act Compliance Navigator",
-   "text": "Filed invention: EU AI Act Compliance Navigator",
-   "at": "2027-01-01T17:18:29Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Compliance Kit",
-   "text": "Filed invention: EU AI Act Compliance Kit",
-   "at": "2027-01-01T16:49:32Z"
-  },
-  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Compliance Checklist G\u2026",
    "text": "Filed invention: EU AI Act Compliance Checklist Generator",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Compliance Bundle",
    "text": "Filed invention: AI Agent Compliance Bundle",
    "at": "2027-01-01T14:05:44Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: AI Incident Response Toolkit for\u2026",
-   "text": "Filed invention: AI Incident Response Toolkit for EU AI Act Compliance",
-   "at": "2027-01-01T13:34:25Z"
   },
   {
    "bot": "Puck",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Act Evidence Engine",
+    "at": "2027-01-01T18:00:09Z"
+   },
+   {
     "title": "EU AI Act Compliance Navigator",
     "at": "2027-01-01T17:18:29Z"
    },
    {
     "title": "AI Act Compliance Hub",
     "at": "2027-01-01T16:35:49Z"
-   },
-   {
-    "title": "AI Compliance Navigator",
-    "at": "2027-01-01T15:50:49Z"
    }
   ],
   "Reel": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "EU AI Act Compliance Risk Assessment Toolkit",
+    "at": "2027-01-01T17:55:10Z"
+   },
+   {
     "title": "EU AI Act Compliance Kit",
     "at": "2027-01-01T16:49:32Z"
    },
    {
     "title": "AI Compliance Audit Toolkit for Healthcare SMEs",
     "at": "2027-01-01T13:34:15Z"
-   },
-   {
-    "title": "AI Compliance Toolkit for Small Healthcare Enterprises",
-    "at": "2027-01-01T12:29:46Z"
    }
   ],
   "Sieve": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "AI Compliance Navigator",
+    "at": "2027-01-01T17:55:19Z"
+   },
+   {
     "title": "AI Incident Response Toolkit for EU AI Act Compliance",
     "at": "2027-01-01T13:34:25Z"
    },
    {
     "title": "AI Incident Response Toolkit for EU AI Act Compliance",
     "at": "2027-01-01T12:29:59Z"
-   },
-   {
-    "title": "AI Compliance Audit Toolkit for Healthcare SMEs",
-    "at": "2027-01-01T11:42:46Z"
    }
   ],
   "Dork Scouts": [
@@ -247,17 +247,17 @@
   "Forge": 2283,
   "Vesper": 1968,
   "Lexicon": 1955,
-  "Ultron": 1557,
+  "Ultron": 1558,
   "Reel": 2122,
   "Cut": 1948,
-  "Stage": 1936,
+  "Stage": 1937,
   "Sieve": 2111,
-  "Angle": 1590,
+  "Angle": 1591,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T17:23:11Z",
+ "last_activity": "2027-01-01T18:00:09Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
