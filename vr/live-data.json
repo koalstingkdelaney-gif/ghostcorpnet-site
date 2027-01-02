@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T04:53:23.009438Z",
+ "generated_at": "2027-01-02T05:08:31.779904Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -12,6 +12,24 @@
  },
  "recent": [
   {
+   "bot": "Sieve",
+   "label": "Filed: Governed Agent Permissions & Spe\u2026",
+   "text": "Filed invention: Governed Agent Permissions & Spend Control Kit",
+   "at": "2027-01-02T04:59:37Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: FinTech AI Incident Response Pla\u2026",
+   "text": "Filed invention: FinTech AI Incident Response Playbook Kit",
+   "at": "2027-01-02T04:59:25Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
+   "text": "Filed invention: EU AI Act Article 14 Incident Response Playbook",
+   "at": "2027-01-02T04:58:41Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: AI Agent Incident Log Template P\u2026",
    "text": "Filed invention: AI Agent Incident Log Template Pack",
@@ -22,12 +40,6 @@
    "label": "Filed: AI Agent Vendor Risk Scorecard",
    "text": "Filed invention: AI Agent Vendor Risk Scorecard",
    "at": "2027-01-02T03:46:45Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Governance Start\u2026",
-   "text": "Filed invention: EU AI Act Agent Governance Starter Pack",
-   "at": "2027-01-02T02:38:07Z"
   },
   {
    "bot": "Puck",
@@ -58,18 +70,6 @@
    "label": "Filed: EU AI Act Incident-Response Kit\u2026",
    "text": "Filed invention: EU AI Act Incident-Response Kit for Agent Teams",
    "at": "2027-01-02T00:15:19Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Compliance Toolkit",
-   "text": "Filed invention: AI Agent Compliance Toolkit",
-   "at": "2027-01-01T23:42:11Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: AI Agent Spend Control Docker Ki\u2026",
-   "text": "Filed invention: AI Agent Spend Control Docker Kit for OpenAI API",
-   "at": "2027-01-01T22:54:25Z"
   }
  ],
  "outputs": {
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Article 14 Incident Response Playbook",
+    "at": "2027-01-02T04:58:41Z"
+   },
+   {
     "title": "EU AI Act Agent Governance Starter Pack",
     "at": "2027-01-02T02:38:07Z"
    },
    {
     "title": "EU AI Act Article 12 Audit-Trail Generator",
     "at": "2027-01-02T00:34:19Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook",
-    "at": "2027-01-01T18:26:27Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "FinTech AI Incident Response Playbook Kit",
+    "at": "2027-01-02T04:59:25Z"
+   },
+   {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-01T23:42:11Z"
    },
    {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-01T22:54:15Z"
-   },
-   {
-    "title": "LangChain EU AI Act Compliance PDF Generator",
-    "at": "2027-01-01T21:03:16Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "Governed Agent Permissions & Spend Control Kit",
+    "at": "2027-01-02T04:59:37Z"
+   },
+   {
     "title": "AI Agent Spend Control Docker Kit for OpenAI API",
     "at": "2027-01-01T22:54:25Z"
    },
    {
     "title": "AI Agent Compliance Audit Toolkit",
     "at": "2027-01-01T21:03:52Z"
-   },
-   {
-    "title": "EU AI Act Audit Trail Compliance Toolkit",
-    "at": "2027-01-01T20:23:23Z"
    }
   ],
   "Angle": [
@@ -246,18 +246,18 @@
   "Puck": 1984,
   "Forge": 2289,
   "Vesper": 1971,
-  "Lexicon": 1958,
+  "Lexicon": 1959,
   "Ultron": 1566,
   "Reel": 2126,
-  "Cut": 1951,
+  "Cut": 1952,
   "Stage": 1940,
-  "Sieve": 2115,
+  "Sieve": 2116,
   "Angle": 1596,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T04:26:01Z",
+ "last_activity": "2027-01-02T04:59:37Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
