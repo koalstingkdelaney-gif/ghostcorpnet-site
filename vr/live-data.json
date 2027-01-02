@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T14:11:38.686577Z",
+ "generated_at": "2027-01-02T14:26:49.581077Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Puck",
+   "label": "Filed: AI Agent Permission\u2011Drift Detect\u2026",
+   "text": "Filed invention: AI Agent Permission\u2011Drift Detector",
+   "at": "2027-01-02T14:17:41Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
@@ -64,16 +70,14 @@
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook (Ready-to-Use)",
    "at": "2027-01-02T09:06:18Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: AI Agent Audit Trail Generator",
-   "text": "Filed invention: AI Agent Audit Trail Generator",
-   "at": "2027-01-02T07:56:19Z"
   }
  ],
  "outputs": {
   "Puck": [
+   {
+    "title": "AI Agent Permission\u2011Drift Detector",
+    "at": "2027-01-02T14:17:41Z"
+   },
    {
     "title": "AI Agent Audit Trail Generator",
     "at": "2027-01-02T07:56:19Z"
@@ -81,10 +85,6 @@
    {
     "title": "EU AI Act Incident\u2011Response Kit for AI Agents",
     "at": "2027-01-02T02:38:04Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Audit-Trail Generator",
-    "at": "2027-01-02T00:34:17Z"
    }
   ],
   "Forge": [
@@ -243,7 +243,7 @@
   ]
  },
  "totals": {
-  "Puck": 1985,
+  "Puck": 1986,
   "Forge": 2294,
   "Vesper": 1973,
   "Lexicon": 1963,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T13:10:53Z",
+ "last_activity": "2027-01-02T14:17:41Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
