@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T15:12:19.142350Z",
+ "generated_at": "2027-01-02T15:27:26.892298Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Incident Response Playbook Ge\u2026",
+   "text": "Filed invention: AI Incident Response Playbook Generator",
+   "at": "2027-01-02T15:26:04Z"
+  },
   {
    "bot": "Puck",
    "label": "Filed: AI Agent Permission\u2011Drift Detect\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Spend Governance Audit\u2026",
    "text": "Filed invention: AI Agent Spend Governance Audit Kit",
    "at": "2027-01-02T11:16:28Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Compliance Toolkit",
-   "text": "Filed invention: AI Agent Compliance Toolkit",
-   "at": "2027-01-02T11:14:23Z"
   },
   {
    "bot": "Sieve",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Incident Response Playbook Generator",
+    "at": "2027-01-02T15:26:04Z"
+   },
+   {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-02T11:14:23Z"
    },
    {
     "title": "EU AI Act Agent Audit Toolkit",
     "at": "2027-01-02T09:06:13Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Generator",
-    "at": "2027-01-02T07:56:23Z"
    }
   ],
   "Ultron": [
@@ -246,7 +246,7 @@
   "Puck": 1986,
   "Forge": 2294,
   "Vesper": 1973,
-  "Lexicon": 1963,
+  "Lexicon": 1964,
   "Ultron": 1575,
   "Reel": 2129,
   "Cut": 1954,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T14:17:41Z",
+ "last_activity": "2027-01-02T15:26:04Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
