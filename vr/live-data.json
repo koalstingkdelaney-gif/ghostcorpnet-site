@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-01T23:50:36.288841Z",
+ "generated_at": "2027-01-02T00:05:44.207442Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Sandbox Optimization Toolkit",
+   "text": "Filed invention: AI Sandbox Optimization Toolkit",
+   "at": "2027-01-01T23:51:30Z"
+  },
   {
    "bot": "Cut",
    "label": "Filed: AI Agent Compliance Toolkit",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Incident Response Playb\u2026",
    "text": "Filed invention: AI Agent Incident Response Playbook Bundle",
    "at": "2027-01-01T22:22:20Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Evidence Eng\u2026",
-   "text": "Filed invention: AI Agent Compliance Evidence Engine",
-   "at": "2027-01-01T22:16:23Z"
   },
   {
    "bot": "Stage",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Sandbox Optimization Toolkit",
+    "at": "2027-01-01T23:51:30Z"
+   },
+   {
     "title": "AI Agent Compliance Evidence Engine",
     "at": "2027-01-01T22:16:23Z"
    },
    {
     "title": "AI Agent Audit Pipeline \u2014 CI/CD-Native EU AI Act Article 12\u2026",
     "at": "2027-01-01T21:28:21Z"
-   },
-   {
-    "title": "AI Agent Audit Pipeline \u2014 CI/CD-Native EU AI Act Article 12\u2026",
-    "at": "2027-01-01T20:52:15Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2288,
   "Vesper": 1970,
   "Lexicon": 1956,
-  "Ultron": 1563,
+  "Ultron": 1564,
   "Reel": 2124,
   "Cut": 1951,
   "Stage": 1939,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-01T23:42:11Z",
+ "last_activity": "2027-01-01T23:51:30Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
