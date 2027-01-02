@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T09:25:33.460333Z",
+ "generated_at": "2027-01-02T09:40:39.454581Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Runtime Governance Gate\u2026",
+   "text": "Filed invention: AI Agent Runtime Governance Gateway",
+   "at": "2027-01-02T09:34:29Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: AI Agent Compliance Bundle",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Agent Audit Toolkit",
    "text": "Filed invention: EU AI Act Agent Audit Toolkit",
    "at": "2027-01-02T09:06:13Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: OpenTelemetry Auto-Shim for Lang\u2026",
-   "text": "Filed invention: OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
-   "at": "2027-01-02T08:53:10Z"
   },
   {
    "bot": "Reel",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Runtime Governance Gateway",
+    "at": "2027-01-02T09:34:29Z"
+   },
+   {
     "title": "OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
     "at": "2027-01-02T08:53:10Z"
    },
    {
     "title": "AI Agent Conformity Evidence Engine",
     "at": "2027-01-02T08:10:43Z"
-   },
-   {
-    "title": "AI Compliance Navigator",
-    "at": "2027-01-02T06:50:07Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2292,
   "Vesper": 1973,
   "Lexicon": 1962,
-  "Ultron": 1570,
+  "Ultron": 1571,
   "Reel": 2128,
   "Cut": 1953,
   "Stage": 1942,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T09:09:43Z",
+ "last_activity": "2027-01-02T09:34:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
