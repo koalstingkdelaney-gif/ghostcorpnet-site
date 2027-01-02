@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T04:23:05.647116Z",
+ "generated_at": "2027-01-02T04:38:14.510705Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Incident Log Template P\u2026",
+   "text": "Filed invention: AI Agent Incident Log Template Pack",
+   "at": "2027-01-02T04:26:01Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Vendor Risk Scorecard",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Act CI/CD Gatekeeper",
    "text": "Filed invention: AI Act CI/CD Gatekeeper",
    "at": "2027-01-02T02:07:22Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Ghostcorpnet Product Research To\u2026",
-   "text": "Filed invention: Ghostcorpnet Product Research Tool",
-   "at": "2027-01-02T01:09:23Z"
   },
   {
    "bot": "Vesper",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Incident Log Template Pack",
+    "at": "2027-01-02T04:26:01Z"
+   },
+   {
     "title": "Ghostcorpnet Product Research Tool",
     "at": "2027-01-02T01:09:23Z"
    },
    {
     "title": "Ghostcorpnet Gumroad Product Promoter",
     "at": "2027-01-01T19:46:43Z"
-   },
-   {
-    "title": "AI Agent Permissions & Spend Governance Kit",
-    "at": "2027-01-01T18:38:25Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1971,
   "Lexicon": 1958,
   "Ultron": 1566,
-  "Reel": 2125,
+  "Reel": 2126,
   "Cut": 1951,
   "Stage": 1940,
   "Sieve": 2115,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T03:46:45Z",
+ "last_activity": "2027-01-02T04:26:01Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
