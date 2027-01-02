@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T02:36:44.939972Z",
+ "generated_at": "2027-01-02T02:51:51.896924Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent Governance Start\u2026",
+   "text": "Filed invention: EU AI Act Agent Governance Starter Pack",
+   "at": "2027-01-02T02:38:07Z"
+  },
+  {
+   "bot": "Puck",
+   "label": "Filed: EU AI Act Incident\u2011Response Kit\u2026",
+   "text": "Filed invention: EU AI Act Incident\u2011Response Kit for AI Agents",
+   "at": "2027-01-02T02:38:04Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Act CI/CD Gatekeeper",
@@ -28,18 +40,6 @@
    "label": "Filed: EU AI Act Compliance Toolkit",
    "text": "Filed invention: EU AI Act Compliance Toolkit",
    "at": "2027-01-02T00:35:32Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Article 12 Audit-Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Audit-Trail Generator",
-   "at": "2027-01-02T00:34:19Z"
-  },
-  {
-   "bot": "Puck",
-   "label": "Filed: EU AI Act Article 12 Audit-Trail\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Audit-Trail Generator",
-   "at": "2027-01-02T00:34:17Z"
   },
   {
    "bot": "Angle",
@@ -75,16 +75,16 @@
  "outputs": {
   "Puck": [
    {
+    "title": "EU AI Act Incident\u2011Response Kit for AI Agents",
+    "at": "2027-01-02T02:38:04Z"
+   },
+   {
     "title": "EU AI Act Article 12 Audit-Trail Generator",
     "at": "2027-01-02T00:34:17Z"
    },
    {
     "title": "Agent Incident Response Playbook & One-Click Forensics Scri\u2026",
     "at": "2027-01-01T23:40:00Z"
-   },
-   {
-    "title": "AI Agent Permission Matrix Builder",
-    "at": "2027-01-01T12:13:47Z"
    }
   ],
   "Forge": [
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "EU AI Act Agent Governance Starter Pack",
+    "at": "2027-01-02T02:38:07Z"
+   },
+   {
     "title": "EU AI Act Article 12 Audit-Trail Generator",
     "at": "2027-01-02T00:34:19Z"
    },
    {
     "title": "AI Agent Incident Response Playbook",
     "at": "2027-01-01T18:26:27Z"
-   },
-   {
-    "title": "EU AI Act High\u2011Risk System Technical Documentation Pack",
-    "at": "2027-01-01T17:22:23Z"
    }
   ],
   "Ultron": [
@@ -243,10 +243,10 @@
   ]
  },
  "totals": {
-  "Puck": 1983,
+  "Puck": 1984,
   "Forge": 2288,
   "Vesper": 1971,
-  "Lexicon": 1957,
+  "Lexicon": 1958,
   "Ultron": 1566,
   "Reel": 2125,
   "Cut": 1951,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T02:07:22Z",
+ "last_activity": "2027-01-02T02:38:07Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
