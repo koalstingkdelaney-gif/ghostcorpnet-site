@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T10:18:24.288789Z",
+ "generated_at": "2027-01-02T10:33:33.303264Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Prompt Injection Red Te\u2026",
+   "text": "Filed invention: AI Agent Prompt Injection Red Team Simulator",
+   "at": "2027-01-02T10:18:35Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: EU AI Act Article 55 Compliance\u2026",
@@ -28,12 +34,6 @@
    "label": "Filed: AI Agent Token Cost Analyzer",
    "text": "Filed invention: AI Agent Token Cost Analyzer",
    "at": "2027-01-02T09:43:57Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Runtime Governance Gate\u2026",
-   "text": "Filed invention: AI Agent Runtime Governance Gateway",
-   "at": "2027-01-02T09:34:29Z"
   },
   {
    "bot": "Cut",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Prompt Injection Red Team Simulator",
+    "at": "2027-01-02T10:18:35Z"
+   },
+   {
     "title": "AI Agent Runtime Governance Gateway",
     "at": "2027-01-02T09:34:29Z"
    },
    {
     "title": "OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
     "at": "2027-01-02T08:53:10Z"
-   },
-   {
-    "title": "AI Agent Conformity Evidence Engine",
-    "at": "2027-01-02T08:10:43Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2293,
   "Vesper": 1973,
   "Lexicon": 1962,
-  "Ultron": 1571,
+  "Ultron": 1572,
   "Reel": 2128,
   "Cut": 1953,
   "Stage": 1943,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T10:08:51Z",
+ "last_activity": "2027-01-02T10:18:35Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
