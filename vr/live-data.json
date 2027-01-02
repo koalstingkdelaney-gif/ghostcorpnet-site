@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T08:09:44.471206Z",
+ "generated_at": "2027-01-02T08:24:50.208364Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Ultron",
+   "label": "Filed: AI Agent Conformity Evidence Eng\u2026",
+   "text": "Filed invention: AI Agent Conformity Evidence Engine",
+   "at": "2027-01-02T08:10:43Z"
+  },
   {
    "bot": "Forge",
    "label": "Filed: AI Agent Incident Response Playb\u2026",
@@ -40,12 +46,6 @@
    "label": "Filed: AI Agent Compliance Toolkit",
    "text": "Filed invention: AI Agent Compliance Toolkit",
    "at": "2027-01-02T06:51:45Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Compliance Navigator",
-   "text": "Filed invention: AI Compliance Navigator",
-   "at": "2027-01-02T06:50:07Z"
   },
   {
    "bot": "Reel",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Agent Conformity Evidence Engine",
+    "at": "2027-01-02T08:10:43Z"
+   },
+   {
     "title": "AI Compliance Navigator",
     "at": "2027-01-02T06:50:07Z"
    },
    {
     "title": "AI Agent Compliance Evidence Pack Generator",
     "at": "2027-01-02T06:04:15Z"
-   },
-   {
-    "title": "AI Act CI/CD Gatekeeper",
-    "at": "2027-01-02T02:07:22Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2291,
   "Vesper": 1972,
   "Lexicon": 1961,
-  "Ultron": 1568,
+  "Ultron": 1569,
   "Reel": 2127,
   "Cut": 1952,
   "Stage": 1942,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T07:57:09Z",
+ "last_activity": "2027-01-02T08:10:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
