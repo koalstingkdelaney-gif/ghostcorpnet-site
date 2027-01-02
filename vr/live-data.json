@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T01:02:52.138922Z",
+ "generated_at": "2027-01-02T01:18:00.368176Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: Ghostcorpnet Product Research To\u2026",
+   "text": "Filed invention: Ghostcorpnet Product Research Tool",
+   "at": "2027-01-02T01:09:23Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: EU AI Act Compliance Toolkit",
@@ -64,12 +70,6 @@
    "label": "Filed: EU\u2011AI\u2011Act Compliance Docker Kit\u2026",
    "text": "Filed invention: EU\u2011AI\u2011Act Compliance Docker Kit for LangChain Traces",
    "at": "2027-01-01T22:53:29Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: Ghostcorpnet Gumroad Product Pro\u2026",
-   "text": "Filed invention: Ghostcorpnet Gumroad Product Promoter",
-   "at": "2027-01-01T19:46:43Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "Ghostcorpnet Product Research Tool",
+    "at": "2027-01-02T01:09:23Z"
+   },
+   {
     "title": "Ghostcorpnet Gumroad Product Promoter",
     "at": "2027-01-01T19:46:43Z"
    },
    {
     "title": "AI Agent Permissions & Spend Governance Kit",
     "at": "2027-01-01T18:38:25Z"
-   },
-   {
-    "title": "EU AI Act Compliance Checklist Generator",
-    "at": "2027-01-01T16:47:08Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1971,
   "Lexicon": 1957,
   "Ultron": 1565,
-  "Reel": 2124,
+  "Reel": 2125,
   "Cut": 1951,
   "Stage": 1940,
   "Sieve": 2115,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T00:35:32Z",
+ "last_activity": "2027-01-02T01:09:23Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
