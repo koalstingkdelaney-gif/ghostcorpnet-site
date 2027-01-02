@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T03:38:23.694889Z",
+ "generated_at": "2027-01-02T03:53:32.695573Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Vendor Risk Scorecard",
+   "text": "Filed invention: AI Agent Vendor Risk Scorecard",
+   "at": "2027-01-02T03:46:45Z"
+  },
   {
    "bot": "Lexicon",
    "label": "Filed: EU AI Act Agent Governance Start\u2026",
@@ -64,12 +70,6 @@
    "label": "Filed: AI Agent Spend Control Docker Ki\u2026",
    "text": "Filed invention: AI Agent Spend Control Docker Kit for OpenAI API",
    "at": "2027-01-01T22:54:25Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: EU\u2011AI\u2011Act Compliance Docker Kit\u2026",
-   "text": "Filed invention: EU\u2011AI\u2011Act Compliance Docker Kit for LangChain Traces",
-   "at": "2027-01-01T22:53:29Z"
   }
  ],
  "outputs": {
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Vendor Risk Scorecard",
+    "at": "2027-01-02T03:46:45Z"
+   },
+   {
     "title": "EU\u2011AI\u2011Act Compliance Docker Kit for LangChain Traces",
     "at": "2027-01-01T22:53:29Z"
    },
    {
     "title": "AI Agent Compliance Toolkit for EU AI Act Article 12/17",
     "at": "2027-01-01T21:47:02Z"
-   },
-   {
-    "title": "AI Agent Compliance Toolkit for EU AI Act Article 12/17",
-    "at": "2027-01-01T21:02:43Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1984,
-  "Forge": 2288,
+  "Forge": 2289,
   "Vesper": 1971,
   "Lexicon": 1958,
   "Ultron": 1566,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T02:38:07Z",
+ "last_activity": "2027-01-02T03:46:45Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
