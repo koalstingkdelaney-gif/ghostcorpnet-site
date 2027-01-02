@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T05:23:38.214807Z",
+ "generated_at": "2027-01-02T05:38:11.923835Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Compliance Audit Trail Toolkit",
+   "text": "Filed invention: AI Compliance Audit Trail Toolkit",
+   "at": "2027-01-02T05:32:05Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
+   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Kit",
+   "at": "2027-01-02T05:31:29Z"
+  },
   {
    "bot": "Sieve",
    "label": "Filed: Governed Agent Permissions & Spe\u2026",
@@ -28,12 +40,6 @@
    "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 14 Incident Response Playbook",
    "at": "2027-01-02T04:58:41Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: AI Agent Incident Log Template P\u2026",
-   "text": "Filed invention: AI Agent Incident Log Template Pack",
-   "at": "2027-01-02T04:26:01Z"
   },
   {
    "bot": "Forge",
@@ -64,12 +70,6 @@
    "label": "Filed: EU AI Act Article 12 Logging Evi\u2026",
    "text": "Filed invention: EU AI Act Article 12 Logging Evidence Kit",
    "at": "2027-01-02T00:16:27Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: EU AI Act Incident-Response Kit\u2026",
-   "text": "Filed invention: EU AI Act Incident-Response Kit for Agent Teams",
-   "at": "2027-01-02T00:15:19Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Article 50 Compliance Evidence Kit",
+    "at": "2027-01-02T05:31:29Z"
+   },
+   {
     "title": "AI Agent Incident Log Template Pack",
     "at": "2027-01-02T04:26:01Z"
    },
    {
     "title": "Ghostcorpnet Product Research Tool",
     "at": "2027-01-02T01:09:23Z"
-   },
-   {
-    "title": "Ghostcorpnet Gumroad Product Promoter",
-    "at": "2027-01-01T19:46:43Z"
    }
   ],
   "Cut": [
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Compliance Audit Trail Toolkit",
+    "at": "2027-01-02T05:32:05Z"
+   },
+   {
     "title": "EU AI Act Incident-Response Kit for Agent Teams",
     "at": "2027-01-02T00:15:19Z"
    },
    {
     "title": "AI Agent Incident Response Toolkit",
     "at": "2027-01-01T21:35:12Z"
-   },
-   {
-    "title": "AI Agent Audit Trail Toolkit",
-    "at": "2027-01-01T19:48:11Z"
    }
   ],
   "Sieve": [
@@ -248,16 +248,16 @@
   "Vesper": 1971,
   "Lexicon": 1959,
   "Ultron": 1566,
-  "Reel": 2126,
+  "Reel": 2127,
   "Cut": 1952,
-  "Stage": 1940,
+  "Stage": 1941,
   "Sieve": 2116,
   "Angle": 1596,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T04:59:37Z",
+ "last_activity": "2027-01-02T05:32:05Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
