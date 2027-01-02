@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T07:24:18.452735Z",
+ "generated_at": "2027-01-02T07:39:24.512846Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: Agent Spend Capsule: The 30-Minu\u2026",
+   "text": "Filed invention: Agent Spend Capsule: The 30-Minute Cost Audit",
+   "at": "2027-01-02T07:25:43Z"
+  },
   {
    "bot": "Vesper",
    "label": "Filed: AI Agent Compliance Toolkit",
@@ -34,12 +40,6 @@
    "label": "Filed: AI Agent Compliance Audit Trail\u2026",
    "text": "Filed invention: AI Agent Compliance Audit Trail Toolkit",
    "at": "2027-01-02T05:42:06Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: AI Compliance Audit Trail Toolkit",
-   "text": "Filed invention: AI Compliance Audit Trail Toolkit",
-   "at": "2027-01-02T05:32:05Z"
   },
   {
    "bot": "Reel",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "Agent Spend Capsule: The 30-Minute Cost Audit",
+    "at": "2027-01-02T07:25:43Z"
+   },
+   {
     "title": "AI Compliance Audit Trail Toolkit",
     "at": "2027-01-02T05:32:05Z"
    },
    {
     "title": "EU AI Act Incident-Response Kit for Agent Teams",
     "at": "2027-01-02T00:15:19Z"
-   },
-   {
-    "title": "AI Agent Incident Response Toolkit",
-    "at": "2027-01-01T21:35:12Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1568,
   "Reel": 2127,
   "Cut": 1952,
-  "Stage": 1941,
+  "Stage": 1942,
   "Sieve": 2116,
   "Angle": 1596,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T06:51:45Z",
+ "last_activity": "2027-01-02T07:25:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
