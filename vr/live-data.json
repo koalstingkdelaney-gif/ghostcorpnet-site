@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T05:38:11.923835Z",
+ "generated_at": "2027-01-02T05:53:20.481873Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: AI Agent Compliance Audit Trail\u2026",
+   "text": "Filed invention: AI Agent Compliance Audit Trail Toolkit",
+   "at": "2027-01-02T05:42:06Z"
+  },
   {
    "bot": "Stage",
    "label": "Filed: AI Compliance Audit Trail Toolkit",
@@ -40,12 +46,6 @@
    "label": "Filed: EU AI Act Article 14 Incident Re\u2026",
    "text": "Filed invention: EU AI Act Article 14 Incident Response Playbook",
    "at": "2027-01-02T04:58:41Z"
-  },
-  {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Vendor Risk Scorecard",
-   "text": "Filed invention: AI Agent Vendor Risk Scorecard",
-   "at": "2027-01-02T03:46:45Z"
   },
   {
    "bot": "Puck",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "AI Agent Compliance Audit Trail Toolkit",
+    "at": "2027-01-02T05:42:06Z"
+   },
+   {
     "title": "AI Agent Vendor Risk Scorecard",
     "at": "2027-01-02T03:46:45Z"
    },
    {
     "title": "EU\u2011AI\u2011Act Compliance Docker Kit for LangChain Traces",
     "at": "2027-01-01T22:53:29Z"
-   },
-   {
-    "title": "AI Agent Compliance Toolkit for EU AI Act Article 12/17",
-    "at": "2027-01-01T21:47:02Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1984,
-  "Forge": 2289,
+  "Forge": 2290,
   "Vesper": 1971,
   "Lexicon": 1959,
   "Ultron": 1566,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T05:32:05Z",
+ "last_activity": "2027-01-02T05:42:06Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
