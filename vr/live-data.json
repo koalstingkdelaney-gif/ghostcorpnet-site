@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T11:03:47.253097Z",
+ "generated_at": "2027-01-02T11:19:00.035253Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend Governance Audit\u2026",
+   "text": "Filed invention: AI Agent Spend Governance Audit Kit",
+   "at": "2027-01-02T11:16:28Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Compliance Toolkit",
+   "text": "Filed invention: AI Agent Compliance Toolkit",
+   "at": "2027-01-02T11:14:23Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Compliance Navigator",
@@ -36,22 +48,10 @@
    "at": "2027-01-02T09:43:57Z"
   },
   {
-   "bot": "Cut",
-   "label": "Filed: AI Agent Spend & Permission Opti\u2026",
-   "text": "Filed invention: AI Agent Spend & Permission Optimizer",
-   "at": "2027-01-02T09:07:53Z"
-  },
-  {
    "bot": "Vesper",
    "label": "Filed: AI Agent Incident Response Runbo\u2026",
    "text": "Filed invention: AI Agent Incident Response Runbook (Ready-to-Use)",
    "at": "2027-01-02T09:06:18Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: EU AI Act Agent Audit Toolkit",
-   "text": "Filed invention: EU AI Act Agent Audit Toolkit",
-   "at": "2027-01-02T09:06:13Z"
   },
   {
    "bot": "Reel",
@@ -117,16 +117,16 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Compliance Toolkit",
+    "at": "2027-01-02T11:14:23Z"
+   },
+   {
     "title": "EU AI Act Agent Audit Toolkit",
     "at": "2027-01-02T09:06:13Z"
    },
    {
     "title": "AI Agent Audit Trail Generator",
     "at": "2027-01-02T07:56:23Z"
-   },
-   {
-    "title": "AI Agent Compliance Evidence Generator (CLI)",
-    "at": "2027-01-02T06:50:54Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend Governance Audit Kit",
+    "at": "2027-01-02T11:16:28Z"
+   },
+   {
     "title": "AI Agent Spend & Permission Optimizer",
     "at": "2027-01-02T09:07:53Z"
    },
    {
     "title": "FinTech AI Incident Response Playbook Kit",
     "at": "2027-01-02T04:59:25Z"
-   },
-   {
-    "title": "AI Agent Compliance Toolkit",
-    "at": "2027-01-01T23:42:11Z"
    }
   ],
   "Stage": [
@@ -246,10 +246,10 @@
   "Puck": 1985,
   "Forge": 2293,
   "Vesper": 1973,
-  "Lexicon": 1962,
+  "Lexicon": 1963,
   "Ultron": 1573,
   "Reel": 2128,
-  "Cut": 1953,
+  "Cut": 1954,
   "Stage": 1943,
   "Sieve": 2118,
   "Angle": 1596,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T10:59:21Z",
+ "last_activity": "2027-01-02T11:16:28Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
