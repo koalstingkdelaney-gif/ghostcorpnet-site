@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T09:40:39.454581Z",
+ "generated_at": "2027-01-02T09:55:51.452187Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Stage",
+   "label": "Filed: AI Agent Token Cost Analyzer",
+   "text": "Filed invention: AI Agent Token Cost Analyzer",
+   "at": "2027-01-02T09:43:57Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Runtime Governance Gate\u2026",
@@ -58,12 +64,6 @@
    "label": "Filed: AI Agent Audit Trail Generator",
    "text": "Filed invention: AI Agent Audit Trail Generator",
    "at": "2027-01-02T07:56:19Z"
-  },
-  {
-   "bot": "Stage",
-   "label": "Filed: Agent Spend Capsule: The 30-Minu\u2026",
-   "text": "Filed invention: Agent Spend Capsule: The 30-Minute Cost Audit",
-   "at": "2027-01-02T07:25:43Z"
   },
   {
    "bot": "Angle",
@@ -173,16 +173,16 @@
   ],
   "Stage": [
    {
+    "title": "AI Agent Token Cost Analyzer",
+    "at": "2027-01-02T09:43:57Z"
+   },
+   {
     "title": "Agent Spend Capsule: The 30-Minute Cost Audit",
     "at": "2027-01-02T07:25:43Z"
    },
    {
     "title": "AI Compliance Audit Trail Toolkit",
     "at": "2027-01-02T05:32:05Z"
-   },
-   {
-    "title": "EU AI Act Incident-Response Kit for Agent Teams",
-    "at": "2027-01-02T00:15:19Z"
    }
   ],
   "Sieve": [
@@ -250,14 +250,14 @@
   "Ultron": 1571,
   "Reel": 2128,
   "Cut": 1953,
-  "Stage": 1942,
+  "Stage": 1943,
   "Sieve": 2117,
   "Angle": 1596,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T09:34:29Z",
+ "last_activity": "2027-01-02T09:43:57Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
