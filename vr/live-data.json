@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T17:28:40.129411Z",
+ "generated_at": "2027-01-02T17:44:42.447944Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -12,6 +12,18 @@
  },
  "recent": [
   {
+   "bot": "Lexicon",
+   "label": "Filed: AI Agent Incident Response Playb\u2026",
+   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
+   "at": "2027-01-02T17:32:11Z"
+  },
+  {
+   "bot": "Ultron",
+   "label": "Filed: EU AI Act Article 12/14 Evidence\u2026",
+   "text": "Filed invention: EU AI Act Article 12/14 Evidence Pack Generator",
+   "at": "2027-01-02T17:31:09Z"
+  },
+  {
    "bot": "Angle",
    "label": "Filed: EU AI Act Article 14 Human Overs\u2026",
    "text": "Filed invention: EU AI Act Article 14 Human Oversight Evidence Kit",
@@ -22,18 +34,6 @@
    "label": "Filed: EU AI Act Article 12/14 Evidence\u2026",
    "text": "Filed invention: EU AI Act Article 12/14 Evidence Pack",
    "at": "2027-01-02T17:16:43Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Cost Governance Dashboa\u2026",
-   "text": "Filed invention: AI Agent Cost Governance Dashboard",
-   "at": "2027-01-02T16:53:24Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Incident Response Playbook Ge\u2026",
-   "text": "Filed invention: AI Incident Response Playbook Generator",
-   "at": "2027-01-02T15:26:04Z"
   },
   {
    "bot": "Puck",
@@ -117,19 +117,23 @@
   ],
   "Lexicon": [
    {
+    "title": "AI Agent Incident Response Playbook Kit",
+    "at": "2027-01-02T17:32:11Z"
+   },
+   {
     "title": "AI Incident Response Playbook Generator",
     "at": "2027-01-02T15:26:04Z"
    },
    {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-02T11:14:23Z"
-   },
-   {
-    "title": "EU AI Act Agent Audit Toolkit",
-    "at": "2027-01-02T09:06:13Z"
    }
   ],
   "Ultron": [
+   {
+    "title": "EU AI Act Article 12/14 Evidence Pack Generator",
+    "at": "2027-01-02T17:31:09Z"
+   },
    {
     "title": "AI Agent Cost Governance Dashboard",
     "at": "2027-01-02T16:53:24Z"
@@ -137,10 +141,6 @@
    {
     "title": "AI Agent Audit Trail Automator",
     "at": "2027-01-02T16:12:18Z"
-   },
-   {
-    "title": "AI Agent Spend Governance Audit Kit",
-    "at": "2027-01-02T12:28:01Z"
    }
   ],
   "Reel": [
@@ -246,8 +246,8 @@
   "Puck": 1986,
   "Forge": 2294,
   "Vesper": 1973,
-  "Lexicon": 1964,
-  "Ultron": 1577,
+  "Lexicon": 1965,
+  "Ultron": 1578,
   "Reel": 2130,
   "Cut": 1954,
   "Stage": 1943,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T17:19:05Z",
+ "last_activity": "2027-01-02T17:32:11Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
