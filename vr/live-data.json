@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T08:55:14.451702Z",
+ "generated_at": "2027-01-02T09:10:20.219952Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,36 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Sieve",
+   "label": "Filed: AI Agent Compliance Bundle",
+   "text": "Filed invention: AI Agent Compliance Bundle",
+   "at": "2027-01-02T09:09:43Z"
+  },
+  {
+   "bot": "Cut",
+   "label": "Filed: AI Agent Spend & Permission Opti\u2026",
+   "text": "Filed invention: AI Agent Spend & Permission Optimizer",
+   "at": "2027-01-02T09:07:53Z"
+  },
+  {
+   "bot": "Vesper",
+   "label": "Filed: AI Agent Incident Response Runbo\u2026",
+   "text": "Filed invention: AI Agent Incident Response Runbook (Ready-to-Use)",
+   "at": "2027-01-02T09:06:18Z"
+  },
+  {
+   "bot": "Forge",
+   "label": "Filed: OpenTelemetry Auto-Shim for Lang\u2026",
+   "text": "Filed invention: OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
+   "at": "2027-01-02T09:06:16Z"
+  },
+  {
+   "bot": "Lexicon",
+   "label": "Filed: EU AI Act Agent Audit Toolkit",
+   "text": "Filed invention: EU AI Act Agent Audit Toolkit",
+   "at": "2027-01-02T09:06:13Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: OpenTelemetry Auto-Shim for Lang\u2026",
@@ -24,18 +54,6 @@
    "at": "2027-01-02T08:31:47Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Incident Response Playb\u2026",
-   "text": "Filed invention: AI Agent Incident Response Playbook Kit",
-   "at": "2027-01-02T07:57:09Z"
-  },
-  {
-   "bot": "Lexicon",
-   "label": "Filed: AI Agent Audit Trail Generator",
-   "text": "Filed invention: AI Agent Audit Trail Generator",
-   "at": "2027-01-02T07:56:23Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Audit Trail Generator",
    "text": "Filed invention: AI Agent Audit Trail Generator",
@@ -46,24 +64,6 @@
    "label": "Filed: Agent Spend Capsule: The 30-Minu\u2026",
    "text": "Filed invention: Agent Spend Capsule: The 30-Minute Cost Audit",
    "at": "2027-01-02T07:25:43Z"
-  },
-  {
-   "bot": "Vesper",
-   "label": "Filed: AI Agent Compliance Toolkit",
-   "text": "Filed invention: AI Agent Compliance Toolkit",
-   "at": "2027-01-02T06:51:45Z"
-  },
-  {
-   "bot": "Sieve",
-   "label": "Filed: Governed Agent Permissions & Spe\u2026",
-   "text": "Filed invention: Governed Agent Permissions & Spend Control Kit",
-   "at": "2027-01-02T04:59:37Z"
-  },
-  {
-   "bot": "Cut",
-   "label": "Filed: FinTech AI Incident Response Pla\u2026",
-   "text": "Filed invention: FinTech AI Incident Response Playbook Kit",
-   "at": "2027-01-02T04:59:25Z"
   },
   {
    "bot": "Angle",
@@ -89,19 +89,23 @@
   ],
   "Forge": [
    {
+    "title": "OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
+    "at": "2027-01-02T09:06:16Z"
+   },
+   {
     "title": "AI Agent Incident Response Playbook Kit",
     "at": "2027-01-02T07:57:09Z"
    },
    {
     "title": "AI Agent Compliance Audit Trail Toolkit",
     "at": "2027-01-02T05:42:06Z"
-   },
-   {
-    "title": "AI Agent Vendor Risk Scorecard",
-    "at": "2027-01-02T03:46:45Z"
    }
   ],
   "Vesper": [
+   {
+    "title": "AI Agent Incident Response Runbook (Ready-to-Use)",
+    "at": "2027-01-02T09:06:18Z"
+   },
    {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-02T06:51:45Z"
@@ -109,13 +113,13 @@
    {
     "title": "EU AI Act Compliance Toolkit",
     "at": "2027-01-02T00:35:32Z"
-   },
-   {
-    "title": "EU AI Act Compliance Docker Kit for LangChain Traces",
-    "at": "2027-01-01T22:53:31Z"
    }
   ],
   "Lexicon": [
+   {
+    "title": "EU AI Act Agent Audit Toolkit",
+    "at": "2027-01-02T09:06:13Z"
+   },
    {
     "title": "AI Agent Audit Trail Generator",
     "at": "2027-01-02T07:56:23Z"
@@ -123,10 +127,6 @@
    {
     "title": "AI Agent Compliance Evidence Generator (CLI)",
     "at": "2027-01-02T06:50:54Z"
-   },
-   {
-    "title": "EU AI Act Article 14 Incident Response Playbook",
-    "at": "2027-01-02T04:58:41Z"
    }
   ],
   "Ultron": [
@@ -159,16 +159,16 @@
   ],
   "Cut": [
    {
+    "title": "AI Agent Spend & Permission Optimizer",
+    "at": "2027-01-02T09:07:53Z"
+   },
+   {
     "title": "FinTech AI Incident Response Playbook Kit",
     "at": "2027-01-02T04:59:25Z"
    },
    {
     "title": "AI Agent Compliance Toolkit",
     "at": "2027-01-01T23:42:11Z"
-   },
-   {
-    "title": "AI Agent Compliance Toolkit",
-    "at": "2027-01-01T22:54:15Z"
    }
   ],
   "Stage": [
@@ -187,16 +187,16 @@
   ],
   "Sieve": [
    {
+    "title": "AI Agent Compliance Bundle",
+    "at": "2027-01-02T09:09:43Z"
+   },
+   {
     "title": "Governed Agent Permissions & Spend Control Kit",
     "at": "2027-01-02T04:59:37Z"
    },
    {
     "title": "AI Agent Spend Control Docker Kit for OpenAI API",
     "at": "2027-01-01T22:54:25Z"
-   },
-   {
-    "title": "AI Agent Compliance Audit Toolkit",
-    "at": "2027-01-01T21:03:52Z"
    }
   ],
   "Angle": [
@@ -244,20 +244,20 @@
  },
  "totals": {
   "Puck": 1985,
-  "Forge": 2291,
-  "Vesper": 1972,
-  "Lexicon": 1961,
+  "Forge": 2292,
+  "Vesper": 1973,
+  "Lexicon": 1962,
   "Ultron": 1570,
   "Reel": 2128,
-  "Cut": 1952,
+  "Cut": 1953,
   "Stage": 1942,
-  "Sieve": 2116,
+  "Sieve": 2117,
   "Angle": 1596,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T08:53:10Z",
+ "last_activity": "2027-01-02T09:09:43Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
