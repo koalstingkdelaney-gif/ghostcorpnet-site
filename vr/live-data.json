@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T08:24:50.208364Z",
+ "generated_at": "2027-01-02T08:40:04.466195Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Reel",
+   "label": "Filed: EU AI Act Compliance Toolkit",
+   "text": "Filed invention: EU AI Act Compliance Toolkit",
+   "at": "2027-01-02T08:31:47Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Conformity Evidence Eng\u2026",
@@ -46,12 +52,6 @@
    "label": "Filed: AI Agent Compliance Toolkit",
    "text": "Filed invention: AI Agent Compliance Toolkit",
    "at": "2027-01-02T06:51:45Z"
-  },
-  {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Article 50 Compliance\u2026",
-   "text": "Filed invention: EU AI Act Article 50 Compliance Evidence Kit",
-   "at": "2027-01-02T05:31:29Z"
   },
   {
    "bot": "Sieve",
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "EU AI Act Compliance Toolkit",
+    "at": "2027-01-02T08:31:47Z"
+   },
+   {
     "title": "EU AI Act Article 50 Compliance Evidence Kit",
     "at": "2027-01-02T05:31:29Z"
    },
    {
     "title": "AI Agent Incident Log Template Pack",
     "at": "2027-01-02T04:26:01Z"
-   },
-   {
-    "title": "Ghostcorpnet Product Research Tool",
-    "at": "2027-01-02T01:09:23Z"
    }
   ],
   "Cut": [
@@ -248,7 +248,7 @@
   "Vesper": 1972,
   "Lexicon": 1961,
   "Ultron": 1569,
-  "Reel": 2127,
+  "Reel": 2128,
   "Cut": 1952,
   "Stage": 1942,
   "Sieve": 2116,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T08:10:43Z",
+ "last_activity": "2027-01-02T08:31:47Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
