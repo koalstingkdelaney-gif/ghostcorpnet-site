@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T08:40:04.466195Z",
+ "generated_at": "2027-01-02T08:55:14.451702Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -12,16 +12,16 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: OpenTelemetry Auto-Shim for Lang\u2026",
+   "text": "Filed invention: OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
+   "at": "2027-01-02T08:53:10Z"
+  },
+  {
    "bot": "Reel",
    "label": "Filed: EU AI Act Compliance Toolkit",
    "text": "Filed invention: EU AI Act Compliance Toolkit",
    "at": "2027-01-02T08:31:47Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Conformity Evidence Eng\u2026",
-   "text": "Filed invention: AI Agent Conformity Evidence Engine",
-   "at": "2027-01-02T08:10:43Z"
   },
   {
    "bot": "Forge",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
+    "at": "2027-01-02T08:53:10Z"
+   },
+   {
     "title": "AI Agent Conformity Evidence Engine",
     "at": "2027-01-02T08:10:43Z"
    },
    {
     "title": "AI Compliance Navigator",
     "at": "2027-01-02T06:50:07Z"
-   },
-   {
-    "title": "AI Agent Compliance Evidence Pack Generator",
-    "at": "2027-01-02T06:04:15Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2291,
   "Vesper": 1972,
   "Lexicon": 1961,
-  "Ultron": 1569,
+  "Ultron": 1570,
   "Reel": 2128,
   "Cut": 1952,
   "Stage": 1942,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T08:31:47Z",
+ "last_activity": "2027-01-02T08:53:10Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
