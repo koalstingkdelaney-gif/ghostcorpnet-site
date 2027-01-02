@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T11:49:13.518076Z",
+ "generated_at": "2027-01-02T11:55:09.856056Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,18 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Angle",
+   "label": "Filed: EU AI Act Article 12 Log Validat\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Log Validator",
+   "at": "2027-01-02T11:52:25Z"
+  },
+  {
+   "bot": "Reel",
+   "label": "Filed: AI Agent Spend Governance Audit\u2026",
+   "text": "Filed invention: AI Agent Spend Governance Audit Kit",
+   "at": "2027-01-02T11:50:57Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Spend Governance Auditor",
@@ -54,22 +66,10 @@
    "at": "2027-01-02T09:06:18Z"
   },
   {
-   "bot": "Reel",
-   "label": "Filed: EU AI Act Compliance Toolkit",
-   "text": "Filed invention: EU AI Act Compliance Toolkit",
-   "at": "2027-01-02T08:31:47Z"
-  },
-  {
    "bot": "Puck",
    "label": "Filed: AI Agent Audit Trail Generator",
    "text": "Filed invention: AI Agent Audit Trail Generator",
    "at": "2027-01-02T07:56:19Z"
-  },
-  {
-   "bot": "Angle",
-   "label": "Filed: EU AI Act Article 12 Logging Evi\u2026",
-   "text": "Filed invention: EU AI Act Article 12 Logging Evidence Kit",
-   "at": "2027-01-02T00:16:27Z"
   }
  ],
  "outputs": {
@@ -145,16 +145,16 @@
   ],
   "Reel": [
    {
+    "title": "AI Agent Spend Governance Audit Kit",
+    "at": "2027-01-02T11:50:57Z"
+   },
+   {
     "title": "EU AI Act Compliance Toolkit",
     "at": "2027-01-02T08:31:47Z"
    },
    {
     "title": "EU AI Act Article 50 Compliance Evidence Kit",
     "at": "2027-01-02T05:31:29Z"
-   },
-   {
-    "title": "AI Agent Incident Log Template Pack",
-    "at": "2027-01-02T04:26:01Z"
    }
   ],
   "Cut": [
@@ -201,16 +201,16 @@
   ],
   "Angle": [
    {
+    "title": "EU AI Act Article 12 Log Validator",
+    "at": "2027-01-02T11:52:25Z"
+   },
+   {
     "title": "EU AI Act Article 12 Logging Evidence Kit",
     "at": "2027-01-02T00:16:27Z"
    },
    {
     "title": "AI Agent Incident Response Playbook Bundle",
     "at": "2027-01-01T22:22:20Z"
-   },
-   {
-    "title": "EU AI Act Article 12 Logging Compliance Kit for AI Agents",
-    "at": "2027-01-01T21:35:39Z"
    }
   ],
   "Dork Scouts": [
@@ -248,16 +248,16 @@
   "Vesper": 1973,
   "Lexicon": 1963,
   "Ultron": 1574,
-  "Reel": 2128,
+  "Reel": 2129,
   "Cut": 1954,
   "Stage": 1943,
   "Sieve": 2118,
-  "Angle": 1596,
+  "Angle": 1597,
   "Dork Scouts": 23477,
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T11:45:29Z",
+ "last_activity": "2027-01-02T11:52:25Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
