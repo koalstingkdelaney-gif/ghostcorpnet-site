@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T11:34:07.746844Z",
+ "generated_at": "2027-01-02T11:49:13.518076Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -12,6 +12,12 @@
  },
  "recent": [
   {
+   "bot": "Ultron",
+   "label": "Filed: AI Spend Governance Auditor",
+   "text": "Filed invention: AI Spend Governance Auditor",
+   "at": "2027-01-02T11:45:29Z"
+  },
+  {
    "bot": "Cut",
    "label": "Filed: AI Agent Spend Governance Audit\u2026",
    "text": "Filed invention: AI Agent Spend Governance Audit Kit",
@@ -22,12 +28,6 @@
    "label": "Filed: AI Agent Compliance Toolkit",
    "text": "Filed invention: AI Agent Compliance Toolkit",
    "at": "2027-01-02T11:14:23Z"
-  },
-  {
-   "bot": "Ultron",
-   "label": "Filed: AI Agent Compliance Navigator",
-   "text": "Filed invention: AI Agent Compliance Navigator",
-   "at": "2027-01-02T10:59:21Z"
   },
   {
    "bot": "Sieve",
@@ -131,16 +131,16 @@
   ],
   "Ultron": [
    {
+    "title": "AI Spend Governance Auditor",
+    "at": "2027-01-02T11:45:29Z"
+   },
+   {
     "title": "AI Agent Compliance Navigator",
     "at": "2027-01-02T10:59:21Z"
    },
    {
     "title": "AI Agent Prompt Injection Red Team Simulator",
     "at": "2027-01-02T10:18:35Z"
-   },
-   {
-    "title": "AI Agent Runtime Governance Gateway",
-    "at": "2027-01-02T09:34:29Z"
    }
   ],
   "Reel": [
@@ -247,7 +247,7 @@
   "Forge": 2293,
   "Vesper": 1973,
   "Lexicon": 1963,
-  "Ultron": 1573,
+  "Ultron": 1574,
   "Reel": 2128,
   "Cut": 1954,
   "Stage": 1943,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T11:16:28Z",
+ "last_activity": "2027-01-02T11:45:29Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
