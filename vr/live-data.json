@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2027-01-02T12:55:52.133379Z",
+ "generated_at": "2027-01-02T13:10:59.134860Z",
  "metrics": {
   "leads_total": 25619,
   "leads_today": 0,
@@ -11,6 +11,12 @@
   "micro_drafts_total": 1692
  },
  "recent": [
+  {
+   "bot": "Forge",
+   "label": "Filed: EU AI Act Article 12 Logging Com\u2026",
+   "text": "Filed invention: EU AI Act Article 12 Logging Compliance Kit",
+   "at": "2027-01-02T13:10:53Z"
+  },
   {
    "bot": "Ultron",
    "label": "Filed: AI Agent Spend Governance Audit\u2026",
@@ -48,12 +54,6 @@
    "at": "2027-01-02T10:08:51Z"
   },
   {
-   "bot": "Forge",
-   "label": "Filed: AI Agent Data Provenance Tracker",
-   "text": "Filed invention: AI Agent Data Provenance Tracker",
-   "at": "2027-01-02T10:06:47Z"
-  },
-  {
    "bot": "Stage",
    "label": "Filed: AI Agent Token Cost Analyzer",
    "text": "Filed invention: AI Agent Token Cost Analyzer",
@@ -89,16 +89,16 @@
   ],
   "Forge": [
    {
+    "title": "EU AI Act Article 12 Logging Compliance Kit",
+    "at": "2027-01-02T13:10:53Z"
+   },
+   {
     "title": "AI Agent Data Provenance Tracker",
     "at": "2027-01-02T10:06:47Z"
    },
    {
     "title": "OpenTelemetry Auto-Shim for LangChain/LlamaIndex",
     "at": "2027-01-02T09:06:16Z"
-   },
-   {
-    "title": "AI Agent Incident Response Playbook Kit",
-    "at": "2027-01-02T07:57:09Z"
    }
   ],
   "Vesper": [
@@ -244,7 +244,7 @@
  },
  "totals": {
   "Puck": 1985,
-  "Forge": 2293,
+  "Forge": 2294,
   "Vesper": 1973,
   "Lexicon": 1963,
   "Ultron": 1575,
@@ -257,7 +257,7 @@
   "Jarvis": 1316,
   "Google Geek Crew": 1712
  },
- "last_activity": "2027-01-02T12:28:01Z",
+ "last_activity": "2027-01-02T13:10:53Z",
  "revenue": {
   "orders_total": 2,
   "gross_usd": 0,
